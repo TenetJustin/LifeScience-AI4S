@@ -288,3 +288,9 @@
 [本轮证据索引](governance/autonomous_batch39.json) · [景观映射原证](../02_taxonomy/science_review/g2_batch44/source_receipts.json) · [跨疾病映射原证](../02_taxonomy/science_review/cross_disease_marker_boundary_next/source_receipts.json) · [食品同级原证](../11_validation/audit_reports/sibling_scope_axes_next/official_source_receipts.json) · [宏观模型回执](../11_validation/audit_reports/phase04_macro_validation_next/verification.json) · [水体版本原证](../11_validation/audit_reports/g2_asset_identity_batch40/source_receipts.json)
 
 [第 80 批范围原证](../01_research/phase_05/specialist_batch80/evidence_receipts.json) · [第 81 批范围原证](../01_research/phase_05/specialist_batch81/evidence_receipts.json) · [全部专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch81.json)
+
+## 原始争议追踪、专业分类参照及文献评估
+
+[本轮证据索引](governance/autonomous_batch40.json) · [争议追踪表](../02_taxonomy/science_review/phase03_issue_trace_next/ledger.json) · [新增专业入口](../11_validation/audit_reports/traditional_emerging_scope_extension_next/authority_receipt.json) · [评测编目原证](../02_taxonomy/science_review/g2_batch45/source_receipts.json) · [文献评估](../11_validation/audit_reports/phase04_literature_agent_validation_next/verification.json) · [食品成分发行](../11_validation/audit_reports/g2_asset_identity_batch41/source_receipts.json)
+
+[第 82 批范围原证](../01_research/phase_05/specialist_batch82/evidence_receipts.json) · [第 83 批范围原证](../01_research/phase_05/specialist_batch83/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch83.json)

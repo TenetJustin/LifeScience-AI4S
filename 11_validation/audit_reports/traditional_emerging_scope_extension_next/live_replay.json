@@ -1,0 +1,43 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "task": "14.02",
+  "status": "partial_coverage_reproduced",
+  "g2": "open",
+  "official_source_sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+  "official_source_http_status": 200,
+  "live_original_replay": true,
+  "source_clauses_checked": 4,
+  "coverage_results": {
+    "ANZSRC-FOR:300601": {
+      "field_definition": "not_available_in_reviewed_tables",
+      "project_exact_authority_link": "missing",
+      "specialty_names_checked": true,
+      "coverage": "covered_by_broad_topics_without_dedicated_discovery_entry"
+    },
+    "ANZSRC-FOR:300606": {
+      "field_definition": "not_available_in_reviewed_tables",
+      "project_exact_authority_link": "missing",
+      "specialty_names_checked": true,
+      "coverage": "dedicated_entry_missing_scope_unresolved"
+    },
+    "ANZSRC-FOR:300207": {
+      "field_definition": "not_available_in_reviewed_tables",
+      "project_exact_authority_link": "missing",
+      "specialty_names_checked": false,
+      "coverage": "agricultural_topic_covered_method_boundary_pending"
+    }
+  },
+  "synthetic_examples": {
+    "P01": "bounded_broad_topic",
+    "P02": "bounded_broad_topic",
+    "P03": "neighbor",
+    "P04": "scope_pending",
+    "P05": "neighbor",
+    "P06": "neighbor",
+    "P07": "bounded_broad_topic",
+    "P08": "neighbor",
+    "P09": "excluded_at_source_group"
+  },
+  "scientific_dataset_payloads_opened": 0,
+  "changes_applied_to_tree_or_crosswalk": false
+}

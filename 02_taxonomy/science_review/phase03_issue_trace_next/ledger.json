@@ -1,0 +1,1951 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "conflicts": [
+    {
+      "issue_id": "S01",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/0",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/0",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A01.02.01",
+          "candidate_ids": [
+            "A01.02.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A01.02.02",
+          "candidate_ids": [
+            "A01.02.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A01.02.03",
+          "candidate_ids": [
+            "A01.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.01.02",
+          "candidate_ids": [
+            "E01.01.02"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "原始记录单位与附属属性需按证据和独立交付核对。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S02",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/1",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/1",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A02.01.01",
+          "candidate_ids": [
+            "A02.01.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A02.03.01",
+          "candidate_ids": [
+            "A02.03.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A02.03.02",
+          "candidate_ids": [
+            "A02.03.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.02.02.01",
+          "candidate_ids": [
+            "E01.02.02.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.04.01",
+          "candidate_ids": [
+            "E01.04.01"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "需判定物理计量、结构范围与构件用途在同一发行中的主从关系。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S03",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/2",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/2",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A03.02.01",
+          "candidate_ids": [
+            "A03.02.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A04.04.01",
+          "candidate_ids": [
+            "A04.04.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.05.02.01",
+          "candidate_ids": [
+            "E01.05.02.01"
+          ],
+          "migration_type": "ancestor_path_changed"
+        },
+        {
+          "phase03_id": "E01.07.02.01",
+          "candidate_ids": [
+            "E01.07.02.01"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch16/verification.json",
+          "selector": "/issue",
+          "sha256": "fe78c59765d85e45bbfabdbc4bcd6f1054eda9160387c84374b38e2425d8f17f"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需补两个尺度在同一发行中的主次结果和独立观察单位。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S04",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/3",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/3",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A05.02.03",
+          "candidate_ids": [
+            "A05.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A05.03",
+          "candidate_ids": [
+            "A05.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.07.04.03",
+          "candidate_ids": [
+            "E01.07.04.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.07.05",
+          "candidate_ids": [
+            "E01.07.05"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch11/verification.json",
+          "selector": "/issue",
+          "sha256": "a487e23c1bd1c938778505fa9dc140e1caef564ead5c6ae78fbd152f20366a73"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch1/adjudications.json",
+          "selector": "/cases/1",
+          "sha256": "81f6112497e890b7aa04a6b16ccc9ffab457abd2b0ed026965058dbf61c4d24f"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需实证区分跨谱系汇集和可复现比较目标，涉及出处严格保持原发行。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S05",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/4",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/4",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "label_and_scope",
+      "nodes": [
+        {
+          "phase03_id": "A07.05.01",
+          "candidate_ids": [
+            "A07.05.01",
+            "A07.05.03"
+          ],
+          "migration_type": "manual_asset_reassessment"
+        },
+        {
+          "phase03_id": "A07.05.03",
+          "candidate_ids": [
+            "A07.05.03"
+          ],
+          "migration_type": "revision_same_id"
+        },
+        {
+          "phase03_id": "E03.02.02.01",
+          "candidate_ids": [
+            "E03.02.02.01",
+            "E03.02.02.03"
+          ],
+          "migration_type": "manual_asset_reassessment"
+        },
+        {
+          "phase03_id": "E03.02.02.03",
+          "candidate_ids": [
+            "E03.02.02.03"
+          ],
+          "migration_type": "revision_same_id"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch10/verification.json",
+          "selector": "/issue",
+          "sha256": "274f6615f9c53866d7641680b00b5d6fab028e5869e50fe4c6da8118c14bdddd"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需补最新诊断证据和病因未定的对照样本，按同版本实际语义复判。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S06",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/5",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/5",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A07.06",
+          "candidate_ids": [
+            "A07.06"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E03.02.03",
+          "candidate_ids": [
+            "E03.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A07.04",
+          "candidate_ids": [
+            "A07.04"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E03.02.01",
+          "candidate_ids": [
+            "E03.02.01"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch8/verification.json",
+          "selector": "/issue",
+          "sha256": "bc5885d2310a086b0a2fd46eee60f5c18968ab3a13ec583b5be766bfad3d3119"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需核阶段入组条件和器官临床结局的主要地位及双向反例。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S07",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/6",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/6",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "asset_boundary",
+      "nodes": [
+        {
+          "phase03_id": "A10.04.02",
+          "candidate_ids": [
+            "A10.04.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A10.05.01",
+          "candidate_ids": [
+            "A10.05.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E06.03.01.02",
+          "candidate_ids": [
+            "E06.03.01.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E06.03.02.01",
+          "candidate_ids": [
+            "E06.03.02.01"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch1/adjudications.json",
+          "selector": "/cases/3",
+          "sha256": "81f6112497e890b7aa04a6b16ccc9ffab457abd2b0ed026965058dbf61c4d24f"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch1/adjudications.json",
+          "selector": "/cases/4",
+          "sha256": "81f6112497e890b7aa04a6b16ccc9ffab457abd2b0ed026965058dbf61c4d24f"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch45/verification.json",
+          "selector": "/result",
+          "sha256": "71c009154c23084cc9808ad8239020e0e4c9d8694e5778ab1ccb90854dd1aeef",
+          "linked_issue_source": {
+            "path": "02_taxonomy/science_review/g2_batch45/review.json",
+            "selector": "/issue_id",
+            "sha256": "e7710e603d94060e861cb58afe1229529a9485ef936e58e4fcef0475788e0691"
+          }
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需确认正式评测的发行单元、引用资料角色以及附属资料是否独立编目。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S08",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/7",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/7",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A11.02.01",
+          "candidate_ids": [
+            "A11.02.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A11.02.02",
+          "candidate_ids": [
+            "A11.02.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A11.02.03",
+          "candidate_ids": [
+            "A11.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.09.02",
+          "candidate_ids": [
+            "E01.09.02"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "需从可使用证据确认主要测量单位与跨类别科学问题的边界。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S09",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/8",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/8",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "reparent",
+      "nodes": [
+        {
+          "phase03_id": "E05.02",
+          "candidate_ids": [
+            "E05.02"
+          ],
+          "migration_type": "revision_same_id"
+        },
+        {
+          "phase03_id": "E05.03",
+          "candidate_ids": [
+            "E05.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E05.03.01.01",
+          "candidate_ids": [
+            "E05.02.03"
+          ],
+          "migration_type": "reparented"
+        },
+        {
+          "phase03_id": "A09.04.01",
+          "candidate_ids": [
+            "A09.04.01"
+          ],
+          "migration_type": "revision_same_id"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch4/verification.json",
+          "selector": "/issues",
+          "sha256": "42d6b2630b0429a004ecfc6f3794f4a68590db05dd8facc679f53dd5cbb02fca"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需独立复核移动前后的科学范围与允许迁移条件。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S10",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/9",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/9",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A03.03.02",
+          "candidate_ids": [
+            "A03.03.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A03.03.04",
+          "candidate_ids": [
+            "A03.03.04"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.06.01.02",
+          "candidate_ids": [
+            "E01.06.01.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.06.01.04",
+          "candidate_ids": [
+            "E01.06.01.04"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch13/verification.json",
+          "selector": "/issue",
+          "sha256": "b5b46c4bca72b6ee70c83b3869b574e034d49a1c46ccda2d10cfacfce51b15f8"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需核完整发育对象和局部器官观察分别交付的可辨边界。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S11",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/10",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/10",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A06.02.03",
+          "candidate_ids": [
+            "A06.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A01.03.02",
+          "candidate_ids": [
+            "A01.03.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E02.01.02.03",
+          "candidate_ids": [
+            "E02.01.02.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.01.03.02",
+          "candidate_ids": [
+            "E01.01.03.02"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "需按主要科学问题区分相近观测单位，保留候选关联。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S12",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/11",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/11",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A12.04",
+          "candidate_ids": [
+            "A12.04"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E02.02.02",
+          "candidate_ids": [
+            "E02.02.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E03.01",
+          "candidate_ids": [
+            "E03.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E04.05",
+          "candidate_ids": [
+            "E04.05"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "需核具体记录的主要终点和交叉领域的证据范围。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S13",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/12",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/12",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A10.06",
+          "candidate_ids": [
+            "A10.06"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E06.04",
+          "candidate_ids": [
+            "E06.04"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A00.01",
+          "candidate_ids": [
+            "A00.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E00.01",
+          "candidate_ids": [
+            "E00.01"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch12/verification.json",
+          "selector": "/issue",
+          "sha256": "7bf7bebedf06718529a35c459c9874a1426ed1761603dff18f5c54c833c11751"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需分科研方法、知识内容、治理评价及其混合交付的真实来源。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S14",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/13",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/13",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "label_and_scope",
+      "nodes": [
+        {
+          "phase03_id": "E01.07.03.02",
+          "candidate_ids": [
+            "E01.07.03.02",
+            "E01.06"
+          ],
+          "migration_type": "manual_asset_reassessment"
+        },
+        {
+          "phase03_id": "E01.06",
+          "candidate_ids": [
+            "E01.06"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A05.01.02",
+          "candidate_ids": [
+            "A05.01.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A03.03",
+          "candidate_ids": [
+            "A03.03"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch14/verification.json",
+          "selector": "/issue",
+          "sha256": "f3d846b7587a54cac827058e8a32b0f28d9757da6583c339b8d26c4ec960cfdd"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需补整体和器官级观察在同一研究中的来源及真正独立的交付。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S15",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/14",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/14",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A08.01",
+          "candidate_ids": [
+            "A08.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A05.01",
+          "candidate_ids": [
+            "A05.01"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E04.02",
+          "candidate_ids": [
+            "E04.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E01.07",
+          "candidate_ids": [
+            "E01.07"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch15/verification.json",
+          "selector": "/issue",
+          "sha256": "8ac846767e5efbe0fcbc89c030ecd115ccf0bc468983a114d5f4940112fe8b33"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需核生产目标的真实依据及自然观察与应用结果的分界。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S16",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/15",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/15",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "split_scope",
+      "nodes": [
+        {
+          "phase03_id": "E01.05.02.05",
+          "candidate_ids": [
+            "E01.05.02.05",
+            "E01.05.03"
+          ],
+          "migration_type": "manual_asset_reassessment"
+        },
+        {
+          "phase03_id": "E01.05.02.03",
+          "candidate_ids": [
+            "E01.05.02.03"
+          ],
+          "migration_type": "ancestor_path_changed"
+        },
+        {
+          "phase03_id": "E01.05.02.04",
+          "candidate_ids": [
+            "E01.05.02.04"
+          ],
+          "migration_type": "ancestor_path_changed"
+        },
+        {
+          "phase03_id": "A03.02.03",
+          "candidate_ids": [
+            "A03.02.03",
+            "A03.02.04",
+            "A03.05"
+          ],
+          "migration_type": "manual_asset_reassessment"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch5/verification.json",
+          "selector": "/checked_issue",
+          "sha256": "9e692d952dc2bc23c659f3c1aafb6762a77644eb200107b244cc9d68b72f4fe7"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需用明确的科学来源复核分离后的有效范围、反例及迁移条件。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S17",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/16",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/16",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "boundary_rule",
+      "nodes": [
+        {
+          "phase03_id": "A08.08",
+          "candidate_ids": [
+            "A08.08"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E04.03.03",
+          "candidate_ids": [
+            "E04.03.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E02.03",
+          "candidate_ids": [
+            "E02.03"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch7/verification.json",
+          "selector": "/conflict",
+          "sha256": "e443bff8f5737bc83354d3fc782e54250348cfc4ad1f30129a9ad970962e6f39"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch21/verification.json",
+          "selector": "/issue",
+          "sha256": "d3b1aeedba7571f2c415c81913833eafbfbfe3f9f162bc7cdaab944483493c2d"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需按生态过程、经营和空间产品的独立身份及作用逐项核对。",
+      "formal_acceptance": false
+    },
+    {
+      "issue_id": "S18",
+      "source": {
+        "path": "02_taxonomy/phase_03/review/conflict_register.json",
+        "selector": "/items/17",
+        "sha256": "a6f0bd5128e7f176cac47b3e4690006e0c948a6149ecce14c83fe3bb1721ba16"
+      },
+      "candidate_entry": {
+        "path": "02_taxonomy/m1/conflict_review.json",
+        "selector": "/items/17",
+        "sha256": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784"
+      },
+      "candidate_decision": "asset_boundary",
+      "nodes": [
+        {
+          "phase03_id": "A07.07.02",
+          "candidate_ids": [
+            "A07.07.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "A07.08.03",
+          "candidate_ids": [
+            "A07.08.03"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E03.03.01.02",
+          "candidate_ids": [
+            "E03.03.01.02"
+          ],
+          "migration_type": "unchanged"
+        },
+        {
+          "phase03_id": "E03.03.02.03",
+          "candidate_ids": [
+            "E03.03.02.03"
+          ],
+          "migration_type": "unchanged"
+        }
+      ],
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch9/verification.json",
+          "selector": "/issue",
+          "sha256": "709975fa752713c930946853c989bc90930a3c46def1b249145e574895c68cfe"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "需核独立临床组件和整库身份、版本以及实际许可。",
+      "formal_acceptance": false
+    }
+  ],
+  "mappings": [
+    {
+      "phase03_pair": [
+        "A01.04.01",
+        "E01.02.01.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/11",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:2",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/11",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A01.04.01",
+        "E01.02.01.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:12",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "broader_than_candidate",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A01.04.02",
+        "E01.02.01.04"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/12",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:14",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/12",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A01.04.02",
+        "E01.02.01.04"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:13",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A01.04.03",
+        "E01.02.01.05"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/13",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:15",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/13",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A01.04.03",
+        "E01.02.01.05"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:14",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A02.01.01",
+        "E01.02.02.01"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/14",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:3",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/14",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A02.01.01",
+        "E01.02.02.01"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:15",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "broader_than_candidate",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A02.01.03",
+        "E01.02.02.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/16",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:4",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/16",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A02.01.03",
+        "E01.02.02.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:17",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A02.05.02",
+        "E01.03.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/25",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:5",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/25",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A02.05.02",
+        "E01.03.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:26",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "overlap_candidate",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A02.03.03",
+        "E01.04.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/28",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:16",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/28",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A02.03.03",
+        "E01.04.02"
+      ],
+      "current_direction": {
+        "a_to_e": "equivalent",
+        "e_to_a": "equivalent"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:29",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A03.02.01",
+        "E01.05.02.01"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/32",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:17",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/32",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A03.02.01",
+        "E01.05.02.01"
+      ],
+      "current_direction": {
+        "a_to_e": "equivalent",
+        "e_to_a": "equivalent"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:33",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch16/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "fe78c59765d85e45bbfabdbc4bcd6f1054eda9160387c84374b38e2425d8f17f"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A03.02.02",
+        "E01.05.02.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/33",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:18",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/33",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A03.02.02",
+        "E01.05.02.02"
+      ],
+      "current_direction": {
+        "a_to_e": "equivalent",
+        "e_to_a": "equivalent"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:34",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A03.02.03",
+        "E01.05.02.05"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/36",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:6",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/36",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A03.02.03",
+        "E01.05.02.05"
+      ],
+      "current_direction": {
+        "a_to_e": "broader_than",
+        "e_to_a": "narrower_than"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:37",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "broader_than_candidate",
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch5/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "9e692d952dc2bc23c659f3c1aafb6762a77644eb200107b244cc9d68b72f4fe7"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A03.04.03",
+        "E01.06.02.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/43",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:7",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/43",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A03.04.03",
+        "E01.06.02.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:44",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": null,
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/51",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:8",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/51",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ],
+      "current_direction": {
+        "a_to_e": "broader_than",
+        "e_to_a": "narrower_than"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:52",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "broader_than_candidate",
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch14/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "f3d846b7587a54cac827058e8a32b0f28d9757da6583c339b8d26c4ec960cfdd"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch15/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "8ac846767e5efbe0fcbc89c030ecd115ccf0bc468983a114d5f4940112fe8b33"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A05.02.03",
+        "E01.07.04.03"
+      ],
+      "phase03_state": "hold",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/55",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:19",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/55",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A05.02.03",
+        "E01.07.04.03"
+      ],
+      "current_direction": {
+        "a_to_e": null,
+        "e_to_a": null
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:56",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": null,
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch11/verification.json",
+          "selector": "/held_mapping_rows",
+          "sha256": "a487e23c1bd1c938778505fa9dc140e1caef564ead5c6ae78fbd152f20366a73"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A12.04.03",
+        "E02.02.02.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/93",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:9",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/93",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A12.04.03",
+        "E02.02.02.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:94",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A07.06.01",
+        "E03.02.03.01"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/120",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:10",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/120",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A07.06.01",
+        "E03.02.03.01"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:121",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch8/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "bc5885d2310a086b0a2fd46eee60f5c18968ab3a13ec583b5be766bfad3d3119"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch37/verification.json",
+          "selector": "/mapping_row",
+          "sha256": "ed406c1de93feff4c46508b93356e366ba6734425fd0bf4c984182a9b2ae80ee"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A13.04.02",
+        "E03.04.04.02"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/148",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:11",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/148",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A13.04.02",
+        "E03.04.04.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:149",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A08.02.02",
+        "E04.02.01.03"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/161",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:12",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/161",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A08.02.02",
+        "E04.02.01.03"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:162",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A08.06.03",
+        "E04.04.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/174",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:20",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/174",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A08.06.03",
+        "E04.04.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:175",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A08.04.03",
+        "E04.05.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/177",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:21",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/177",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A08.04.03",
+        "E04.05.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:178",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "broader_than_candidate",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A09.01.01",
+        "E05.01.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/190",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:22",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/190",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A09.01.01",
+        "E05.01.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:191",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A09.04.03",
+        "E05.03.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/198",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:23",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/198",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A09.04.03",
+        "E05.03.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:199",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A09.06.01",
+        "E05.04.02"
+      ],
+      "phase03_state": "revise",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/202",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:13",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/202",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A09.06.01",
+        "E05.04.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:203",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "narrower_than_candidate",
+      "explicit_scoped_replays": [],
+      "evidence_trace_state": "m1_only_in_this_trace",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    },
+    {
+      "phase03_pair": [
+        "A10.06.03",
+        "E06.04.02"
+      ],
+      "phase03_state": "shared_scope_evidence_needed",
+      "phase03_source": {
+        "path": "02_taxonomy/phase_03/review/crosswalk.json",
+        "selector": "/mappings/222",
+        "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b"
+      },
+      "m1_decision": {
+        "path": "02_taxonomy/m1/mapping_decisions.tsv",
+        "selector": "line:24",
+        "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f"
+      },
+      "m1_candidate": {
+        "path": "02_taxonomy/m1/crosswalk.json",
+        "selector": "/mappings/222",
+        "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+      },
+      "candidate_pair": [
+        "A10.06.03",
+        "E06.04.02"
+      ],
+      "current_direction": {
+        "a_to_e": "overlaps",
+        "e_to_a": "overlaps"
+      },
+      "science_proposal": {
+        "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "selector": "row:223",
+        "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5"
+      },
+      "proposal_status": "conditional_same_scope",
+      "explicit_scoped_replays": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch12/verification.json",
+          "selector": "/mapping_rows",
+          "sha256": "7bf7bebedf06718529a35c459c9874a1426ed1761603dff18f5c54c833c11751"
+        }
+      ],
+      "evidence_trace_state": "explicit_scoped_replay_located",
+      "next_scientific_check": "固定两侧实际交付及主要对象，对照共同范围、单边反例和祖先范围。",
+      "formal_acceptance": false
+    }
+  ],
+  "limits": {
+    "formal_issue_closures": 0,
+    "automatic_crosswalk_conversions": 0,
+    "g2": "open"
+  }
+}

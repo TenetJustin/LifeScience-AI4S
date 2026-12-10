@@ -385,3 +385,11 @@ Phase 05 第 78、79 批新增 3、2 项，累计 285/449，余 164，正式准�
 04.06 追加理想化物理台架和心血管磁共振群体资料，分别核对拟合、参照和勘误。JRC 水体两版时间及组件分区已锚定，2022–2024 组件超出原论文验证范围，匿名组件访问仍待证。 [宏观验证](11_validation/audit_reports/phase04_macro_validation_next/README.md) · [水体档案](11_validation/audit_reports/g2_asset_identity_batch40/README.md)
 
 Phase 05 第 80、81 批共增加 2 项限定重点补证，另有 3 项获得新证据后继续待核。累计 287/449，余 162，正式准入为零。G2–G5 开放。 [第 80 批](01_research/phase_05/specialist_batch80/README.md) · [第 81 批](01_research/phase_05/specialist_batch81/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch81.json) · [本轮索引](07_evidence/governance/autonomous_batch39.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH39.md)
+
+## 原始争议追踪、专业方向与评测边界
+
+Phase 03 的原始 18 项冲突、12 项映射改判及 11 项待论证已逐条连到 M1 候选、旧路径和可定位复跑。本轮追踪明确定位 13 项冲突和 6 项映射的局部复跑。其余继续补齐直接证据，正式关闭为零。新增三条 ANZSRC 农业食品专业参照，保留食品可持续性的明确覆盖缺口。 [原始争议](02_taxonomy/science_review/phase03_issue_trace_next/README.md) · [专业方向](11_validation/audit_reports/traditional_emerging_scope_extension_next/README.md)
+
+S07 追加真实科研评测与原始科学制品的编目对照。04.09 分别核对文献检索和指定论文内问答的首发评估，两者的同版第三方复跑和生命科学适用性待证。USDA SR28 与 SR Legacy 的发行、补丁、引文及权利边界分列。 [评测编目](02_taxonomy/science_review/g2_batch45/README.md) · [文献评估](11_validation/audit_reports/phase04_literature_agent_validation_next/README.md) · [档案身份](11_validation/audit_reports/g2_asset_identity_batch41/README.md)
+
+Phase 05 第 82、83 批新增 2 项限定重点补证，另有 3 项记录新增证据或明确缺口。累计 289/449，余 160，正式准入为零。G2–G5 开放。 [第 82 批](01_research/phase_05/specialist_batch82/README.md) · [第 83 批](01_research/phase_05/specialist_batch83/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch83.json) · [本轮索引](07_evidence/governance/autonomous_batch40.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH40.md)

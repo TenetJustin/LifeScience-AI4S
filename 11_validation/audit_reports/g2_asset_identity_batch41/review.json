@@ -1,0 +1,54 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "task": "M1-SCI-03",
+  "case": "USDA FoodData Central SR Legacy final",
+  "prior_evidence": "11_validation/audit_reports/g2_asset_identity_batch11/README.md",
+  "candidate_paths": ["A14.01.01", "E04.06.01.01"],
+  "scientific_role": "historical food composition data with analytical, calculated and literature-derived entries",
+  "earlier_release": {
+    "series": "USDA National Nutrient Database for Standard Reference",
+    "edition": "SR28",
+    "first_issued_month": "2015-09",
+    "revision_month": "2016-05",
+    "cited_edition": "Release 28 (Slightly revised). Version Current: May 2016.",
+    "archive_ascii_is_original_unmodified_2015_bytes_verified": false,
+    "separate_patch_role": "May 2016 patch"
+  },
+  "later_release": {
+    "edition": "SR Legacy",
+    "issued_month": "2018-04",
+    "publisher_final_standard_reference_release": true,
+    "identical_to_earlier_sr28_or_patch": false,
+    "json_and_csv_semantic_equivalence_verified": false,
+    "dietary_intake_or_health_outcome_verified": false
+  },
+  "components": [
+    {"source": "SR28_FDC_ASCII", "role": "sr28_full_ascii_archive", "bytes": 6231932},
+    {"source": "SR28_FDC_PATCH", "role": "sr28_may_2016_patch", "bytes": 592813},
+    {"source": "SR28_FDC_DOCUMENTATION", "role": "sr28_technical_documentation", "bytes": 653211},
+    {"source": "SR28_ARS_ASCII", "role": "sr28_full_ascii_archive", "bytes": 6231932},
+    {"source": "SR28_ARS_PATCH", "role": "sr28_may_2016_patch", "bytes": 592813},
+    {"source": "SR_LEGACY_FDC_JSON", "role": "2018_final_json_archive", "bytes": 13456312},
+    {"source": "SR_LEGACY_FDC_CSV", "role": "2018_final_csv_archive", "bytes": 6074592}
+  ],
+  "rights_and_references": {
+    "fdc_data_stated_licence": "CC0 1.0",
+    "source_credit_requested": true,
+    "separate_sr28_ars_file_specific_grant_verified": false,
+    "paper_doi": "10.1093/ajcn/nqab397",
+    "paper_month": "2022-03",
+    "paper_role": "USDA FDC documentation cites this paper as a general overview",
+    "paper_copyright_notice": "Copyright © 2022 American Society for Nutrition. Published by Elsevier Inc. All rights reserved.",
+    "paper_is_fixed_data_archive_or_file_specific_license": false
+  },
+  "limits": {
+    "archive_or_pdf_body_requests": 0,
+    "redirects_followed": false,
+    "same_file_bytes_proved_between_servers": false,
+    "record_level_values_or_transformations_verified": false,
+    "historical_mapping_changed": false,
+    "formal_admission": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

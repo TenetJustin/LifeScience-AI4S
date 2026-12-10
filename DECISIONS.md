@@ -124,3 +124,6 @@
 | D-088 | 二级映射的共有条件 · 2026-12-11 | 第 98 条保留景观结构与过程的限定联系。第 104 条保留跨疾病标志物的实证入口，共同病理模型及完整等价待证。 | [景观复核](02_taxonomy/science_review/g2_batch44/README.md) · [跨疾病复核](02_taxonomy/science_review/cross_disease_marker_boundary_next/README.md) |
 | D-089 | 食品同级归属依据 · 2026-12-11 | 食品、成分、品质观察与人群摄入按交付单位复核。同名量纲所见交叉纳入独立科学审查。 | [双轨同级范围](11_validation/audit_reports/sibling_scope_axes_next/README.md) |
 | D-090 | 水体历史档案与验证范围 · 2026-12-11 | 以 JRC 发行说明限定历史、重算和延展组件。原论文评价范围固定至 2015 年，后版运行权限及独立评价继续待证。 | [登记与核验](11_validation/audit_reports/g2_asset_identity_batch40/README.md) |
+| D-091 | 原始争议与专项回执逐项追踪 · 2026-12-11 | 18 项冲突和 23 条优先映射均保留历史、候选、复跑与待核条件。局部证据和正式科学验收分别记录。 | [争议追踪](02_taxonomy/science_review/phase03_issue_trace_next/README.md) |
+| D-092 | 评测、文献与专业科学交付 · 2026-12-11 | 按实际发行单位保留文献检索、论文内问答、独立评测和科学制品的出处与归属边界。 | [科研评测](02_taxonomy/science_review/g2_batch45/README.md) · [文献评估](11_validation/audit_reports/phase04_literature_agent_validation_next/README.md) |
+| D-093 | USDA 食品成分发行版本 · 2026-12-11 | SR28 主包、维护补丁及 SR Legacy 按发布清单分别记录，标题、权限和镜像身份按证据范围复核。 | [发行核验](11_validation/audit_reports/g2_asset_identity_batch41/README.md) |

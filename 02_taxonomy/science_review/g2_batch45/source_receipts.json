@@ -1,0 +1,167 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "sources": [
+    {
+      "id": "PAPERBENCH_AUTHOR_PAGE",
+      "requested_url": "https://openai.com/index/paperbench/",
+      "retrieved_utc": "2026-12-10T23:03:59.289761+00:00",
+      "http_status": 200,
+      "effective_url": "https://openai.com/index/paperbench/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 313947,
+      "sha256": "8f59d8ca9fa12b1a82246f2e841b4664108431ea3966eed67c80180091c32391",
+      "locator": "发布方题名及作者对评测目标、独立判分的公开说明",
+      "anchors": [
+        "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
+        "grading criteria"
+      ],
+      "observed": {
+        "role": "author_benchmark_announcement",
+        "paper_id": "2504.01848",
+        "benchmark_object": "research_replication_work_product"
+      }
+    },
+    {
+      "id": "PAPERBENCH_V1_RECORD",
+      "requested_url": "https://arxiv.org/abs/2504.01848v1",
+      "retrieved_utc": "2026-12-10T23:03:59.290382+00:00",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2504.01848v1",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 44348,
+      "sha256": "fa01484ef4fa861a4438984bf66488cf15e683296f1691d86aae8c1402dae1ff",
+      "locator": "固定作者摘要、v1 和发布记录",
+      "anchors": [
+        "[2504.01848v1]",
+        "[v1] Wed, 2 Apr 2025",
+        "benchmark evaluating the ability of AI agents to replicate state-of-the-art AI research",
+        "grading criteria"
+      ],
+      "observed": {
+        "role": "research_task_assessment_manuscript",
+        "arxiv": "2504.01848v1",
+        "version_date": "2025-04-02",
+        "benchmark_object": "research_replication_work_product"
+      }
+    },
+    {
+      "id": "PHYSBENCH_V2_RECORD",
+      "requested_url": "https://arxiv.org/abs/2501.16411v2",
+      "retrieved_utc": "2026-12-10T23:03:59.290995+00:00",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2501.16411v2",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 43982,
+      "sha256": "31b2d674e88a3c1e0b715847b9d660c0716786d0736dc212c1b1aaf336c37788",
+      "locator": "固定 v2 题录、作者摘要所明示的测试目标",
+      "anchors": [
+        "[2501.16411v2]",
+        "[v2] Wed, 29 Jan 2025",
+        "evaluate VLMs' physical world understanding capability"
+      ],
+      "observed": {
+        "role": "physical_reasoning_benchmark_manuscript",
+        "arxiv": "2501.16411v2",
+        "version_date": "2025-01-29",
+        "benchmark_object": "physical_world_understanding"
+      }
+    },
+    {
+      "id": "ADS_OFFICIAL_HELP",
+      "requested_url": "https://ui.adsabs.harvard.edu/help/",
+      "retrieved_utc": "2026-12-10T23:03:59.291564+00:00",
+      "http_status": 200,
+      "effective_url": "https://ui.adsabs.harvard.edu/help/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33218,
+      "sha256": "58759fed377a1a669db8b21de83796f1af8e0533e7e14991d6cd98ebc30be42d",
+      "locator": "ADS 在运帮助页的文献检索能力表述",
+      "anchors": [
+        "ADS Help",
+        "Searching for a Specific Paper",
+        "Beginning a literature search"
+      ],
+      "observed": {
+        "role": "bibliographic_search_service",
+        "live_snapshot_version": null
+      }
+    },
+    {
+      "id": "ESA_GAIA_DR3_OFFICIAL",
+      "requested_url": "https://www.cosmos.esa.int/web/gaia/dr3",
+      "retrieved_utc": "2026-12-10T23:03:59.292598+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.cosmos.esa.int/web/gaia/dr3",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 111190,
+      "sha256": "eaef3a451c0b5883c16fb74fea59e3a89a91684451195576e9004986796eae85",
+      "locator": "ESA 正式 Gaia DR3 发行内容和数据档案说明",
+      "anchors": [
+        "Gaia Data Release 3",
+        "13 June 2022",
+        "The data is available from the Gaia Archive"
+      ],
+      "observed": {
+        "role": "official_scientific_data_release",
+        "version": "Gaia DR3",
+        "issued": "2022-06-13"
+      }
+    },
+    {
+      "id": "GAIA_DR3_DESCRIPTION_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1051/0004-6361/202243940",
+      "retrieved_utc": "2026-12-10T23:03:59.293492+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1051/0004-6361/202243940",
+      "content_type": "application/json",
+      "bytes": 109169,
+      "sha256": "03be361c37d99c391cb4817903cd3d9a3d9f1b4e9a8a0c399b1105443c2a6499",
+      "locator": "Crossref 指定论文记录的 DOI、卷和在线发行日",
+      "anchors": [
+        "10.1051/0004-6361/202243940",
+        "Data Release 3"
+      ],
+      "observed": {
+        "role": "descriptive_source_article",
+        "doi": "10.1051/0004-6361/202243940",
+        "volume": "674",
+        "online": "2023-06-16"
+      }
+    },
+    {
+      "id": "ADS_FIXED_OVERVIEW_AUTHOR_RECORD",
+      "requested_url": "https://arxiv.org/abs/astro-ph/0002104v1",
+      "retrieved_utc": "2026-12-10T23:04:47.329797+00:00",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/astro-ph/0002104v1",
+      "bytes": 42926,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d668f17a55ebad41ab3eb5a5293050f078186609254f7cb2e3a8f5f316266092",
+      "locator": "作者 arXiv 固定版本、题录 DOI 与作者摘要",
+      "anchors": [
+        "[astro-ph/0002104v1]",
+        "The NASA Astrophysics Data System: Overview",
+        "It provides bibliographic information"
+      ],
+      "observed": {
+        "role": "historical_bibliographic_service_description",
+        "arxiv": "astro-ph/0002104v1",
+        "version_date": "2000-02-04",
+        "doi": "10.1051/aas:2000170"
+      }
+    }
+  ],
+  "actual_blocked_attempts": [
+    {
+      "id": "ADS_FIXED_OVERVIEW_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1051/aas:2000170",
+      "retrieved_utc": "2026-12-10T23:03:59.291931+00:00",
+      "http_status": 429,
+      "effective_url": "https://api.crossref.org/works/10.1051/aas:2000170",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "ADS_FIXED_OVERVIEW_AUTHOR_RECORD"
+    }
+  ],
+  "asset_payloads_fetched": 0,
+  "source_scope": "仅证题录、公开作者摘要及正式数据发布的目录说明。未取得任务文件、题目、评分材料、源码或记录级载荷。"
+}

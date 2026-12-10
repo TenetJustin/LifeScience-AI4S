@@ -1,0 +1,275 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "issue_id": "S07",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "original_issue": {
+    "issue_id": "S07",
+    "nodes": "A10.04.02|A10.05.01|E06.03.01.02|E06.03.02.01",
+    "aspect": "评测对象",
+    "finding": "LAB-Bench 的评测对象是模型在实际科研任务中的能力；通用模型能力节点过宽。",
+    "revision": "按科研工作任务归 Agent / 科研推理主题，同时保留模型评价参见。",
+    "m1_rule": {
+      "issue_id": "S07",
+      "disposition": "asset_boundary",
+      "decision": "独立交付若以科研任务、答案及评分规则为单位，主归科研推理或模型评测；原始科学测量若可独立交付，归专业内容并保留关联。",
+      "counterexample": "使用论文图表作为评测输入的任务包不能当作实测生物样本；天然出现记录不能仅因参加比赛改主归方法。",
+      "evidence_ids": "P02-SRC-20|P03-SRC-20B|P02-SRC-18E"
+    },
+    "state": "proposed_pending_science_review"
+  },
+  "fixed_rows": {
+    "216": {
+      "row": 216,
+      "a": "A10.04.02",
+      "e": "E06.03.01.02",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "通用科学模型预测/表示/学习能力评测；标题“训练”与范围不一致，两轨应拆清方法与评测。",
+      "source_comment": 7588315569,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "用固定科学任务与标准度量一般学习模型能力、稳定性和预测表现。",
+          "candidate_inclusion": "用固定科学任务与标准度量一般学习模型能力、稳定性和预测表现。",
+          "candidate_exclusion": "专门检验科研 Agent 在推理、工作流和研究任务中的能力。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A10.04",
+          "A10",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "评价学习模型在科学预测、学习或表示任务内的综合能力。",
+          "candidate_inclusion": "评价学习模型在科学预测、学习或表示任务内的综合能力。",
+          "candidate_exclusion": "评价完整科研工作任务的推理或 Agent 工作能力。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E06.03.01",
+          "E06.03",
+          "E06",
+          "E-ROOT"
+        ]
+      }
+    },
+    "218": {
+      "row": 218,
+      "a": "A10.05.01",
+      "e": "E06.03.02.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "科研任务、科学推理及Agent能力；LAB-Bench可含无Agent的语言模型研究能力，不以是否有工具调用强制排除。",
+      "source_comment": 7588315569,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "研究并评价 Agent 或模型解决真实科研任务、形成推理和提出研究问题的能力。",
+          "candidate_inclusion": "研究并评价 Agent 或模型解决真实科研任务、形成推理和提出研究问题的能力。",
+          "candidate_exclusion": "一般模型预测排名、测量仪器自身性能及由 Agent 生成的普通科学结果。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A10.05",
+          "A10",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "围绕科研工作任务的 Agent 行为、工作流决策与科学推理的研究或能力评估。",
+          "candidate_inclusion": "围绕科研工作任务的 Agent 行为、工作流决策与科学推理的研究或能力评估。",
+          "candidate_exclusion": "一般模型表示或预测性能，以及作答过程带来的普通科研事实。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E06.03.02",
+          "E06.03",
+          "E06",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "new_cases": [
+    {
+      "id": "PAPERBENCH_RESEARCH_TASKS_V1",
+      "identity": "arXiv:2504.01848v1",
+      "date": "2025-04-02",
+      "role": "research_work_product_benchmark",
+      "source_ids": [
+        "PAPERBENCH_AUTHOR_PAGE",
+        "PAPERBENCH_V1_RECORD"
+      ],
+      "phase03_scope_status": "analogy_for_row218_not_life_science_admission",
+      "candidate_life_paths": [],
+      "package_version_located_at_publication_level": false,
+      "run_log_verified": false,
+      "limit": "正式作者材料明示独立评测及评分角色。固定 v1 是论文版本，不能代替独立评测包版本或真实模型运行的逐项证据。"
+    },
+    {
+      "id": "PHYSBENCH_PHYSICAL_REASONING_V2",
+      "identity": "arXiv:2501.16411v2",
+      "date": "2025-01-29",
+      "role": "general_physical_reasoning_benchmark",
+      "source_ids": [
+        "PHYSBENCH_V2_RECORD"
+      ],
+      "phase03_scope_status": "external_general_benchmark_contrast",
+      "candidate_life_paths": [],
+      "package_version_located_at_publication_level": false,
+      "run_log_verified": false,
+      "limit": "固定预印本的目标是物理场景理解和推理。只有题材和能力类别仍不足以证明该任务是生命科学研究工作。无独立评测包和运行核实。"
+    },
+    {
+      "id": "ADS_BIBLIOGRAPHIC_SERVICE",
+      "identity": "historical arXiv:astro-ph/0002104v1 and live ADS help",
+      "date": "2000-02-04",
+      "role": "bibliographic_evidence_index",
+      "source_ids": [
+        "ADS_FIXED_OVERVIEW_AUTHOR_RECORD",
+        "ADS_OFFICIAL_HELP"
+      ],
+      "phase03_scope_status": "literature_discovery_reference",
+      "candidate_life_paths": [],
+      "package_version_located_at_publication_level": false,
+      "run_log_verified": false,
+      "limit": "固定文献描述索引服务范围，现入口提供文献发现。未核当前数据库快照和逐项完整性。目录或检索结果不承担原始文献和独立评测包身份。"
+    },
+    {
+      "id": "GAIA_DR3_FORMAL_DATA_RELEASE",
+      "identity": "Gaia DR3",
+      "date": "2022-06-13",
+      "role": "official_scientific_data_release",
+      "source_ids": [
+        "ESA_GAIA_DR3_OFFICIAL"
+      ],
+      "phase03_scope_status": "external_science_product_contrast",
+      "candidate_life_paths": [],
+      "package_version_located_at_publication_level": true,
+      "run_log_verified": false,
+      "limit": "ESA 明确定位协调的正式观测数据发布。公开目录证明发行名、范围和日期，记录文件、完整性及许可未核。"
+    },
+    {
+      "id": "GAIA_DR3_DESCRIPTIVE_PAPER_2023",
+      "identity": "10.1051/0004-6361/202243940",
+      "date": "2023-06-16",
+      "role": "descriptive_source_article",
+      "source_ids": [
+        "GAIA_DR3_DESCRIPTION_REGISTRY"
+      ],
+      "phase03_scope_status": "source_publication_distinct_from_data",
+      "candidate_life_paths": [],
+      "package_version_located_at_publication_level": false,
+      "run_log_verified": false,
+      "limit": "可单独标识的文献与 Gaia DR3 数据发行分开。该出版登记无法证明其他任务的输入关系、运行和评测分数。"
+    }
+  ],
+  "previous_cases": [
+    {
+      "case_id": "P03-20",
+      "expected_paths": [
+        "A10.05.01",
+        "E06.03.02.01"
+      ],
+      "role": "life_science_research_task_benchmark"
+    },
+    {
+      "case_id": "P03-18",
+      "expected_paths": [
+        "A10.04.02",
+        "E06.03.01.02"
+      ],
+      "role": "life_science_prediction_benchmark"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "RESEARCH_TASK_RELEASE_WITH_LIFE_DOMAIN",
+      "role": "research_task",
+      "fixed": true,
+      "life_domain_evidenced": true,
+      "expected": "row218_task_layers_separate"
+    },
+    {
+      "id": "RESEARCH_TASK_WITHOUT_BOUND_LIFE_DOMAIN",
+      "role": "research_task",
+      "fixed": true,
+      "life_domain_evidenced": false,
+      "expected": "external_research_analogy"
+    },
+    {
+      "id": "LITERATURE_QUESTION_WITHOUT_RUNNING_TOOLS",
+      "role": "research_task",
+      "fixed": true,
+      "life_domain_evidenced": true,
+      "expected": "row218_task_layers_separate"
+    },
+    {
+      "id": "STANDARD_LIFE_PREDICTION_BENCHMARK",
+      "role": "predictive_benchmark",
+      "fixed": true,
+      "life_domain_evidenced": true,
+      "expected": "row216_independent_prediction"
+    },
+    {
+      "id": "GENERAL_PHYSICAL_QUESTION_BANK",
+      "role": "predictive_benchmark",
+      "fixed": true,
+      "life_domain_evidenced": false,
+      "expected": "external_general_benchmark"
+    },
+    {
+      "id": "CITATION_INDEX_RECORDS",
+      "role": "bibliographic_index",
+      "fixed": true,
+      "life_domain_evidenced": false,
+      "expected": "retain_index_role"
+    },
+    {
+      "id": "DOCUMENT_SOURCE_RECORD",
+      "role": "publication",
+      "fixed": true,
+      "life_domain_evidenced": false,
+      "expected": "retain_source_document"
+    },
+    {
+      "id": "DATA_DESCRIBED_IN_SOURCE_PAPER",
+      "role": "science_release",
+      "fixed": true,
+      "life_domain_evidenced": false,
+      "expected": "retain_science_release_identity"
+    },
+    {
+      "id": "PUBLISHER_LABEL_WITHOUT_PACKAGE_ID",
+      "role": "research_task",
+      "fixed": false,
+      "life_domain_evidenced": true,
+      "expected": "hold_fixed_release"
+    },
+    {
+      "id": "SCORE_WITHOUT_EXECUTION_LOG",
+      "role": "result_no_run",
+      "fixed": true,
+      "life_domain_evidenced": true,
+      "expected": "score_claim_only_run_unverified"
+    }
+  ],
+  "unresolved": [
+    "未取得评测包快照、独立得分记录、私有用例或运行回执。论文日期只证论文身份，结果能否按原基准复现待独立证据。",
+    "外域物理与科研工作评测只支持通用用途判据，未作为本项目生命科学资产准入。",
+    "待补同一正式发行中可独立定位的科研文献评测与科学数据组件成对原证，以及页面列示评分与实际运行记录的匹配证据。",
+    "图书资料索引、论文和科学数据发布的身份关联不创造同一资产，也不为证据完整性背书。"
+  ]
+}
