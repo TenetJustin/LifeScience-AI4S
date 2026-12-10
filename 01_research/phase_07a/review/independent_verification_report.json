@@ -1,0 +1,84 @@
+{
+  "executed_at": "2026-12-10T11:38:16+00:00",
+  "phase07a_version": "0.1.0",
+  "independent_of_prior_report_for": [
+    "nested ZIP byte checks and source file hashes",
+    "candidate baseline difference and ID checks",
+    "raw response and source locator reproduction",
+    "offline regeneration using original working sources"
+  ],
+  "baseline_checks": {
+    "first_delivery_files_byte_identical": 14,
+    "nested_archive_members": 30,
+    "phase05_unique_candidates_each_version": 698,
+    "phase05_changed_candidates_v01_to_v02": 161,
+    "phase05_changed_fields_counts": {
+      "name_en": 160,
+      "definition": 161,
+      "observation_unit": 161,
+      "exclusion_scope": 161,
+      "scientific_context": 161,
+      "ai_tasks_candidate": 161,
+      "topic_boundary_quality": 161,
+      "topic_reference_ids": 161,
+      "reference_semantics": 161,
+      "design_decision": 161,
+      "decision_note": 161,
+      "stage": 161
+    },
+    "phase05_ae_path_changes": 0,
+    "phase05_test_candidate_copies_checked": 5
+  },
+  "original_evidence_checks": {
+    "capture_receipts": 132,
+    "archived_raw_responses_hash_verified": 97,
+    "receipts_only": 35,
+    "standard_source_excerpt_checks": 47,
+    "claim_entries_index_verified": 299,
+    "claim_source_locator_checks": {
+      "json_pointer": 355,
+      "http_response": 17,
+      "section": 20,
+      "line_span": 1
+    }
+  },
+  "original_validator_reexecution": {
+    "schema_and_structured_files_rebuilt_byte_identical": [
+      "access_policy.schema.json",
+      "common_metadata_dictionary.json",
+      "dataset.schema.json",
+      "evidence.schema.json",
+      "metadata_standards_registry.json",
+      "provenance.schema.json",
+      "relationship.schema.json",
+      "scientific_entity.schema.json",
+      "standard_field_mapping.csv",
+      "validation_cases.json"
+    ],
+    "validator_dependencies": {
+      "jsonschema": "4.26.0",
+      "referencing": "0.37.0"
+    },
+    "summary": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "artifact_contract": {
+      "passed": true,
+      "errors": [],
+      "standards": 22,
+      "mapped_fields": 87,
+      "dictionary_fields": 392,
+      "controlled_enum_locations": 55,
+      "fixture_source_receipts": 16
+    },
+    "export_roundtrip": {
+      "release_exports_identical": 4,
+      "internal_exports_rejected": 3
+    },
+    "historical_diagnostics_equivalent_except_execution_timestamp": true
+  },
+  "passed": true
+}

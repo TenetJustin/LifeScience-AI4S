@@ -1,0 +1,1820 @@
+{
+  "registry_version": "0.1.0",
+  "verification_date_local": "2026-12-10",
+  "verification_method": "通过 TLS GET 读取发布机构、维护方发布 API、固定版本文件或原始论文；按证据定位核对正文与可适用版本。sha256 对应实际获取的字节，可能随上游变化；证据字段记录 UTC。",
+  "scope_note": "适用版本用于本阶段设计；滚动本体与年度资源保留来源实际观察到的版本，不对所有部署声明最新。字段映射是项目设计。",
+  "standards": [
+    {
+      "id": "fair",
+      "name": "FAIR Guiding Principles",
+      "authority": "Wilkinson 等",
+      "category": "principles",
+      "applicable_version": "2016 原则论文",
+      "version_basis": "original_paper",
+      "purpose": "使数字对象可发现、可访问、可互操作、可复用，强调机器行动能力。",
+      "scope": "通用数据与元数据。",
+      "hierarchy": "F、A、I、R 四组原则；A1、R1 等具有子项。",
+      "obligations": "原则没有字段级必填或通用验证器。",
+      "identifiers": "F1 全球唯一且持久的标识；F3 元数据显式含其所描述数据的标识。",
+      "limitations": "FAIR 允许适当认证授权，不代表开放或训练许可。",
+      "official_url": "https://www.nature.com/articles/sdata201618",
+      "evidence": [
+        {
+          "source_id": "fair",
+          "url": "https://www.nature.com/articles/sdata201618",
+          "status": 200,
+          "resolved_url": "https://www.nature.com/articles/sdata201618",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "c6fd24793beec20f5a450f602939dfd3c762e4d2e27c0102e1c3124f9a61967c",
+          "bytes": 451899,
+          "locator": "Box 2 The FAIR Guiding Principles; DOI 10.1038/sdata.2016.18",
+          "verified_excerpt": "The FAIR Guiding Principles"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "F1/F3",
+          "definition": "数据和元数据使用持久标识，元数据明确引用资产标识。",
+          "constraint": "原则",
+          "evidence": {
+            "source_id": "fair",
+            "locator": "Box 2, F1 and F3"
+          }
+        },
+        {
+          "field": "A1/A2",
+          "definition": "标准协议获取对象，元数据在数据不可用后可继续访问。",
+          "constraint": "原则",
+          "evidence": {
+            "source_id": "fair",
+            "locator": "Box 2, A1 and A2"
+          }
+        },
+        {
+          "field": "I1/I3",
+          "definition": "使用共享语言以及具限定语义的关联。",
+          "constraint": "原则",
+          "evidence": {
+            "source_id": "fair",
+            "locator": "Box 2, I1 and I3"
+          }
+        },
+        {
+          "field": "R1.1/R1.2",
+          "definition": "明确可访问的使用许可并记录详细溯源。",
+          "constraint": "原则",
+          "evidence": {
+            "source_id": "fair",
+            "locator": "Box 2, R1.1 and R1.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "datacite",
+      "name": "DataCite Metadata Schema",
+      "authority": "DataCite Metadata Working Group",
+      "category": "citation_schema",
+      "applicable_version": "4.7",
+      "version_basis": "release_2026-03-03",
+      "purpose": "支撑科研资源 DOI 注册、查找、引证与互联。",
+      "scope": "研究数据、软件及其他注册对象。",
+      "hierarchy": "resource 根→顶级属性→重复元素与子属性。",
+      "obligations": "六个 Mandatory 顶级属性，加条件及重复约束；按对应版本的文档与 XSD 验证。",
+      "identifiers": "Identifier 使用 DOI；alternateIdentifier 和 relatedIdentifier 显式记录体系与角色。",
+      "limitations": "引证元数据不足以推出数据访问、学科实验上下文或许可证适用性。",
+      "official_url": "https://schema.datacite.org/meta/kernel-4.7/",
+      "evidence": [
+        {
+          "source_id": "dc47",
+          "url": "https://schema.datacite.org/meta/kernel-4.7/",
+          "status": 200,
+          "resolved_url": "https://schema.datacite.org/meta/kernel-4.7/",
+          "content_type": "text/html; charset=UTF-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "a0a3dc12e8ec1464ffc78d722a38ed6fcb46706b0b942f6cf64c51c8ec6a6d40",
+          "bytes": 7004,
+          "locator": "Release header and documentation",
+          "verified_excerpt": "Released 3 Mar 2026"
+        },
+        {
+          "source_id": "dcx",
+          "url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+          "status": 200,
+          "resolved_url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+          "content_type": "application/xml",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "be878f9afddeb677ec4cd274233de0c328246748305d9f58ee78352714412522",
+          "bytes": 42747,
+          "locator": "XML XSD: resource/xs:all",
+          "verified_excerpt": "name=\"publicationYear\""
+        },
+        {
+          "source_id": "datacite",
+          "url": "https://schema.datacite.org/",
+          "status": 200,
+          "resolved_url": "https://schema.datacite.org/",
+          "content_type": "text/html; charset=UTF-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "874e5c1d87ed92cf8072109a0d690094ff123ee31377e967ac950529894f5e59",
+          "bytes": 6278,
+          "locator": "Schema landing",
+          "verified_excerpt": "Schema 4.7"
+        },
+        {
+          "source_id": "dcversiondoc",
+          "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/introduction/version-update",
+          "status": 200,
+          "resolved_url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/introduction/version-update/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:51:57+00:00",
+          "client_exit": 0,
+          "sha256": "1926f0314baec30c29cf69156fb9d9c55c5e2a950bb5bb7ad6ae33e9e98d7d47",
+          "bytes": 13962,
+          "locator": "Version update, new subproperties",
+          "verified_excerpt": "relationTypeInformation"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "Identifier",
+          "definition": "注册资源的 DOI。",
+          "constraint": "1 Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/identifier"
+          }
+        },
+        {
+          "field": "Creator",
+          "definition": "有序作者及其名称和可选机构标识。",
+          "constraint": "1..n Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/creators/creator"
+          }
+        },
+        {
+          "field": "Title",
+          "definition": "资源一个或多个标题。",
+          "constraint": "1..n Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/titles/title"
+          }
+        },
+        {
+          "field": "Publisher",
+          "definition": "使资源可用的发布实体。",
+          "constraint": "1 Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/publisher"
+          }
+        },
+        {
+          "field": "PublicationYear",
+          "definition": "可公开取得的年份。",
+          "constraint": "1 Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/publicationYear"
+          }
+        },
+        {
+          "field": "ResourceType",
+          "definition": "通用枚举加可选细化标签。",
+          "constraint": "1 Mandatory",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/resourceType"
+          }
+        },
+        {
+          "field": "Version",
+          "definition": "对象版本标签。",
+          "constraint": "0..1 Optional",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/version"
+          }
+        },
+        {
+          "field": "Rights",
+          "definition": "许可证或权利声明。",
+          "constraint": "0..n Optional",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/rightsList/rights"
+          }
+        },
+        {
+          "field": "RelatedIdentifier",
+          "definition": "带 relationType 的相关资源标识。",
+          "constraint": "0..n Recommended",
+          "evidence": {
+            "source_id": "dcx",
+            "locator": "resource/relatedIdentifiers/relatedIdentifier"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dcat",
+      "name": "W3C Data Catalog Vocabulary",
+      "authority": "W3C",
+      "category": "rdf_vocabulary",
+      "applicable_version": "DCAT 3",
+      "version_basis": "recommendation_2024-08-22",
+      "purpose": "统一 RDF 数据目录、分发、API 和版本系列描述。",
+      "scope": "数据目录、数据资产、分发与数据服务。",
+      "hierarchy": "Catalog→Dataset/DatasetSeries、Distribution、DataService；CatalogRecord 可表达编目描述本身。",
+      "obligations": "RDF 词表定义域、值域与约束；项目实际必填由应用剖面确定。",
+      "identifiers": "资源用 IRI 或 dct:identifier；描述符和分发可独立识别。",
+      "limitations": "分发 accessURL 存在只声明入口；各司法辖区剖面不能直接互认。",
+      "official_url": "https://www.w3.org/TR/vocab-dcat-3/",
+      "evidence": [
+        {
+          "source_id": "dcat",
+          "url": "https://www.w3.org/TR/vocab-dcat-3/",
+          "status": 200,
+          "resolved_url": "https://www.w3.org/TR/vocab-dcat-3/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+          "bytes": 664822,
+          "locator": "W3C recommendation header, §§ 6, 11–12",
+          "verified_excerpt": "2024-08-22"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "dcat:Dataset",
+          "definition": "由一个主体发布或管理的数据集合。",
+          "constraint": "应用剖面决定",
+          "evidence": {
+            "source_id": "dcat",
+            "locator": "§6 Class: Dataset"
+          }
+        },
+        {
+          "field": "dcat:distribution / dcat:accessURL",
+          "definition": "表现形式和可访问资源的入口。",
+          "constraint": "应用剖面决定",
+          "evidence": {
+            "source_id": "dcat",
+            "locator": "§6 Distribution: access URL"
+          }
+        },
+        {
+          "field": "dcat:downloadURL / dcat:accessService",
+          "definition": "直接下载入口或访问服务。",
+          "constraint": "应用剖面决定",
+          "evidence": {
+            "source_id": "dcat",
+            "locator": "§6 Distribution: download URL and access service"
+          }
+        },
+        {
+          "field": "dct:license / dct:accessRights",
+          "definition": "许可与访问权利，按资源范围陈述。",
+          "constraint": "应用剖面决定",
+          "evidence": {
+            "source_id": "dcat",
+            "locator": "§6 Resource/Distribution rights"
+          }
+        },
+        {
+          "field": "dcat:version / dcat:previousVersion",
+          "definition": "版本标签、上一版本。",
+          "constraint": "应用剖面决定",
+          "evidence": {
+            "source_id": "dcat",
+            "locator": "§11 Versioning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prov",
+      "name": "W3C PROV",
+      "authority": "W3C",
+      "category": "provenance_model",
+      "applicable_version": "PROV-DM / PROV-O 2013-04-30",
+      "version_basis": "recommendations",
+      "purpose": "在系统间表达实体、活动、主体和可追踪生成。",
+      "scope": "任意数字对象、现实对象或处理活动。",
+      "hierarchy": "Entity/Activity/Agent 与 Usage、Generation、Derivation、Association 等，有限定关系可补角色、时间及计划。",
+      "obligations": "可选性和一致性按 PROV 数据模型与约束检查，不能以 RDF 缺失断言推断否定。",
+      "identifiers": "PROV-DM 标识符；PROV-O 用 IRI 指明节点和属性。",
+      "limitations": "加工血缘区别于科学因果与质量或真实性背书。",
+      "official_url": "https://www.w3.org/TR/prov-dm/",
+      "evidence": [
+        {
+          "source_id": "prov",
+          "url": "https://www.w3.org/TR/prov-dm/",
+          "status": 200,
+          "resolved_url": "https://www.w3.org/TR/prov-dm/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+          "bytes": 271572,
+          "locator": "Recommendation and Core Structures",
+          "verified_excerpt": "30 April 2013"
+        },
+        {
+          "source_id": "provo",
+          "url": "https://www.w3.org/TR/prov-o/",
+          "status": 200,
+          "resolved_url": "https://www.w3.org/TR/prov-o/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+          "bytes": 464179,
+          "locator": "Recommendation PROV-O, terms",
+          "verified_excerpt": "qualifiedGeneration"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "prov:Activity",
+          "definition": "产生、使用或改变实体的过程。",
+          "constraint": "活动说明可限定时段",
+          "evidence": {
+            "source_id": "provo",
+            "locator": "Starting Point terms Activity"
+          }
+        },
+        {
+          "field": "prov:used / prov:wasGeneratedBy",
+          "definition": "活动使用实体，以及实体由活动生成。",
+          "constraint": "方向性",
+          "evidence": {
+            "source_id": "provo",
+            "locator": "Properties used and wasGeneratedBy"
+          }
+        },
+        {
+          "field": "prov:wasDerivedFrom / prov:wasRevisionOf",
+          "definition": "实体间衍生或修订。",
+          "constraint": "方向性",
+          "evidence": {
+            "source_id": "prov",
+            "locator": "Derivation; A Revision"
+          }
+        },
+        {
+          "field": "prov:wasAssociatedWith",
+          "definition": "agent 对活动承担责任。",
+          "constraint": "可有角色与 plan",
+          "evidence": {
+            "source_id": "provo",
+            "locator": "qualifiedAssociation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bioschemas",
+      "name": "Bioschemas Dataset profile",
+      "authority": "Bioschemas Community",
+      "category": "schema_org_profile",
+      "applicable_version": "Dataset 1.0-RELEASE",
+      "version_basis": "release_2022-07-12",
+      "purpose": "基于 Schema.org 提升生物科学资源的网页发现和机器索引。",
+      "scope": "用于生物数据集的结构化页面标记。",
+      "hierarchy": "JSON-LD Dataset 节点；Distribution 等 Schema.org 对象；各 Profile 有独立版本和边界。",
+      "obligations": "按 Profile 的 Minimum、Recommended、Optional 边际性与 ONE/MANY 基数。",
+      "identifiers": "JSON-LD @id 与 identifier。",
+      "limitations": "网页发布标记不表达详细实验条件、权利裁决或全量溯源。",
+      "official_url": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+      "evidence": [
+        {
+          "source_id": "bioschemas",
+          "url": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+          "status": 200,
+          "resolved_url": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "77d9f01a45f5ed4895d593aa35199142c8f1925614310f5ebf32928cb4fc35fd",
+          "bytes": 128614,
+          "locator": "Version header and full specification",
+          "verified_excerpt": "1.0-RELEASE (12 July 2022)"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "name",
+          "definition": "数据集名称。",
+          "constraint": "Minimum / ONE",
+          "evidence": {
+            "source_id": "bioschemas",
+            "locator": "Full specification: name"
+          }
+        },
+        {
+          "field": "description",
+          "definition": "资源内容及目的。",
+          "constraint": "Minimum / ONE",
+          "evidence": {
+            "source_id": "bioschemas",
+            "locator": "Full specification: description"
+          }
+        },
+        {
+          "field": "identifier",
+          "definition": "数据集标识。",
+          "constraint": "Minimum / MANY",
+          "evidence": {
+            "source_id": "bioschemas",
+            "locator": "Full specification: identifier"
+          }
+        },
+        {
+          "field": "license",
+          "definition": "资源许可的 URL 或 CreativeWork。",
+          "constraint": "Minimum / ONE",
+          "evidence": {
+            "source_id": "bioschemas",
+            "locator": "Full specification: license; 1.0 change log"
+          }
+        },
+        {
+          "field": "distribution",
+          "definition": "数据集的可下载形式。",
+          "constraint": "Recommended / MANY",
+          "evidence": {
+            "source_id": "bioschemas",
+            "locator": "Full specification: distribution"
+          }
+        }
+      ]
+    },
+    {
+      "id": "isa",
+      "name": "ISA Metadata Framework",
+      "authority": "ISA Community",
+      "category": "experimental_model",
+      "applicable_version": "ISA Model/Serialization 1.0; isa-specs v1.1",
+      "version_basis": "model_and_documentation_release",
+      "purpose": "表达多组学及多种技术实验的研究设计、材料及数据生成。",
+      "scope": "项目、研究、检验、样本、协议、过程及相关文件。",
+      "hierarchy": "Investigation→Study→Assay；材料和数据节点经过程连接，可含分支。",
+      "obligations": "按 ISA-JSON 对象的 schema 或 ISA-Tab 文件及表头约束，两个序列化有独立表示规则。",
+      "identifiers": "ISA-JSON @id 及各对象 identifier；ISA-Tab 样本、协议、文件等名称用于跨表连接。",
+      "limitations": "横向整合 ISA 需要保留重复、处理步骤及样本身份；对应组学还需专业剖面。",
+      "official_url": "https://api.github.com/repos/ISA-tools/isa-specs/releases/latest",
+      "evidence": [
+        {
+          "source_id": "isarepos",
+          "url": "https://api.github.com/repos/ISA-tools/isa-specs/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/ISA-tools/isa-specs/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:33:19+00:00",
+          "client_exit": 0,
+          "sha256": "97d98a5ee6a8cb4e4a6867233ecc39245b8089ebc001e293d1de8573645fa8ce",
+          "bytes": 2378,
+          "locator": "Release v1.1 and recommended citation",
+          "verified_excerpt": "minor update to v1.0"
+        },
+        {
+          "source_id": "isa",
+          "url": "https://isa-specs.readthedocs.io/en/latest/isamodel.html",
+          "status": 200,
+          "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isamodel.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "3d9c46e9b96b234aa35d32ba36c29734b4bf9c7db13864a797f6b9d417d78f6c",
+          "bytes": 34778,
+          "locator": "ISA Abstract Model",
+          "verified_excerpt": "Investigation"
+        },
+        {
+          "source_id": "isajson",
+          "url": "https://isa-specs.readthedocs.io/en/latest/isajson.html",
+          "status": 200,
+          "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isajson.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "92ae7b1fe7d27cd9adb3f8097c2ff912619eacba727a66ec108721637d499a30",
+          "bytes": 103590,
+          "locator": "ISA-JSON serialization",
+          "verified_excerpt": "processSequence"
+        },
+        {
+          "source_id": "isaref",
+          "url": "https://isa-specs.readthedocs.io/en/latest/isatab.html",
+          "status": 200,
+          "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isatab.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "d9c78d34626a235b0a730ff91fdcf4f9e10c00d72525dfd98c474b0d5a63415d",
+          "bytes": 119699,
+          "locator": "ISA-Tab Study and Assay serializations",
+          "verified_excerpt": "Sample Name"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "Investigation / Study / Assay",
+          "definition": "项目、较细粒度研究与实验技术测定。",
+          "constraint": "结构规则见序列化",
+          "evidence": {
+            "source_id": "isa",
+            "locator": "ISA Abstract Model"
+          }
+        },
+        {
+          "field": "materials.samples / Sample Name",
+          "definition": "研究样本与上下游过程引用。",
+          "constraint": "随文件及对象类型",
+          "evidence": {
+            "source_id": "isajson",
+            "locator": "Study / Materials"
+          }
+        },
+        {
+          "field": "processSequence / executesProtocol",
+          "definition": "材料经过的协议与活动。",
+          "constraint": "随对象或流程",
+          "evidence": {
+            "source_id": "isajson",
+            "locator": "Process object and processSequence"
+          }
+        },
+        {
+          "field": "Characteristics / Factor Value",
+          "definition": "材料性质及实验因素取值。",
+          "constraint": "模板决定",
+          "evidence": {
+            "source_id": "isaref",
+            "locator": "Study and Assay files / column rules"
+          }
+        }
+      ]
+    },
+    {
+      "id": "obi",
+      "name": "Ontology for Biomedical Investigations",
+      "authority": "OBI Consortium",
+      "category": "ontology",
+      "applicable_version": "v2026-11-03",
+      "version_basis": "release_api_and_owl_versionIRI",
+      "purpose": "统一表示生物医学研究中计划过程、实验测量、输入产物和目标。",
+      "scope": "实验、测定、仪器及研究过程语义。",
+      "hierarchy": "OWL 类、公理、关系、导入本体；以计划过程、材料等语义组织。",
+      "obligations": "OWL 公理用于推理，数据记录必填由 ISA 或项目剖面规定。",
+      "identifiers": "OBI 编号，OBO PURL 与带日期的 ontology versionIRI。",
+      "limitations": "不能用术语出现代替实验执行证据；OWL 开放世界与本项目闭世界校验不同。",
+      "official_url": "https://api.github.com/repos/obi-ontology/obi/releases/latest",
+      "evidence": [
+        {
+          "source_id": "obir",
+          "url": "https://api.github.com/repos/obi-ontology/obi/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/obi-ontology/obi/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "a7194f39bb8c3d51d7943880e06fc36486473a8847c2062efbabb148fbd4cc1d",
+          "bytes": 6306,
+          "locator": "GitHub release tag",
+          "verified_excerpt": "v2026-11-03"
+        },
+        {
+          "source_id": "obipin",
+          "url": "https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl",
+          "status": 200,
+          "resolved_url": "https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl",
+          "content_type": "text/plain; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:33:19+00:00",
+          "client_exit": 0,
+          "sha256": "467e12b47f5fffcae3231e9b9b6747b5903deb314887175482e3999a174babd9",
+          "bytes": 10337462,
+          "locator": "OWL ontology header and classes",
+          "verified_excerpt": "http://purl.obolibrary.org/obo/obi/2026-11-03/obi.owl"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "OBI:0000070",
+          "definition": "assay，有具体目的的实验测定语义。",
+          "constraint": "词项/OWL 公理",
+          "evidence": {
+            "source_id": "obipin",
+            "locator": "OWL class OBI_0000070"
+          }
+        },
+        {
+          "field": "OBI:0000011",
+          "definition": "planned process。",
+          "constraint": "词项/OWL 公理",
+          "evidence": {
+            "source_id": "obipin",
+            "locator": "OWL class OBI_0000011"
+          }
+        },
+        {
+          "field": "OBI:0000293 / OBI:0000299",
+          "definition": "has specified input / output。",
+          "constraint": "对象性质",
+          "evidence": {
+            "source_id": "obipin",
+            "locator": "OWL ObjectProperty OBI_0000293 and OBI_0000299"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edam",
+      "name": "EMBRACE Data and Methods ontology (EDAM)",
+      "authority": "EDAM maintainers",
+      "category": "ontology",
+      "applicable_version": "1.25.20260626T1230Z",
+      "version_basis": "release_api_and_owl_versionIRI",
+      "purpose": "给生命科学数据、格式、工具操作及主题提供机器可读词汇。",
+      "scope": "生物信息流程、数据内容和文件格式。",
+      "hierarchy": "Topic、Operation、Data（含 Identifier）、Format 等主要分支。",
+      "obligations": "词项与语义关系；字段基数由采用该本体的应用剖面定义。",
+      "identifiers": "EDAM 词项以 namespace + 类型和编号稳定识别。",
+      "limitations": "EDAM 缺少项目的样本事实及用途授权；Format 与 Data 分开判断。",
+      "official_url": "https://api.github.com/repos/edamontology/edamontology/releases/latest",
+      "evidence": [
+        {
+          "source_id": "edamr",
+          "url": "https://api.github.com/repos/edamontology/edamontology/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/edamontology/edamontology/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:21+00:00",
+          "client_exit": 0,
+          "sha256": "9877267dbe4b023c8ccc4a586e689058bf664ac2220630e14f02519a4edcc063",
+          "bytes": 11122,
+          "locator": "Release tag and official download",
+          "verified_excerpt": "1.25.20260626T1230Z"
+        },
+        {
+          "source_id": "edamasset",
+          "url": "https://github.com/edamontology/edamontology/releases/download/1.25.20260626T1230Z/EDAM.owl",
+          "status": 200,
+          "resolved_url": "https://github.com/edamontology/edamontology/releases/download/1.25.20260626T1230Z/EDAM.owl",
+          "content_type": "application/octet-stream",
+          "retrieved_at": "2026-12-10T10:35:48+00:00",
+          "client_exit": 0,
+          "sha256": "278c5e606004c872311cd9d9d385eb578f01c1a3a38cb9ebeaa5e125e818ecc8",
+          "bytes": 3475749,
+          "locator": "Ontology header and idspace branches",
+          "verified_excerpt": "http://edamontology.org/EDAM_1.25-20260626T1230Z"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "EDAM data",
+          "definition": "计算所使用或产生的数据类别。",
+          "constraint": "词项可多值",
+          "evidence": {
+            "source_id": "edamasset",
+            "locator": "EDAM_data idspace"
+          }
+        },
+        {
+          "field": "EDAM format",
+          "definition": "文件的表示与编码格式。",
+          "constraint": "词项可多值",
+          "evidence": {
+            "source_id": "edamasset",
+            "locator": "EDAM_format idspace"
+          }
+        },
+        {
+          "field": "EDAM operation",
+          "definition": "处理操作类别。",
+          "constraint": "词项可多值",
+          "evidence": {
+            "source_id": "edamasset",
+            "locator": "EDAM_operation idspace"
+          }
+        },
+        {
+          "field": "EDAM topic",
+          "definition": "具层级的学术或分析主题。",
+          "constraint": "词项可多值",
+          "evidence": {
+            "source_id": "edamasset",
+            "locator": "EDAM_topic idspace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ncbitaxon",
+      "name": "NCBI Taxonomy",
+      "authority": "NCBI",
+      "category": "taxonomy",
+      "applicable_version": "taxdmp_2026-12-01 (recommended dated snapshot)",
+      "version_basis": "archive_index_and_download_documentation",
+      "purpose": "为生物资源组织种名、同义词与谱系。",
+      "scope": "与 INSDC 及 NCBI 库记录关联的分类单元。",
+      "hierarchy": "nodes 父子关系、names 附名称类、merged/delnodes 处理变更；rank 明确而非固定深度。",
+      "obligations": "taxdump 行结构约束；不规定资产字段必填。",
+      "identifiers": "整数 TaxId 与 NCBITaxon CURIE；合并 ID 跟踪；使用下载快照标识。",
+      "limitations": "分类命名会变；同义名搜索不能单独证明样本身份；不以 API 上传时间代替分类快照。",
+      "official_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+      "evidence": [
+        {
+          "source_id": "taxdump",
+          "url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+          "status": 200,
+          "resolved_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+          "content_type": "text/plain; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "b13c3f74ffe5bd39be773fbaf465b5a6e6e962431c7e82aad8fd1553f519ffcb",
+          "bytes": 5437,
+          "locator": "NCBI taxdump readme nodes/names files",
+          "verified_excerpt": "merged.dmp"
+        },
+        {
+          "source_id": "taxarchive",
+          "url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_archive/",
+          "status": 200,
+          "resolved_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_archive/",
+          "content_type": "text/html;charset=UTF-8",
+          "retrieved_at": "2026-12-10T10:51:57+00:00",
+          "client_exit": 0,
+          "sha256": "6617d876440455a2a6d180c35bf28f0c66c866b5248d498ef7567333d5754fef",
+          "bytes": 22321,
+          "locator": "NCBI monthly archive listing, classic taxdump",
+          "verified_excerpt": "taxdmp_2026-12-01.zip"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "nodes.dmp: tax_id",
+          "definition": "分类节点的标识。",
+          "constraint": "每行一 ID",
+          "evidence": {
+            "source_id": "taxdump",
+            "locator": "nodes.dmp column list"
+          }
+        },
+        {
+          "field": "nodes.dmp: parent tax_id, rank",
+          "definition": "父节点标识与等级。",
+          "constraint": "每节点结构字段",
+          "evidence": {
+            "source_id": "taxdump",
+            "locator": "nodes.dmp column list"
+          }
+        },
+        {
+          "field": "names.dmp: name_txt, name class",
+          "definition": "节点的科学名或其他名称类型。",
+          "constraint": "每 TaxId 可多行",
+          "evidence": {
+            "source_id": "taxdump",
+            "locator": "names.dmp column list"
+          }
+        },
+        {
+          "field": "merged.dmp / delnodes.dmp",
+          "definition": "旧到新或删除的 TaxId。",
+          "constraint": "记录以变更为准",
+          "evidence": {
+            "source_id": "taxdump",
+            "locator": "merged.dmp and delnodes.dmp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Gene Ontology",
+      "authority": "Gene Ontology Consortium",
+      "category": "ontology",
+      "applicable_version": "releases/2026-07-26 (go-basic)",
+      "version_basis": "observed_OBO_header",
+      "purpose": "描述基因产物相关功能、过程及细胞位置。",
+      "scope": "基因功能术语及具证据的注释。",
+      "hierarchy": "molecular function、biological process、cellular component 三个方面，各自为具有多种关系的图。",
+      "obligations": "本体定义 term；GO 注释格式另有参考文献、证据代码与其余列要求。",
+      "identifiers": "GO:NNNNNNN；独立标识基因产物与术语。",
+      "limitations": "GO ID 不等于基因 ID；gobasic 只选用部分图关系；注释不能直接推断因果。",
+      "official_url": "https://current.geneontology.org/ontology/go-basic.obo",
+      "evidence": [
+        {
+          "source_id": "go",
+          "url": "https://current.geneontology.org/ontology/go-basic.obo",
+          "status": 200,
+          "resolved_url": "https://current.geneontology.org/ontology/go-basic.obo",
+          "content_type": "text/obo",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+          "bytes": 32227785,
+          "locator": "OBO header and term stanzas",
+          "verified_excerpt": "data-version: releases/2026-07-26"
+        },
+        {
+          "source_id": "gohome2",
+          "url": "https://geneontology.org/docs/ontology-documentation/",
+          "status": 200,
+          "resolved_url": "https://geneontology.org/docs/ontology-documentation/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:33:19+00:00",
+          "client_exit": 0,
+          "sha256": "1566fd2bb79fa35dd159571acc83434dbd9cdb90d182493d3b8280015f770469",
+          "bytes": 29139,
+          "locator": "Ontology Documentation",
+          "verified_excerpt": "molecular function"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "Term.id / name",
+          "definition": "术语 ID 和展示名称。",
+          "constraint": "每术语一个主 ID",
+          "evidence": {
+            "source_id": "go",
+            "locator": "[Term] stanza id/name"
+          }
+        },
+        {
+          "field": "Term.namespace",
+          "definition": "三个 GO 方面之一。",
+          "constraint": "每术语一个",
+          "evidence": {
+            "source_id": "go",
+            "locator": "[Term] namespace"
+          }
+        },
+        {
+          "field": "Term.is_a / relationship",
+          "definition": "图中的层次或其他明示关系。",
+          "constraint": "零至多",
+          "evidence": {
+            "source_id": "gohome2",
+            "locator": "GO relations and ontology structure"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mesh",
+      "name": "Medical Subject Headings",
+      "authority": "NLM",
+      "category": "thesaurus",
+      "applicable_version": "2026 production; 2027 separately displayed",
+      "version_basis": "observed_NLM_notice",
+      "purpose": "对生物医学文献进行主题标引、检索与分面。",
+      "scope": "主题 Descriptor、Qualifiers 和 Supplementary Concept Records。",
+      "hierarchy": "描述词可进入多个编号树路径；Supplementary Concept 映射到描述词。",
+      "obligations": "描述词记录结构与年度发布文件约束；不规定资产字段必填。",
+      "identifiers": "MeSH Unique ID（如 D 编号），树号表达位置。",
+      "limitations": "检索主题不等于科学实体身份；树号及主题关联可跨年变化。",
+      "official_url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+      "evidence": [
+        {
+          "source_id": "mesh",
+          "url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+          "status": 200,
+          "resolved_url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+          "content_type": "text/html",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "516c1eadbd29bc920ba9ca3569a7b553aebb1883530e8eaeef490f65fe263474",
+          "bytes": 22794,
+          "locator": "MeSH homepage, production and previews",
+          "verified_excerpt": "2026 MeSH files are now in production"
+        },
+        {
+          "source_id": "meshtree",
+          "url": "https://www.nlm.nih.gov/mesh/intro_trees.html",
+          "status": 200,
+          "resolved_url": "https://www.nlm.nih.gov/mesh/intro_trees.html",
+          "content_type": "text/html",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "0b350b77f609c09885419a4807e35bfcc7d29d09a537f34e3a54f1af6b3698bd",
+          "bytes": 19608,
+          "locator": "Tree structure introduction",
+          "verified_excerpt": "tree"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "DescriptorUI / DescriptorName",
+          "definition": "描述词唯一 ID 与受控名称。",
+          "constraint": "每 Descriptor 一个主标识",
+          "evidence": {
+            "source_id": "mesh",
+            "locator": "MeSH tools / Descriptor records"
+          }
+        },
+        {
+          "field": "TreeNumber",
+          "definition": "主题的一个或多个树位置。",
+          "constraint": "可多值",
+          "evidence": {
+            "source_id": "meshtree",
+            "locator": "Tree structure / positions"
+          }
+        },
+        {
+          "field": "Qualifier / Supplementary Concept",
+          "definition": "限定文献主题的方面，或用于描述特定概念。",
+          "constraint": "按记录类",
+          "evidence": {
+            "source_id": "mesh",
+            "locator": "MeSH vocabularies and data"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uberon",
+      "name": "Uberon",
+      "authority": "OBO Phenotype Ontology maintainers",
+      "category": "ontology",
+      "applicable_version": "v2026-11-05",
+      "version_basis": "release_api",
+      "purpose": "跨物种表达解剖实体、结构及映射关系。",
+      "scope": "后生动物等解剖组织、器官、系统与发育相关结构。",
+      "hierarchy": "OWL 类、关系及物种约束；术语可因交叉引用连接物种专有本体。",
+      "obligations": "本体公理不自动变成资产字段必填。",
+      "identifiers": "UBERON CURIE 和 OBO PURL；以日期版本固定解释。",
+      "limitations": "器官等价性、物种适用性及发育阶段须通过证据和约束确定。",
+      "official_url": "https://api.github.com/repos/obophenotype/uberon/releases/latest",
+      "evidence": [
+        {
+          "source_id": "uberon",
+          "url": "https://api.github.com/repos/obophenotype/uberon/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/obophenotype/uberon/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "148412fc8eaecc70ff47a4f3cf3d10e1160766a742101728df4406ce165e16ec",
+          "bytes": 215544,
+          "locator": "Release API tag_name",
+          "verified_excerpt": "v2026-11-05"
+        },
+        {
+          "source_id": "uberonhome",
+          "url": "https://obophenotype.github.io/uberon/",
+          "status": 200,
+          "resolved_url": "https://obophenotype.github.io/uberon/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "3ca4fc20e19c3d27ff606eac63210c781a06fddb56d243852ce3502f3deedf51",
+          "bytes": 31157,
+          "locator": "Uberon official introduction",
+          "verified_excerpt": "anatomy"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "UBERON term ID/name",
+          "definition": "解剖实体 ID 与名称。",
+          "constraint": "每主词项一 ID",
+          "evidence": {
+            "source_id": "uberonhome",
+            "locator": "ontology overview terms"
+          }
+        },
+        {
+          "field": "is_a / part_of",
+          "definition": "解剖分组及组成关系。",
+          "constraint": "可多条",
+          "evidence": {
+            "source_id": "uberonhome",
+            "locator": "ontology and browser entry points"
+          }
+        },
+        {
+          "field": "xref / taxon constraints",
+          "definition": "相关本体引用及分类单元适用范围。",
+          "constraint": "按术语公理",
+          "evidence": {
+            "source_id": "uberon",
+            "locator": "Release notes Mappings removed; Obsoletions"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cl",
+      "name": "Cell Ontology",
+      "authority": "Cell Ontology Consortium",
+      "category": "ontology",
+      "applicable_version": "v2026-11-13",
+      "version_basis": "release_api",
+      "purpose": "统一跨研究的细胞类型术语。",
+      "scope": "细胞类型注释与研究样本元数据。",
+      "hierarchy": "OWL 的细胞类与相关术语关系；包含持续维护的人类、动物等类型。",
+      "obligations": "词汇或公理；标注要求和证据强度由具体数据剖面规定。",
+      "identifiers": "CL CURIE 与 OBO PURL，跟踪 obsolete 和替代说明。",
+      "limitations": "细胞类型、瞬时状态、分化阶段和模型分类置信度应分离。",
+      "official_url": "https://api.github.com/repos/obophenotype/cell-ontology/releases/latest",
+      "evidence": [
+        {
+          "source_id": "cl",
+          "url": "https://api.github.com/repos/obophenotype/cell-ontology/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/obophenotype/cell-ontology/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "3f4d8f8decfa049bc318dac9efb771339d1c7780d3335b2e8ac94631653d8d11",
+          "bytes": 103930,
+          "locator": "Release API tag_name",
+          "verified_excerpt": "v2026-11-13"
+        },
+        {
+          "source_id": "clhome",
+          "url": "https://obophenotype.github.io/cell-ontology/",
+          "status": 200,
+          "resolved_url": "https://obophenotype.github.io/cell-ontology/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "f60aa457ad0c0ce010ecf1589e17abfd6a9ff457696c936e41f334d43e70d872",
+          "bytes": 23992,
+          "locator": "Cell Ontology overview",
+          "verified_excerpt": "cell types"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "CL ID/name",
+          "definition": "标准细胞类型名称与持久语义标识。",
+          "constraint": "每主词项一 ID",
+          "evidence": {
+            "source_id": "clhome",
+            "locator": "Ontology and scope"
+          }
+        },
+        {
+          "field": "class parent",
+          "definition": "细胞类的层级关系。",
+          "constraint": "零至多",
+          "evidence": {
+            "source_id": "cl",
+            "locator": "Release notes subclass counts"
+          }
+        },
+        {
+          "field": "synonym / obsoletion",
+          "definition": "检索同义名与退役词项。",
+          "constraint": "用于维护和检索",
+          "evidence": {
+            "source_id": "cl",
+            "locator": "Release notes annotation changes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mixs",
+      "name": "Minimum Information about any (x) Sequence",
+      "authority": "Genomic Standards Consortium",
+      "category": "checklist_and_model",
+      "applicable_version": "7.0.1",
+      "version_basis": "release_api_and_pinned_LinkML",
+      "purpose": "统一记录序列项目与来源样品的最低研究和环境上下文。",
+      "scope": "序列研究数据及配套环境扩展。",
+      "hierarchy": "主检查表、环境扩展与组合类；LinkML 类、slot、使用约束及单位。",
+      "obligations": "按主检查表与扩展组合解释 required、recommended、范围与基数，不能使用全局必填表。",
+      "identifiers": "MIxS slot 的稳定标识及 LinkML 模型命名；库的项目和样本登录号独立。",
+      "limitations": "仅有 MIxS 项目上下文无法保证实验复现或训练许可；第 6、7 版需迁移验证。",
+      "official_url": "https://api.github.com/repos/GenomicsStandardsConsortium/mixs/releases/latest",
+      "evidence": [
+        {
+          "source_id": "mixs",
+          "url": "https://api.github.com/repos/GenomicsStandardsConsortium/mixs/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/GenomicsStandardsConsortium/mixs/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:22+00:00",
+          "client_exit": 0,
+          "sha256": "cde98ddb58e3ab8d9323578ad8cf31bea160bf6854ad424611b06f551f63018e",
+          "bytes": 6117,
+          "locator": "Release API v7.0.1 with compatibility notes",
+          "verified_excerpt": "v7.0.1"
+        },
+        {
+          "source_id": "mixsy",
+          "url": "https://raw.githubusercontent.com/GenomicsStandardsConsortium/mixs/v7.0.1/src/mixs/schema/mixs.yaml",
+          "status": 200,
+          "resolved_url": "https://raw.githubusercontent.com/GenomicsStandardsConsortium/mixs/v7.0.1/src/mixs/schema/mixs.yaml",
+          "content_type": "text/plain; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:33:19+00:00",
+          "client_exit": 0,
+          "sha256": "4e7755dc52227d1c9f1abe7ebe2852054bcf8085edf997d6b85c54e59968c329",
+          "bytes": 882666,
+          "locator": "LinkML version and slot_usage",
+          "verified_excerpt": "version: 7.0.1"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "collection_date",
+          "definition": "样本采集的日期或时间。",
+          "constraint": "组合类决定；保留精度",
+          "evidence": {
+            "source_id": "mixsy",
+            "locator": "slots.collection_date"
+          }
+        },
+        {
+          "field": "lat_lon",
+          "definition": "样本位置的纬度/经度。",
+          "constraint": "按 checklist / extension",
+          "evidence": {
+            "source_id": "mixsy",
+            "locator": "slots.lat_lon"
+          }
+        },
+        {
+          "field": "geo_loc_name / env_broad_scale",
+          "definition": "地名与广义环境情境。",
+          "constraint": "按 checklist / extension",
+          "evidence": {
+            "source_id": "mixsy",
+            "locator": "slots.geo_loc_name and env_broad_scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "minseqe",
+      "name": "MINSEQE",
+      "authority": "FGED Society",
+      "category": "minimum_information",
+      "applicable_version": "FGED published checklist (unnumbered snapshot)",
+      "version_basis": "maintainer_checklist",
+      "purpose": "为高通量测序研究提供解释和复现的最低信息。",
+      "scope": "已发表高通量测序实验及配套原始、处理后数据。",
+      "hierarchy": "五组信息：生物系统与变量、读段、处理结果、实验与样本映射、实验和处理协议。",
+      "obligations": "FGED 发布的最低项为语义层要求；格式、基数及提交限制由具体库规定。",
+      "identifiers": "由相应仓库赋予 accession，协议和论文可另引用；最低项本身没有 PID 方案。",
+      "limitations": "按检测输出和源研究共同核验；MINSEQE 与 MIxS 的环境上下文重点有别。",
+      "official_url": "https://www.fged.org/projects/minseqe/",
+      "evidence": [
+        {
+          "source_id": "minfged",
+          "url": "https://www.fged.org/projects/minseqe/",
+          "status": 200,
+          "resolved_url": "https://www.fged.org/projects/minseqe/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:33:20+00:00",
+          "client_exit": 0,
+          "sha256": "528ea8a4109ac784ee1872e772b29e9eb1df3003f518035490d786fa62a7d1f5",
+          "bytes": 145246,
+          "locator": "FGED MINSEQE five elements",
+          "verified_excerpt": "The five elements of experimental description"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "Biological system / variables",
+          "definition": "生物来源及变量。",
+          "constraint": "最低信息项",
+          "evidence": {
+            "source_id": "minfged",
+            "locator": "Five elements: biological system"
+          }
+        },
+        {
+          "field": "Sequence reads / quality",
+          "definition": "测得读段与可用的质量分值。",
+          "constraint": "最低信息项；质量信息按来源可得",
+          "evidence": {
+            "source_id": "minfged",
+            "locator": "Five elements: sequence reads"
+          }
+        },
+        {
+          "field": "Processed results",
+          "definition": "支撑结论的最终处理数据。",
+          "constraint": "最低信息项",
+          "evidence": {
+            "source_id": "minfged",
+            "locator": "Five elements: final processed data"
+          }
+        },
+        {
+          "field": "Sample-data relationships / protocols",
+          "definition": "样本至数据的映射和必要协议。",
+          "constraint": "最低信息项",
+          "evidence": {
+            "source_id": "minfged",
+            "locator": "Five elements: sample-data relationships and protocols"
+          }
+        }
+      ]
+    },
+    {
+      "id": "miame",
+      "name": "Minimum Information About a Microarray Experiment",
+      "authority": "MGED/FGED community; Brazma 等",
+      "category": "minimum_information",
+      "applicable_version": "2001 original paper",
+      "version_basis": "original_paper_DOI",
+      "purpose": "确保微阵列数据可解释和独立核查。",
+      "scope": "微阵列实验及原始影像/强度、处理后结果和平台。",
+      "hierarchy": "FGED 六项：逐杂交原始数据、最终归一化数据、样本与实验因素注释、试验设计及样本映射、阵列注释、必要实验和数据处理协议。",
+      "obligations": "最低信息建议，具体提交必填由库模板和数据表示决定。",
+      "identifiers": "MIAME 无全球发号机制；GEO 等平台分配系列、样本和平台登录号。",
+      "limitations": "不要把阵列强度、已归一化表达和测序计数混合；原始论文并非 XML/JSON 约束。",
+      "official_url": "https://www.nature.com/articles/ng1201-365",
+      "evidence": [
+        {
+          "source_id": "miame",
+          "url": "https://www.nature.com/articles/ng1201-365",
+          "status": 200,
+          "resolved_url": "https://www.nature.com/articles/ng1201-365",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:24+00:00",
+          "client_exit": 0,
+          "sha256": "dda41fbdf94ef06ded9b7154b0d89bfcbeb2b775fd915a8293318cb43c76f7c3",
+          "bytes": 290802,
+          "locator": "Brazma et al. doi:10.1038/ng1201-365; abstract",
+          "verified_excerpt": "Minimum Information About a Microarray Experiment (MIAME)"
+        },
+        {
+          "source_id": "fgedmiame",
+          "url": "https://www.fged.org/projects/miame/",
+          "status": 200,
+          "resolved_url": "https://www.fged.org/projects/miame/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:48:17+00:00",
+          "client_exit": 0,
+          "sha256": "5a72cad25c486d1fa2f7ed362e9a2979a14b3b2451c1f40ebceae3d82acfb471",
+          "bytes": 136421,
+          "locator": "FGED checklist six elements",
+          "verified_excerpt": "The six most critical elements contributing towards MIAME"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "Experiment design / samples",
+          "definition": "实验安排与样本的来源和处理。",
+          "constraint": "最低说明范围",
+          "evidence": {
+            "source_id": "fgedmiame",
+            "locator": "FGED MIAME six critical elements"
+          }
+        },
+        {
+          "field": "Array design / hybridization",
+          "definition": "阵列成分或探针、杂交条件。",
+          "constraint": "最低说明范围",
+          "evidence": {
+            "source_id": "fgedmiame",
+            "locator": "FGED MIAME six critical elements"
+          }
+        },
+        {
+          "field": "Measurement / normalization controls",
+          "definition": "扫描测量及归一化方式。",
+          "constraint": "最低说明范围",
+          "evidence": {
+            "source_id": "fgedmiame",
+            "locator": "FGED MIAME six critical elements"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rembi",
+      "name": "Recommended Metadata for Biological Images",
+      "authority": "REMBI Working Group / EMBL-EBI BioImage Archive",
+      "category": "recommendations_and_repository_profile",
+      "applicable_version": "2021 REMBI paper; BioImage Archive model 1.5",
+      "version_basis": "original_paper_and_implementation",
+      "purpose": "使生物图像具可解释、可复用的科学与成像上下文。",
+      "scope": "光学、电子显微等生物图像及相关测量、注释与分析。",
+      "hierarchy": "Study→StudyComponent→Biosample、Specimen、ImageAcquisition；可有关联图像、分析及注释。",
+      "obligations": "REMBI 提供推荐；BioImage Archive model 1.5 以 Required true/false 及子对象适用性定义录入约束。",
+      "identifiers": "样本、标本及组件本地连接；仓库为提交数据分配 accession。",
+      "limitations": "原论文框架与 BioImage Archive 表单有各自版本，不由仓库字段推断仪器参数。",
+      "official_url": "https://www.nature.com/articles/s41592-021-01166-8",
+      "evidence": [
+        {
+          "source_id": "rembi",
+          "url": "https://www.nature.com/articles/s41592-021-01166-8",
+          "status": 200,
+          "resolved_url": "https://www.nature.com/articles/s41592-021-01166-8",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:24+00:00",
+          "client_exit": 0,
+          "sha256": "967360e350e61b6238fa4da6823cb6ae1704d14f4a59f919585b733c635276b6",
+          "bytes": 421486,
+          "locator": "Original paper doi:10.1038/s41592-021-01166-8",
+          "verified_excerpt": "REMBI"
+        },
+        {
+          "source_id": "rembim",
+          "url": "https://www.ebi.ac.uk/bioimage-archive/rembi-model-reference/",
+          "status": 200,
+          "resolved_url": "https://www.ebi.ac.uk/bioimage-archive/rembi-model-reference/",
+          "content_type": "text/html",
+          "retrieved_at": "2026-12-10T10:33:20+00:00",
+          "client_exit": 0,
+          "sha256": "7156d328ca1f005cfeb306df5da6d981241857a35819105cbf7f798d943e53f7",
+          "bytes": 100779,
+          "locator": "BioImage Archive reference header and required flags",
+          "verified_excerpt": "REMBI version: 1.5"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "study / study_components",
+          "definition": "REMBIStudy 的研究及组成部分。",
+          "constraint": "BIA model required",
+          "evidence": {
+            "source_id": "rembim",
+            "locator": "REMBIStudy fields"
+          }
+        },
+        {
+          "field": "biosample / specimen",
+          "definition": "样本与成像用标本。",
+          "constraint": "BIA model required in StudyComponent",
+          "evidence": {
+            "source_id": "rembim",
+            "locator": "StudyComponent fields"
+          }
+        },
+        {
+          "field": "image_acquisition",
+          "definition": "成像仪器、方式和相关取得参数。",
+          "constraint": "BIA model required in StudyComponent",
+          "evidence": {
+            "source_id": "rembim",
+            "locator": "StudyComponent / ImageAcquisition"
+          }
+        },
+        {
+          "field": "image_correlation / image_analysis / annotations",
+          "definition": "跨图像关联、衍生分析与注释。",
+          "constraint": "BIA model 可选，存在时检查子字段",
+          "evidence": {
+            "source_id": "rembim",
+            "locator": "StudyComponent optional sections"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nwb",
+      "name": "Neurodata Without Borders",
+      "authority": "NWB community",
+      "category": "data_format_schema",
+      "applicable_version": "nwb-schema 2.11.0",
+      "version_basis": "official_release_and_format_doc",
+      "purpose": "统一表达神经生理实验的数据与元数据。",
+      "scope": "电生理、光学成像、生理、行为与刺激等。",
+      "hierarchy": "NWBFile→acquisition、stimulus、processing、intervals、general；类型继承与 HDMF。",
+      "obligations": "类型定义控制 quantity、dtype、存储、单位和时间；核心与扩展应按对应 schema 验证。",
+      "identifiers": "NWBFile.identifier 是文件内关联标识；DANDI 或 DOI 是独立外部标识。",
+      "limitations": "采样率、时钟与对齐须按具体数据类型提取；本通用层不验证 HDF5 负载。",
+      "official_url": "https://api.github.com/repos/NeurodataWithoutBorders/nwb-schema/releases/latest",
+      "evidence": [
+        {
+          "source_id": "nwb",
+          "url": "https://api.github.com/repos/NeurodataWithoutBorders/nwb-schema/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/NeurodataWithoutBorders/nwb-schema/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "8a194db9e364b2dc21a6f346de39f917a50c94175fb49f1cb9653d12101d89d7",
+          "bytes": 4090,
+          "locator": "GitHub release 2.11.0",
+          "verified_excerpt": "2.11.0"
+        },
+        {
+          "source_id": "nwbdoc",
+          "url": "https://nwb-schema.readthedocs.io/en/latest/format.html",
+          "status": 200,
+          "resolved_url": "https://nwb-schema.readthedocs.io/en/latest/format.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "c8654fab551beaa622f59be85ccc83f3632b820b6f293976c21b492b1cc2f192",
+          "bytes": 1355869,
+          "locator": "Format version and type definitions",
+          "verified_excerpt": "2.11.0"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "NWBFile.identifier",
+          "definition": "唯一识别文件的字符串。",
+          "constraint": "NWBFile 必需",
+          "evidence": {
+            "source_id": "nwbdoc",
+            "locator": "NWBFile identifier"
+          }
+        },
+        {
+          "field": "NWBFile.session_description / session_start_time",
+          "definition": "实验描述及起始时点。",
+          "constraint": "NWBFile 必需",
+          "evidence": {
+            "source_id": "nwbdoc",
+            "locator": "NWBFile datasets"
+          }
+        },
+        {
+          "field": "TimeSeries.data/ unit / timestamps / starting_time / rate",
+          "definition": "描述信号、量纲和时钟。",
+          "constraint": "根据类型及时间编码条件",
+          "evidence": {
+            "source_id": "nwbdoc",
+            "locator": "TimeSeries type and datasets"
+          }
+        },
+        {
+          "field": "processing / acquisition",
+          "definition": "加工输出或原始采集。",
+          "constraint": "文件内组，内容按类型",
+          "evidence": {
+            "source_id": "nwbdoc",
+            "locator": "NWBFile processing and acquisition"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bids",
+      "name": "Brain Imaging Data Structure",
+      "authority": "BIDS community",
+      "category": "dataset_organization_schema",
+      "applicable_version": "1.11.2",
+      "version_basis": "observed_stable_documentation",
+      "purpose": "组织神经影像与相关数据的文件层级、文件命名与 sidecar。",
+      "scope": "MRI、EEG、MEG、iEEG 及其他版本支持的模态和衍生物。",
+      "hierarchy": "数据集→subject→可选 session→数据类型→文件实体及 sidecar；存在 Inheritance Principle。",
+      "obligations": "dataset_description.json 必须，Name 和 BIDSVersion REQUIRED；具体模态、文件和字段另有条件约束。",
+      "identifiers": "sub-/ses- 标簇限于数据集；BIDS URI 标识数据路径；DatasetDOI 可标识整套资源。",
+      "limitations": "声明的 BIDSVersion 不等于已验证；应对实际文件用匹配版本的 BIDS Validator，不能用稳定文档倒推早期要求。",
+      "official_url": "https://bids-specification.readthedocs.io/en/stable/",
+      "evidence": [
+        {
+          "source_id": "bids",
+          "url": "https://bids-specification.readthedocs.io/en/stable/",
+          "status": 200,
+          "resolved_url": "https://bids-specification.readthedocs.io/en/stable/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "42674fffccdf05394c1ab122b7c72a6707b08bccbe909ea7bc9b05071218b400",
+          "bytes": 44758,
+          "locator": "Stable documentation title",
+          "verified_excerpt": "Brain Imaging Data Structure 1.11.2"
+        },
+        {
+          "source_id": "bidsd",
+          "url": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html",
+          "status": 200,
+          "resolved_url": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "4b58e4be156345eb541c1e912a30274c1600dea573222a62190e41adaaa9a5dd",
+          "bytes": 73432,
+          "locator": "dataset_description.json and derivatives",
+          "verified_excerpt": "BIDSVersion REQUIRED"
+        },
+        {
+          "source_id": "bidsdoc",
+          "url": "https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html",
+          "status": 200,
+          "resolved_url": "https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "19d3bd1658c7b3518e054d13944accd77f2cc29259cde96b6238ab7c2b84519c",
+          "bytes": 417042,
+          "locator": "MRI sidecar, RepetitionTime",
+          "verified_excerpt": "RepetitionTime"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "dataset_description.json: Name / BIDSVersion",
+          "definition": "数据集名及实际使用的 BIDS 版。",
+          "constraint": "1 each REQUIRED",
+          "evidence": {
+            "source_id": "bidsd",
+            "locator": "Dataset description table"
+          }
+        },
+        {
+          "field": "DatasetDOI / License",
+          "definition": "数据的 DOI 与许可声明。",
+          "constraint": "DatasetDOI OPTIONAL；License RECOMMENDED",
+          "evidence": {
+            "source_id": "bidsd",
+            "locator": "Dataset description table"
+          }
+        },
+        {
+          "field": "RepetitionTime / VolumeTiming",
+          "definition": "fMRI 体积重复时间或采样时点。",
+          "constraint": "按任务 fMRI sidecar 条件规则",
+          "evidence": {
+            "source_id": "bidsdoc",
+            "locator": "MRI Task imaging data: timing"
+          }
+        },
+        {
+          "field": "GeneratedBy / SourceDatasets",
+          "definition": "记录派生过程及对应输入数据。",
+          "constraint": "字段规则随原始或派生数据集",
+          "evidence": {
+            "source_id": "bidsd",
+            "locator": "GeneratedBy / SourceDatasets"
+          }
+        }
+      ]
+    },
+    {
+      "id": "darwin-core",
+      "name": "Darwin Core",
+      "authority": "TDWG",
+      "category": "biodiversity_vocabulary",
+      "applicable_version": "List of Terms 2026-10-13 / occurrenceStatus term 2026-05-26",
+      "version_basis": "dated_terms_and_specific_term_versions",
+      "purpose": "交换生物多样性采样、出现、分类和相关时空证据。",
+      "scope": "观察与采样事件、标本、物种、测量和环境上下文。",
+      "hierarchy": "Event、Occurrence、Organism、MaterialEntity、Identification、Taxon、Location 等；Archive/发布剖面决定记录核心。",
+      "obligations": "TDWG 核心词表不设各数据集统一字段必填；GBIF、Archive 与转化剖面有各自要求。",
+      "identifiers": "eventID、occurrenceID、taxonID 等按对象身份和发布者范围使用，GBIF key 是另一标识。",
+      "limitations": "新版推荐 detected/notDetected。历史 present/absent 仅在上下文与覆盖条件符合时迁移；未调查与空缺不能转为 notDetected。",
+      "official_url": "https://dwc.tdwg.org/list/",
+      "evidence": [
+        {
+          "source_id": "dwcl",
+          "url": "https://dwc.tdwg.org/list/",
+          "status": 200,
+          "resolved_url": "https://dwc.tdwg.org/list/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "e9a88fa529742125a96ca3959158a0c296a25182225d5cf3821e9249d282668b",
+          "bytes": 1145746,
+          "locator": "List of Terms header and occurrenceStatus term",
+          "verified_excerpt": "2026-10-13"
+        },
+        {
+          "source_id": "dwcstatus",
+          "url": "https://dwc.tdwg.org/terms/#dwc:occurrenceStatus",
+          "status": 200,
+          "resolved_url": "https://dwc.tdwg.org/terms/#dwc:occurrenceStatus",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:35:48+00:00",
+          "client_exit": 0,
+          "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+          "bytes": 624320,
+          "locator": "dwc:occurrenceStatus term and notes",
+          "verified_excerpt": "detected and notDetected"
+        },
+        {
+          "source_id": "dwc",
+          "url": "https://dwc.tdwg.org/terms/",
+          "status": 200,
+          "resolved_url": "https://dwc.tdwg.org/terms/",
+          "content_type": "text/html; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+          "bytes": 624320,
+          "locator": "Quick Reference Guide terms",
+          "verified_excerpt": "occurrenceStatus"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "eventID / samplingEffort / samplingProtocol",
+          "definition": "调查事件标识、调查努力、采样方法。",
+          "constraint": "由交换剖面决定",
+          "evidence": {
+            "source_id": "dwcl",
+            "locator": "dwc:eventID, dwc:samplingEffort, dwc:samplingProtocol"
+          }
+        },
+        {
+          "field": "occurrenceID / occurrenceStatus",
+          "definition": "出现记录 ID、指定调查事件的检测状态。",
+          "constraint": "词条推荐 detected/notDetected",
+          "evidence": {
+            "source_id": "dwcl",
+            "locator": "dwc:occurrenceStatus term definition and notes"
+          }
+        },
+        {
+          "field": "taxonID / scientificName",
+          "definition": "分类标识或受控名称。",
+          "constraint": "由交换剖面决定",
+          "evidence": {
+            "source_id": "dwcl",
+            "locator": "dwc:taxonID, dwc:scientificName"
+          }
+        },
+        {
+          "field": "decimalLatitude / decimalLongitude / coordinateUncertaintyInMeters",
+          "definition": "经纬度以及米制位置不确定性。",
+          "constraint": "由交换剖面决定",
+          "evidence": {
+            "source_id": "dwcl",
+            "locator": "Location group"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eml",
+      "name": "Ecological Metadata Language",
+      "authority": "NCEAS / EML Project",
+      "category": "xml_schema",
+      "applicable_version": "2.2.0",
+      "version_basis": "release_and_XSD",
+      "purpose": "描述生态科学数据包、实体字段、方法、覆盖和访问控制。",
+      "scope": "生态、环境及包含表格、空间数据或其他数据实体的数据包。",
+      "hierarchy": "eml 根→dataset/literature/software/protocol 与模块；dataset 下数据实体及其属性或分发。",
+      "obligations": "XML XSD 中必填按对应对象和继承类型；例如根 packageId 与 system，数据集继承 resource 的 title / creator。",
+      "identifiers": "packageId+system 区分发号空间；模块 id/references 与 alternateIdentifier。",
+      "limitations": "EML 文档身份和资产 DOI 可以不同；基本数据集类型的 contact 有基数约束，原属性域、表级关系与 GBIF 应用剖面需按各自规范。",
+      "official_url": "https://api.github.com/repos/NCEAS/eml/releases/latest",
+      "evidence": [
+        {
+          "source_id": "emlr",
+          "url": "https://api.github.com/repos/NCEAS/eml/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/NCEAS/eml/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "73b2b7c6dadfcbb34ba30203aa1c61a9c14dbe47b316e0b4c57a25b76566d6de",
+          "bytes": 12098,
+          "locator": "GitHub release tag",
+          "verified_excerpt": "RELEASE_EML_2_2_0"
+        },
+        {
+          "source_id": "emlrootpin",
+          "url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml.xsd",
+          "status": 200,
+          "resolved_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml.xsd",
+          "content_type": "text/plain; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:38:29+00:00",
+          "client_exit": 0,
+          "sha256": "031c5652982cca98b203eae3311739dd531c636cb3fa8eb6e17cb85176d1f004",
+          "bytes": 22368,
+          "locator": "eml root attributes and namespace",
+          "verified_excerpt": "packageId"
+        },
+        {
+          "source_id": "emlds",
+          "url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+          "status": 200,
+          "resolved_url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+          "content_type": "text/html; charset=UTF-8",
+          "retrieved_at": "2026-12-10T10:35:48+00:00",
+          "client_exit": 0,
+          "sha256": "1185d00a58be190326e1cbb6d3df65538b757564d1fcfe3c899c287ab4bfc7b4",
+          "bytes": 569786,
+          "locator": "Dataset module model",
+          "verified_excerpt": "intellectualRights"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "eml/@packageId and @system",
+          "definition": "元数据文档包 ID及发号系统。",
+          "constraint": "XSD required",
+          "evidence": {
+            "source_id": "emlrootpin",
+            "locator": "eml global element attributes"
+          }
+        },
+        {
+          "field": "dataset/title / creator",
+          "definition": "生态数据描述及署名。",
+          "constraint": "按 resource 基类 XSD",
+          "evidence": {
+            "source_id": "emlds",
+            "locator": "Dataset inherits ResourceBase group"
+          }
+        },
+        {
+          "field": "coverage / methods",
+          "definition": "时空和分类覆盖、方法。",
+          "constraint": "XSD 按模块",
+          "evidence": {
+            "source_id": "emlds",
+            "locator": "Dataset model methods and coverage"
+          }
+        },
+        {
+          "field": "intellectualRights / licensed / distribution",
+          "definition": "知识产权、结构化许可和分发描述。",
+          "constraint": "按相应资源实体节点",
+          "evidence": {
+            "source_id": "emlds",
+            "locator": "Dataset model intellectualRights and licensed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "miappe",
+      "name": "Minimum Information About a Plant Phenotyping Experiment",
+      "authority": "MIAPPE community",
+      "category": "checklist_and_model",
+      "applicable_version": "1.2",
+      "version_basis": "release_and_checklist_tsv",
+      "purpose": "统一描述用于解释和复现植物物候、表型及可控环境实验的最低信息。",
+      "scope": "田间、温室及其他植物表型研究及其观测。",
+      "hierarchy": "Investigation→Study→Biological Material、Observation Unit、Observed Variable、Event 及数据文件。",
+      "obligations": "独立表格列出各实体作用范围与基数；以 1.2 checklist 为准。",
+      "identifiers": "项目和研究 ID、材料和观测单元的唯一性按作用域；基因库或种质另有 accession。",
+      "limitations": "trait、method、scale 共同限定观测变量；材料 ID 不能用化名或无范围的样本名替换。",
+      "official_url": "https://api.github.com/repos/MIAPPE/MIAPPE/releases/latest",
+      "evidence": [
+        {
+          "source_id": "miapper",
+          "url": "https://api.github.com/repos/MIAPPE/MIAPPE/releases/latest",
+          "status": 200,
+          "resolved_url": "https://api.github.com/repos/MIAPPE/MIAPPE/releases/latest",
+          "content_type": "application/json; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:32:23+00:00",
+          "client_exit": 0,
+          "sha256": "d05bb2b88d638d880a5756c78fd5afcbc2d3571081de5dd7166f292504648a32",
+          "bytes": 2204,
+          "locator": "GitHub v1.2 release",
+          "verified_excerpt": "v1.2"
+        },
+        {
+          "source_id": "miappepin",
+          "url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/MIAPPE_Checklist_Data_Model.tsv",
+          "status": 200,
+          "resolved_url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/MIAPPE_Checklist_Data_Model.tsv",
+          "content_type": "text/plain; charset=utf-8",
+          "retrieved_at": "2026-12-10T10:35:48+00:00",
+          "client_exit": 0,
+          "sha256": "2296c8c5897ee72177da50138679b513605f21c3d3f767d9b92c572c8002062b",
+          "bytes": 26554,
+          "locator": "Checklist TSV cardinality heading and sections",
+          "verified_excerpt": "MIAPPE Check list"
+        }
+      ],
+      "field_definitions": [
+        {
+          "field": "investigationTitle / studyId",
+          "definition": "研究项目标题和研究 ID。",
+          "constraint": "checklist 区分实体及基数",
+          "evidence": {
+            "source_id": "miappepin",
+            "locator": "INVESTIGATION and STUDY rows"
+          }
+        },
+        {
+          "field": "biologicalMaterialId / obsUnitLevelHierarchy",
+          "definition": "生物材料标识和实验观测单位的层级。",
+          "constraint": "按各行 Cardinality",
+          "evidence": {
+            "source_id": "miappepin",
+            "locator": "BIOLOGICAL MATERIAL / STUDY"
+          }
+        },
+        {
+          "field": "variableId / traitName / method / scale",
+          "definition": "观测变量及其性状、方法、计量尺度。",
+          "constraint": "按 OBSERVED VARIABLE 基数",
+          "evidence": {
+            "source_id": "miappepin",
+            "locator": "OBSERVED VARIABLE"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/evidence.schema.json",
+  "title": "evidence",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "schema_version": {
+      "const": "0.1.0",
+      "description": "本项目记录 Schema 版本。"
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "dataset",
+            "scientific_entity",
+            "relationship",
+            "access_policy",
+            "provenance"
+          ],
+          "description": "项目记录所属集合。"
+        },
+        "record_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "pointer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?:/(?:[^~/]|~[01])*)+$",
+          "description": "指向目标记录中原子字段的 RFC 6901 JSON Pointer。"
+        }
+      },
+      "required": [
+        "record_type",
+        "record_id",
+        "pointer"
+      ],
+      "additionalProperties": false,
+      "description": "被核验的记录字段。"
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "insufficient",
+        "unavailable",
+        "conflict",
+        "not_applicable",
+        "missing",
+        "pending"
+      ],
+      "description": "核验状态，面向内部的处理过程。"
+    },
+    "basis": {
+      "type": "string",
+      "enum": [
+        "source_statement",
+        "direct_observation",
+        "project_calculation",
+        "scientific_inference",
+        "project_design"
+      ],
+      "description": "数据原值、观察或推断的证据基础。"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time",
+      "description": "含时区的 RFC 3339 时间。"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "核验人或责任角色。"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$",
+            "description": "用于回查来源或条款的 HTTP(S) URL。"
+          },
+          "document_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "原始文献 DOI、资源登录号或其他来源记录 ID。"
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1,
+            "description": "发行版本或来源快照标识。"
+          },
+          "source_kind": {
+            "type": "string",
+            "enum": [
+              "specification",
+              "repository_metadata",
+              "original_paper",
+              "license_text",
+              "vocabulary",
+              "http_observation",
+              "project_attachment"
+            ],
+            "description": "来源类型。"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time",
+            "description": "含时区的 RFC 3339 时间。"
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "实际获取字节的 SHA-256。"
+          },
+          "locator": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "json_pointer",
+                  "xpath",
+                  "section",
+                  "table_cell",
+                  "line_span",
+                  "figure",
+                  "repository_field",
+                  "http_response"
+                ],
+                "description": "可回查定位类型。"
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1,
+                "description": "项目内可重复解释的具体原始位置。"
+              }
+            },
+            "required": [
+              "kind",
+              "value"
+            ],
+            "additionalProperties": false,
+            "description": "源资料定位。"
+          },
+          "excerpt": {
+            "type": "string",
+            "minLength": 1,
+            "description": "支撑字段的最小摘录、可核对响应片段或可重现的转换输入。"
+          }
+        },
+        "required": [
+          "url",
+          "version",
+          "source_kind",
+          "retrieved_at",
+          "locator",
+          "excerpt"
+        ],
+        "additionalProperties": false,
+        "description": "一条可定位的来源。"
+      },
+      "description": "支持本证据或导致不同判断的原始来源。"
+    },
+    "raw": {
+      "type": [
+        "string",
+        "number",
+        "boolean",
+        "object",
+        "array",
+        "null"
+      ],
+      "description": "基于来源取得的原值，可为结构化片段。"
+    },
+    "raw_unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "原单位。"
+    },
+    "normalized": {
+      "type": [
+        "string",
+        "number",
+        "boolean"
+      ],
+      "description": "与目标字段相同的原子标准化值。"
+    },
+    "normalized_unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "归一单位，需与关联数量单元一致。"
+    },
+    "normalization": {
+      "type": "string",
+      "minLength": 1,
+      "description": "从原始值到标准值的转换步骤与依据。"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "复核说明、无法获取、证据不足、冲突或不适用的原因。"
+    },
+    "resolution": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "selected_primary",
+            "scoped_separately",
+            "withdrawn",
+            "unresolved",
+            "excluded_from_release"
+          ],
+          "description": "冲突处理决定。"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "description": "处置依据及范围。"
+        },
+        "prev_evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "description": "本项目稳定记录 ID，跨集合唯一。"
+          },
+          "description": "被复核的旧证据 ID。"
+        },
+        "superseded_by_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "audit_reference": {
+          "type": "string",
+          "minLength": 1,
+          "description": "经过审核的内部裁决记录或审计封包标识。"
+        }
+      },
+      "required": [
+        "decision",
+        "rationale"
+      ],
+      "additionalProperties": false,
+      "description": "保留原有证据、范围差异及裁决记录。"
+    }
+  },
+  "required": [
+    "id",
+    "schema_version",
+    "target",
+    "state",
+    "basis",
+    "reviewed_at",
+    "reviewer"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "verified"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "sources",
+          "normalized",
+          "raw"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "insufficient"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "unavailable"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "conflict"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "not_applicable"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "missing"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "pending"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "conflict"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      },
+      "then": {
+        "required": [
+          "sources",
+          "resolution"
+        ],
+        "properties": {
+          "sources": {
+            "minItems": 2
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "normalized"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "normalized_unit"
+        ]
+      },
+      "then": {
+        "required": [
+          "raw_unit",
+          "normalized"
+        ],
+        "properties": {
+          "normalized": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  ],
+  "description": "字段级证据。"
+}
