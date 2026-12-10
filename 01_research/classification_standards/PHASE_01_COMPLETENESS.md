@@ -9,7 +9,7 @@
 | GB/T 13745-2009 第 1 号修改单 | 已取得官方预览第 99 印刷页并逐条核对。2011-12-29 批准，2012-03-01 实施，14 项新增和 1 项删除。 | GB-AMENDMENT-1 由 GB-ONLINE 和 GB-PREVIEW-26 原件重建。 |
 | GB/T 13745-2009 第 2 号修改单 | 已取得官方预览第 100 印刷页并逐条核对。2016-07-25 批准，2016-07-30 实施，新增二级代码 32032 及 6 个下级代码。 | GB-AMENDMENT-2 由同一官方预览的下一页重建。 |
 | 中国图书馆分类法第五版正式详表 | 已确认纸本身份，正式详表未取得。 | 国图馆藏查询返回 HTTP 503，出版社 ISBN 搜索回到通用目录。期刊所引国图第五版 Web 站点遭 CONNECT 403，Wayback 有 2013-07-21 记录，三次页面回放均返回 HTTP 503。日本国立国会图书馆确认第 5 版 ISBN 9787501343935，1019 页正文和 18 页前置部分。复旦详表附件返回 200、有 65 页、文件元数据为 2005-06-30，文件未声明版次。 |
-| Scopus ASJC 数字代码表 | 已取得 Elsevier 官方历史数字表并验证 334 个唯一四位编码。 | 官方支持文章 15181 导出的 Wayback 快照为 2021-03-01，页面最后更新 2020-05-27。现行 Elsevier 工作簿和旧数字表入口遭 CONNECT 403，已能获取 2024 更新的官方分类说明。 |
+| Scopus ASJC 数字代码表 | 已取得官方在线数字表，与既有历史结构化结果逐一核对 334 个代码、名称及大类。 | 官方在线页最后更新 2024-08-15。历史快照为 2021-03-01，历史页最后更新 2020-05-27。工作簿仍遭代理 CONNECT 403，生产版本和生效日期未披露。 [官方补证复核](../../11_validation/audit_reports/indexing_classification_next/README.md) |
 
 [第 1 号修改单](/workspace/LifeScience-AI4S/07_evidence/derived_documents/GB-T-13745/GB-103.png) · [第 2 号修改单](/workspace/LifeScience-AI4S/07_evidence/derived_documents/GB-T-13745/GB-104.png) · [机器可读变更](GB_AMENDMENTS.json) · [中图法官方馆藏记录](https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476) · [Elsevier 数字表历史快照](https://web.archive.org/web/20210301124134id_/https://service.elsevier.com/app/answers/detail/a_id/15181/supporthub/scopus/)
 

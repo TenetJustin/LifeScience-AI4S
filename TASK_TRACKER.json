@@ -410,18 +410,21 @@
       "title": "研究 Web of Science、Scopus 等学术分类体系",
       "owner": "GPT",
       "phase": "01",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
       "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
       "outputs": [
         "12_logs/gpt_research/phase_01_chat_export.md",
-        "01_research/classification_standards/GPT_REVIEW.md"
+        "01_research/classification_standards/GPT_REVIEW.md",
+        "11_validation/audit_reports/indexing_classification_next/README.md",
+        "11_validation/audit_reports/indexing_classification_next/verification.json"
       ],
       "evidence_ids": [
         "GPT-PHASE01",
         "WOS-CATEGORIES",
         "WOS-AREAS",
-        "SCOPUS-SUBJAREA"
+        "SCOPUS-SUBJAREA",
+        "ASJC-PUBLISHER-SCOPUS-TABLE"
       ]
     },
     {
@@ -1268,10 +1271,13 @@
       "title": "识别传统科学数据体系对 AI 需求的覆盖缺口",
       "owner": "GPT",
       "phase": "04",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_acceptance_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_acceptance_next/README.md",
+        "11_validation/audit_reports/phase04_acceptance_next/scope_gap_matrix.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1790,10 +1796,14 @@
       "title": "制定字段名称、类型、单位、必填及枚举约束",
       "owner": "Codex",
       "phase": "07",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "01_research/phase_07a/m1/field_dictionary_update/README.md",
+      "outputs": [
+        "01_research/phase_07a/m1/field_dictionary_update/README.md",
+        "01_research/phase_07a/m1/field_dictionary_update/path_recheck.json",
+        "01_research/phase_07a/m1/field_dictionary_update/profile_guard_recheck.json"
+      ],
       "evidence_ids": []
     },
     {

@@ -48,3 +48,7 @@
 ## 自动接续启动批次
 
 [基金委与中图法原证](../11_validation/audit_reports/authority_acceptance_next2/verification.json) · [生物医学知识组织原证](../11_validation/audit_reports/kos_acceptance/verification.json) · [通用属性复验](../11_validation/audit_reports/metadata_acceptance_next/recheck_receipt.json) · [第五批医学候选原证](../01_research/phase_05/specialist_batch5/evidence_receipts.json)
+
+[S16 与映射原证](../02_taxonomy/science_review/g2_batch5/source_receipts.json) · [Phase 04 标准覆盖原证](../11_validation/audit_reports/phase04_acceptance_next/scope_gap_matrix.json)
+
+[Elsevier 官方 ASJC 数字表、Clarivate 与 OpenAlex 复检](../11_validation/audit_reports/indexing_classification_next/verification.json) · [ASJC 采集日志](../12_logs/codex_execution/acquisition/phase01-scopus-table-20261211.json) · [试点替代参照](../11_validation/asset_reference_fallback/README.md)

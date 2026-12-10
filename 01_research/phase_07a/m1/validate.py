@@ -56,7 +56,14 @@ class M1Validator(original.BundleValidator):
         if any(issue["code"] in {"bundle_shape", "schema"} for issue in errors):
             return errors
         for index, dataset in enumerate(bundle["records"]["dataset"]):
-            errors.extend(self.classification_errors(dataset, f"/records/dataset/{index}"))
+            path = f"/records/dataset/{index}"
+            errors.extend(self.classification_errors(dataset, path))
+            if bundle["profile"] == "release" and dataset.get("classification_candidates"):
+                errors.append(dict(
+                    code="classification_candidate_release",
+                    location=f"{path}/classification_candidates",
+                    message="Research candidates may only appear in internal asset records.",
+                ))
         return errors
 
     def classification_errors(self, dataset, path):

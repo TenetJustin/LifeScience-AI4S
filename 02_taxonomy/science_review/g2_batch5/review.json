@@ -1,0 +1,166 @@
+{
+  "baseline": "8022d4da6bb323c375c28c67998388efd4069b7b",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "reviewed_issue": "S16",
+  "candidate_mappings": [
+    {
+      "row": 36,
+      "pair": ["A03.02.03", "E01.05.02.04"],
+      "status": "broader_than_candidate",
+      "condition": "计划比较一个非遗传细胞干预轴，并有直接细胞响应。时间点与重复剂量按一个轴的取值或读出记录。如主要科学问题属于独立放射等专题，按既有专题规则复核。"
+    },
+    {
+      "row": 37,
+      "pair": ["A03.02.03", "E01.05.02.05"],
+      "status": "broader_than_candidate",
+      "condition": "直接观察细胞响应，且有至少两个明确可区分、按研究设计比较的处理轴。联合组和用于辨识各轴的对照须有原证。无法区分贡献时记录联合方案和不确定性，暂缓落实联合归属。"
+    },
+    {
+      "row": 227,
+      "pair": ["A03.02.04", "E01.05.03"],
+      "status": "conditional_same_scope",
+      "condition": "科学主语为独立细胞状态，无计划处理变量解释所交付动态。须区分同单位实测、不同单位的阶段比较和推断轨迹。推断需另附依据和不确定性。"
+    }
+  ],
+  "rule_notes": [
+    "独立观测单位、主要科学问题、处理因素、对照设计和结果交付层分别记录。由材料、实验说明或采样标签得知的多个条件不能直接充当研究因素。",
+    "同一出版物可包含直接轨迹、模型导出的状态标签及比较条件。单张图或未处理对照组只有独立可解释且可追溯时才单独复判其资产主路径。",
+    "本批建议用含可识别对照的联合设计表述，允许合适的非完全因子设计。术语或时间点数量均不能支持自动跨轨转换。"
+  ],
+  "cases": [
+    {
+      "id": "S16-PLOS-TRAJECTORY-COMPONENT",
+      "kind": "published_result_component",
+      "unit": "cell",
+      "time_evidence": "same_unit_observation",
+      "planned_comparison_axes": null,
+      "axis_family": null,
+      "separability_supported": null,
+      "inference_evidence_declared": null,
+      "independent_scope": false,
+      "expected_outcome": "same_cell_observed_component",
+      "source_ids": ["NATURAL_PLOS", "PLOS_TRAJECTORY_FIG1"],
+      "finding": "Figure 1 给出两个细胞背景下的单细胞实测位置轨迹。方向性和重新定向标记来自双模态分析。确认同单位时间观察可存在，图内轨迹不确立整篇论文或独立自然状态数据集的主归属。"
+    },
+    {
+      "id": "S16-WHEAT-DUAL-STRESS",
+      "kind": "published_result_registrant_pending",
+      "unit": "non_cellular_primary_scope",
+      "time_evidence": "cross_sample_stages",
+      "planned_comparison_axes": 2,
+      "axis_family": null,
+      "separability_supported": true,
+      "inference_evidence_declared": null,
+      "independent_scope": false,
+      "expected_outcome": "outside_cell_scope",
+      "source_ids": ["WHEAT_PUBLISHER", "WHEAT_CNCB"],
+      "finding": "小麦论文对照、单项热或旱及联合处理可辨，主要成果包含组织转录组和植物性状。联合设计成立而直接细胞响应范围不成立。论文 Data availability 提供 PRJCA040691，官方页面明确当前未释放，无法核实单项数据版本和可访问性。"
+    },
+    {
+      "id": "S16-EMBRYO-STAGES",
+      "kind": "repository_study_metadata",
+      "unit": "non_cellular_primary_scope",
+      "time_evidence": "cross_sample_stages",
+      "planned_comparison_axes": null,
+      "axis_family": null,
+      "separability_supported": null,
+      "inference_evidence_declared": null,
+      "independent_scope": true,
+      "expected_outcome": "outside_cell_scope",
+      "source_ids": ["EMBRYO_API"],
+      "finding": "全胚研究在不同发育阶段采样。测量可在单细胞层面展开，研究主范围仍是全胚发育。库题录不能证明同一细胞重复观测。"
+    },
+    {
+      "id": "S16-SINGLE-AXIS-TIME-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "same_unit_observation",
+      "planned_comparison_axes": 1,
+      "axis_family": "non_genetic",
+      "separability_supported": null,
+      "inference_evidence_declared": null,
+      "independent_scope": true,
+      "expected_outcome": "single_non_genetic_candidate",
+      "source_ids": [],
+      "finding": "一个计划非遗传处理分层并在多个时间点读出，仍是单轴干预。"
+    },
+    {
+      "id": "S16-DUAL-AXIS-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "none",
+      "planned_comparison_axes": 2,
+      "axis_family": null,
+      "separability_supported": true,
+      "inference_evidence_declared": null,
+      "independent_scope": true,
+      "expected_outcome": "joint_intervention_candidate",
+      "source_ids": [],
+      "finding": "两个可分辨因素的单独与组合作为比较并直接测得细胞响应。"
+    },
+    {
+      "id": "S16-INSEPARABLE-AXES-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "none",
+      "planned_comparison_axes": 2,
+      "axis_family": null,
+      "separability_supported": false,
+      "inference_evidence_declared": null,
+      "independent_scope": true,
+      "expected_outcome": "hold_factor_attribution",
+      "source_ids": [],
+      "finding": "两个命名因素只作为共同套餐与基准比较，因素贡献的辨识证据待补。"
+    },
+    {
+      "id": "S16-NATURAL-LONGITUDINAL-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "same_unit_observation",
+      "planned_comparison_axes": 0,
+      "axis_family": null,
+      "separability_supported": null,
+      "inference_evidence_declared": null,
+      "independent_scope": true,
+      "expected_outcome": "natural_observed_candidate",
+      "source_ids": [],
+      "finding": "独立交付的同一细胞自然状态轨迹，无计划处理轴。"
+    },
+    {
+      "id": "S16-UNSUPPORTED-PSEUDOTIME-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "inferred_trajectory",
+      "planned_comparison_axes": 0,
+      "axis_family": null,
+      "separability_supported": null,
+      "inference_evidence_declared": false,
+      "independent_scope": true,
+      "expected_outcome": "hold_inference_evidence",
+      "source_ids": [],
+      "finding": "仅有排序标签，缺推断依据和不确定性，暂缓自然动态归属。"
+    },
+    {
+      "id": "S16-TRACEABLE-PSEUDOTIME-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "unit": "cell",
+      "time_evidence": "inferred_trajectory",
+      "planned_comparison_axes": 0,
+      "axis_family": null,
+      "separability_supported": null,
+      "inference_evidence_declared": true,
+      "independent_scope": true,
+      "expected_outcome": "natural_inferred_candidate",
+      "source_ids": [],
+      "finding": "推断轨迹保存原始证据链及不确定性，候选状态仍标明为推断。"
+    }
+  ],
+  "unresolved": [
+    "缺版本锁定、独立发布、细胞尺度且有可区分对照的联合干预真实资产正例。",
+    "缺版本锁定、独立发布且明确无计划处理比较的同细胞自然轨迹真实资产正例。",
+    "PRJCA040691 官方页面未公开释放，现阶段仅登记论文与仓储公告的差异。"
+  ],
+  "formal_acceptance": false,
+  "automatic_conversion": false
+}
