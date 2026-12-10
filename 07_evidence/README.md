@@ -174,3 +174,9 @@
 [698 条定义结构审查及抽样原证](../11_validation/audit_reports/dreq_definition_completeness_next/verification.json) · [分类设计与结构提取过程](../12_logs/process_review/taxonomy_and_extraction/replay_receipt.json) · [人机职责及历史授权](../12_logs/process_review/human_ai_responsibility/verification.json) · [三项招聘要求及证据映射](../13_deliverables/report/requirements_traceability/README.md)
 
 [第 96 条生物与环境关系原证](../02_taxonomy/science_review/g2_batch25/source_receipts.json) · [BioTIME 和 DoPI 精确发行](../11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json) · [第四十二批拒计证据](../01_research/phase_05/specialist_batch42/evidence_receipts.json) · [第四十三批器官图谱及重复观察](../01_research/phase_05/specialist_batch43/evidence_receipts.json)
+
+## 自然恢复、专业观察与交付证据
+
+[本轮证据索引及回执哈希](governance/autonomous_batch21.json) · [第 100 条生态恢复原证](../02_taxonomy/science_review/g2_batch26/source_receipts.json) · [第四十四批自然观察与化石范围](../01_research/phase_05/specialist_batch44/evidence_receipts.json) · [第四十五批自然成熟与组织状态](../01_research/phase_05/specialist_batch45/evidence_receipts.json)
+
+[交互入口浏览器实测](../13_deliverables/interactive/verification.json) · [交付文件打开性](../11_validation/audit_reports/release_openability_next/verification.json) · [七项离线命令执行](../13_deliverables/machine_readable/acquisition_guidance/offline_execution.json) · [同输入质量对照](../12_logs/process_review/impact_and_summary/replay_receipt.json) · [面试追问原证](../13_deliverables/interview/verification.json)

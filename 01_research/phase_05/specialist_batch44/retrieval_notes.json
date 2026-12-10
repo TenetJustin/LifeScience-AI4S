@@ -1,0 +1,326 @@
+[
+  {
+    "source_id": "PAVEMENT-TOPOLOGY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=plant+leaf+pavement+cell+geometry+number+neighbouring+cells+topology+plant+epidermis+Lewis+law+polygon+natural+leaf+epidermis+measured&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=plant+leaf+pavement+cell+geometry+number+neighbouring+cells+topology+plant+epidermis+Lewis+law+polygon+natural+leaf+epidermis+measured&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1697,
+    "diagnostic": "",
+    "result": "有限书目结果多为方法或研究条件，未直接证成天然同视野邻接。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "EPIDERMIS-GEOMETRY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=graph+representation+cell+adjacency+intact+natural+plant+leaf+pavement+cells+microscopy+topological+neighbors+geometry+leaf+epidermis&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=graph+representation+cell+adjacency+intact+natural+plant+leaf+pavement+cells+microscopy+topological+neighbors+geometry+leaf+epidermis&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "目标检索 HTTP 429，换公开生物形态文献题录。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PATRISTIC",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=morphological+phylogenetic+tree+pairwise+patristic+distance+extinct+vertebrates+morphological+dataset+fossil+phylogeny&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=morphological+phylogenetic+tree+pairwise+patristic+distance+extinct+vertebrates+morphological+dataset+fossil+phylogeny&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1595,
+    "diagnostic": "",
+    "result": "书目定位可用于追查的纯形态类群研究，未将书目当定量距离。",
+    "substitute_anchor_ids": [
+      "FOSSIL-MORPHOLOGICAL-PLACEMENT"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-TREE-DISTANCE",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=morphological+characters+fossil+species+time+calibrated+tree+pairwise+patristic+distances+paleobiology+evolutionary+distances&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=morphological+characters+fossil+species+time+calibrated+tree+pairwise+patristic+distances+paleobiology+evolutionary+distances&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1625,
+    "diagnostic": "",
+    "result": "有限书目结果的距离题目中未确认纯形态的可回查路径量，未取不合范围的资料。",
+    "substitute_anchor_ids": [
+      "FOSSIL-WEIGHTED-TOPOLOGY"
+    ]
+  },
+  {
+    "source_id": "PUBMED-PAVEMENT-TOPOLOGY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22pavement+cells%22+AND+TITLE_ABS%3A%28%22cell+neighbors%22+OR+%22neighboring+cells%22+OR+%22neighbouring+cells%22+OR+%22Lewis+law%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22pavement+cells%22+AND+TITLE_ABS%3A%28%22cell+neighbors%22+OR+%22neighboring+cells%22+OR+%22neighbouring+cells%22+OR+%22Lewis+law%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "Europe PMC 精确书目请求超时，未取得目标证据。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "PUBMED-LEAF-CELL-CONTACT",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22leaf+epidermis%22+AND+TITLE_ABS%3A%28%22cell+topology%22+OR+%22number+of+neighbors%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22leaf+epidermis%22+AND+TITLE_ABS%3A%28%22cell+topology%22+OR+%22number+of+neighbors%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "Europe PMC 备用书目请求超时。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "PUBMED-FOSSIL-BRANCH-DISTANCE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22patristic+distances%22+AND+TITLE_ABS%3Afossil+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22patristic+distances%22+AND+TITLE_ABS%3Afossil+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 234,
+    "diagnostic": "",
+    "result": "窄题录查询零命中，未扩大为序列或数据资源检索。",
+    "substitute_anchor_ids": [
+      "FOSSIL-WEIGHTED-TOPOLOGY"
+    ]
+  },
+  {
+    "source_id": "PUBMED-FOSSIL-TIME-DISTANCE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22patristic+distances%22+AND+fossil+AND+%22morphological+characters%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22patristic+distances%22+AND+fossil+AND+%22morphological+characters%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 4985,
+    "diagnostic": "",
+    "result": "限定题录识别一项距离比较研究，具体结论来自已读原文。",
+    "substitute_anchor_ids": [
+      "DISPARITY-DISTANCE-PROVENANCE"
+    ]
+  },
+  {
+    "source_id": "STOMATAL-GEOMETRIC-NEIGHBORS",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=leaf+epidermal+microscopy+natural+plants+observed+arrangement+orientation+neighbouring+subsidiary+cells+stomatal+complex+ferns+epidermal+micromorphology&rows=6&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=leaf+epidermal+microscopy+natural+plants+observed+arrangement+orientation+neighbouring+subsidiary+cells+stomatal+complex+ferns+epidermal+micromorphology&rows=6&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1761,
+    "diagnostic": "",
+    "result": "题录定位叶片相对位置研究，备用预印本正文受限，未作为验收证据。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "FERN-STOMATAL-CLASSIFICATION",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=fern+epidermis+stomatal+complex+development+neighboring+subsidiary+cells+naturally+vegetative+epidermal+micromorphology+optical+microscopy+Polypodiaceae&rows=6&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=fern+epidermis+stomatal+complex+development+neighboring+subsidiary+cells+naturally+vegetative+epidermal+micromorphology+optical+microscopy+Polypodiaceae&rows=6&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1515,
+    "diagnostic": "",
+    "result": "限定题录命中叶表皮备选文章但未证明实际相邻对象，改查有原件及图注的研究。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "MAPLE-STOMATA-PREPRINT",
+    "request_url": "https://doi.org/10.22541/au.170663802.28420101/v1",
+    "effective_url": "https://www.authorea.com/doi/full/10.22541/au.170663802.28420101/v1",
+    "http_status": 403,
+    "bytes": 5944,
+    "diagnostic": "",
+    "result": "DOI 所指发布入口返回 403，未读全文。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "MAPLE-STOMATA-PREPRINT-DOI",
+    "request_url": "https://api.crossref.org/works/10.22541%2Fau.170663802.28420101%2Fv1",
+    "effective_url": "https://api.crossref.org/works/10.22541%2Fau.170663802.28420101%2Fv1",
+    "http_status": 200,
+    "bytes": 4090,
+    "diagnostic": "",
+    "result": "Crossref 返回作者摘要可见相对位置分类，开放正文未取得；不作为图版实际邻接的验收依据。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "FERN-EPIDERMIS-ARTICLE",
+    "request_url": "https://doi.org/10.3724/SP.J.1142.2010.40410",
+    "effective_url": "https://plantscience.cn/CN/10.3724/SP.J.1142.2010.40410",
+    "http_status": 404,
+    "bytes": 120,
+    "diagnostic": "",
+    "result": "该 DOI 入口返回 404，未取得原文。",
+    "substitute_anchor_ids": [
+      "GINGER-FIELD-VOUCHERS"
+    ]
+  },
+  {
+    "source_id": "FERN-EPIDERMIS-BOTANY",
+    "request_url": "https://www.chinbullbotany.com/EN/10.3724/SP.J.1142.2010.40410",
+    "effective_url": "https://www.chinbullbotany.com/EN/10.3724/SP.J.1142.2010.40410",
+    "http_status": 403,
+    "bytes": 146,
+    "diagnostic": "",
+    "result": "备选期刊英文地址返回 403。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-MORPHO-TREE-PAPER",
+    "request_url": "https://peerj.com/articles/10939/",
+    "effective_url": "https://peerj.com/articles/10939/",
+    "http_status": 403,
+    "bytes": 5808,
+    "diagnostic": "",
+    "result": "原出版方页面返回 403；同研究已从 PMC 的开放正文核对。",
+    "substitute_anchor_ids": [
+      "FOSSIL-MORPHOLOGICAL-PLACEMENT"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-MORPHO-TREE-FIGURE",
+    "request_url": "https://doi.org/10.7717/peerj.10939/fig-7",
+    "effective_url": "https://peerj.com/articles/10939/fig-7",
+    "http_status": 403,
+    "bytes": 5827,
+    "diagnostic": "",
+    "result": "出版方图件 DOI 跳转返回 403，改用 PMC 论文中可读取的图注。",
+    "substitute_anchor_ids": [
+      "FOSSIL-WEIGHTED-TOPOLOGY"
+    ]
+  },
+  {
+    "source_id": "FERN-NCBI-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.3724%2Fsp.j.1142.2010.40410%5BDOI%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.3724%2Fsp.j.1142.2010.40410%5BDOI%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 357,
+    "diagnostic": "",
+    "result": "精确 DOI 在 PMC 索引零匹配，未获取原文。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-NCBI-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.7717%2Fpeerj.10939%5BDOI%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.7717%2Fpeerj.10939%5BDOI%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 257,
+    "diagnostic": "",
+    "result": "精确 DOI 在 PMC 索引得到目标记录，随后核到原研究正文。",
+    "substitute_anchor_ids": [
+      "FOSSIL-MORPHOLOGICAL-PLACEMENT"
+    ]
+  },
+  {
+    "source_id": "MAPLE-NCBI-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.22541%2Fau.170663802.28420101%2Fv1%5BDOI%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.22541%2Fau.170663802.28420101%2Fv1%5BDOI%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 362,
+    "diagnostic": "",
+    "result": "预印本 DOI 在 PMC 精确索引零匹配，未获得对照全文。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "FERN-EPIDERMIS-CN-BOTANY",
+    "request_url": "https://www.chinbullbotany.com/CN/10.3724/SP.J.1142.2010.40410",
+    "effective_url": "https://www.chinbullbotany.com/CN/10.3724/SP.J.1142.2010.40410",
+    "http_status": 403,
+    "bytes": 146,
+    "diagnostic": "",
+    "result": "备选中文期刊地址返回 403，未读取资料。",
+    "substitute_anchor_ids": [
+      "GINGER-FIELD-VOUCHERS"
+    ]
+  },
+  {
+    "source_id": "FERN-PUBLICATION-METADATA",
+    "request_url": "https://api.crossref.org/works/10.3724%2FSP.J.1142.2010.40410",
+    "effective_url": "https://api.crossref.org/works/10.3724%2FSP.J.1142.2010.40410",
+    "http_status": 200,
+    "bytes": 3076,
+    "diagnostic": "",
+    "result": "Crossref 能确认文章书目，未将该题录当作观察证据。",
+    "substitute_anchor_ids": [
+      "GINGER-FIELD-VOUCHERS"
+    ]
+  },
+  {
+    "source_id": "MAPLE-DIRECT-FULLTEXT",
+    "request_url": "https://www.authorea.com/doi/full/10.22541/au.170663802.28420101/v1",
+    "effective_url": "https://www.authorea.com/doi/full/10.22541/au.170663802.28420101/v1",
+    "http_status": 403,
+    "bytes": 5940,
+    "diagnostic": "",
+    "result": "出版社直接链接返回 403，未取得可核图版的全文。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "NATIVE-LEAF-NEIGHBOR-PMC",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22leaf+epidermis%22%5BTitle%5D+OR+%22leaf+epidermal+micromorphology%22%5BTitle%5D%29+AND+%22subsidiary+cells%22%5BText+Word%5D&retmode=json&retmax=6",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22leaf+epidermis%22%5BTitle%5D+OR+%22leaf+epidermal+micromorphology%22%5BTitle%5D%29+AND+%22subsidiary+cells%22%5BText+Word%5D&retmode=json&retmax=6",
+    "http_status": 200,
+    "bytes": 334,
+    "diagnostic": "",
+    "result": "限定 PMC 查询提供候选文章编号，随后只读相关原著。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "NATIVE-STOMATAL-COMPLEX-PMC",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22stomatal+complex%22%5BTitle%5D+OR+%22epidermal+micromorphology%22%5BTitle%5D%29+AND+%22subsidiary+cells%22%5BText+Word%5D&retmode=json&retmax=6",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22stomatal+complex%22%5BTitle%5D+OR+%22epidermal+micromorphology%22%5BTitle%5D%29+AND+%22subsidiary+cells%22%5BText+Word%5D&retmode=json&retmax=6",
+    "http_status": 200,
+    "bytes": 333,
+    "diagnostic": "",
+    "result": "返回可供筛选的题录，排除工程、操纵或不合观察单位的结果。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  },
+  {
+    "source_id": "LEAF-MICRO-FERN-PMC",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22stomatal+types%22%5BTitle%5D+OR+%22leaf+epidermal+micromorphology%22%5BTitle%5D%29+AND+fern%5BText+Word%5D&retmode=json&retmax=6",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22stomatal+types%22%5BTitle%5D+OR+%22leaf+epidermal+micromorphology%22%5BTitle%5D%29+AND+fern%5BText+Word%5D&retmode=json&retmax=6",
+    "http_status": 200,
+    "bytes": 361,
+    "diagnostic": "",
+    "result": "窄题录检索零匹配。",
+    "substitute_anchor_ids": [
+      "GINGER-FIELD-VOUCHERS"
+    ]
+  },
+  {
+    "source_id": "NATIVE-LEAF-PMC-BIBLIOGRAPHIC",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13172538%2C10098627%2C8774078%2C8901610%2C8667372%2C8516828%2C13615675%2C11815712%2C10730690%2C7925898&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13172538%2C10098627%2C8774078%2C8901610%2C8667372%2C8516828%2C13615675%2C11815712%2C10730690%2C7925898&retmode=json",
+    "http_status": 200,
+    "bytes": 7843,
+    "diagnostic": "",
+    "result": "限定书目用于判定候选身份，未获取任何论文与研究相关载荷。",
+    "substitute_anchor_ids": [
+      "GINGER-LEAF-GEOMETRIC-RELATION"
+    ]
+  },
+  {
+    "source_id": "CINNAMOMUM-LEAF-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516828/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516828/",
+    "http_status": 200,
+    "bytes": 261133,
+    "diagnostic": "",
+    "result": "另一论文原文可读，本批选原文已明确野外来源、相对方位及对应图版的姜属研究。两篇研究未混配。",
+    "substitute_anchor_ids": [
+      "GINGER-MATCHED-FIGURE"
+    ]
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "mapping": 100,
+  "issue_neighbor": "S17",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 100,
+    "a": "A06.05.02",
+    "e": "E02.03.02.02",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "退化/恢复过程与成效；自然变化、工程化修复性能按主输出区分。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统退化、自然或人为恢复过程与成效。",
+        "candidate_inclusion": "生态系统退化、自然或人为恢复过程与成效。",
+        "candidate_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.05",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统退化、自然或人为恢复过程与成效。",
+        "candidate_inclusion": "生态系统退化、自然或人为恢复过程与成效。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.02",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "YELLOWSTONE_PINE_REVISITS",
+      "role": "natural_post_disturbance_observed_trajectory",
+      "doi": "10.5061/dryad.1pr7k",
+      "version": "1",
+      "article_doi": "10.1890/15-1585.1",
+      "source_ids": [
+        "YELLOWSTONE_OBSERVATION_DOI"
+      ],
+      "target_scope": [
+        "A06.05.02",
+        "E02.03.02.02"
+      ],
+      "formal_recovery_effect": false,
+      "assessment": "natural_trajectory_candidate_with_reference_limits",
+      "note": "样地按自然扰动后相对年份重访。林分结构与功能变化支持自然过程的候选；趋同不等于回到扰动前或达标，无管理成效判断。"
+    },
+    {
+      "id": "YELLOWSTONE_ASPEN_1996_2014",
+      "role": "per_species_spatial_persistence_and_size_archive",
+      "doi": "10.6073/pasta/28fa9e74749185288c6edf916cec04c6",
+      "version": "edi.206.1",
+      "source_ids": [
+        "YELLOWSTONE_ASPEN_DOI"
+      ],
+      "target_scope": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "formal_recovery_effect": false,
+      "assessment": "species_occurrence_scope_competitor",
+      "note": "扰动后单物种的空间出现、持续与体型记录。若细分派生种群动态另审，原包不能作为群落或生态系统整体恢复效果。"
+    },
+    {
+      "id": "TROPICAL_FOREST_RECOVERY_REFERENCE_SYNTHESIS",
+      "role": "archived_recovery_comparative_synthesis",
+      "doi": "10.5061/dryad.5428h",
+      "version": "1",
+      "article_doi": "10.1126/sciadv.1701345",
+      "source_ids": [
+        "FOREST_COMPARISON_DOI",
+        "FOREST_COMPARISON_ARTICLE_BIB"
+      ],
+      "target_scope": [
+        "A06.05.02",
+        "E02.03.02.02"
+      ],
+      "formal_recovery_effect": false,
+      "assessment": "documented_reference_assessment_scope",
+      "note": "确认归档的主交付是对着参照状态比较恢复，区分历史管理和自然组。仅核总体科学角色，不核个体研究的可比性或归因。"
+    },
+    {
+      "id": "SALISH_V1_OVERLAP",
+      "role": "natural_recovery_and_environment_association",
+      "doi": "10.5281/zenodo.14537845",
+      "version": "v1",
+      "source_ids": [
+        "SALISH_SPECIFIC_RECHECK"
+      ],
+      "target_scope": [
+        "A06.05.02",
+        "E02.03.02.02"
+      ],
+      "competes_with": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "formal_recovery_effect": false,
+      "assessment": "competitive_scope_100_96",
+      "note": "复核批25已辨的同一发行和两个科学问题。整包主归未定；自然恢复与温度—群落关联不是两个重复发布。"
+    },
+    {
+      "id": "EPA_WETLAND_2021_CYCLE",
+      "role": "documented_condition_survey_cycle",
+      "doi": null,
+      "version": "2021 survey cycle",
+      "source_ids": [
+        "EPA_WETLAND_REPORT_METADATA",
+        "EPA_DATA_NWCA"
+      ],
+      "target_scope": [],
+      "formal_recovery_effect": false,
+      "assessment": "condition_status_without_change_comparison",
+      "note": "调查及结果页面可定位，但未固定文件版次和输入。至少单周期结果不能直接给一个站点的恢复轨迹或管理成效。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "REVISITS_WITH_STRUCTURE_CHANGE",
+      "scope": "natural_observed_trajectory",
+      "fixed": true,
+      "expected": "trajectory_candidate_no_return_claim"
+    },
+    {
+      "id": "RETURN_TO_EXPLICIT_REFERENCE",
+      "scope": "documented_reference_comparison",
+      "fixed": true,
+      "expected": "local_recovery_comparison_candidate"
+    },
+    {
+      "id": "MANAGEMENT_LABEL_WITHOUT_COUNTERFACTUAL",
+      "scope": "management_label_only",
+      "fixed": true,
+      "expected": "hold_management_effect"
+    },
+    {
+      "id": "LASTING_NATURAL_RECOVERY_AND_TEMP_LINK",
+      "scope": "natural_recovery_and_environment_association",
+      "fixed": true,
+      "expected": "competition_100_96"
+    },
+    {
+      "id": "SINGLE_CYCLE_CONDITION",
+      "scope": "condition_only",
+      "fixed": true,
+      "expected": "separate_condition_snapshot"
+    },
+    {
+      "id": "SINGLE_SPECIES_DISTRIBUTION",
+      "scope": "species_distribution",
+      "fixed": true,
+      "expected": "separate_species_candidate"
+    },
+    {
+      "id": "NO_FIXED_ASSET_FOR_COMPARISON",
+      "scope": "documented_reference_comparison",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "open": [
+    "自然林分变化与向明确参照状态恢复，要取可比的原始结局后才能区别。没有核实数值、状态一致性或因果。",
+    "恢复比较综合数据库没有复核单项研究管理状态的历史出处、组间可比性或统计归因。",
+    "Salish 与第96条竞争继续保留；未经真实组件边界复核不能选定整包唯一主路径。"
+  ]
+}

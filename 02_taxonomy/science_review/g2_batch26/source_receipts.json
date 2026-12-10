@@ -1,0 +1,161 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "SALISH_SPECIFIC_RECHECK",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+      "retrieved_utc": "2026-12-10T19:49:19.367916+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+      "bytes": 15321,
+      "sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677",
+      "content_type": "application/json; charset=utf-8",
+      "use_for_adjudication": true,
+      "locator": "Zenodo 具体版本 DataCite 记录与两个观测章范围说明",
+      "observed": {
+        "doi": "10.5281/zenodo.14537845",
+        "structured_version": null,
+        "issued": "2024-12-20",
+        "scope": "与批25相同的独立归档，包含温度关联研究及自然冠层恢复范围。复查了同一 DOI，并不重复归入新增资产。"
+      }
+    },
+    {
+      "id": "FOREST_COMPARISON_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5061/dryad.5428h",
+      "retrieved_utc": "2026-12-10T19:49:40.246039+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.5428h",
+      "bytes": 20027,
+      "sha256": "f2ca315fb61bf023098dbce035708efbe762309697c4c3d53d2008d49920cdff",
+      "content_type": "application/json; charset=utf-8",
+      "use_for_adjudication": true,
+      "locator": "Dryad 数据 DOI 登记的版本、日期以及科学结果类型",
+      "observed": {
+        "doi": "10.5061/dryad.5428h",
+        "version": "1",
+        "issued": "2018-10-26T00:00:00Z",
+        "related_article_doi": "10.1126/sciadv.1701345",
+        "scope": "有实际出版身份的跨研究恢复比较。作者定义参照状态，筛选生物多样性及植被结构等结果，并区分自然与有人为措施的档案组。仅核研究结构，无管理实施细节。"
+      }
+    },
+    {
+      "id": "FOREST_COMPARISON_DRYAD",
+      "requested_url": "https://datadryad.org/dataset/doi:10.5061/dryad.5428h",
+      "retrieved_utc": "2026-12-10T19:49:40.246667+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "use_for_adjudication": false,
+      "locator": "实际访问与合法替代",
+      "observed": {
+        "scope": "作者归档页面读取超时，改用其 DOI 登记和已匹配的论文书目信息，未获得载荷。"
+      }
+    },
+    {
+      "id": "EPA_DATA_NWCA",
+      "requested_url": "https://www.epa.gov/national-aquatic-resource-surveys/data-national-aquatic-resource-surveys",
+      "retrieved_utc": "2026-12-10T19:49:40.247664+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.epa.gov/national-aquatic-resource-surveys/data-national-aquatic-resource-surveys",
+      "bytes": 375753,
+      "sha256": "ab78e0b38dde2ff1d57991e5f7b7a3155d6f8c5c5ab24801bc50fe094c00c72f",
+      "content_type": "text/html; charset=UTF-8",
+      "use_for_adjudication": true,
+      "locator": "EPA NARS 全球数据目录中的 Wetlands 2021 条目",
+      "observed": {
+        "cycle_label": "2021",
+        "scope": "官方目录分别列站点信息等文件。未将整个目录定义为一个固定的数据归档，也未获取其数据与元数据附件。"
+      }
+    },
+    {
+      "id": "FOREST_COMPARISON_ARTICLE_BIB",
+      "requested_url": "https://api.crossref.org/works/10.1126/sciadv.1701345",
+      "retrieved_utc": "2026-12-10T19:50:08.158724+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1126/sciadv.1701345",
+      "bytes": 28957,
+      "sha256": "dfac1544ebcbd3fa53514215f7fd60b609cd33306fda14d1d100e1b44b67280b",
+      "content_type": "application/json",
+      "use_for_adjudication": true,
+      "locator": "Crossref 论文 DOI、题名与年份",
+      "observed": {
+        "doi": "10.1126/sciadv.1701345",
+        "title": "Ecological restoration success is higher for natural regeneration than for active restoration in tropical forests",
+        "published_year": 2017,
+        "scope": "独立论文与 Dryad 归档数据分别定位。本案例不引用组间效果或外推措施。"
+      }
+    },
+    {
+      "id": "YELLOWSTONE_OBSERVATION_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5061/dryad.1pr7k",
+      "retrieved_utc": "2026-12-10T19:50:19.975192+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.1pr7k",
+      "bytes": 18546,
+      "sha256": "7b4cfeb39ba3f5a773f17104047f45a4b87229b181357a2fe3b073be32077494",
+      "content_type": "application/json; charset=utf-8",
+      "use_for_adjudication": true,
+      "locator": "Dryad 数据 DOI 版本、摘要和连带文章",
+      "observed": {
+        "doi": "10.5061/dryad.1pr7k",
+        "version": "1",
+        "issued": "2017-02-28T00:00:00Z",
+        "related_article_doi": "10.1890/15-1585.1",
+        "relative_years_since_disturbance": [
+          11,
+          24
+        ],
+        "unit": "repeat_measurement_of_permanent_forest_plots",
+        "scope": "固定样地在自然扰动后的结构、功能及林分间差异。跨样地趋同是论文研究对象，和向参照状态恢复是不同命题。"
+      }
+    },
+    {
+      "id": "YELLOWSTONE_ASPEN_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.6073/pasta/28fa9e74749185288c6edf916cec04c6",
+      "retrieved_utc": "2026-12-10T19:50:19.975764+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6073/pasta/28fa9e74749185288c6edf916cec04c6",
+      "bytes": 10975,
+      "sha256": "6208cdcf3e74b1826a22bba9c16b156706ad84cf7153fd781e7858a30242dad2",
+      "content_type": "application/json; charset=utf-8",
+      "use_for_adjudication": true,
+      "locator": "EDI 的 DataCite 标题、包标识、ISSUED 和摘要",
+      "observed": {
+        "doi": "10.6073/pasta/28fa9e74749185288c6edf916cec04c6",
+        "package_id": "edi.206.1",
+        "structured_version": null,
+        "issued": "2018",
+        "observed_period": "1996–2014",
+        "scope": "自然扰动后观察单一树种的出现、持续与体型。标题和出版均可定位，未声称其提供整个生态系统恢复成效。"
+      }
+    },
+    {
+      "id": "YELLOWSTONE_ASPEN_EML",
+      "requested_url": "https://pasta.lternet.edu/package/metadata/eml/edi/206/1",
+      "retrieved_utc": "2026-12-10T19:50:19.976300+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "use_for_adjudication": false,
+      "locator": "实际访问与合法替代",
+      "observed": {
+        "scope": "EDI 原 EML 直查返回 403，改用作者登记的固定数据 DOI，未固定实际行级覆盖。"
+      }
+    },
+    {
+      "id": "EPA_WETLAND_REPORT_METADATA",
+      "requested_url": "https://www.epa.gov/national-aquatic-resource-surveys/national-wetland-condition-assessment-2021-results",
+      "retrieved_utc": "2026-12-10T19:50:19.976635+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.epa.gov/national-aquatic-resource-surveys/national-wetland-condition-assessment-2021-results",
+      "bytes": 62677,
+      "sha256": "28215029053af5086341638873147c1060bf7591b45756d08d665e6727c83fde",
+      "content_type": "text/html; charset=UTF-8",
+      "use_for_adjudication": true,
+      "locator": "US EPA 2021 National Wetland Condition Assessment 结果页",
+      "observed": {
+        "cycle_label": "2021",
+        "scope": "被识别为国家湿地状态调查周期的结果资料。当前读取为报告页，不能用单周期全国状况推断干预成效或样地恢复进程。"
+      }
+    }
+  ]
+}

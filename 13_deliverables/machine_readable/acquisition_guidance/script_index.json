@@ -1,0 +1,102 @@
+{
+  "schema_version": "acquisition-script-index-1",
+  "task_id": "16.10",
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "scope": "Repository-root entry points for previously approved public metadata evidence and offline checks on fixed snapshots or synthetic data",
+  "g3": "open",
+  "formal_payload_acquisition_executed": false,
+  "catalogue_is_complete_inventory_of_future_acquisition": false,
+  "scripts": [
+    {
+      "id": "worldcover_precheck",
+      "purpose": "复核 WorldCover v200、固定 N00E006 Map 分片版本、许可、响应头和真值角色",
+      "kind": "public_metadata_and_head",
+      "guide": "11_validation/asset_pilot_precheck/README.md",
+      "live": ["python", "-B", "11_validation/asset_pilot_precheck/precheck.py", "--online"],
+      "offline": ["python", "-B", "11_validation/asset_pilot_precheck/precheck.py"],
+      "python_and_dependencies": ["Python >=3.10", "IANA time-zone data for Asia/Shanghai"],
+      "historical_sources": "11_validation/asset_pilot_precheck/live_receipts.json",
+      "expected": "11_validation/asset_pilot_precheck/offline_verification.json",
+      "extra_immutable_inputs": ["11_validation/asset_pilot_precheck/worldcover.json", "11_validation/asset_review_batch2/source_receipts.json"],
+      "history": {"status_counts": {"200": 3}, "interpretation": "两个公开登记 GET 和一个 TIFF HEAD。未验独立真值和 TIFF 正文。"}
+    },
+    {
+      "id": "dataset_identity",
+      "purpose": "核对 WorldCover、NEON 与 AnimalTraits 的代表性版本标识、组件与论文关联",
+      "kind": "public_metadata_and_head",
+      "guide": "11_validation/audit_reports/dataset_identity_review_next/README.md",
+      "live": ["python", "-B", "11_validation/audit_reports/dataset_identity_review_next/collect.py"],
+      "offline": ["python", "-B", "11_validation/audit_reports/dataset_identity_review_next/verify.py"],
+      "python_and_dependencies": ["Python >=3.10", "Git with the pinned audit baseline for offline binding replay"],
+      "historical_sources": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+      "expected": "11_validation/audit_reports/dataset_identity_review_next/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/dataset_identity_review_next/review.json"],
+      "history": {"status_counts": {"200": 23, "403": 2, "404": 1}, "interpretation": "NEON 两个匿名文件目录 403；WorldCover 同图幅质量层的精确 AWS 路径 404；成功的其他图幅单独记。"}
+    },
+    {
+      "id": "rights_scope",
+      "purpose": "复核 NEON、WorldCover、Figshare 的公开许可原文、访问边界与使用声明",
+      "kind": "public_metadata_and_head",
+      "guide": "11_validation/audit_reports/rights_scope_independent_next/README.md",
+      "live": ["python", "-B", "11_validation/audit_reports/rights_scope_independent_next/collect.py"],
+      "offline": ["python", "-B", "11_validation/audit_reports/rights_scope_independent_next/verify.py"],
+      "python_and_dependencies": ["Python >=3.10"],
+      "historical_sources": "11_validation/audit_reports/rights_scope_independent_next/source_receipts.json",
+      "expected": "11_validation/audit_reports/rights_scope_independent_next/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/rights_scope_independent_next/review.json"],
+      "history": {"status_counts": {"200": 17, "403": 3, "404": 1}, "interpretation": "NEON 目录及 Figshare 版次/条款网页 403；WorldCover 本图幅质量层 404；许可差异保留。"}
+    },
+    {
+      "id": "ipbes_release",
+      "purpose": "核实 IPBES Nexus 报告与政策摘要的版本、组成关系及官方许可",
+      "kind": "public_metadata_and_head",
+      "guide": "11_validation/audit_reports/g2_asset_identity_batch20/README.md",
+      "live": ["python", "-B", "11_validation/audit_reports/g2_asset_identity_batch20/collect.py"],
+      "offline": ["python", "-B", "11_validation/audit_reports/g2_asset_identity_batch20/verify.py"],
+      "python_and_dependencies": ["Python >=3.10"],
+      "historical_sources": "11_validation/audit_reports/g2_asset_identity_batch20/source_receipts.json",
+      "expected": "11_validation/audit_reports/g2_asset_identity_batch20/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/g2_asset_identity_batch20/review.json"],
+      "history": {"status_counts": {"200": 17, "403": 1}, "interpretation": "IPBES 项目站 403，官方发布记录和 DataCite 提供替代证据；两个 PDF 只核 HEAD。"}
+    },
+    {
+      "id": "ecology_release",
+      "purpose": "复核 BioTIME 与 DoPI 的精确发行、公开清单和有代表性的分发响应头",
+      "kind": "public_metadata_and_head",
+      "guide": "11_validation/audit_reports/g2_asset_identity_batch22/README.md",
+      "live": ["python", "-B", "11_validation/audit_reports/g2_asset_identity_batch22/collect.py"],
+      "offline": ["python", "-B", "11_validation/audit_reports/g2_asset_identity_batch22/verify.py"],
+      "python_and_dependencies": ["Python >=3.10"],
+      "historical_sources": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+      "expected": "11_validation/audit_reports/g2_asset_identity_batch22/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/g2_asset_identity_batch22/review.json"],
+      "history": {"status_counts": {"200": 24, "403": 2}, "interpretation": "两个 Wiley 入口 403；用 Crossref 与项目、归档题录核对；只对三个列明文件发 HEAD。"}
+    },
+    {
+      "id": "field_schema",
+      "purpose": "离线复跑现存两版元数据 Schema、字段类型与计量单位合成用例",
+      "kind": "offline_schema_and_fixtures",
+      "guide": "11_validation/audit_reports/field_schema_audit_next/README.md",
+      "live": null,
+      "offline": ["python", "-B", "11_validation/audit_reports/field_schema_audit_next/verify.py"],
+      "python_and_dependencies": ["Python 3.12 project runtime", "jsonschema", "referencing", "Git with pinned audit baseline"],
+      "historical_sources": "11_validation/audit_reports/field_schema_audit_next/source_receipts.json",
+      "expected": "11_validation/audit_reports/field_schema_audit_next/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/field_schema_audit_next/audit_policy.json"],
+      "history": {"status_counts": null, "interpretation": "既有回放 47/47；11 个合成单位例现存发布校验仍接受，审核结果保留为修复与科学复核输入。"}
+    },
+    {
+      "id": "catalog_query",
+      "purpose": "离线复跑目录查询契约，用合成记录核权限可见性、分页与双轨版本边界",
+      "kind": "offline_schema_and_fixtures",
+      "guide": "11_validation/audit_reports/catalog_query_contract_next/README.md",
+      "live": null,
+      "offline": ["python", "-B", "11_validation/audit_reports/catalog_query_contract_next/verify.py"],
+      "python_and_dependencies": ["Python 3.12 project runtime"],
+      "historical_sources": "11_validation/audit_reports/catalog_query_contract_next/source_receipts.json",
+      "expected": "11_validation/audit_reports/catalog_query_contract_next/verification.json",
+      "extra_immutable_inputs": ["11_validation/audit_reports/catalog_query_contract_next/query_contract.json", "11_validation/audit_reports/unified_data_catalog_next/catalog_model.json"],
+      "history": {"status_counts": null, "interpretation": "既有 16 个合成场景，通过不代表已部署真实检索服务。"}
+    }
+  ]
+}

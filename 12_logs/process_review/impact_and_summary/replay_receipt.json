@@ -1,0 +1,63 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "source_locators_verified": 14,
+  "quantities": {
+    "matched_issue_profile_rows": 22,
+    "native_expected_diagnostics": 0,
+    "candidate_expected_diagnostics": 22,
+    "candidate_outcomes": {
+      "blocked": 16,
+      "pending": 6
+    },
+    "correction_probes": {
+      "interval_only_without_context_is_not_inapplicable": {
+        "before": "not_applicable",
+        "after": "pending",
+        "verified_after_profiles": 2
+      },
+      "exact_verified_scalar_disagreement_without_extra_unit_labels": {
+        "before": "bounded_check_passed",
+        "after": "blocked",
+        "verified_after_profiles": 2
+      }
+    }
+  },
+  "release_guard": {
+    "synthetic_candidate_records": 1,
+    "internal_diagnostics_before_after": [
+      0,
+      0
+    ],
+    "release_diagnostics_before_after": [
+      0,
+      1
+    ],
+    "inherited_cases_held_fixed": [
+      35,
+      35,
+      17
+    ]
+  },
+  "scope_and_efficiency": {
+    "incomparable_rows_verified": 3,
+    "paired_time_baseline": false,
+    "staff_hours_saved": null,
+    "efficiency_improvement_percent": null,
+    "autonomous_start_recorded": true
+  },
+  "draft": {
+    "gates_at_baseline": {
+      "G1": "passed_dual_track",
+      "G2": "open",
+      "G3": "open",
+      "G4": "open",
+      "G5": "open"
+    },
+    "suggested_task_status": {
+      "15.10": "partial",
+      "15.11": "partial"
+    },
+    "external_submission_prepared": false
+  },
+  "validation": "offline comparisons from sealed receipts, without clinical or biological payloads"
+}
