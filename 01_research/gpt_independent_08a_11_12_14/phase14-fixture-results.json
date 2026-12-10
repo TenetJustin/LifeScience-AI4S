@@ -1,0 +1,83 @@
+{
+  "scope": "synthetic_arithmetic_only",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "id": "IR-RANK-01",
+      "actual": {
+        "ndcg": 0.6651640917528849,
+        "recall_pool": 0.6666666666666666
+      },
+      "passed": true
+    },
+    {
+      "id": "IR-RANK-02",
+      "actual": {
+        "ndcg": null,
+        "recall_pool": null
+      },
+      "passed": true
+    },
+    {
+      "id": "IR-RANK-03",
+      "error": "duplicate_rank_key",
+      "passed": true
+    },
+    {
+      "id": "IR-RANK-04",
+      "error": "missing_judgment",
+      "passed": true
+    },
+    {
+      "id": "IR-RANK-05",
+      "actual": {
+        "ndcg": 1.0,
+        "recall_pool": null
+      },
+      "passed": true
+    },
+    {
+      "id": "IR-AGREE-01",
+      "actual": 0.4444444444444444,
+      "passed": true
+    },
+    {
+      "id": "IR-AGREE-02",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "id": "IR-AGREE-03",
+      "actual": 0.7083333333333333,
+      "passed": true
+    },
+    {
+      "id": "IR-AGREE-04",
+      "actual": 0.33333333333333326,
+      "passed": true
+    },
+    {
+      "id": "IR-CI-01",
+      "actual": {
+        "lower": 0.7111708344068413,
+        "upper": 0.8666330666689674
+      },
+      "passed": true
+    },
+    {
+      "id": "IR-CI-02",
+      "actual": 0.09503385285530419,
+      "passed": true
+    },
+    {
+      "id": "IR-MNT-01",
+      "actual": {
+        "median_minutes": 6,
+        "p90_minutes": 9,
+        "hours_per_100_impacted_versions": 10.0
+      },
+      "passed": true
+    }
+  ]
+}
