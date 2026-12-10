@@ -168,3 +168,9 @@
 [Codex 固定执行日志及工具索引](../12_logs/process_review/codex_operations/verification.json) · [GPT 研究与原证线索](../12_logs/process_review/gpt_and_leads/verification.json) · [校验与纠错复跑](../12_logs/process_review/quality_and_corrections/replay_receipt.json) · [字段证据抽查](../11_validation/audit_reports/field_claim_review_next/verification.json) · [同版分发权利原证](../11_validation/audit_reports/rights_scope_independent_next/source_receipts.json)
 
 [第 90 条群落与互作原证](../02_taxonomy/science_review/g2_batch24/source_receipts.json) · [第四十批水文与同叶自然观测](../01_research/phase_05/specialist_batch40/evidence_receipts.json) · [第四十一批正常观察与表皮计数](../01_research/phase_05/specialist_batch41/evidence_receipts.json)
+
+## 候选定义、人机职责及交付对应
+
+[698 条定义结构审查及抽样原证](../11_validation/audit_reports/dreq_definition_completeness_next/verification.json) · [分类设计与结构提取过程](../12_logs/process_review/taxonomy_and_extraction/replay_receipt.json) · [人机职责及历史授权](../12_logs/process_review/human_ai_responsibility/verification.json) · [三项招聘要求及证据映射](../13_deliverables/report/requirements_traceability/README.md)
+
+[第 96 条生物与环境关系原证](../02_taxonomy/science_review/g2_batch25/source_receipts.json) · [BioTIME 和 DoPI 精确发行](../11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json) · [第四十二批拒计证据](../01_research/phase_05/specialist_batch42/evidence_receipts.json) · [第四十三批器官图谱及重复观察](../01_research/phase_05/specialist_batch43/evidence_receipts.json)

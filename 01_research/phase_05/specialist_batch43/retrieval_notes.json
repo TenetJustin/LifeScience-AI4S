@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "HEART-MASS-DOI",
+    "url": "https://doi.org/10.1159/000477964",
+    "retrieved_at": "2026-12-10T19:37:02+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "心室质量原论文请求返回 HTTP 403，未用题名推断实际测量或配对。",
+    "substitute_anchor_ids": [
+      "HEART-GEOMETRY",
+      "HEART-MOTION"
+    ]
+  },
+  {
+    "source_id": "FETAL-HEART-LONG",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22fetal%20cardiac%22%20AND%20TITLE_ABS%3Alongitudinal%20AND%20TITLE_ABS%3A%22normal%22%20AND%20TITLE_ABS%3Aechocardiography%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:36:22+00:00",
+    "error": "The read operation timed out",
+    "result": "纵向胎儿心脏索引读取超时，采用可取的开放原文核对横截面结构和独立研究的功能定义。",
+    "substitute_anchor_ids": [
+      "HEART-CROSS",
+      "HEART-INDEPENDENT-FUNCTION"
+    ]
+  },
+  {
+    "source_id": "FETAL-BRAIN-LONG",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22fetal%20brain%22%20AND%20TITLE_ABS%3Alongitudinal%20AND%20TITLE_ABS%3A%22serial%20MRI%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:36:22+00:00",
+    "error": "The read operation timed out",
+    "result": "胎脑纵向索引读取超时，以另一可取发表原文核对实际按胎儿统计的重复观察。",
+    "substitute_anchor_ids": [
+      "BRAIN-FETUS-VISITS",
+      "BRAIN-REPEATED"
+    ]
+  }
+]

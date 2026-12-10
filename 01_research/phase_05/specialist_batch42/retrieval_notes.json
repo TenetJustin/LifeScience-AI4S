@@ -1,0 +1,146 @@
+[
+  {
+    "source_id": "SPECTRA-FORMAT-BIBLIOGRAPHIC",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=nmrML+a+community+supported+open+data+standard+for+the+description+storage+and+exchange+of+NMR+data&rows=4&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=nmrML+a+community+supported+open+data+standard+for+the+description+storage+and+exchange+of+NMR+data&rows=4&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 984,
+    "diagnostic": "",
+    "result": "定向书目定位 nmrML 论文，改引已读的项目原例文档。",
+    "substitute_anchor_ids": [
+      "NMRML-RAW-FORMAT-ROLE"
+    ]
+  },
+  {
+    "source_id": "SPECTRA-GLUCOSE-BIBLIOGRAPHIC",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=D-glucose+reference+NMR+raw+free+induction+decay+BMRB+metabolomics+reference+compound+spectral+archive&rows=4&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=D-glucose+reference+NMR+raw+free+induction+decay+BMRB+metabolomics+reference+compound+spectral+archive&rows=4&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 912,
+    "diagnostic": "",
+    "result": "返回一般方法或格式条目，未获得实际符合本批范围的测量运行。",
+    "substitute_anchor_ids": [
+      "NMRML-DEFINED-REFERENCE-EXAMPLE"
+    ]
+  },
+  {
+    "source_id": "HMDB-D-GLUCOSE-RECORD",
+    "request_url": "https://hmdb.ca/metabolites/HMDB0000122",
+    "effective_url": "https://hmdb.ca/metabolites/HMDB0000122",
+    "http_status": 403,
+    "bytes": 5699,
+    "diagnostic": "",
+    "result": "目标小分子参考页 HTTP 403，未取字段或任何数据。",
+    "substitute_anchor_ids": [
+      "NIST-SUCROSE-REFERENCE-INDEX"
+    ]
+  },
+  {
+    "source_id": "HMDB-GLYCINE-RECORD",
+    "request_url": "https://hmdb.ca/metabolites/HMDB0000123",
+    "effective_url": "https://hmdb.ca/metabolites/HMDB0000123",
+    "http_status": 403,
+    "bytes": 5703,
+    "diagnostic": "",
+    "result": "目标小分子参考页 HTTP 403，未取字段或任何数据。",
+    "substitute_anchor_ids": [
+      "NMRML-DEFINED-REFERENCE-EXAMPLE"
+    ]
+  },
+  {
+    "source_id": "BM-NMR-ARCHIVE",
+    "request_url": "https://bmrb.io/metabolomics/",
+    "effective_url": "https://bmrb.io/metabolomics/",
+    "http_status": 200,
+    "bytes": 23677,
+    "diagnostic": "",
+    "result": "官方归档入口可读，未访问粗粒度全库下载。实际证据取官方范围说明。",
+    "substitute_anchor_ids": [
+      "BMRB-SCOPE"
+    ]
+  },
+  {
+    "source_id": "NMRML-PROVIDER",
+    "request_url": "http://nmrml.org/",
+    "effective_url": "http://nmrml.org/",
+    "http_status": 200,
+    "bytes": 6235,
+    "diagnostic": "",
+    "result": "项目入口可读，改引同项目的具体实例和角色。",
+    "substitute_anchor_ids": [
+      "NMRML-PROCESSED-FORMAT-ROLE"
+    ]
+  },
+  {
+    "source_id": "NMRML-FORMAT-PUBLISHER",
+    "request_url": "https://doi.org/10.1021/acs.analchem.7b02795",
+    "effective_url": "https://pubs.acs.org/ancham/article/90/1/649/818397/nmrML-A-Community-Supported-Open-Data-Standard-for",
+    "http_status": 403,
+    "bytes": 6074,
+    "diagnostic": "",
+    "result": "原论文出版方路径返回 HTTP 403。",
+    "substitute_anchor_ids": [
+      "NMRML-RAW-FORMAT-ROLE"
+    ]
+  },
+  {
+    "source_id": "BM-GLUCOSE-INDEX",
+    "request_url": "https://bmrb.io/search/instant.php?term=D-glucose",
+    "effective_url": "https://bmrb.io/search/instant.php?term=D-glucose",
+    "http_status": 200,
+    "bytes": 36976,
+    "diagnostic": "",
+    "result": "限定查询的返回包含其他实体或已处理的记录，未发现可据以确认本批普通样本运行的原件。",
+    "substitute_anchor_ids": [
+      "BMRB-SCOPE"
+    ]
+  },
+  {
+    "source_id": "BM-SUCROSE-INDEX",
+    "request_url": "https://bmrb.io/search/instant.php?term=sucrose",
+    "effective_url": "https://bmrb.io/search/instant.php?term=sucrose",
+    "http_status": 200,
+    "bytes": 19991,
+    "diagnostic": "",
+    "result": "限定查询的返回不是本批可确认的普通样本代谢组测量运行，未采集数据或深入所返回条目。",
+    "substitute_anchor_ids": [
+      "NIST-SUCROSE-REFERENCE-INDEX"
+    ]
+  },
+  {
+    "source_id": "NMRML-FORMAT-DOI-RECORD",
+    "request_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.7b02795",
+    "effective_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.7b02795",
+    "http_status": 200,
+    "bytes": 23259,
+    "diagnostic": "",
+    "result": "Crossref 可确认出版身份；书目题录不能替代已读的原格式样例说明。",
+    "substitute_anchor_ids": [
+      "NMRML-RAW-FORMAT-ROLE"
+    ]
+  },
+  {
+    "source_id": "EMBL-METABOLIGHTS-OFFICIAL",
+    "request_url": "https://www.ebi.ac.uk/metabolights/",
+    "effective_url": "https://www.ebi.ac.uk/metabolights/",
+    "http_status": 200,
+    "bytes": 1837,
+    "diagnostic": "",
+    "result": "正式入口返回客户端页面，使用可直接读取的机构培训原文说明范围，未下载研究。",
+    "substitute_anchor_ids": [
+      "EMBL-METABOLIGHTS-ROLE"
+    ]
+  },
+  {
+    "source_id": "NIST-SRD69-SCOPE",
+    "request_url": "https://webbook.nist.gov/chemistry/",
+    "effective_url": "https://webbook.nist.gov/chemistry/",
+    "http_status": 200,
+    "bytes": 42003,
+    "diagnostic": "",
+    "result": "官方总说明可读，引用可定位的蔗糖参考谱链接项。",
+    "substitute_anchor_ids": [
+      "NIST-SUCROSE-REFERENCE-INDEX"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "assignments": [
+    {
+      "id": "ROLE-01",
+      "decision": "研究目标、重大范围调整、授权撤销和最终接收",
+      "authority": "项目负责人",
+      "execution": "Codex 提交证据与候选交付，项目负责人保留最终确认和对外提交权。",
+      "anchor": {"path": "DECISIONS.md", "line_prefix": "| D-025 ", "contains": "项目负责人保留目标、重大范围变更、撤销授权和最终验收"}
+    },
+    {
+      "id": "ROLE-02",
+      "decision": "A/E 双轨 G1 及研究方案采纳",
+      "authority": "项目负责人确认",
+      "execution": "GPT 与 Codex 保存原方案、试判及复判，评估对不同科研目的的影响。",
+      "anchor": {"path": "DECISIONS.md", "line_prefix": "| D-011 ", "contains": "A 与 E"}
+    },
+    {
+      "id": "ROLE-03",
+      "decision": "从研究输入形成科学候选",
+      "authority": "候选保留独立复核",
+      "execution": "GPT 可按需参与复杂论证。Codex 以原证、独立反例及固定版本核验，留归属、未决及适用边界。",
+      "anchor": {"path": "08_governance/GATE_AUTHORITY.md", "contains": "Codex 核验返回结果的来源、版本、方法和可复现性"}
+    },
+    {
+      "id": "ROLE-04",
+      "decision": "科学、工程和风险复核后的 G2–G5 阶段批准",
+      "authority": "满足条件后的 Codex",
+      "execution": "提交逐项独立审查、工程回归、风险核验及批准记录。仍无满足条件的正式发布继续等待。",
+      "anchor": {"path": "DECISIONS.md", "line_prefix": "| D-025 ", "contains": "G2–G5 自主批准"}
+    },
+    {
+      "id": "ROLE-05",
+      "decision": "执行工程校验与保持真实数据边界",
+      "authority": "Codex 执行，工程结果单列",
+      "execution": "以脚本和独立复验验证 Schema、导入导出及观察记录。科学人员和权利证据负责解释真实范围。",
+      "anchor": {"path": "08_governance/GATE_AUTHORITY.md", "contains": "工程核验、科学审查、来源和风险核验各自给出结果"}
+    },
+    {
+      "id": "ROLE-06",
+      "decision": "取得授权及决定真实资产用途",
+      "authority": "适用的来源、主体与机构规则",
+      "execution": "分别核查分发、访问、训练与再分发。保留许可、用途范围、真实阻塞和变更时间。",
+      "anchor": {"path": "08_governance/GATE_AUTHORITY.md", "contains": "资产权利和机构合规仍按原法律、来源和执行主体要求处理"}
+    },
+    {
+      "id": "ROLE-07",
+      "decision": "公开 GitHub 交付范围及受限原件保全",
+      "authority": "项目负责人已确认仓库公开范围",
+      "execution": "Codex 整理、同步与复验。第三方受限资料与私人原文外置并登记合法访问路径。",
+      "anchor": {"path": "DECISIONS.md", "line_prefix": "| D-017 ", "contains": "项目负责人确认指定仓库保持公开"}
+    }
+  ],
+  "retained_historical_decisions": ["D-014", "D-015", "D-022", "D-024"],
+  "scope": "internal roles and authority review through fixed baseline"
+}

@@ -1,0 +1,154 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "sources": [
+    {
+      "source_id": "BRAIN-ATLAS-DOI",
+      "url": "https://doi.org/10.1038/s41598-017-00525-w",
+      "retrieved_at": "2026-12-10T19:36:22+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.nature.com/articles/s41598-017-00525-w?error=cookies_not_supported&code=2d0ed1d2-187b-4496-9304-5eeae561ca79",
+      "content_type": "text/html",
+      "bytes": 541218,
+      "sha256": "2178779cd8b076cffae21faf38241a193243a8b7986168749d73f90c6c70aaa1",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Scientific Reports 7:476, 2017-03-28, doi:10.1038/s41598-017-00525-w",
+      "access_scope": "实际获取正式发表原文 HTML，核对原文与图注。未获取影像附件和个体数据。"
+    },
+    {
+      "source_id": "BRAIN-REGIONAL-NORM",
+      "url": "https://www.nature.com/articles/s41467-026-69657-w",
+      "retrieved_at": "2026-12-10T19:37:34+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.nature.com/articles/s41467-026-69657-w?error=cookies_not_supported&code=f65e2e40-4ac8-42fa-beea-aa95bb5a80fa",
+      "content_type": "text/html",
+      "bytes": 667473,
+      "sha256": "caed6be795ecff558440420f1ccdc41f351f478b57594567628000f28d013af0",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Nature Communications 17:3073, 2026-02-23, doi:10.1038/s41467-026-69657-w",
+      "access_scope": "实际获取正式发表原文 HTML，核对原文与图注。未获取影像附件和个体数据。"
+    },
+    {
+      "source_id": "HEART-MORPH-FUNCTION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320006/",
+      "retrieved_at": "2026-12-10T19:37:02+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320006/",
+      "content_type": "text/html",
+      "bytes": 211541,
+      "sha256": "ef9f43c70aa697f8d3e97208cfe4a336a3765c7b7d1f387ec3e367601b1451bc",
+      "extension": "html",
+      "publisher": "AME Publishing Company",
+      "edition": "Translational Pediatrics 13(7), 2024-07-29, doi:10.21037/tp-24-123",
+      "access_scope": "实际获取正式发表原文 HTML，核对原文与图注。未获取影像附件和个体数据。"
+    },
+    {
+      "source_id": "HEART-LONG-COHORT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9321172/",
+      "retrieved_at": "2026-12-10T19:37:02+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9321172/",
+      "content_type": "text/html",
+      "bytes": 258320,
+      "sha256": "27d672e4caf76cf8b449da7021cda3ff0a290d5436a2b0c42d870e0e32ef3db0",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "Ultrasound in Obstetrics & Gynecology 59(5), 2022-04-06, doi:10.1002/uog.24781",
+      "access_scope": "实际获取正式发表原文 HTML，核对原文与图注。未获取影像附件和个体数据。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "MRI-SUBJECTS",
+      "source_id": "BRAIN-ATLAS-DOI",
+      "locator": "Abstract / source of actual fetal MRI observations",
+      "nearby_text": "MRI of 81 normal fetuses scanned",
+      "interpretation": "实际不同孕龄胎儿 MRI 支持图谱源。发表模板并非跨期的同一胎儿序列。"
+    },
+    {
+      "id": "MRI-ORIGINAL",
+      "source_id": "BRAIN-ATLAS-DOI",
+      "locator": "Figure 1 caption / original scan and volume representation",
+      "nearby_text": "view (coronal view) of an original axial",
+      "interpretation": "图注区分原始影像的视图与后续重建体积。"
+    },
+    {
+      "id": "MRI-PLANES",
+      "source_id": "BRAIN-ATLAS-DOI",
+      "locator": "Results / Figure 4 and text on gestational age slices",
+      "nearby_text": "Figure 4 shows axial, coronal, and sagittal views",
+      "interpretation": "器官专属图谱按孕龄展示三平面空间。"
+    },
+    {
+      "id": "MRI-LABELS",
+      "source_id": "BRAIN-ATLAS-DOI",
+      "locator": "Results / Figure 6 and anatomical labeling",
+      "nearby_text": "Figure 6 shows tissue and anatomic structural labels",
+      "interpretation": "证实图谱有独立的组织与脑区域空间标签。"
+    },
+    {
+      "id": "BRAIN-FETUS-VISITS",
+      "source_id": "BRAIN-REGIONAL-NORM",
+      "locator": "Results / Figure 1b and repeated imaging scope",
+      "nearby_text": "number of scanning sessions (visits) per fetus",
+      "interpretation": "按每个胎儿计实际扫描会话。与跨年龄的横截面汇总角色不同。"
+    },
+    {
+      "id": "BRAIN-REPEATED",
+      "source_id": "BRAIN-REGIONAL-NORM",
+      "locator": "Figure 1b caption / number of scans distribution",
+      "nearby_text": "had at least two scans",
+      "interpretation": "原图注确认部分胎儿明确有两次或更多实际扫描。该性质不覆盖所有胎儿。"
+    },
+    {
+      "id": "BRAIN-EACH-SCAN",
+      "source_id": "BRAIN-REGIONAL-NORM",
+      "locator": "Results / Image-derived phenotypes of the fetal brain",
+      "nearby_text": "From each scan, the total brain volume",
+      "interpretation": "全脑量来自实际单次扫描的影像定量。解析范围和实际扫描会话需同时保留。"
+    },
+    {
+      "id": "BRAIN-REGIONAL-LABEL",
+      "source_id": "BRAIN-REGIONAL-NORM",
+      "locator": "Results / Image-derived phenotypes of the fetal brain / Figure 2",
+      "nearby_text": "Each structure’s volume was then computed",
+      "interpretation": "原文单列区域体积为影像计算量。报告说明可见脑区和双侧测量的限制。"
+    },
+    {
+      "id": "HEART-CROSS",
+      "source_id": "HEART-MORPH-FUNCTION",
+      "locator": "Methods / General information",
+      "nearby_text": "In this cross-sectional study",
+      "interpretation": "横截面设计不应作为同一胎儿逐阶段的纵向追踪结果。"
+    },
+    {
+      "id": "HEART-SHARED-VENTRICLES",
+      "source_id": "HEART-MORPH-FUNCTION",
+      "locator": "Abstract / Methods, object and analytic scope",
+      "nearby_text": "of the two ventricles of 500 normal pregnant fetuses",
+      "interpretation": "研究为同一受试范围，记录同胎儿的心室结构与运动图像指标。个体表未得到。"
+    },
+    {
+      "id": "HEART-GEOMETRY",
+      "source_id": "HEART-MORPH-FUNCTION",
+      "locator": "Results / Table 3, ventricular morphology",
+      "nearby_text": "Comparison of morphologic parameters of overall ventricular size",
+      "interpretation": "形态报告独立列出几何尺寸。"
+    },
+    {
+      "id": "HEART-MOTION",
+      "source_id": "HEART-MORPH-FUNCTION",
+      "locator": "Results / Table 4, and Abstract methods / dynamic quantities",
+      "nearby_text": "Comparison of overall ventricular function parameters",
+      "interpretation": "报告的心室功能量从同超声资料推导，未找到独立功能观测和同对象配对依据。"
+    },
+    {
+      "id": "HEART-INDEPENDENT-FUNCTION",
+      "source_id": "HEART-LONG-COHORT",
+      "locator": "Abstract / Objectives and Methods, strain measurements",
+      "nearby_text": "global longitudinal strain (GLS) and GLS rate (GLSR) measured",
+      "interpretation": "另一次独立研究验证了应变的测量和时间语义。不能将跨研究来源配成同一胎儿的结构与功能。"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "NOAA_OISST_OWNER",
+      "requested_url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+      "retrieved_utc": "2026-12-10T19:36:00.316518+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+      "bytes": 57494,
+      "sha256": "e2ba5cbac3cfd25ecc7654ece7944c9053f5289f4ea98cc22a3ae4cbddc4cace",
+      "content_type": "text/html; charset=UTF-8",
+      "used": true,
+      "locator": "NOAA OISST 官方产品说明",
+      "observed": {
+        "product_version": "2.1",
+        "scope": "交付海表温度物理时间序列，可供另立生态研究参见。"
+      }
+    },
+    {
+      "id": "NOAA_OISST_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.25921/RE9P-PT57",
+      "retrieved_utc": "2026-12-10T19:36:00.316883+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.25921/RE9P-PT57",
+      "bytes": 7247,
+      "sha256": "03b6db1da4b70962d3c74ce35dcea16d0b1c5fca9131286dc11d2e646a4b85eb",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "NOAA 注册 DOI 的产品题名与版本字段",
+      "observed": {
+        "doi": "10.25921/re9p-pt57",
+        "version": null,
+        "publication_year": 2020,
+        "title": "NOAA 0.25-degree Daily Optimum Interpolation Sea Surface Temperature (OISST), Version 2.1",
+        "scope": "具体系列是 OISST 2.1。没有固定某个日期切片或说明它是前述报告的正式输入。"
+      }
+    },
+    {
+      "id": "NOAA_OISST_NCEI",
+      "requested_url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01606",
+      "retrieved_utc": "2026-12-10T19:36:00.317303+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "used": false,
+      "locator": "访问详情与替代途径",
+      "observed": {
+        "scope": "候选 NOAA 旧版元数据入口读取超时，使用产品官方说明及 DOI 登记。"
+      }
+    },
+    {
+      "id": "SALISH_RECOVERY_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+      "retrieved_utc": "2026-12-10T19:36:29.284453+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+      "bytes": 15321,
+      "sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 具体发行的摘要、日期字段和版本关系",
+      "observed": {
+        "doi": "10.5281/zenodo.14537845",
+        "version": null,
+        "issued": "2024-12-20",
+        "concept_doi": "10.5281/zenodo.14537844",
+        "observed_canopy_periods": [
+          {
+            "series": "open_coast_and_strait",
+            "begin": 1989,
+            "end": 2021,
+            "missing_years": [
+              1993
+            ]
+          },
+          {
+            "series": "aquatic_reserves",
+            "begin": 2011,
+            "end": 2021,
+            "missing_years": null
+          }
+        ],
+        "scope": "一个固定包同时包含冠层覆盖及温度指标。两个地区组合的观测窗不同，第二组缺年情况未据摘要推断。"
+      }
+    },
+    {
+      "id": "SALISH_RECOVERY_ZENODO",
+      "requested_url": "https://zenodo.org/records/14537845",
+      "retrieved_utc": "2026-12-10T19:36:29.284916+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/14537845",
+      "bytes": 107285,
+      "sha256": "a7e245364b8eda7d5dc6cd0be7116f8f469f820c5804aa30846334325412e9b1",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "作者仓储版本页头部与产品题名",
+      "observed": {
+        "doi": "10.5281/zenodo.14537845",
+        "version": "v1",
+        "issued": "2024-12-20",
+        "scope": "实际发布版次和日期确认，与文章出版年独立。"
+      }
+    },
+    {
+      "id": "USGS_SAN_NICOLAS_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P9Q6B625",
+      "retrieved_utc": "2026-12-10T19:36:29.285566+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/P9Q6B625",
+      "bytes": 8045,
+      "sha256": "89281bb32b2e0d6e355986fc1124ba535d0086775b020395fec041e71c3c310c",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "USGS 出版者 DOI 登记的关联文章、采样期及摘要",
+      "observed": {
+        "doi": "10.5066/p9q6b625",
+        "version": null,
+        "issued": "2022",
+        "metadata_collected_interval": "1980/2018",
+        "community_component_interval": "1980/2018",
+        "temperature_component_interval": "2015/2019",
+        "article_doi": "10.1073/pnas.2103483119",
+        "scope": "摘要分别描述六长期样区的群落成分、底质环境和观察温度。归档主时间字段不能代替不同组件的观测窗。"
+      }
+    },
+    {
+      "id": "USGS_SAN_NICOLAS_SOURCE",
+      "requested_url": "https://www.sciencebase.gov/catalog/item/61c25a06d34e2ca389d9e84a?format=json",
+      "retrieved_utc": "2026-12-10T19:36:29.290996+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "访问详情与替代途径",
+      "observed": {
+        "scope": "USGS ScienceBase 直接连接返回 403，用原归档 DOI 登记及关联期刊摘要替代。"
+      }
+    },
+    {
+      "id": "USGS_RELATED_PAPER",
+      "requested_url": "https://api.crossref.org/works/10.1073/pnas.2103483119",
+      "retrieved_utc": "2026-12-10T19:36:48.536231+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1073/pnas.2103483119",
+      "bytes": 12970,
+      "sha256": "6f8846d99cdb9890a75b8051e35df7612b5d5e124dd292b1129853af0436dc84",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 作者 Significance 段与关联文章 DOI",
+      "observed": {
+        "doi": "10.1073/pnas.2103483119",
+        "scope": "作者以 San Nicolas 群落状态变化与底质空间特征关系为研究问题。该篇科学解释不转给每个独立输入。"
+      }
+    },
+    {
+      "id": "SALISH_PAPER_QUERY",
+      "requested_url": "https://api.crossref.org/works?query.title=Geographic%20variability%20of%20floating%20kelp%20recovery%20after%20a%20marine%20heatwave%20event%20in%20the%20Salish%20Sea%20and%20adjacent%20open%20coast&rows=2",
+      "retrieved_utc": "2026-12-10T19:36:48.537835+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works?query.title=Geographic%20variability%20of%20floating%20kelp%20recovery%20after%20a%20marine%20heatwave%20event%20in%20the%20Salish%20Sea%20and%20adjacent%20open%20coast&rows=2",
+      "bytes": 55062,
+      "sha256": "31ffb777b12d688d84d03cba3c5184aba3886bb58e0f99379dd11fd37b451161",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 中同名作者论文的 DOI 与摘要",
+      "observed": {
+        "doi": "10.1371/journal.pone.0336574",
+        "published_year": 2025,
+        "scope": "作者将年度冠层变化与海表温度对照，同时考察自然恢复历史。论文强调统计关联较弱、多因素并存。"
+      }
+    },
+    {
+      "id": "SBC_COMMUNITY_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.6073/pasta/05c1676a4264c460dc6d5bbe09938e5e",
+      "retrieved_utc": "2026-12-10T19:37:20.761954+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6073/pasta/05c1676a4264c460dc6d5bbe09938e5e",
+      "bytes": 7248,
+      "sha256": "91fd0fcd9304141cfb43a59feb6a82e0e86172aed69e53438584ff9c91f5eba3",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "EDI 作者注册 DOI 的固定包标识及摘要",
+      "observed": {
+        "doi": "10.6073/pasta/05c1676a4264c460dc6d5bbe09938e5e",
+        "version": null,
+        "package_id": "knb-lter-sbc.19.33",
+        "observations_begin": 2000,
+        "observations_end": null,
+        "scope": "同一长期项目的群落物种密度和体型产品，元数据提示分地点开始年份不同，未核当前固定包实际尾年。"
+      }
+    },
+    {
+      "id": "SBC_COMMUNITY_EML",
+      "requested_url": "https://pasta.lternet.edu/package/metadata/eml/knb-lter-sbc/19/33",
+      "retrieved_utc": "2026-12-10T19:37:20.762762+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "访问详情与替代途径",
+      "observed": {
+        "scope": "该具体包的 EDI EML 访问返回 403，使用 DOI 注册描述，仍未核观测尾年。"
+      }
+    },
+    {
+      "id": "SBC_SUBSTRATE_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+      "retrieved_utc": "2026-12-10T19:37:20.763683+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+      "bytes": 8476,
+      "sha256": "df6c3ee491454af5e0b97656f3cc7eeeadc85db71622ff9ba19d7f49f422e946",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "EDI 作者注册 DOI 的固定包标识及摘要",
+      "observed": {
+        "doi": "10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+        "version": null,
+        "package_id": "knb-lter-sbc.138.7",
+        "observations_begin": 2000,
+        "observations_end": null,
+        "scope": "同一项目单独交付的底质覆盖和沙层深度。物理观测与群落观测的可配对性和主分析均须另证。"
+      }
+    },
+    {
+      "id": "SBC_SUBSTRATE_EML",
+      "requested_url": "https://pasta.lternet.edu/package/metadata/eml/knb-lter-sbc/138/7",
+      "retrieved_utc": "2026-12-10T19:37:20.764764+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "访问详情与替代途径",
+      "observed": {
+        "scope": "该具体包的 EDI EML 访问返回 403，使用 DOI 注册描述，仍未核观测尾年。"
+      }
+    }
+  ]
+}

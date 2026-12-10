@@ -1,0 +1,72 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "task": "M1-SCI-03",
+  "mapping_index": 90,
+  "mapping_status": "same_local_conditions_candidate",
+  "biotime": {
+    "project": "BioTIME",
+    "product_edition": "2.0",
+    "archive_public_version": "v4",
+    "archive_structured_version": null,
+    "archive_doi": "10.5281/zenodo.15222193",
+    "concept_doi": "10.5281/zenodo.10932823",
+    "issued": "2025-04-15",
+    "data_role": "time series of species abundance estimates within sample events of ecological assemblages",
+    "archive_series": [
+      {"doi": "10.5281/zenodo.10932824", "archive_label": "v1", "issued": "2024-04-05", "internal_revision": 6, "native_receipt": "BIOTIME_PRIOR_10932824"},
+      {"doi": "10.5281/zenodo.14513937", "archive_label": "v2", "issued": "2024-12-18", "internal_revision": 4, "native_receipt": "BIOTIME_PRIOR_14513937"},
+      {"doi": "10.5281/zenodo.14514183", "archive_label": "v3", "issued": "2024-12-18", "internal_revision": 4, "native_receipt": "BIOTIME_PRIOR_14514183"},
+      {"doi": "10.5281/zenodo.15222193", "archive_label": "v4", "issued": "2025-04-15", "internal_revision": 4, "native_receipt": "BIOTIME_NATIVE"}
+    ],
+    "article_doi": "10.1111/geb.70003",
+    "article_published_online": "2025-05-14",
+    "article_link_basis": "University project recommends the BioTIME 2.0 article; Crossref confirms article identity. Fixed archive DataCite entry has IsVersionOf but no direct article relationship.",
+    "manifest": [
+      {"name": "BIB_biotime_v2_15April25.csv.txt", "bytes": 635957, "repository_md5": "md5:d20cc51252bc18309ed0e82b711d131b", "role": "bibliography text"},
+      {"name": "biotime_v2_metadata_15April25.csv", "bytes": 2545416, "repository_md5": "md5:3daed71ed554888309f9f2443a847bea", "role": "dataset and study metadata", "head_receipt": "BIOTIME_CSV_HEAD"},
+      {"name": "references_biotime_v2_15April25.csv", "bytes": 647723, "repository_md5": "md5:3c963064177e4369ccb730cee536651e", "role": "citations table"},
+      {"name": "biotime_v2_query_15April25.rds", "bytes": 173851491, "repository_md5": "md5:2fed9f6c8028d4c44d80769c594be056", "role": "query result combining raw data with species names"},
+      {"name": "biotime_v2_sql_15April25.sql", "bytes": 1183809389, "repository_md5": "md5:2d46a6aa3edd9e42aa57ab980f42f9bb", "role": "database SQL", "head_receipt": "BIOTIME_SQL_HEAD"}
+    ],
+    "archive_license": "cc-by-4.0",
+    "underlying_study_licenses": "Study-specific licenses are indexed in the metadata. The university requests both database and individual study citations and compliance with the cited study terms. Not individually checked.",
+    "software": {"title": "BioTIMEr", "version": "0.3.2", "doi": "10.32614/CRAN.package.BioTIMEr", "declared_package_license": "MIT + file LICENSE", "part_of_biotime_v4_manifest": false},
+    "underlying_reference_access_or_licences_cleared": false,
+    "species_interaction_inferred_from_cooccurrence": false,
+    "cross_sample_comparability_checked": false
+  },
+  "dopi": {
+    "project": "Database of Pollinator Interactions",
+    "historical_release_doi": "10.5281/zenodo.15224385",
+    "concept_doi": "10.5281/zenodo.15224384",
+    "historical_version": "1.0",
+    "historical_issued": "2025-04-15",
+    "registry_available_field": "2019",
+    "article_doi": "10.1002/ecy.3801",
+    "article_published_online": "2022-08-29",
+    "formal_relation_type": "IsMetadataFor",
+    "historical_archive": {"name": "ecy3801-sup-0001-data_s1(3).zip", "bytes": 3081947, "repository_md5": "md5:e212685376b28a8f0d2118cbaff567ff", "head_receipt": "DOPI_ZIP_HEAD"},
+    "later_release": {
+      "doi": "10.5281/zenodo.22876365", "version": "2.0", "issued": "2026-09-21",
+      "manifest": [
+        {"name": "DoPI_dataset_2.0.csv", "bytes": 384896230, "repository_md5": "md5:d1c76fc0fd4df6a6828550c5866e4af1"},
+        {"name": "README.md", "bytes": 20002, "repository_md5": "md5:cf464d2de88a5dea02171be54f9c656e"}
+      ]
+    },
+    "archive_license": "cc-by-4.0",
+    "underlying_source_rights_cleared": false,
+    "evidence_categories": ["direct_visit_observation", "inference_from_pollen_analysis"],
+    "inferred_evidence_implies_effective_pollination": false,
+    "binary_equivalence_between_publisher_supplement_and_archive_verified": false,
+    "historical_case_rebound_to_later_release": false
+  },
+  "limits": {
+    "payload_downloads": 0,
+    "form_submissions": 0,
+    "g2": "open",
+    "actual_community_observations_or_interaction_edges_examined": false,
+    "article_publisher_html_blocked_http": 403,
+    "archive_md5_is_repository_reported_only": true,
+    "science_role_conclusion": "BioTIME v4 is community assemblage time series evidence. DoPI 1.0 catalogs pairwise interaction records and heterogeneous evidence including direct visits and proxy pollen analyses. A co-occurrence, inferred interaction and evidence of effective pollination remain different levels of scientific support."
+  }
+}

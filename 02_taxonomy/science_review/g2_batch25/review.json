@@ -1,0 +1,178 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "mapping": 96,
+  "issue_neighbor": "S17",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 96,
+    "a": "A06.04.02",
+    "e": "E02.03.01.02",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "生物环境响应及反馈；污染毒性、生态通量及生产环境专项区别。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生境环境变化及生物响应、反馈和互作的关系。",
+        "candidate_inclusion": "生境环境变化及生物响应、反馈和互作的关系。",
+        "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.04",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生境环境变化及生物响应、反馈和互作的关系。",
+        "candidate_inclusion": "生境环境变化及生物响应、反馈和互作的关系。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.01",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "SAN_NICOLAS_LINKED_RESEARCH_PACKAGE",
+      "role": "longitudinal_environment_community_link_research",
+      "doi": "10.5066/p9q6b625",
+      "version": null,
+      "related_publication": "10.1073/pnas.2103483119",
+      "source_ids": [
+        "USGS_SAN_NICOLAS_DOI",
+        "USGS_RELATED_PAPER"
+      ],
+      "candidate_paths": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "competition": [],
+      "evidence_level": "metadata_and_author_analysis_scope",
+      "boundary": "主研究是底质环境和群落状态关系。独立温度和群落模块的观察周期不同，不将背景输入直接标成结论或重算时序。"
+    },
+    {
+      "id": "SALISH_V1_STUDY_AND_RECOVERY",
+      "role": "paired_environment_and_natural_recovery_package",
+      "doi": "10.5281/zenodo.14537845",
+      "version": "v1",
+      "related_publication": "10.1371/journal.pone.0336574",
+      "source_ids": [
+        "SALISH_RECOVERY_DOI",
+        "SALISH_RECOVERY_ZENODO",
+        "SALISH_PAPER_QUERY"
+      ],
+      "candidate_paths": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "competition": [
+        "A06.05.02",
+        "E02.03.02.02"
+      ],
+      "evidence_level": "paired_response_scope_with_whole_asset_competition",
+      "boundary": "环境关联分析支持96局部条件，自然恢复历程又是同一发行的重要结局，整包不自动选择某主路径。作者明确关联较弱，未核因果。"
+    },
+    {
+      "id": "SBC_KELP_COMMUNITY_PACKAGE_19_33",
+      "role": "community_measurement_primary",
+      "doi": "10.6073/pasta/05c1676a4264c460dc6d5bbe09938e5e",
+      "version": "knb-lter-sbc.19.33",
+      "source_ids": [
+        "SBC_COMMUNITY_DOI"
+      ],
+      "candidate_paths": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "competition": [],
+      "evidence_level": "metadata_released_community_observations",
+      "boundary": "独立主交付是群落的密度与体型。即使作为同项目研究的输入，不能只凭项目归属把这包数据当环境响应。"
+    },
+    {
+      "id": "SBC_SUBSTRATE_PACKAGE_138_7",
+      "role": "physical_substrate_primary",
+      "doi": "10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+      "version": "knb-lter-sbc.138.7",
+      "source_ids": [
+        "SBC_SUBSTRATE_DOI"
+      ],
+      "candidate_paths": [],
+      "competition": [],
+      "evidence_level": "metadata_released_substrate_observations",
+      "boundary": "独立主交付是物理底质组成和深度。与上一包共享计划，未据此宣称各条记录可配对或该独立包交付生物响应。"
+    },
+    {
+      "id": "NOAA_OISST_V21",
+      "role": "physical_environment_product",
+      "doi": "10.25921/re9p-pt57",
+      "version": "2.1",
+      "source_ids": [
+        "NOAA_OISST_DOI",
+        "NOAA_OISST_OWNER"
+      ],
+      "candidate_paths": [],
+      "competition": [],
+      "evidence_level": "series_identity_without_date_partition",
+      "boundary": "是可引用的温度时间序列，只作角色反例。未查到它是前述研究的实际收录输入，因此不建立数据依赖。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "JOINED_PAIRED_NATURAL_ASSOCIATION",
+      "scope": "linked_biotic_environment_output",
+      "fixed_release": true,
+      "expected": "row96_local_candidate"
+    },
+    {
+      "id": "SAME_PROJECT_PHYSICS_ONLY",
+      "scope": "standalone_physical_series",
+      "fixed_release": true,
+      "expected": "separate_environment_input"
+    },
+    {
+      "id": "SAME_PROJECT_COMMUNITY_ONLY",
+      "scope": "standalone_community_surveys",
+      "fixed_release": true,
+      "expected": "separate_community_candidate"
+    },
+    {
+      "id": "CO_PACKAGED_NO_DOCUMENTED_LINK",
+      "scope": "parallel_components",
+      "fixed_release": true,
+      "expected": "hold_link_unverified"
+    },
+    {
+      "id": "RECOVERY_AND_LINK_BOTH_PRIMARY",
+      "scope": "joint_recovery_and_association",
+      "fixed_release": true,
+      "expected": "candidate_competition_96_100"
+    },
+    {
+      "id": "NO_RELEASE_IDENTITY",
+      "scope": "linked_biotic_environment_output",
+      "fixed_release": false,
+      "expected": "hold_release_unverified"
+    }
+  ],
+  "unresolved": [
+    "公开元数据不直接验证配对键、实际数值、统计比较或因果关系；未下载任何数据载荷。",
+    "Salish 整包保留环境关联与自然恢复两个科学主题，拆分可保留内容及主归需真实数据阶段核验。",
+    "EDI 原 EML 访问阻塞，注册摘要提供开始背景年，固定包实际终止期和抽样可比性未核。"
+  ]
+}

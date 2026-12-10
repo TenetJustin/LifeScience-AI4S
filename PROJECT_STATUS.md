@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 39.8%（102/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 41.4%（106/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -225,3 +225,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 14.14 与 14.16 部分完成。字段语义复核覆盖 WorldCover 组件范围、AnimalTraits 论文与发行及 NEON/BBS 题录角色。NEON 同版登记许可差异和政策时间、WorldCover 模型引用要求及 Figshare 组件权利分别登记。真实内容、许可作用域及正式全库复核仍待证。 [字段证据](11_validation/audit_reports/field_claim_review_next/README.md) · [权利证据](11_validation/audit_reports/rights_scope_independent_next/README.md)
 
 第 90 条保留群落结构和物种互作的局部条件候选，群落时序、共现、直接观测及代理推断分别保存。Phase 05 新增 4 项范围证据，累计 224、余 225。正式类型准入仍为 0，G2 继续开放。 [第 90 条证据](02_taxonomy/science_review/g2_batch24/README.md) · [第 40 批](01_research/phase_05/specialist_batch40/README.md) · [第 41 批](01_research/phase_05/specialist_batch41/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch41.json)
+
+## 分类设计复盘与交付追溯
+
+15.05、15.06、15.09、16.14 通过验收。分类提案、独立复判和原始格式提取各有可复跑证据；工程与科学判定分开列出。按已有决策核实 7 类职责、保留被后续授权更新的历史记录。三道题已分别关联现有证据、未决部分和正式交付编号。 [分类设计](12_logs/process_review/taxonomy_and_extraction/15.05_taxonomy_design.md) · [结构提取](12_logs/process_review/taxonomy_and_extraction/15.06_structured_extraction.md) · [分工](12_logs/process_review/human_ai_responsibility/README.md) · [交付对应](13_deliverables/report/requirements_traceability/README.md)
+
+14.09 部分完成。698 个候选完成定义与字段结构检查，以安全样本复查观测单位与原文定位。范围补证与完整科学准入继续分列。Phase 05 第 42 批核查了不满足要求的参考谱边界，净增 0；第 43 批补齐 2 个器官图谱或重复观测范围。累计 226，余 223，正式准入仍为 0。 [候选定义核查](11_validation/audit_reports/dreq_definition_completeness_next/README.md) · [第四十二批](01_research/phase_05/specialist_batch42/README.md) · [第四十三批](01_research/phase_05/specialist_batch43/README.md) · [去重对账](11_validation/audit_reports/g2_scope_coverage_batch43.json)
+
+第 96 条仍是局部条件候选，真实温度—冠层关联与自然恢复保留竞争归属。BioTIME 的产品版、仓储发行及 DoPI 两次发行各有固定原证。实际数值、配对和互作边继续待证，G2 保持开放。 [证据](02_taxonomy/science_review/g2_batch25/README.md) · [发行核验](11_validation/audit_reports/g2_asset_identity_batch22/README.md)

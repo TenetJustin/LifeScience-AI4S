@@ -1,0 +1,120 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "tasks": ["15.05", "15.06"],
+  "scope": "retained_repository_records",
+  "events": [
+    {
+      "id": "D01",
+      "task": "15.05",
+      "operation": "multi_hypothesis_taxonomy_design",
+      "before": "GPT 将传统学科、生命系统尺度、生物对象、科学问题、分层科学内容作为五种不同的一级划分依据。",
+      "after": "Codex 以共同模式固定各方案的定义、纳排和用途，并用相同资产边界做横向试判。五方案 43 个节点，主试验 120 格，补样 30 格独立计。",
+      "responsibility": "GPT 提出可比较的研究方案，Codex 转成独立可检验的对照，负责人以 D-011 确认 A/E 双轨。",
+      "boundary": "候选方案比较及共同评分框架保留各自假设，当前一级设计仍受 G1 与开放的 G2 约束。",
+      "sources": [
+        ["02_taxonomy/phase_02/candidates.json", "\"research_evidence_id\": \"GPT-PHASE02\""],
+        ["11_validation/audit_reports/phase_02_integrity.json", "\"candidate_categories\": 43"],
+        ["DECISIONS.md", "接受非一一映射"]
+      ]
+    },
+    {
+      "id": "D02",
+      "task": "15.05",
+      "operation": "anchor_scope_to_the_published_scientific_target",
+      "before": "同为森林资料的地图估计、地面交换量和生产统计在主题词上接近，单靠研究地点或文件格式会发生竞争。",
+      "after": "Codex 以出版交付及科学量核对近邻边界，提出六个叶节点、十二个字段补丁。从同一基线保留旧值、支持和反例。森林碳通量与木材产量明确区分，GEDI 生物量密度仅保留空间生态参见。",
+      "responsibility": "Codex 独立复查原始发布记录及指标，编写条件和候选范围，程序只重放前后值。",
+      "boundary": "三个相关映射待审，未自动跨轨转换；文件内容、许可及最终归属按各自任务补证。",
+      "sources": [
+        ["02_taxonomy/science_review/g2_batch7/README.md", "生物量密度、碳存量、碳交换与木材产量须分别举证"],
+        ["02_taxonomy/science_review/candidate_scope_batch8/overlay.json", "automatic_cross_track_conversion"],
+        ["02_taxonomy/science_review/candidate_scope_batch8/verification.json", "scope_fields_updated_in_preview"]
+      ]
+    },
+    {
+      "id": "D03",
+      "task": "15.05",
+      "operation": "align_sibling_axes_and_parent_admission",
+      "before": "R01 原叙述按测量或观测定义综合图谱，同时把事实与关系分给综合知识资源，出现同级概念交叉。",
+      "after": "按直接交付分别界定可查询事实图谱、共同用途科学语料、可回查综合科学结论，并为父级设共同使用无法由拆分恢复等条件。保留与 S13 同字段的两条原限定。",
+      "responsibility": "Codex 汇集既有公开原证、改写同级划分并验证候选前后值，联合预览仍在内存。",
+      "boundary": "R01 独立预览 29 项字段，完整联合回执 116 项、54 节点；未改变注册表，第 224–226 条映射继续待证。",
+      "sources": [
+        ["02_taxonomy/science_review/g2_batch20/README.md", "旧 R01 把图谱解释为测量或观测集合"],
+        ["02_taxonomy/science_review/g2_batch20/proposed_edits.json", "proposed_not_applied"],
+        ["02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json", "\"registry_changed\": false"]
+      ]
+    },
+    {
+      "id": "D04",
+      "task": "15.05",
+      "operation": "review_conditional_alignment_with_counterexamples",
+      "before": "第 99 条映射有条件使用，对照中缺指定保护比较的独立发布。",
+      "after": "第 22 批以 NHM 的保护区内外站点对照为实际出版正例，另以清查、压力和篇级证据等考查范围。仅修订关系适用条件，保留旧值。",
+      "responsibility": "Codex 逐项追溯发行和反例，提交一项没有应用到项目注册表的候选条件。",
+      "boundary": "五个出版边界案例中，一个支持这项局部条件。历史输入、原载荷与因果归因未核，未获正式接受。",
+      "sources": [
+        ["02_taxonomy/science_review/g2_batch22/README.md", "此观察对照未在本批验证因果归因"],
+        ["02_taxonomy/science_review/g2_batch22/proposed_edits.json", "proposed_not_applied"],
+        ["02_taxonomy/science_review/g2_batch22/verification.json", "\"independent_release_scope_positive_cases\": 1"]
+      ]
+    },
+    {
+      "id": "X01",
+      "task": "15.06",
+      "operation": "reproducible_authority_extraction",
+      "before": "权威分类来源分为 PDF、表格和结构化发布。原始标准有自己的版本、命名及代码。",
+      "after": "Codex 用适合原格式的解析器保存节点与关系，源记录携带分类体系、发行、原码、证据编号及定位。以 FORD 2015 表 2.2 的 48 个代码集合为可回查样例。",
+      "responsibility": "Codex 实现和运行结构化流程；确定性工具处理排版与格式，源页和独立对照验证提取结果。",
+      "boundary": "提取的代码集合相等只证明指定版本和范围的复现，科学范围及跨体系等价另审。",
+      "sources": [
+        ["12_logs/codex_execution/01.10.md", "读取 OECD 分类"],
+        ["11_validation/audit_reports/authority_acceptance_next/README.md", "印刷页 59 表 2.2"],
+        ["11_validation/audit_reports/authority_acceptance_next/verification.json", "\"oecd_ford_printed_table_code_set_match\": 48"]
+      ]
+    },
+    {
+      "id": "X02",
+      "task": "15.06",
+      "operation": "ocr_triage_then_visual_correction",
+      "before": "双遍 OCR 对国标基础表 84 页产生 4,072 个候选，1,843 个代码双遍一致；基金委 27 张图产生 1,426 个候选，1,279 个代码双遍一致。",
+      "after": "OCR 坐标和候选辅助目视核原图。在国标林学及水产学子范围，核 69 个码含两旧根，新增 67 节点及 67 边。2201040 从带多余字符的候选标签改成原图标签。",
+      "responsibility": "历史日志记录 Tesseract 识别、Codex 复核及逐行目视转录；本轮核对留存输入、转录和代码边，未再次执行 OCR。",
+      "boundary": "两遍一致不代表正确标签或正式条目。五处标签纠正有已存核验记录；其他分支及基金委剩余子代码保持待证。",
+      "sources": [
+        ["01_research/classification_standards/image_review/README.md", "仍带有待目视复核状态"],
+        ["01_research/classification_standards/image_review/audit.json", "\"two_pass_code_rows\": 1843"],
+        ["11_validation/audit_reports/authority_coverage_next/verification.json", "ocr_label_disagreements_corrected_by_visual_review"],
+        ["11_validation/audit_reports/authority_coverage_next/gb_branch_transcriptions.tsv", "2201040"]
+      ]
+    },
+    {
+      "id": "X03",
+      "task": "15.06",
+      "operation": "preserve_identity_and_field_provenance",
+      "before": "V0.2 候选需求有固定 DREQ ID 及原表顺序；保留旧数据和未核字段的出处。",
+      "after": "Codex 迁移至逐行 JSONL，保存原记录号、A/E 候选位置及定义和观测等字段来源。专业研究层继续逐项保留原 ID 与旧字段来源。",
+      "responsibility": "脚本展开带证据的结构和研究字段，逐项编研和科学准入各立状态。",
+      "boundary": "698 个 ID 均可对账；规则生成的定义、逐项撰写与已核原证和正式类型证据各有层次。",
+      "sources": [
+        ["01_research/phase_05/m1/README.md", "逐行保留 698 个原始 DREQ"],
+        ["01_research/phase_05/specialist/README.md", "prior_definition_provenance"],
+        ["01_research/phase_05/m1/validation.json", "\"promoted_to_formal\": 0"]
+      ]
+    },
+    {
+      "id": "X04",
+      "task": "15.06",
+      "operation": "publish_machine_field_contracts_without_minting_codes",
+      "before": "研究字典以原 Schema 0.1.0 为基础，跨版本字段需要清楚对应到原始模式。",
+      "after": "Codex 保留原字典并叠加 M1 字段增量，分别验证两版可机读路径、模式引用和可定位的标准字段映射。候选、历史及参见字段与主分类分开。",
+      "responsibility": "程序检查结构、版次和引用，科研审查及发布状态依真实证据。",
+      "boundary": "原版和 M1 分别核 392 和 419 条字段路径，登记没有正式发布。字段结构不代替量纲、单位及专业内容核验。",
+      "sources": [
+        ["01_research/phase_07a/m1/README.md", "参见关系"],
+        ["11_validation/audit_reports/machine_dictionary_release_next/verification.json", "\"standards_mapping_rows_resolved\": 87"],
+        ["11_validation/audit_reports/field_schema_audit_next/README.md", "两版原生验证器在内部与发布剖面中均接受了 11 个"]
+      ]
+    }
+  ]
+}

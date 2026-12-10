@@ -1,0 +1,406 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "scope": "Structural and pointer audit of the existing 698 candidate DREQ rows. Only three safe scientific-method and ordinary natural-observation examples receive manual evidence review.",
+  "checks": {
+    "one_unchanged_ordered_dreq_id_per_layer": true,
+    "migration_archive_row_ordinals_match": true,
+    "all_required_migration_fields_present": true,
+    "all_required_specialist_fields_present": true,
+    "retained_definition_origin_matches": true,
+    "all_study_rows_point_to_exact_source_fields": true,
+    "all_evidence_ids_link_and_located_pointer_exists": true,
+    "batch_eligibility_uniqueness_and_anchor_linkage": true,
+    "batch_counts_match_archived_and_live_scope_replay": true,
+    "specialist_pair_proposals_reconcile": true,
+    "all_safe_samples_revalidated": true,
+    "formal_admission_held_separately": true
+  },
+  "passed": 12,
+  "total": 12,
+  "definitions_by_layer": {
+    "upstream_original_fields": {
+      "definition": {
+        "present": 184,
+        "missing": 514,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "observation_unit": {
+        "present": 184,
+        "missing": 514,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 4,
+        "rows_in_exact_repeated_text_groups": 8
+      },
+      "exclusion_scope": {
+        "present": 184,
+        "missing": 514,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "scientific_context": {
+        "present": 260,
+        "missing": 438,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 77,
+        "rows_in_exact_repeated_text_groups": 260
+      },
+      "definition_reference_ids": {
+        "present": 29,
+        "missing": 669,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 7,
+        "rows_in_exact_repeated_text_groups": 20
+      }
+    },
+    "m1": {
+      "definition": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "observation_unit": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 131,
+        "rows_in_exact_repeated_text_groups": 399
+      },
+      "inclusion": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 151,
+        "rows_in_exact_repeated_text_groups": 566
+      },
+      "exclusion": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 128,
+        "rows_in_exact_repeated_text_groups": 393
+      },
+      "ai_use": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 123,
+        "rows_in_exact_repeated_text_groups": 666
+      }
+    },
+    "specialist": {
+      "definition": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "observation_unit": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "required_scientific_context": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "inclusion_scope": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      },
+      "exclusion_scope": {
+        "present": 698,
+        "missing": 0,
+        "whole_field_literal_placeholders": 0,
+        "exact_repeated_text_groups": 0,
+        "rows_in_exact_repeated_text_groups": 0
+      }
+    },
+    "original_complete_definition_unit_exclusion_rows": 184,
+    "upstream_has_dedicated_inclusion_column": false,
+    "m1_definition_provenance": {
+      "m1_profile_draft": 490,
+      "m1_targeted_editorial_proposal": 31,
+      "phase05_v0.2_draft": 177
+    },
+    "m1_scientific_review": {
+      "profile_draft_pending_row_review": 667,
+      "targeted_review_proposal_pending_specialist": 31
+    }
+  },
+  "specialist_structure": {
+    "rows": 698,
+    "study_files_pointed_to": 10,
+    "by_evidence_state": {
+      "focused_source_interpretation": 249,
+      "source_locator_with_bounded_scope": 449
+    },
+    "rows_with_valid_study_row_pointer": 698,
+    "rows_with_field_values_identical_to_study_row": 698,
+    "evidence_links_by_state": {
+      "inherited_repository_evidence": 23,
+      "inherited_v02_scope": 30,
+      "located": 1571
+    },
+    "rows_with_at_least_one_saved_located_document": 698
+  },
+  "scope_batch_replay": {
+    "adjudication_rows": 260,
+    "unique_reviewed_ids": 237,
+    "ids_with_multiple_historical_rows": 14,
+    "focused_scope_candidate_rows": 224,
+    "historical_pending_rows": 36,
+    "unique_scopes_supplemented": 224,
+    "still_requiring_supplement": 225,
+    "unique_ids_ever_explicitly_pending": 23,
+    "latest_explicitly_reviewed_and_pending": 13,
+    "pending_to_focused_ids": 10,
+    "scope_pending_without_a_current_explicit_pending_batch_record": 212,
+    "eligible_input_rows": 260,
+    "receipt_anchor_linked_rows": 260,
+    "invalid_duplicate_rows": 0,
+    "invalid_state_rows": 0,
+    "entries_with_named_near_neighbor_boundary_by_state": {
+      "focused_scope_candidate": 64,
+      "limited_evidence_pending": 21
+    },
+    "per_batch": {
+      "specialist_batch2": {
+        "focused_scope_candidate": 20,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch3": {
+        "focused_scope_candidate": 15,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch4": {
+        "focused_scope_candidate": 6
+      },
+      "specialist_batch5": {
+        "focused_scope_candidate": 6
+      },
+      "specialist_batch6": {
+        "focused_scope_candidate": 8
+      },
+      "specialist_batch7": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch8": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch9": {
+        "focused_scope_candidate": 5,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch10": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch11": {
+        "focused_scope_candidate": 8,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch12": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch13": {
+        "focused_scope_candidate": 5,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch14": {
+        "focused_scope_candidate": 8,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch15": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch16": {
+        "focused_scope_candidate": 4,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch17": {
+        "focused_scope_candidate": 2,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch18": {
+        "focused_scope_candidate": 10
+      },
+      "specialist_batch19": {
+        "focused_scope_candidate": 5,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch20": {
+        "focused_scope_candidate": 9
+      },
+      "specialist_batch21": {
+        "focused_scope_candidate": 5,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch22": {
+        "focused_scope_candidate": 8
+      },
+      "specialist_batch23": {
+        "focused_scope_candidate": 3,
+        "limited_evidence_pending": 3
+      },
+      "specialist_batch24": {
+        "focused_scope_candidate": 6,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch25": {
+        "focused_scope_candidate": 6,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch26": {
+        "focused_scope_candidate": 7
+      },
+      "specialist_batch27": {
+        "focused_scope_candidate": 6,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch28": {
+        "focused_scope_candidate": 1,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch29": {
+        "focused_scope_candidate": 4,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch30": {
+        "focused_scope_candidate": 1,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch31": {
+        "focused_scope_candidate": 3,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch32": {
+        "focused_scope_candidate": 1,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch33": {
+        "focused_scope_candidate": 1,
+        "limited_evidence_pending": 3
+      },
+      "specialist_batch34": {
+        "focused_scope_candidate": 2
+      },
+      "specialist_batch35": {
+        "focused_scope_candidate": 2,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch36": {
+        "focused_scope_candidate": 2,
+        "limited_evidence_pending": 2
+      },
+      "specialist_batch37": {
+        "focused_scope_candidate": 1,
+        "limited_evidence_pending": 1
+      },
+      "specialist_batch38": {
+        "focused_scope_candidate": 3
+      },
+      "specialist_batch39": {
+        "focused_scope_candidate": 2
+      },
+      "specialist_batch40": {
+        "focused_scope_candidate": 2
+      },
+      "specialist_batch41": {
+        "focused_scope_candidate": 2
+      }
+    },
+    "formal_admissions_recorded_by_batch": 0
+  },
+  "scope_checkpoint_checks": {
+    "baseline_eligible": true,
+    "baseline_focused": true,
+    "supplemented": true,
+    "remaining": true,
+    "pending_identities": true,
+    "batch_status_counts": true,
+    "existing_verifier_replayed": true
+  },
+  "near_neighbor_proposals": {
+    "migration_research_proposals": 13,
+    "specialist_directional_proposals": 30,
+    "specialist_distinct_directed_pairs": 30,
+    "specialist_link_attachments": 60,
+    "specialist_candidate_ids_with_a_proposal": 58,
+    "all_specialist_pair_ids_resolve": true,
+    "relation_acceptance": "candidate_proposals_only"
+  },
+  "samples": [
+    {
+      "demand_id": "DREQ-0558",
+      "prior_batch": 18,
+      "latest_batch": 18,
+      "prior_scope": "focused_scope_candidate",
+      "latest_scope": "focused_scope_candidate",
+      "scientific_scope_supported": true,
+      "source_id": "W3C-SKOS-B18",
+      "fresh_document_sha256": "3aa00cd16ee4d86d3a19b75501bb317d0b0c134e1f4029e9f3098c4dd3669e4c",
+      "exact_prior_document_bytes": true,
+      "selected_locators_checked": 2,
+      "formal_admission": false,
+      "passed": true
+    },
+    {
+      "demand_id": "DREQ-0188",
+      "prior_batch": 37,
+      "latest_batch": 40,
+      "prior_scope": "limited_evidence_pending",
+      "latest_scope": "focused_scope_candidate",
+      "scientific_scope_supported": true,
+      "source_id": "LIGHT-MANGROVE-PDF",
+      "fresh_document_sha256": "2eeae3a785f03421191cd23640d9aed2b02aba4e2f10f25064538c888a7fe221",
+      "exact_prior_document_bytes": true,
+      "selected_locators_checked": 3,
+      "formal_admission": false,
+      "passed": true
+    },
+    {
+      "demand_id": "DREQ-0538",
+      "prior_batch": 24,
+      "latest_batch": 24,
+      "prior_scope": "limited_evidence_pending",
+      "latest_scope": "limited_evidence_pending",
+      "scientific_scope_supported": false,
+      "source_id": "GUM-PROPAGATION",
+      "fresh_document_sha256": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c",
+      "exact_prior_document_bytes": true,
+      "selected_locators_checked": 1,
+      "formal_admission": false,
+      "passed": true
+    }
+  ],
+  "fresh_document_requests": 3,
+  "fresh_document_locator_checks": 6,
+  "copied_full_registry_field_values": 0,
+  "actual_data_payloads_read": 0,
+  "formal_disposition": {
+    "engineering_structure": "audited",
+    "scientific_completeness": "partial",
+    "formal_admissions": 0,
+    "g2": "open"
+  },
+  "frozen_inputs_checked": 141,
+  "source_layer_sha256": {
+    "original": "d1efd3f7f9e1d9a7b3c3d523642ff3d9f2d0d768f956f9ecbd95ddc98a9e1a15",
+    "migration": "4d48c0357dc62191b94bd1602060f3772b2330e6f4f12de4b098868df247ae75",
+    "item_level_study": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+    "scope_checkpoint": "0eb9d3a8aa541899ecc4a1f1c7c5888334eda332f2fbd55fafc30892f4359cfd"
+  }
+}
