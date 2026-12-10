@@ -258,3 +258,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch34.json) · [联动范围回执](../02_taxonomy/science_review/linked_scope_reconciliation_next/verification.json) · [WHO 地址及标识](../02_taxonomy/science_review/linked_scope_reconciliation_next/who_receipts.json) · [AI 需求缺口](../11_validation/audit_reports/phase04_gap_evidence_next/verification.json) · [专业属性候选](../11_validation/audit_reports/professional_metadata_profiles_next/verification.json)
 
 [第 95 条交换及过程原证](../02_taxonomy/science_review/g2_batch39/source_receipts.json) · [第 35 批发行原证](../11_validation/audit_reports/g2_asset_identity_batch35/source_receipts.json) · [第 70 批范围原证](../01_research/phase_05/specialist_batch70/evidence_receipts.json) · [第 71 批范围原证](../01_research/phase_05/specialist_batch71/evidence_receipts.json)
+
+## 一级字段候选、模型说明和统计发行
+
+[本轮证据索引及回执哈希](governance/autonomous_batch35.json) · [一级字段候选预览](../02_taxonomy/science_review/first_level_scope_projection_next/verification.json) · [医学边界原证](../02_taxonomy/science_review/health_top_level_boundaries_next/source_receipts.json) · [生态范围复核](../11_validation/audit_reports/ecology_top_level_boundaries_next/verification.json) · [模型公开证据](../11_validation/audit_reports/phase04_model_transparency_next/verification.json)
+
+[生理与行为原证](../02_taxonomy/science_review/g2_batch40/source_receipts.json) · [第 36 批发行原证](../11_validation/audit_reports/g2_asset_identity_batch36/source_receipts.json) · [第 72 批范围原证](../01_research/phase_05/specialist_batch72/evidence_receipts.json) · [第 73 批范围原证](../01_research/phase_05/specialist_batch73/evidence_receipts.json)

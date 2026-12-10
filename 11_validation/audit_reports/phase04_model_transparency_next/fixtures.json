@@ -1,0 +1,134 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "publisher_identity": true,
+    "frozen_card": true,
+    "variant_matches": true,
+    "training_family_disclosed": true,
+    "exact_members_observed": true,
+    "published_result_locator": true,
+    "endpoint_defined": true,
+    "denominator_defined": true,
+    "exact_run_release": true,
+    "reference_disjoint_verified": true,
+    "result_independently_reproduced": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "card",
+      "overrides": {},
+      "expected": "fixed_card"
+    },
+    {
+      "id": "T02",
+      "claim": "card",
+      "overrides": {
+        "frozen_card": false
+      },
+      "expected": "pending:frozen_card"
+    },
+    {
+      "id": "T03",
+      "claim": "card",
+      "overrides": {
+        "variant_matches": false
+      },
+      "expected": "pending:variant_matches"
+    },
+    {
+      "id": "T04",
+      "claim": "training_description",
+      "overrides": {
+        "exact_members_observed": false
+      },
+      "expected": "training_source_disclosed"
+    },
+    {
+      "id": "T05",
+      "claim": "exact_training_manifest",
+      "overrides": {
+        "exact_members_observed": false
+      },
+      "expected": "pending:exact_members_observed"
+    },
+    {
+      "id": "T06",
+      "claim": "author_eval",
+      "overrides": {
+        "exact_run_release": false
+      },
+      "expected": "author_reported_result"
+    },
+    {
+      "id": "T07",
+      "claim": "author_eval",
+      "overrides": {
+        "variant_matches": false
+      },
+      "expected": "pending:variant_matches"
+    },
+    {
+      "id": "T08",
+      "claim": "author_eval",
+      "overrides": {
+        "denominator_defined": false
+      },
+      "expected": "pending:denominator_defined"
+    },
+    {
+      "id": "T09",
+      "claim": "author_eval",
+      "overrides": {
+        "published_result_locator": false
+      },
+      "expected": "pending:published_result_locator"
+    },
+    {
+      "id": "T10",
+      "claim": "independent_eval",
+      "overrides": {
+        "exact_run_release": false
+      },
+      "expected": "pending:exact_run_release"
+    },
+    {
+      "id": "T11",
+      "claim": "independent_eval",
+      "overrides": {
+        "reference_disjoint_verified": null
+      },
+      "expected": "pending:reference_disjoint_verified"
+    },
+    {
+      "id": "T12",
+      "claim": "independent_eval",
+      "overrides": {
+        "result_independently_reproduced": false
+      },
+      "expected": "pending:result_independently_reproduced"
+    },
+    {
+      "id": "T13",
+      "claim": "independent_eval",
+      "overrides": {},
+      "expected": "candidate_for_independent_science_review"
+    },
+    {
+      "id": "T14",
+      "claim": "card",
+      "overrides": {
+        "publisher_identity": false
+      },
+      "expected": "pending:publisher_identity"
+    },
+    {
+      "id": "T15",
+      "claim": "training_description",
+      "overrides": {
+        "training_family_disclosed": false
+      },
+      "expected": "pending:training_family_disclosed"
+    }
+  ]
+}

@@ -345,3 +345,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 04.15 续核了传统科学描述与 AI 实际验证的缺口。07.05 从生态出现、公开汇总统计和固定发行设计三个安全专业属性候选，按调查条件、分母时效、访问与权利分别验证。完整类型剖面与实际使用继续待证。 [AI 需求证据](11_validation/audit_reports/phase04_gap_evidence_next/README.md) · [专业属性候选](11_validation/audit_reports/professional_metadata_profiles_next/README.md)
 
 第 95 条复核直接交换观测、氧收支过程率及独立通量预测的不同科学地位。NIST 历史证书与实测运行的对应继续待证，已保留正式引文与日期边界。Phase 05 第 70、71 批新增 3、3 项，累计 271/449，余 178，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch39/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch35/README.md) · [第 70 批](01_research/phase_05/specialist_batch70/README.md) · [第 71 批](01_research/phase_05/specialist_batch71/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch71.json) · [本轮证据索引](07_evidence/governance/autonomous_batch34.json)
+
+## 一级字段修订、模型证据与版本对照
+
+22 个重复定义与排除字段的一级候选中，A04、A06、A07、E01、E02、E03 已形成可复跑的科学审查候选，6 个节点共 14 项字段。保留先前未采纳提案、当前正树和本轮候选前后值，另外 16 个仍待复核。14.03、14.04、14.21 延续部分完成。 [一级字段预览](02_taxonomy/science_review/first_level_scope_projection_next/README.md) · [医学健康边界](02_taxonomy/science_review/health_top_level_boundaries_next/README.md) · [生态边界](11_validation/audit_reports/ecology_top_level_boundaries_next/README.md)
+
+04.12 新复核四组模型资料，固定两份公开模型卡，将 Prithvi 300M 的论文评价指标与 600M-TL 的模型卡比较结果分别登记。训练范围与样本级独立评测继续留证和核验。 [模型公开证据](11_validation/audit_reports/phase04_model_transparency_next/README.md)
+
+NHS QOF 三个年度及 2023–24 更正公告的两个 v1.1 附件分别固定。更正前工作簿和实际数值变化继续待证。Phase 05 第 72、73 批新增 1、1 项，累计 273/449，余 176，正式准入为零。G2–G5 开放。 [生理与行为边界](02_taxonomy/science_review/g2_batch40/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch36/README.md) · [第 72 批](01_research/phase_05/specialist_batch72/README.md) · [第 73 批](01_research/phase_05/specialist_batch73/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch73.json) · [本轮证据索引](07_evidence/governance/autonomous_batch35.json)

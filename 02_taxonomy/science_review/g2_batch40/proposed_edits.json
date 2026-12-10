@@ -1,0 +1,85 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "status": "proposed_not_applied",
+  "affected_first_level": [
+    "A04",
+    "E01"
+  ],
+  "changes": [
+    {
+      "node_id": "A04",
+      "field": "candidate_definition",
+      "before": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+      "after": "研究器官系统和整体生物体的功能及调节、神经系统与认知机制，以及个体或可辨行动组的可观察行为。"
+    },
+    {
+      "node_id": "A04",
+      "field": "candidate_inclusion",
+      "before": "生理学、神经科学与行为科学相关科学研究数据资产",
+      "after": "收录以器官与整体生理变化、稳态和功能调节、神经及认知、可观察动作或行为事件为主结果的资料。个体轨迹和可辨行动组的有界事件各按实际观测单位记录。"
+    },
+    {
+      "node_id": "A04",
+      "field": "candidate_exclusion",
+      "before": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+      "after": "以独立分子或细胞机制、专病、生态种群或群落分布、生态系统过程、科研方法性能或生产结果为主要交付的资产按相应领域另审。神经细胞或器官指标以其直接科学问题判定；野外载体、使用算法或出现生态协变量本身不改变所属。"
+    },
+    {
+      "node_id": "E01",
+      "field": "candidate_definition",
+      "before": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+      "after": "研究自然生命系统的组成、组织、状态变化、作用机制和功能，包含器官与整体生理、神经与认知功能，以及个体和可辨行动组的可观察行为。"
+    },
+    {
+      "node_id": "E01",
+      "field": "candidate_inclusion",
+      "before": "生命组成、机制与功能科学相关科学研究数据资产",
+      "after": "使用已登记的自然生命组成、结构、状态和机制子域。收录器官及整体生理、神经与认知功能、可直接观察的个体行为和可辨行动组的事件。各组件按直接科学结果进相应子树。"
+    },
+    {
+      "node_id": "E01",
+      "field": "candidate_exclusion",
+      "before": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+      "after": "以演化过程、生态系统及种群群落变化、人类专病、农业生产、人工工程性能或科研方法评价为中心的资产按专门主题另审。自然环境背景和数据采集工具不单独规定主归。以独立跟踪成绩为主要交付的评测与以实际行为为主的观测采用各自路径。"
+    }
+  ],
+  "replaced_prior_proposal": [
+    {
+      "node_id": "A04",
+      "previous": {
+        "candidate_definition": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+        "candidate_inclusion": "生理学、神经科学与行为科学相关科学研究数据资产",
+        "candidate_exclusion": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。"
+      },
+      "proposed": {
+        "candidate_definition": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+        "candidate_inclusion": "器官功能、稳态、神经、行为",
+        "candidate_exclusion": "专病、专门细胞机制、群落种群过程"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    },
+    {
+      "node_id": "E01",
+      "previous": {
+        "candidate_definition": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+        "candidate_inclusion": "生命组成、机制与功能科学相关科学研究数据资产",
+        "candidate_exclusion": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。"
+      },
+      "proposed": {
+        "candidate_definition": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+        "candidate_inclusion": "自然生命系统组成、结构、状态、机制、功能",
+        "candidate_exclusion": "演化生态、专病、生产、工程性能和方法评价"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    }
+  ],
+  "prior_proposal_path": "02_taxonomy/science_review/proposal_scope.json",
+  "linked_lower_scope_preview": "02_taxonomy/science_review/linked_scope_reconciliation_next/preview.json",
+  "unmodified_child_scope_evidence_links": [
+    "02_taxonomy/science_review/g2_batch38/proposed_edits.json"
+  ],
+  "relation": "distinct_root_scope_with_bounded_shared_organism_function_and_behavior",
+  "tree_codes_or_paths_changed": false
+}

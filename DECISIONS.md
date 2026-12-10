@@ -109,3 +109,6 @@
 | D-073 | 候选联动复核 · 2026-12-11 | 第 62、121 条按父级与叶的实际依赖联合回放。登记祖先及 22 个一级节点的定义与排除重复，正式范围继续审查。 | [范围预览](02_taxonomy/science_review/linked_scope_reconciliation_next/README.md) |
 | D-074 | 研究候选 · 2026-12-11 | 第 95 条按原发表的直接测量、推定过程和净交换分别保存。生物归因须有对应过程证据。 | [第 95 条范围复核](02_taxonomy/science_review/g2_batch39/README.md) |
 | D-075 | 发行复核 · 2026-12-11 | NIST 参考材料的历史引文发行日期和当前版分列，实测具体运行及历史证书内容继续待证。 | [证书与论文对账](11_validation/audit_reports/g2_asset_identity_batch35/README.md) |
+| D-076 | 一级范围候选 · 2026-12-11 | 在 22 个重复定义和排除字段的根下节点中形成 6 个审查候选。覆盖 14 个字段并保留早期未采纳提案，正式范围继续待证。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_projection_next/README.md) |
+| D-077 | 模型公开证据 · 2026-12-11 | 公开模型卡与论文结果按具体模型版本、评价范围和资料链接分别记录。精确训练成员及独立评测继续待证。 | [模型证据](11_validation/audit_reports/phase04_model_transparency_next/README.md) |
+| D-078 | 发行复核 · 2026-12-11 | NHS QOF 的独立年版、解释性更正和对应 v1.1 文件分别登记。同期早版和跨年实际指标判定各需原证。 | [版本和附件对账](11_validation/audit_reports/g2_asset_identity_batch36/README.md) |

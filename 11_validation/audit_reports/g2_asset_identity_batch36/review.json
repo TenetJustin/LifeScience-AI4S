@@ -1,0 +1,53 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "task": "M1-SCI-03",
+  "mapping_index": 151,
+  "case": "NHS_QOF_REGISTERED_PREVALENCE_2023_24",
+  "candidate_paths": ["A07.09.01", "E03.05.01.01"],
+  "prior_review_path": "02_taxonomy/science_review/g2_batch36/review.json",
+  "editions": [
+    {"reporting_period": "2022-23", "publication_date": "2023-09-07", "issuer_page_id": "QOF_PRIOR_EDITION"},
+    {"reporting_period": "2023-24", "publication_date": "2024-08-29", "issuer_page_id": "QOF_CURRENT_EDITION"},
+    {"reporting_period": "2024-25", "publication_date": "2025-08-28", "issuer_page_id": "QOF_LATER_EDITION"}
+  ],
+  "correction": {
+    "reporting_period": "2023-24",
+    "notice_date": "2024-09-03",
+    "indicator_id": "CHOL001",
+    "publisher_stated_change": "description in column headers",
+    "confirmed_current_filenames_version_label": "v1.1",
+    "objects": ["QOF_2023_NAT_REG_V11", "QOF_2023_CARDIO_PRACTICE_V11"],
+    "original_same_year_workbook_locator": null,
+    "original_same_year_workbook_version_label": null,
+    "worksheet_rows_or_numerical_change_verified": false,
+    "notice_applies_to_2024_25": false
+  },
+  "assets": [
+    {"source_id": "QOF_2022_NAT_REG", "role": "mixed_national_and_regional", "period": "2022-23", "filename_version": null, "bytes": 345980},
+    {"source_id": "QOF_2023_NAT_REG_V11", "role": "mixed_national_and_regional", "period": "2023-24", "filename_version": "v1.1", "bytes": 350604},
+    {"source_id": "QOF_2023_CARDIO_PRACTICE_V11", "role": "mixed_cardiovascular_gp_practice", "period": "2023-24", "filename_version": "v1.1", "bytes": 18420393},
+    {"source_id": "QOF_2023_ACHIEVEMENT_ONLY", "role": "achievement_all_practice_domains", "period": "2023-24", "filename_version": null, "bytes": 4606584},
+    {"source_id": "QOF_2024_NAT_REG", "role": "mixed_national_and_regional", "period": "2024-25", "filename_version": null, "bytes": 359735}
+  ],
+  "denominator_and_comparability": {
+    "concept": "registered population based on GP practice list sizes",
+    "date_policy": "1 April immediately following the reporting year ending 31 March",
+    "age_specific_registers_use_matching_age_subsets": true,
+    "previous_example_indicator": "LD003",
+    "changed_example_indicator": "LD004",
+    "example_register_coding_changed": true,
+    "example_description_unchanged": true,
+    "example_directly_comparable_across_change": false,
+    "prevalence_role_inferred_for_achievement_only_file": false,
+    "resident_population_or_service_effect_inferred": false
+  },
+  "limits": {
+    "formal_admission": false,
+    "workbook_body_requests": 0,
+    "redirects_followed": false,
+    "sensitive_records_retained": false,
+    "historical_mapping_changed": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

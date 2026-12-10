@@ -1,0 +1,185 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "status": "research_preview",
+  "canonical_top_level_nodes": 22,
+  "reviewed_top_level_nodes": [
+    "A04",
+    "A06",
+    "A07",
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "candidate_field_count": 14,
+  "other_top_level_nodes_without_this_review": [
+    "A00",
+    "A01",
+    "A02",
+    "A03",
+    "A05",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "E00",
+    "E04",
+    "E05",
+    "E06"
+  ],
+  "sources": {
+    "organism_function_and_behavior": {
+      "proposal_path": "02_taxonomy/science_review/g2_batch40/proposed_edits.json",
+      "proposal_sha256": "ec4afcacd5d3c2436998c15e4baa4c12af0187d2560b6892e35a92c242601ced",
+      "replay_receipt": "02_taxonomy/science_review/g2_batch40/verification.json",
+      "receipt_sha256": "bd72cad2c49a6532d3177179235c6669aa12978c82dc40d2b38d6d96543c488c"
+    },
+    "ecology": {
+      "proposal_path": "11_validation/audit_reports/ecology_top_level_boundaries_next/scope_candidates.json",
+      "proposal_sha256": "f01c8ca2b2c2b167b4de89302723716b3cd387c314752d43ec0cf23db583ca6f",
+      "replay_receipt": "11_validation/audit_reports/ecology_top_level_boundaries_next/verification.json",
+      "receipt_sha256": "6b24c8f95305c6ecb5e13d8895422fa59b16137f530a9158f05d2683fcea336e"
+    },
+    "human_medicine_and_health": {
+      "proposal_path": "02_taxonomy/science_review/health_top_level_boundaries_next/preview.json",
+      "proposal_sha256": "9c988f8c4ede896eecf201ae480ce9e3a1beb5f1436da02c0554626c32960f74",
+      "replay_receipt": "02_taxonomy/science_review/health_top_level_boundaries_next/verification.json",
+      "receipt_sha256": "f2c80b3755718bf3026c569916850443b8e94f75aa1d554be825d014a7694caf"
+    }
+  },
+  "field_review": [
+    {
+      "node_id": "A04",
+      "parent": "A-ROOT",
+      "review_fields": {
+        "candidate_definition": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+          "earlier_unadopted": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+          "candidate_value": "研究器官系统和整体生物体的功能及调节、神经系统与认知机制，以及个体或可辨行动组的可观察行为。"
+        },
+        "candidate_exclusion": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+          "earlier_unadopted": "专病、专门细胞机制、群落种群过程",
+          "candidate_value": "以独立分子或细胞机制、专病、生态种群或群落分布、生态系统过程、科研方法性能或生产结果为主要交付的资产按相应领域另审。神经细胞或器官指标以其直接科学问题判定；野外载体、使用算法或出现生态协变量本身不改变所属。"
+        },
+        "candidate_inclusion": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "生理学、神经科学与行为科学相关科学研究数据资产",
+          "earlier_unadopted": "器官功能、稳态、神经、行为",
+          "candidate_value": "收录以器官与整体生理变化、稳态和功能调节、神经及认知、可观察动作或行为事件为主结果的资料。个体轨迹和可辨行动组的有界事件各按实际观测单位记录。"
+        }
+      }
+    },
+    {
+      "node_id": "A06",
+      "parent": "A-ROOT",
+      "review_fields": {
+        "candidate_exclusion": {
+          "review_group": "ecology",
+          "canonical_before": "研究生命的历史、亲缘关系、生物多样性、种群与群落过程，以及生物和环境之间的相互作用。",
+          "earlier_unadopted": "专项生产、工程治理；微生物专项群落按A12",
+          "candidate_value": "以经营产出或管理指标、人群健康统计或医疗服务活动、设施运行性能、纯物理环境背景或算法评测成绩为主要交付的资产，按其实际交付另行判断。上述场景若交付可独立定位的生物多样性、种群、群落或生态过程结果，须单独核验；同一资产存在多个实质共同主结果时保留竞争归属。"
+        },
+        "candidate_inclusion": {
+          "review_group": "ecology",
+          "canonical_before": "演化、生态与环境生物学相关科学研究数据资产",
+          "earlier_unadopted": "演化、分类、多样性、生态与环境",
+          "candidate_value": "收录直接交付生命历史、亲缘或分类与多样性、野外种群或群落、生态过程，或生物与环境作用结果的研究资产。生态过程估计注明推导角色与来源。"
+        }
+      }
+    },
+    {
+      "node_id": "A07",
+      "parent": "A-ROOT",
+      "review_fields": {
+        "candidate_exclusion": {
+          "review_group": "human_medicine_and_health",
+          "canonical_before": "研究人类疾病、健康、诊断、临床干预、康复及人群健康结局。区分疾病专项研究与一般生命科学机制，并与 A13 药物科学明确分工。",
+          "earlier_unadopted": "通用机制、动物诊疗、药物自身性质主结果",
+          "candidate_value": "一般生命机制、正常整体生理和直接自然行为按其实际内容走相邻学科。以治疗物质本身为主的药学资产走 A13 候选，以工具性能或独立评测任务为主的资产走 A10 候选。动物临床、非人野外观察与环境测量分别按实际对象登记，有人类健康直接结果或明确关系时再按人群健康证据审查。"
+        },
+        "candidate_inclusion": {
+          "review_group": "human_medicine_and_health",
+          "canonical_before": "医学与健康科学相关科学研究数据资产",
+          "earlier_unadopted": "人类疾病、临床、人群健康结局",
+          "candidate_value": "以人类疾病机制、健康状态、诊疗和康复结果、照护活动及人群健康指标为直接科学交付。按实际对象、结果及观察单位选择专科、服务或人群分支。临床疗效或健康结局可保留具体药物作为输入和出处。"
+        }
+      }
+    },
+    {
+      "node_id": "E01",
+      "parent": "E-ROOT",
+      "review_fields": {
+        "candidate_definition": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+          "earlier_unadopted": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+          "candidate_value": "研究自然生命系统的组成、组织、状态变化、作用机制和功能，包含器官与整体生理、神经与认知功能，以及个体和可辨行动组的可观察行为。"
+        },
+        "candidate_exclusion": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+          "earlier_unadopted": "演化生态、专病、生产、工程性能和方法评价",
+          "candidate_value": "以演化过程、生态系统及种群群落变化、人类专病、农业生产、人工工程性能或科研方法评价为中心的资产按专门主题另审。自然环境背景和数据采集工具不单独规定主归。以独立跟踪成绩为主要交付的评测与以实际行为为主的观测采用各自路径。"
+        },
+        "candidate_inclusion": {
+          "review_group": "organism_function_and_behavior",
+          "canonical_before": "生命组成、机制与功能科学相关科学研究数据资产",
+          "earlier_unadopted": "自然生命系统组成、结构、状态、机制、功能",
+          "candidate_value": "使用已登记的自然生命组成、结构、状态和机制子域。收录器官及整体生理、神经与认知功能、可直接观察的个体行为和可辨行动组的事件。各组件按直接科学结果进相应子树。"
+        }
+      }
+    },
+    {
+      "node_id": "E02",
+      "parent": "E-ROOT",
+      "review_fields": {
+        "candidate_exclusion": {
+          "review_group": "ecology",
+          "canonical_before": "研究生命系统在演化历史、种群、群落、生态环境及生物多样性层面的规律。",
+          "earlier_unadopted": "专项医学、农业生产及工程治理性能",
+          "candidate_value": "以经营产出或管理指标、人群健康统计或医疗服务活动、设施运行性能、纯物理环境背景或算法评测成绩为主要交付的资产，按其实际交付另行判断。上述场景若交付可独立定位的生物多样性、种群、群落或生态过程结果，须单独核验；同一资产存在多个实质共同主结果时保留竞争归属。"
+        },
+        "candidate_inclusion": {
+          "review_group": "ecology",
+          "canonical_before": "演化、生态与生物多样性科学相关科学研究数据资产",
+          "earlier_unadopted": "生命历史、物种、种群、群落、生态环境",
+          "candidate_value": "收录主要交付演化历史与多样性、自然种群与群落、生态系统功能或具证据的生态保护和恢复结果的研究资产。生态结果来自观测或推导时分别记录。"
+        }
+      }
+    },
+    {
+      "node_id": "E03",
+      "parent": "E-ROOT",
+      "review_fields": {
+        "candidate_exclusion": {
+          "review_group": "human_medicine_and_health",
+          "canonical_before": "研究人类疾病及健康的形成机制、临床表现、诊疗、治疗物质、健康干预及人群健康规律。",
+          "earlier_unadopted": "通用机制、动物专项、无医学主题工业制造",
+          "candidate_value": "无明确人类临床健康问题的一般生命机制和自然功能走 E01 候选；自然种群、群落及环境过程走 E02 候选。研究工具表现、独立基准评测和方法有效性走 E06 候选，通用装置性能或无医学主题的工业制造按实际工程路径复核。资料同时涉及多个角色时以已核实的独立交付或主要科学结果判断。"
+        },
+        "candidate_inclusion": {
+          "review_group": "human_medicine_and_health",
+          "canonical_before": "医学、药学与人类健康科学相关科学研究数据资产",
+          "earlier_unadopted": "人类疾病、药物、人群健康和医学干预",
+          "candidate_value": "以人类健康与疾病机制、临床诊疗与照护、治疗物质或人群健康为主要成果。直接临床结局、医疗服务和人群分布各保留自己的观察单位和分母。以人类治疗用途为主要交付的药学研究保留 E03.04 候选。"
+        }
+      }
+    }
+  ],
+  "rejected_synthetic_controls": [
+    "competing_edit",
+    "stale_original",
+    "cross_branch_edit"
+  ],
+  "limits": {
+    "formal_changes": 0,
+    "approved_codes": 0,
+    "automatic_conversion": false,
+    "g2": "open"
+  }
+}
