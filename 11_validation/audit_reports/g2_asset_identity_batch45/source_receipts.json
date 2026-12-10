@@ -1,0 +1,280 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "captured_at": "2026-12-11T07:40:18+08:00",
+  "redirects_followed": false,
+  "science_payload_requests": 0,
+  "sources": [
+    {
+      "id": "ECMWF_HISTORICAL_DOC_HEAD",
+      "method": "HEAD",
+      "url": "https://confluence.ecmwf.int/pages/viewpage.action?pageId=76414402",
+      "effective_url": "https://confluence.ecmwf.int/pages/viewpage.action?pageId=76414402",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "/spaces/CKB/pages/76414402/ERA5+data+documentation"
+      }
+    },
+    {
+      "id": "ECMWF_CURRENT_DOCUMENT",
+      "method": "GET",
+      "url": "https://confluence.ecmwf.int/spaces/CKB/pages/76414402/ERA5+data+documentation",
+      "effective_url": "https://confluence.ecmwf.int/spaces/CKB/pages/76414402/ERA5+data+documentation",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "edbd93d850417eda1e737012509a0cb7f815507cb6cdddffd9f729f1a628f919",
+      "metadata_bytes": 424533,
+      "observed": {
+        "correction_and_access_anchors": {
+          "2021_final_differs": true,
+          "2024_final_differs": true,
+          "correction_type": true,
+          "old_count_wording": true,
+          "replacement": true,
+          "older_provisional_access_boundary": true
+        },
+        "links_both_cds_products": true,
+        "links_publication": true
+      }
+    },
+    {
+      "id": "CDS_LICENCE_PAGE",
+      "method": "GET",
+      "url": "https://cds.climate.copernicus.eu/licences/cc-by",
+      "effective_url": "https://cds.climate.copernicus.eu/licences/cc-by",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "48608",
+        "Last-Modified": null,
+        "ETag": "\"14dmz1f0poy11i6\"",
+        "Location": null
+      },
+      "metadata_sha256": "5297c05d2969af8938841fde6d2527c9c95b349c7381363ccabf0bf640271274",
+      "metadata_bytes": 48608,
+      "observed": {
+        "declares_revision_one": true,
+        "pinned_licence_text_link": true
+      }
+    },
+    {
+      "id": "CDS_LICENCE_TEXT",
+      "method": "GET",
+      "url": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/licences/cc-by/cc-byv1_2b61eb0b42e053566cb9447c1d2847a69a275c095e00fca00bad1bf5326a9432.md",
+      "effective_url": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/licences/cc-by/cc-byv1_2b61eb0b42e053566cb9447c1d2847a69a275c095e00fca00bad1bf5326a9432.md",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "261",
+        "Last-Modified": "Wed, 14 May 2025 10:19:24 GMT",
+        "ETag": "\"44f3b8fee9640f2b8f4b6d551e260190\"",
+        "Location": null
+      },
+      "metadata_sha256": "2b61eb0b42e053566cb9447c1d2847a69a275c095e00fca00bad1bf5326a9432",
+      "metadata_bytes": 261,
+      "observed": {
+        "released_under_cc_by": true,
+        "links_legalcode_for_version_four": true
+      }
+    },
+    {
+      "id": "PRIMARY_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1002/qj.3803",
+      "effective_url": "https://api.crossref.org/works/10.1002/qj.3803",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "41b3486303ae4f9fe4d7ca0000b4cd42ca69a0e98cf846244760b56b1af57204",
+      "metadata_bytes": 42690,
+      "observed": {
+        "DOI": "10.1002/qj.3803",
+        "type": "journal-article",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              15
+            ]
+          ]
+        },
+        "title": [
+          "The ERA5 global reanalysis"
+        ],
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  6,
+                  15
+                ]
+              ],
+              "date-time": "2020-06-15T00:00:00Z",
+              "timestamp": 1592179200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SINGLE_CATALOGUE",
+      "method": "GET",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "effective_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "433522",
+        "Last-Modified": null,
+        "ETag": "\"ioy5cyafj29agj\"",
+        "Location": null
+      },
+      "metadata_sha256": "f5d8bd0021973c4da58fe3734b3bf489c4ac49f7fba55a16fd17c169ee2e77f5",
+      "metadata_bytes": 433522,
+      "observed": {
+        "lists_own_doi": true,
+        "catalogue_published_2018_06_14": true,
+        "catalogue_updated_2026_12_10": true,
+        "declares_cc_by_4_0": true
+      }
+    },
+    {
+      "id": "SINGLE_REGISTRY",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.24381/cds.adbb2d47",
+      "effective_url": "https://api.datacite.org/dois/10.24381/cds.adbb2d47",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"7c6cfc7929a9d384427a37de8bd18d32\"",
+        "Location": null
+      },
+      "metadata_sha256": "7c6cfc7929a9d384427a37de8bd18d32c1b3401138ab5870017f99bbe21980e5",
+      "metadata_bytes": 109935,
+      "observed": {
+        "doi": "10.24381/cds.adbb2d47",
+        "version": null,
+        "rightsList": [],
+        "dates": [
+          {
+            "date": "2018",
+            "dateType": "Issued"
+          }
+        ],
+        "titles": [
+          {
+            "title": "ERA5 hourly data on single levels from 1940 to present"
+          }
+        ],
+        "url": "https://cds.climate.copernicus.eu/doi/10.24381/cds.adbb2d47",
+        "relatedIdentifiers": []
+      }
+    },
+    {
+      "id": "SINGLE_DOI_HEAD",
+      "method": "HEAD",
+      "url": "https://doi.org/10.24381/cds.adbb2d47",
+      "effective_url": "https://doi.org/10.24381/cds.adbb2d47",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "https://cds.climate.copernicus.eu/doi/10.24381/cds.adbb2d47"
+      }
+    },
+    {
+      "id": "PRESSURE_CATALOGUE",
+      "method": "GET",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels?tab=overview",
+      "effective_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels?tab=overview",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "164760",
+        "Last-Modified": null,
+        "ETag": "\"9pz5zoqc6q3j3y\"",
+        "Location": null
+      },
+      "metadata_sha256": "dc3ecafe737bc3f1c6bb15988a6413ab1b2c53652b37911903f3e31fb47518ec",
+      "metadata_bytes": 164760,
+      "observed": {
+        "lists_own_doi": true,
+        "catalogue_published_2018_06_14": true,
+        "catalogue_updated_2026_12_10": true,
+        "declares_cc_by_4_0": true
+      }
+    },
+    {
+      "id": "PRESSURE_REGISTRY",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.24381/cds.bd0915c6",
+      "effective_url": "https://api.datacite.org/dois/10.24381/cds.bd0915c6",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"3396bc4a418acc2bd07fea31e41c1ff1\"",
+        "Location": null
+      },
+      "metadata_sha256": "3396bc4a418acc2bd07fea31e41c1ff1ef04c0c18b8a92cb6c52f2b4f8f6dcb5",
+      "metadata_bytes": 61243,
+      "observed": {
+        "doi": "10.24381/cds.bd0915c6",
+        "version": null,
+        "rightsList": [],
+        "dates": [
+          {
+            "date": "2018",
+            "dateType": "Issued"
+          }
+        ],
+        "titles": [
+          {
+            "title": "ERA5 hourly data on pressure levels from 1940 to present"
+          }
+        ],
+        "url": "https://cds.climate.copernicus.eu/doi/10.24381/cds.bd0915c6",
+        "relatedIdentifiers": []
+      }
+    },
+    {
+      "id": "PRESSURE_DOI_HEAD",
+      "method": "HEAD",
+      "url": "https://doi.org/10.24381/cds.bd0915c6",
+      "effective_url": "https://doi.org/10.24381/cds.bd0915c6",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "https://cds.climate.copernicus.eu/doi/10.24381/cds.bd0915c6"
+      }
+    }
+  ]
+}

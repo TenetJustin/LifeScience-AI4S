@@ -1,0 +1,32 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "task": "04.13",
+  "recommendation": "partial",
+  "scope": "普通降水临近预报。只读取论文和 DOI 题录的任务、划分及评分口径，无科学记录、代码或模型。",
+  "document_receipts": {
+    "DGMR-NATURE": {"url": "https://www.nature.com/articles/s41586-021-03854-z", "status": 200, "format": "html", "cache": "phase04_selection_dgmr_nature.html", "retrieved_mtime_beijing": "2026-12-11T07:37:59+08:00", "bytes": 466486, "sha256": "931cb64b84e8c02450d8e022c9afea455c9e14f1506549390bc3cdb6cccc32c5", "markers": ["first day of each month from 2016 to 2018 are assigned to the validation set", "All other days from 2016 to 2018 are assigned to the training set", "data from 2019 are used for the test set", "best continuous ranked probability score results on the validation set", "Fifty-six meteorologists agreed to participate in the study", "ranked first for its accuracy and usefulness in 89% of cases", "anonymized and their order randomized", "the subsampling reduces the size of the test set to 66,851", "alternating weeks as independent units to assess statistical significance"]},
+    "DGMR-CROSSREF": {"url": "https://api.crossref.org/works/10.1038/s41586-021-03854-z", "status": 200, "format": "json", "cache": "phase04_selection_dgmr_crossref.json", "retrieved_mtime_beijing": "2026-12-11T07:37:57+08:00", "bytes": 22290, "sha256": "d11d01f964950479e3935762efd5ae718fa99de6edd98f5c52acbba1532f1dec", "fields": [[["message","DOI"],"10.1038/s41586-021-03854-z"],[["message","published","date-parts",0],[2021,9,29]],[["message","page"],"672-677"]]},
+    "NOWCASTNET-NATURE": {"url": "https://www.nature.com/articles/s41586-023-06184-4", "status": 200, "format": "html", "cache": "phase04_selection_nowcastnet_nature.html", "retrieved_mtime_beijing": "2026-12-11T07:38:16+08:00", "bytes": 446882, "sha256": "50cdf2f2096b8979f928fb466f09f3572c012127832aefc5bbbb9027679fc9e0", "markers": ["We genuinely reproduce it taking exactly the same architecture and training settings described", "the training set covers years 2016–2020 and the test set covers the year 2021", "from 1 April 2021 to 30 June 2021 are taken as the test set", "radar observations from the first day of each month in the training set are included in the validation set", "shown anonymously and out of order", "62 expert meteorologists", "DGMR is able to preserve the convective details but suffers from unnatural cloud dissipation"]},
+    "NOWCASTNET-CROSSREF": {"url": "https://api.crossref.org/works/10.1038/s41586-023-06184-4", "status": 200, "format": "json", "cache": "phase04_selection_nowcastnet_crossref.json", "retrieved_mtime_beijing": "2026-12-11T07:38:14+08:00", "bytes": 16926, "sha256": "b1b2dcac4eb58af335257706df7a20a9138a8b13a3d0a5847729a3584584fe74", "fields": [[["message","DOI"],"10.1038/s41586-023-06184-4"],[["message","published","date-parts",0],[2023,7,5]],[["message","page"],"526-532"]]}
+  },
+  "compared_evaluations": [
+    {
+      "id": "DGM-A", "publisher_doi": "10.1038/s41586-021-03854-z", "operator": "Ravuri 等原论文作者",
+      "task": "以历史雷达合成降水场作条件，预测未来时段降水场。",
+      "development": {"year_span": [2016, 2018], "validation_rule": "各月首日", "training_rule": "当年范围内其余日期", "selection": "至少一项模型选择明确用验证集连续秩概率评分（CRPS）。"},
+      "evaluation": {"test_year": 2019, "reference": "评测期间目标时段的雷达合成降水结果。属于观测型处理产品，与训练所属产品类型相同。", "defined_denominators": {"subsampled_test_crops": 66851, "except_metric": "PSD", "permutation_units_for_selected_metric": "alternating weeks", "meteorologists_agreed": 56}, "reported_human_result": "作者摘要：与两个对手比较，准确性与有用性合并的偏好中 89% 排第一；正文分列两种评审呈现阈值。", "blind_presentation": "原论文报告模式匿名且顺序随机。实际投票记录和评分分母逐项不在本次检查。"},
+      "scope_limit": "以 UK 年度拆分记录原文主结果。模型选择时的评估集有定义，模型或成员清单、观测处理谱系和与同源记录的重叠未核。89% 按作者专家偏好报告，不能解释为物理预测的准确率。",
+      "sources": ["DGMR-NATURE", "DGMR-CROSSREF"]
+    },
+    {
+      "id": "DGM-B", "publisher_doi": "10.1038/s41586-023-06184-4", "operator": "Zhang 等 NowcastNet 论文作者",
+      "task": "把 DGMR 作为论文中另行设置的强降水临近预报比较基线。",
+      "development": {"author_claim": "作者写明重现 DGMR 的架构及训练设置，并基于该研究所需设置比较。原论文制品、实际权重、逐项运行摘要未取得。", "validation_role": "作者再次说明用各月首日的雷达观测作验证。"},
+      "evaluation": {"one_radar_dataset": {"training_years": [2016, 2020], "test_year": 2021}, "another_radar_dataset": {"training_end": "2021-03-31", "test_period": ["2021-04-01", "2021-06-30"]}, "reference": "被评价研究的雷达合成观测与另设的匿名专家比较。保留天气样本设置及人工偏好各自分母。", "reported_outcome": "作者在特定示例报告 DGMR 的降水运动／强度局限，且论文记 62 位专家完成其评审。"},
+      "scope_limit": "两项正式发表作者名单无同名重叠；此处是独立团队设立的比较，其数据来源、测试范围和任务设置与原 2019 不同。不能以其结果替换或独立逐项复算原 89%。",
+      "sources": ["NOWCASTNET-NATURE", "NOWCASTNET-CROSSREF"]
+    }
+  ],
+  "unresolved": {"actual_training_or_validation_members": null, "radar_processing_reference_lineage": null, "exact_model_checkpoint": null, "same_setting_score_reproduction": null},
+  "scope_counts": {"public_document_requests": 4, "failed_public_document_requests": 0, "model_or_data_payloads_read": 0, "individual_or_location_records": 0, "code_files_read": 0, "actual_executions": 0, "validated_formal_admissions": 0}
+}

@@ -312,3 +312,9 @@
 [本轮证据索引](governance/autonomous_batch43.json) · [二级节点复跑](../11_validation/audit_reports/phase03_level_two_acceptance_next/verification.json) · [LCC 原表回执](../01_research/classification_standards/lcc_qk_source_alignment_next/source_receipts.json) · [动物临床来源](../02_taxonomy/science_review/g2_batch48/source_receipts.json) · [模型资料回执](../11_validation/audit_reports/phase04_selected_benchmark_sources_next/verification.json) · [年鉴版本](../11_validation/audit_reports/g2_asset_identity_batch44/source_receipts.json)
 
 [第 88 批原证](../01_research/phase_05/specialist_batch88/evidence_receipts.json) · [第 89 批原证](../01_research/phase_05/specialist_batch89/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch89.json)
+
+## 二级开放边界、降水评测及 ERA5 版本
+
+[本轮证据索引](governance/autonomous_batch44.json) · [二级追踪回执](../02_taxonomy/science_review/level_two_open_boundary_trace_next/verification.json) · [植物观察原证](../02_taxonomy/science_review/plant_observation_scope_next/source_receipts.json) · [森林来源](../02_taxonomy/science_review/g2_batch49/source_receipts.json) · [综合辅助来源](../11_validation/audit_reports/auxiliary_cross_track_scope_closure_next/source_receipts.json) · [降水评测核验](../11_validation/audit_reports/phase04_selection_metric_boundary_next/verification.json) · [气象发行原证](../11_validation/audit_reports/g2_asset_identity_batch45/source_receipts.json)
+
+[第 90 批原证](../01_research/phase_05/specialist_batch90/evidence_receipts.json) · [第 91 批原证](../01_research/phase_05/specialist_batch91/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch91.json)

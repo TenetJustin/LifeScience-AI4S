@@ -1,0 +1,340 @@
+[
+  {
+    "source_id": "GLUCOSE-2006-ACS-SUPPLEMENT-META",
+    "request_url": "https://api.crossref.org/works/10.1021/jp052993z.s001",
+    "effective_url": "https://api.crossref.org/works/10.1021/jp052993z.s001",
+    "http_status": 200,
+    "bytes": 1329,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "GLUCOSE-2006-ACS-PUBLIC-SUPP-URL",
+    "request_url": "https://pubs.acs.org/doi/suppl/10.1021/jp052993z/suppl_file/jp052993z_si_001.pdf",
+    "effective_url": "https://pubs.acs.org/doi/suppl/10.1021/jp052993z/suppl_file/jp052993z_si_001.pdf",
+    "http_status": 403,
+    "bytes": 5980,
+    "diagnostic": "",
+    "result": "旧葡萄糖正文附件返回403。保留第82批未解决的时钟和端点，采用另一公开初始文献证实不同物理例。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "FOOD-MOISTURE-PROCESS-DATACITE",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22grain+drying%22+OR+titles.title%3A%22moisture+monitoring%22+OR+titles.title%3A%22food+drying%22%29+AND+descriptions.description%3A%28%22time+series%22+OR+%22sensor%22+OR+%22sampling%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=12",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22grain+drying%22+OR+titles.title%3A%22moisture+monitoring%22+OR+titles.title%3A%22food+drying%22%29+AND+descriptions.description%3A%28%22time+series%22+OR+%22sensor%22+OR+%22sampling%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=12",
+    "http_status": 200,
+    "bytes": 44745,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-OPTIC-PROCESS-DATACITE",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22inline+monitoring%22+OR+titles.title%3A%22in-line+monitoring%22+OR+descriptions.description%3A%22inline+food%22%29+AND+descriptions.description%3A%28%22batch%22+OR+%22food%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=12",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22inline+monitoring%22+OR+titles.title%3A%22in-line+monitoring%22+OR+descriptions.description%3A%22inline+food%22%29+AND+descriptions.description%3A%28%22batch%22+OR+%22food%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=12",
+    "http_status": 200,
+    "bytes": 13080,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-INLINE-MOISTURE-ARTICLES",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=in-line+monitoring+commercially+food+production+batch+moisture+time+series+measure+corn+grain+drying+raw+monitoring+time+series&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=in-line+monitoring+commercially+food+production+batch+moisture+time+series+measure+corn+grain+drying+raw+monitoring+time+series&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2436,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-PRODUCTION-BRIX-ARTICLES",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=actual+food+production+in-line+monitoring+time+series+batch+soluble+solids+processing+tomato+juice+measurements+sensor&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=actual+food+production+in-line+monitoring+time+series+batch+soluble+solids+processing+tomato+juice+measurements+sensor&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 1998,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-HIGH-FREQ-OPTIC-ARTICLES",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=process+analytical+food+in+situ+monitoring+true+batch+time+series+moisture+in+grain+dryer+near+infrared+online+measurements+physico+chemical&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=process+analytical+food+in+situ+monitoring+true+batch+time+series+moisture+in+grain+dryer+near+infrared+online+measurements+physico+chemical&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "取得证据区间不足，采用可核原文或公开替代。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-INDUSTRIAL-MOISTURE-PMC",
+    "request_url": "https://www.mdpi.com/2076-3417/15/16/9187",
+    "effective_url": "https://www.mdpi.com/2076-3417/15/16/9187",
+    "http_status": 200,
+    "bytes": 546167,
+    "diagnostic": "",
+    "result": "能定位连续生产和水分量，但未在采用范围证实特定发布批次的时间键，不能替编号食品记录。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-MOISTURE-EIGHTH-SCALE-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.13031/aea.13130",
+    "effective_url": "https://api.crossref.org/works/10.13031/aea.13130",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "取得证据区间不足，采用可核原文或公开替代。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "PHYS-BUTANE-STATES-EXACT-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=n-butane+conformational+transition+kinetics+trans+gauche+populations+Markov+molecular+dynamics+explicit+simulation+of+butane&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=n-butane+conformational+transition+kinetics+trans+gauche+populations+Markov+molecular+dynamics+explicit+simulation+of+butane&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2218,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-BUTANE-CONFORMER-LIFETIME-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=torsion+kinetics+of+n-butane+conformational+isomerization+rate+constants+equilibrium+populations+molecular+dynamics&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=torsion+kinetics+of+n-butane+conformational+isomerization+rate+constants+equilibrium+populations+molecular+dynamics&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2325,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-GLUCOSE-STATES-SUPP-EXACT-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%22Reorientation+Triggered+by+Sugar-Water%22+OR+relatedIdentifiers.relatedIdentifier%3A%2210.1021%2Fjp052993z%22&page%5Bsize%5D=8",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%22Reorientation+Triggered+by+Sugar-Water%22+OR+relatedIdentifiers.relatedIdentifier%3A%2210.1021%2Fjp052993z%22&page%5Bsize%5D=8",
+    "http_status": 200,
+    "bytes": 259,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-BUTANE-CONFORMER-KINETICS-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=butane+conformational+isomerization+kinetics+molecular+dynamics&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.title=butane+conformational+isomerization+kinetics+molecular+dynamics&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 1822,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-ETHANOL-ROTAMER-EXCHANGE-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=ethanol+rotamer+relaxation+conformer+interconversion+time+trans+gauche+dynamics&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.title=ethanol+rotamer+relaxation+conformer+interconversion+time+trans+gauche+dynamics&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 1969,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-MODEL-BUTANE-MARKOV-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=butane+conformational+transition+rates+states+populations+Markov+state+models&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.title=butane+conformational+transition+rates+states+populations+Markov+state+models&rows=7&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 1893,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-STABLE-TRANSITION-AUTHOR-ABSTRACT",
+    "request_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.1405445?fields=title,abstract,openAccessPdf,externalIds",
+    "effective_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.1405445?fields=title,abstract,openAccessPdf,externalIds",
+    "http_status": 200,
+    "bytes": 847,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-DYNAM-TRANSFER-AUTHOR-ABSTRACT",
+    "request_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.453545?fields=title,abstract,openAccessPdf,externalIds",
+    "effective_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.453545?fields=title,abstract,openAccessPdf,externalIds",
+    "http_status": 200,
+    "bytes": 898,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-EQUILIBRIUM-DIRECT-AUTHOR-ABSTRACT",
+    "request_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.457904?fields=title,abstract,openAccessPdf,externalIds",
+    "effective_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1063/1.457904?fields=title,abstract,openAccessPdf,externalIds",
+    "http_status": 200,
+    "bytes": 919,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-CONFORMER-EQUILIBRIUM-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.1080/08927029308048270",
+    "effective_url": "https://api.crossref.org/works/10.1080/08927029308048270",
+    "http_status": 200,
+    "bytes": 3454,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-CONFORMER-EQUILIBRIUM-AUTHOR-ABSTRACT",
+    "request_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/08927029308048270?fields=title,abstract,openAccessPdf,externalIds",
+    "effective_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/08927029308048270?fields=title,abstract,openAccessPdf,externalIds",
+    "http_status": 200,
+    "bytes": 933,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-EQUILIBRIUM-DIRECT-PUBLISHER",
+    "request_url": "https://doi.org/10.1063/1.457904",
+    "effective_url": "https://pubs.aip.org/jcp/article/92/5/3062/222088/A-direct-method-of-studying-reaction-rates-by",
+    "http_status": 403,
+    "bytes": 6057,
+    "diagnostic": "",
+    "result": "全文入口403。出版社提交的作者摘要是实际采用的证据范围。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "PHYS-STABLE-TRANSITION-PUBLISHER",
+    "request_url": "https://doi.org/10.1063/1.1405445",
+    "effective_url": "https://pubs.aip.org/jcp/article/115/15/7285/185444/Conformational-kinetics-in-liquid-n-butane-by",
+    "http_status": 403,
+    "bytes": 6059,
+    "diagnostic": "",
+    "result": "全文入口403。改用出版登记中的公开作者摘要。",
+    "substitute_anchor_ids": [
+      "B90-CONFORMERS-EQUILIBRIUM",
+      "B90-CONFORMERS-TRANSFER"
+    ]
+  },
+  {
+    "source_id": "FOOD-HAWTHORN-PUBLISHED-CONCEPT-REGISTERED",
+    "request_url": "https://api.datacite.org/dois/10.5281/zenodo.24704238",
+    "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.24704238",
+    "http_status": 200,
+    "bytes": 15804,
+    "diagnostic": "",
+    "result": "概念 DOI 用于发现系列，精确发行以编号版为准。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-GRAIN-EIGHTH-SCALE-PUBLISHER",
+    "request_url": "https://doi.org/10.13031/aea.13130",
+    "effective_url": "https://elibrary.asabe.org/abstract.asp?AID=50880&t=3&dabs=Y&redir=&redirType=",
+    "http_status": 200,
+    "bytes": 29348,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-GRAIN-EIGHTH-SCALE-CROSSREF-RETRY",
+    "request_url": "https://api.crossref.org/works/10.13031/aea.13130?mailto=reader%40example.org",
+    "effective_url": "https://api.crossref.org/works/10.13031/aea.13130?mailto=reader%40example.org",
+    "http_status": 200,
+    "bytes": 4178,
+    "diagnostic": "",
+    "result": "仅辅助定点检索或筛除近邻，未计作实际科学结果。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  },
+  {
+    "source_id": "FOOD-STORED-CORN-PUBLISHER",
+    "request_url": "https://doi.org/10.1007/s12161-023-02497-2",
+    "effective_url": "https://link.springer.com/article/10.1007/s12161-023-02497-2?error=cookies_not_supported&code=e7c0fb26-aa40-4ba5-8c94-2e0ed77725b4",
+    "http_status": 200,
+    "bytes": 429057,
+    "diagnostic": "",
+    "result": "本文主体在存储，且含水估计与质量代理不同，未视为实际加工时序直接观测。",
+    "substitute_anchor_ids": [
+      "B90-FOOD-RUN-IDENTITY",
+      "B90-FOOD-ARCHIVE-CLOCK"
+    ]
+  }
+]

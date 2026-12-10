@@ -136,3 +136,6 @@
 | D-100 | 双轨二级群结构复跑与科学边界 · 2026-12-11 | 03.02 从已收草案转部分完成。105 个原二级节点均保留，107 个候选完成结构复核，各轨十个开放科学边界继续待审。 | [二级复核](11_validation/audit_reports/phase03_level_two_acceptance_next/README.md) |
 | D-101 | LCC 植物学详表与跨标准相关 · 2026-12-11 | 固定 QK 详表与纲要，分列使用类号、转引和编排范围。八条相关关系仅作发现参照。 | [原表核验](01_research/classification_standards/lcc_qk_source_alignment_next/README.md) |
 | D-102 | 英国农业年鉴附件的历史版本 · 2026-12-11 | 2024 与 2025 作物章附件现指向同一分发。保留两章身份、缺失的历史文件及家禽章更正范围。 | [档案复核](11_validation/audit_reports/g2_asset_identity_batch44/README.md) |
+| D-103 | 六个开放二级节点的局部证据 · 2026-12-11 | 综合辅助、植物个体观察与森林经营的局部纳排随原证登记，完整科学范围和正式关闭继续待证。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_trace_next/README.md) |
+| D-104 | 降水模型指标与分割 · 2026-12-11 | 历史评估与独立比较分别定位至各自数据分割、主体及评价单位，专家偏好与预测指标分别登记。 | [降水评测](11_validation/audit_reports/phase04_selection_metric_boundary_next/README.md) |
+| D-105 | ERA5 最终与暂行分发 · 2026-12-11 | 目录两项 DOI 及两个实际更正时段已定位，原暂行历史快照和变量级差异继续待证。 | [ERA5 发行](11_validation/audit_reports/g2_asset_identity_batch45/README.md) |

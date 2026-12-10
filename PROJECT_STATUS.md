@@ -417,3 +417,11 @@ Phase 05 第 86、87 批新增 4 项限定范围补证。累计 296/449，余 15
 第 175 条复跑动物临床结局与发生率、人类结局的区分。23 条重点映射有 11 条明确定位局部复跑，真实人兽比较仍待证。Aurora 的固定发布卡、原论文和评测区分已对账。英国农业年鉴 2024 与 2025 作物章的附件地址当前指向同一分发，历史附件和作物表修订尚待核。 [追踪](02_taxonomy/science_review/phase03_issue_trace_animal_boundary_next/README.md) · [模型资料](11_validation/audit_reports/phase04_selected_benchmark_sources_next/README.md) · [年鉴档案](11_validation/audit_reports/g2_asset_identity_batch44/README.md)
 
 Phase 05 第 88、89 批新增 3 项限定范围补证，另有 1 项记录明确缺口。累计 299/449，余 150，正式准入为零。G2–G5 开放。 [第 88 批](01_research/phase_05/specialist_batch88/README.md) · [第 89 批](01_research/phase_05/specialist_batch89/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch89.json) · [证据索引](07_evidence/governance/autonomous_batch43.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH43.md)
+
+## 二级开放边界续审、独立评测与气象档案
+
+20 个开放二级节点中，本轮为 6 个新增可定位局部复跑。综合辅助类按固定交付及不可拆用途继续审，植物物候与多年生结构按观察对象及独立发行分列，森林经营、状态、生态用途和碳统计保留不同发布角色。03.02 继续部分完成。 [边界追踪](02_taxonomy/science_review/level_two_open_boundary_trace_next/README.md) · [植物](02_taxonomy/science_review/plant_observation_scope_next/README.md) · [森林](02_taxonomy/science_review/g2_batch49/README.md) · [综合辅助](11_validation/audit_reports/auxiliary_cross_track_scope_closure_next/README.md)
+
+04.13 补核降水 DGMR 的选择、测试和专家偏好指标，NowcastNet 的独立比较使用不同数据分割。同设置复验待核。ERA5 单层和气压层有不同 DOI，最终与暂行产品的改动窗口及无法定位的原暂行快照分别存证。 [独立评测](11_validation/audit_reports/phase04_selection_metric_boundary_next/README.md) · [气象档案](11_validation/audit_reports/g2_asset_identity_batch45/README.md)
+
+Phase 05 第 90、91 批新增 3 项限定范围补证，另有 1 项保留证据缺口。累计 302/449，余 147，正式准入仍为零。G2–G5 开放。 [第 90 批](01_research/phase_05/specialist_batch90/README.md) · [第 91 批](01_research/phase_05/specialist_batch91/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch91.json) · [本轮索引](07_evidence/governance/autonomous_batch44.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH44.md)

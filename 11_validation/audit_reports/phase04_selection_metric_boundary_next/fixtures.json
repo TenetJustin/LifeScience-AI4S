@@ -1,0 +1,140 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "selection_split_documented": true,
+    "selection_metric_documented": true,
+    "test_split_documented": true,
+    "test_split_not_used_for_selecting": true,
+    "reference_kind_identified": true,
+    "processing_lineage_bound": true,
+    "training_reference_overlap_known": true,
+    "human_preference_denominator": true,
+    "physical_metric_denominator": true,
+    "model_masking_reported": true,
+    "distinct_evaluator_authorship": true,
+    "benchmark_compare_reported": true,
+    "same_test_period_and_reference": true,
+    "exact_model_build": true,
+    "same_outcome_metric": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "selection_boundary",
+      "overrides": {},
+      "expected": "documented_selection_test_split"
+    },
+    {
+      "id": "T02",
+      "claim": "selection_boundary",
+      "overrides": {
+        "selection_split_documented": false
+      },
+      "expected": "pending:selection_split_documented"
+    },
+    {
+      "id": "T03",
+      "claim": "selection_boundary",
+      "overrides": {
+        "selection_metric_documented": false
+      },
+      "expected": "pending:selection_metric_documented"
+    },
+    {
+      "id": "T04",
+      "claim": "selection_boundary",
+      "overrides": {
+        "test_split_not_used_for_selecting": null
+      },
+      "expected": "pending:test_split_not_used_for_selecting"
+    },
+    {
+      "id": "T05",
+      "claim": "observation_reference",
+      "overrides": {},
+      "expected": "reference_ready_for_review"
+    },
+    {
+      "id": "T06",
+      "claim": "observation_reference",
+      "overrides": {
+        "processing_lineage_bound": false
+      },
+      "expected": "pending:processing_lineage_bound"
+    },
+    {
+      "id": "T07",
+      "claim": "observation_reference",
+      "overrides": {
+        "training_reference_overlap_known": null
+      },
+      "expected": "pending:training_reference_overlap_known"
+    },
+    {
+      "id": "T08",
+      "claim": "human_preference",
+      "overrides": {},
+      "expected": "author_reported_rank_only"
+    },
+    {
+      "id": "T09",
+      "claim": "human_preference",
+      "overrides": {
+        "human_preference_denominator": false
+      },
+      "expected": "pending:human_preference_denominator"
+    },
+    {
+      "id": "T10",
+      "claim": "physical_metric",
+      "overrides": {
+        "physical_metric_denominator": false
+      },
+      "expected": "pending:physical_metric_denominator"
+    },
+    {
+      "id": "T11",
+      "claim": "external_comparison",
+      "overrides": {},
+      "expected": "separate_comparison_reported"
+    },
+    {
+      "id": "T12",
+      "claim": "external_comparison",
+      "overrides": {
+        "distinct_evaluator_authorship": false
+      },
+      "expected": "pending:distinct_evaluator_authorship"
+    },
+    {
+      "id": "T13",
+      "claim": "same_setting_replication",
+      "overrides": {
+        "same_test_period_and_reference": false
+      },
+      "expected": "pending:same_test_period_and_reference"
+    },
+    {
+      "id": "T14",
+      "claim": "same_setting_replication",
+      "overrides": {
+        "exact_model_build": false
+      },
+      "expected": "pending:exact_model_build"
+    },
+    {
+      "id": "T15",
+      "claim": "same_setting_replication",
+      "overrides": {
+        "same_outcome_metric": false
+      },
+      "expected": "pending:same_outcome_metric"
+    },
+    {
+      "id": "T16",
+      "claim": "same_setting_replication",
+      "overrides": {},
+      "expected": "candidate_for_setting_replication_review"
+    }
+  ]
+}
