@@ -1,0 +1,207 @@
+{
+  "schema_version": "0.1.0",
+  "reviewed_on": "2026-12-10",
+  "source_main": "5a992b93b68ff128e45ea21f2fa84ceb911510ef",
+  "status": "research_design",
+  "scope": "冻结到发行版或标签的真实候选，项目内部候选 ID 不充当正式分类号。准入字段均为拟处置。",
+  "cases": [
+    {
+      "case_id": "P08A-01",
+      "title": "Multi-Sensor High-Throughput Phenotyping Dataset of Hydroponic Lettuce under Variable Fertigation Conditions",
+      "release": "v1，2026-06-19",
+      "persistent_id": "10.5281/zenodo.20759414",
+      "asset_role": "实验观测及衍生数据",
+      "physical_access": "open_declared",
+      "rights_label": "CC BY 4.0",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "先验证归属、署名、更改说明及文件级权利，再允许内部非敏感 QA。另行审批训练、评测和再分发动作。",
+      "candidate_grains": ["plot × visit", "plant × visit", "leaf × visit", "treatment"],
+      "focus": "纵向跨传感器、跨粒度与植物生理/农业表型的编目边界",
+      "sample_plan": "经预算确认后固定 IoT4Lettuce.zip（发布页 39.1 GB）。先核验包目录或取得提供方受支持的子集，再抽至少 2 株、2 次测量，人工复核跨模态链接及缺失。在包内已公布主键和同层证据核清前保留未对齐。",
+      "observed": "发布者记录确认 42 天、45 株及 plot/plant/leaf 层级，列出 RGB、点云、多光谱、参考性状，公开下载按钮、文件 MD5 和 CC BY 4.0。",
+      "not_verified": "文件未下载，原生主键、配准范围、包内权利、每个性状的观测粒度均待核。",
+      "evidence": [
+        {"source_id": "08A-S01", "url": "https://zenodo.org/records/20759414", "locator": "Description；Files；Rights", "claim": "作者发布版本、已宣布观测内容及档案级授权"}
+      ]
+    },
+    {
+      "case_id": "P08A-02",
+      "title": "PRMI: A dataset of minirhizotron images for diverse plant root study",
+      "release": "2022-02-04 版本",
+      "persistent_id": "10.5061/dryad.2v6wwpzp4",
+      "asset_role": "图像观测与人工标注",
+      "physical_access": "open_declared",
+      "rights_label": "Dryad 平台数据适用 CC0 1.0",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "内部 QA 前复核该发行包和第三方内容，保留学术署名与引用。未经验收不发布衍生物。",
+      "candidate_grains": ["site × tube × depth × visit × image", "image-level label", "mask × image"],
+      "focus": "根系成像、图像级弱标与像素级人工掩膜，以及纵向管位泄漏",
+      "sample_plan": "固定 PRMI_official.zip（发布页 9.75 GB）和 README。匹配至少 20 个已标注根影像与像素级掩膜，同时尝试覆盖仅有图像级标签的记录。至少检查 2 个真实采集组。以 README 核实采集组字段，标识不可解析时暂停划分。",
+      "observed": "Dryad 数据页报告 6 个物种、图像级标签和手工二值掩膜子集，给出文件清单。Dryad 原始再利用指南说明数据平台 CC0。",
+      "not_verified": "未下载文件或 README，未审计掩膜、实际样本计数或组键。",
+      "evidence": [
+        {"source_id": "08A-S02", "url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.2v6wwpzp4", "locator": "Data files；Abstract；Usage notes", "claim": "文件可获取声明、标签与科学语境"},
+        {"source_id": "08A-S03", "url": "https://datadryad.org/help/guides/reuse", "locator": "Understanding usage rights", "claim": "Dryad 数据平台 CC0"}
+      ]
+    },
+    {
+      "case_id": "P08A-03",
+      "title": "NEON Plant presence and percent cover",
+      "release": "DP1.10058.001 RELEASE-2026",
+      "persistent_id": "10.48443/9g4s-hq52",
+      "asset_role": "观测型野外监测",
+      "physical_access": "authenticated_download_declared",
+      "rights_label": "NEON 政策要求新下载按 CC BY 4.0，变更前取得的存量仍按取得时 CC0；敏感数据保护继续适用",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "仅植物出现及盖度候选，保留源端已模糊化字段，不推定数据包括受保护内容的使用许可。",
+      "candidate_grains": ["site × plot × subplot scale × visit", "event × taxon"],
+      "focus": "获取时间与许可证版本、比例尺度、无法采样与检测不到的区分",
+      "sample_plan": "账户条件满足后固定 2020–2024 期间一个已发布 site-month 中的 div_1m2Data 与 div_10m2Data100m2Data。计划记录选择依据和实际数量；保留采样与鉴定质量字段，排除凭证与组织实物交付。",
+      "observed": "源站索引发布页给出 1 平方米盖度和更大子样方出现数据，描述不可采样、鉴定史与敏感信息公开口径。NEON 最新数据公告和官方指南给出账户、授权变更。",
+      "not_verified": "未登录、未下载，样本状态和字段值待核。源站开放元数据的浏览工具直接渲染仅得到需 JavaScript 的页面，发布说明来自发布者页面的索引正文。",
+      "evidence": [
+        {"source_id": "08A-S04", "url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026", "locator": "Release；Abstract；Additional Information；Issue Log", "claim": "发行 DOI、测量尺度、去精度与质量字段"},
+        {"source_id": "08A-S05", "url": "https://www.neonscience.org/data-samples/data-notifications", "locator": "NEON Data Logins Now Required, Data License Updated", "claim": "下载需要账户、CC BY 政策"},
+        {"source_id": "08A-S06", "url": "https://www.neonscience.org/impact/observatory-blog/getting-started-what-new-users-should-know-about-neon-data", "locator": "What should users know about downloading and citing NEON data?；Do users need to log in to use or download NEON data?", "claim": "历史获取日期与授权的区别"}
+      ]
+    },
+    {
+      "case_id": "P08A-04",
+      "title": "CVPPP 2017 Leaf Segmentation and Counting Challenges",
+      "release": "2017 LSC/LCC challenge release",
+      "persistent_id": "https://www.plant-phenotyping.org/CVPPP2017-challenge",
+      "asset_role": "挑战评测包，含植物图像与标注",
+      "physical_access": "registration_declared",
+      "rights_label": "CVPPP 2017 Challenge Terms and Conditions",
+      "proposed_data_disposition": "deny",
+      "purpose_limit": "拒绝将此挑战发布用于项目通用训练或数据再分发，保留公开证明链接与事实题录。",
+      "candidate_grains": ["challenge package", "subset", "image and label"],
+      "focus": "资产交付角色、挑战用途、再分发和上游派生来源",
+      "sample_plan": "仅用发布说明和由项目构造的权限字段执行放行/拒绝负例，不访问挑战数据。用挑战页面的 A4 衍生记录检查来源关系。",
+      "observed": "组织方条款限于生成指定挑战的提交，历史注册流程需表单。挑战资料明确 A4 来自 Aberystwyth 上游发布。",
+      "not_verified": "未注册、未取文件，当前下载有效性及 A4 上游独立许可未作为该挑战包许可核实。",
+      "evidence": [
+        {"source_id": "08A-S07", "url": "https://www.plant-phenotyping.org/CVPPP2017-challenge", "locator": "How to participate；About the data；Challenge Terms and Conditions", "claim": "挑战登记、标注描述、派生源及用途限制"},
+        {"source_id": "08A-S08", "url": "https://www.plant-phenotyping.org/datasets-terms-and-conditions", "locator": "Terms and Conditions，3–4、7–9", "claim": "通用发行条款适用范围可能不同，保留来源相异性"}
+      ]
+    },
+    {
+      "case_id": "P08A-05",
+      "title": "MIMIC-CXR Database",
+      "release": "2.1.0，2024-07-23",
+      "persistent_id": "10.13026/4jqj-jw95",
+      "asset_role": "临床图像与报告，仅公开题录",
+      "physical_access": "credentialed_declared",
+      "rights_label": "PhysioNet Credentialed Health Data License / DUA 1.5.0",
+      "proposed_data_disposition": "deny",
+      "purpose_limit": "本试点仅登记公开事实题录与版本链接。当前试点状态不取得载荷，不进入公开评测或训练。",
+      "candidate_grains": ["dataset metadata", "study × image and report (declared only)"],
+      "focus": "可检索题录、去标识声称、个人授权和开放文件的区别",
+      "sample_plan": "只检查目录标示的访问条件、临床影像和报告内容描述。不注册、申请、下载或复制任何样例。",
+      "observed": "官方版本页给出个人凭证、所要求的 CITI 培训及签署 DUA 后方能访问文件。官方描述指影像与报告通过检查级标识关联。",
+      "not_verified": "未检查载荷、去标识质量或项目特定训练授权。此条未作数据可用判决以外的法律结论。",
+      "evidence": [
+        {"source_id": "08A-S09", "url": "https://physionet.org/content/mimic-cxr/2.1.0/", "locator": "Methods；Usage Notes；Access Policy；License (for files)；Data Use Agreement；Files", "claim": "版本、配对语义和凭证及 DUA"}
+      ]
+    },
+    {
+      "case_id": "P08A-06",
+      "title": "FORMICA_VEG - Vegetation surveys along edge-to-core transects in open and dense forests",
+      "release": "1.6，2026-01-22",
+      "persistent_id": "10.15468/be9pwc",
+      "asset_role": "野外观测与采样事件目录",
+      "physical_access": "open_declared",
+      "rights_label": "CC0 1.0",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "仅项目内部实测候选，先冻结发布版本，保留敏感字段的源端处理；下载时确认数据包级许可。",
+      "candidate_grains": ["transect × survey event", "event × taxon occurrence"],
+      "focus": "DwC-A 的采样事件/物种记录层级，一对多可审计链接、生态调查与机会记录边界",
+      "sample_plan": "固定 1.6 版 GBIF 注册及发布端 archive。仅当包内元数据确认 1.6 后解读，保存 EML、meta.xml、哈希和 Join cardinality。检查所有 event 与 occurrence 键，在人工层抽至少 10 个事件并覆盖 2 个样带（样带键需源证据）。",
+      "observed": "GBIF 注册页展示 1.6 版引用、DwC-A 下载端点、125 个采样事件和 4,159 条已验证的出现记录，以及 CC0。",
+      "not_verified": "发布者 IPT 版本正文未由浏览工具取回，包未下载，事件数和表内关系未复算。可变下载端点与注册版本是否一致待核。",
+      "evidence": [
+        {"source_id": "08A-S10", "url": "https://www.gbif.org/dataset/93fb6063-1eb7-463b-abbb-95d828147d19", "locator": "Description；Licence；GBIF registration details/Endpoints；Citation", "claim": "发布者在 GBIF 注册的版本、授权、样方范围和 DwC-A"},
+        {"source_id": "08A-S11", "url": "https://www.gbif.org/data-quality-requirements-sampling-events", "locator": "eventID；parentEventID；samplingEffort", "claim": "事件日粒度、链接与采样上下文的质量判据"}
+      ]
+    },
+    {
+      "case_id": "P08A-07",
+      "title": "OpenNeuro Balloon Analog Risk-taking Task",
+      "release": "ds000001 1.0.0",
+      "persistent_id": "10.18112/openneuro.ds000001.v1.0.0",
+      "asset_role": "人类 fMRI 许可证据冲突，仅公开题录和证据",
+      "physical_access": "payload_not_verified",
+      "rights_label": "同一标签 dataset_description.json: CC0；README: PDDL v1.0",
+      "proposed_data_disposition": "conflict",
+      "purpose_limit": "资产的单值许可继续排除出正式发布和数据加工。至多保留公开事实题录、冲突本身和来源。",
+      "candidate_grains": ["dataset snapshot", "two scope-matched provenance records"],
+      "focus": "继承 ev-0059，检验同版本证据冲突、单值许可拒绝写入",
+      "sample_plan": "以两个精确标签路径作事实输入，将拟写入已确认 license_text 的操作作为负例；模拟收到权利方澄清后才重新评估，不构造澄清结果。",
+      "observed": "本轮分别打开并复核两个精确标签源文件，dataset_description.json 声称 CC0，README 声称 PDDL v1.0；与 Phase 07-A ev-0059 一致。",
+      "not_verified": "未解决双方条款的优先级，未下载影像，当前平台一般政策不能替代版本权利澄清。",
+      "evidence": [
+        {"source_id": "08A-S12", "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/dataset_description.json", "locator": "License；DatasetDOI", "claim": "同一标签描述文件写 CC0"},
+        {"source_id": "08A-S13", "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/README", "locator": "Public Domain Dedication and License v1.0 段", "claim": "同一标签 README 写 PDDL v1.0"}
+      ]
+    },
+    {
+      "case_id": "P08A-08",
+      "title": "USGS Simulated rangewide big sagebrush regeneration estimates and relationships with abiotic variables",
+      "release": "2021-04-28 USGS Data Release",
+      "persistent_id": "10.5066/P9MB2QB8",
+      "asset_role": "生态过程模拟与回归预测，区分场景",
+      "physical_access": "download_not_verified",
+      "rights_label": "USGS 页面标记 CC0 1.0",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "用于研究仿真与预测的元数据验证；不能当作某时空单元真实观测的训练标签。",
+      "candidate_grains": ["grid × climate scenario × projection period × process model", "grid × climate scenario × period × regression model"],
+      "focus": "同一正式发布包含过程模型与回归模型输出，区分两种空间范围及历史/未来场景",
+      "sample_plan": "后续固定 NetCDF 单变量及一个不含敏感坐标的聚合网格子集，核验模型标识、情景、适用范围、单位、分辨率与时间区间。用伪造的历史实测标注当负例。",
+      "observed": "USGS 题录确认版本 DOI、NetCDF、CC0、自然植被过程模型和恢复播种回归模型的输出，列出历史和 RCP 场景、时间段和栅格分辨率。",
+      "not_verified": "DOI 落地页未由浏览工具取回，未检查载荷及变量名、外部验证和独立 AI 模型预测。",
+      "evidence": [
+        {"source_id": "08A-S14", "url": "https://www.usgs.gov/data/simulated-rangewide-big-sagebrush-regeneration-estimates-and-relationships-abiotic-variables", "locator": "发布日、摘要模型 (i)/(ii)、Rights", "claim": "实际研究发布、模拟和预测组件、CC0"}
+      ]
+    },
+    {
+      "case_id": "P08A-09",
+      "title": "ESA WorldCover 10 m 2021 v200",
+      "release": "v200，2022-10-28 发布，基准年 2021",
+      "persistent_id": "10.5281/zenodo.7254221",
+      "asset_role": "AI 分类预测与规则融合后的地表覆盖地图",
+      "physical_access": "open_declared",
+      "rights_label": "官方数据获取页声明产品适用 CC BY 4.0",
+      "proposed_data_disposition": "conditional",
+      "purpose_limit": "在核定版本、引用与署名要求后用于检查 AI 输出的证据类型。输入质量图层、分类地图与独立参照各自办理准入。",
+      "candidate_grains": [
+        "3° × 3° delivery tile",
+        "2021 pixel × 11-class map",
+        "per-pixel InputQuality indicators"
+      ],
+      "focus": "生态专题的独立机器学习预测案例。区分模型分类、后处理、输入质量指标和独立验证；学习标签不充当现场观测。",
+      "sample_plan": "核定一个官方 Map 分片，登记固定版本、tile ID、栅格坐标系和 SHA-256。查证标签字典、NoData、Map 与 InputQuality 字段和判别层级。演练把 Map 或 InputQuality 错充独立真值的负例。",
+      "observed": "官方手册 2.1 节记录 CatBoost 分类预测后应用专家规则；发布档案固定 v200，产品页描述两个图层、下载入口与许可。",
+      "not_verified": "未取件分片或独立验证样本。生产商公布的独立验证结果不替代本项目的地块/图幅误差复核。",
+      "evidence": [
+        {
+          "source_id": "08A-S15",
+          "url": "https://zenodo.org/records/7254221",
+          "locator": "Version v200；Description；Files",
+          "claim": "固定版本、DOI 与交付文件"
+        },
+        {
+          "source_id": "08A-S16",
+          "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf#page=9",
+          "locator": "§2.1 算法；§3.3 产品内容；§6 验证",
+          "claim": "CatBoost 预测与规则融合、Map 与 InputQuality 的含义"
+        },
+        {
+          "source_id": "08A-S17",
+          "url": "https://esa-worldcover.org/en/data-access",
+          "locator": "License；Data download；Product Validation Report",
+          "claim": "官方 CC BY 4.0 释义、分片渠道和独立验证范围"
+        }
+      ]
+    }
+  ]
+}
