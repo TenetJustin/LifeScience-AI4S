@@ -1,0 +1,122 @@
+id	publisher	edition	url	locator	claim
+CL-OBS	HL7	R4 4.0.1	https://hl7.org/fhir/R4/observation-definitions.html	Observation.referenceRange	Observation 模型分别保留观察项目、结果、参考区间和缺失原因。
+CL-COND	HL7	R4 4.0.1	https://hl7.org/fhir/R4/condition-definitions.html	Condition.verificationStatus	诊断和健康状况可以记录确认状态及临床阶段，状态不能推断为已证实。
+CL-DX	HL7	R4 4.0.1	https://hl7.org/fhir/R4/diagnosticreport-definitions.html	DiagnosticReport.result	诊断报告引用独立观察结果，可与成像、标本和结论关联。
+CL-IMG	HL7	R4 4.0.1	https://hl7.org/fhir/R4/imagingstudy-definitions.html	ImagingStudy.series.instance	成像检查、系列和图像实例属于不同层级。
+CL-SPEC	HL7	R4 4.0.1	https://hl7.org/fhir/R4/specimen-definitions.html	Specimen.collection	标本、采集及受检主体分别建模，可按来源追溯结果。
+CL-PR	HL7	R4 4.0.1	https://hl7.org/fhir/R4/procedure-definitions.html	Procedure.performed	实际医疗操作可记录发生时间、结局和相关报告。
+CL-ENC	HL7	R4 4.0.1	https://hl7.org/fhir/R4/encounter-definitions.html	Encounter.period	就诊有时间段与状态，可链接实际参与者及诊断和服务。
+CL-MED	HL7	R4 4.0.1	https://hl7.org/fhir/R4/medicationadministration-definitions.html	MedicationAdministration.effective	用药实际给药事件及其时间独立于处方请求。
+CL-QR	HL7	R4 4.0.1	https://hl7.org/fhir/R4/questionnaireresponse-definitions.html	QuestionnaireResponse.item.answer	保留问卷回答、访谈或表单上下文及项目定义。
+CL-AE	HL7	R4 4.0.1	https://hl7.org/fhir/R4/adverseevent-definitions.html	AdverseEvent.suspectEntity	不良事件和疑似相关对象可分别记录，事件出现不等同于因果成立。
+CL-FAM	HL7	R4 4.0.1	https://hl7.org/fhir/R4/familymemberhistory-definitions.html	FamilyMemberHistory.relationship	亲属关系与其疾病史可以链接至患者，但明确来源和状态。
+CL-E9	ICH	E9(R1) 2019	https://database.ich.org/sites/default/files/E9-R1_Step4_Guideline_2019_1203.pdf	intercurrent events	临床试验结局的估计目标需要定义治疗、群体、结局变量、伴发事件处理和总体汇总。
+CL-E2A	ICH	E2A 1994	https://database.ich.org/sites/default/files/E2A_Guideline.pdf	Serious Adverse Event	药物安全报告区分事件、反应和严重性。
+CL-ICF	WHO	国际功能分类入口	https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health	functioning and disability	功能状态、有活动和参与背景的限制及环境因素可作为配套观测口径。
+CL-GROW	WHO	儿童生长标准	https://www.who.int/tools/child-growth-standards/standards	Length/height-for-age	儿童生长指标按年龄与身长等标准口径解释。
+CL-CDC	CDC	2024 Field Epidemiology Manual	https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html	person, place, and time	监测和流行病描述需要人、地和时间语境及可比较的记录口径。
+CL-CDC-FREQ	CDC	Principles of Epidemiology 第三版	https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html	Incidence proportion	发病比例、发病率、患病率的时间及分母含义有别。
+CL-TUM	NCI	癌症分期说明	https://www.cancer.gov/about-cancer/diagnosis-staging/staging	TNM staging system	肿瘤分期可区分原发肿瘤、区域淋巴结和远处转移，按具体系统版本记录。
+CL-CT	美国国立医学图书馆	ClinicalTrials.gov 数据元素	https://clinicaltrials.gov/policy/protocol-definitions	Primary Outcome Measure	试验的结局指标、测量时间和研究臂独立表述。
+CL-SEER	NCI	2025 SEER 手册	https://seer.cancer.gov/manuals/2025/	SEER Program Coding and Staging Manual	肿瘤登记的病例和分期字段依赖诊断年份及手册版本。
+CL-GENE	ClinGen	Sequence Variant Interpretation	https://clinicalgenome.org/working-groups/sequence-variant-interpretation/	Sequence Variant Interpretation	变异解释有审查标准和适用范围，证据级别与个体实际临床表型有别。
+CL-EF	OBO Foundry	HPO 条目库	https://obofoundry.org/ontology/hp.html	phenotypic abnormalities	HPO 提供人体表型异常术语，术语本身不能认定患者发生该表型。
+CL-LOINC	Regenstrief	LOINC Term Basics	https://loinc.org/kb/users-guide/loinc-term-basics/	Component	检验术语需区分分析物、性质、时间、样本、标尺与方法。
+RX-ACT	EMBL-EBI	ChEMBL 官方工作簿 FAQ	https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/chembl-data-questions	standard_value	生物活性结果的标准类型、数值、关系和单位可分列，具体语义取决于试验类型。
+RX-TGT	EMBL-EBI	ChEMBL Web Services	https://www.ebi.ac.uk/chembl/api/data/docs	target	药物化学信息服务分开组织靶标、配体、试验与活性结果。
+RX-CHBI	EMBL-EBI	ChEBI About	https://www.ebi.ac.uk/chebi/about	chemical entities	化学实体有可追踪的标识和命名，化学身份可与活性记录分离。
+RX-STRUCT	wwPDB	归档下载说明	https://www.wwpdb.org/download/downloads	structure factors	坐标、实验支持和验证报告可分别访问，需用结构条目及版本关联。
+RX-LABEL	FDA	药物标签 API	https://open.fda.gov/apis/drug/label/	clinical pharmacology	药品标签包含临床药理、说明和版本化文本条目，标签记录缺少个体时点观测。
+RX-FAERS	FDA	药物不良事件 API	https://open.fda.gov/apis/drug/event/	adverse event	药物不良事件报告可作为报告记录使用，不能从报告数量推断发生率。
+RX-Q1A	ICH	Q1A(R2) 2003	https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf	shelf life	稳定性研究围绕同一产品与批次、时间、储存条件和可接受属性。
+RX-Q6A	ICH	Q6A 1999	https://database.ich.org/sites/default/files/Q6A%20Guideline.pdf	acceptance criteria	药品规格包括试验、分析方法及接受标准，规格与某批结果分开。
+RX-CPIC	CPIC	CPIC Guidelines	https://cpicpgx.org/guidelines/	CPIC guidelines	药物-基因证据与处方指导有可追踪版本，指南并不含个体药物响应。
+AG-MIAPPE	MIAPPE v1.1	MIAPPE 官方规范	https://www.miappe.org/	observed variable	植物表型研究区分研究、试验材料、环境和受定义的观测变量。
+AG-FAO	FAO	FAOSTAT 术语与定义	https://www.fao.org/faostat/en/#definitions	FAOSTAT	农业汇总数据有统计要素和定义，门户首页本身只支持资源定位。
+AG-AQUA	USDA NASS	2023 Census of Aquaculture	https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Census_of_Aquaculture/	production volume and methods	养殖普查包含产量、生产、用水面积与销售的农业统计语境。
+AG-WOAH	WOAH	WAHIS 说明	https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/world-animal-health-information-system/	World Animal Health Information System	动物疾病监测资料按报告和范围登记，不能从门户推断个体兽医病例。
+AG-GBIF	GBIF	Sampling event data requirements	https://www.gbif.org/data-quality-requirements-sampling-events	sampling effort	调查事件、采样努力和出现记录的语义不同。
+AG-DWC	TDWG	Darwin Core terms	https://dwc.tdwg.org/terms/	samplingProtocol	明确事件、标本、出现记录、鉴定和测量的稳定标准字段。
+AG-FAIR	W3C	PROV-O 2013	https://www.w3.org/TR/prov-o/	wasDerivedFrom	出处中的实体、活动、人员及派生关系可追踪，不能把推断结果标识为原始事实。
+FOOD	USDA ARS	FoodData Central data documentation	https://fdc.nal.usda.gov/data-documentation	Foundation Foods	FDC 区分食品条目来源、产品类型和成分资料粒度。
+FOOD-FDA	FDA	Food traceability rule	https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods	Key Data Elements	食品链的事件和关键追溯字段是事实观测之外的可追踪关系。
+FOOD-EFSA	EFSA	FoodEx2	https://www.efsa.europa.eu/en/data/data-standardisation	FoodEx2	食品、采样与编码语境可标准化，分类码不能推断实测含量。
+BIO-ISA	ISA Commons	ISA specifications	https://isa-specs.readthedocs.io/en/latest/isamodel.html	Study	调查项目、研究和实验产物可以以不同层次建立证据链。
+BIO-OBI	OBI	Ontology for Biomedical Investigations	https://obi-ontology.org/	Ontology for Biomedical Investigations	生物医学研究术语将研究过程和证据对象分开表示。
+BIO-MIXS	Genomic Standards Consortium	MIxS 文档	https://genomicsstandardsconsortium.github.io/mixs/	environmental packages	MIxS 提供公共科学样本来源与上下文结构。
+BIO-NCBI	NCBI	Taxonomy	https://www.ncbi.nlm.nih.gov/taxonomy	Taxonomy	分类术语和条目身份能定位专业对象，本身没有自然观察或实测记录。
+BIO-CL	OBO Foundry	Cell Ontology	https://obofoundry.org/ontology/cl.html	cell types	细胞类型术语与状态观察以及病理归属是不同信息。
+BIO-IMGT	IMGT	免疫遗传学资源说明	https://www.imgt.org/	Immunogenetics	术语描述可用于免疫遗传身份和注释的语境核对。
+BIO-HCA	Human Cell Atlas	一级元数据	https://data.humancellatlas.org/metadata/tier-1	Donor	供体、样本及组织信息可与细胞观测逐层关联。
+BIO-BIA	EMBL-EBI	REMBI 介绍	https://www.ebi.ac.uk/bioimage-archive/rembi-help/	Recommended Metadata	生物图像与研究、样本、采集及分析元数据相联系。
+METHOD-EDAM	EDAM 官方	公开术语规范	https://edamontology.org/	Topic	科学主题、数据、文件格式和操作可以分别表示。
+METHOD-RO	Research Object	Workflow Run RO-Crate profiles	https://www.researchobject.org/workflow-run-crate/	Workflow Run RO-Crate	工作流运行的实际输入、输出和上下文与静态工作流定义有别。
+METHOD-NWB	Neurodata Without Borders	NWB data standards	https://www.nwb.org/	electrophysiology	神经生理标准区分电生理、光学生理及相关观察信息。
+METHOD-LAB	Jon M. Laurent 等	论文 2407.10362v3	https://arxiv.org/abs/2407.10362	biology research	论文题录支持科研任务评测语境，无法单独核验真实执行日志。
+METHOD-GEO	ImageCLEF / LifeCLEF	GeoLifeCLEF 2024	https://www.imageclef.org/node/317	Predicting plant species composition	比赛是对植物组成预测方法的评测，野外出现观测是另一种交付。
+GENE-VCF	GA4GH	VCF 4.3	https://samtools.github.io/hts-specs/VCFv4.3.pdf	Variant Call Format	参考坐标、等位基因、样本基因型和质量是不同层面的记录。
+GENE-SRA	NCBI	SRA Metadata	https://www.ncbi.nlm.nih.gov/sra/docs/submitmeta/	EXPERIMENT	测序档案区分项目、样本、实验和运行。
+GENE-GFF	Sequence Ontology	GFF3 规范主线	https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md	seqid	区段特征有参考序列、坐标和父子关系，与原始测序信号不同。
+ECO-TRY	TRY Initiative	Version 7	https://www.try-db.org/TryWeb/Home.php	plant trait	标准化植物性状具有物种、观测情境及量纲。
+ECO-IUCN	IUCN	Red List Process	https://www.iucnredlist.org/assessment/process	assessment	风险判断需保留评估范围、日期、证据和标准。
+ECO-NEON	NEON	数据产品体系	https://www.neonscience.org/data-collection	site	生态采集的站点、时间与测量对象应有可定位语境。
+ECO-MOVE	Movebank	Movebank Data Model	https://www.movebank.org/cms/movebank-content/movebank-data-model	deployment	动物身份、标签部署和定位事件分别建模。
+CL-LOINC-AX	LOINC	LOINC Knowledge Base	https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/	Component	检验术语通过分析物、样本、时间及标尺等轴区分。
+CL-GENE-PAPER	ACMG/AMP	Richards et al. 2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/	variant of uncertain significance	遗传变异需按证据分为致病、可能致病、意义不明等类别。
+CL-CT-API	NIH	ClinicalTrials.gov API 2.0	https://clinicaltrials.gov/data-api/about-api	study data	试验注册字段和研究原始数据具有不同访问语境。
+CL-CT-HL7	HL7	R4 4.0.1	https://hl7.org/fhir/R4/researchstudy-definitions.html	ResearchStudy.arm	研究臂、研究目的与结局目标在研究模型中有界定。
+CL-SEER-SITE	NCI	SEER staging sources	https://seer.cancer.gov/tools/staging/	staging	肿瘤登记分期依数据年份、临床和病理口径判断。
+CL-CDC-FIELD	CDC	Field Epidemiology Manual	https://www.cdc.gov/field-epi-manual/php/chapters/collecting-data.html	surveillance	流行病学资料获取需要区分监测和针对性研究。
+RX-ACT-API	EMBL-EBI	ChEMBL 公共数据 API 结构	https://www.ebi.ac.uk/chembl/api/data/activity/schema.json	standard_value	活性观测的标准结果字段可机器定位。
+RX-TGT-API	EMBL-EBI	ChEMBL 公共数据 API 结构	https://www.ebi.ac.uk/chembl/api/data/target/schema.json	target_chembl_id	靶标身份可与活性、试验、化合物标识分开。
+RX-RCSB	RCSB PDB	Data API	https://data.rcsb.org/	structure	实验及计算结构库的结构身份和证据粒度可回查。
+RX-LAB-API	FDA	药物标签 API 字段	https://open.fda.gov/fields/druglabel_reference.json	clinical_pharmacology	药品标签具有临床药理和制剂描述信息，不能据此推断个体用药结果。
+RX-CPIC-API	CPIC	CPIC API	https://api.cpicpgx.org/	gene	药物与遗传证据存在结构化数据库和版本入口，决策规则要回查原指南。
+AG-MIAPPE-GIT	MIAPPE	v1.1 公开规范	https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.1/MIAPPE_Checklist-Data-Model-v1.1.tsv	Observation unit	标准的植物表型观察单元与测量变量及材料分别表达。
+AG-MIAPPE-PAPER	MIAPPE	Papoutsoglou et al. 2020	https://pmc.ncbi.nlm.nih.gov/articles/PMC7317793/	observation unit	植物表型观察单元和变量在研究级描述中需要明确。
+BIO-MIXS-GIT	Genomic Standards Consortium	MIxS 官方存储库	https://raw.githubusercontent.com/GenomicsStandardsConsortium/mixs/main/README.md	MIxS	相关样本及测序资料适用 GSC 官方上下文元数据结构。
+BIO-NCBI-HELP	NCBI	Taxonomy database documentation	https://www.ncbi.nlm.nih.gov/books/NBK53758/	taxonomy	公共分类数据库提供物种命名和层级标识。
+BIO-BIA-HELP	EMBL-EBI	BioImage Archive	https://www.ebi.ac.uk/bioimage-archive/rembi/	REMBI	采集、图像和分析记录须给出资料层级与版本。
+METHOD-EDAM-GIT	EDAM	EDAM 本体 OWL 主线	https://raw.githubusercontent.com/edamontology/edamontology/main/EDAM.owl	<rdfs:label>Topic</rdfs:label>	文献主题、数据、格式和操作是不同命名空间。
+ECO-MOVE-HELP	Movebank	Data model	https://www.movebank.org/cms/movebank-content/movebank-data-model	animal	动物、标签和部署记录用于组织追踪事件。
+RX-M10	ICH	M10 2022	https://database.ich.org/sites/default/files/M10_Guideline_Step4_2022_0524.pdf	Lower Limit of Quantification	药代生物分析声明应区分定量限、标准曲线及验证，允许区分无法定量和零值。
+RX-PK-FDA	FDA	Population Pharmacokinetics Guidance	https://www.fda.gov/media/128793/download	population pharmacokinetic	药代群体模型及其验证不是样本浓度观测。
+RX-SPL	NLM	DailyMed Web Services v2	https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm	SPL	标签版本有 SPL 标识，标签信息的性质是规范和声明。
+RX-PGX	FDA	Table of Pharmacogenomic Biomarkers in Drug Labeling	https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling	Pharmacogenomic Biomarkers	监管标签含带适应证和证据限制的药物遗传标志物信息。
+BIO-REM-PAPER	Nature Methods	Sarkans et al. 2021	https://pmc.ncbi.nlm.nih.gov/articles/PMC8606015/	Recommended Metadata for Biological Images	REMBI 在图像归档的上下文区分研究、样本、采集及分析语境。
+MTH-CONSORT	CONSORT	CONSORT 2025	https://www.consort-spirit.org/	randomised	随机试验报告规范的对象是研究设计、结果与比较语境。
+CL-GENE-FHIR	HL7	FHIR R4 Genomics	https://hl7.org/fhir/uv/genomics-reporting/	variant	FHIR 基因组报告区分变异观察与临床意义解释及治疗证据。
+GENE-HPRC	Human Pangenome Reference Consortium	HPRC Data	https://humanpangenome.org/data/	assembly	人类泛基因组项目公布组装、图谱等不同交付层。
+GENE-GWAS	EMBL-EBI	GWAS catalog summary statistics	https://www.ebi.ac.uk/gwas/docs/summary-statistics	Effect allele	关联汇总的效应等位、统计量与人群或性状语境可限定。
+GENE-ENCODE	ENCODE Project	Portal data organization	https://www.encodeproject.org/help/	assay	公共资料说明实验、样本和功能基因组输出的组织关系。
+MOL-RNA	RNAcentral	Documentation	https://rnacentral.org/help	non-coding RNA	非编码 RNA 条目有身份与分类注释，功能和结构依靠独立证据。
+MOL-PSI	HUPO PSI	Proteomics Standards Initiative	https://www.psidev.info/	mzML	原始谱图、鉴定与定量可由专门格式表达。
+MOL-PX	ProteomeXchange	Submission docs	https://proteomexchange.github.io/submission/	proteomics	公共归档中原始数据及结果需各有命名和详细链接。
+MOL-UNIPROT	UniProt Consortium	UniProtKB documentation	https://www.uniprot.org/help/uniprotkb	sequence	条目级蛋白标识、序列和注释需要独立证据。
+MOL-PDB	wwPDB	PDBx/mmCIF User Guide	https://mmcif.wwpdb.org/docs/user-guide/	atom_site	结构条目位置、单位及结构实验字段有不同语义。
+MOL-MET	EMBL-EBI	MetaboLights	https://www.ebi.ac.uk/metabolights/	Metabolomics	代谢实验的光谱、研究上下文和代谢物观测有文献归档语境。
+MOL-RHEA	Rhea Consortium	Rhea help	https://www.rhea-db.org/help	chemical reactions	标准反应实体及反应计量与实际观察不同。
+CELL-REMBI	EMBL-EBI	REMBI 标准	https://www.ebi.ac.uk/bioimage-archive/rembi-help	REMBI	样本、图像、采集与分析需分别登记。
+CELL-ATLAS	EMBL-EBI	Expression Atlas	https://www.ebi.ac.uk/gxa/home	baseline	表达资源区分基线和差异比较。
+ORG-FAIR	PhysioNet	WFDB project	https://physionet.org/content/wfdb/10.7.0/	signals	生理信号档案须保留信号及参考的时间标记。
+ORG-MOVE	Movebank	Movebank data model help	https://www.movebank.org/cms/movebank-content/movebank-data-model	events	运动记录的事件、主体和部署可分别定位。
+ECO-RED	IUCN	Red List Categories and Criteria	https://www.iucnredlist.org/resources/categories-and-criteria	criteria	保育评估有类别、判据和评估语境。
+GENE-HPRC-PAPER	HPRC	A draft human pangenome reference (2023)	https://pmc.ncbi.nlm.nih.gov/articles/PMC10172123/	haplotype	泛基因组研究中已定相的多个参考组装及图表征是不同的研究交付。
+GENE-GWAS-SSF	EMBL-EBI	GWAS-SSF standard	https://raw.githubusercontent.com/EBISPOT/gwas-summary-statistics-standard/master/README.md	GWAS	汇总关联统计可使用单独的发布标准和字段字典。
+MOL-UNIPROT-TRAIN	EMBL-EBI	UniProt official training	https://www.ebi.ac.uk/training/online/courses/uniprot-exploring-protein-sequence-and-functional-info/	protein sequence	蛋白序列及功能信息具有不同数据字段与注释证据。
+MOL-MMCIF	wwPDB	PDBx/mmCIF v5 dictionary	https://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Categories/atom_site.html	Cartesian	原子坐标有结构、身份和坐标系含义。
+MOL-MET-TRAIN	EMBL-EBI	MetaboLights Quick Tour	https://www.ebi.ac.uk/training/online/courses/metabolights-quick-tour/	MetaboLights	代谢组学研究记录和结构化证据可在公共归档定位。
+MOL-RHEA-TRAIN	EMBL-EBI	Rhea Quick Tour	https://www.ebi.ac.uk/training/online/courses/rhea-quick-tour/	Rhea	反应知识库按反应和化学实体提供整理后的事实和来源。
+ECO-NEON-FLUX	NEON	Bundled data product DP4.00200.001	https://data.neonscience.org/data-products/DP4.00200.001	eddy covariance	碳通量可通过通量产品及来源形成独立定位。
+ECO-TREE	TreeBASE	官方归档	https://treebase.org/treebase-web/home.html	phylogenetic	系统发育树和支持比对的项目归档可追溯。
+ECO-TOX	US EPA	ECOTOX Knowledgebase	https://www.epa.gov/comptox-tools/ecotoxicology-ecotox-knowledgebase	ECOTOX	生态受体、化学介质、效应与生态毒理终点可沿原证据记录。
+ECO-PALEO	Paleobiology Database	PBDB Data Service 1.2	https://paleobiodb.org/data1.2/	occurrence	古生物出现记录按类群及采集位置、采集记录涉及的地质时段体现。
+CL-DX-RESULT	HL7	R4 4.0.1	https://hl7.org/fhir/R4/diagnosticreport-definitions.html	Element Id DiagnosticReport.result Definition	报告结果引用独立 Observation，其中可有一个或多个来源观察。
+GENE-ENCODE-PAPER	ENCODE Project Consortium	Expanded encyclopaedias (2020)	https://doi.org/10.1038/s41586-020-2493-4	ENCODE	实验共同谱系来自各样本类型和实验产物，注释层需区分推断。
+METHOD-EDAM-PAPER	EMBRACE / ELIXIR	Bioinformatics 2013	https://pubmed.ncbi.nlm.nih.gov/23479348/	bioinformatics operations, types of data, topics and formats	EDAM 保留操作、数据、主题及格式的不同表示。
+BIO-TAXON-NCBI	NCBI	Taxonomy browser	https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606	Taxonomy ID	自然分类条目可提供分类 ID 和命名依据，实际出现观察需其他证据。
+ECO-TOX-HELP	US EPA	ECOTOX User Guide	https://cfpub.epa.gov/ecotox/help.cfm	ECOTOX	生态毒理记录及效应描述可作为独立证据来源。
+MOL-RHEA-EBI	EMBL-EBI	About Rhea	https://www.ebi.ac.uk/chebi/rhea	chemical reactions	反应知识库可查询反应及参与实体的证据。
+MOL-MMCIF-X	wwPDB	PDBx/mmCIF 5	https://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Items/_atom_site.Cartn_x.html	_atom_site.Cartn_x	结构坐标量及其单位和坐标基准可定位到字典。
+MOL-RHEA-PAPER	Rhea Consortium	Rhea 2022	https://pmc.ncbi.nlm.nih.gov/articles/PMC8728268/	reaction knowledgebase	反应记录以有计量关系的化学实体组织，记录和实测流量有别。
+METHOD-EDAM-SEQ	EMBL-EBI	OLS EDAM ontology	https://www.ebi.ac.uk/ols4/ontologies/edam	EDAM	EDAM 官方本体索引提供名称和概念来源。格式、话题及数据依本体术语分别核验。

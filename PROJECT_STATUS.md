@@ -29,3 +29,7 @@
 ## M1 关卡与交接
 
 继承主线提交 5a992b93b68ff128e45ea21f2fa84ceb911510ef。工程检查已通过。独立科学审查待完成，项目负责人 G2 继续开放。重点回查同级边界、权威映射外延、未定跨动物映射和四腔队列版本。工作在独立分支提交审查，正式编码前继续使用版本化研究路径。 [M1 独立复核](11_validation/audit_reports/m1/README.md) · [未解决问题](11_validation/audit_reports/m1/open_review_items.json) · [执行记录](12_logs/codex_execution/m1/EXECUTION.md)
+
+## Phase 05 专业研究深化
+
+从 M1 已审查分支隔离继续。698 个 DREQ 均有逐项撰写的观测单位、定义、上下文和类型提案，含原规则生成的 490 项。249 项有重点原证解释，其余 449 项已定位支持范围，等待更细的专业证据复核。独立科学验收待定，G2 开放。 [研究登记](01_research/phase_05/specialist/) · [科学复核](11_validation/audit_reports/phase_05_specialist/) · [取证与执行](12_logs/codex_execution/phase_05_specialist/EXECUTION.md)
