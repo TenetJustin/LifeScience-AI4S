@@ -1,0 +1,61 @@
+{
+  "result": "passed_R01_scope_source_reuse_and_sibling_replay",
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "rule": "R01",
+  "candidate_fields_replayed": 29,
+  "patch_on_repository": "not_applied",
+  "sibling_categories_per_track": 3,
+  "published_boundary_cases": 10,
+  "empirically_qualified_mapping_cases": 0,
+  "synthetic_fixtures": {
+    "A_ONLY_GRAPH_ROOT_GRANULARITY": {
+      "A": "A00.01.01",
+      "E": "domain_candidate"
+    },
+    "BOTH_CROSS_THEME_TEXT": {
+      "A": "A00.01.02",
+      "E": "E00.01.02"
+    },
+    "SYNTHESIS_WITH_GRAPH_RENDER": {
+      "A": "A00.01.03",
+      "E": "E00.01.03"
+    },
+    "TOPICAL_OBSERVATION_ATLAS_IN_GRAPH_CONTAINER": {
+      "A": "domain_candidate",
+      "E": "domain_candidate"
+    },
+    "UNDIVIDABLE_MULTIDOMAIN_OBSERVATION_GAP": {
+      "A": "A00.01",
+      "E": "E00.01"
+    },
+    "INSEPARABLE_MIXED_CO_PRIMARY": {
+      "A": "A00.01",
+      "E": "E00.01"
+    },
+    "RESTORABLE_MIXED": {
+      "A": "consider_independent_components",
+      "E": "consider_independent_components"
+    },
+    "UNKNOWN_RECOVERY": {
+      "A": "hold_recovery_unverified",
+      "E": "hold_recovery_unverified"
+    },
+    "UNFIXED_RELEASE": {
+      "A": "hold_identity_unverified",
+      "E": "hold_identity_unverified"
+    },
+    "INDEX_RDF_SERIALIZATION": {
+      "A": "other_deliverable",
+      "E": "other_deliverable"
+    },
+    "UNRESOLVED_SCIENTIFIC_ROOTS": {
+      "A": "hold_scope_unverified",
+      "E": "hold_scope_unverified"
+    }
+  },
+  "prior_source_refs": 16,
+  "new_network_requests": 0,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

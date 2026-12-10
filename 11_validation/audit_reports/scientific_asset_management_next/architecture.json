@@ -1,0 +1,40 @@
+{
+  "task": "13.05",
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "version": "13.05-0.1.0-design",
+  "fixture_scope": "offline_synthetic_asset_write_and_governance",
+  "gates": {"G2": "open", "G3": "open"},
+  "phase07a": {
+    "research_schema": "0.1.0",
+    "historical_archive": "1.0.0",
+    "public_archive": "1.0.1-public",
+    "candidate_dataset_schema": "0.2.0-m1",
+    "external_dataset_shape": "Original datasets and M1 candidate datasets keep their own version and declared fields. Governance history is a separate record and must not be inserted as arbitrary fields.",
+    "primary_classification": "Existing M1 validation governs A/E independently. Publication requires the relevant formal registry and gate. This design cannot generate or approve a classification."
+  },
+  "layers": {
+    "asset": {"keys": ["asset_id", "source_namespace", "native_asset_key"], "write_boundary": "Evidence-backed internal identity, steward and aliases. A/E research views refer to the same identity without creating duplicate assets."},
+    "release": {"keys": ["asset_id", "release_id", "external_release_id", "manifest_sha256"], "write_boundary": "Immutable identity and component inventory, fixed authority evidence and audited predecessor. Current designation is a mutable pointer with history."},
+    "component": {"keys": ["asset_id", "release_id", "component_id", "sha256"], "write_boundary": "A distribution key is an access representation. An artifact component can own a pinned file role, size and SHA-256. An entrance or record locator never stands for its payload bytes."},
+    "governance_events": {"keys": ["event_id", "expected_revision", "observer", "evidence_id"], "write_boundary": "Append-only evidence and decisions. Metadata correction, withdrawal, signed scope, version promotion and lawful disposition have their own event records."}
+  },
+  "permissions": {
+    "scope_keys": ["asset_id", "release_id", "component_id", "action", "purpose", "principal", "environment", "recipient"],
+    "actions": ["publish_metadata", "obtain_payload", "train", "evaluate", "redistribute_payload", "release_output"],
+    "per_role_actions": {"metadata_record": ["publish_metadata"], "payload_file": ["obtain_payload", "train", "evaluate", "redistribute_payload", "release_output"]},
+    "conditions": "Exact same operation and component, publisher rights, access authorization and conditions, outcome range and current validity. Unknown cannot be promoted. On publishing derived outputs, verify every used source identity and independent output and surviving obligations."
+  },
+  "transitions": {
+    "register_asset": "Register same-provider identity once. Preserve original identifiers and evidence.",
+    "register_release": "Check authoritative external release, unique component manifest, fixed byte evidence when available, same-asset parent and expected current revision. Reject partial writes and preserve old release.",
+    "record_permission": "Append scoped and time-bounded review evidence; new intent, rights, release, component or validity changes need their own decision.",
+    "correct_metadata": "Append old and new metadata snapshots and field-level corrections. File identity and history remain pinned.",
+    "withdraw": "Authorized publisher event targeting a release or a specific component. Keep lawful tombstone evidence, withhold the affected payload and mark known dependents for renewed review.",
+    "annotate_publication_update": "Attach article update to the citation with separate review; data status needs an authoritative data event."
+  },
+  "change_history": {"idempotency_key": "event_id plus canonical event body", "optimistic_concurrency": "expected_revision and verified predecessor compared before one atomic update", "superseded_release_use": "Separate fixed older release and still-valid operations where not withdrawn; no transfer of old permissions to new release.", "expected_failure_behavior": "No mutation of registered and historical objects when a write fails or needs evidence."},
+  "catalogue_boundary": "13.04 consumes a read-only projection of released metadata plus exact scoped status. The project records intake and governance decisions here. Discovery cannot make an asset eligible.",
+  "upstream": ["13.01 comparative cases", "Phase 07-A original and M1 candidate", "11.09 access governance", "11.10 fixity", "11.11 release delta", "11.12 lifecycle", "11.13 compliance", "12.11 AI-ready workflow", "12.13 provenance"],
+  "independent_acceptance": ["Confirm scope and named custodian before any access", "Replay frozen input evidence against schema and reference checks", "Test production atomicity, rollback, read projection and status propagation", "Independently review scientific and rights assertions", "Independently demonstrate byte preservation and restore for approved component types", "Keep engineering, scientific and project gate signoffs separately recorded"],
+  "sources": ["DCAT3", "PROVO", "OCFL11", "DATACITE-VERSION", "DATACITE-TOMBSTONE", "CROSSREF-UPDATES", "BAGIT"]
+}

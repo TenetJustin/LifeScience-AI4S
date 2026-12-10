@@ -1,0 +1,71 @@
+{
+  "version": "13.09-draft.1",
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "status": "read_only_design",
+  "operations": {
+    "catalog_search": {
+      "method": "GET",
+      "path": "/catalog/{snapshot}/records",
+      "required_query": [
+        "scheme"
+      ],
+      "optional_query": [
+        "node",
+        "q",
+        "edition",
+        "limit",
+        "cursor"
+      ],
+      "conditional_query": {
+        "scheme=A or E": [
+          "classification_version"
+        ],
+        "scheme=metadata": []
+      },
+      "available_modes": [
+        "A",
+        "E",
+        "metadata"
+      ]
+    },
+    "catalog_record": {
+      "method": "GET",
+      "path": "/catalog/{snapshot}/records/{record_id}",
+      "identity": [
+        "asset_id",
+        "release_id"
+      ]
+    },
+    "evidence_metadata": {
+      "method": "GET",
+      "path": "/catalog/{snapshot}/records/{record_id}/evidence",
+      "retained_fields": [
+        "source_id",
+        "release_id",
+        "component_id",
+        "public_locator",
+        "evidence_state"
+      ]
+    }
+  },
+  "query_stages": [
+    "freeze_catalog_and_policy_scope",
+    "authorize_visible_rows_and_fields",
+    "bind_scheme_and_classification_version",
+    "filter_visible_fields",
+    "order_stably",
+    "project_results_and_facets",
+    "emit_next_cursor_as_applicable"
+  ],
+  "cursor_binding": [
+    "snapshot",
+    "read_policy_revision",
+    "requester_scope",
+    "scheme",
+    "classification_version",
+    "normalized_filters",
+    "last_visible_key"
+  ],
+  "no_automatic_crosswalk": true,
+  "publication_check": "Production endpoints, screens and permissions require a separately accepted pilot."
+}

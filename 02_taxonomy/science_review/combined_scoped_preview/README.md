@@ -38,3 +38,9 @@ python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through
 ```sh
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 16 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through16.json
 ```
+
+R01 的第 20 批节点和同级组候选与第 16 批预览联合复跑。S13 的两条同位字段分别表明数据格式不足以证明跨一级或共享用途，两条限制原文均保留在新候选中。此次联合仍在内存中进行。第 224–226 条跨轨关系沿原待证状态，未进入这个节点预览。 [R01 原证与提案](../g2_batch20/README.md) · [联合复跑](verification_with_r01.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify_r01.py | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json
+```

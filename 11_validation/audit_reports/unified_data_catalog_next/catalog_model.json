@@ -1,0 +1,29 @@
+{
+  "version": "13.04-draft.1",
+  "status": "design_research",
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "canonical_keys": {
+    "provider_observation": ["provider", "record_id", "observed_at", "raw_digest"],
+    "asset": ["asset_id"],
+    "release": ["asset_id", "release_id"],
+    "distribution": ["asset_id", "release_id", "component_id"],
+    "classification": ["asset_id", "release_id", "scheme", "classification_version"],
+    "evidence": ["provider", "exact_release", "component_id", "pointer", "rights_scope"]
+  },
+  "source_layers": ["fixed_metadata_observations", "canonical_identity_and_evidence", "versioned_catalog_views"],
+  "catalog_views": ["public_metadata", "authorized_evidence", "research_history"],
+  "separate_times": ["source_record_datestamp", "scientific_coverage_end", "released_at", "observed_at", "view_snapshot_at"],
+  "storage_rules": [
+    "A provider page or harvest record is an observed metadata source.",
+    "Merge cross-provider release identities only when independently corroborated by exact-release evidence.",
+    "Keep file availability, scientific scope, rights and catalogue visibility as distinct evidence dimensions.",
+    "A and E share asset release and evidence keys while storing independent classification assignments.",
+    "A narrower provider record cannot inherit an arbitrary classification from the related asset.",
+    "Public catalog projections omit component evidence disallowed for that view.",
+    "Tombstones keep allowed identity and status; release replacement requires independently identified succession.",
+    "Projection and index generation use fixed schema and catalog snapshot; changes preserve the previous view."
+  ],
+  "workflow_steps": ["observe_metadata", "validate_source_and_scope", "disambiguate_release", "curate_ae_and_provenance",
+                     "evaluate_view_visibility", "build_versioned_indexes", "replay_fixed_queries"],
+  "tracked_gate_condition": "Formal publication and acceptance still depend on classified releases, evidence, and prior project gates."
+}

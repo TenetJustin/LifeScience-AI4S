@@ -140,3 +140,9 @@
 [国内外基础设施原证](../01_research/infrastructure_cases/phase13_case_study/source_receipts.json) · [科研人员检索行为与原证](../11_validation/audit_reports/researcher_data_discovery_next/discovery_workflow.json) · [AI 研发工作流原证](../11_validation/audit_reports/ai_developer_data_workflow_next/source_receipts.json) · [科学关系的七项规范](../11_validation/audit_reports/scientific_entity_relationship_next/source_receipts.json) · [跨模态关联机制原证](../11_validation/audit_reports/cross_domain_modal_linkage_next/relation_design.json)
 
 [第 226 条综合知识的版本与边界](../02_taxonomy/science_review/g2_batch19/source_receipts.json) · [三条辅助映射待证账](../02_taxonomy/science_review/auxiliary_mapping_review_next/gap_ledger.json) · [S2ORC 和 BioASQ 发行证据](../11_validation/audit_reports/g2_asset_identity_batch19/source_receipts.json) · [第三十批食品与方法](../01_research/phase_05/specialist_batch30/evidence_receipts.json) · [第三十一批人体观察与计量](../01_research/phase_05/specialist_batch31/evidence_receipts.json)
+
+## 目录、资产管理及 R01 候选重审
+
+[统一目录六项规范](../11_validation/audit_reports/unified_data_catalog_next/source_receipts.json) · [资产治理来源](../11_validation/audit_reports/scientific_asset_management_next/source_receipts.json) · [科研 Agent 只读机制规范](../11_validation/audit_reports/scientific_agent_access_next/read_only_access_design.json) · [目录 API 契约原证](../11_validation/audit_reports/catalog_query_contract_next/source_receipts.json)
+
+[R01 历史原证与候选边界](../02_taxonomy/science_review/g2_batch20/evidence_index.json) · [IPBES 精确版本与分发回执](../11_validation/audit_reports/g2_asset_identity_batch20/source_receipts.json) · [第三十二批包装与筛查](../01_research/phase_05/specialist_batch32/evidence_receipts.json) · [第三十三批自然动物与营养观察](../01_research/phase_05/specialist_batch33/evidence_receipts.json)

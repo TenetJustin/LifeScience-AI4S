@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 32.4%（83/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 34.0%（87/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -189,3 +189,11 @@ Phase 05 第 28、29 批共新增 5 项重点范围证据，累计 202 项，余
 第 226 条对照可定位的科学综合知识、专题报告和其他研究资产，保留候选与真实两轨条件。第 225 条补证固定了历史 S2ORC 的发布、覆盖截止及其当时的分发条款。重新实现的当代 API 发布另存。BioASQ 2025 的训练分发匿名重定向至登录。两条映射均未达到科学冻结条件。 [第 226 条条件与原证](02_taxonomy/science_review/g2_batch19/README.md) · [第 225 条资产发行](11_validation/audit_reports/g2_asset_identity_batch19/README.md) · [三条联合对账](02_taxonomy/science_review/auxiliary_mapping_review_next/README.md)
 
 Phase 05 第 30、31 批新增 4 项重点范围证据，累计 206 项，剩余 243 项。苹果同次采收来源的分组品质时序 DREQ-0688 和人体营养定量吸收 DREQ-0152 补齐范围；单果多时点和实际原始人群载荷未验证。跨接口误差、历史逐事件反馈及包装关联仍待证。正式类型准入为 0，历史状态保留。G2 保持开放。 [第 30 批](01_research/phase_05/specialist_batch30/README.md) · [第 31 批](01_research/phase_05/specialist_batch31/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch31.json)
+
+## 目录架构、治理和只读接口
+
+13.04、13.05、13.08 和 13.09 通过架构与接口设计范围验收。共同目录按共享的资产、发行、组件和证据标识汇合 A/E，各自保持分类版本。本轮定出生命周期审查与撤回边界，科研 Agent 的只读范围和缺证弃答，以及检索的固定快照、分面和游标条件。未分类公开题录仍能通过通用元数据查找。真实目录接口、权限和资产治理流程留待获准试点。 [目录架构](11_validation/audit_reports/unified_data_catalog_next/README.md) · [资产管理](11_validation/audit_reports/scientific_asset_management_next/README.md) · [科研 Agent 只读](11_validation/audit_reports/scientific_agent_access_next/README.md) · [查询契约](11_validation/audit_reports/catalog_query_contract_next/README.md)
+
+R01 的事实图谱、科学语料与综合知识判断按直接交付及科学用途区分。在原 89 字段的联合预览上，新增候选合并到 116 个字段，并保留 S13 两条同位限制。原注册表、映射候选及关卡不变。IPBES Nexus 摘要 v5 的精确文件和全文发行关系有可回查来源。尚缺逐判断证据和两轨拆分反例。 [R01 复核](02_taxonomy/science_review/g2_batch20/README.md) · [联合复跑](02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json) · [IPBES 发行](11_validation/audit_reports/g2_asset_identity_batch20/README.md)
+
+Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有 241 项。食品包装与品质已在普通食品的发表研究中找到同组分时范围，保留原始个体记录与保质期限的待证边界。另一项新证支持按同一犬只核对年龄阶段与步态实测，年龄的代理角色保留。正式准入为 0，G2 仍开放。 [第 32 批](01_research/phase_05/specialist_batch32/README.md) · [第 33 批](01_research/phase_05/specialist_batch33/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch33.json)

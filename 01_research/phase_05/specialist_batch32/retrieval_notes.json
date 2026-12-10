@@ -1,0 +1,252 @@
+[
+  {
+    "source_id": "BERRY-PACKAGE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28blueberry+AND+packaging+AND+storage+AND+quality%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28blueberry+AND+packaging+AND+storage+AND+quality%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未取得可用结果。",
+    "substitute_anchor_ids": [
+      "FLOWER-ESTIMAND"
+    ]
+  },
+  {
+    "source_id": "BERRY-RETAIL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28strawberry+AND+packaging+AND+%22sensory+quality%22+AND+storage%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28strawberry+AND+packaging+AND+%22sensory+quality%22+AND+storage%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 1133,
+    "diagnostic": "",
+    "result": "返回的研究涉及处理工艺，未作为本批普通食品观察证据。",
+    "substitute_anchor_ids": [
+      "FLOWER-ESTIMAND"
+    ]
+  },
+  {
+    "source_id": "FRUIT-COMMERCIAL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28apple+AND+%22commercial+packaging%22+AND+quality%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28apple+AND+%22commercial+packaging%22+AND+quality%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 238,
+    "diagnostic": "",
+    "result": "定向书目未命中，改查能确认包装分组和品质的具体开放论文。",
+    "substitute_anchor_ids": [
+      "FLOWER-PANEL-RESULT"
+    ]
+  },
+  {
+    "source_id": "HOUSEHOLD-PACK",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28banana+AND+packaging+AND+%22sensory+quality%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28banana+AND+packaging+AND+%22sensory+quality%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 236,
+    "diagnostic": "",
+    "result": "定向书目无命中，未推定实际包装或品质。",
+    "substitute_anchor_ids": [
+      "FLOWER-PACKAGING-GROUP"
+    ]
+  },
+  {
+    "source_id": "REVIEW-TRACE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28ASReview+AND+%22screening+history%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28ASReview+AND+%22screening+history%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 226,
+    "diagnostic": "",
+    "result": "窄检索无实际历史记录命中，随后找到公开仓储的审计文件索引。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  },
+  {
+    "source_id": "REVIEW-ORDER",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22screening+order%22+AND+%22systematic+review%22+AND+ASReview%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22screening+order%22+AND+%22systematic+review%22+AND+ASReview%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 250,
+    "diagnostic": "",
+    "result": "窄检索未给出史料排序，采用可读官方字段字典和可独立定位的旧档发布记录。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-GROUPED-EXPORT"
+    ]
+  },
+  {
+    "source_id": "ZENODO-SYNERGY",
+    "request_url": "https://github.com/asreview/synergy-dataset",
+    "effective_url": "https://github.com/asreview/synergy-dataset",
+    "http_status": 200,
+    "bytes": 276357,
+    "diagnostic": "",
+    "result": "响应为上游研究数据仓的目录页，没有取得本批待证的真实单运行事件史。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  },
+  {
+    "source_id": "ASREVIEW-REPRODUCIBILITY",
+    "request_url": "https://asreview.readthedocs.io/en/latest/lab/reproducibility.html",
+    "effective_url": "https://asreview.readthedocs.io/en/latest/lab/reproducibility.html",
+    "http_status": 404,
+    "bytes": 2560,
+    "diagnostic": "",
+    "result": "旧文档路径 HTTP 404，以实际导出和项目说明为准。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-PROJECT-HISTORY"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-APPLE",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=quality+stored+fresh+apples+packaging+cardboard+storage+sensory&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=quality+stored+fresh+apples+packaging+cardboard+storage+sensory&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1312,
+    "diagnostic": "",
+    "result": "书目入口筛出研究 DOI，采用实际读到的出版方全文，不把检索命中当资料。",
+    "substitute_anchor_ids": [
+      "FLOWER-ESTIMAND"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-CRACKER",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=changes+of+sensory+quality+of+biscuits+during+storage+in+retail+packages&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=changes+of+sensory+quality+of+biscuits+during+storage+in+retail+packages&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1264,
+    "diagnostic": "",
+    "result": "未命中与普通食品包装和实际质量三方关联相符的来源。",
+    "substitute_anchor_ids": [
+      "FLOWER-PACKAGING-GROUP"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-COMMERCIAL",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=strawberry+retail+commercial+packaging+quality+sensory+observations+clamshell+packages&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=strawberry+retail+commercial+packaging+quality+sensory+observations+clamshell+packages&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "Crossref 请求返回 HTTP 429，未继续相同查询。",
+    "substitute_anchor_ids": [
+      "FLOWER-PANEL-RESULT"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-REVIEW",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=systematic+review+dataset+reviewer+screening+decisions+chronological+time+screened+history+ASReview&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=systematic+review+dataset+reviewer+screening+decisions+chronological+time+screened+history+ASReview&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1669,
+    "diagnostic": "",
+    "result": "检得文章评审元数据，未获得真实筛查事件，转查发布记录。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-DECLARED-REAL"
+    ]
+  },
+  {
+    "source_id": "ASREVIEW-TECH-INDEX",
+    "request_url": "https://asreview.readthedocs.io/en/latest/technical/index.html",
+    "effective_url": "https://asreview.readthedocs.io/en/latest/technical/index.html",
+    "http_status": 200,
+    "bytes": 35679,
+    "diagnostic": "",
+    "result": "技术文档索引可读，使用直接导出字段说明而非其链接列表。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-DECISION-TIME"
+    ]
+  },
+  {
+    "source_id": "FLOWER-PACKAGING-DOI",
+    "request_url": "https://doi.org/10.3390/agriculture12111818",
+    "effective_url": "https://www.mdpi.com/2077-0472/12/11/1818",
+    "http_status": 200,
+    "bytes": 429920,
+    "diagnostic": "",
+    "result": "指向同一篇正式原文，按同一出版物登记。",
+    "substitute_anchor_ids": [
+      "FLOWER-ESTIMAND"
+    ]
+  },
+  {
+    "source_id": "FLOWER-PACKAGING-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.3390/agriculture12111818",
+    "effective_url": "https://api.crossref.org/works/10.3390/agriculture12111818",
+    "http_status": 200,
+    "bytes": 15101,
+    "diagnostic": "",
+    "result": "书目登记确认 DOI，采用出版方原文的分组和评价。",
+    "substitute_anchor_ids": [
+      "FLOWER-PANEL-RESULT"
+    ]
+  },
+  {
+    "source_id": "ASREVIEW-CLI-GUIDE",
+    "request_url": "https://asreview.readthedocs.io/en/latest/technical/index.html",
+    "effective_url": "https://asreview.readthedocs.io/en/latest/technical/index.html",
+    "http_status": 200,
+    "bytes": 35679,
+    "diagnostic": "",
+    "result": "重复访问技术文档入口，没有实际历史日志文档，也未采集操作方法。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-PROJECT-HISTORY"
+    ]
+  },
+  {
+    "source_id": "ASREVIEW-ZENODO-PROJECT",
+    "request_url": "https://zenodo.org/api/records?q=ASReview+AND+%28%22screening+history%22+OR+%22project+export%22%29&size=4",
+    "effective_url": "https://zenodo.org/api/records?q=ASReview+AND+%28%22screening+history%22+OR+%22project+export%22%29&size=4",
+    "http_status": 200,
+    "bytes": 8254,
+    "diagnostic": "",
+    "result": "定向元数据查询定位审计发布，改用具名条目的发布说明及文件索引。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  },
+  {
+    "source_id": "ASREVIEW-ZENODO-ARCHIVE",
+    "request_url": "https://zenodo.org/api/records?q=ASReview+AND+%22systematic+review%22+AND+%22project+file%22&size=4",
+    "effective_url": "https://zenodo.org/api/records?q=ASReview+AND+%22systematic+review%22+AND+%22project+file%22&size=4",
+    "http_status": 200,
+    "bytes": 43300,
+    "diagnostic": "",
+    "result": "定向元数据检得一个受限研究，未取得事件级记录。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  },
+  {
+    "source_id": "OPEN-METROLOGY-CROSSSCALE",
+    "request_url": "https://gmd.copernicus.org/articles/16/7171/2023/",
+    "effective_url": "https://gmd.copernicus.org/articles/16/7171/2023/",
+    "http_status": 200,
+    "bytes": 467058,
+    "diagnostic": "",
+    "result": "读取题名后确认并非本批目标的独立计量配对原证，不采用。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "SCREENING-CORPORATE-ZENODO",
+    "request_url": "https://zenodo.org/records/19450570",
+    "effective_url": "https://zenodo.org/records/19450570",
+    "http_status": 200,
+    "bytes": 138781,
+    "diagnostic": "",
+    "result": "企业主题文献综述补充资料页面可读，实际档案声明为受限。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  },
+  {
+    "source_id": "SCREENING-CORPORATE-API",
+    "request_url": "https://zenodo.org/api/records/19450570",
+    "effective_url": "https://zenodo.org/api/records/19450570",
+    "http_status": 200,
+    "bytes": 8209,
+    "diagnostic": "",
+    "result": "API 标明访问受限，未申请下载或分析。",
+    "substitute_anchor_ids": [
+      "ASREVIEW-ARCHIVE-FILE"
+    ]
+  }
+]

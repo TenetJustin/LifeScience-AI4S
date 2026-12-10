@@ -1,0 +1,158 @@
+{
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "capture_scope": "Authoritative source and research-method evidence only; no release of payload or formal type admission.",
+  "sources": [
+    {
+      "source_id": "FLOWER-PACKAGING-PAPER",
+      "url": "https://www.mdpi.com/2077-0472/12/11/1818",
+      "effective_url": "https://www.mdpi.com/2077-0472/12/11/1818",
+      "retrieved_at": "2026-12-10T18:46:01+00:00",
+      "status_code": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 429919,
+      "sha256": "ab45eaa185a338259bada3ab6d1757206e834ef6f78be193c58c78e6a0181712",
+      "extension": "html",
+      "edition": "Agriculture 12(11):1818, DOI 10.3390/agriculture12111818, publisher full text 2022",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "ASREVIEW-RESULT-EXPORT",
+      "url": "https://asreview.readthedocs.io/en/latest/lab/progress.html",
+      "effective_url": "https://asreview.readthedocs.io/en/latest/lab/progress.html",
+      "retrieved_at": "2026-12-10T18:45:35+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33076,
+      "sha256": "5543d944bf510b26df086fc9b0b9e317233fe0c687cda103840a34e4ac335183",
+      "extension": "html",
+      "edition": "ASReview LAB documentation 0.1.dev50+gc1d7dee08, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "ASREVIEW-PROJECT-EXPORT",
+      "url": "https://asreview.readthedocs.io/en/latest/lab/manage.html",
+      "effective_url": "https://asreview.readthedocs.io/en/latest/lab/manage.html",
+      "retrieved_at": "2026-12-10T18:45:35+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 28904,
+      "sha256": "37d70175f1f0dd9f8814e934ace748b81d29d786c1889562ff75a2b5ccd24b4e",
+      "extension": "html",
+      "edition": "ASReview LAB documentation 0.1.dev50+gc1d7dee08, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SCREENING-AUDIT-ZENODO",
+      "url": "https://zenodo.org/records/16895430",
+      "effective_url": "https://zenodo.org/records/16895430",
+      "retrieved_at": "2026-12-10T18:47:23+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 67655,
+      "sha256": "a3fe232c29cf3b60d8c27f463ee427f5038c9c89951042a8cd9f70e6e37ccd5d",
+      "extension": "html",
+      "edition": "Zenodo publication 2025-08-18, DOI 10.5281/zenodo.16895430, display label v1",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SCREENING-AUDIT-API",
+      "url": "https://zenodo.org/api/records/16895430",
+      "effective_url": "https://zenodo.org/api/records/16895430",
+      "retrieved_at": "2026-12-10T18:47:22+00:00",
+      "status_code": 200,
+      "content_type": "application/json",
+      "bytes": 4262,
+      "sha256": "87b31c372dc5fc7d74b9a74ef136e7a7ebf312633700e8c49d86b18ee676b79e",
+      "extension": "json",
+      "edition": "Zenodo record 16895430 public JSON manifest, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "FLOWER-PACKAGING-GROUP",
+      "source_id": "FLOWER-PACKAGING-PAPER",
+      "locator": "§2.1 Plant Materials and Treatments, food and replication",
+      "nearby_text": "Male flowers were harvested",
+      "verified_scope": "公开研究有实物来源及分组评测的起点；保留对象及单位，省略制备、包装和储藏操作参数。"
+    },
+    {
+      "id": "FLOWER-PANEL-RESULT",
+      "source_id": "FLOWER-PACKAGING-PAPER",
+      "locator": "§3 Results and Discussion, Fig. 6 caption",
+      "nearby_text": "Overall acceptability of zucchini flowers",
+      "verified_scope": "感官结果与同研究、同窗口的包装分组可对应。"
+    },
+    {
+      "id": "FLOWER-ESTIMAND",
+      "source_id": "FLOWER-PACKAGING-PAPER",
+      "locator": "§3 Results and Discussion, Fig. 4 caption",
+      "nearby_text": "Mean appearance of zucchini flowers",
+      "verified_scope": "图注说明实际发表的是分组平均品质表现，未证明单一包装单位的重复轨迹。"
+    },
+    {
+      "id": "FLOWER-DATA-ACCESS",
+      "source_id": "FLOWER-PACKAGING-PAPER",
+      "locator": "Data Availability Statement",
+      "nearby_text": "The data presented in this study are available on request",
+      "verified_scope": "公开图表范围已实读，作者声明数据需另行请求，未获得个体轨迹。"
+    },
+    {
+      "id": "ASREVIEW-SCREENING-LABEL",
+      "source_id": "ASREVIEW-RESULT-EXPORT",
+      "locator": "Variables in the exported dataset, asreview_label",
+      "nearby_text": "Contains the labels provided by the user:",
+      "verified_scope": "反馈值、人工角色和未判读缺失分开登记。"
+    },
+    {
+      "id": "ASREVIEW-DECISION-TIME",
+      "source_id": "ASREVIEW-RESULT-EXPORT",
+      "locator": "Variables in the exported dataset, asreview_time",
+      "nearby_text": "Contains the datatime of the screening decision.",
+      "verified_scope": "原文拼写如此；字段表示筛查决定时点，不自动表示候选最初呈现时点。"
+    },
+    {
+      "id": "ASREVIEW-GROUPED-EXPORT",
+      "source_id": "ASREVIEW-RESULT-EXPORT",
+      "locator": "Order of the records in the exported dataset",
+      "nearby_text": "All non-relevant records are presented in the order",
+      "verified_scope": "导出依已审状态分组，不能使用整个文件行序重建真实时钟。"
+    },
+    {
+      "id": "ASREVIEW-PROJECT-HISTORY",
+      "source_id": "ASREVIEW-PROJECT-EXPORT",
+      "locator": "Export Project",
+      "nearby_text": "The file contains the dataset, review history, notes, and model configuration.",
+      "verified_scope": "当前文档提供一般项目包构成，不能作为历史包的版本内字典。"
+    },
+    {
+      "id": "ASREVIEW-DECLARED-REAL",
+      "source_id": "SCREENING-AUDIT-ZENODO",
+      "locator": "Description, deposit scope",
+      "nearby_text": "mode (no simulate function).",
+      "verified_scope": "出版方明确该非生物文献筛查并非模拟；标签决定存在的声明仍需事件级出处核实。"
+    },
+    {
+      "id": "ASREVIEW-ARCHIVE-FILE",
+      "source_id": "SCREENING-AUDIT-API",
+      "locator": "files, key/size/checksum; metadata.access_right",
+      "nearby_text": "SYSTEMATIC_REVIEW_13_JULY_2025.asreview",
+      "verified_scope": "API 列出公开的具名文件元数据；无文件内容读取及版本内事件字段核验。"
+    }
+  ],
+  "actual_archive_manifest": {
+    "source_id": "SCREENING-AUDIT-API",
+    "title": "Effectiveness of Scenario Process Interventions—ASReview Screening Audit (ELAS-h3), 2025 Corpus, v1.0",
+    "record_id": 16895430,
+    "doi": "10.5281/zenodo.16895430",
+    "publication_date": "2025-08-18",
+    "structured_version_field": null,
+    "version_label_on_publication_page": "v1",
+    "access": "open",
+    "file_name": "SYSTEMATIC_REVIEW_13_JULY_2025.asreview",
+    "declared_file_bytes": 17971489,
+    "repository_declared_checksum": "md5:2c2bb0680d7ad8a2067e17b162cfc27a",
+    "file_contents_retrieved": false,
+    "coverage": "public record and manifest verified; runtime schema, chronology and event-level feedback linkage unverified"
+  }
+}

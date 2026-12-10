@@ -1,0 +1,305 @@
+{
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "scope": "offline_synthetic_asset_write_and_governance",
+  "passed": 48,
+  "total": 48,
+  "official_sources": 7,
+  "inherited_fixed_artifacts": 12,
+  "real_assets_read": 0,
+  "real_authorizations_made": 0,
+  "production_deployments": 0,
+  "gates": {
+    "G2": "open",
+    "G3": "open"
+  },
+  "cases": [
+    {
+      "case": "new_edition",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "history_and_head_separate",
+      "outcome": "weather-r2",
+      "expected": "weather-r2",
+      "passed": true
+    },
+    {
+      "case": "duplicate_provider_asset",
+      "outcome": "block_duplicate_provider_asset",
+      "expected": "block_duplicate_provider_asset",
+      "passed": true
+    },
+    {
+      "case": "bound_edition_not_family_pid",
+      "outcome": "pending_exact_source_release",
+      "expected": "pending_exact_source_release",
+      "passed": true
+    },
+    {
+      "case": "same_local_edition_id_immutable",
+      "outcome": "block_immutable_release_id",
+      "expected": "block_immutable_release_id",
+      "passed": true
+    },
+    {
+      "case": "same_external_edition_id_immutable",
+      "outcome": "block_duplicate_external_release",
+      "expected": "block_duplicate_external_release",
+      "passed": true
+    },
+    {
+      "case": "missing_previous_release",
+      "outcome": "block_wrong_predecessor",
+      "expected": "block_wrong_predecessor",
+      "passed": true
+    },
+    {
+      "case": "missing_previous_relation_evidence",
+      "outcome": "pending_version_relation_evidence",
+      "expected": "pending_version_relation_evidence",
+      "passed": true
+    },
+    {
+      "case": "wrong_manifest_digest",
+      "outcome": "pending_or_conflicted_release_manifest",
+      "expected": "pending_or_conflicted_release_manifest",
+      "passed": true
+    },
+    {
+      "case": "stale_writer_state_is_unchanged",
+      "outcome": "block_stale_expected_revision",
+      "expected": "block_stale_expected_revision",
+      "passed": true
+    },
+    {
+      "case": "discovered_metadata_proposes_no_payload",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "fixed_component_receipt_wrong_edition_same_size",
+      "outcome": "pending_component_fixity_evidence",
+      "expected": "pending_component_fixity_evidence",
+      "passed": true
+    },
+    {
+      "case": "same_length_wrong_digest",
+      "outcome": "pending_component_fixity_evidence",
+      "expected": "pending_component_fixity_evidence",
+      "passed": true
+    },
+    {
+      "case": "missing_expected_hash_stays_pending",
+      "outcome": "pending_component_fixity_identity",
+      "expected": "pending_component_fixity_identity",
+      "passed": true
+    },
+    {
+      "case": "landing_page_not_payload",
+      "outcome": "block_landing_page_as_payload",
+      "expected": "block_landing_page_as_payload",
+      "passed": true
+    },
+    {
+      "case": "identical_event_id_is_idempotent",
+      "outcome": "idempotent_replay",
+      "expected": "idempotent_replay",
+      "passed": true
+    },
+    {
+      "case": "same_event_id_different_body",
+      "outcome": "block_event_identity_conflict",
+      "expected": "block_event_identity_conflict",
+      "passed": true
+    },
+    {
+      "case": "field_level_metadata_correction",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "field_correction_leaves_original_manifest_and_version",
+      "outcome": "559ede1fc613ea8916da51b02cab0cb5d27c5f2c3f9158885313160e808e2ddb",
+      "expected": "559ede1fc613ea8916da51b02cab0cb5d27c5f2c3f9158885313160e808e2ddb",
+      "passed": true
+    },
+    {
+      "case": "metadata_edit_cannot_mutate_file_inventory",
+      "outcome": "pending_metadata_field_scope",
+      "expected": "pending_metadata_field_scope",
+      "passed": true
+    },
+    {
+      "case": "metadata_correction_previous_snapshot_mismatch",
+      "outcome": "block_metadata_snapshot_conflict",
+      "expected": "block_metadata_snapshot_conflict",
+      "passed": true
+    },
+    {
+      "case": "verified_metadata_suitable_for_independent_review",
+      "outcome": "matched_in_fixture_for_independent_review",
+      "expected": "matched_in_fixture_for_independent_review",
+      "passed": true
+    },
+    {
+      "case": "verified_training_scope_suitable_for_independent_review",
+      "outcome": "matched_in_fixture_for_independent_review",
+      "expected": "matched_in_fixture_for_independent_review",
+      "passed": true
+    },
+    {
+      "case": "metadata_permission_cannot_cover_training",
+      "outcome": "pending_fresh_scoped_permission",
+      "expected": "pending_fresh_scoped_permission",
+      "passed": true
+    },
+    {
+      "case": "old_edition_permission_cannot_cover_new_edition",
+      "outcome": "pending_fresh_scoped_permission",
+      "expected": "pending_fresh_scoped_permission",
+      "passed": true
+    },
+    {
+      "case": "expired_training_evidence",
+      "outcome": "pending_fresh_scoped_permission",
+      "expected": "pending_fresh_scoped_permission",
+      "passed": true
+    },
+    {
+      "case": "recipient_or_purpose_changed",
+      "outcome": "pending_fresh_scoped_permission",
+      "expected": "pending_fresh_scoped_permission",
+      "passed": true
+    },
+    {
+      "case": "metadata_cannot_be_redistribution_payload",
+      "outcome": "block_permission_scope_role",
+      "expected": "block_permission_scope_role",
+      "passed": true
+    },
+    {
+      "case": "incomplete_permission_scope_not_registered",
+      "outcome": "pending_permission_scope",
+      "expected": "pending_permission_scope",
+      "passed": true
+    },
+    {
+      "case": "omitting_known_denial_does_not_hide_it",
+      "outcome": "block_permission_denied_or_conflict",
+      "expected": "block_permission_denied_or_conflict",
+      "passed": true
+    },
+    {
+      "case": "known_pending_decision_blocks_automatic_review",
+      "outcome": "pending_unresolved_permission",
+      "expected": "pending_unresolved_permission",
+      "passed": true
+    },
+    {
+      "case": "component_withdrawn",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "withdrawn_component_halts_even_with_permission",
+      "outcome": "block_withdrawn_scope",
+      "expected": "block_withdrawn_scope",
+      "passed": true
+    },
+    {
+      "case": "metadata_outside_partial_withdrawal_scope",
+      "outcome": "matched_in_fixture_for_independent_review",
+      "expected": "matched_in_fixture_for_independent_review",
+      "passed": true
+    },
+    {
+      "case": "tombstone_persists_and_file_digest_historical",
+      "outcome": "synthetic/notice/location",
+      "expected": "synthetic/notice/location",
+      "passed": true
+    },
+    {
+      "case": "whole_release_withdrawn",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "whole_release_halts_read_projection_use",
+      "outcome": "block_withdrawn_scope",
+      "expected": "block_withdrawn_scope",
+      "passed": true
+    },
+    {
+      "case": "wrong_publisher_cannot_withdraw_data",
+      "outcome": "pending_data_publisher_notice",
+      "expected": "pending_data_publisher_notice",
+      "passed": true
+    },
+    {
+      "case": "withdrawal_scope_needs_real_component_reference",
+      "outcome": "pending_precise_withdrawal_scope",
+      "expected": "pending_precise_withdrawal_scope",
+      "passed": true
+    },
+    {
+      "case": "editorial_notification_recorded_separately",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "paper_retraction_does_not_withdraw_dataset",
+      "outcome": "matched_in_fixture_for_independent_review",
+      "expected": "matched_in_fixture_for_independent_review",
+      "passed": true
+    },
+    {
+      "case": "declared_derived_activity_with_fixed_input",
+      "outcome": "recorded_in_fixture",
+      "expected": "recorded_in_fixture",
+      "passed": true
+    },
+    {
+      "case": "derived_with_mismatched_source_edition",
+      "outcome": "pending_fixed_source_lineage",
+      "expected": "pending_fixed_source_lineage",
+      "passed": true
+    },
+    {
+      "case": "output_scope_alone_does_not_cover_inputs",
+      "outcome": "pending_upstream_output_permission",
+      "expected": "pending_upstream_output_permission",
+      "passed": true
+    },
+    {
+      "case": "derived_output_and_licensed_source_scopes_match",
+      "outcome": "matched_in_fixture_for_independent_review",
+      "expected": "matched_in_fixture_for_independent_review",
+      "passed": true
+    },
+    {
+      "case": "source_withdrawal_pauses_derived_output",
+      "outcome": "pending_withdrawn_source_impact",
+      "expected": "pending_withdrawn_source_impact",
+      "passed": true
+    },
+    {
+      "case": "frozen_repository_references",
+      "outcome": 12,
+      "expected": 12,
+      "passed": true
+    },
+    {
+      "case": "existing_version_shape_and_governance_separation",
+      "outcome": "0.2.0-m1",
+      "expected": "0.2.0-m1",
+      "passed": true
+    }
+  ]
+}

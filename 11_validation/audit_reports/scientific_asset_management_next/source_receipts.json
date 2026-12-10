@@ -1,0 +1,190 @@
+{
+  "scope": "Public technical and administrative guidance only; no real dataset access or operation.",
+  "sources": {
+    "DCAT3": {
+      "url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "effective_url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:44:36+00:00",
+      "bytes": 664822,
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+      "exit_code": 0,
+      "error": null,
+      "edition": "W3C Recommendation 22 August 2024",
+      "locator": "§6.8 Distribution, license and access rights",
+      "anchors": [
+        "represents an accessible form of a dataset such as a downloadable file.",
+        "A legal document under which the distribution is made available.",
+        "A rights statement that concerns how the distribution is accessed."
+      ]
+    },
+    "PROVO": {
+      "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "effective_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:44:36+00:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "exit_code": 0,
+      "error": null,
+      "edition": "W3C Recommendation 30 April 2013",
+      "locator": "§3.1, Entity, Activity, used, wasGeneratedBy and wasDerivedFrom",
+      "anchors": [
+        "A derivation is a transformation of one entity into another",
+        "prov:used"
+      ]
+    },
+    "OCFL11": {
+      "url": "https://ocfl.io/1.1/spec/",
+      "effective_url": "https://ocfl.io/1.1/spec/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:44:36+00:00",
+      "bytes": 139510,
+      "sha256": "3e9c49a20d7e04cf89910eb72bd8e07c2127651ef85eb46241b80831910daf46",
+      "exit_code": 0,
+      "error": null,
+      "edition": "Oxford Common File Layout 1.1",
+      "locator": "§3.5 Inventory and §3.7.1 Conformance of prior versions",
+      "anchors": [
+        "Version directories in OCFL are intended to be immutable",
+        "The digest algorithm used for calculating digests for content-addressing within the OCFL Object"
+      ]
+    },
+    "DATACITE-VERSION": {
+      "url": "https://support.datacite.org/docs/versioning",
+      "effective_url": "https://support.datacite.org/docs/versioning",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:44:36+00:00",
+      "bytes": 362768,
+      "sha256": "eceb45bc777452a1e92065708e0d2bf632c55458f8ecd1cb569939e37e6f9a4d",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Versioning, Major versions and HasVersion/IsVersionOf",
+      "anchors": [
+        "We recommend assigning a new DOI when there is a new major version",
+        "HasVersion : Indicates A has a version B."
+      ]
+    },
+    "CROSSREF-UPDATES": {
+      "url": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates/",
+      "effective_url": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:44:36+00:00",
+      "bytes": 72551,
+      "sha256": "bf70bdfad99204939cff56a9124dee6d6c3b9be2b1ece712d549d6ca66ebac03",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Registering updates, opening guidance",
+      "anchors": [
+        "when an editorially significant update is made to a document"
+      ]
+    },
+    "DATACITE-TOMBSTONE": {
+      "url": "https://support.datacite.org/docs/tombstone-pages",
+      "effective_url": "https://support.datacite.org/docs/tombstone-pages",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:45:22+00:00",
+      "bytes": 347151,
+      "sha256": "01cc1fefb5114238b71d7c84d8484008bb4b666f200e20087ddf2aab2c0c98bd",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Best Practices for Tombstone Pages, Include a statement of unavailability",
+      "anchors": [
+        "it is best practice to still provide a \"tombstone page\"",
+        "The tombstone page should contain the DOI itself"
+      ]
+    },
+    "BAGIT": {
+      "url": "https://www.rfc-editor.org/rfc/rfc8493.html",
+      "effective_url": "https://www.rfc-editor.org/rfc/rfc8493.html",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:45:21+00:00",
+      "bytes": 63600,
+      "sha256": "f801a6d8685e3910354079fe2194b223f574343b74f0897d505a32bf313925f2",
+      "exit_code": 0,
+      "error": null,
+      "edition": "RFC 8493, October 2018",
+      "locator": "§2.1.3 Payload Manifest",
+      "anchors": [
+        "Each line of a payload manifest file MUST be of the form checksum filepath",
+        "Example payload manifest filenames: manifest-sha256.txt manifest-sha512.txt"
+      ]
+    }
+  },
+  "inherited_artifacts": [
+    {
+      "path": "01_research/infrastructure_cases/phase13_case_study/case_comparison.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "f8b4486c2f70431d649d4c2440eb690475f55b3609b738ce55c63ad3cd1ecf28"
+    },
+    {
+      "path": "01_research/infrastructure_cases/phase13_case_study/source_receipts.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "067e4e617acbe4ef8ef72a0999d810f973de11c43a2b033a7c8f73d17214b28c"
+    },
+    {
+      "path": "01_research/phase_07a/m1/dataset.schema.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85"
+    },
+    {
+      "path": "01_research/phase_07a/m1/metadata-version.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "dd73ff543479216ad09267f30da4fc85fbdd5c338f3d8f641c6d70fd5d71eb54"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb"
+    },
+    {
+      "path": "11_validation/audit_reports/access_governance_design_next/policy.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "b4caa20bd7fb97c04bef70aa7e3c562cffc9504e6da462e4b6bec7b417d098af"
+    },
+    {
+      "path": "11_validation/audit_reports/file_integrity_design_next/verification.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "2fd546a7d53edab78b2717e6def009201c0ab5502e870aaa9fc97e705bb22cd9"
+    },
+    {
+      "path": "11_validation/audit_reports/release_delta_design_next/verification.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "3180a4dfc7189df1309fbebfc64764cceea47c5cf92a33e31815bf5e28888992"
+    },
+    {
+      "path": "11_validation/audit_reports/withdrawal_correction_design_next/lifecycle_policy.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "97c7fe866e7785aba64eb373dfaa66a44e6692e97f127f53acacc8a7e7e80678"
+    },
+    {
+      "path": "11_validation/audit_reports/compliance_checklist_next/checklist.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "aafd4f1bc28c310dd4d471074e4f928380bffb44f1ab54c0ff1f46e12fd6849d"
+    },
+    {
+      "path": "11_validation/audit_reports/ai_ready_workflow_next/workflow_policy.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "ebb4d74c313c00463670374e2158f8c17bedd15a8769096ebcc338e012a3c8f2"
+    },
+    {
+      "path": "11_validation/audit_reports/processing_lineage_next/verification.json",
+      "base": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+      "sha256": "48d32b100c4042aa298f0f6b6caaeb593d0660704aea12cc7c706196d9695e3c"
+    }
+  ],
+  "existing_baseline_rechecks": [
+    {
+      "command": "python -B 01_research/phase_07a/m1/test_classification.py",
+      "observed": {
+        "original": "35/35",
+        "migrated": "35/35",
+        "classification": "17/17"
+      },
+      "exit_code": 0
+    }
+  ]
+}
