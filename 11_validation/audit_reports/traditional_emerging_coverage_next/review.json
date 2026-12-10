@@ -1,0 +1,95 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "version": "m1-draft.1",
+  "task": "14.02",
+  "status": "partial_independent_coverage_review",
+  "cases": [
+    {
+      "id": "RADIATION",
+      "group": "traditional",
+      "prior_phase03_topic": "放射生物学及不同尺度响应",
+      "prior_status": "no_explicit_discipline",
+      "source_receipts": ["UNSCEAR-RAD-2020"],
+      "fixed_evidence": ["GB-PREVIEW-07"],
+      "boundary_rule": "M1-R01",
+      "nodes": {"A": ["A03.05"], "E": ["E01.11"]},
+      "result": "cell_and_tissue_entry_added_with_partial_external_overlap",
+      "finding": "专业入口已补入。国标放射生物学含细胞、分子和整体生理分项。UNSCEAR Annex C 是机制与风险推断综述，全文的题录无法确认直接细胞和组织数据。",
+      "unresolved": "正式国标合并版与各科学资产实际主要统计层级仍需验证，广义生态与人群资料保留可检索参见。"
+    },
+    {
+      "id": "FORESTRY",
+      "group": "traditional",
+      "prior_phase03_topic": "林业与草地",
+      "prior_status": "covered_with_boundary",
+      "source_receipts": ["ABS-ANZSRC", "ABS-FOR-XLSX", "USFS-FIA", "USFS-CROSSREF"],
+      "fixed_evidence": ["ANZSRC-FOR-XLSX"],
+      "nodes": {"A": ["A08.08.02", "A06.04.02"], "E": ["E04.03.03.01", "E02.03.01.02"]},
+      "result": "partial_overlap_with_forestry_and_environmental_scope",
+      "finding": "3007 含森林生物多样性、森林生态系统、林木营养与生理，将自然环境中非生产性的森林管理转列 4104。A/E 的林木生产叶以主要科学用途限定，与 3007 部分重叠。",
+      "unresolved": "USFS 当前项目入口返回 403。Crossref 可回查 2010 年 v4.0 文档的身份，当期数据库发行或某分量的用途仍待查。"
+    },
+    {
+      "id": "PLANT-PHENOLOGY",
+      "group": "traditional",
+      "prior_phase03_topic": "高等植物与动物比较",
+      "prior_status": "covered_with_boundary",
+      "source_receipts": ["NPN-PHENOLOGY", "NPN-DOI-AUTHOR"],
+      "fixed_review": "02_taxonomy/science_review/g2_batch14/proposed_edits.json",
+      "nodes": {"A": ["A05.01.02", "A06.04.02"], "E": ["E01.07.03.02", "E02.03.01.02"]},
+      "result": "candidate_entries_with_observation_unit_condition",
+      "finding": "Nature’s Notebook 的项目说明支持物候检索。只有整株或完整生物体事件入整株叶候选，景观时间产品要另核。",
+      "unresolved": "项目门户支持定制汇总，具体交付版本及观察尺度需独立绑定。花、叶的出现记录还需另证是否构成器官形成序列。"
+    },
+    {
+      "id": "ONE-HEALTH",
+      "group": "emerging_cross_domain",
+      "prior_phase03_topic": "跨人、动物和环境的 One Health",
+      "prior_status": "no_explicit_decision_rule",
+      "source_receipts": ["WHO-ONE-HEALTH", "ONE-HEALTH-JPA"],
+      "fixed_evidence": ["M1-WHO-OH"],
+      "boundary_rule": "M1-R02",
+      "nodes": {"A": ["A07.09", "A06.04.02"], "E": ["E03.05", "E02.03.01.02"]},
+      "result": "cross_domain_discovery_rule_added",
+      "finding": "WHO 的整合定义支持跨域检索需求。本项目用两个或以上部门、可追溯共同问题及联结作为最小入标判据，按直接交付对象给每轨路径。",
+      "unresolved": "两个部门阈值属于项目编目规则。多个不可拆分主要交付互相竞争时仍需科学复判。"
+    },
+    {
+      "id": "BIODIVERSITY-BENCHMARK",
+      "group": "emerging_method",
+      "prior_phase03_topic": "科研基础模型、Agent、自动化",
+      "prior_status": "covered_with_boundary",
+      "source_receipts": ["IMAGECLEF-2024", "ABS-FOR-XLSX"],
+      "fixed_evidence": ["M1-GEO", "ANZSRC-FOR-XLSX"],
+      "boundary_rule": "M1-R03",
+      "nodes": {"A": ["A10.04.02", "A06.03.03"], "E": ["E06.03.01.02", "E02.02.01.03"]},
+      "result": "observational_record_vs_method_benchmark_with_authority_scope_correction",
+      "finding": "GeoLifeCLEF 2024 的说明区分出现记录、出现缺失调查与竞赛预测任务。ANZSRC 4602 把机器学习分到 4611，4611 又排除仅针对特定应用领域的方法。两个候选方法叶的 4602 家族锚点需限缩，4611 仅为相关方法参见。",
+      "unresolved": "竞赛网页支持判断目的与材料角色，归档组件、任务级授权及 ANZSRC 的确切归类仍依赖实际研究产物。"
+    }
+  ],
+  "authority_suggestions": [
+    {
+      "nodes": ["A08.08.02", "E04.03.03.01"],
+      "endpoint": "ANZSRC-FOR:3007",
+      "relation": "partial_overlap",
+      "source_locators": ["Table 3!D79", "Table 3!D80", "Table 3!D87", "Table 4!E17"],
+      "disposition": "candidate_addition_only"
+    },
+    {
+      "nodes": ["A10.04.02", "E06.03.01.02"],
+      "endpoint": "ANZSRC-FOR:4611",
+      "prior_broad_endpoint": "ANZSRC-FOR:4602",
+      "relation": "related_method_context",
+      "source_locators": ["Table 4!E184", "Table 4!E193"],
+      "disposition": "candidate_addition_narrow_existing_context"
+    }
+  ],
+  "limits": {
+    "scope": "five_source_grounded_cases_only",
+    "formal_taxonomy_changes": 0,
+    "formal_dataset_admissions": 0,
+    "scientific_coverage_complete": false,
+    "g2": "open"
+  }
+}

@@ -228,3 +228,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch29.json) · [文献和发行关系复核](../11_validation/audit_reports/phase05_evidence_roles_next/verification.json) · [配对数据范围](../11_validation/audit_reports/phase05_pairing_scope_next/README.md) · [科研检索预检](../11_validation/audit_reports/research_search_preflight_next/README.md)
 
 [第 62 条个体运动原证](../02_taxonomy/science_review/g2_batch34/source_receipts.json) · [第 30 批发行与权利原证](../11_validation/audit_reports/g2_asset_identity_batch30/source_receipts.json) · [第 60 批范围原证](../01_research/phase_05/specialist_batch60/evidence_receipts.json) · [第 61 批范围原证](../01_research/phase_05/specialist_batch61/evidence_receipts.json)
+
+## 专业方向、供给证据与训练筛选
+
+[本轮证据索引及回执哈希](governance/autonomous_batch30.json) · [专业方向官方原证](../11_validation/audit_reports/traditional_emerging_coverage_next/source_receipts.json) · [供给缺口](../11_validation/audit_reports/phase05_supply_gap_next/evidence.json) · [训练筛选预检](../11_validation/audit_reports/training_selection_preflight_next/verification.json)
+
+[第 136 条医疗服务原证](../02_taxonomy/science_review/g2_batch35/source_receipts.json) · [第 31 批组件和许可原证](../11_validation/audit_reports/g2_asset_identity_batch31/source_receipts.json) · [第 62 批范围原证](../01_research/phase_05/specialist_batch62/evidence_receipts.json) · [第 63 批范围原证](../01_research/phase_05/specialist_batch63/evidence_receipts.json)

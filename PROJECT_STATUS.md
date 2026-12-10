@@ -305,3 +305,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 14.17 部分完成。四组真实出版元数据科研问题核对原证定位。A/E 和历史词形在本地复跑，合成目录复核组合筛选。实际用户、获准数据及真实目录的检索验收继续待证。 [科研检索预检](11_validation/audit_reports/research_search_preflight_next/README.md)
 
 第 62 条分别审核个体运动事件、声音记录、时间汇总和地图格局，明确各类实际交付范围。形态或时空相似的引用共同来源需另核。鸟类观察发行与夜空亮度资料分别保存版次和角色。Phase 05 第 60、61 批新增 1、0 项，累计 250/449，余 199，正式准入为零。G2–G5 开放。 [第 62 条复核](02_taxonomy/science_review/g2_batch34/README.md) · [第 30 批发行](11_validation/audit_reports/g2_asset_identity_batch30/README.md) · [第 60 批](01_research/phase_05/specialist_batch60/README.md) · [第 61 批](01_research/phase_05/specialist_batch61/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch61.json) · [本轮证据索引](07_evidence/governance/autonomous_batch29.json)
+
+## 传统与新兴方向、供给证据与训练筛选
+
+14.02 部分完成。复核放射生物学、林业、物候、One Health 和生物多样性评测的实际入口。ANZSRC 官方工作簿 3007 与林木生产候选部分重叠，4602 与 4611 原表的排除规则须用于限定方法叶依据。两项候选映射已登记，正式体系与源资产级结论继续待审。 [范围复核](11_validation/audit_reports/traditional_emerging_coverage_next/README.md)
+
+05.17 和 14.18 部分完成。五项供给证据按实际访问、公开范围、粒度和发行身份核对，公开成熟度仍待系统性证据。训练筛选复跑五个题录场景和十四个合成用例，正式样本、真实用户与训练均未验收。 [证据缺口](11_validation/audit_reports/phase05_supply_gap_next/README.md) · [训练数据筛选](11_validation/audit_reports/training_selection_preflight_next/README.md)
+
+第 136 条区分服务利用、家庭未获服务和人群死亡统计。灰雁叫声文档的官方外层清单未见单列音频，科学内容及可获取的组件粒度分别登记。Phase 05 第 62、63 批新增 2、1 项限定范围补证，累计 253/449，余 196，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch35/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch31/README.md) · [第 62 批](01_research/phase_05/specialist_batch62/README.md) · [第 63 批](01_research/phase_05/specialist_batch63/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch63.json) · [本轮证据索引](07_evidence/governance/autonomous_batch30.json)

@@ -1,0 +1,70 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "task": "M1-SCI-03",
+  "related_mapping_indices": [62, 64],
+  "scientific_cases_reviewed": 2,
+  "flight_events": {
+    "archive_doi": "10.5281/zenodo.17691992",
+    "concept_doi": "10.5281/zenodo.15107001",
+    "release_version": "6",
+    "released": "2025-11-23",
+    "later_release_doi": "10.5281/zenodo.21831138",
+    "later_release_issued": "2026-08-07",
+    "archive_licence": "cc-by-nd-4.0",
+    "concept_registry_licence_as_seen": "cc-by-4.0",
+    "concept_terms_override_exact_release": false,
+    "data_components_by_type": {".csv": 1, ".mov": 1, ".mp4": 9, ".rmd": 1, ".txt": 1},
+    "file_count": 13,
+    "selected_files": [
+      {"name": "Flight_masterfile.csv", "size_bytes": 193677, "archive_md5": "md5:834a2e86595ef6073d5df88a76c57cf9", "head_status": null},
+      {"name": "README.txt", "size_bytes": 9975, "archive_md5": "md5:3234e72f05e5dc94798a7f9408097a03", "head_status": 200}
+    ],
+    "preprint_doi_relevant_to_study_topic": "10.64898/2026.10.26.761644",
+    "preprint_first_registered_publication_date": "2026-10-30",
+    "preprint_explicitly_bound_to_exact_v6_verified": false,
+    "scientific_role": "natural group flight initiation events by theme; v6 file-level coverage, individual trajectories and observation identity not examined"
+  },
+  "calls_supplement": {
+    "archive_doi": "10.6084/m9.figshare.34014629.v2",
+    "nonversioned_registry_alias": "10.6084/m9.figshare.34014629",
+    "alias_registered_relation": "IsIdenticalTo",
+    "release_version": 2,
+    "publisher_released": "2026-10-13T09:05:06Z",
+    "article_doi": "10.1080/09524622.2026.2731373",
+    "dataset_article_relation": "IsSupplementTo",
+    "archive_licence": "cc-by-4.0",
+    "outer_manifest_object_count": 1,
+    "only_outer_manifest_attachment": {
+      "id": 69424655,
+      "name": "tbio_a_2731373_sm3179.docx",
+      "declared_mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 307464,
+      "archive_md5": "ec03883f1e17c030456eacffde90b608",
+      "requested_without_following_redirects": "HEAD",
+      "http_status": 302,
+      "observed_redirect_host_only": "s3-eu-west-1.amazonaws.com"
+    },
+    "sound_recording_is_a_separately_listed_file": false,
+    "whether_docx_contains_embedded_audio_verified": false,
+    "audio_exists_in_a_separate_unverified_repository_inferred": false,
+    "scientific_role": "supplement to a publication about vocal identity and communication during flight initiation; archived outer component is a Word document",
+    "file_computed_locally_or_docx_opened": false,
+    "calls_and_flight_exact_shared_individual_event_or_file_evidence": false,
+    "calls_license_overrides_flight_v6_terms": false
+  },
+  "baseline_scope_reconciliation": [
+    {
+      "path": "02_taxonomy/science_review/g2_batch34/README.md",
+      "before_literal": "独立出版物提供发声个体身份及沟通研究。本批没有假设与起飞归档共享个体、现场观察或文件。研究主结果支持第 64 条候选。",
+      "proposed_refinement": "关联论文研究发声个体身份及沟通。Figshare v2 的公开外层清单仅列一件 Word DOCX，未列独立音频文件。本文保留第 64 条的研究主题候选，DOCX 内嵌内容及其与群体起飞归档的个体、观察和文件对应均待证。"
+    },
+    {
+      "path": "02_taxonomy/science_review/g2_batch34/source_receipts.json",
+      "before_literal": "正式核到单独的第2版声音研究归档。",
+      "proposed_refinement": "已核到叫声研究的第 2 版 Word 补充发行，官方公开外层清单仅列一个 DOCX。"
+    }
+  ],
+  "limits": {"historical_mapping_changed": false, "g2": "open", "formal_admission": false,
+             "research_payload_requests": 0, "archive_video_names_retained": 0,
+             "sensitive_observation_fields_retained": 0}
+}

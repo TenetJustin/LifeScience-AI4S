@@ -1,0 +1,26 @@
+{
+  "result": "passed_health_service_and_population_outcome_boundary_replay",
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "mapping_row": 136,
+  "relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_or_registered_scope_cases": 6,
+  "fixed_publication_cases": 4,
+  "service_effects_independently_verified": 0,
+  "synthetic_fixtures": {
+    "EPISODE_COUNTS_SERVICE_USE": "row136_use_with_event_denominator",
+    "SAME_PATIENT_WITH_SEVERAL_EPISODES": "no_unique_person_or_disease_rate",
+    "FAMILY_REPORTED_ACCESS_BARRIER": "row136_access_family_only",
+    "DELAYS_AND_NONRECEIPT": "keep_access_outcomes_distinct",
+    "POPULATION_CAUSE_SPECIFIC_COUNT_AND_DENOM": "row151_local_population_candidate",
+    "AVOIDABLE_MORTALITY_NOT_LINKED_TO_SERVICES": "hold_service_effect_ascription",
+    "DOCUMENTED_SERVICE_LINKED_OUTCOME": "row136_outcome_candidate_without_causal_upgrade",
+    "ISSUED_DOI_ROUTE_UNAVAILABLE": "hold_specific_release"
+  },
+  "source_receipts": 14,
+  "used_source_receipts": 10,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

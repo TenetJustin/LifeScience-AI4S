@@ -1,0 +1,93 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "capture_scope": "Published natural fungal phenotyping and a relative measurement endpoint only.",
+  "sources": [
+    {
+      "source_id": "FUNGAL-SWISS-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11527772/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11527772/",
+      "retrieved_at": "2026-12-10T21:24:03+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 165635,
+      "sha256": "3d2762fe4c4f3f6e92700d075ab81e7a7c2b31ae91371c0e9c453e73b11fc7b7",
+      "extension": "html",
+      "edition": "Mycoscience (2024), DOI 10.47371/mycosci.2024.03.001, PMC11527772, author article",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "FUNGAL-MEXICO-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532606/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532606/",
+      "retrieved_at": "2026-12-10T21:24:03+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 321680,
+      "sha256": "f2c0103a0cbde0655ee3917f2511025c5bd82b86e87bef8c278929d40f9343fc",
+      "extension": "html",
+      "edition": "Journal of Fungi 9:902 (2023), DOI 10.3390/jof9090902, PMC10532606, author article",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B62-SWISS-FIELD",
+      "source_id": "FUNGAL-SWISS-ORIGINAL",
+      "locator": "Section 2.1, studied wild fruiting-body origin and morphology",
+      "nearby_text": "Field identification of the species was based on basidiome morphology",
+      "verified_scope": "公开原著说明野外样本子实体身份和形态证据。不保存地点、采样程序、其他生物材料或技术设置。"
+    },
+    {
+      "id": "B62-SWISS-VISIBLE",
+      "source_id": "FUNGAL-SWISS-ORIGINAL",
+      "locator": "Section 3.1, observed luminous parts of particular basidiomes",
+      "nearby_text": "bioluminescent spots at the stipe base",
+      "verified_scope": "原结果明确部位的直接发光观察。这个现象、具体观察样本和用同源另粒度测量是不同证据。"
+    },
+    {
+      "id": "B62-MEXICAN-HOLOTYPE",
+      "source_id": "FUNGAL-MEXICO-ORIGINAL",
+      "locator": "Section 3.2, Mycena luceata taxonomic record and holotype paragraph",
+      "nearby_text": "brightly glowing hymenophore. Holotype.",
+      "verified_scope": "原著的模式标本条目可查，支持这个已描述类群及实际部位，不给标本地理位置或照片。"
+    },
+    {
+      "id": "B62-MEXICAN-HYMENOPHORE",
+      "source_id": "FUNGAL-MEXICO-ORIGINAL",
+      "locator": "Section 3.2, type-associated morphological description",
+      "nearby_text": "Bioluminescence in hymenophore, emitting bright green light",
+      "verified_scope": "作者描述指定野外来源类群子实层发光。明确实际表现，未声称独立发光量值或相同样本涉及瑞士研究。"
+    },
+    {
+      "id": "B62-SWISS-RLU",
+      "source_id": "FUNGAL-SWISS-ORIGINAL",
+      "locator": "Sections 2.3 and 3.1, endpoint unit and result definition",
+      "nearby_text": "relative light units per second",
+      "verified_scope": "作者使用 RLU/s 相对光信号做采后部位测量。仅摘计量标签，未保存数值、设置、参数或流程。"
+    },
+    {
+      "id": "B62-SWISS-ROLE",
+      "source_id": "FUNGAL-SWISS-ORIGINAL",
+      "locator": "Section 3.1, part-specific result and reference signal",
+      "nearby_text": "light emission intensity recorded for controls",
+      "verified_scope": "结果根据背景对照区分可报告读数与证据不足，不可从一次低读数判定自然状态无功能。"
+    }
+  ],
+  "scoped_outputs": [
+    {
+      "demand_id": "DREQ-0605",
+      "swiss_doi": "10.47371/mycosci.2024.03.001",
+      "separate_taxonomic_comparator": "10.3390/jof9090902",
+      "unit": "a reported fruiting-body part and observed light emission",
+      "raw_asset_received": false
+    },
+    {
+      "demand_id": "DREQ-0604",
+      "swiss_doi": "10.47371/mycosci.2024.03.001",
+      "separate_taxonomic_comparator": null,
+      "unit": "relative light units per second for a field-sourced sample part as reported",
+      "raw_asset_received": false
+    }
+  ],
+  "independently_released_sample_measurements_verified": false
+}

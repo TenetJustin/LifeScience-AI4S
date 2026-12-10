@@ -94,3 +94,6 @@
 | D-058 | 研究候选 · 2026-12-11 | 第 97 条的被动声光资料按物理背景、配对观测和生态结果分别审查。联合研究保留与第 96 条的竞争范围，毒理结论与因果归因须另有直接证据。 | [被动观测范围复核](02_taxonomy/science_review/g2_batch33/README.md) |
 | D-059 | 研究候选 · 2026-12-11 | 第 62 条按真实数据交付区分个体事件与路径、个体声音、汇总分布区和模型支持。时间窗、个体识别和贯通轨迹分别核验。 | [个体运动分类边界](02_taxonomy/science_review/g2_batch34/README.md) |
 | D-060 | 证据关系复核 · 2026-12-11 | 同一发行可复用 DOI 身份和公共题录，合集成员关系、文献引用和候选范围证据分开记录。记录级关联需核对对象、观察窗与实际键。 | [文献和数据发行关系](11_validation/audit_reports/phase05_evidence_roles_next/README.md) |
+| D-061 | 研究候选 · 2026-12-11 | 第 136 条按医疗接触事件、获得服务的人群需求、疾病频率及死亡结果分别核验。服务和结局的配对及因果判断分别保留待证。 | [健康服务与结局复核](02_taxonomy/science_review/g2_batch35/README.md) |
+| D-062 | 候选依据修订 · 2026-12-11 | ANZSRC 3007 与林木生产范围部分重叠。两个科学模型方法叶的 4602 家族锚点需限缩，4611 可作相关方法参见，实际对应继续按研究用途审查。 | [详细原表和处置](11_validation/audit_reports/traditional_emerging_coverage_next/review.json) |
+| D-063 | 发行证据复判 · 2026-12-11 | 第 34 批所引灰雁叫声补件须按文档外层清单登记。另存精确 v6 起飞档案及独立许可，概念 DOI 的权利声明与具体发行分别核验。 | [组件和权利对账](11_validation/audit_reports/g2_asset_identity_batch31/README.md) |
