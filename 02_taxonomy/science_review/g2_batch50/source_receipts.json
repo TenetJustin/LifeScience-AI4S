@@ -1,0 +1,104 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "sources": [
+    {
+      "id": "STATCAN_FIELD_CROPS_NOV2024",
+      "requested_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/241205/dq241205b-eng.htm",
+      "retrieved_utc": "2026-12-10T23:48:01.157231+00:00",
+      "http_status": 200,
+      "effective_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/241205/dq241205b-eng.htm",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 32733,
+      "sha256": "35b13c7cee3d9bc1cf8a9f8de8da1aacef3def1e72b6e7e9ff144b6d235135db",
+      "locator": "Statistics Canada The Daily 固定发行的发布日期及作物调查所交付估计",
+      "anchors": [
+        "Production of principal field crops, November 2024",
+        "Released: 2024-12-05",
+        "estimated seeded and harvested areas, yields and production"
+      ],
+      "observed": {
+        "role": "survey_derived_aggregate_production_estimates",
+        "fixed_release_civil_date": "2024-12-05",
+        "reference_year": 2024,
+        "outputs": [
+          "seeded_and_harvested_area",
+          "yield",
+          "production"
+        ],
+        "input": "field_crop_survey"
+      }
+    },
+    {
+      "id": "STATCAN_FIELD_CROPS_TABLE_CATALOGUE",
+      "requested_url": "https://www150.statcan.gc.ca/n1/en/catalogue/3210035901",
+      "retrieved_utc": "2026-12-10T23:48:01.157887+00:00",
+      "http_status": 200,
+      "effective_url": "https://www150.statcan.gc.ca/n1/en/catalogue/3210035901",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 25359,
+      "sha256": "203813eaa3557aec6b2ceaab7f3ec66a5bfd2b6031d9892e1f482715c9436f19",
+      "locator": "Statistics Canada 年度统计表目录的表号、DOI、频率及更新日期",
+      "anchors": [
+        "Estimated areas, yield, production, average farm price and total farm value",
+        "Frequency: Annual",
+        "10.25318/3210035901-eng",
+        "Date modified: 2026-12-10"
+      ],
+      "observed": {
+        "role": "updating_annual_statistics_table_catalogue",
+        "table": "32-10-0359-01",
+        "doi": "10.25318/3210035901-eng",
+        "page_modified": "2026-12-10",
+        "immutable_2024_table_subset_verified": false
+      }
+    },
+    {
+      "id": "PHENOCAM_V2_ORNL_RECORD",
+      "requested_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=1674",
+      "retrieved_utc": "2026-12-10T23:48:01.158472+00:00",
+      "http_status": 200,
+      "effective_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=1674",
+      "content_type": "text/html; charset=ISO-8859-1",
+      "bytes": 58950,
+      "sha256": "210288f5f301c21f0d64c44c003cf71e46a54c8a734b134fd7386a10f40a5512",
+      "locator": "ORNL DAAC 的固定版次、内容题名、DOI 和发布方列出的日期",
+      "anchors": [
+        "PhenoCam Dataset v2.0: Vegetation Phenology from Digital Camera Imagery, 2000-2018",
+        "10.3334/ORNLDAAC/1674",
+        "Published 2019-09-04"
+      ],
+      "observed": {
+        "role": "derived_image_ROI_phenology_product",
+        "edition": "2",
+        "doi": "10.3334/ornldaac/1674",
+        "owner_publication_date": "2019-09-04"
+      }
+    },
+    {
+      "id": "PHENOCAM_V2_DATACITE_SELECT",
+      "requested_url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/1674?fields%5Bdois%5D=doi%2Ctitles%2Cversion%2Cdates%2CpublicationYear%2Cdescriptions",
+      "retrieved_utc": "2026-12-10T23:48:01.158941+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/1674?fields%5Bdois%5D=doi%2Ctitles%2Cversion%2Cdates%2CpublicationYear%2Cdescriptions",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 43866,
+      "sha256": "7e87d8cfc8270686d620f6b13ad7abf9884da7623b4a13cd1cdd1f60c570eb66",
+      "locator": "DataCite 固定 DOI、版本号、列明日期与产品数组的来源说明",
+      "anchors": [
+        "derived from conventional visible-wavelength automated digital camera imagery",
+        "region-of-interest",
+        "vegetation type"
+      ],
+      "observed": {
+        "role": "derived_image_ROI_phenology_product",
+        "edition": "2",
+        "doi": "10.3334/ornldaac/1674",
+        "issued_as_registered": "2019-01-01",
+        "created_as_registered": "2019-09-04",
+        "observed_product_unit": "image_region_of_interest_aggregated_time_series"
+      }
+    }
+  ],
+  "asset_payloads_fetched": 0,
+  "extent": "仅记录正式出版者的文献或目录元数据。未取影像、位置、样点个体、统计数据文件或模型载荷，来源字段摘录不含位置。"
+}

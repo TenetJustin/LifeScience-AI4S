@@ -425,3 +425,11 @@ Phase 05 第 88、89 批新增 3 项限定范围补证，另有 1 项记录明�
 04.13 补核降水 DGMR 的选择、测试和专家偏好指标，NowcastNet 的独立比较使用不同数据分割。同设置复验待核。ERA5 单层和气压层有不同 DOI，最终与暂行产品的改动窗口及无法定位的原暂行快照分别存证。 [独立评测](11_validation/audit_reports/phase04_selection_metric_boundary_next/README.md) · [气象档案](11_validation/audit_reports/g2_asset_identity_batch45/README.md)
 
 Phase 05 第 90、91 批新增 3 项限定范围补证，另有 1 项保留证据缺口。累计 302/449，余 147，正式准入仍为零。G2–G5 开放。 [第 90 批](01_research/phase_05/specialist_batch90/README.md) · [第 91 批](01_research/phase_05/specialist_batch91/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch91.json) · [本轮索引](07_evidence/governance/autonomous_batch44.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH44.md)
+
+## 二级范围、空间评测与 NEON 独立发行
+
+开放二级节点的局部复跑本轮新增 6 个，两轮累计 12/20。实体器官疾病结果与疾病共同机制分列，作物直接观察、生产量和代理物候分列，SHACL 符合性和 RDA FAIR 指导不能替代实际研究或治理成效。两轨各十个开放节点保留待审，03.02 继续部分完成。 [二级追踪](02_taxonomy/science_review/level_two_open_boundary_followup_next/README.md) · [器官与疾病](02_taxonomy/science_review/organ_endpoint_and_disease_scope_next/README.md) · [作物观察](02_taxonomy/science_review/g2_batch50/README.md) · [知识与治理](11_validation/audit_reports/level_two_methods_governance_next/README.md)
+
+04.15 核实 LoveDA 空间分割及已发布评测的局部范围。数据集登记与发行说明的许可差异仍待证。NEON 两年度二氧化碳通量门户借用束装 DOI，登记字段和现行获取条款按各自适用时间记录。 [空间评测](11_validation/audit_reports/phase04_spatial_split_evidence_next/README.md) · [发行身份](11_validation/audit_reports/g2_asset_identity_batch46/README.md)
+
+Phase 05 第 92、93 批新增 4 项限定范围补证，另有 2 项保留证据缺口。累计 306/449，余 143，正式准入为零。G2–G5 开放。 [第 92 批](01_research/phase_05/specialist_batch92/README.md) · [第 93 批](01_research/phase_05/specialist_batch93/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch93.json) · [本轮索引](07_evidence/governance/autonomous_batch45.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH45.md)

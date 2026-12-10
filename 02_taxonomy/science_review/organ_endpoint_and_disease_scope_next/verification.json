@@ -1,0 +1,47 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "scoped_open_level_two_nodes": {
+    "A07.04": {
+      "field": "candidate_inclusion",
+      "previous": "按主要人类器官或内科病理系统组织的疾病研究。",
+      "fragment": "在器官系统疾病场景，以能定位的主要疾病问题和独立观察成果确定候选主范围。跨器官的人体观察须保留预测量、协变量与主要临床结局的角色。",
+      "parent": "A07",
+      "policy": "local_scope_note_only"
+    },
+    "E03.01": {
+      "field": "candidate_exclusion",
+      "previous": "无明确疾病中心的一般组成、自然宿主互作、方法成绩。",
+      "fragment": "涉及多个器官的预测输入、疾病主题词、普通转诊统计或一般人群发生率均须按直接研究对象复核。跨病种关联也需区分共同指标观察与直接共同机制证据。",
+      "parent": "E03",
+      "policy": "local_scope_note_only"
+    }
+  },
+  "case_evidence_outcomes": {
+    "CRIC_RENAL_PROGRESSION": "candidate_to_specific_organ_disease",
+    "POPULATION_MORTALITY_ASSOCIATION": "candidate_to_population_research",
+    "CDC_POPULATION_REPORT": "population_reference_scope",
+    "NLM_CLINICAL_DESCRIPTOR": "term_reference_only"
+  },
+  "source_receipts": 6,
+  "documented_unavailable_source": {
+    "id": "CDC-CKD-SURVEILLANCE",
+    "status": 503
+  },
+  "synthetic_cases": 5,
+  "pinned_inherited_cases": {
+    "02_taxonomy/science_review/cross_disease_marker_boundary_next/verification.json": "2932077382ca2d541cecd0b4856150f337c5b032dce5aea8c6b056e59523790b",
+    "11_validation/audit_reports/phase04_macro_validation_next/verification.json": "6e8c8d31d9ce3659ee0b54d099a77212187e7f998aaeac086b1cb43d0aa028b6"
+  },
+  "rejected_cases": [
+    "cardiac_predictor_is_not_shared_pathology",
+    "missing_publication_or_database",
+    "organ_name_cannot_reclassify_a_population_study"
+  ],
+  "limits": {
+    "g2": "open",
+    "formal_assignments": 0,
+    "node_full_acceptance": false,
+    "automatic_conversion": false,
+    "payload_downloads": 0
+  }
+}

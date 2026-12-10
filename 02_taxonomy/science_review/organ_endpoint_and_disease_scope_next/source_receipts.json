@@ -1,0 +1,105 @@
+{
+  "sources": [
+    {
+      "id": "CRIC-JOURNAL-REGISTRY",
+      "url": "https://api.crossref.org/works/10.1053/j.ajkd.2023.01.442",
+      "retrieved_at": "2026-12-10T23:47:48.280114+00:00",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1053/j.ajkd.2023.01.442",
+      "bytes": 21924,
+      "sha256": "3189e909f4d5aa35a9ee05be9c2231cc4fb9ce224fe6d2c2c037f73ceaabc3b1",
+      "format": "crossref",
+      "locator": "article title / DOI / type",
+      "excerpts": [
+        "10.1053/j.ajkd.2023.01.442",
+        "Cardiac Structure and Function and Subsequent Kidney Disease Progression"
+      ]
+    },
+    {
+      "id": "CRIC-AUTHOR-ABSTRACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36935072&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T23:47:48.280850+00:00",
+      "status": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36935072&resultType=core&format=json",
+      "bytes": 15475,
+      "sha256": "c93c49d3d6c11b7254ccf0bf65dfc0946f0567894d9289ca37d4755f3dbc2b51",
+      "format": "europe_pmc",
+      "locator": "PMID 36935072 / Study design and Outcome",
+      "excerpts": [
+        "Prospective observational cohort study",
+        "Incident KFRT (primary outcome)",
+        "risk of kidney failure"
+      ]
+    },
+    {
+      "id": "POPULATION-JOURNAL-REGISTRY",
+      "url": "https://api.crossref.org/works/10.1016/S0140-6736(10)60674-5",
+      "retrieved_at": "2026-12-10T23:47:48.281325+00:00",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1016/S0140-6736(10)60674-5",
+      "bytes": 18269,
+      "sha256": "16491ff5ec3577d5396b5333126deb20188de16a8eb91787bbccfc94f3d33821",
+      "format": "crossref",
+      "locator": "article title / DOI / type",
+      "excerpts": [
+        "10.1016/s0140-6736(10)60674-5",
+        "all-cause and cardiovascular mortality in general population cohorts"
+      ]
+    },
+    {
+      "id": "POPULATION-AUTHOR-ABSTRACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20483451&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T23:47:48.281727+00:00",
+      "status": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20483451&resultType=core&format=json",
+      "bytes": 20075,
+      "sha256": "437a47960ab704128a3a6d943f6fd7cf9f82c364e209cf81a4692565314f6a40",
+      "format": "europe_pmc",
+      "locator": "PMID 20483451 / Abstract Methods",
+      "excerpts": [
+        "collaborative meta-analysis of general population cohorts",
+        "pooled standardised data for all-cause and cardiovascular mortality"
+      ]
+    },
+    {
+      "id": "CDC-CKD-REPORT",
+      "url": "https://www.cdc.gov/kidney-disease/php/data-research/index.html",
+      "retrieved_at": "2026-12-10T23:47:48.282233+00:00",
+      "status": 200,
+      "effective_url": "https://www.cdc.gov/kidney-disease/php/data-research/index.html",
+      "bytes": 58723,
+      "sha256": "a3cbb6ebf059d911d0033845a6db751e88e878ab0b6e14a9a55919f324162f72",
+      "format": "html",
+      "locator": "CDC national CKD data and research page / underlying survey",
+      "excerpts": [
+        "August 2021–August 2023 National Health and Nutrition Examination Survey (NHANES)"
+      ]
+    },
+    {
+      "id": "NLM-CKD-DESCRIPTOR",
+      "url": "https://id.nlm.nih.gov/mesh/D051436.json",
+      "retrieved_at": "2026-12-10T23:47:48.572396+00:00",
+      "status": 200,
+      "effective_url": "https://id.nlm.nih.gov/mesh/D051436.json",
+      "bytes": 4420,
+      "sha256": "109f65a74b4a34eeca7f312222e18e242fadb25246604c3e2891ea55106402a8",
+      "format": "mesh",
+      "locator": "MeSH identifier / English label",
+      "excerpts": [
+        "D051436",
+        "Renal Insufficiency, Chronic"
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "CDC-CKD-SURVEILLANCE",
+      "url": "https://nccd.cdc.gov/ckd/",
+      "retrieved_at": "2026-12-10T23:47:48.507851+00:00",
+      "status": 503,
+      "diagnostic": "Service Unavailable",
+      "substitute": "CDC-CKD-REPORT",
+      "use": "current national report summary, not the surveillance database itself"
+    }
+  ]
+}

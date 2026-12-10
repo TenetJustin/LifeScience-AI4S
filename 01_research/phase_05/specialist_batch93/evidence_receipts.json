@@ -1,0 +1,109 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "sources": [
+    {
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+      "retrieved_at": "2026-12-11T07:48:43+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+      "content_type": "text/html",
+      "bytes": 278310,
+      "sha256": "17fd62a26fd74eb6d58ff95dd52bfc252a9684df8f3b0018182513ed743269e3",
+      "publisher": "Molecular Systems Biology，经 NCBI PMC 提供原文",
+      "edition": "期刊原始正式发表版 10.15252/msb.20188503，PMC6379049",
+      "publication_date": "2019-02-18"
+    },
+    {
+      "source_id": "NORMAL-ATLAS-PROJECT",
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154",
+      "retrieved_at": "2026-12-11T07:47:42+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154",
+      "content_type": "text/plain",
+      "bytes": 17403,
+      "sha256": "17ed478fa64d44e9f6598d9376b04bb5ccd981753f653557405c8c3c4fa76f2d",
+      "publisher": "EMBL-EBI PRIDE",
+      "edition": "PRIDE Archive REST v2 / PXD010154 公开项目记录，未见独立版本号",
+      "publication_date": "2019-07-10"
+    },
+    {
+      "source_id": "ATLAS-SOURCE-COUNTS",
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154/files",
+      "retrieved_at": "2026-12-11T07:48:43+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154/files",
+      "content_type": "application/json",
+      "bytes": 117942,
+      "sha256": "b6aa3977a94452a8fa41badbdb873c641a215a127887e681f33e550e430eb2ae",
+      "publisher": "EMBL-EBI PRIDE",
+      "edition": "PRIDE Archive REST v2 / PXD010154 所返文件类别页，无独立清单版本",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B93-PROJECT",
+      "source_id": "NORMAL-ATLAS-PROJECT",
+      "locator": "JSON / accession、title、publicationDate",
+      "nearby_text": "PXD010154",
+      "interpretation": "项目题名与原论文一致。归档项目发布日期可单独追溯。"
+    },
+    {
+      "id": "B93-RAW",
+      "source_id": "ATLAS-SOURCE-COUNTS",
+      "locator": "所返页 / fileCategory.value",
+      "nearby_text": "RAW",
+      "interpretation": "至少一条归档清单记录被发布者标作原始信号类。"
+    },
+    {
+      "id": "B93-SEARCH",
+      "source_id": "ATLAS-SOURCE-COUNTS",
+      "locator": "所返页 / fileCategory.value",
+      "nearby_text": "SEARCH",
+      "interpretation": "同项目另有分析结果类。此类别不能证明每一分析文件的内部证据层级。"
+    },
+    {
+      "id": "B93-IDENTITY",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Results / 横断组织结果的鉴定层级段",
+      "nearby_text": "peptide to spectrum matches; PSMs",
+      "interpretation": "发表结果按谱匹配、肽和蛋白层级区分身份及推断，支持不同观测单位。"
+    },
+    {
+      "id": "B93-ERROR",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Results / 鉴定层级的错误发现率说明",
+      "nearby_text": "false discovery rate (FDR)",
+      "interpretation": "作者报告分层错误发现率语义，未镜像其数值、参数或单记录。"
+    },
+    {
+      "id": "B93-AMOUNT",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Results / 组织丰度比较的尺度说明",
+      "nearby_text": "iBAQ scale",
+      "interpretation": "实际量表有明示的强度尺度。量纲与估计对象须随结果保留。"
+    },
+    {
+      "id": "B93-DERIVED",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Methods / 数量产出的定义，不引操作细节",
+      "nearby_text": "Protein copy numbers were calculated from intensity values",
+      "interpretation": "拷贝数是数据结果的派生估计，直接实测的绝对数量未经本轮核验。"
+    },
+    {
+      "id": "B93-TISSUE",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Results / 组织丰度聚类图题",
+      "nearby_text": "Clustering of protein abundances across all tissues",
+      "interpretation": "结果解释在横断组织尺度上成立。证据不及细胞或时间序列。"
+    },
+    {
+      "id": "B93-UNIT",
+      "source_id": "ATLAS-ORIGINAL-PAPER",
+      "locator": "Methods / 研究范围的组织观测单位，不引操作细节",
+      "nearby_text": "The 29 human tissue samples used for mRNA and protein expression analysis",
+      "interpretation": "给出的组织单位数量不能自动换算独立受试者或重复访视。"
+    }
+  ]
+}

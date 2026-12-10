@@ -1,0 +1,62 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "nodes": {
+    "A07.04": {
+      "field": "candidate_inclusion",
+      "fragment": "在器官系统疾病场景，以能定位的主要疾病问题和独立观察成果确定候选主范围。跨器官的人体观察须保留预测量、协变量与主要临床结局的角色。"
+    },
+    "E03.01": {
+      "field": "candidate_exclusion",
+      "fragment": "涉及多个器官的预测输入、疾病主题词、普通转诊统计或一般人群发生率均须按直接研究对象复核。跨病种关联也需区分共同指标观察与直接共同机制证据。"
+    }
+  },
+  "cases": [
+    {
+      "id": "CRIC_RENAL_PROGRESSION",
+      "role": "organ_clinical_outcome",
+      "assessment": "candidate_to_specific_organ_disease",
+      "sources": ["CRIC-JOURNAL-REGISTRY", "CRIC-AUTHOR-ABSTRACT"],
+      "reason": "前瞻临床观察在既有慢性肾病人群中联系心脏结构、功能与后续肾病进展。肾病是主要结局，心脏量保留为观测输入，不由共现认定共同病理。"
+    },
+    {
+      "id": "POPULATION_MORTALITY_ASSOCIATION",
+      "role": "population_association",
+      "assessment": "candidate_to_population_research",
+      "sources": ["POPULATION-JOURNAL-REGISTRY", "POPULATION-AUTHOR-ABSTRACT"],
+      "reason": "一般人群队列以综合死亡与心血管死亡的关联为结果，肾功能相关量是比较变量。受人群定义与资料层级约束。"
+    },
+    {
+      "id": "CDC_POPULATION_REPORT",
+      "role": "aggregate_or_catalogue",
+      "assessment": "population_reference_scope",
+      "sources": ["CDC-CKD-REPORT"],
+      "reason": "官方来源说明基于一个 NHANES 调查窗口形成的总体估计。保留汇总证据和调查时期。"
+    },
+    {
+      "id": "NLM_CLINICAL_DESCRIPTOR",
+      "role": "terminology_reference",
+      "assessment": "term_reference_only",
+      "sources": ["NLM-CKD-DESCRIPTOR"],
+      "reason": "固定主题词为描述对象与辅助发现提供身份，直接科学结果及跨体系等价另证。"
+    }
+  ],
+  "pinned_inherited": [
+    {
+      "path": "02_taxonomy/science_review/cross_disease_marker_boundary_next/verification.json",
+      "condition": "跨疾病标志物限定局部实证，共同病理仍缺直接证据。"
+    },
+    {
+      "path": "11_validation/audit_reports/phase04_macro_validation_next/verification.json",
+      "condition": "普通器官参考与模型外部比较分别保留。"
+    }
+  ],
+  "synthetic": [
+    {"role": "organ_clinical_outcome", "assessment": "candidate_to_specific_organ_disease"},
+    {"role": "population_association", "assessment": "candidate_to_population_research"},
+    {"role": "direct_shared_pathology_not_verified", "assessment": "leave_common_pathology_pending"},
+    {"role": "aggregate_or_catalogue", "assessment": "population_reference_scope"},
+    {"role": "terminology_reference", "assessment": "term_reference_only"}
+  ],
+  "limits": {"g2": "open", "formal_assignments": 0, "node_full_acceptance": false,
+             "automatic_conversion": false, "payload_downloads": 0}
+}

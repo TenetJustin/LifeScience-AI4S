@@ -139,3 +139,6 @@
 | D-103 | 六个开放二级节点的局部证据 · 2026-12-11 | 综合辅助、植物个体观察与森林经营的局部纳排随原证登记，完整科学范围和正式关闭继续待证。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_trace_next/README.md) |
 | D-104 | 降水模型指标与分割 · 2026-12-11 | 历史评估与独立比较分别定位至各自数据分割、主体及评价单位，专家偏好与预测指标分别登记。 | [降水评测](11_validation/audit_reports/phase04_selection_metric_boundary_next/README.md) |
 | D-105 | ERA5 最终与暂行分发 · 2026-12-11 | 目录两项 DOI 及两个实际更正时段已定位，原暂行历史快照和变量级差异继续待证。 | [ERA5 发行](11_validation/audit_reports/g2_asset_identity_batch45/README.md) |
+| D-106 | 追加六个开放二级范围的局部证据 · 2026-12-11 | 医学、作物与治理分别按结果角色复核。二十个节点中已有十二个关联局部证据，正式关闭继续待审。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_followup_next/README.md) |
+| D-107 | 空间评测身份与授权口径 · 2026-12-11 | 发布分割、评测结果、外层组件和许可按可证范围分别记录。独立标签与实际成员待核。 | [评测复核](11_validation/audit_reports/phase04_spatial_split_evidence_next/README.md) |
+| D-108 | NEON 年度束装与单项门户 · 2026-12-11 | 两年门户题名和 DOI 分别核对发行清单。单项状态、是否独立下载和各版使用条款留各自证据。 | [档案复核](11_validation/audit_reports/g2_asset_identity_batch46/README.md) |

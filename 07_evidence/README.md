@@ -318,3 +318,9 @@
 [本轮证据索引](governance/autonomous_batch44.json) · [二级追踪回执](../02_taxonomy/science_review/level_two_open_boundary_trace_next/verification.json) · [植物观察原证](../02_taxonomy/science_review/plant_observation_scope_next/source_receipts.json) · [森林来源](../02_taxonomy/science_review/g2_batch49/source_receipts.json) · [综合辅助来源](../11_validation/audit_reports/auxiliary_cross_track_scope_closure_next/source_receipts.json) · [降水评测核验](../11_validation/audit_reports/phase04_selection_metric_boundary_next/verification.json) · [气象发行原证](../11_validation/audit_reports/g2_asset_identity_batch45/source_receipts.json)
 
 [第 90 批原证](../01_research/phase_05/specialist_batch90/evidence_receipts.json) · [第 91 批原证](../01_research/phase_05/specialist_batch91/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch91.json)
+
+## 二级范围、空间划分及独立发行
+
+[本轮证据索引](governance/autonomous_batch45.json) · [二级追踪回执](../02_taxonomy/science_review/level_two_open_boundary_followup_next/verification.json) · [器官结果原证](../02_taxonomy/science_review/organ_endpoint_and_disease_scope_next/source_receipts.json) · [作物观察来源](../02_taxonomy/science_review/g2_batch50/source_receipts.json) · [治理标准与测评](../11_validation/audit_reports/level_two_methods_governance_next/source_receipts.json) · [空间划分](../11_validation/audit_reports/phase04_spatial_split_evidence_next/verification.json) · [NEON 发行](../11_validation/audit_reports/g2_asset_identity_batch46/source_receipts.json)
+
+[第 92 批原证](../01_research/phase_05/specialist_batch92/evidence_receipts.json) · [第 93 批原证](../01_research/phase_05/specialist_batch93/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch93.json)
