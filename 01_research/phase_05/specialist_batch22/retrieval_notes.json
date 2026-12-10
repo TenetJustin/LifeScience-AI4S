@@ -1,0 +1,182 @@
+[
+  {
+    "source_id": "NIST-GAUGE",
+    "request_url": "https://www.nist.gov/calibrations/gage-blocks",
+    "effective_url": "https://www.nist.gov/calibrations/gage-blocks",
+    "http_status": 404,
+    "bytes": 71093,
+    "diagnostic": "",
+    "result": "请求的量块服务路径返回 HTTP 404，改引 NIST 物理质量标准及 BIPM 实际比对。",
+    "substitute_anchor_ids": [
+      "NIST-MASS-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "TREC-DATA",
+    "request_url": "https://trec.nist.gov/data.html",
+    "effective_url": "https://trec.nist.gov/data.html",
+    "http_status": 200,
+    "bytes": 6316,
+    "diagnostic": "",
+    "result": "TREC 数据总入口可读，直接引用相关性判断说明。",
+    "substitute_anchor_ids": [
+      "TREC-JUDGEMENT"
+    ]
+  },
+  {
+    "source_id": "TREC-EVAL",
+    "request_url": "https://trec.nist.gov/trec_eval/",
+    "effective_url": "https://trec.nist.gov/trec_eval/",
+    "http_status": 200,
+    "bytes": 2076,
+    "diagnostic": "",
+    "result": "软件下载列表可读，采用工具官方 README 说明评测输入边界。",
+    "substitute_anchor_ids": [
+      "TREC-EVAL-ROLES"
+    ]
+  },
+  {
+    "source_id": "TREC-PROCEEDINGS",
+    "request_url": "https://trec.nist.gov/pubs/trec32/t32_proceedings.html",
+    "effective_url": "https://trec.nist.gov/pubs/trec32/t32_proceedings.html",
+    "http_status": 404,
+    "bytes": 276,
+    "diagnostic": "",
+    "result": "请求的具体会议录旧路径返回 404，采用实际 TREC 官方总览及工具。",
+    "substitute_anchor_ids": [
+      "TREC-EVAL-RUN"
+    ]
+  },
+  {
+    "source_id": "NLP-CHECKLIST",
+    "request_url": "https://aclanthology.org/2020.acl-main.442/",
+    "effective_url": "https://aclanthology.org/2020.acl-main.442/",
+    "http_status": 200,
+    "bytes": 42797,
+    "diagnostic": "",
+    "result": "ACL 官方题录可读，采用实际论文全文定位失败样例。",
+    "substitute_anchor_ids": [
+      "CHECKLIST-FAILURES"
+    ]
+  },
+  {
+    "source_id": "ESA-GAIA-MATCH",
+    "request_url": "https://www.cosmos.esa.int/web/gaia/dr3-cross-match",
+    "effective_url": "https://www.cosmos.esa.int/web/gaia/dr3-cross-match",
+    "http_status": 404,
+    "bytes": 123643,
+    "diagnostic": "",
+    "result": "ESA 路径返回 404，采用 Astropy 的公开方法语义，保留真实跨库身份待证。",
+    "substitute_anchor_ids": [
+      "ASTROPY-MATCH-SCOPE"
+    ]
+  },
+  {
+    "source_id": "OPENALEX-WORK-DOI",
+    "request_url": "https://docs.openalex.org/api-entities/works/get-a-single-work",
+    "effective_url": "https://help.openalex.org/api/get-single-entities/",
+    "http_status": 200,
+    "bytes": 41588,
+    "diagnostic": "",
+    "result": "重定向到公开单实体 API 说明。与空间配准的证据单位不同，未作对应真值。",
+    "substitute_anchor_ids": [
+      "ASTROPY-REFERENCE-FRAME"
+    ]
+  },
+  {
+    "source_id": "NCAR-VERIFY-HOME",
+    "request_url": "https://www.ecmwf.int/en/forecasts/charts/scorecards",
+    "effective_url": "https://www.ecmwf.int/en/forecasts/charts/scorecards",
+    "http_status": 404,
+    "bytes": 37211,
+    "diagnostic": "",
+    "result": "请求的 ECMWF scorecards 路径返回 404，未作为材料使用。",
+    "substitute_anchor_ids": [
+      "NASA-VALIDATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "ECMWF-SKILL",
+    "request_url": "https://charts.ecmwf.int/products/medium-z500-anomaly-correlation",
+    "effective_url": "https://charts.ecmwf.int/products/medium-z500-anomaly-correlation",
+    "http_status": 200,
+    "bytes": 26906,
+    "diagnostic": "",
+    "result": "返回 ECMWF 图表应用入口，回应未支持本批生理实测端点定义。",
+    "substitute_anchor_ids": [
+      "SIMTK-KNEE-PURPOSE"
+    ]
+  },
+  {
+    "source_id": "ECMWF-FUG",
+    "request_url": "https://confluence.ecmwf.int/display/FUG/Verification",
+    "effective_url": "https://confluence.ecmwf.int/display/FUG/Verification",
+    "http_status": 404,
+    "bytes": 50122,
+    "diagnostic": "",
+    "result": "目标 ECMWF 用户指南路径返回 404。",
+    "substitute_anchor_ids": [
+      "NASA-VALIDATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "MET-DOC",
+    "request_url": "https://metplus.readthedocs.io/projects/met/en/latest/Users_Guide/index.html",
+    "effective_url": "https://metplus.readthedocs.io/projects/met/en/latest/Users_Guide/index.html",
+    "http_status": 200,
+    "bytes": 22451,
+    "diagnostic": "",
+    "result": "气象评估用户指南目录已读，本批以明确给出验证区分的来源及指定生理实例为证。",
+    "substitute_anchor_ids": [
+      "NASA-VALIDATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "KNEE-PUBMED",
+    "request_url": "https://pubmed.ncbi.nlm.nih.gov/22161745/",
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/22161745/",
+    "http_status": 203,
+    "bytes": 5590,
+    "diagnostic": "",
+    "result": "指定发布路径返回 203，未取得可用评测正文。",
+    "substitute_anchor_ids": [
+      "SIMTK-KNEE-PURPOSE"
+    ]
+  },
+  {
+    "source_id": "KNEE-DOI",
+    "request_url": "https://doi.org/10.1002/jor.22023",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1002/jor.22023",
+    "http_status": 403,
+    "bytes": 5859,
+    "diagnostic": "",
+    "result": "期刊页面返回 403，改用主办项目公开记录。",
+    "substitute_anchor_ids": [
+      "SIMTK-INSTRUMENTED-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "KNEE-PMC",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060222/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060222/",
+    "http_status": 200,
+    "bytes": 211608,
+    "diagnostic": "",
+    "result": "HTTP 200，题名为不同研究，未作为本批依据。",
+    "substitute_anchor_ids": [
+      "SIMTK-KNEE-PURPOSE"
+    ]
+  },
+  {
+    "source_id": "NIST-GAGE-CAL",
+    "request_url": "https://www.nist.gov/pml/sensor-science/dimensional-metrology/gage-block-calibration",
+    "effective_url": "https://www.nist.gov/pml/sensor-science/dimensional-metrology/gage-block-calibration",
+    "http_status": 404,
+    "bytes": 71210,
+    "diagnostic": "",
+    "result": "请求的量块专题路径返回 404。",
+    "substitute_anchor_ids": [
+      "BIPM-KCDB-MEASURAND"
+    ]
+  }
+]

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 25.8%（66/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 27.0%（69/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -145,3 +145,11 @@ Phase 05 第十八、十九批新增 15 项重点范围证据，涉及统计、�
 S14 用个体整株物候和器官形成的实际研究对照 A/E 边界，三个与 S10 同位的字段保留双方建议与独立合并预览。GBIF Backbone Taxonomy 固定到日期归档，Retraction Watch 的具体提交可查且 CSV 专用许可待核。G2 继续开放。 [S14 裁决](02_taxonomy/science_review/g2_batch14/README.md) · [候选字段对账](02_taxonomy/science_review/combined_scoped_preview/reconciliation_through14.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch14/README.md)
 
 Phase 05 第 20、21 批新增 14 项范围证据，包括计量、软件与评测，以及食品组成、感官和科学主张。食品储藏相关两项仍缺同批配对。累计补齐 161 项，余 288 项，正式类型准入为 0。 [科研方法复核](01_research/phase_05/specialist_batch20/README.md) · [食品领域复核](01_research/phase_05/specialist_batch21/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch21.json)
+
+## 标签、配对和划分设计及食品类型复判
+
+12.03、12.05、12.10 通过研究和设计验收。标签按确切对象、出处、时空、复核与独立评测记录。跨模态配对核对同版、同观测单位和匹配方向。划分策略按受试者、站点、时空窗口或来源文献族单列。合成复验通过，真实配对、模型运行及数据切分另有前置。 [监督标签](11_validation/audit_reports/supervised_label_quality_next/README.md) · [多模态对齐](11_validation/audit_reports/multimodal_alignment_next/README.md) · [分区设计](11_validation/audit_reports/split_design_next/README.md)
+
+05.15 部分完成，新增食品组成实测、健康证据关系及配对实测三项权威原证复判。DREQ-0666 达候选独立评审，DREQ-0671 归证据关系，DREQ-0682 缺前后状态的同样本或同批实测。S15 区分作物阶段的面积统计、产量年报和观赏物候事件，已通过双轨候选预览。AnimalTraits v1.0.7 的独立许可验证完成，v1.0.6 仍待证，FRA 2025 的统计子集发行待证。 [类型复判](11_validation/audit_reports/g2_type_intake_next/README.md) · [S15](02_taxonomy/science_review/g2_batch15/README.md) · [分类预览](02_taxonomy/science_review/combined_scoped_preview/verification_through15.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch15/README.md)
+
+Phase 05 第 22、23 批新增 11 项范围证据，累计补齐 172 项，余 277 项。已审三项仍缺实际消费暴露与结局、同批多时点品质或包装储藏与品质的配对记录。正式类型准入为 0，G2 保持开放。 [科研方法补证](01_research/phase_05/specialist_batch22/README.md) · [食品领域补证](01_research/phase_05/specialist_batch23/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch23.json)

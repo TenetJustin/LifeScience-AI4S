@@ -1,0 +1,146 @@
+{
+  "fixture_cases": 13,
+  "profiles": 4,
+  "outcomes": {
+    "independent_clinical_subjects": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [],
+      "empirical_validity_or_admission": false
+    },
+    "same_subject_different_scan": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "cross_partition:subject"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "no_subject_identifier": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "missing:subject"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "external_hospital_held_out": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [],
+      "empirical_validity_or_admission": false
+    },
+    "same_hospital_in_evaluation": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "cross_partition:site"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "same_image_version_with_new_local_id": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "cross_partition:source_observation"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "same_spatial_block": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "cross_partition:scene_block"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "same_parse_unit_should_not_span_set": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "cross_partition:document_family"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "held_out_space_and_future": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [],
+      "empirical_validity_or_admission": false
+    },
+    "related_time_windows_without_protocol_gap": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "insufficient_time_gap:validation/test"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "unresolvable_time_interval": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "chronological_window_coverage_pending",
+        "invalid_observation_window"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "missing_test_coverage": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 0
+      },
+      "flags": [
+        "empty_required_partition"
+      ],
+      "empirical_validity_or_admission": false
+    },
+    "duplicate_observation_id": {
+      "units_by_split": {
+        "train": 1,
+        "validation": 1,
+        "test": 1
+      },
+      "flags": [
+        "missing_or_duplicate_unit_id"
+      ],
+      "empirical_validity_or_admission": false
+    }
+  },
+  "real_partitions_published": 0,
+  "model_runs": 0
+}

@@ -66,3 +66,4 @@
 | D-030 | 研究候选 · 2026-12-11 | 依据林木生产、森林生态过程和环境暴露与人群健康的直接结果，保存六个 A/E 节点的范围补丁和可复验预览。保留原有正式治理状态。 | [候选范围补丁与复验](02_taxonomy/science_review/candidate_scope_batch8/README.md) |
 | D-031 | 证据裁定 · 2026-12-11 | 四腔心脏原数据 DOI `10.5281/zenodo.3890034` 与两版独立软件保存有发行登记的派生关系。原队列历史 v2 的绑定和正式 A/E 主归仍待证。 | [发行、派生关系和证据范围](11_validation/audit_reports/g2_asset_identity_batch13/README.md) |
 | D-032 | 研究候选 · 2026-12-11 | S10 与 S14 在三个器官发育字段的提案分别保留。联合预览记录合并证据和新候选值，包括整胚中的器官标注、直接研究局部器官形成及整株物候的区分。正式注册表和 G2 状态依各自验收。 | [同位字段裁决](02_taxonomy/science_review/combined_scoped_preview/reconciliation_through14.json) · [独立复跑](02_taxonomy/science_review/combined_scoped_preview/verification_through14.json) |
+| D-033 | 研究候选 · 2026-12-11 | DREQ-0666 的样本级组成实测子范围进入独立类型评审；DREQ-0671 留在证据关系候选；DREQ-0682 保留实际前后测量配对缺口。 | [食品科学逐项复判及依据](11_validation/audit_reports/g2_type_intake_next/README.md) |

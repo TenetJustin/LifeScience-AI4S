@@ -110,3 +110,9 @@
 [质量评价方法原证](../11_validation/audit_reports/quality_methods_research_next/source_receipts.json) · [专业指标规范与产品原证](../11_validation/audit_reports/specialty_quality_metrics_next/source_receipts.json) · [临床隐私法规原典及版本](../11_validation/audit_reports/clinical_privacy_law_next/law_evidence.json) · [泄漏与污染原证](../11_validation/audit_reports/ai_leakage_research_next/source_receipts.json)
 
 [物候与器官发育来源](../02_taxonomy/science_review/g2_batch14/source_receipts.json) · [GBIF 与 Retraction Watch 发布证据](../11_validation/audit_reports/g2_asset_identity_batch14/source_receipts.json) · [第二十批科研方法候选](../01_research/phase_05/specialist_batch20/evidence_receipts.json) · [第二十一批食品领域研判](../01_research/phase_05/specialist_batch21/evidence_receipts.json)
+
+## 样本类型复判、标签与分区
+
+[组成实测与健康证据关系的来源](../11_validation/audit_reports/g2_type_intake_next/source_receipts.json) · [标签质量原证](../11_validation/audit_reports/supervised_label_quality_next/source_receipts.json) · [多模态配对原证](../11_validation/audit_reports/multimodal_alignment_next/alignment_evidence.json) · [划分原则原证](../11_validation/audit_reports/split_design_next/source_receipts.json)
+
+[S15 作物状态与农业统计原证](../02_taxonomy/science_review/g2_batch15/source_receipts.json) · [AnimalTraits 和 FRA 发布证据](../11_validation/audit_reports/g2_asset_identity_batch15/source_receipts.json) · [第二十二批科研方法候选](../01_research/phase_05/specialist_batch22/evidence_receipts.json) · [第二十三批食品领域候选](../01_research/phase_05/specialist_batch23/evidence_receipts.json)

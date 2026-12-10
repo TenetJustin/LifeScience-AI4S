@@ -1,0 +1,44 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "scope": "public_metadata_license_document_and_head_only",
+  "cases": {
+    "AnimalTraits": {
+      "inherited_test": "02_taxonomy/science_review/g2_batch1/adjudications.json",
+      "asset_family_doi": "10.5281/zenodo.5565641",
+      "scientific_unit": "动物体质量、代谢率及脑大小的整理性状记录与字段定义。受处理版本、物种范围和来源证据约束。",
+      "registered_issue_date_both_editions": "2022-02-23",
+      "releases": [
+        {"version":"v1.0.6","doi":"10.5281/zenodo.6354650","record_creation":"2022-03-14","indexed_license":"other-open","verified_specific_licence":null,"observation_csv_head_bytes":1644415},
+        {"version":"v1.0.7","doi":"10.5281/zenodo.6468938","record_creation":"2022-04-18","indexed_license":"other-open","verified_specific_licence":"CC0-1.0","observation_csv_head_bytes":1644415}
+      ],
+      "named_files_with_same_registered_size_and_md5": ["observations.csv", "observations.xlsx", "column-documentation.csv"],
+      "versioned_source_archives_differ": true,
+      "checked_license_document_md5": "65d3616852dbf7b1a6d4b53b00626032",
+      "observations_payload_verified": false,
+      "scope_disposition": "保留整体性状比较候选。上一版本的具体许可、各来源原始资料权限、实际表内容与不可拆跨界覆盖分别待核。"
+    },
+    "FRA2025": {
+      "inherited_test": "02_taxonomy/science_review/g2_batch7/review.json",
+      "title": "Global Forest Resources Assessment 2025",
+      "publication_doi": "10.4060/cd6709en",
+      "crossref_kind": "edited-book",
+      "repository_item": "090d2fbb-32a6-412b-a3b8-1ce5c5905df2",
+      "original_bundle": "8184393e-6387-4a7a-b683-b82e930d7b62",
+      "publication_license": "CC BY 4.0",
+      "registered_report_distributions": [
+        {"file":"cd6709en.pdf","bytes":8585230,"md5_reported":"bfcf1b18a9f5360baa693fcd6a04029e","header_status":200,"header_media_type":"application/json;charset=UTF-8"},
+        {"file":"cd6709en.html","bytes":82114,"md5_reported":"272350f70f110f2c44ac7a97684789ab","header_status":302}
+      ],
+      "production_purpose_table_source": "FRA 2025 报告表 56–58，生产为首要指定用途的森林面积。",
+      "observation_boundary": "用途指定森林面积与木材产出量、碳存量和通量具有不同科学对象和分母。",
+      "specific_data_subset_id": null,
+      "specific_data_subset_license": null,
+      "report_binary_head_verified": false,
+      "scope_disposition": "报告身份与许可核实。独立面积数据组件、用途许可及实际分发待核，整个综合评估保持候选未决。"
+    }
+  },
+  "embedded_scientific_payload_downloaded": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "source_id": "GI-PAPER",
+    "url": "https://doi.org/10.1093/ajcn/nqab233",
+    "retrieved_at": "2026-12-10T17:54:42+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "tunnel_403_metadata_only",
+    "substitute_anchor_ids": [
+      "ISO-GI-DEF",
+      "GI-ATKINSON-ROLE"
+    ]
+  },
+  {
+    "source_id": "FDA-CAERS-LIMIT",
+    "url": "https://open.fda.gov/apis/food/event/limitations/",
+    "retrieved_at": "2026-12-10T17:53:08+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_used_public_overview",
+    "substitute_anchor_ids": [
+      "FDA-HFCS-ROLE",
+      "FDA-HFCS-VOLUNTARY"
+    ]
+  },
+  {
+    "source_id": "CAERS-DATA-DOC",
+    "url": "https://www.fda.gov/food/hfp-complaints-adverse-events/human-foods-program-hfp-adverse-event-reporting-system-caers",
+    "retrieved_at": "2026-12-10T17:53:50+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_earlier_hfp_documentation_route",
+    "substitute_anchor_ids": [
+      "FDA-HFCS-ROLE",
+      "FDA-HFCS-VOLUNTARY"
+    ]
+  },
+  {
+    "source_id": "IUPAC-JCAMP",
+    "url": "https://iupac.org/what-we-do/databases/jcamp-dx/",
+    "retrieved_at": "2026-12-10T17:53:08+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_replaced_with_observed_optical_study_scope",
+    "substitute_anchor_ids": [
+      "OIL-SPECTRUM"
+    ]
+  },
+  {
+    "source_id": "OIL-ORIGINAL",
+    "url": "https://doi.org/10.1016/j.fochx.2025.102548",
+    "retrieved_at": "2026-12-10T17:53:50+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "tunnel_403_adjacent_publisher_request",
+    "substitute_anchor_ids": [
+      "OIL-SPECTRUM",
+      "OIL-LABEL"
+    ]
+  },
+  {
+    "source_id": "APPLE-SENSORY",
+    "url": "https://doi.org/10.31421/ijhs/7/1/248",
+    "retrieved_at": "2026-12-10T17:53:50+00:00",
+    "error": "timed out",
+    "result": "read_timeout_adjacent_sensory_article",
+    "substitute_anchor_ids": [
+      "APPLE-QUALITY-SCOPE"
+    ]
+  }
+]

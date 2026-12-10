@@ -1,0 +1,107 @@
+{
+  "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S15",
+  "recommended_resolution": "clarify_crop_statistics_against_observational_phenology_in_candidate_when_applied",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "栽培、观赏及采集地点是属性，需同时核实统计单位、分母、主要科学结果和发布目的。",
+    "明确以生产部门为范围的已发生农业进度、收获面积、单产或总量是直接生产统计。形态词同名的非生产观察不随词语或栽植地点进入农业生产。",
+    "节庆计划、天气来源和农业统计各有独立对象。人与活动时间即使和植物观测联合呈现，也不能代替实际生物事件。",
+    "第 160 条以 A/E 的共同农业生产性状范围保持条件。第 52 条仍遵循 S14 的植物尺度规则，此处不改 S14 节点字段。"
+  ],
+  "candidate_mappings": [
+    {"row": 52, "pair": ["A05.01.02", "E01.07.03.02"], "status": "broader_than_candidate"},
+    {"row": 160, "pair": ["A08.01.02", "E04.02.01.01"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S15-NASS-CORN-PROGRESS-SILKING",
+      "kind": "dated_official_statistical_publication",
+      "source_ids": ["NASS_PROGRESS_TERMS_CURRENT", "NAL_JULY_PROGRESS_ISSUE", "NAL_JULY_PROGRESS_REPORT"],
+      "identity": null,
+      "publication_version": "2026-07-27",
+      "biological_measure": "玉米进入吐丝阶段的田间生产进度",
+      "statistical_unit": "选定州的种植面积比例",
+      "scope": "crop_production_indicator",
+      "nodes": ["A08.01.02", "E04.02.01.01"],
+      "disposition": "crop_production_candidate",
+      "finding": "USDA 固定周报明确列出玉米吐丝。NASS 的进度定义使用面积为统计基础，交付目标是作物季节进展。资料不交付个体植物的形态结构形成、某地花朵比例或实际收获产量。"
+    },
+    {
+      "id": "S15-NASS-2024-CORN-HARVEST",
+      "kind": "dated_official_statistical_publication",
+      "source_ids": ["NAL_CROP_2024_ISSUE", "NAL_CROP_2024_REPORT"],
+      "identity": null,
+      "publication_version": "2025-01-10",
+      "biological_measure": "玉米年度种植和收获结果",
+      "statistical_unit": "州及全美的面积、单产和产量指标",
+      "scope": "crop_production_indicator",
+      "nodes": ["A08.01.02", "E04.02.01.01"],
+      "disposition": "crop_production_candidate",
+      "finding": "年报所列 Corn Area Planted for All Purposes and Harvested for Grain, Yield, and Production 是生产性状直接结果。发布日期固定；未把该年报或周报当作同一个底层观察数据库。"
+    },
+    {
+      "id": "S15-NPS-ORNAMENTAL-BLOOM",
+      "kind": "observational_publication_page",
+      "source_ids": ["NPS_BLOOM_WATCH", "NPS_CHERRY_HISTORY"],
+      "identity": null,
+      "publication_version": null,
+      "biological_measure": "实地盛开日与按年花期阶段日期",
+      "statistical_unit": "景区栽植 Yoshino 樱树的花朵状态比例，页面未标定逐株分母",
+      "scope": "site_level_botanical_phenology",
+      "nodes": ["A05.01.02"],
+      "unresolved_tracks": ["E"],
+      "disposition": "botanical_phenology_candidate_e_scale_pending",
+      "finding": "发布页面报告花朵盛开比例及已达到盛开的日期。观赏栽植历史仅说明场景，资料未给农业生产结果。E 轨因没有逐株范围或独立汇总关系证明保持未定。网页不是已固定版本的数据文件。"
+    },
+    {
+      "id": "S15-FESTIVAL-CALENDAR-CONTROL",
+      "kind": "public_event_schedule",
+      "source_ids": ["FESTIVAL_DATES", "NPS_BLOOM_WATCH"],
+      "identity": null,
+      "publication_version": null,
+      "biological_measure": null,
+      "statistical_unit": "节庆计划日程",
+      "scope": "event_schedule_only",
+      "nodes": [],
+      "disposition": "outside_plant_and_crop_scope",
+      "finding": "组织者公布活动时段，并另行引用 Bloom Watch。活动日程与观测相邻但各有主语，不能当作生物物候观测或生产进度。"
+    },
+    {
+      "id": "S15-FIXTURE-OBSERVED-INDIVIDUAL",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "publication_version": null,
+      "biological_measure": "单株开花状态",
+      "statistical_unit": "明确标记的观赏植株",
+      "scope": "individual_plant_phenophase",
+      "nodes": ["A05.01.02", "E01.07.03.02"],
+      "disposition": "plant_phenophase_candidate",
+      "finding": "植株由园区栽植但交付是有单株身份的自然花期记录，没有生产目标或管理变量。按直接物候范围审分类。"
+    },
+    {
+      "id": "S15-FIXTURE-WEATHER-ONLY",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "publication_version": null,
+      "biological_measure": null,
+      "statistical_unit": "农业区域附近的气象站逐日值",
+      "scope": "exposure_context_only",
+      "nodes": [],
+      "disposition": "hold_exposure_only_scope",
+      "finding": "空间落在农场周边，但资料只有观测天气和无生物记录的观测时间。没有足够的直接结果判断作物或植物发育类。"
+    }
+  ],
+  "unresolved": [
+    "NPS 开花记录的逐株观测范围、固定原始数据和合法使用边界待单独核查。",
+    "USDA 两份正式统计报告已下载作来源依据。其具体底表发行、初始观察记录和独立数据权利未检查。",
+    "S14 的已有尺度规则独立保留。行 52 和 160 分别保留较宽候选和条件同范围，未授权自动转换。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

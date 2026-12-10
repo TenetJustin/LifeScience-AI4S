@@ -1,0 +1,435 @@
+{
+  "base": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "scope": "non_sensitive_public_specifications_and_synthetic_metadata_only",
+  "official_sources_verified": 9,
+  "passed": 30,
+  "total": 30,
+  "cases": [
+    {
+      "case": "clinical_manual_reference_scoped",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "image_frame_mismatch",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_subject_or_release_mismatch"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "coordinate_frame_mismatch",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_subject_or_release_mismatch"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "same_coordinate_id_does_not_establish_sampling_alignment",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_segmentation_geometry_alignment"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "auto_mask_cannot_be_gold_reference",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_automatic_label_as_reference"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "assisted_annotations_need_software_provenance",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_segmentation_software_provenance"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "same_person_does_not_supply_another_first_annotation",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_nonunique_first_annotations"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "rater_disagreement_needs_adjudication",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_unresolved_annotation_disagreement"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "distinct_source_supported_adjudication_retains_label",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "missing_label_stays_pending",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_label_value"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "map_reference_scoped",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "same_map_cannot_generate_its_own_gold_label",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_map_prediction_as_independent_reference"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "map_time_or_alignment_unverified",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_ecological_alignment"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "ecological_legend_mismatch",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_subject_or_release_mismatch"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "training_only_weak_label_needs_explicit_plan",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_explicit_weak_supervision_strategy"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "weak_proxy",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "predeclared_weak_label_candidate_for_training_only",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "weak_proxy",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "training_strategy_does_not_make_weak_label_formal_gold",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_weak_or_model_label_as_formal_reference"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "weak_proxy",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_zero_station_label",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "observed_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "station_sentinel_not_a_truth_value",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_missing_observation_or_quality_flag"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "observed_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "station_qa_flag_held_for_review",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_flagged_observation_review"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "observed_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "unstudied_label_noise_remains_pending",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_label_noise_review"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "observed_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "benchmark_rubric_scoped",
+      "result": {
+        "status": "candidate_for_scoped_review",
+        "reasons": [],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "rubric_version_change_is_rejected",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_subject_or_release_mismatch"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "source_family_spans_splits",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_confirmed_split_or_exposure_leakage"
+        ],
+        "upstream_12_09_flags": [
+          "same_observation_group_across_splits"
+        ],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "unknown_prior_model_exposure_is_pending",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_unresolved_split_or_exposure_risk"
+        ],
+        "upstream_12_09_flags": [
+          "prior_exposure_coverage_unresolved"
+        ],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "known_label_reference_source_overlap_is_rejected",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_reference_source_overlap"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "unlocated_independence_proof_stays_pending",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_reference_source_independence"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "test_reused_for_selection_is_excluded",
+      "result": {
+        "status": "excluded_for_requested_use",
+        "reasons": [
+          "reject_confirmed_split_or_exposure_leakage"
+        ],
+        "upstream_12_09_flags": [
+          "test_reuse_for_selection"
+        ],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "benchmark_rubric_lacks_raw_locator",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_benchmark_rubric_source"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    },
+    {
+      "case": "training_authorization_does_not_cover_testing",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_scoped_rights"
+        ],
+        "upstream_12_09_flags": [],
+        "label_role": "adjudicated_reference",
+        "full_independence_claimed": false,
+        "grants_actual_training_or_test": false
+      },
+      "passed": true
+    }
+  ],
+  "synthetic_reviewer_agreement": {
+    "planned_units": 3,
+    "observed_distinct_reviewer_pairs": 2,
+    "exact_agreements": 1,
+    "unresolved_units": 1,
+    "synthetic_observed_agreement_proportion": 0.5
+  },
+  "inherited_12_09_synthetic_cases": 12,
+  "real_payloads_read": 0,
+  "actual_training_or_evaluation_runs": 0,
+  "g2": "open",
+  "g3": "open"
+}

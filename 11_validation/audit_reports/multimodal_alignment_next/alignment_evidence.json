@@ -1,0 +1,213 @@
+{
+  "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "master_task": "12.05",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "primary_sources": {
+    "DICOM-STUDY": {
+      "title": "DICOM PS3.3 2025e C.7.2",
+      "url": "https://dicom.nema.org/medical/dicom/2025e/output/chtml/part03/sect_C.7.2.html",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:52:29+08:00",
+      "bytes": 45403,
+      "sha256": "afb65b36b8e0db4663e5c68170b1caf6708f2fdbdbe05030fdb7f9633a467466",
+      "locators": {
+        "study": "Study Instance UID",
+        "study_date": "Study Date",
+        "study_time": "Study Time"
+      }
+    },
+    "DICOM-GEOMETRY": {
+      "title": "DICOM PS3.3 2025e C.7.4",
+      "url": "https://dicom.nema.org/medical/dicom/2025e/output/chtml/part03/sect_C.7.4.html",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:52:29+08:00",
+      "bytes": 17325,
+      "sha256": "68fb4bf8fbd5ac431f04fa5c05b7bb4629c1da38120f081603d3e39ba3afc01d",
+      "locators": {
+        "frame": "id=\"sect_C.7.4.1.1.1\"",
+        "series": "Uniquely identifies the Frame of Reference for a Series"
+      }
+    },
+    "STAC-ITEM": {
+      "title": "STAC Item v1.1.0",
+      "url": "https://raw.githubusercontent.com/radiantearth/stac-spec/v1.1.0/item-spec/item-spec.md",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:52:29+08:00",
+      "bytes": 17041,
+      "sha256": "4cb08832ae498be4dc4e838e15d06af5fa389744c7ebc6d499d925a7923f80bd",
+      "locators": {
+        "provider": "Provider identifier",
+        "geometry": "Defines the full footprint",
+        "identity": "unique within a Collection",
+        "datetime": "### datetime",
+        "interval": "start_datetime"
+      }
+    },
+    "STAC-PROJECTION": {
+      "title": "STAC Projection Extension v2.0.0",
+      "url": "https://raw.githubusercontent.com/stac-extensions/projection/v2.0.0/README.md",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:52:29+08:00",
+      "bytes": 16760,
+      "sha256": "3d3e8094e51b75665220679b76c7fee7b9847d86373e6fc01045b90c74dc40cb",
+      "locators": {
+        "crs": "#### proj:code",
+        "shape": "#### proj:shape",
+        "transform": "#### proj:transform"
+      }
+    },
+    "UCUM": {
+      "title": "Unified Code for Units of Measure v2.2",
+      "url": "https://ucum.org/ucum",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:52:29+08:00",
+      "bytes": 522540,
+      "sha256": "8ef8d48dc7f577405aaa09374934dc6b479c8273025dd1572951d802c0f62106",
+      "locators": {
+        "version": "Version: 2.2",
+        "base_units": "each unit is defined relative to a system of base units",
+        "commensurate": "is commensurable with"
+      }
+    },
+    "PROVO": {
+      "title": "W3C PROV-O 2013-04-30 Recommendation",
+      "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:53:13+08:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "locators": {
+        "derived": "id=\"wasDerivedFrom\"",
+        "alternate": "id=\"alternateOf\"",
+        "specialization": "id=\"specializationOf\""
+      }
+    },
+    "DATACITE": {
+      "title": "DataCite Metadata Schema 4.7 relationType XSD",
+      "url": "https://schema.datacite.org/meta/kernel-4.7/include/datacite-relationType-v4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-12-11T01:53:13+08:00",
+      "bytes": 3021,
+      "sha256": "248255d472bdb792065520d79f966c6d55d0997cf709877b3b8ebbf634e0d3d9",
+      "locators": {
+        "identical": "value=\"IsIdenticalTo\"",
+        "derived": "value=\"IsDerivedFrom\"",
+        "version": "value=\"IsVersionOf\""
+      }
+    }
+  },
+  "requirements": [
+    {
+      "id": "ALIGN-01",
+      "requirement": "同次临床检查、历史条件、帧配准分别登记",
+      "verified_support": "DICOM Study Instance UID 在检查层标识检查，Frame of Reference UID 在序列层标识坐标框架。Phase 04 已核 MIMIC-CXR 以一份报告关联一幅或多幅影像，BioViL-T 使用可缺失的既往检查作为条件。",
+      "project_rule": "明确观察单位、研究版与检查键。另保存当前和历史角色与时序。像素级叠加要求同框架或有版本的空间变换及复核，报告关联只需检查级证据。",
+      "scope_limit": "存在相同受试者、报告或研究 UID 不推出精确空间重合，存在历史检查不证明同时观察。",
+      "source_refs": [
+        "DICOM-STUDY:study",
+        "DICOM-STUDY:study_date",
+        "DICOM-STUDY:study_time",
+        "DICOM-GEOMETRY:frame",
+        "DICOM-GEOMETRY:series"
+      ],
+      "phase04_mapping": [
+        "P04-MAP-01",
+        "P04-MAP-02"
+      ]
+    },
+    {
+      "id": "ALIGN-02",
+      "requirement": "生态足迹、栅格、粒度和观测窗口",
+      "verified_support": "STAC Item 定义集合内标识、空间足迹与日期/区间。Projection 扩展区分 CRS、形状和仿射变换。TreeSatAI 显式采用标签有效年与林分空间片。",
+      "project_rule": "先定义变化对象及容差，再核对共同区域、时窗和观测有效尺度。异 CRS 或栅格须保存变换版本及验证条件，空间聚合与插值输出归属衍生组件。题录日期与各源组件实际采集分开。",
+      "scope_limit": "相同 bbox 不证明足迹、像素网格、采集时间、标签尺度或单株位置一致。",
+      "source_refs": [
+        "STAC-ITEM:geometry",
+        "STAC-ITEM:datetime",
+        "STAC-ITEM:interval",
+        "STAC-PROJECTION:crs",
+        "STAC-PROJECTION:shape",
+        "STAC-PROJECTION:transform"
+      ],
+      "phase04_mapping": [
+        "P04-MAP-04",
+        "P04-MAP-05"
+      ]
+    },
+    {
+      "id": "ALIGN-03",
+      "requirement": "标识命名空间、版本与科学量纲",
+      "verified_support": "STAC ID 按集合范围解释。DataCite 分别表达资源级派生、版本与同一性。UCUM 使用基本单位语义和相容关系描述计量术语。",
+      "project_rule": "跨命名空间和发行版绑定须有逐实体映射及来源。保留原值和原单位，声明测量属性、量纲、转换数据和版本，经过验证后才对齐。",
+      "scope_limit": "同名键不能替代同实体，资源版本关系不能逐行导入，同量纲不能推定是同一被测量。",
+      "source_refs": [
+        "STAC-ITEM:identity",
+        "STAC-ITEM:provider",
+        "DATACITE:identical",
+        "DATACITE:version",
+        "UCUM:base_units",
+        "UCUM:commensurate"
+      ],
+      "phase04_mapping": [
+        "P04-MAP-01",
+        "P04-MAP-04",
+        "P04-MAP-06"
+      ]
+    },
+    {
+      "id": "ALIGN-04",
+      "requirement": "参照强度、缺失和重复证据",
+      "verified_support": "PROV-O 区分派生、同一实体的替代描述和具体化。Phase 04 已核从报告衍生的标签、同源再分析参考及缺标。",
+      "project_rule": "分开存储真配对、独立参照和弱参照。未观测、未标注、撤回、受限、未匹配与有效零/阴性分别记录，并留适用分母。共同源与同一定位的多次镜像视为一条独立支持，保存每条获取路径。",
+      "scope_limit": "弱标签、推断结果或缺失不成为人工独立真值。跨文件同源记录不能用作独立重复证据。",
+      "source_refs": [
+        "PROVO:derived",
+        "PROVO:alternate",
+        "PROVO:specialization",
+        "DATACITE:derived"
+      ],
+      "phase04_mapping": [
+        "P04-MAP-02",
+        "P04-MAP-05",
+        "P04-MAP-07"
+      ]
+    }
+  ],
+  "reuse": {
+    "phase04": [
+      "../phase04_multimodal_next/multimodal_evidence.json",
+      "../phase04_mapping_next/mapping_matrix.json",
+      "../phase04_coverage_gap_next/coverage_checks.json"
+    ],
+    "phase12": "../../../01_research/gpt_independent_08a_11_12_14/phase-12.md",
+    "pilot_checks": [
+      "P12-T05",
+      "P12-T06",
+      "P12-T07",
+      "P12-T08"
+    ]
+  },
+  "record_fields": [
+    "left_and_right_record_id",
+    "left_and_right_authority_namespace",
+    "left_and_right_release_id",
+    "relationship_kind",
+    "shared_scope_and_unit",
+    "source_identity_and_cardinality",
+    "left_and_right_phenomenon_time_and_tolerance",
+    "spatial_footprint_and_frame",
+    "transform_and_unit_conversion_version",
+    "source_components_and_native_keys",
+    "reference_role_and_independence",
+    "missingness_reason",
+    "canonical_evidence_source",
+    "test_coverage_and_failure_disposition"
+  ],
+  "verification": {
+    "primary_sources_http_200": 7,
+    "primary_locators": 22,
+    "scientific_case_runs": 0,
+    "clinical_or_ecological_asset_payloads_acquired": 0,
+    "pilot_approved": false
+  }
+}

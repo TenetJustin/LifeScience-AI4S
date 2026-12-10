@@ -1491,10 +1491,15 @@
       "title": "建立各数据类型的标准定义、边界与典型内容",
       "owner": "GPT + Codex",
       "phase": "05",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/g2_type_intake_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/g2_type_intake_next/README.md",
+        "11_validation/audit_reports/g2_type_intake_next/review.json",
+        "11_validation/audit_reports/g2_type_intake_next/source_receipts.json",
+        "11_validation/audit_reports/g2_type_intake_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2724,10 +2729,15 @@
       "title": "研究监督学习数据及标签质量要求",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/supervised_label_quality_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/supervised_label_quality_next/README.md",
+        "11_validation/audit_reports/supervised_label_quality_next/label_policy.json",
+        "11_validation/audit_reports/supervised_label_quality_next/source_receipts.json",
+        "11_validation/audit_reports/supervised_label_quality_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2746,10 +2756,14 @@
       "title": "研究多模态数据配对及科学实体对齐",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/multimodal_alignment_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/multimodal_alignment_next/README.md",
+        "11_validation/audit_reports/multimodal_alignment_next/alignment_evidence.json",
+        "11_validation/audit_reports/multimodal_alignment_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -2805,10 +2819,15 @@
       "title": "设计不同数据类型的训练、验证、测试集划分原则",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/split_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/split_design_next/README.md",
+        "11_validation/audit_reports/split_design_next/split_profiles.json",
+        "11_validation/audit_reports/split_design_next/source_receipts.json",
+        "11_validation/audit_reports/split_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3819,7 +3838,9 @@
         "02_taxonomy/science_review/g2_batch13/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification_through13.json",
         "02_taxonomy/science_review/g2_batch14/verification.json",
-        "02_taxonomy/science_review/combined_scoped_preview/verification_through14.json"
+        "02_taxonomy/science_review/combined_scoped_preview/verification_through14.json",
+        "02_taxonomy/science_review/g2_batch15/verification.json",
+        "02_taxonomy/science_review/combined_scoped_preview/verification_through15.json"
       ]
     },
     {
@@ -3835,7 +3856,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch11/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch12/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch13/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch14/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch14/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch15/verification.json"
       ]
     },
     {
@@ -3853,7 +3875,9 @@
         "11_validation/audit_reports/g2_scope_coverage_batch15.json",
         "11_validation/audit_reports/g2_scope_coverage_batch17.json",
         "11_validation/audit_reports/g2_scope_coverage_batch19.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch21.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch21.json",
+        "11_validation/audit_reports/g2_type_intake_next/verification.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch23.json"
       ]
     },
     {
@@ -4111,6 +4135,20 @@
       "new_phase05_scope_reviews": 14,
       "phase05_remaining_scope_reviews": 288,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch21.json"
+    },
+    "tenth_goal_continuation": {
+      "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+      "completed_task_ids": ["12.03", "12.05", "12.10"],
+      "partial_type_definition_review": "11_validation/audit_reports/g2_type_intake_next/verification.json",
+      "label_quality": "11_validation/audit_reports/supervised_label_quality_next/verification.json",
+      "multimodal_alignment": "11_validation/audit_reports/multimodal_alignment_next/alignment_evidence.json",
+      "split_design": "11_validation/audit_reports/split_design_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch15/verification.json",
+      "combined_boundary_preview": "02_taxonomy/science_review/combined_scoped_preview/verification_through15.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch15/verification.json",
+      "new_phase05_scope_reviews": 11,
+      "phase05_remaining_scope_reviews": 277,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch23.json"
     }
   }
 }

@@ -26,3 +26,9 @@ python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through
 ```sh
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 14 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through14.json
 ```
+
+第十五批加入 S15 作物阶段观测和生产统计的边界。先重放第十四批已有的三项字段对账，再复跑 S15。已核发布范围支持候选比较，共回放 80 个字段和 44 个节点。 [S15 复判](../g2_batch15/README.md) · [复跑结果](verification_through15.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 15 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through15.json
+```

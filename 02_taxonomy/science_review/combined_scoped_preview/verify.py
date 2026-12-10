@@ -136,7 +136,7 @@ def run(want_preview, through):
     before = {NODE_REGISTRY: nodes, CONFLICT_REGISTRY: conflicts}
     changes = patch_changes(tree["version"], through)
     resolutions = None
-    if through == 14:
+    if through >= 14:
         record = read(HERE / "reconciliation_through14.json")
         if (record["candidate_version"] != tree["version"] or record["g2"] != "open"
                 or record["status"] != "candidate_composition_only"):
@@ -195,7 +195,7 @@ def run(want_preview, through):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preview", action="store_true", help="Show changed nodes, effective ancestor context and conflict rules")
-    parser.add_argument("--through", type=int, choices=(11, 12, 13, 14), default=11,
+    parser.add_argument("--through", type=int, choices=(11, 12, 13, 14, 15), default=11,
                         help="Select a preserved preview checkpoint by last reviewed batch")
     args = parser.parse_args()
     print(json.dumps(run(args.preview, args.through), ensure_ascii=False, indent=2))
