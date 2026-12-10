@@ -1,0 +1,79 @@
+[
+  {
+    "source_id": "PHYLOXML",
+    "url": "https://www.phyloxml.org/documentation/version_1.10/phyloxml.html",
+    "retrieved_at": "2026-12-10T17:24:34+00:00",
+    "status_code": 202,
+    "effective_url": "https://www.phyloxml.org/documentation/version_1.10/phyloxml.html",
+    "content_type": "text/html",
+    "bytes": 579,
+    "sha256": "8cb0fac9bfee5e4e59e49203fa83248d3a1bac9f1a43667034f0f7fc4195c1fc",
+    "extension": "html",
+    "error": "HTTP 202 返回内容不包含可读格式定义，改用 PHYLIP 和 ape 正式文档。",
+    "result": "http_202_no_accessible_documentation",
+    "substitute_anchor_ids": [
+      "NEWICK-LENGTH",
+      "APE-DIST"
+    ]
+  },
+  {
+    "source_id": "PHENEX-DOC",
+    "url": "https://phenoscape.github.io/Phenex/",
+    "retrieved_at": "2026-12-10T17:24:34+00:00",
+    "status_code": 200,
+    "effective_url": "http://phenex.phenoscape.org/",
+    "content_type": "text/html",
+    "bytes": 2637,
+    "sha256": "c6918d39973e1ed476aec39a605c8c8a2f2869549c79e750e0e28f5da7d3c94d",
+    "extension": "html",
+    "error": "项目页面实际重定向至 HTTP，改用维护方的 HTTPS 项目资料。",
+    "result": "redirect_from_https_to_http_alternate_official_repo",
+    "substitute_anchor_ids": [
+      "PHENEX-ANNOTATE"
+    ]
+  },
+  {
+    "source_id": "MESQUITE-MATRIX",
+    "url": "https://www.mesquiteproject.org/Character_Matrices.html",
+    "retrieved_at": "2026-12-10T17:24:34+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "PHENEX-ANNOTATE",
+      "MORPH-MATRIX"
+    ]
+  },
+  {
+    "source_id": "PHENEX-ORIG",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010145",
+    "retrieved_at": "2026-12-10T17:24:34+00:00",
+    "status_code": 200,
+    "effective_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010145",
+    "content_type": "text/html",
+    "bytes": 299453,
+    "sha256": "344259e14d2285391d1643862af72679591a94a17f2cd8934dfc6907e639d46e",
+    "extension": "html",
+    "error": "返回的登记论文题名与拟取得的 Phenex 原文不符，未将内容纳入证据。",
+    "result": "http_ok_registered_article_identity_mismatch",
+    "substitute_anchor_ids": [
+      "PHENEX-ANNOTATE"
+    ]
+  },
+  {
+    "source_id": "PHENEX-CANDIDATE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010154",
+    "retrieved_at": "2026-12-10T17:25:18+00:00",
+    "status_code": 200,
+    "effective_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010154",
+    "content_type": "text/html",
+    "bytes": 265858,
+    "sha256": "c727383ae436cf06592e6a765f570fb1d869ae1c882a77775d441095f5553c4b",
+    "extension": "html",
+    "error": "返回的登记论文题名与拟取得的 Phenex 原文不符，未将内容纳入证据。",
+    "result": "http_ok_registered_article_identity_mismatch",
+    "substitute_anchor_ids": [
+      "PHENEX-ANNOTATE"
+    ]
+  }
+]

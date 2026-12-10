@@ -92,3 +92,9 @@
 [缺失异常重复原证](../11_validation/audit_reports/record_quality_design_next/source_receipts.json) · [版本及增量原证](../11_validation/audit_reports/release_delta_design_next/source_receipts.json) · [撤回及更正原证](../11_validation/audit_reports/withdrawal_correction_design_next/source_receipts.json) · [模型与需求映射原证](../11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json) · [S04 跨动物比较原证](../02_taxonomy/science_review/g2_batch11/source_receipts.json) · [GeoLifeCLEF 与 USDA SR Legacy 发布证据](../11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json)
 
 [第十四批农业候选原证](../01_research/phase_05/specialist_batch14/evidence_receipts.json) · [第十五批宏生态候选原证](../01_research/phase_05/specialist_batch15/evidence_receipts.json)
+
+## 真实性、参照证据与综合分类
+
+[来源可信度规范及案例](../11_validation/audit_reports/source_authenticity_next/source_receipts.json) · [实测、估计和预测证据](../11_validation/audit_reports/measurement_evidence_next/source_receipts.json) · [质量报告依据](../11_validation/audit_reports/quality_reporting_next/source_receipts.json) · [传统规范覆盖补证](../11_validation/audit_reports/phase04_coverage_gap_next/coverage_checks.json) · [S13 知识表示与相关范围](../02_taxonomy/science_review/g2_batch12/source_receipts.json) · [FAOSTAT 与 EltonTraits 发布证据](../11_validation/audit_reports/g2_asset_identity_batch12/source_receipts.json)
+
+[第十六批农业候选原证](../01_research/phase_05/specialist_batch16/evidence_receipts.json) · [第十七批形态分类候选原证](../01_research/phase_05/specialist_batch17/evidence_receipts.json)

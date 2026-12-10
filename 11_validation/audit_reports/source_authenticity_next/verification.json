@@ -1,0 +1,19 @@
+{
+  "source_receipts": 6,
+  "synthetic_checks": 10,
+  "outcomes": {
+    "verified_location_and_lineage": "verified_release_bytes_and_documented_lineage",
+    "source_claim_still_unsupported": "verified_release_and_bytes_claim_lineage_pending",
+    "reputation_does_not_resolve_release": "hold_for_exact_release_and_source",
+    "format_and_title_match_only": "hold_for_exact_release_and_source",
+    "candidate_mirror_matches_its_own_digest": "hold_for_exact_release_and_source",
+    "publisher_and_registry_disagree": "hold_identity_or_integrity_conflict",
+    "same_fixed_id_conflicting_target": "hold_identity_or_integrity_conflict",
+    "declared_size_and_digest_only": "verified_release_metadata_only",
+    "header_only": "verified_release_metadata_only",
+    "same_size_different_digest": "hold_identity_or_integrity_conflict"
+  },
+  "public_metadata_cases": 2,
+  "asset_files_fetched": 0,
+  "scientific_acceptances": 0
+}

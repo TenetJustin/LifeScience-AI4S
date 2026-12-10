@@ -1,0 +1,107 @@
+{
+  "baseline": "8a3453d30487912f45d4e1ba0f68fdd4d4bcc3a0",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S13",
+  "recommended_resolution": "resolve_technical_representation_and_scientific_subject_boundary_on_candidate_patch_application",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "术语、同义与词表映射的直接交付走知识表示候选。目录、数据及分发表述或研究对象封装规则走元数据和溯源候选。",
+    "以科学数据的质量、治理或复用能力为测量对象的研究及结果有不同的评价层。被测科学数据的主题归属由该资产自己的科学主语决定。",
+    "可定位的专题事实或对象关联优先保留所在学科路径。标准、知识词表、测评和科学事实可以采用相近技术表达；RDF 与关系数量不单独决定分类。",
+    "综合辅助节点需要按双轨各自证明跨主要科学领域，且能说明拆分后的科学用途损失。在只看到跨来源包装或语义术语时保留待审。"
+  ],
+  "candidate_mappings": [
+    {"row": 221, "pair": ["A10.06.01", "E06.04.01.01"], "status": "conditional_same_scope"},
+    {"row": 222, "pair": ["A10.06.02", "E06.04.01.02"], "status": "conditional_same_scope"},
+    {"row": 223, "pair": ["A10.06.03", "E06.04.02"], "status": "conditional_same_scope"},
+    {"row": 224, "pair": ["A00.01.01", "E00.01.01"], "status": "overlap_candidate"}
+  ],
+  "cases": [
+    {
+      "id": "S13-AGROVOC-CONTROLLED-VOCAB",
+      "kind": "official_resource_registration",
+      "source_ids": ["AGROVOC_HOME", "AGROVOC_RELEASES", "AGROVOC_RELEASE_PACKAGE"],
+      "identity": "FAO catalog:agrovoc-release",
+      "version": null,
+      "type_scope": "controlled_concepts",
+      "nodes": ["A10.06.01", "E06.04.01.01"],
+      "disposition": "knowledge_representation_candidate",
+      "finding": "FAO 明确 AGROVOC 交付术语、概念、定义、层级与链接，面向标准化索引与语义组织。官方包登记可定位，version 字段为空，未把元数据更新时间或资源创建时间认作数据文件版本。RDF 与多语条目不能推出综合科学事实图谱。"
+    },
+    {
+      "id": "S13-W3C-DCAT3",
+      "kind": "normative_specification",
+      "source_ids": ["DCAT_3_W3C", "DCAT_3_DATED"],
+      "identity": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "version": "3",
+      "type_scope": "metadata_specification",
+      "nodes": ["A10.06.02", "E06.04.01.02"],
+      "disposition": "metadata_standard_scope",
+      "finding": "W3C Recommendation 直接定义跨目录互操作和对数据或服务的标准描述。其 RDF 词汇是元数据标准，文档身份单独保留。"
+    },
+    {
+      "id": "S13-ROCRATE-SPEC12",
+      "kind": "normative_specification",
+      "source_ids": ["ROCRATE_CORRECT_SPEC12", "ROCRATE_INTRO12"],
+      "identity": "https://www.researchobject.org/ro-crate/specification/1.2/",
+      "version": "1.2",
+      "type_scope": "metadata_specification",
+      "nodes": ["A10.06.02", "E06.04.01.02"],
+      "disposition": "metadata_standard_scope",
+      "finding": "指定版本规格直接定义研究对象的元数据和封装描述。采用该规格的科学资产根据它的内容及实际身份另行归类。"
+    },
+    {
+      "id": "S13-FUJI-EVALUATION",
+      "kind": "published_research_scope",
+      "source_ids": ["FUJI_OFFICIAL", "FUJI_DOI_MATCH", "FUJI_NLM", "FUJI_CROSSREF"],
+      "identity": "10.1016/j.patter.2021.100370",
+      "version": null,
+      "type_scope": "data_governance_evaluation",
+      "nodes": ["A10.06.03", "E06.04.02"],
+      "disposition": "quality_evaluation_candidate",
+      "finding": "原研究把 FAIR 原则转为可度量指标，并在多学科科研数据上报告应用。主判对象为指标及数据可发现、可获得、互操作与复用的测量研究。没有执行在线工具、下载被测数据、绑定软件版本或认可项目评分。"
+    },
+    {
+      "id": "S13-BGCI-TREE-NATIVE-RANGE",
+      "kind": "official_scope_and_paper_record",
+      "source_ids": ["BGCI_TREE_SCOPE", "BGCI_TREE_PAPER"],
+      "identity": null,
+      "version": null,
+      "type_scope": "domain_species_distribution",
+      "nodes": ["A06.03.03", "E02.02.01.03"],
+      "disposition": "species_distribution_scope_candidate",
+      "finding": "BGCI 产品内容和原研究指向已知树种与国家层级原生分布关系。该专题成分以物种分布作为直接内容；未把整个门户、参考物种分类部分或出版 DOI 当作有固定版本的分布数据集。"
+    },
+    {
+      "id": "S13-RDF-GRAPH-FORMAT-ONLY",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "version": null,
+      "type_scope": "unbound_graph_scope",
+      "nodes": [],
+      "disposition": "hold_auxiliary_scope",
+      "finding": "若仅知道是 RDF 图谱和若干来源，尚不足以证实科学范围跨轨一级及共享用途不可拆分。"
+    },
+    {
+      "id": "S13-ROUTINE-CATALOGUE-LOG",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "version": null,
+      "type_scope": "ordinary_management_record",
+      "nodes": [],
+      "disposition": "hold_no_governance_evaluation",
+      "finding": "常规入库、分发、访问或权限记录可以提供背景溯源。未给出评价定义、研究对象或结果时无法据以采用科学数据治理评价候选。"
+    }
+  ],
+  "unresolved": [
+    "AGROVOC 发布包的正式版本号、电档校验与具体发布权利仍须另行取证。",
+    "GlobalTreeSearch 的国家分布独立数据版与同行主题文件或入库候选权利仍待核。",
+    "实际跨 A/E 一级且难以拆分的综合知识图谱正例仍缺，本批不将第 224 条转为自动映射或形式等价。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

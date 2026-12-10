@@ -11,7 +11,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REVIEW = HERE.parent
 TREE = REVIEW.parent / "m1"
-BATCHES = ("g2_batch8", "g2_batch9", "g2_batch10", "g2_batch11")
 NODE_REGISTRY = "m1_candidate_nodes"
 CONFLICT_REGISTRY = "m1_conflict_review"
 
@@ -24,8 +23,9 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def patch_changes(tree_version):
-    for batch in BATCHES:
+def patch_changes(tree_version, through):
+    for number in range(8, through + 1):
+        batch = f"g2_batch{number}"
         patch = read(REVIEW / batch / "proposed_edits.json")
         if patch["candidate_version"] != tree_version or patch["status"] != "proposed_not_applied":
             raise ValueError(f"{batch}: invalid candidate state")
@@ -95,7 +95,7 @@ def rejected_examples():
     return [case for case, _ in cases]
 
 
-def run(want_preview):
+def run(want_preview, through):
     tree = read(TREE / "candidate_nodes.json")
     conflict_list = read(TREE / "conflict_review.json")
     if tree["g2"] != "open" or tree["version"] != conflict_list["version"]:
@@ -103,7 +103,7 @@ def run(want_preview):
     nodes = {node["node_id"]: node for node in tree["nodes"]}
     conflicts = {item["issue_id"]: item for item in conflict_list["items"]}
     before = {NODE_REGISTRY: nodes, CONFLICT_REGISTRY: conflicts}
-    candidate, fields = compose(before, patch_changes(tree["version"]))
+    candidate, fields = compose(before, patch_changes(tree["version"], through))
     changed_nodes = sorted({key[1] for key in fields if key[0] == NODE_REGISTRY})
     affected = {node: ancestors(candidate[NODE_REGISTRY], node) for node in changed_nodes}
     summary = {
@@ -136,4 +136,7 @@ def run(want_preview):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preview", action="store_true", help="Show changed nodes, effective ancestor context and conflict rules")
-    print(json.dumps(run(parser.parse_args().preview), ensure_ascii=False, indent=2))
+    parser.add_argument("--through", type=int, choices=(11, 12), default=11,
+                        help="Select a preserved preview checkpoint by last reviewed batch")
+    args = parser.parse_args()
+    print(json.dumps(run(args.preview, args.through), ensure_ascii=False, indent=2))

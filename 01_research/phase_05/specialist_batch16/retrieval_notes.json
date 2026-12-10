@@ -1,0 +1,98 @@
+[
+  {
+    "source_id": "NASS-MILK",
+    "request_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Milk_Production/index.php",
+    "http_status": 404,
+    "effective_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Milk_Production/index.php",
+    "bytes": 34848,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "ERS-MILK-B16"
+    ]
+  },
+  {
+    "source_id": "ICAR-MILK-PDF",
+    "request_url": "https://www.icar.org/Guidelines/02-Procedure-2-Recording-Dairy-Cattle.pdf",
+    "http_status": 404,
+    "effective_url": "https://www.icar.org/Guidelines/02-Procedure-2-Recording-Dairy-Cattle.pdf",
+    "bytes": 147392,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "ERS-MILK-B16"
+    ]
+  },
+  {
+    "source_id": "FIELD-WEED-YIELD",
+    "request_url": "https://doi.org/10.1614/WT-D-16-00046.1",
+    "http_status": 301,
+    "effective_url": "https://www.cambridge.org/core/journals/weed-technology/article/potential-corn-yield-losses-from-weeds-in-north-america/4AFABD1F1F976034665D000FBA543C2F",
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14040 milliseconds with 0 bytes received",
+    "result": "返回跳转后超时，未取得出版正文。使用出版方提交的书目摘要。",
+    "substitute_anchor_ids": [
+      "WEED-YIELD-STAT-B16"
+    ]
+  },
+  {
+    "source_id": "USGS-WQ",
+    "request_url": "https://pubs.usgs.gov/tm/2006/tm1D3/",
+    "http_status": 403,
+    "effective_url": "https://pubs.usgs.gov/tm/2006/tm1D3/",
+    "bytes": 25,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "NEON-WATER-UNIT-B16"
+    ]
+  },
+  {
+    "source_id": "EPA-AQUACULTURE",
+    "request_url": "https://www.epa.gov/npdes/animal-aquaculture",
+    "http_status": 404,
+    "effective_url": "https://www.epa.gov/npdes/animal-aquaculture",
+    "bytes": 6518,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "EPA-EFFLUENT-B16"
+    ]
+  },
+  {
+    "source_id": "NASS-DAIRY",
+    "request_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Dairy/",
+    "http_status": 404,
+    "effective_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Dairy/",
+    "bytes": 34808,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "ERS-MILK-B16"
+    ]
+  },
+  {
+    "source_id": "ICAR-DATA",
+    "request_url": "https://www.icar.org/index.php/icar-recording-guidelines/",
+    "http_status": 404,
+    "effective_url": "https://www.icar.org/icar-recording-guidelines/",
+    "bytes": 147392,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "ERS-MILK-B16"
+    ]
+  },
+  {
+    "source_id": "USGS-WQ-PUBS",
+    "request_url": "https://pubs.usgs.gov/publication/tm1D3",
+    "http_status": 403,
+    "effective_url": "https://pubs.usgs.gov/publication/tm1D3",
+    "bytes": 25,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "NEON-WATER-UNIT-B16"
+    ]
+  }
+]

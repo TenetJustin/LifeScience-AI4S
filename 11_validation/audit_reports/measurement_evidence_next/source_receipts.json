@@ -1,0 +1,204 @@
+[
+  {
+    "id": "VIM",
+    "publisher": "Joint Committee for Guides in Metrology (JCGM) / BIPM",
+    "version_or_snapshot": "JCGM 200:2012, 3rd edition with corrections",
+    "publication_date": "2012",
+    "url": "https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf",
+    "effective_url": "https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf",
+    "locator": [
+      "2.6 Measurement procedure",
+      "2.9 Measurement result",
+      "2.41 Metrological traceability"
+    ],
+    "observed": {
+      "role": "measurement procedures can include calculations; traceability and measurement uncertainty need evidence"
+    },
+    "http_status": 200,
+    "acquired_at": "2026-12-10T17:24:18+00:00",
+    "bytes": 4019623,
+    "sha256": "8a603e99d236a65d771f38b6dcf627953146fe023a5266b3307681ada30f4fe7",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "GHCN-NCEI",
+    "publisher": "NOAA NCEI",
+    "version_or_snapshot": "3.35 metadata snapshot",
+    "publication_date": null,
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+    "effective_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+    "locator": [
+      "title lines 1–2",
+      "How to cite",
+      "III .dly format: VALUE1 / MFLAG1 / QFLAG1 / SFLAG1"
+    ],
+    "observed": {
+      "readme_version": "3.35",
+      "role": "record subtype, station, missing encoding, measurement/quality/source flags and snapshot citation"
+    },
+    "http_status": 200,
+    "acquired_at": "2026-12-10T17:24:52+00:00",
+    "bytes": 29587,
+    "sha256": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "ERA5-CDS",
+    "publisher": "ECMWF / Copernicus Climate Change Service",
+    "version_or_snapshot": "ERA5 single levels, live data catalogue snapshot",
+    "publication_date": null,
+    "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+    "effective_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+    "locator": [
+      "Overview: data assimilation",
+      "Overview: 10-member uncertainty estimate",
+      "DOI 10.24381/cds.adbb2d47"
+    ],
+    "observed": {
+      "production_category": "reanalysis",
+      "doi": "10.24381/cds.adbb2d47",
+      "scope": "gridded assimilation of observations with previous forecasts; catalogue only"
+    },
+    "http_status": 200,
+    "acquired_at": "2026-12-10T17:24:28+00:00",
+    "bytes": 433522,
+    "sha256": "674e33ff0c9005825ede2817abfe5785ddd83f49ea1594f6996e523519a1cc04",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "ERA5-ECMWF-ACCESS",
+    "publisher": "ECMWF",
+    "version_or_snapshot": null,
+    "publication_date": null,
+    "url": "https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5",
+    "effective_url": "https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5",
+    "locator": [],
+    "observed": {
+      "reason": "HTTP 401; provider-associated Copernicus CDS product description accessible"
+    },
+    "http_status": 401,
+    "acquired_at": "2026-12-10T17:24:17+00:00",
+    "bytes": 37841,
+    "sha256": "50ae84c81f04888a97a783ccd3c4e35a41226de3eedc15cc0450bb61de8c7fd8",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "GRAPHCAST-V2",
+    "publisher": "Lam et al. / arXiv",
+    "version_or_snapshot": "2212.12794 v2",
+    "publication_date": "2023-08-04",
+    "url": "https://arxiv.org/pdf/2212.12794",
+    "effective_url": "https://arxiv.org/pdf/2212.12794",
+    "locator": [
+      "arXiv submission history v2",
+      "PDF pp.4–5 Verification methods and historical period",
+      "Supplement §5.1"
+    ],
+    "observed": {
+      "development_years": [
+        1979,
+        2017
+      ],
+      "holdout_start": 2018,
+      "evaluation_reference": "ERA5",
+      "comparison_HRES_reference": "HRES-fc0",
+      "scope": "author preprint verifies references and temporal split; no actual run"
+    },
+    "http_status": 200,
+    "acquired_at": "2026-12-10T17:25:17+00:00",
+    "bytes": 39978933,
+    "sha256": "71ce5f63fb0b67955d38df35b766d9cd4ef27b4cd6188c7cbe4f9307b0e758c3",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "GRAPHCAST-DOI",
+    "publisher": "Crossref / AAAS",
+    "version_or_snapshot": "published article metadata",
+    "publication_date": "2023-12-22",
+    "url": "https://api.crossref.org/works/10.1126/science.adi2336",
+    "effective_url": "https://api.crossref.org/works/10.1126/science.adi2336",
+    "locator": [
+      "message.DOI",
+      "message.title",
+      "message.published"
+    ],
+    "observed": {
+      "doi": "10.1126/science.adi2336",
+      "title": "Learning skillful medium-range global weather forecasting",
+      "role": "publication identity, separate from arXiv version"
+    },
+    "http_status": 200,
+    "acquired_at": "2026-12-10T17:24:25+00:00",
+    "bytes": 22406,
+    "sha256": "8703a8543bccdf63317dbad64d563c59dbdde71b8d08110ed45f365abd63f25e",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "GRAPHCAST-PUBLISHER-ACCESS",
+    "publisher": "AAAS",
+    "version_or_snapshot": null,
+    "publication_date": null,
+    "url": "https://doi.org/10.1126/science.adi2336",
+    "effective_url": "https://www.science.org/doi/10.1126/science.adi2336",
+    "locator": [],
+    "observed": {
+      "reason": "HTTP 403 on publisher page; verified alternative use Crossref for issued metadata and arXiv v2 for methods"
+    },
+    "http_status": 403,
+    "acquired_at": "2026-12-10T17:24:16+00:00",
+    "bytes": 55,
+    "sha256": "35e642f0e1bd426b9d8b0ee0284aefe801873dc13c18819fbeeaf2bf47136664",
+    "evidence_scope": "public_document_or_registry_metadata"
+  },
+  {
+    "id": "USGS-STREAMGAGING-ACCESS",
+    "publisher": "USGS",
+    "version_or_snapshot": null,
+    "publication_date": null,
+    "url": "https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics",
+    "effective_url": "https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics",
+    "locator": [],
+    "observed": {
+      "reason": "HTTP 403; no discharge measurement factual claim used; NOAA station measurement documentation used for the observation example"
+    },
+    "http_status": 403,
+    "acquired_at": "2026-12-10T17:24:16+00:00",
+    "bytes": 919,
+    "sha256": "cd0a30c198fa89d5db1f9f7a17ddfc093754b15765aec1921e110171b1deee25",
+    "evidence_scope": "public_document_access_attempt"
+  },
+  {
+    "id": "USGS-DISCHARGE-METHOD-ACCESS",
+    "publisher": "USGS",
+    "version_or_snapshot": null,
+    "publication_date": null,
+    "url": "https://pubs.usgs.gov/tm/tm3-a8/",
+    "effective_url": "https://pubs.usgs.gov/tm/tm3-a8/",
+    "locator": [],
+    "observed": {
+      "reason": "HTTP 403; no discharge measurement factual claim used; NOAA station measurement documentation used for the observation example"
+    },
+    "http_status": 403,
+    "acquired_at": "2026-12-10T17:24:25+00:00",
+    "bytes": 25,
+    "sha256": "870d84f11d07934098167265fdbe64f27821a0e5d7843d66b6a27efe8a02461b",
+    "evidence_scope": "public_document_access_attempt"
+  },
+  {
+    "id": "USGS-NWIS-HELP-ACCESS",
+    "publisher": "USGS",
+    "version_or_snapshot": null,
+    "publication_date": null,
+    "url": "https://waterdata.usgs.gov/nwis/help/?readme",
+    "effective_url": "https://waterdata.usgs.gov/nwis/help/?readme",
+    "locator": [],
+    "observed": {
+      "reason": "HTTP 404; no discharge measurement factual claim used; NOAA station measurement documentation used for the observation example"
+    },
+    "http_status": 404,
+    "acquired_at": "2026-12-10T17:24:25+00:00",
+    "bytes": 255,
+    "sha256": "609b6b6ce4d4c92bbb5286bc79778e08938858662fbebad60b1df9532faa1b53",
+    "evidence_scope": "public_document_access_attempt"
+  }
+]

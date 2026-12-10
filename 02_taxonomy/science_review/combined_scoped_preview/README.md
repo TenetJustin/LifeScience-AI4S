@@ -8,3 +8,9 @@
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification.json
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --preview
 ```
+
+第十二批加入 S13，复核知识表示、目录元数据、科学关系和质量评价的不同边界。在原固定注册表复跑全部 59 项字段和 35 个节点，同时保留上文第十一批的结果与默认命令。 [S13 原证与裁决](../g2_batch12/README.md) · [第十二批合并复跑](verification_through12.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 12 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through12.json
+```

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 21.5%（55/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 22.7%（58/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -121,3 +121,11 @@ Phase 05 第十二和十三批新增 14 项范围补证，剩余 340 项。农�
 04.14 首批完成 8 条模型、科学问题及数据需求映射，接通 11 个既有 DREQ 与 4 个试点准备条目，任务部分完成。S04 用 138 个鸟种的原始比较研究发现旧规则排除范围过宽，第 56 条映射继续待论证。四组候选修订及 6 个专业案例已在固定基线联合预览。GeoLifeCLEF 的训练及测试数据身份有三项新定位，榜评文件与逐来源数据许可尚待证。USDA SR Legacy 2018-04 的分发路径、版本和 CC0 有原证，文件字节内容待验。 [模型映射](11_validation/audit_reports/phase04_mapping_next/README.md) · [S04 复判](02_taxonomy/science_review/g2_batch11/README.md) · [双轨预览](02_taxonomy/science_review/combined_scoped_preview/README.md) · [压力案例](11_validation/audit_reports/g2_asset_identity_batch11/README.md)
 
 Phase 05 第十四及十五批新增 17 项范围证据，余 323 项待补。农业研究区分实测与设施设定，森林事件与树木复测分别编目。宏生态研究区分直接观测、未检出和推断关系。DREQ-0425 的牧草成分与实际摄取配对留待后续取证，两批均未产生正式准入。 [农业原证与裁决](01_research/phase_05/specialist_batch14/README.md) · [宏生态原证与裁决](01_research/phase_05/specialist_batch15/README.md) · [跨批去重复核](11_validation/audit_reports/g2_scope_coverage_batch15.json)
+
+## 来源可信度及质量报告
+
+11.03 通过真实性评价标准设计，11.05 完成实测、计算、AI 预测和参考证据的来源对照，11.14 的质量报告可复验固定范围内的缺失、文件、增量版本及生命周期证据。输入不完整或来源未明时必须保留待核状态。04.15 补齐四项规范与实际证据的差异，仍部分完成。 [来源可信度](11_validation/audit_reports/source_authenticity_next/README.md) · [测量与预测原证](11_validation/audit_reports/measurement_evidence_next/README.md) · [质量报告工具](11_validation/audit_reports/quality_reporting_next/README.md) · [04.15 补证](11_validation/audit_reports/phase04_coverage_gap_next/README.md)
+
+S13 用受控术语、目录标准、治理评测研究与树种原生分布复核知识表示的分类边界。第 224 条映射尚待实证，候选预览纳入 9 项修订。FAOSTAT 林业统计总包已定位，原木生产筛选仍无独立发行证据。EltonTraits 数据子项与上级集合采用不同的许可，具体文件未下载和复算。 [S13 科学复判](02_taxonomy/science_review/g2_batch12/README.md) · [分类预览](02_taxonomy/science_review/combined_scoped_preview/verification_through12.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch12/README.md)
+
+Phase 05 第十六、十七批新增 6 项重点范围证据，余 317 项。此前有证的 3 项 A08 需求单列复验。两项普通植被观测和一项形态树距离解释仍待原证。本轮正式类型准入为 0。 [A08 逐项范围](01_research/phase_05/specialist_batch16/README.md) · [A06 逐项范围](01_research/phase_05/specialist_batch17/README.md) · [跨批覆盖](11_validation/audit_reports/g2_scope_coverage_batch17.json)
