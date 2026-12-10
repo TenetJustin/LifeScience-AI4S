@@ -1,0 +1,94 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "task": "04.13",
+  "recommendation": "partial",
+  "artifacts": {
+    "cards": "11_validation/audit_reports/phase04_model_transparency_next/evidence.json",
+    "trees": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "weather": "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+    "simulation": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+    "benchmark": "11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json"
+  },
+  "source_receipts": {
+    "PRITHVI-CARD": ["cards", ["new_public_document_receipts", "PRITHVI-PINNED-CARD"], "url", "status", "sha256", "bytes"],
+    "PRITHVI-PAPER": ["cards", ["new_public_document_receipts", "PRITHVI-PAPER-V3"], "url", "status", "sha256", "bytes"],
+    "TREES-PAPER": ["cards", ["new_public_document_receipts", "TREES-PAPER-REPLAY"], "url", "status", "sha256", "bytes"],
+    "TREES-DATA-DOI": ["trees", ["sources", "TREES-VERSION"], "url", "http_status", "source_sha256", "source_bytes"],
+    "GENCAST-PAPER": ["cards", ["new_public_document_receipts", "GENCAST-PAPER-REPLAY"], "url", "status", "sha256", "bytes"],
+    "ERA5-UPSTREAM": ["weather", ["primary_sources", "ERA5"], "official_url", "http_status", "sha256", "bytes"],
+    "NEURALGCM-PAPER": ["simulation", ["sources", "NEURALGCM"], "url", "http_status", "source_sha256", "source_bytes"],
+    "SCIFACT-OPEN-PAPER": ["benchmark", ["sources", "SCIFACT-OPEN"], "official_url", "http_status", "source_sha256", "source_bytes"]
+  },
+  "fixed_selectors": {
+    "P_MODEL": ["cards", ["cases", 0, "card_identifier"], "9eb1b1102806593963daa333bcc491b1c6f8562f"],
+    "P_SCORE": ["cards", ["cases", 0, "author_evaluation"], "300M 加权 F1 为 76.0"],
+    "T_MATCH": ["trees", ["sources", "TREES-PAPER", "locators", "timing"], "the timestamp of all the patches must fit the respective label year"],
+    "T_ARCHIVE": ["trees", ["research_records", 4, "release_doi"], "10.5281/zenodo.6780578"],
+    "T_SCORE": ["cards", ["cases", 1, "author_evaluation"], "weighted F1 和 mAP 各高 17%、13%"],
+    "G_TRAIN": ["weather", ["requirements_by_task", 0, "training_data_boundary"], "1979–2018 重训，2019 测试"],
+    "G_REF": ["weather", ["requirements_by_task", 0, "validation_reference"], "ERA5 参照和对照系统的 HRES-fc0 分析参考"],
+    "G_SCORE": ["cards", ["cases", 2, "author_evaluation"], "1,320 项变量、提前期及垂直层组合中有 97.2%"],
+    "N_CLIMATE": ["simulation", ["sources", "NEURALGCM", "locators", "climate", "locator"], "id=\"Sx2.SSx2\""],
+    "N_STABLE": ["simulation", ["findings", 3, "author_stability_case", "stable_throughout"], 22],
+    "N_RUNS": ["simulation", ["findings", 3, "author_stability_case", "total_runs"], 37],
+    "S_POOL": ["benchmark", ["sources", "SCIFACT-OPEN", "locators", "pool", "needle"], "Pooling for evidence collection"],
+    "S_LABEL": ["benchmark", ["sources", "SCIFACT-OPEN", "locators", "labels", "needle"], "Not Enough Info"],
+    "S_UNIT": ["benchmark", ["benchmarks", 3, "evaluation_unit"], "陈述—摘要对及候选池"]
+  },
+  "snapshot_bytes": {
+    "PRITHVI-CARD": {"path": "phase04_public_prithvi_card.md", "format": "text", "capture": "prior_cache", "markers": ["sequence of T images of size (H, W)", "HLS V2 product (30m granularity) using 4.2M samples", "pretrained using a masked autoencoder"]},
+    "PRITHVI-PAPER": {"path": "phase04_public_prithvi_paper.html", "format": "html", "capture": "prior_cache", "markers": ["TABLE X : Weighted F1 score and standard deviation for the land cover classification task", "2.0-300M Prithvi-EO- 2.0-600M 1.0 72.7 (0.3) 74.5 (0.3) 76.0 (0.3) 76.1 (0.2)"]},
+    "TREES-PAPER": {"path": "phase04_public_trees_paper.html", "format": "html", "capture": "prior_cache", "markers": ["multi-sensor and multi-label information for the classification of 20 tree species", "the timestamp of all the patches must fit the respective label year", "the models trained using aerial data outperformed those trained with S2 by 17 % and 13 %, respectively"]},
+    "GENCAST-PAPER": {"path": "phase04_public_gencast_paper.html", "format": "html", "capture": "prior_cache", "markers": ["conditioned on the previous two atmospheric states", "97.2% of our 1,320 variable, lead time and vertical level combinations", "these 1,320 scorecard targets do not each represent independent forecast tasks"]},
+    "NEURALGCM-PAPER": {"path": "phase04_public_neuralgcm_paper.html", "format": "html", "capture": "fresh_public_document", "retrieval_mtime_beijing": "2026-12-11T06:24:10+08:00", "http_status": 200, "markers": ["we used publicly available ERA5 dataset", "prescribed sea surface temperature", "Out of 37 different runs with initial conditions", "22 simulations were stable for the entire 40-year period"]},
+    "SCIFACT-OPEN-PAPER": {"path": "ai4s-phase04-knowledge.3NC83ASx/open_scifactpdf.body", "format": "pdf", "capture": "prior_cache", "markers": ["Pooling for evidence collection", "Model performance drops by 15 to 30 F1 on SCIFACT-OPEN", "using a T5-3B model trained on SCIFACT", "Not Enough Info"]}
+  },
+  "cases": [
+    {
+      "id": "IO01", "model": "Prithvi-EO-2.0-300M", "task": "以地球观测时序进行地表覆盖分类，预训练具有遮盖重建任务",
+      "inputs": [{"role": "model_features", "unit": "多时相栅格图像序列", "identity": "卡披露 HLS V2 训练产品族。具体下游任务输入依 Sen4Map 原文"}],
+      "outputs": [{"role": "model_reconstruction", "unit": "被遮盖的输入内容的模型估计"}, {"role": "model_classification", "unit": "Sen4Map 指定任务的地表覆盖预测类别"}],
+      "training": {"author_disclosed": "HLS V2、30 米、约 420 万训练样本；下游数据比例与预训练规模属不同口径", "actual_members_manifest": null},
+      "evaluation": {"reference_role": "benchmark_labels", "reference_description": "Sen4Map 地表覆盖任务，论文表 X 比例 1.0", "metrics": [{"name": "weighted F1", "value": 76.0, "standard_deviation": 0.3, "unit": "reported_0_to_100", "scientific_denominator": "指定下游评测样本，具体条目数未记录"}], "independent_reference_verified": null},
+      "inference_output_asset_identity": null,
+      "evidence": ["PRITHVI-CARD", "PRITHVI-PAPER"], "selectors": ["P_MODEL", "P_SCORE"]
+    },
+    {
+      "id": "IO02", "model": "TreeSatAI 论文 ResNet／MLP 比较", "task": "多传感器遥感的林分树种分类",
+      "inputs": [{"role": "model_features", "unit": "与标签年匹配的林分图块", "identity": "航空、Sentinel-1 雷达与 Sentinel-2 光学图块"}, {"role": "supervised_labels", "unit": "林分多标签", "identity": "原文描述林业管理资料"}],
+      "outputs": [{"role": "model_classification", "unit": "各林分图块的预测、多标签树种结果"}],
+      "training": {"author_disclosed": "论文给出图块与林业标签的组织及比较。精确数据发行 1.0.1 可定位，但未证明为实际训练或评分输入", "actual_members_manifest": null},
+      "evaluation": {"reference_role": "benchmark_labels", "reference_description": "论文比较航空与 Sentinel-2 输入的基准，归档未构成已复验的独立参照", "metrics": [{"name": "weighted F1 comparative advantage", "value": 17, "unit": "percent_as_reported", "scientific_denominator": "论文所述模型与输入对照"}, {"name": "mAP comparative advantage", "value": 13, "unit": "percent_as_reported", "scientific_denominator": "论文所述模型与输入对照"}], "independent_reference_verified": null},
+      "inference_output_asset_identity": null,
+      "evidence": ["TREES-PAPER", "TREES-DATA-DOI"], "selectors": ["T_MATCH", "T_ARCHIVE", "T_SCORE"]
+    },
+    {
+      "id": "IO03", "model": "GenCast 发表版本", "task": "条件集合天气预测",
+      "inputs": [{"role": "analysis_state_condition", "unit": "连续两个历史大气分析状态", "identity": "作者原文 Figure 1；分析状态的形成和当时可用时间单列"}],
+      "outputs": [{"role": "model_forecast_ensemble", "unit": "多提前期预测的未来天气轨迹样本"}],
+      "training": {"author_disclosed": "ERA5，1979–2017 开发训练、2018 开发验证、冻结后 1979–2018 重训", "actual_members_manifest": null},
+      "evaluation": {"reference_role": "analysis_product_reference", "reference_description": "2019 作者测试。ML 的 ERA5 和比较系统 HRES-fc0 是两个分析参照", "metrics": [{"name": "scorecard targets with higher probabilistic forecast skill than ENS", "value": 97.2, "unit": "percent", "denominator_n": 1320, "scientific_denominator": "变量 × 提前期 × 垂直层目标组合，不能当独立观察数"}], "independent_reference_verified": null},
+      "inference_output_asset_identity": null,
+      "evidence": ["GENCAST-PAPER", "ERA5-UPSTREAM"], "selectors": ["G_TRAIN", "G_REF", "G_SCORE"]
+    },
+    {
+      "id": "IO04", "model": "NeuralGCM arXiv v3 的历史条件模拟", "task": "评估规定海洋边界条件下长期气候模拟的稳定性",
+      "inputs": [{"role": "simulation_initial_state", "unit": "历史大气初始状态", "identity": "原文试验条件"}, {"role": "prescribed_boundary_condition", "unit": "规定的海面温度边界", "identity": "原文所述条件，和独立评价数据分开"}],
+      "outputs": [{"role": "model_simulation", "unit": "条件化的大气轨迹及其时段统计量"}],
+      "training": {"author_disclosed": "论文说明由 ERA5 训练与评估的上游数据。所列稳定性评测方案和模型训练成员分开登记", "actual_members_manifest": null},
+      "evaluation": {"reference_role": "simulation_run_status", "reference_description": "指定 AMIP-like 40 年历史条件试验的运行稳定性。作者另记比较模拟", "metrics": [{"name": "stable for full experiment", "value": 22, "unit": "runs", "denominator_n": 37, "scientific_denominator": "该特定研究的 37 个运行；其余未逐项验证失败原因"}], "independent_reference_verified": null},
+      "inference_output_asset_identity": null,
+      "evidence": ["NEURALGCM-PAPER"], "selectors": ["N_CLIMATE", "N_STABLE", "N_RUNS"]
+    },
+    {
+      "id": "IO05", "model": "SciFact-Open 论文中的科学证据核审系统", "task": "从开放摘要候选检索和定位证据，并判定其针对主张的关系",
+      "inputs": [{"role": "query", "unit": "自然语言科学主张", "identity": "官方论文定义"}, {"role": "retrieval_corpus", "unit": "可被检索的摘要", "identity": "SciFact-Open 论文的开放候选语料"}],
+      "outputs": [{"role": "retrieved_evidence", "unit": "摘要与定位得出的证据句"}, {"role": "model_label", "unit": "主张相对于材料的支持、反驳或信息不足判断"}],
+      "training": {"author_disclosed": "论文附录记载 VERT5ERINI 的证据选择模型用 SciFact 训练。开放候选池是评估语境，底层预训练暴露及成员未知", "actual_members_manifest": null},
+      "evaluation": {"reference_role": "pooled_benchmark_annotations", "reference_description": "以开放候选池部分标注比较 SciFact-Orig。未入池或未标注的证据保持未知", "metrics": [{"name": "F1 drop from SciFact-Orig to SciFact-Open", "value": [15, 30], "unit": "F1_points_as_reported", "scientific_denominator": "论文评估的系统及开放候选池，约 50 万摘要不是穷尽标注的分母"}], "independent_reference_verified": null},
+      "inference_output_asset_identity": null,
+      "evidence": ["SCIFACT-OPEN-PAPER"], "selectors": ["S_POOL", "S_LABEL", "S_UNIT"]
+    }
+  ],
+  "counts": {"asset_payloads_read": 0, "model_artifacts_read": 0, "model_runs": 0, "actual_training_members_verified": 0, "independent_evaluations_verified": 0, "formal_acceptances": 0}
+}

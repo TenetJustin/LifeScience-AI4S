@@ -353,3 +353,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 04.12 新复核四组模型资料，固定两份公开模型卡，将 Prithvi 300M 的论文评价指标与 600M-TL 的模型卡比较结果分别登记。训练范围与样本级独立评测继续留证和核验。 [模型公开证据](11_validation/audit_reports/phase04_model_transparency_next/README.md)
 
 NHS QOF 三个年度及 2023–24 更正公告的两个 v1.1 附件分别固定。更正前工作簿和实际数值变化继续待证。Phase 05 第 72、73 批新增 1、1 项，累计 273/449，余 176，正式准入为零。G2–G5 开放。 [生理与行为边界](02_taxonomy/science_review/g2_batch40/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch36/README.md) · [第 72 批](01_research/phase_05/specialist_batch72/README.md) · [第 73 批](01_research/phase_05/specialist_batch73/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch73.json) · [本轮证据索引](07_evidence/governance/autonomous_batch35.json)
+
+## 一级候选扩充、模型输入输出及统计分发
+
+在上一轮 6 个节点基础上，新增 7 个一级节点的字段审查候选，累计覆盖 22 个中的 13 个。跨领域辅助、比较生物学、农业生产、科研方法各组保持固定证据及历史定义。其余 9 个节点在范围队列保留，正式正树继续待证。 [本轮一级预览](02_taxonomy/science_review/first_level_scope_extension_next/README.md) · [辅助及比较生物范围](02_taxonomy/science_review/composite_and_organism_boundaries_next/README.md) · [方法学边界](11_validation/audit_reports/methods_top_level_boundaries_next/README.md)
+
+04.13 继续定点核对模型输入、输出、训练材料与评测结果，实际训练成员及独立评测留待复核。NCI SEER 两个统计年版的刊物、公开分发组件及专题迁往动态 Explorer 的时间均已固定，底层资料仍按其独立可得性核验。 [模型输入输出](11_validation/audit_reports/phase04_model_io_audit_next/README.md) · [统计分发](11_validation/audit_reports/g2_asset_identity_batch37/README.md)
+
+Phase 05 第 74、75 批新增 2、2 项，累计 277/449，余 172，正式准入为零。G2–G5 开放。 [生产范围](02_taxonomy/science_review/g2_batch41/README.md) · [第 74 批](01_research/phase_05/specialist_batch74/README.md) · [第 75 批](01_research/phase_05/specialist_batch75/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch75.json) · [本轮证据索引](07_evidence/governance/autonomous_batch36.json)

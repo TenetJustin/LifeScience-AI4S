@@ -1,0 +1,104 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "status": "research_preview",
+  "candidate_fields": {
+    "A00": {
+      "candidate_exclusion": {
+        "before": "辅助编目类，不属于独立学科，仅用于存在真实跨领域覆盖且无法在保持资源科学完整性的前提下合理拆分的资产。",
+        "earlier_unadopted": "单域多物种、多模态；证据不足",
+        "candidate": "单领域的多类群、多来源或多模态，书目目录和合集关系，或经拆分仍可复现共同科学用途的独立组件，按自身发布和科学内容分类。发行、领域实质覆盖或拆分后果缺证时保留待核。"
+      },
+      "candidate_inclusion": {
+        "before": "跨领域综合资源相关科学研究数据资产",
+        "earlier_unadopted": "确实跨A多个一级且不可科学拆分",
+        "candidate": "辅助编目。按 A 轨核对明确版次与可独立引用的共同交付，至少两个一级科学领域均为主要且不可替代的内容。拆分后即使保留稳定标识和关系，仍无法重建原共同科研用途，才可作为本类候选。"
+      }
+    },
+    "E00": {
+      "candidate_exclusion": {
+        "before": "辅助编目类；仅用于有明确跨一级领域覆盖且不能合理拆分的资产。",
+        "earlier_unadopted": "单域综合或无法判断归属",
+        "candidate": "主要科学结果能由本轨一个领域承载、各组件可分且仍能恢复用途或仅具有多模态和目录系列关系，按实际领域或独立交付核验。一级覆盖、实际版本或拆分证据未知时暂列待核。"
+      },
+      "candidate_inclusion": {
+        "before": "跨领域综合资源相关科学研究数据资产",
+        "earlier_unadopted": "跨多个E一级且不可科学拆分",
+        "candidate": "辅助编目。按 E 轨单独判断固定交付实际跨两个或以上一级科学领域。每一领域均带支撑同一共同科研问题的可查直接内容，并需有拆分后仍不能无损重建科研用途的证据。"
+      }
+    },
+    "A05": {
+      "candidate_exclusion": {
+        "before": "研究特定生物类群所具有的整体生命特征、类群特有机制及不同生物体之间的比较关系。",
+        "earlier_unadopted": "已有明确通用机制归属、分类学、农业生产",
+        "candidate": "以通用细胞或生理机制、单独的分类名录及亲缘推断、种群与景观过程、农业生产或方法性能为主要交付时按其直接科学结果归类。植物名称、叶片形态术语或空间季节图层本身不足以建立整株生命功能或真实比较。"
+      },
+      "candidate_inclusion": {
+        "before": "生物体与比较生物学相关科学研究数据资产",
+        "earlier_unadopted": "类群特有功能、比较解剖及生命史",
+        "candidate": "以特定类群的整体功能、类群特有的器官或发育特征，或多个生物体在形态、功能和生命史上的可核比较为直接科学交付。分别保持整株、器官、个体和比较样本的观测单位及证据层。"
+      }
+    }
+  },
+  "synthetic_auxiliary_cases": {
+    "verified_two_domains_each": {
+      "A": "auxiliary_candidate",
+      "E": "auxiliary_candidate"
+    },
+    "a_partitions_differ_from_e": {
+      "A": "auxiliary_candidate",
+      "E": "single_domain"
+    },
+    "stable_component_relation_can_restore": {
+      "A": "separate_components_review",
+      "E": "separate_components_review"
+    },
+    "catalogue_multiple_modalities": {
+      "A": "single_domain",
+      "E": "single_domain"
+    },
+    "uncertainty_about_splitting": {
+      "A": "pending",
+      "E": "pending"
+    },
+    "moving_portal_no_edition": {
+      "A": "pending",
+      "E": "pending"
+    },
+    "unknown_domain_coverage": {
+      "A": "pending",
+      "E": "pending"
+    }
+  },
+  "botany_controls": [
+    {
+      "id": "direct_whole_plant",
+      "role": "whole_or_group_specific_trait",
+      "a_candidate": "A05",
+      "e_candidate_path": "E01.07.03.02"
+    },
+    {
+      "id": "organ_in_botanical_research",
+      "role": "whole_or_group_specific_trait",
+      "a_candidate": "A05",
+      "e_candidate_path": "E01.06.01.04"
+    },
+    {
+      "id": "comparative_organism_function",
+      "role": "comparative_organism_output",
+      "a_candidate": "A05",
+      "e_candidate_path": "E01.07.05"
+    },
+    {
+      "id": "remote_sensing_seasonality",
+      "role": "aggregate_spatial_proxy",
+      "a_candidate": null,
+      "e_candidate_path": null
+    }
+  ],
+  "limits": {
+    "g2": "open",
+    "actual_auxiliary_admissions": 0,
+    "official_changes": 0,
+    "automatic_conversion": false
+  }
+}

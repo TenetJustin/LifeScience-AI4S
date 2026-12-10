@@ -112,3 +112,6 @@
 | D-076 | 一级范围候选 · 2026-12-11 | 在 22 个重复定义和排除字段的根下节点中形成 6 个审查候选。覆盖 14 个字段并保留早期未采纳提案，正式范围继续待证。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_projection_next/README.md) |
 | D-077 | 模型公开证据 · 2026-12-11 | 公开模型卡与论文结果按具体模型版本、评价范围和资料链接分别记录。精确训练成员及独立评测继续待证。 | [模型证据](11_validation/audit_reports/phase04_model_transparency_next/README.md) |
 | D-078 | 发行复核 · 2026-12-11 | NHS QOF 的独立年版、解释性更正和对应 v1.1 文件分别登记。同期早版和跨年实际指标判定各需原证。 | [版本和附件对账](11_validation/audit_reports/g2_asset_identity_batch36/README.md) |
+| D-079 | 一级范围候选 · 2026-12-11 | 新增跨域辅助、比较生物、农业生产和方法学共 7 个一级字段审查候选，累计 13 个。已定位的综合报告仍需逐轨领域与拆分影响证据。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_extension_next/README.md) |
+| D-080 | 模型输入输出 · 2026-12-11 | 模型任务、原始输入出处、推断输出与论文评测结果分别保存，精确训练成员和独立评测继续待证。 | [模型证据](11_validation/audit_reports/phase04_model_io_audit_next/README.md) |
+| D-081 | 统计分发复核 · 2026-12-11 | SEER 1975–2017 与 1975–2018 的刊物和分发结构分别登记，出版统计汇编与动态 Explorer 或底层库各有范围。 | [两年版组件](11_validation/audit_reports/g2_asset_identity_batch37/README.md) |

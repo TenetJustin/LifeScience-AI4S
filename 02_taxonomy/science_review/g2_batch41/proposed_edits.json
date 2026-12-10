@@ -1,0 +1,91 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "status": "proposed_not_applied",
+  "affected_first_level": [
+    "A08",
+    "E04"
+  ],
+  "changes": [
+    {
+      "node_id": "A08",
+      "field": "candidate_definition",
+      "before": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+      "after": "研究农业、林业、畜牧和渔业的生物资源利用、生产结果、农业资源和可持续生产，涵盖已登记的育种与非人类动物健康范围。"
+    },
+    {
+      "node_id": "A08",
+      "field": "candidate_inclusion",
+      "before": "农业、林牧渔业与兽医学相关科学研究数据资产",
+      "after": "收录有明确生产或资源利用目的的作物收获、畜产产出、林草经营原料或水产养殖和商业捕捞结果。农业土壤和环境资料按与生产目的的实证关联收录。生产数量、价值、上岸记录和养殖产量分别标注。其他已登记的育种与动物健康子域依各自判据复核。"
+    },
+    {
+      "node_id": "A08",
+      "field": "candidate_exclusion",
+      "before": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+      "after": "以野生种群趋势、群落变化或生态系统过程为主要交付的资料按 A06 审查。农田、经营林或野生渔业对象的地点及名称本身不足以判定生产用途。独立食品科学和通用制造走其专门路径。混合发布按可定位的产出、生态和其他指标分项判断。"
+    },
+    {
+      "node_id": "E04",
+      "field": "candidate_definition",
+      "before": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+      "after": "研究农业生物资源与生产利用、服务于生产目标的农业生态和资源、非人类动物健康及食品科学，保留既有遗传资源和育种范围。"
+    },
+    {
+      "node_id": "E04",
+      "field": "candidate_inclusion",
+      "before": "农业、动物健康与食品生命科学相关科学研究数据资产",
+      "after": "收录明确以农林牧渔生产或资源利用为主要交付的产量、供给、农业环境联系和可持续生产研究。区分野生水产商业上岸与养殖产量。动物健康及食品科学保留既有独立子领域。产量、产值和加工结果按交付组件界定。"
+    },
+    {
+      "node_id": "E04",
+      "field": "candidate_exclusion",
+      "before": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+      "after": "以野生种群趋势、自然群落或生态系统过程为主要结果的资料按 E02 复核，包括生境背景为农田或经营林的生态监测。独立基础机制、人类健康结局和通用制造按各自已登记主题，综合发布在组件边界未证时保留竞争。"
+    }
+  ],
+  "historical_first_level_proposal": [
+    {
+      "node_id": "A08",
+      "previous": {
+        "candidate_definition": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+        "candidate_inclusion": "农业、林牧渔业与兽医学相关科学研究数据资产",
+        "candidate_exclusion": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。"
+      },
+      "proposed": {
+        "candidate_definition": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+        "candidate_inclusion": "育种、农林牧渔、动物健康",
+        "candidate_exclusion": "自然生态、食品加工、通用工业制造"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    },
+    {
+      "node_id": "E04",
+      "previous": {
+        "candidate_definition": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+        "candidate_inclusion": "农业、动物健康与食品生命科学相关科学研究数据资产",
+        "candidate_exclusion": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。"
+      },
+      "proposed": {
+        "candidate_definition": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+        "candidate_inclusion": "生物资源、育种、生产、动物健康、食品",
+        "candidate_exclusion": "自然生态、基础机制、人类健康结局、通用制造"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    }
+  ],
+  "prior_proposal_path": "02_taxonomy/science_review/proposal_scope.json",
+  "prior_first_level_projection": "02_taxonomy/science_review/first_level_scope_projection_next/verification.json",
+  "related_untouched_roots": [
+    "A06",
+    "E02",
+    "A14"
+  ],
+  "root_equivalence": false,
+  "food_scope_preservation": {
+    "track_a": "A14",
+    "track_e": "E04.06",
+    "supported_independently_here": false
+  }
+}

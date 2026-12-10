@@ -1,0 +1,668 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "status": "detached_fields_with_bounded_evidence",
+  "apply_to_active_tree": false,
+  "preserved_files": {
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/science_review/proposal_scope.json": "b8dae460274bb0725aeef47ed473c978bceaed3585bf9cd1eecbcef16e6b105a"
+  },
+  "proposals": [
+    {
+      "node_id": "A10",
+      "current_node": {
+        "path": "02_taxonomy/m1/candidate_nodes.json",
+        "pointer": "/nodes/227"
+      },
+      "earlier_unadopted_proposal": {
+        "path": "02_taxonomy/science_review/proposal_scope.json",
+        "pointer": "/nodes/10"
+      },
+      "earlier_proposal_comment": 7587684076,
+      "eligible_for_field_review": {
+        "candidate_definition": "研究生命科学数据获取、测量、计算、分析、模拟、知识组织与科研智能的方法本身及其适用范围。可考察原理、过程或工具在明确生命科学任务中的表现。",
+        "candidate_inclusion": "收录主要交付测量或分析方法、可定位的生命科学研究工作流、独立评测方案及模型或工具表现的资产。工作流、运行和结果分别记录，并核其方法验证目的。",
+        "candidate_exclusion": "课题的原始观测、以解释具体生命科学问题为主的推导结果、评测引用的材料、仅提供执行通用能力的软件，分别按已核实的交付和输入角色复核。方法与科学结果并列且优先顺序未证时保留竞争。"
+      },
+      "apply_policy": "detached_scientific_review_only"
+    },
+    {
+      "node_id": "E06",
+      "current_node": {
+        "path": "02_taxonomy/m1/candidate_nodes.json",
+        "pointer": "/nodes/615"
+      },
+      "earlier_unadopted_proposal": {
+        "path": "02_taxonomy/science_review/proposal_scope.json",
+        "pointer": "/nodes/21"
+      },
+      "earlier_proposal_comment": 7587684076,
+      "eligible_for_field_review": {
+        "candidate_definition": "以生命科学观测、计算分析、研究模型、科研工具、科研智能或数据治理方法本身为主要科学对象，研究其可靠性、可复用性和适用范围。",
+        "candidate_inclusion": "收录以生命科学方法的比较、验证、复现或适用性为主要交付的规范、工作流和运行证据，以及由明确任务和评分规则构成的独立评测资产。",
+        "candidate_exclusion": "只交付具体生命科学观测或科学结论的资产，定位到实际科学内容。对通用执行工具、单次运行日志及评测输入只记录可证支持关系。独立发行缺证或两个实质主要结果并存时保留待证或竞争。"
+      },
+      "apply_policy": "detached_scientific_review_only"
+    }
+  ],
+  "authority_references": [
+    {
+      "node_id": "A10",
+      "endpoint": "ANZSRC-FOR:46",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1103"
+      },
+      "source_version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1673 / 46 / definition in Table 4",
+      "source": {
+        "id": "ANZSRC-FOR-XLSX",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/1"
+        },
+        "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+        "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+        "retrieved_at": "2026-12-09T23:46:22+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A10",
+      "endpoint": "ANZSRC-FOR:4602",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1104"
+      },
+      "source_version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1682 / 4602 / definition in Table 4",
+      "source": {
+        "id": "ANZSRC-FOR-XLSX",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/1"
+        },
+        "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+        "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+        "retrieved_at": "2026-12-09T23:46:22+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A10",
+      "endpoint": "NSFC:F",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1110"
+      },
+      "source_version": "2026",
+      "locator": "/p1/2931/3971/4002/99888.html",
+      "source": {
+        "id": "NSFC-2026",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/93"
+        },
+        "url": "https://www.nsfc.gov.cn/p1/2931/3971/4002/gjzrkxjjsqdm2026.html",
+        "sha256": "ad8120747e4243473a1e603de61ead92b1542a709e385b0ef9ccd7a3ecec6921",
+        "retrieved_at": "2026-12-09T23:29:47+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A10",
+      "endpoint": "OECD-FORD:1.2",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1112"
+      },
+      "source_version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 1.2",
+      "source": {
+        "id": "FORD-2015",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/31"
+        },
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+        "sha256": "98e19466a97c2c63e2d8070fe66de7ac8ad18db253429d979349f8a2e72f3775",
+        "retrieved_at": "2026-12-09T23:29:49+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E06",
+      "endpoint": "ANZSRC-FOR:46",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/5274"
+      },
+      "source_version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1673 / 46 / definition in Table 4",
+      "source": {
+        "id": "ANZSRC-FOR-XLSX",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/1"
+        },
+        "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+        "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+        "retrieved_at": "2026-12-09T23:46:22+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E06",
+      "endpoint": "GB-T-13745:1803750",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/5276"
+      },
+      "source_version": "GB/T 13745-2009",
+      "locator": "GB-ONLINE / 表 1 / viewer id=25 / 行 1803750",
+      "source": {
+        "id": "GB-PREVIEW-07",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/44"
+        },
+        "url": "https://openstd.samr.gov.cn/bzgk/std/viewGbImg?fileName=9k4eticRDu6WguHQ49m2otNCp3eB5k5Rn9kV0qCFzNQMJI%2FQg%2FpEk9YdPhzq%2Bho3",
+        "sha256": "a609eef9cbf062540a47c5fd248d1760ababc9f53ad79e2b133545a9a8b48233",
+        "retrieved_at": "2026-12-09T23:33:33+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E06",
+      "endpoint": "NSFC:F",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/5279"
+      },
+      "source_version": "2026",
+      "locator": "/p1/2931/3971/4002/99888.html",
+      "source": {
+        "id": "NSFC-2026",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/93"
+        },
+        "url": "https://www.nsfc.gov.cn/p1/2931/3971/4002/gjzrkxjjsqdm2026.html",
+        "sha256": "ad8120747e4243473a1e603de61ead92b1542a709e385b0ef9ccd7a3ecec6921",
+        "retrieved_at": "2026-12-09T23:29:47+08:00",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E06",
+      "endpoint": "OECD-FORD:1.2",
+      "relation": "related",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/5281"
+      },
+      "source_version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 1.2",
+      "source": {
+        "id": "FORD-2015",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/31"
+        },
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+        "sha256": "98e19466a97c2c63e2d8070fe66de7ac8ad18db253429d979349f8a2e72f3775",
+        "retrieved_at": "2026-12-09T23:29:49+08:00",
+        "http_status": 200
+      }
+    }
+  ],
+  "provenance_scope": [
+    {
+      "source": {
+        "id": "WRROC-WORKFLOW",
+        "receipt": {
+          "path": "11_validation/audit_reports/scientific_agent_data_next/source_receipts.json",
+          "pointer": "/sources/WRROC-WORKFLOW"
+        },
+        "url": "https://www.researchobject.org/workflow-run-crate/profiles/0.6/workflow_run_crate/",
+        "sha256": "344fded7b7316ef858439f6b6a6406c157be82bfb00e70a517570310259bf129",
+        "retrieved_at": "2026-12-10T18:24:58+00:00",
+        "http_status": 200
+      },
+      "expected_edition": "Workflow Run RO-Crate 0.6",
+      "limit": "工作流计划、形式参数、具体执行和结果各自建关系。符合规范不足以独立证明项目中的分科范围。"
+    },
+    {
+      "source": {
+        "id": "PROV-O",
+        "receipt": {
+          "path": "11_validation/audit_reports/scientific_agent_data_next/source_receipts.json",
+          "pointer": "/sources/PROV-O"
+        },
+        "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+        "retrieved_at": "2026-12-10T18:24:17+00:00",
+        "http_status": 200
+      },
+      "expected_edition": "W3C Recommendation 30 April 2013",
+      "limit": "派生、活动及来源可区分。关系表达不能证实方法的主要目的、真实运行、权利或科学真实性。"
+    }
+  ],
+  "rule": {
+    "methods_roles": [
+      "benchmark",
+      "method_study",
+      "method_workflow"
+    ],
+    "science_roles": [
+      "raw_observation",
+      "domain_result"
+    ],
+    "support_roles": [
+      "benchmark_input",
+      "general_tool",
+      "run_context"
+    ],
+    "identity_scope": "先定位文章、方法工作流、发行、组件或运行，分别记录已证角色。",
+    "mixed_scope": "可证双方是主交付时保持竞争。未知角色或身份分别待证。原始输入、工具和运行不触发共同主要结果。"
+  },
+  "public_cases": [
+    {
+      "id": "GEO_2024_CHALLENGE",
+      "primary_role": "benchmark",
+      "public_identity": "GeoLifeCLEF 2024 / 官方赛题",
+      "expected": "local_methods_support",
+      "guard": {
+        "receipt": {
+          "path": "02_taxonomy/m1/stress_review.json",
+          "pointer": "/cases/17/m1"
+        },
+        "values": {
+          "/m1_disposition": "targeted_source_confirmed",
+          "/primary_a": "A10.04.02",
+          "/primary_e": "E06.03.01.02",
+          "/additional_evidence_ids/0": "M1-GEO"
+        }
+      },
+      "sources": [
+        {
+          "id": "M1-GEO",
+          "receipt": {
+            "path": "07_evidence/m1/source_observations.json",
+            "pointer": "/sources/2"
+          },
+          "url": "https://www.imageclef.org/node/317",
+          "sha256": "e3df4dd5434bc922bf6d7cfb71618317c2afb89f2d2c7aa529c4d6bfb3df16f3",
+          "retrieved_at": "2026-12-10T20:45:52+08:00",
+          "http_status": 200
+        },
+        {
+          "id": "GLC-01",
+          "receipt": {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/GLC-01"
+          },
+          "url": "https://www.imageclef.org/node/317",
+          "sha256": "1827e48bb969a9e328fbf885570dff2604057a041ad5d0a024d99cf0a5d8bbc9",
+          "retrieved_at": "2026-12-11T01:16:23+08:00",
+          "http_status": 200
+        }
+      ],
+      "limit": "官方赛题说明评测目标。未赋予赛包数字版号、独立组件权利或文件完整性。"
+    },
+    {
+      "id": "GEO_2024_INPUT_COMPONENT",
+      "primary_role": "benchmark_input",
+      "public_identity": "主办方所链目录中识别的一项出现记录输入",
+      "expected": "supporting_role",
+      "guard": {
+        "receipt": {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+          "pointer": "/cases/P03-18"
+        },
+        "values": {
+          "/actual_listed_files/0/role": "presence_only_training",
+          "/standalone_occurrence_release": null,
+          "/dataset_license": null,
+          "/related_toolkit_license": "MIT"
+        }
+      },
+      "sources": [
+        {
+          "id": "GLC-04",
+          "receipt": {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/GLC-04"
+          },
+          "url": "https://seafile.plantnet.org/api/v2.1/share-links/bdb829337aa44a9489f6/dirents/?path=%2FPresenceOnlyOccurrences%2F",
+          "sha256": "a1bf49b151f95f74c8663a82ed25753e4061e700f32d956c0de61b2e4c6dafa8",
+          "retrieved_at": "2026-12-11T01:16:23+08:00",
+          "http_status": 200
+        },
+        {
+          "id": "GLC-06",
+          "receipt": {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/GLC-06"
+          },
+          "url": "https://www.kaggle.com/api/v1/competitions/data/list/geolifeclef-2024",
+          "sha256": null,
+          "retrieved_at": "2026-12-11T01:16:24+08:00",
+          "http_status": 401
+        }
+      ],
+      "limit": "公开目录只核组件，未核内容或独立发布。匿名竞赛目录请求返回 401，工具许可不改变数据许可。"
+    },
+    {
+      "id": "LAB_BENCH_PUBLICATION",
+      "primary_role": "benchmark",
+      "public_identity": "arXiv:2407.10362v3 的此前题录回执",
+      "expected": "local_methods_support",
+      "guard": {
+        "receipt": {
+          "path": "02_taxonomy/m1/stress_review.json",
+          "pointer": "/cases/19/m1"
+        },
+        "values": {
+          "/m1_disposition": "targeted_source_confirmed",
+          "/primary_a": "A10.05.01",
+          "/primary_e": "E06.03.02.01",
+          "/additional_evidence_ids/0": "M1-LAB"
+        }
+      },
+      "sources": [
+        {
+          "id": "M1-LAB",
+          "receipt": {
+            "path": "07_evidence/m1/source_observations.json",
+            "pointer": "/sources/1"
+          },
+          "url": "https://arxiv.org/abs/2407.10362",
+          "sha256": "fe1e19386d788ad5a6b06354a1ff27d62225b8cea96436e5e66305c228852e1e",
+          "retrieved_at": "2026-12-10T20:45:52+08:00",
+          "http_status": 200
+        }
+      ],
+      "limit": "证到研究任务的模型能力评测目的。实际工具调用、运行、题库文件与任何操作内容均未核。"
+    },
+    {
+      "id": "NEON_FIXED_OBSERVATIONS",
+      "primary_role": "raw_observation",
+      "public_identity": "NEON RELEASE-2025 / DOI 10.48443/3nka-yg96",
+      "expected": "domain_or_context",
+      "guard": {
+        "receipt": {
+          "path": "02_taxonomy/science_review/g2_batch23/review.json",
+          "pointer": "/metadata_cases/0"
+        },
+        "values": {
+          "/id": "NEON_COUNTS_RELEASE_2025",
+          "/role": "fixed_observed_survey_release",
+          "/version": "RELEASE-2025",
+          "/paths": [
+            "A06.03.03",
+            "E02.02.01.03"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "NEON_BIRDS_2025",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+            "pointer": "/sources/5"
+          },
+          "url": "https://api.datacite.org/dois/10.48443/3nka-yg96",
+          "sha256": "f157e0c476274dd7585483e12145cbde60c5594434a5197dd8cd9a32b1b37a1e",
+          "retrieved_at": "2026-12-10T19:16:04.431948+00:00",
+          "http_status": 200
+        }
+      ],
+      "limit": "独立固版野外出现组件按科学对象形成发现入口。可被复用的观测仍保持原角色。"
+    },
+    {
+      "id": "USGS_ECOLOGICAL_ESTIMATES",
+      "primary_role": "domain_result",
+      "public_identity": "DOI 10.5066/F70864KX / 版本字段未核",
+      "expected": "domain_or_context",
+      "guard": {
+        "receipt": {
+          "path": "02_taxonomy/science_review/g2_batch31/review.json",
+          "pointer": "/metadata_cases/0"
+        },
+        "values": {
+          "/id": "USGS_STREAM_METABOLISM_2007_2017",
+          "/version": null,
+          "/evidence_role": "modeled_biological_ecosystem_process",
+          "/paths": [
+            "A06.04.01",
+            "E02.03.01.01"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "STREAM_METABOLISM_OFFICIAL_DOI",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch31/source_receipts.json",
+            "pointer": "/sources/3"
+          },
+          "url": "https://api.datacite.org/dois/10.5066/F70864KX",
+          "sha256": "2c544f0db0bd988d92c7a416e634dfcd8cddc036f5ece0418ff018b9d90b775f",
+          "retrieved_at": "2026-12-10T20:37:04.033576+00:00",
+          "http_status": 200
+        }
+      ],
+      "limit": "数据主要交付是生态系统过程率估计。文章或发行中的方法与输入各按可定位角色记录。"
+    },
+    {
+      "id": "EDDY4R_ARTICLE",
+      "primary_role": "method_study",
+      "public_identity": "eddy4R 0.2.0 论文 / DOI 10.5194/gmd-10-3189-2017",
+      "expected": "local_methods_support",
+      "guard": {
+        "publication": "EDDY4R",
+        "values": {
+          "/deposit/fields/doi": "10.5194/gmd-10-3189-2017",
+          "/deposit/fields/publication_date_parts": [
+            [
+              2017,
+              8,
+              31
+            ]
+          ],
+          "/article_markers/method_development": true
+        }
+      },
+      "sources": [],
+      "limit": "主对象是生态数据处理方法，其测试案例属于方法验证。记录只定位方法文献，未建立独立工作流、运行或数据 DOI。"
+    },
+    {
+      "id": "TARGETS_ARTICLE",
+      "primary_role": "general_tool",
+      "public_identity": "The targets R package / DOI 10.21105/joss.02959",
+      "expected": "supporting_role",
+      "guard": {
+        "publication": "TARGETS",
+        "values": {
+          "/deposit/fields/doi": "10.21105/joss.02959",
+          "/deposit/fields/publication_date_parts": [
+            [
+              2021,
+              1,
+              15
+            ]
+          ],
+          "/article_markers/pipeline_toolkit": true
+        }
+      },
+      "sources": [],
+      "limit": "题录证通用流水线工具论文。进入生命科学方法范围仍需核专项任务、版本和主要验证目标。"
+    }
+  ],
+  "shadow_cases": [
+    {
+      "id": "M01",
+      "scope_located": true,
+      "roles": [
+        "benchmark"
+      ],
+      "expected": "local_methods_support",
+      "description": "独立生态评测固定任务与评分为主交付。"
+    },
+    {
+      "id": "M02",
+      "scope_located": true,
+      "roles": [
+        "raw_observation"
+      ],
+      "expected": "domain_or_context",
+      "description": "固定观测发行提供可供评测引用的野外出现记录。"
+    },
+    {
+      "id": "M03",
+      "scope_located": true,
+      "roles": [
+        "benchmark_input"
+      ],
+      "expected": "supporting_role",
+      "description": "已知角色是赛包输入，尚无单独发布。"
+    },
+    {
+      "id": "M04",
+      "scope_located": true,
+      "roles": [
+        "benchmark",
+        "raw_observation"
+      ],
+      "expected": "competition_pending",
+      "description": "同一发行并列可证的评分方案与原始生态观测为实质主结果，组件独立未证。"
+    },
+    {
+      "id": "M05",
+      "scope_located": true,
+      "roles": [
+        "method_workflow"
+      ],
+      "expected": "local_methods_support",
+      "description": "工作流限定生命科学问题、方法验证场景和方法学主要交付。"
+    },
+    {
+      "id": "M06",
+      "scope_located": true,
+      "roles": [
+        "general_tool"
+      ],
+      "expected": "supporting_role",
+      "description": "通用流水线引擎被引用，未绑定独立生命科学方法研究。"
+    },
+    {
+      "id": "M07",
+      "scope_located": true,
+      "roles": [
+        "run_context"
+      ],
+      "expected": "supporting_role",
+      "description": "普通实例的运行日志证明执行上下文。"
+    },
+    {
+      "id": "M08",
+      "scope_located": true,
+      "roles": [
+        "domain_result",
+        "run_context"
+      ],
+      "expected": "domain_or_context",
+      "description": "主要交付是生态过程推导量，运行记录是随附证据。"
+    },
+    {
+      "id": "M09",
+      "scope_located": true,
+      "roles": [
+        "method_study",
+        "domain_result"
+      ],
+      "expected": "competition_pending",
+      "description": "同一范围并列方法适用性验证与具体科学结论，主次待证。"
+    },
+    {
+      "id": "M10",
+      "scope_located": false,
+      "roles": [
+        "benchmark"
+      ],
+      "expected": "identity_pending",
+      "description": "仅有评分说明线索，无法定位任务和发行。"
+    },
+    {
+      "id": "M11",
+      "scope_located": true,
+      "roles": [
+        "unconfirmed_role"
+      ],
+      "expected": "role_pending",
+      "description": "题录有学科主题，实际交付未证。"
+    },
+    {
+      "id": "M12",
+      "scope_located": true,
+      "roles": [
+        "benchmark",
+        "unconfirmed_role"
+      ],
+      "expected": "role_pending",
+      "description": "一项评分任务可证，另一可能共同主要结果未证。"
+    },
+    {
+      "id": "M13",
+      "scope_located": true,
+      "roles": [
+        "general_tool",
+        "benchmark_input"
+      ],
+      "expected": "supporting_role",
+      "description": "可核通用工具和输入关系，未定位专项方法评测物。"
+    },
+    {
+      "id": "M14",
+      "scope_located": true,
+      "roles": [
+        "benchmark",
+        "benchmark_input"
+      ],
+      "expected": "local_methods_support",
+      "description": "赛包主交付是评测，原始输入是辅助角色。"
+    },
+    {
+      "id": "M15",
+      "scope_located": true,
+      "roles": [],
+      "expected": "role_pending",
+      "description": "只有名称和安装说明，所指记录的科学角色未证。"
+    },
+    {
+      "id": "M16",
+      "scope_located": true,
+      "roles": [
+        "method_workflow",
+        "general_tool"
+      ],
+      "expected": "local_methods_support",
+      "description": "通用引擎依赖和已定位的专项方法工作流分开。"
+    }
+  ],
+  "pending": [
+    "题录和规范未证实际调用、独立工作流发行、运行表现或复现。",
+    "竞赛组件的同版文件、独立发布、许可和可再分发均未取证。保留匿名访问受阻回执。",
+    "尚未逐节点覆盖 A10/E06 或未抽查的专业方法及治理边界，分类标准引用继续 related。",
+    "新增字段只提交可分级复审的候选，正树、早期提案及 G2 均维持现状。"
+  ]
+}

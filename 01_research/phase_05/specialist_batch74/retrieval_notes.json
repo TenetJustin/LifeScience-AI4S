@@ -1,0 +1,134 @@
+[
+  {
+    "source_id": "CRACK-FIELD-EUROPE-PMC",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22cracking%22+AND+TITLE_ABS%3A%22sweet+cherry%22+AND+%28TITLE_ABS%3A%22natural+rainfall%22+OR+TITLE_ABS%3A%22natural+conditions%22+OR+TITLE_ABS%3A%22orchard%22%29&format=json&pageSize=12",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22cracking%22+AND+TITLE_ABS%3A%22sweet+cherry%22+AND+%28TITLE_ABS%3A%22natural+rainfall%22+OR+TITLE_ABS%3A%22natural+conditions%22+OR+TITLE_ABS%3A%22orchard%22%29&format=json&pageSize=12",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14000 milliseconds with 0 bytes received",
+    "result": "题录请求超时。无法作出索引内容判断。",
+    "substitute_anchor_ids": [
+      "B74-FROST-EXPOSURE"
+    ]
+  },
+  {
+    "source_id": "CRACK-GRAPE-EUROPE-PMC",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22berry+cracking%22+AND+TITLE_ABS%3A%22grape%22+AND+TITLE_ABS%3A%22field%22&format=json&pageSize=12",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22berry+cracking%22+AND+TITLE_ABS%3A%22grape%22+AND+TITLE_ABS%3A%22field%22&format=json&pageSize=12",
+    "http_status": 200,
+    "bytes": 239,
+    "diagnostic": "",
+    "result": "定点题录返回，无原文信息验证同一自然事件及共同参照。",
+    "substitute_anchor_ids": [
+      "B74-FROST-EXPOSURE"
+    ]
+  },
+  {
+    "source_id": "CRACK-SWEET-PRIMARY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Sweet+cherry+variety+susceptibility+rain+cracking+natural+orchard+cultivar&rows=8&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Sweet+cherry+variety+susceptibility+rain+cracking+natural+orchard+cultivar&rows=8&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2581,
+    "diagnostic": "",
+    "result": "题录混有裂果指数与主动处置研究，未作为果园自然损害直接证据。",
+    "substitute_anchor_ids": [
+      "B74-FROST-EXPOSURE"
+    ]
+  },
+  {
+    "source_id": "NIST-PHYSICAL-BENCHMARK-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=simulation+standard+reference+NIST+benchmark+results+Water+model&rows=8&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=simulation+standard+reference+NIST+benchmark+results+Water+model&rows=8&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "题录返回 429，改取官方档案和原始项目页。",
+    "substitute_anchor_ids": [
+      "B74-NIST-BENCHMARK"
+    ]
+  },
+  {
+    "source_id": "NIST-CHALLENGE-PRIMARY",
+    "request_url": "https://www.nist.gov/chemical-informatics-research-group/lennard-jones-fluid-properties",
+    "effective_url": "https://www.nist.gov/mml/csd/chemical-informatics-group/lennard-jones-fluid-properties",
+    "http_status": 200,
+    "bytes": 90712,
+    "diagnostic": "",
+    "result": "官方分项目录链接跳至同一技术索引，保留正式索引回执一次。",
+    "substitute_anchor_ids": [
+      "B74-NIST-OUTCOMES"
+    ]
+  },
+  {
+    "source_id": "NIST-SRD-PUBLISHER-RECORD",
+    "request_url": "https://data.nist.gov/od/id/FF429BC178798B3EE0431A570681E858232",
+    "effective_url": "https://data.nist.gov/od/id/FF429BC178798B3EE0431A570681E858232",
+    "http_status": 200,
+    "bytes": 5763,
+    "diagnostic": "",
+    "result": "未固定发行号的档案入口，改用固定 1.0.1 记录。",
+    "substitute_anchor_ids": [
+      "B74-NIST-ARK"
+    ]
+  },
+  {
+    "source_id": "CRACK-SARAJEVO-PUBLISHER",
+    "request_url": "https://doi.org/10.7251/agren1302179s",
+    "effective_url": "https://doisrpska.nub.rs/index.php/agroznanje/article/view/1242",
+    "http_status": 200,
+    "bytes": 15194,
+    "diagnostic": "",
+    "result": "出版摘要将结果称为 Christensen 裂果指数。没有将这一指数核成自然果园裂果计数，未归证。",
+    "substitute_anchor_ids": [
+      "B74-FROST-UNITS"
+    ]
+  },
+  {
+    "source_id": "CRACK-SARAJEVO-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.7251/agren1302179s",
+    "effective_url": "https://api.crossref.org/works/10.7251/agren1302179s",
+    "http_status": 200,
+    "bytes": 3283,
+    "diagnostic": "",
+    "result": "正式题录只验证身份，未提供自然事件和田间损害共同参照。",
+    "substitute_anchor_ids": [
+      "B74-FROST-UNITS"
+    ]
+  },
+  {
+    "source_id": "SWEET-CULTIVAR-ISU-REPORT",
+    "request_url": "https://doi.org/10.31274/farmprogressreports-180814-666",
+    "effective_url": "https://dr.lib.iastate.edu/handle/20.500.12876/36064/",
+    "http_status": 200,
+    "bytes": 755,
+    "diagnostic": "",
+    "result": "入口 HTTP 200，返回极短页面，未读取可核对的田间损害观察。",
+    "substitute_anchor_ids": [
+      "B74-FROST-UNITS"
+    ]
+  },
+  {
+    "source_id": "CHERRY-FROST-FIELD-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=natural+spring+frost+injury+observations+sweet+cherry+varieties+orchard+flower+damage+cultivars+naturally+frost+Prunus+Avium&rows=6&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=natural+spring+frost+injury+observations+sweet+cherry+varieties+orchard+flower+damage+cultivars+naturally+frost+Prunus+Avium&rows=6&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "http_status": 200,
+    "bytes": 1830,
+    "diagnostic": "",
+    "result": "定点题录完成文献定位，观察结论采用正式论文。",
+    "substitute_anchor_ids": [
+      "B74-FROST-EXPOSURE"
+    ]
+  },
+  {
+    "source_id": "CRACK-RAIN-SECOND-PUBLICATION",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=natural+cracking+sweet+cherry+cultivar+field+natural+precipitation+fruit+cracks+orchard+susceptible+cracks+comparison&rows=6&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=natural+cracking+sweet+cherry+cultivar+field+natural+precipitation+fruit+cracks+orchard+susceptible+cracks+comparison&rows=6&select=DOI%2Ctitle%2CURL%2Cpublished%2Cpublisher",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "题录返回 429，未取得该检索响应。",
+    "substitute_anchor_ids": [
+      "B74-FROST-EXPOSURE"
+    ]
+  }
+]
