@@ -1,0 +1,65 @@
+{
+  "baseline": "8022d4da6bb323c375c28c67998388efd4069b7b",
+  "recheck_started_at_utc": "2026-12-10T16:04:36+00:00",
+  "public_release": {
+    "research_version": "0.1.0",
+    "repository_edition": "1.0.1-public",
+    "archive_integrity": {
+      "identical_original_phase07a_files": 13,
+      "documented_source_redirect_substitutions": 4,
+      "identical_upstream_members": 16,
+      "phase05_unique_ids": 698,
+      "phase05_v01_to_v02_candidate_changes": 161,
+      "phase05_v01_to_v02_ae_path_changes": 0
+    },
+    "source_traceability": {
+      "receipts": 132,
+      "standard_source_references": 47,
+      "fixture_evidence_records": 299,
+      "fixture_source_references": 393
+    },
+    "validators": {
+      "jsonschema": "4.26.0",
+      "referencing": "0.37.0"
+    },
+    "fixture_summary": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "normalized_unit_mismatch": {
+      "case_id": "normalized-unit-mismatch",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_unit"
+      ],
+      "actual_codes": {
+        "evidence_unit": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_unit",
+          "location": "ev-0016",
+          "message": "Normalized unit does not match the associated quantity."
+        }
+      ]
+    },
+    "passed": true
+  },
+  "m1_candidate": {
+    "migrated_cases": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "classification_cases_passed": 17,
+    "classification_cases_total": 17,
+    "passed": true
+  }
+}

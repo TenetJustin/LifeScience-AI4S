@@ -1,11 +1,11 @@
 # LifeScience-AI4S 项目状态
 
-更新于 2026-12-10（北京时间）。Codex 自治负责规划、调度、科研、工程及符合标准的 G2–G5 批准。项目负责人保留重大方向与范围调整、授权撤销及最终验收。仓库同步的分支、提交和验证结果见 Git 历史及 [执行记录](12_logs/codex_execution/github_migration.md)。
+更新于 2026-12-11（北京时间）。Codex 自治负责规划、调度、科研、工程及符合标准的 G2–G5 批准。项目负责人保留重大方向与范围调整、授权撤销及最终验收。仓库同步的分支、提交和验证结果见 Git 历史及 [执行记录](12_logs/codex_execution/github_migration.md)。
 
 | 范围 | 当前状态 |
 | --- | --- |
 | Phase 00 | 初始化和工具验证完成。 |
-| Phase 01 | 国标适用版本与 OECD 分类研究已验收（01.02、01.05）。其他来源、结构化及映射仍有复核项。 [原证审查](11_validation/audit_reports/authority_acceptance_next/README.md) |
+| Phase 01 | 国标、基金委申请代码、中图法、OECD 和生物医学知识组织研究已验收（01.02–01.05、01.07）。正式详表获取、结构化及映射仍有复核项。 [首批原证](11_validation/audit_reports/authority_acceptance_next/README.md) · [基金委与中图法](11_validation/audit_reports/authority_acceptance_next2/README.md) · [生物医学知识组织](11_validation/audit_reports/kos_acceptance/README.md) |
 | Phase 02 | 120 项对账、评分和权重复算已存三版，四腔心脏 v2 身份待核。 |
 | Phase 03 | A/E 重建 V1.0 与独立工程核验已存。节点、关系和源语义的科学签核待定。 |
 | Phase 04 | 外置原稿哈希匹配，确认在 §7.3 证据表中断。已补 MLCommons 原始方法证据，历史全文仍待取得。 [来源复核](11_validation/audit_reports/phase04_recovery_next/README.md) |
@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 12.1%（31/256），本轮起点为 11.3%（29/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 13.7%（35/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -65,3 +65,7 @@
 Phase 05 第四批为 6 项临床候选补齐范围证据，剩余待做同级别补证的 408 项。DREQ-0303 提议将实测时序和区间统计分别登记。保留原 DREQ ID、旧药学待证项，以及正式准入状态。 [第四批逐项复核](01_research/phase_05/specialist_batch4/README.md)
 
 G2 专项复核 S09 与映射 197，确认候选树已保留独立工程细胞路径的迁移记录。五项案例支持区分组织整体、单独发布的功能结果与患者结局，映射仍需绑定实际独立数据发布。 [边界复判](02_taxonomy/science_review/g2_batch4/README.md)
+
+## 自动接续启动
+
+自治目标已激活，后台调度已保存，实际触发以后台运行回执为准。启动批次验收 01.03、01.04、01.07 与 07.04。07.04 的通用属性验收包括两版 Schema 的 32 个新增合成正负例，07.14 的同版字段约束继续复核。Phase 05 第五批补齐 6 项临床候选范围证据，余 402 项，正式准入另行判定。 [后台接续](08_governance/AUTONOMOUS_EXECUTION.md) · [通用属性](11_validation/audit_reports/metadata_acceptance_next/README.md) · [第五批补证](01_research/phase_05/specialist_batch5/README.md)

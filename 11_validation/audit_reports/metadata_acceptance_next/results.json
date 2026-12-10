@@ -1,0 +1,357 @@
+{
+  "baseline": "8022d4da6bb323c375c28c67998388efd4069b7b",
+  "scope": "design_audit_and_synthetic_metadata_fixtures",
+  "versions": {
+    "original_study": "0.1.0",
+    "historical_archive": "1.0.0",
+    "public_repository_edition": "1.0.1-public",
+    "candidate_dataset_schema": "0.2.0-m1",
+    "unchanged_companion_record_schema": "0.1.0",
+    "release_status": "research_candidate",
+    "source_commit": "5a992b93b68ff128e45ea21f2fa84ceb911510ef"
+  },
+  "input_sha256": {
+    "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb",
+    "01_research/phase_07a/m1/dataset.schema.json": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+    "01_research/phase_07a/phase07a_v0.1.0/common_metadata_dictionary.json": "c07bb00182b967c9b671a5279609b325fd763c0d976a60a13630f5ae5a260ba5"
+  },
+  "required_root_fields": [
+    "asset_kind",
+    "id",
+    "identifiers",
+    "schema_version",
+    "source",
+    "title"
+  ],
+  "shared_root_fields": [
+    "access_policy_ids",
+    "agents",
+    "ai_uses",
+    "asset_kind",
+    "content",
+    "description",
+    "distributions",
+    "id",
+    "identifiers",
+    "quality",
+    "research_context",
+    "scale",
+    "schema_version",
+    "source",
+    "title",
+    "uncertainty",
+    "update",
+    "version"
+  ],
+  "checks": {
+    "archive_labels_match_metadata_version_record": true,
+    "schema_research_labels_are_distinct_from_archive_editions": true,
+    "common_fields_in_both_schemas_have_same_declarations": true,
+    "common_root_attributes_have_dictionary_definitions": true,
+    "same_required_root_fields_in_both_versions_and_dictionary": true,
+    "asset_kinds_are_consistent": true
+  },
+  "cases": {
+    "0.1.0": [
+      {
+        "case": "minimal_benchmark",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_collection",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_data_product",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_database",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_dataset",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "missing_asset_kind",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_id",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_identifiers",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_schema_version",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_source",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_title",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "asset_kind_is_controlled",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "identifiers_cannot_be_empty",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "source_needs_record_url",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "version_label_is_edition_specific",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "release_requires_non_admin_field_evidence",
+        "expected": [
+          "missing_evidence"
+        ],
+        "observed": [
+          "missing_evidence"
+        ],
+        "passed": true
+      }
+    ],
+    "0.2.0-m1": [
+      {
+        "case": "minimal_benchmark",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_collection",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_data_product",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_database",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "minimal_dataset",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "missing_asset_kind",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_id",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_identifiers",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_schema_version",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_source",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "missing_title",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "asset_kind_is_controlled",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "identifiers_cannot_be_empty",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "source_needs_record_url",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "version_label_is_edition_specific",
+        "expected": [
+          "schema"
+        ],
+        "observed": [
+          "schema"
+        ],
+        "passed": true
+      },
+      {
+        "case": "release_requires_non_admin_field_evidence",
+        "expected": [
+          "missing_evidence"
+        ],
+        "observed": [
+          "missing_evidence"
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "summary": {
+    "passed": 32,
+    "total": 32
+  },
+  "separate_07_14_gap": {
+    "classification": {
+      "v0.1.0_dictionary": "array",
+      "m1_schema": "object"
+    },
+    "m1_classification_fields_absent_in_v0.1.0_dictionary": [
+      "classification_candidates",
+      "classification_history",
+      "classification_references"
+    ]
+  },
+  "g2": "open",
+  "g3": "open"
+}
