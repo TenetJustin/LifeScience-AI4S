@@ -1,0 +1,34 @@
+[
+  {
+    "source_id": "NIST-1950-CERT-OFFICIAL",
+    "url": "https://www.nist.gov/system/files/documents/2017/05/09/1950.pdf",
+    "retrieved_at": "2026-12-11T05:54:09+08:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "历史候选路径 HTTP 404。使用 NIST 的正式证书 PDF。",
+    "substitute_anchor_ids": [
+      "B69-1950-VERSION"
+    ]
+  },
+  {
+    "source_id": "BOWDEN-NIST",
+    "url": "https://www.nist.gov/publications/harmonizing-lipidomics-nist-interlaboratory-comparison-exercise-lipidomics-using-srm",
+    "retrieved_at": "2026-12-11T05:55:04+08:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "首次 NIST 题录候选 URL HTTP 404。已核对期刊全文的 DOI。",
+    "substitute_anchor_ids": [
+      "B69-BOWDEN-CONSENSUS"
+    ]
+  },
+  {
+    "source_id": "BOWDEN-CITE",
+    "url": "https://doi.org/10.1194/jlr.M079012",
+    "retrieved_at": "2026-12-11T05:55:04+08:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "直接 DOI 查询遭网络代理拒绝（隧道返回 403），未收到出版社最终状态。从 NCBI 原论文副本取得正文。",
+    "substitute_anchor_ids": [
+      "B69-BOWDEN-CONSENSUS"
+    ]
+  }
+]

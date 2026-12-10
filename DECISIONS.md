@@ -103,3 +103,6 @@
 | D-067 | 类型边界复判 · 2026-12-11 | 复判 13 项已研究需求，分别保存 6 项限定边界、2 项待拆子范围和 5 项未决需求。保留原需求处置与正式准入状态。 | [独立复判及原证](11_validation/audit_reports/phase05_scope_adjudication_next/README.md) |
 | D-068 | 研究候选 · 2026-12-11 | 第 121 条保留个体生殖及临床直接端点的候选定义，按实际人群估计和住院服务另审。 | [第 121 条原证](02_taxonomy/science_review/g2_batch37/README.md) |
 | D-069 | 发行复核 · 2026-12-11 | NHS 分区年龄别率分母纠正与采用 2021 人口普查重列计数和比率为不同发布事件。附件内容及修订影响数值待证。 | [发行对账](11_validation/audit_reports/g2_asset_identity_batch33/README.md) |
+| D-070 | 研究候选 · 2026-12-11 | 第 62 条分列直接群体动作、个体轨迹和聚合空间图。直接群体行为进入候选范围须证明行为观察单元及父级范围，保留对原方案的证据化修订建议。 | [群体动作原证](02_taxonomy/science_review/g2_batch38/README.md) |
+| D-071 | 回归修复 · 2026-12-11 | 14.18 与 14.19 的历史回放核对实际运行依赖，保持既有回执。独立验证无关审查加入与真实依赖变更。 | [回归及复跑](12_logs/process_review/parallel_replay_measurement/README.md) |
+| D-072 | 计时证据 · 2026-12-11 | 8 项离线复验同输入配对计时，四线程的墙钟降幅中位数为 14.20%，原回执一致。人工投入与科学完成周期仍待实测。 | [计时记录](12_logs/process_review/parallel_replay_measurement/verification.json) |

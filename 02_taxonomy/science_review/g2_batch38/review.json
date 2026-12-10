@@ -1,0 +1,278 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "mapping_row": 62,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "baseline_mapping": {
+    "row": 62,
+    "a": "A04.03.01",
+    "e": "E01.08.02.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "动作模式、轨迹和个体运动行为；非纯生理器官运动或生态种群移动。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_exclusion": "神经解释机制、临床认知障碍与环境中种群尺度过程。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A04.03",
+        "A04",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_exclusion": "临床神经精神障碍及研究方法本身的性能。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E01.08.02",
+        "E01.08",
+        "E01",
+        "E-ROOT"
+      ]
+    }
+  },
+  "baseline_nodes": {
+    "A04.03.01": {
+      "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+      "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+      "candidate_exclusion": "神经解释机制、临床认知障碍与环境中种群尺度过程。"
+    },
+    "E01.08.02.01": {
+      "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+      "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+      "candidate_exclusion": "临床神经精神障碍及研究方法本身的性能。"
+    },
+    "A04.03": {
+      "candidate_definition": "动作、学习、决策及社会互动的可观察行为规律。",
+      "candidate_inclusion": "动作、学习、决策及社会互动的可观察行为规律。",
+      "candidate_exclusion": "神经解释机制、临床认知障碍与环境中种群尺度过程。"
+    },
+    "E01.08.02": {
+      "candidate_definition": "按「生物行为与行为调控」的主题组织运动与动作模式、学习、记忆与决策行为、社会行为与交流。",
+      "candidate_inclusion": "按「生物行为与行为调控」的主题组织运动与动作模式、学习、记忆与决策行为、社会行为与交流。",
+      "candidate_exclusion": "临床神经精神障碍及研究方法本身的性能。"
+    }
+  },
+  "issue": "14.03_observational_unit_and_parent_scope",
+  "new_publications": [
+    {
+      "id": "STARLING_GROUP_EVENT_SEQUENCES_2019",
+      "doi": "10.1007/s00265-018-2609-0",
+      "edition": "73(1), article 10",
+      "issued": "2019-01-19",
+      "source_ids": [
+        "STARLING_GROUP_EVENTS_PUBLISHER",
+        "STARLING_GROUP_EVENTS_REGISTRY"
+      ],
+      "direct_purpose": "motion_patterns",
+      "event_unit": "bounded_flock_event",
+      "reported_event_sequence": true,
+      "individual_continuity_at_publication_level": false,
+      "paths": [
+        "A04.03.01",
+        "E01.08.02.01"
+      ],
+      "limit": "原文实证直接分析群体动作和前后事件类型，可支持两轨群体动作子范围。未核公开个体轨迹、可独立下载数据、事件表字段或人口规模流量。",
+      "underlying_record_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "STARLING_NATURAL_TURNS_2015",
+      "doi": "10.1098/rsif.2015.0319",
+      "edition": "12(108)",
+      "issued": "2015-07-06",
+      "source_ids": [
+        "STARLING_NATURAL_TURNS_REGISTRY"
+      ],
+      "direct_purpose": "motion_patterns",
+      "event_unit": "group_event_and_individual_trajectory",
+      "reported_event_sequence": true,
+      "individual_continuity_at_publication_level": true,
+      "paths": [
+        "A04.03.01",
+        "E01.08.02.01"
+      ],
+      "limit": "原摘要明确自然群共同转向时重建同一个体的事件内轨迹。两层各按自身观测单位，事件内轨迹无证据扩展到事件间或所有个体的长期移动。",
+      "underlying_record_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "STARLING_INDIVIDUAL_MOTION_2013",
+      "doi": "10.1098/rspb.2012.2484",
+      "edition": "280(1756)",
+      "issued": "2013-04-07",
+      "source_ids": [
+        "STARLING_INDIVIDUAL_MOTION_REGISTRY"
+      ],
+      "direct_purpose": "motion_patterns",
+      "event_unit": "individual_motion_relative_to_flock",
+      "reported_event_sequence": null,
+      "individual_continuity_at_publication_level": null,
+      "paths": [
+        "A04.03.01",
+        "E01.08.02.01"
+      ],
+      "limit": "作者直接报告个体相对鸟群及其他个体的运动。群体作为参考系不改变测量单位；邻居变化可服务个体运动分析，不能据此扩展成真实信号交换或种群流量。",
+      "underlying_record_version": null,
+      "asset_payload_verified": false
+    }
+  ],
+  "previous_cases": [
+    {
+      "id": "GOOSE_GROUP_FLIGHT_ARCHIVE_V6",
+      "class": "bounded_event_scope_pending_exact_binding",
+      "paths": [],
+      "reason": "论文与归档确切版本及记录层级仍未绑定；仅作行为主题参看，尚无足够证据在本次细化条件下正式推荐叶路径。"
+    },
+    {
+      "id": "GOOSE_CALLS_ARCHIVE_V2",
+      "class": "independent_social_signalling",
+      "paths": [
+        "A04.03.03",
+        "E01.08.02.03"
+      ],
+      "reason": "交流是独立主问题。历史发行审查只确认独立出版和外层文档，未核音频或同个体配对。"
+    },
+    {
+      "id": "USGS_MIGRATION_MAPS_VOLUME5",
+      "class": "regional_aggregation",
+      "paths": [],
+      "reason": "空间汇总主要披露季节范围；无法凭汇总图还原群体事件、个体轨迹或迁移量。"
+    },
+    {
+      "id": "ROE_MOVEMENT_REPOSITORY_1_4",
+      "class": "unverified_repeat_identity",
+      "paths": [],
+      "reason": "元数据不足以确定可在重复记录中识别同一实体。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "DISCRETE_GROUP_EVENT_WITHOUT_MEMBER_IDS",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "group_event",
+      "bounded_event": true,
+      "identity_link": false,
+      "expected": "row62_group_event_candidate"
+    },
+    {
+      "id": "REPEATED_POSITION_WITH_SAME_INDIVIDUAL",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "individual_track",
+      "bounded_event": false,
+      "identity_link": true,
+      "expected": "row62_individual_track_candidate"
+    },
+    {
+      "id": "REPEATED_POSITION_WITH_UNLINKABLE_IDENTITIES",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "individual_track",
+      "bounded_event": false,
+      "identity_link": false,
+      "expected": "hold_trajectory_identity"
+    },
+    {
+      "id": "GROUP_LABEL_WITHOUT_BOUNDED_ACTION",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "group_event",
+      "bounded_event": false,
+      "identity_link": false,
+      "expected": "hold_action_boundary"
+    },
+    {
+      "id": "TWO_DOCUMENTED_LEVELS_IN_SAME_RELEASE",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "two_levels",
+      "bounded_event": true,
+      "identity_link": true,
+      "expected": "row62_retain_two_observation_units"
+    },
+    {
+      "id": "TWO_REQUESTED_LEVELS_ONLY_GROUP_EVENT_DOCUMENTED",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "two_levels",
+      "bounded_event": true,
+      "identity_link": false,
+      "expected": "row62_group_event_candidate"
+    },
+    {
+      "id": "TWO_EVENTS_WITHOUT_SHARED_GROUP_IDENTITY",
+      "fixed": true,
+      "direct": "motion",
+      "unit": "group_sequence",
+      "bounded_event": true,
+      "identity_link": false,
+      "expected": "hold_group_continuity_keep_events"
+    },
+    {
+      "id": "DIRECTION_SIGNAL_PRIMARY_SAME_GROUP",
+      "fixed": true,
+      "direct": "communication",
+      "unit": "group_event",
+      "bounded_event": true,
+      "identity_link": true,
+      "expected": "row64_primary"
+    },
+    {
+      "id": "CHOICE_RULE_PRIMARY_SAME_GROUP",
+      "fixed": true,
+      "direct": "choice",
+      "unit": "group_event",
+      "bounded_event": true,
+      "identity_link": true,
+      "expected": "row63_primary"
+    },
+    {
+      "id": "SEASONAL_RANGE_GEOGRAPHY",
+      "fixed": true,
+      "direct": "regional_aggregate",
+      "unit": "map",
+      "bounded_event": false,
+      "identity_link": false,
+      "expected": "evaluate_spatial_neighbors_no_trajectory"
+    },
+    {
+      "id": "POPULATION_PROCESS_BY_DEFINED_FRAME",
+      "fixed": true,
+      "direct": "population_change",
+      "unit": "population",
+      "bounded_event": false,
+      "identity_link": false,
+      "expected": "row89_population_scope"
+    },
+    {
+      "id": "TITLE_GROUP_FLIGHT_WITHOUT_BOUND_RELEASE",
+      "fixed": false,
+      "direct": "motion",
+      "unit": "group_event",
+      "bounded_event": false,
+      "identity_link": false,
+      "expected": "hold_release"
+    }
+  ],
+  "asset_payloads_fetched": 0,
+  "remaining": [
+    "灰雁 v6 归档与预印本的精确发布版本及群级记录层级仍未证，本批新出版不能填充该库字段。",
+    "所有新证据仅定位论文实际结果。公开记录层级、事件到个体关联键、跨事件同群身份和采样时空覆盖未核。",
+    "各子主题允许参见关系。不能由动作数据自动推断通信、生态迁移量或分布变化。"
+  ]
+}

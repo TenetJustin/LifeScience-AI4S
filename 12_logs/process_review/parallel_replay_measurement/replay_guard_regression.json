@@ -1,0 +1,69 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "cases": {
+    "historical_guards_on_later_commit": {
+      "training_selection_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      },
+      "knowledge_linkage_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      }
+    },
+    "unrelated_added_audit": {
+      "training_selection_preflight_next": {
+        "expected": "matched_saved_receipt",
+        "byte_equal_receipt": true,
+        "blocked_by_dependency_guard": false
+      },
+      "knowledge_linkage_preflight_next": {
+        "expected": "matched_saved_receipt",
+        "byte_equal_receipt": true,
+        "blocked_by_dependency_guard": false
+      }
+    },
+    "shared_catalogue_input": {
+      "training_selection_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      },
+      "knowledge_linkage_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      }
+    },
+    "training_only_input": {
+      "training_selection_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      },
+      "knowledge_linkage_preflight_next": {
+        "expected": "matched_saved_receipt",
+        "byte_equal_receipt": true,
+        "blocked_by_dependency_guard": false
+      }
+    },
+    "knowledge_only_input": {
+      "training_selection_preflight_next": {
+        "expected": "matched_saved_receipt",
+        "byte_equal_receipt": true,
+        "blocked_by_dependency_guard": false
+      },
+      "knowledge_linkage_preflight_next": {
+        "expected": "blocked",
+        "byte_equal_receipt": false,
+        "blocked_by_dependency_guard": true
+      }
+    }
+  },
+  "updated_script_sha256": {
+    "training_selection_preflight_next": "4037f28f9a6d6a62ed49487b2a75022d815032943da1a0069caedaf50c76be13",
+    "knowledge_linkage_preflight_next": "0f7945eaafb3b27d33c241f518a75971e3486cca7afb21b8df4794eda7e1ce2f"
+  }
+}

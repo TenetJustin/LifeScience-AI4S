@@ -18,6 +18,12 @@ REVIEW_BASENAME = AUDIT + 'g2_asset_identity_batch'
 REFERENCES = {'pangaea': REVIEW_BASENAME + '26/review.json', 'dopi': REVIEW_BASENAME + '22/review.json',
               'salish': REVIEW_BASENAME + '23/review.json', 'facts': AUDIT + 'fact_inference_review_next/fact_audit.json',
               'reference': '11_validation/asset_pilot_precheck_next/reference_review.json'}
+LIVE_INPUTS = (CATALOGUE, '01_research/phase_07a/m1/', '01_research/phase_07a/phase07a_v0.1.0/',
+               *(AUDIT + folder + '/' for folder in (
+                   'g2_asset_identity_batch22', 'g2_asset_identity_batch23', 'g2_asset_identity_batch26',
+                   'fact_inference_review_next', 'scientific_entity_relationship_next', 'metadata_entity_relations_next',
+                   'run_bindings_integration_next', 'run_bindings_next',
+               )))
 
 
 def git(*args):
@@ -138,8 +144,7 @@ def prior_replays():
 
 
 def main():
-    assert not git('diff', '--name-only', BASE, '--', AUDIT, CATALOGUE, '01_research/phase_07a',
-                   '11_validation/asset_pilot_precheck_next')
+    assert not git('diff', '--name-only', BASE, '--', *LIVE_INPUTS), 'inherited executable inputs differ from baseline'
     cases = json.loads((HERE / 'queries.json').read_text())
     assert cases['fixed_commit'] == BASE
     edges = declared_edges(cases['relations'])

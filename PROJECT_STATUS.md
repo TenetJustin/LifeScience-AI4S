@@ -329,3 +329,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 05.04 和 14.03 部分完成。五组自然变化资料分别核查事件、时钟、观察对象与结果。四组 A/E 节点以实际观察粒度核查直接及相邻归属。群体事件、个体轨迹和住民或注册分母等范围竞争继续待证。 [自然变化范围](11_validation/audit_reports/phase05_natural_response_next/README.md) · [四组节点质询](11_validation/audit_reports/node_science_preflight_next/README.md)
 
 第 121 条的专科结局和人群级患病估计分列为候选范围。NHS 的人口分母纠正与后来采用普查人口重列计数及比率分开登记，四份附件仅核官方发布和响应头。Phase 05 第 66、67 批新增 2、2 项限定范围补证，累计 261/449，余 188，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch37/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch33/README.md) · [第 66 批](01_research/phase_05/specialist_batch66/README.md) · [第 67 批](01_research/phase_05/specialist_batch67/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch67.json) · [本轮证据索引](07_evidence/governance/autonomous_batch32.json)
+
+## 并行复跑、候选验证与专业元数据
+
+同一组 8 项验证做 12 对串行与四线程复跑，四线程各对墙钟降幅中位数 14.20%，全部 192 条结果与原回执逐字节一致。15.10 增加实测日志，人工工时及研究全链路效率仍待证。修复 14.18、14.19 将无关新增审查目录识别为依赖改动的问题，14.21 增补两处可复跑的依赖保护回归。 [实际计时及回归](12_logs/process_review/parallel_replay_measurement/README.md)
+
+05.08 和 07.03 部分完成。五案核对候选设计、比较与实证分界，五种标准核对观察标识、缺失、记录粒度和发布语义。完整优化轨迹、独立验证和正式专业字段覆盖仍待证。 [设计验证范围](11_validation/audit_reports/phase05_design_validation_scope_next/README.md) · [专业元数据](11_validation/audit_reports/professional_metadata_standards_next/README.md)
+
+第 62 条补核直接群体动作与个体连续轨迹的分界。BMRB 两项普通参考物分别核实原始与处理文件清单，文件级版次及派生关系待证。Phase 05 第 68、69 批新增 2、2 项，累计 265/449，余 184，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch38/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch34/README.md) · [第 68 批](01_research/phase_05/specialist_batch68/README.md) · [第 69 批](01_research/phase_05/specialist_batch69/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch69.json) · [本轮证据索引](07_evidence/governance/autonomous_batch33.json)

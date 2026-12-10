@@ -1,0 +1,32 @@
+{
+  "fixed_commit": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "local_dataset_edition": "0.2.0-m1",
+  "local_companion_edition": "0.1.0",
+  "match_meaning": {
+    "exact": "同一对象同一语义的字段值映射；完整外部契约与必填义务另核。",
+    "partial": "有字段重合；身份、上下文、版次、候选枚举或必填有额外条件或需保留原文。",
+    "context": "可用于理解边界或保存背景；不能据此转换为等价专业字段。"
+  },
+  "standards": [
+    {"id": "darwin-core", "version": "List of Terms 2026-10-13 / occurrenceStatus term 2026-05-26", "unit": "在分开标识的调查事件中保存物种出现记录；分类识别和值用于单独对象。", "obligation": "TDWG 词表没有全局必填，交换剖面负责声明必填。"},
+    {"id": "eml", "version": "2.2.0", "unit": "生态元数据包、数据集、实体或表及活动描述在不同层。", "obligation": "元数据文档根属性按固定 XSD 必填，资源描述、覆盖和权利按模块或实体。"},
+    {"id": "hl7-fhir-r4", "version": "FHIR R4 4.0.1", "unit": "源素材为医疗观察、独立报告引用和就诊时间；公开汇总需要自己的人群、计量单位与分母契约。", "obligation": "记录了官方字段语义定位；所留摘录不足以独立复核全部资源基数、条件及实施剖面，明确待证。"},
+    {"id": "datacite", "version": "4.7", "unit": "注册科研资源的引证元数据，科研观测事件或行的身份另存。", "obligation": "六个顶级属性 Mandatory。Version 可选；本轮核对字段而非发起注册。"},
+    {"id": "dcat", "version": "DCAT 3", "unit": "目录记录、数据集、系列、分发或服务。", "obligation": "通用 RDF 词汇不设本项目的全局 XML/JSON 表必填，具体剖面自定。"}
+  ],
+  "fields": [
+    {"id":"DWC-01","standard":"darwin-core","external":"eventID / samplingEffort / samplingProtocol","matched_external_obligation":"由交换剖面决定","mapping":"partial","local":[["scientific_entity","/properties/identifiers/items"],["dataset","/properties/research_context/properties/sampling_frame"],["dataset","/properties/research_context/properties/protocols"]],"limit":"按发行者、调查事件和调查范围保留来源，采样努力或轴口径仍不能由项目数据集标识推断。"},
+    {"id":"DWC-02","standard":"darwin-core","external":"occurrenceID / occurrenceStatus","matched_external_obligation":"词条推荐 detected/notDetected","mapping":"partial","local":[["relationship","/properties/context/properties/occurrence_status"],["relationship","/properties/context/properties/sampling_event_id"]],"limit":"外部 notDetected 需明确转换为本地枚举 not_detected；在调查范围与记录证据明确时才可使用。缺记录作为未知保留，不能回填为未检出。"},
+    {"id":"DWC-03","standard":"darwin-core","external":"taxonID / scientificName","matched_external_obligation":"由交换剖面决定","mapping":"partial","local":[["scientific_entity","/properties/identifiers/items"],["scientific_entity","/properties/label"]],"limit":"科学名与命名体系下的分类条目 ID 分开；同名并不绑定分类条目或实际出现。"},
+    {"id":"EML-01","standard":"eml","external":"eml/@packageId and @system","matched_external_obligation":"XSD required","mapping":"partial","local":[["dataset","/properties/source/properties/record_key"]],"limit":"本地可留源记录键，无独立必填的 EML 发号系统字段。元数据包键和数据集 DOI 不可互换。"},
+    {"id":"EML-02","standard":"eml","external":"dataset/title / creator","matched_external_obligation":"按 resource 基类 XSD","mapping":"partial","local":[["dataset","/properties/title"],["dataset","/properties/agents/items/properties/role"]],"limit":"题名可对应引用描述。作者、保管人和联络人保留各自角色，本地根要求题名，agents 不全局必填。"},
+    {"id":"EML-03","standard":"eml","external":"coverage / methods","matched_external_obligation":"XSD 按模块","mapping":"partial","local":[["dataset","/properties/research_context/properties/spatial_scope"],["dataset","/properties/research_context/properties/temporal_scope"],["provenance","/properties/method"]],"limit":"资源覆盖属于数据集，实际观察活动和原始单位需按实体保存。项目路径存在不表示含有 EML 逐表统计尺度与缺失规则。"},
+    {"id":"FHIR-01","standard":"hl7-fhir-r4","external":"Observation.value[x] / Observation.dataAbsentReason","anchor_ids":["OBS-VALUE","OBS-ABSENT"],"matched_external_obligation":"字段定义已定位，基数或条件未在留存摘录单独核到","mapping":"context","local":[["relationship","/properties/context/properties/measurement"],["dataset","/properties/research_context/properties/observation_unit"]],"limit":"观察结果与缺失原因分开；数据集的观测粒度说明和关系层计量都不是完整 FHIR 值或聚合统计分子、分母。"},
+    {"id":"FHIR-02","standard":"hl7-fhir-r4","external":"DiagnosticReport.result / Encounter.period","anchor_ids":["REPORT-RESULT","ENC-PERIOD"],"matched_external_obligation":"字段定义已定位，基数或条件未在留存摘录单独核到","mapping":"context","local":[["dataset","/properties/research_context/properties/temporal_scope"],["dataset","/properties/version/properties/release_date"]],"limit":"记录级关联或就诊时间不能当作数据集的总体覆盖、发行时间、唯一患者数或住民发病率。"},
+    {"id":"DC-01","standard":"datacite","external":"Identifier","matched_external_obligation":"1 Mandatory","mapping":"partial","local":[["dataset","/properties/identifiers/items" ]],"limit":"受控 DOI 只在指向同一注册对象时可导出；本地接受其他标识方案和不同作用域。"},
+    {"id":"DC-02","standard":"datacite","external":"PublicationYear","matched_external_obligation":"1 Mandatory","mapping":"exact","local":[["dataset","/properties/version/properties/publication_year"]],"limit":"同一资源的原始公开年份作为数值对应；本地允许缺失，只有明确年份和外部需要的四位表示时才可导出，采样年不填作发布年。"},
+    {"id":"DC-03","standard":"datacite","external":"Version","matched_external_obligation":"0..1 Optional","mapping":"exact","local":[["dataset","/properties/version/properties/label"]],"limit":"只对应绑定同一注册资源的发行者版本原文。不能从 DOI、修订次数或档案标签强推版本。"},
+    {"id":"DCAT-01","standard":"dcat","external":"dcat:distribution / dcat:accessURL","matched_external_obligation":"应用剖面决定","mapping":"partial","local":[["dataset","/properties/distributions/items/properties/url"],["dataset","/properties/distributions/items/properties/kind"]],"limit":"分发入口需要区分网页、直接文件和服务，入口或 GET 状态不能证明文件载荷。"},
+    {"id":"DCAT-02","standard":"dcat","external":"dct:license / dct:accessRights","matched_external_obligation":"应用剖面决定","mapping":"partial","local":[["access_policy","/properties/licenses/items"],["access_policy","/properties/access_mode"]],"limit":"授权范围和实际访问状态分别登记，任何可达性或公开访问指示均不代替指定训练许可。"}
+  ]
+}

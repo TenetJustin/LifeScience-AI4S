@@ -1,0 +1,81 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "task": "05.08",
+  "recommendation": "partial",
+  "scope": "公开生态、遥感与普通医学影像评测的设计、统计模型候选与验证证据元数据；非生物气候模型的条件比较。",
+  "artifacts": {
+    "simulation": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+    "trees": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "benchmark": "11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json",
+    "zech": "11_validation/audit_reports/phase04_development_next/evidence.json",
+    "zech_receipt": "11_validation/audit_reports/phase04_development_next/publisher_snapshot_replay.json",
+    "world_receipts": "11_validation/asset_pilot_precheck_next/source_receipts.json",
+    "world_reference": "11_validation/asset_pilot_precheck_next/reference_review.json",
+    "world_result": "11_validation/asset_pilot_precheck_next/check_result.json",
+    "world_identity": "11_validation/audit_reports/dataset_identity_review_next/review.json"
+  },
+  "source_receipts": {
+    "SCENARIOMIP": ["simulation", ["sources", "SCENARIOMIP"], "http_status", "url", "source_sha256"],
+    "TREES-PAPER": ["trees", ["sources", "TREES-PAPER"], "http_status", "url", "source_sha256"],
+    "TREES-VERSION": ["trees", ["sources", "TREES-VERSION"], "http_status", "url", "source_sha256"],
+    "MEDMNIST": ["benchmark", ["sources", "MEDMNIST"], "http_status", "official_url", "source_sha256"],
+    "ZECH-2018-PLoS": ["zech", ["current_acquisition"], "http_status", "requested_url", "source_sha256"],
+    "WC-R02": ["world_receipts", ["WC-R02"], "status", "url", "sha256"]
+  },
+  "selectors": {
+    "S01": ["simulation", ["sources", "SCENARIOMIP", "locators", "design", "locator"], "alternative scenarios of future emissions and land use changes"],
+    "S02": ["simulation", ["findings", 4, "classification_value"], "conditional_scenario_projection"],
+    "T01": ["trees", ["sources", "TREES-PAPER", "locators", "compare"], "uni-sensor and multi-sensor"],
+    "T02": ["trees", ["sources", "TREES-PAPER", "locators", "timing"], "the timestamp of all the patches must fit the respective label year"],
+    "T03": ["trees", ["sources", "TREES-VERSION", "version"], "1.0.1"],
+    "T04": ["trees", ["research_records", 4, "release_doi"], "10.5281/zenodo.6780578"],
+    "M01": ["benchmark", ["sources", "MEDMNIST", "locators", "splits", "needle"], "at the patient level"],
+    "M02": ["benchmark", ["sources", "MEDMNIST", "locators", "clinical_scope", "needle"], "NOT intended for clinical use"],
+    "M03": ["benchmark", ["benchmarks", 4, "endpoints", 0], "按子集报告的 AUC"],
+    "M04": ["benchmark", ["benchmarks", 4, "endpoints", 1], "按子集报告的 ACC"],
+    "Z01": ["zech", ["current_acquisition", "locators", 2, 1], "AUC 0.931"],
+    "Z02": ["zech", ["current_acquisition", "locators", 3, 1], "AUC 0.815"],
+    "Z03": ["zech", ["milestones", 0, "validation_role"], "author_cross_sectional_test"],
+    "Z04": ["zech_receipt", ["primary_article", "raw_article_checked_in_replay"], true],
+    "W01": ["world_reference", ["candidate", "label_provenance", "map_labels_used_as_reference"], false],
+    "W02": ["world_reference", ["candidate", "label_provenance", "uses_candidate_map_for_sample_selection"], true],
+    "W03": ["world_reference", ["candidate", "label_provenance", "training_disjoint_confirmed"], null],
+    "W04": ["world_reference", ["candidate", "distribution", "access"], "not_public_per_publisher"],
+    "W05": ["world_result", ["eligible_for_review"], false],
+    "W06": ["world_identity", ["worldcover", "release_dois", "v200", "doi"], "10.5281/zenodo.7254221"],
+    "W07": ["world_result", ["checks", "tile_intersection_by_labelled_unit"], false]
+  },
+  "cases": [
+    {
+      "id": "DV01", "topic": "ScenarioMIP 条件对照", "observed_stage": "simulation_design_documented",
+      "record_requirements": ["替代条件与基准条件", "预定义科学比较目标", "模拟成员和实际运行输出身份"],
+      "exclusion_or_blocker": "固定原件为设计论文。本轮未关联具体运行、输出、独立观测或取得因果实测。",
+      "sources": ["SCENARIOMIP"], "selectors": ["S01", "S02"]
+    },
+    {
+      "id": "DV02", "topic": "TreeSatAI 单传感器与多传感器统计比较", "observed_stage": "author_candidate_comparison_documented",
+      "record_requirements": ["候选与固定比较目标", "林分聚组及标签来源", "输入和评估所用的精确发行", "筛选及留出的划分"],
+      "exclusion_or_blocker": "v1.0.1 发行可定位。原论文引用概念 DOI，具体模型运行的实际输入发行、候选筛选日志和独立参照未证。",
+      "sources": ["TREES-PAPER", "TREES-VERSION"], "selectors": ["T01", "T02", "T03", "T04"]
+    },
+    {
+      "id": "DV03", "topic": "MedMNIST v2 基准图像分类", "observed_stage": "benchmark_protocol_and_author_evaluation",
+      "record_requirements": ["子集与标签", "患者等适用分组的训练／选择／测试状态", "AUC 或 ACC 的分析单位和适用分母"],
+      "exclusion_or_blocker": "仅对无既有拆分的子集说明作者按患者分组；不能推出全部子集的跨来源患者无重叠或实际临床有效。",
+      "sources": ["MEDMNIST"], "selectors": ["M01", "M02", "M03", "M04"]
+    },
+    {
+      "id": "DV04", "topic": "胸片模型跨机构横断面验证", "observed_stage": "author_external_summary",
+      "record_requirements": ["同一模型和分别定义的内部、外部分母", "机构、纳入范围及标注来源", "指标和不确定度", "精确训练与评价版本"],
+      "exclusion_or_blocker": "2018 原论文内部 AUC 0.931、外部 IU AUC 0.815 是作者报告。项目未复算、核实具体病例与标签的独立性或验证真实临床结果。",
+      "sources": ["ZECH-2018-PLoS"], "selectors": ["Z01", "Z02", "Z03", "Z04"]
+    },
+    {
+      "id": "DV05", "topic": "WorldCover v200 参照设计与分片验证", "observed_stage": "reference_method_documented_local_validation_blocked",
+      "record_requirements": ["参照生成与候选模型形成分别登记", "候选图参与的样本选择", "参照标签发行、权限和与给定分片的匹配", "区域与分片指标各自范围"],
+      "exclusion_or_blocker": "分片参照不公开且具体标注单元未获。专家解译与候选图的差异可支持生成方式区分，但部分抽样用初版地图辅助，训练重叠待证。不得迁用全球或区域得分作给定分片实证。",
+      "sources": ["WC-R02"], "selectors": ["W01", "W02", "W03", "W04", "W05", "W06", "W07"]
+    }
+  ],
+  "counts": {"new_network_requests": 0, "asset_payloads_read": 0, "sensitive_individual_records_read": 0, "actual_models_run": 0, "independent_science_results_reproduced": 0, "formal_admissions": 0}
+}

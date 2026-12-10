@@ -246,3 +246,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch32.json) · [类型复判原证](../11_validation/audit_reports/phase05_scope_adjudication_next/source_receipts.json) · [自然变化范围](../11_validation/audit_reports/phase05_natural_response_next/verification.json) · [节点独立质询](../11_validation/audit_reports/node_science_preflight_next/verification.json)
 
 [第 121 条原证](../02_taxonomy/science_review/g2_batch37/source_receipts.json) · [第 33 批发行原证](../11_validation/audit_reports/g2_asset_identity_batch33/source_receipts.json) · [第 66 批范围原证](../01_research/phase_05/specialist_batch66/evidence_receipts.json) · [第 67 批范围原证](../01_research/phase_05/specialist_batch67/evidence_receipts.json)
+
+## 并行复验、候选设计与专业元数据
+
+[本轮证据索引及回执哈希](governance/autonomous_batch33.json) · [实际计时原始记录](../12_logs/process_review/parallel_replay_measurement/timing_record.json) · [依赖保护回归](../12_logs/process_review/parallel_replay_measurement/replay_guard_regression.json) · [设计验证预检](../11_validation/audit_reports/phase05_design_validation_scope_next/verification.json) · [专业标准预检](../11_validation/audit_reports/professional_metadata_standards_next/verification.json)
+
+[第 62 条直接群体动作原证](../02_taxonomy/science_review/g2_batch38/source_receipts.json) · [第 34 批发行原证](../11_validation/audit_reports/g2_asset_identity_batch34/source_receipts.json) · [第 68 批范围原证](../01_research/phase_05/specialist_batch68/evidence_receipts.json) · [第 69 批范围原证](../01_research/phase_05/specialist_batch69/evidence_receipts.json)

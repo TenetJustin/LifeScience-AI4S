@@ -1,0 +1,121 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "fresh_sources": [
+    {
+      "id": "STARLING_GROUP_EVENTS_PUBLISHER",
+      "requested_url": "https://link.springer.com/article/10.1007/s00265-018-2609-0",
+      "retrieved_utc": "2026-12-10T21:55:39.447711+00:00",
+      "http_status": 200,
+      "effective_url": "https://link.springer.com/article/10.1007/s00265-018-2609-0?error=cookies_not_supported&code=a8fe70f9-5fae-453b-a1f8-5d1b7b29def9",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 436135,
+      "sha256": "7cf9f6d16ff7eea41cdbfc551e9835dc4329c16f9379582d77f03647f85fda2b",
+      "locator": "Springer 原文的 Abstract 及 citation_doi",
+      "anchors": [
+        "complex dynamics",
+        "patterns of collective escape",
+        "depend on the preceding pattern",
+        "frequency of collective escape events"
+      ],
+      "observed": {
+        "doi": "10.1007/s00265-018-2609-0",
+        "units": [
+          "bounded_flock_event",
+          "previous_event_in_sequence"
+        ],
+        "independent_identity_of_each_bird_in_publication_excerpt": false
+      }
+    },
+    {
+      "id": "STARLING_GROUP_EVENTS_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1007/s00265-018-2609-0",
+      "retrieved_utc": "2026-12-10T21:55:39.448344+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1007/s00265-018-2609-0",
+      "content_type": "application/json",
+      "bytes": 22443,
+      "sha256": "3dab38fb7d1bf489cb1b2251f44a9232112b5e5ff5b447a743ddc0067ab15fcb",
+      "locator": "Crossref 中的出版者注册标题、DOI 和在线日期",
+      "anchors": [
+        "Complex patterns of collective escape in starling flocks under predation",
+        "10.1007/s00265-018-2609-0"
+      ],
+      "observed": {
+        "doi": "10.1007/s00265-018-2609-0",
+        "volume": "73",
+        "issue": "1",
+        "issued": [
+          2019,
+          1,
+          19
+        ],
+        "article_number": "10"
+      }
+    },
+    {
+      "id": "STARLING_NATURAL_TURNS_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1098/rsif.2015.0319",
+      "retrieved_utc": "2026-12-10T21:55:39.448947+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1098/rsif.2015.0319",
+      "content_type": "application/json",
+      "bytes": 10827,
+      "sha256": "8e55d7bd16e26c82763f279bf6d894e0ace47fa4ee6aeeb8445c0310add77da6",
+      "locator": "Crossref 中的出版者注册标题、DOI 和在线日期及出版者原摘要",
+      "anchors": [
+        "Emergence of collective changes in travel direction of starling flocks from individual birds' fluctuations",
+        "10.1098/rsif.2015.0319",
+        "spontaneous collective turns in natural flocks",
+        "trajectories of each individual bird",
+        "whole duration of a turning event"
+      ],
+      "observed": {
+        "doi": "10.1098/rsif.2015.0319",
+        "volume": "12",
+        "issue": "108",
+        "issued": [
+          2015,
+          7,
+          6
+        ],
+        "units": [
+          "natural_flock_turn_event",
+          "same_individual_trajectory_during_turn"
+        ]
+      }
+    },
+    {
+      "id": "STARLING_INDIVIDUAL_MOTION_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1098/rspb.2012.2484",
+      "retrieved_utc": "2026-12-10T21:55:39.449699+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1098/rspb.2012.2484",
+      "content_type": "application/json",
+      "bytes": 9069,
+      "sha256": "e16a142bb9cc6ca79fb44bb9b434d40a00ccb4aefdf07300ceec9d4da9e27ca8",
+      "locator": "Crossref 中的出版者注册标题、DOI 和在线日期及出版者原摘要",
+      "anchors": [
+        "Diffusion of individual birds in starling flocks",
+        "10.1098/rspb.2012.2484",
+        "centre of mass of the flock",
+        "random fluctuations in the individual motion"
+      ],
+      "observed": {
+        "doi": "10.1098/rspb.2012.2484",
+        "volume": "280",
+        "issue": "1756",
+        "issued": [
+          2013,
+          4,
+          7
+        ],
+        "units": [
+          "individual_motion_relative_to_flock"
+        ]
+      }
+    }
+  ],
+  "asset_payloads_fetched": 0,
+  "previous_source_set": "02_taxonomy/science_review/g2_batch34/source_receipts.json",
+  "scope": "仅访问精确出版 DOI 的登记和出版者网页，证据摘取限题录及作者摘要。"
+}

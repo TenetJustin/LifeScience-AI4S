@@ -23,6 +23,11 @@ CATALOGUE = '10_prototype/dataset_catalog/'
 SOURCES = {'rights': RIGHTS + 'review.json', 'identity': AUDIT + 'dataset_identity_review_next/review.json',
            'biotime': AUDIT + 'g2_asset_identity_batch22/review.json', 'reference': PILOT + 'reference_review.json',
            'reference_result': PILOT + 'check_result.json'}
+LIVE_INPUTS = (RIGHTS, COMPLIANCE, LEAKAGE, WORKFLOW, PILOT, CATALOGUE,
+               *(AUDIT + folder + '/' for folder in (
+                   'quality_reporting_next', 'record_quality_design_next', 'release_delta_design_next',
+                   'supervised_label_quality_next', 'multimodal_alignment_next', 'split_design_next',
+               )))
 
 
 def git(*args):
@@ -213,7 +218,7 @@ def prior_replays():
 
 
 def main():
-    assert not git('diff', '--name-only', BASE, '--', AUDIT, CATALOGUE, PILOT), 'inherited executable inputs differ from baseline'
+    assert not git('diff', '--name-only', BASE, '--', *LIVE_INPUTS), 'inherited executable inputs differ from baseline'
     inputs = json.loads((HERE / 'scenarios.json').read_text())
     assert inputs['fixed_commit'] == BASE
     catalogue = catalogue_outputs()
