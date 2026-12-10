@@ -1,0 +1,164 @@
+{
+  "original_source_receipts": 5,
+  "synthetic_checks": 9,
+  "cases": {
+    "both_groups_per_batch": {
+      "within_batch_design": "within_batch_overlap_observed",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "full_alignment_of_batch_and_label": {
+      "within_batch_design": "no_within_batch_label_overlap",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1
+        },
+        "site-b": {
+          "y": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "overlap_only_in_first_batch": {
+      "within_batch_design": "partial_within_batch_label_overlap",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "one_group_only": {
+      "within_batch_design": "coverage_pending",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1
+        },
+        "site-b": {
+          "x": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "missing_batch_id": {
+      "within_batch_design": "coverage_pending",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "missing_fields": {
+        "batch": 1
+      },
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "intended_site_absent": {
+      "within_batch_design": "coverage_pending",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [
+        "site-c"
+      ],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "reuse_participant_cross_split": {
+      "within_batch_design": "within_batch_overlap_observed",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 2,
+          "y": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [
+        "p3"
+      ],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "same_unit_same_split": {
+      "within_batch_design": "within_batch_overlap_observed",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 2,
+          "y": 1
+        }
+      },
+      "missing_fields": {},
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    },
+    "unknown_split": {
+      "within_batch_design": "coverage_pending",
+      "label_counts_by_batch": {
+        "site-a": {
+          "x": 1,
+          "y": 1
+        },
+        "site-b": {
+          "x": 2,
+          "y": 1
+        }
+      },
+      "missing_fields": {
+        "partition": 1
+      },
+      "missing_expected_batches": [],
+      "units_across_partitions": [],
+      "automatic_adjustment_or_scientific_validation": false
+    }
+  },
+  "real_assets_read": 0,
+  "automatic_adjustment_applied": false
+}

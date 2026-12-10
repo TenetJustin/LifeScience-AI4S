@@ -2553,10 +2553,14 @@
       "title": "研究实验批次效应与系统性数据偏差",
       "owner": "GPT",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/batch_bias_research_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/batch_bias_research_next/README.md",
+        "11_validation/audit_reports/batch_bias_research_next/source_receipts.json",
+        "11_validation/audit_reports/batch_bias_research_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2575,10 +2579,14 @@
       "title": "研究数据知识产权、许可及 AI 训练使用限制",
       "owner": "GPT",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/training_rights_research_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/training_rights_research_next/README.md",
+        "11_validation/audit_reports/training_rights_research_next/rights_evidence.json",
+        "11_validation/audit_reports/training_rights_research_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -2586,10 +2594,15 @@
       "title": "设计开放访问与受控访问数据治理规范",
       "owner": "GPT",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/access_governance_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/access_governance_design_next/README.md",
+        "11_validation/audit_reports/access_governance_design_next/policy.json",
+        "11_validation/audit_reports/access_governance_design_next/source_receipts.json",
+        "11_validation/audit_reports/access_governance_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2643,10 +2656,15 @@
       "title": "建立合规准入检查表",
       "owner": "GPT + Codex",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/compliance_checklist_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/compliance_checklist_next/README.md",
+        "11_validation/audit_reports/compliance_checklist_next/checklist.json",
+        "11_validation/audit_reports/compliance_checklist_next/source_receipts.json",
+        "11_validation/audit_reports/compliance_checklist_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3780,7 +3798,9 @@
         "02_taxonomy/science_review/g2_batch11/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification.json",
         "02_taxonomy/science_review/g2_batch12/verification.json",
-        "02_taxonomy/science_review/combined_scoped_preview/verification_through12.json"
+        "02_taxonomy/science_review/combined_scoped_preview/verification_through12.json",
+        "02_taxonomy/science_review/g2_batch13/verification.json",
+        "02_taxonomy/science_review/combined_scoped_preview/verification_through13.json"
       ]
     },
     {
@@ -3794,7 +3814,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch9/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch10/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch11/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch12/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch12/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch13/verification.json"
       ]
     },
     {
@@ -3810,7 +3831,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch11.json",
         "11_validation/audit_reports/g2_scope_coverage_batch13.json",
         "11_validation/audit_reports/g2_scope_coverage_batch15.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch17.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch17.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch19.json"
       ]
     },
     {
@@ -4039,6 +4061,20 @@
       "new_phase05_scope_reviews": 6,
       "phase05_remaining_scope_reviews": 317,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch17.json"
+    },
+    "eighth_goal_continuation": {
+      "baseline": "763ad1a7f47398a0f6e035f47cd6ad86e6fc9dd7",
+      "completed_task_ids": ["11.06", "11.08", "11.09", "11.13"],
+      "batch_bias": "11_validation/audit_reports/batch_bias_research_next/verification.json",
+      "training_rights": "11_validation/audit_reports/training_rights_research_next/rights_evidence.json",
+      "access_governance": "11_validation/audit_reports/access_governance_design_next/verification.json",
+      "compliance_checklist": "11_validation/audit_reports/compliance_checklist_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch13/verification.json",
+      "combined_boundary_preview": "02_taxonomy/science_review/combined_scoped_preview/verification_through13.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch13/verification.json",
+      "new_phase05_scope_reviews": 15,
+      "phase05_remaining_scope_reviews": 302,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch19.json"
     }
   }
 }

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 22.7%（58/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 24.2%（62/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -129,3 +129,11 @@ Phase 05 第十四及十五批新增 17 项范围证据，余 323 项待补。�
 S13 用受控术语、目录标准、治理评测研究与树种原生分布复核知识表示的分类边界。第 224 条映射尚待实证，候选预览纳入 9 项修订。FAOSTAT 林业统计总包已定位，原木生产筛选仍无独立发行证据。EltonTraits 数据子项与上级集合采用不同的许可，具体文件未下载和复算。 [S13 科学复判](02_taxonomy/science_review/g2_batch12/README.md) · [分类预览](02_taxonomy/science_review/combined_scoped_preview/verification_through12.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch12/README.md)
 
 Phase 05 第十六、十七批新增 6 项重点范围证据，余 317 项。此前有证的 3 项 A08 需求单列复验。两项普通植被观测和一项形态树距离解释仍待原证。本轮正式类型准入为 0。 [A08 逐项范围](01_research/phase_05/specialist_batch16/README.md) · [A06 逐项范围](01_research/phase_05/specialist_batch17/README.md) · [跨批覆盖](11_validation/audit_reports/g2_scope_coverage_batch17.json)
+
+## 批次偏差、按用途合规与四腔队列复核
+
+11.06、11.08、11.09、11.13 通过研究或设计验收。批次偏差研究复查影像设备、站点和算法版，并以合成例检验组别混杂和同一观测单位跨分区。许可研究与访问设计建立了训练、评测及再分发分别核权的证据要求，检查表可标记缺证、过期、范围失配和限制冲突。实际授权、法律适用及生产准入按对应任务另行验证。 [批次偏差](11_validation/audit_reports/batch_bias_research_next/README.md) · [权利研究](11_validation/audit_reports/training_rights_research_next/README.md) · [访问治理](11_validation/audit_reports/access_governance_design_next/README.md) · [合规检查表](11_validation/audit_reports/compliance_checklist_next/README.md)
+
+四腔心脏原数据发行与两项软件发行的派生关系已定位。历史 v2 仍缺正式发行证据。S10 复判区分整胚图谱内的器官标注与独立器官图谱，九项边界修订进入可复跑 A/E 预览，G2 继续开放。 [四腔队列原始发行和派生关系](11_validation/audit_reports/g2_asset_identity_batch13/README.md) · [S10 分类复判](02_taxonomy/science_review/g2_batch13/README.md) · [双轨预览](02_taxonomy/science_review/combined_scoped_preview/verification_through13.json)
+
+Phase 05 第十八、十九批新增 15 项重点范围证据，涉及统计、计量、元数据审计和辅助综合资料。DREQ-0690 的跨域知识图谱仍缺能证明其独立科学边界的实际交付。累计补齐 147 项，余 302 项，正式类型准入为 0。 [科研方法逐项复核](01_research/phase_05/specialist_batch18/README.md) · [辅助类逐项复核](01_research/phase_05/specialist_batch19/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch19.json)

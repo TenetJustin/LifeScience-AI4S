@@ -14,3 +14,9 @@ python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --preview
 ```sh
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 12 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through12.json
 ```
+
+第十三批加入 S10 的整胚与独立器官图谱边界。固定注册表共回放 68 个字段和 39 个节点。本批复验单独记录，仍可重现第十一和十二批范围。 [S10 研究资料](../g2_batch13/README.md) · [第十三批合并复跑](verification_through13.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 13 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through13.json
+```

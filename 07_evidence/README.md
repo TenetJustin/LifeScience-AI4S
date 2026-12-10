@@ -98,3 +98,9 @@
 [来源可信度规范及案例](../11_validation/audit_reports/source_authenticity_next/source_receipts.json) · [实测、估计和预测证据](../11_validation/audit_reports/measurement_evidence_next/source_receipts.json) · [质量报告依据](../11_validation/audit_reports/quality_reporting_next/source_receipts.json) · [传统规范覆盖补证](../11_validation/audit_reports/phase04_coverage_gap_next/coverage_checks.json) · [S13 知识表示与相关范围](../02_taxonomy/science_review/g2_batch12/source_receipts.json) · [FAOSTAT 与 EltonTraits 发布证据](../11_validation/audit_reports/g2_asset_identity_batch12/source_receipts.json)
 
 [第十六批农业候选原证](../01_research/phase_05/specialist_batch16/evidence_receipts.json) · [第十七批形态分类候选原证](../01_research/phase_05/specialist_batch17/evidence_receipts.json)
+
+## 批次偏差、合规与四腔队列发行
+
+[批次及系统偏差研究原证](../11_validation/audit_reports/batch_bias_research_next/source_receipts.json) · [训练和再分发法律原典](../11_validation/audit_reports/training_rights_research_next/rights_evidence.json) · [开放与受控访问官方来源](../11_validation/audit_reports/access_governance_design_next/source_receipts.json) · [合规检查表原证](../11_validation/audit_reports/compliance_checklist_next/source_receipts.json)
+
+[S10 整胚与器官图谱来源](../02_taxonomy/science_review/g2_batch13/source_receipts.json) · [四腔心脏原数据和软件 DOI 回执](../11_validation/audit_reports/g2_asset_identity_batch13/source_receipts.json) · [第十八批科研方法候选](../01_research/phase_05/specialist_batch18/evidence_receipts.json) · [第十九批辅助类研判](../01_research/phase_05/specialist_batch19/evidence_receipts.json)
