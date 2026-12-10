@@ -1,0 +1,578 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "captured_at": "2026-12-11T06:45:23+08:00",
+  "followed_redirects": false,
+  "file_body_requests": 0,
+  "sources": [
+    {
+      "id": "PUBLISHER_ENTRY",
+      "method": "HEAD",
+      "url": "https://www.nature.com/articles/s41467-023-37069-9",
+      "effective_url": "https://www.nature.com/articles/s41467-023-37069-9",
+      "status": 303,
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "150",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41467-023-37069-9"
+      }
+    },
+    {
+      "id": "CROSSREF_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1038/s41467-023-37069-9",
+      "effective_url": "https://api.crossref.org/works/10.1038/s41467-023-37069-9",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "230df0bb1c9791998796bb205698cb60339f77141c39e2c12f2a66578350560b",
+      "metadata_bytes": 27591,
+      "observed": {
+        "DOI": "10.1038/s41467-023-37069-9",
+        "title": [
+          "The collective burst mechanism of angular jumps in liquid water"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              3,
+              11
+            ]
+          ]
+        },
+        "type": "journal-article",
+        "relation": {}
+      }
+    },
+    {
+      "id": "VECTOR_V0",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/7646486",
+      "effective_url": "https://zenodo.org/api/records/7646486",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "8604",
+        "Last-Modified": null,
+        "ETag": "\"4\"",
+        "Location": null
+      },
+      "metadata_sha256": "5014b0a8477255266016d04924aab5489bd79ee1673dafb9cea66290e58918b5",
+      "metadata_bytes": 8604,
+      "observed": {
+        "id": 7646486,
+        "doi": "10.5281/zenodo.7646486",
+        "conceptdoi": "10.5281/zenodo.7646485",
+        "created": "2023-02-16T15:52:36.675717+00:00",
+        "revision": 4,
+        "issued_in_metadata": "2023-02-16",
+        "version_label": null,
+        "access": "open",
+        "license": "cc-by-4.0",
+        "version_relation": {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7646485"
+          }
+        },
+        "manifest_count": 19,
+        "selected_nonprogram_objects": [
+          {
+            "name": "README.md",
+            "bytes": 2919,
+            "archive_md5": "md5:f8a57bd625d7047b53151489b22475bd",
+            "url": "https://zenodo.org/api/records/7646486/files/README.md/content"
+          },
+          {
+            "name": "original_dp_space_1.mat",
+            "bytes": 714364858,
+            "archive_md5": "md5:24cfffbd18a32e9dfb02aa07fe1c0c42",
+            "url": "https://zenodo.org/api/records/7646486/files/original_dp_space_1.mat/content"
+          },
+          {
+            "name": "original_hh_space_1.mat",
+            "bytes": 753515653,
+            "archive_md5": "md5:daff8efccc2bb1fcb8726957e0188dcb",
+            "url": "https://zenodo.org/api/records/7646486/files/original_hh_space_1.mat/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VECTOR_V1",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/8152491",
+      "effective_url": "https://zenodo.org/api/records/8152491",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "8811",
+        "Last-Modified": null,
+        "ETag": "\"2\"",
+        "Location": null
+      },
+      "metadata_sha256": "8573237d62319eb03568726f535f05a8ac6aa60f00714d4694a29a656e0c9c63",
+      "metadata_bytes": 8811,
+      "observed": {
+        "id": 8152491,
+        "doi": "10.5281/zenodo.8152491",
+        "conceptdoi": "10.5281/zenodo.7646485",
+        "created": "2023-07-17T00:24:50.723983+00:00",
+        "revision": 2,
+        "issued_in_metadata": "2023-02-16",
+        "version_label": null,
+        "access": "open",
+        "license": "cc-by-4.0",
+        "version_relation": {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7646485"
+          }
+        },
+        "manifest_count": 20,
+        "selected_nonprogram_objects": [
+          {
+            "name": "README.md",
+            "bytes": 2919,
+            "archive_md5": "md5:f8a57bd625d7047b53151489b22475bd",
+            "url": "https://zenodo.org/api/records/8152491/files/README.md/content"
+          },
+          {
+            "name": "original_dp_space_1.mat",
+            "bytes": 714364858,
+            "archive_md5": "md5:24cfffbd18a32e9dfb02aa07fe1c0c42",
+            "url": "https://zenodo.org/api/records/8152491/files/original_dp_space_1.mat/content"
+          },
+          {
+            "name": "original_hh_space_1.mat",
+            "bytes": 753515653,
+            "archive_md5": "md5:daff8efccc2bb1fcb8726957e0188dcb",
+            "url": "https://zenodo.org/api/records/8152491/files/original_hh_space_1.mat/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VECTOR_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/7646486/versions",
+      "effective_url": "https://zenodo.org/api/records/7646486/versions",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "17553",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "c50d333cbe6b497cd88eac4891db61884ffd7455c0b07348eabbd53a84f5e9bc",
+      "metadata_bytes": 17553,
+      "observed": {
+        "count": 2,
+        "record_order": [
+          {
+            "id": 8152491,
+            "doi": "10.5281/zenodo.8152491",
+            "created": "2023-07-17T00:24:50.723983+00:00"
+          },
+          {
+            "id": 7646486,
+            "doi": "10.5281/zenodo.7646486",
+            "created": "2023-02-16T15:52:36.675717+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TRAJECTORY_RECORD",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/6963217",
+      "effective_url": "https://zenodo.org/api/records/6963217",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "4610",
+        "Last-Modified": null,
+        "ETag": "\"7\"",
+        "Location": null
+      },
+      "metadata_sha256": "23a162ffa9d6ac87612b270873b97aeb7b35c1c2f4785ab50b806557a0ecf711",
+      "metadata_bytes": 4610,
+      "observed": {
+        "id": 6963217,
+        "doi": "10.5281/zenodo.6963217",
+        "conceptdoi": "10.5281/zenodo.6828539",
+        "created": "2022-08-04T14:41:45.632529+00:00",
+        "revision": 7,
+        "issued_in_metadata": "2022-08-04",
+        "version_label": null,
+        "access": "open",
+        "license": "cc-by-4.0",
+        "version_relation": {
+          "index": 1,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "6828539"
+          }
+        },
+        "manifest_count": 2,
+        "selected_nonprogram_objects": [
+          {
+            "name": "README.md",
+            "bytes": 1477,
+            "archive_md5": "md5:4d479c24980a1dc21fb1076c11050301",
+            "url": "https://zenodo.org/api/records/6963217/files/README.md/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOI_VECTOR_V0",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7646486",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.7646486",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"48050df6cf598e097b12e398949bfdd7\"",
+        "Location": null
+      },
+      "metadata_sha256": "48050df6cf598e097b12e398949bfdd70bed891f83c7c2fcfdf65d5681a6a4ec",
+      "metadata_bytes": 6531,
+      "observed": {
+        "doi": "10.5281/zenodo.7646486",
+        "dates": [
+          {
+            "date": "2023-02-16",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.7646485",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/record/7646486"
+      }
+    },
+    {
+      "id": "DOI_VECTOR_V1",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.8152491",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.8152491",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"3f2d45f267033a799936bd9683916716\"",
+        "Location": null
+      },
+      "metadata_sha256": "3f2d45f267033a799936bd9683916716734539fb87f636578af9ff85187ca62b",
+      "metadata_bytes": 6531,
+      "observed": {
+        "doi": "10.5281/zenodo.8152491",
+        "dates": [
+          {
+            "date": "2023-02-16",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.7646485",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/record/8152491"
+      }
+    },
+    {
+      "id": "DOI_VECTOR_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7646485",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.7646485",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"04922acf124d961a17304bbe924a96db\"",
+        "Location": null
+      },
+      "metadata_sha256": "04922acf124d961a17304bbe924a96dbbcc4aba530fcc650c55a33dec5c4ee75",
+      "metadata_bytes": 7005,
+      "observed": {
+        "doi": "10.5281/zenodo.7646485",
+        "dates": [
+          {
+            "date": "2023-02-16",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.7646486",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.8152491",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/record/7646485"
+      }
+    },
+    {
+      "id": "DOI_TRAJECTORY_RECORD",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6963217",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.6963217",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"dc9fad39b00338e55da3dabff58c5cdc\"",
+        "Location": null
+      },
+      "metadata_sha256": "dc9fad39b00338e55da3dabff58c5cdcaea6171b52aa0776080817da0691d8bf",
+      "metadata_bytes": 6922,
+      "observed": {
+        "doi": "10.5281/zenodo.6963217",
+        "dates": [
+          {
+            "date": "2022-08-04",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.6828539",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/record/6963217"
+      }
+    },
+    {
+      "id": "DOI_TRAJECTORY_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6828539",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.6828539",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"78e318af67090d25a60feffa43bda623\"",
+        "Location": null
+      },
+      "metadata_sha256": "78e318af67090d25a60feffa43bda623d5231d0563b1698d5418870e2bd27ea3",
+      "metadata_bytes": 8325,
+      "observed": {
+        "doi": "10.5281/zenodo.6828539",
+        "dates": [
+          {
+            "date": "2022-08-04",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6828540",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6963217",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6967588",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6973551",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.7007530",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/record/6828539"
+      }
+    },
+    {
+      "id": "README_V0",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/7646486/files/README.md/content",
+      "effective_url": "https://zenodo.org/api/records/7646486/files/README.md/content",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "2919",
+        "Last-Modified": "Sun, 22 Nov 2026 08:53:32 GMT",
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "VECTOR_HEADER_V0",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/7646486/files/original_dp_space_1.mat/content",
+      "effective_url": "https://zenodo.org/api/records/7646486/files/original_dp_space_1.mat/content",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "714364858",
+        "Last-Modified": "Sun, 22 Nov 2026 08:53:32 GMT",
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "README_V1",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/8152491/files/README.md/content",
+      "effective_url": "https://zenodo.org/api/records/8152491/files/README.md/content",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "2919",
+        "Last-Modified": "Sun, 22 Nov 2026 08:53:32 GMT",
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "VECTOR_HEADER_V1",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/8152491/files/original_dp_space_1.mat/content",
+      "effective_url": "https://zenodo.org/api/records/8152491/files/original_dp_space_1.mat/content",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "714364858",
+        "Last-Modified": "Sun, 22 Nov 2026 08:53:32 GMT",
+        "ETag": null,
+        "Location": null
+      }
+    }
+  ],
+  "publisher_existing_public_evidence": {
+    "source": "https://www.nature.com/articles/s41467-023-37069-9",
+    "prior_source_id": "WATER-BURST-NATURE-ARTICLE",
+    "metadata_sha256": "1b6c5340422a484029dfa7db03ce78e28b83140410555e62313c94471796a922",
+    "bytes": 487128,
+    "scoped_links": {
+      "data-availability-content": [
+        "https://doi.org/10.5281/zenodo.7646486"
+      ],
+      "code-availability-content": [
+        "https://doi.org/10.5281/zenodo.7646486"
+      ]
+    }
+  },
+  "manifest_difference": {
+    "shared_name_size_and_archive_md5_match": 18,
+    "shared_name_but_size_or_archive_md5_changed": 1,
+    "earlier_only": 0,
+    "later_only": 1
+  }
+}

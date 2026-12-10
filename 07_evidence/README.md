@@ -276,3 +276,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch37.json) · [一级范围回放](../02_taxonomy/science_review/first_level_scope_third_review_next/verification.json) · [分子与药学原证](../02_taxonomy/science_review/molecular_and_therapeutic_boundaries_next/source_receipts.json) · [食品范围](../11_validation/audit_reports/food_top_level_boundaries_next/verification.json) · [模型问题连接](../11_validation/audit_reports/phase04_model_problem_links_next/verification.json)
 
 [发育与组织原证](../02_taxonomy/science_review/g2_batch42/source_receipts.json) · [第 38 批档案原证](../11_validation/audit_reports/g2_asset_identity_batch38/source_receipts.json) · [第 76 批范围原证](../01_research/phase_05/specialist_batch76/evidence_receipts.json) · [第 77 批范围原证](../01_research/phase_05/specialist_batch77/evidence_receipts.json)
+
+## 一级边界、模型字段与档案版本
+
+[本轮证据索引及回执哈希](governance/autonomous_batch38.json) · [一级范围回放](../02_taxonomy/science_review/first_level_scope_fourth_review_next/verification.json) · [自然免疫和群落原证](../02_taxonomy/science_review/immunity_and_microecology_boundaries_next/source_receipts.json) · [自然家系](../11_validation/audit_reports/heredity_top_level_boundaries_next/verification.json) · [模型字段](../11_validation/audit_reports/phase04_safe_role_crosswalk_next/verification.json)
+
+[工程排除边界原证](../02_taxonomy/science_review/g2_batch43/source_receipts.json) · [第 39 批档案原证](../11_validation/audit_reports/g2_asset_identity_batch39/source_receipts.json) · [第 78 批范围原证](../01_research/phase_05/specialist_batch78/evidence_receipts.json) · [第 79 批范围原证](../01_research/phase_05/specialist_batch79/evidence_receipts.json)

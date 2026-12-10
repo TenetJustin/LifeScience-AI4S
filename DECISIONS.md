@@ -118,3 +118,6 @@
 | D-082 | 一级范围候选 · 2026-12-11 | 新增 A02、A03、A13、A14 的范围候选，累计 17 个。化学标识、诊断测量、药品产品和食品单位分别按可核角色保存。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_third_review_next/README.md) |
 | D-083 | 模型科学问题映射 · 2026-12-11 | 保存六项科学问题与训练、推断和评估阶段的出处及界限。真实训练成员、许可与独立评价继续待证。 | [模型问题连接](11_validation/audit_reports/phase04_model_problem_links_next/README.md) |
 | D-084 | 固定档案复核 · 2026-12-11 | NIST SRD 173 两个 DOI 与两次档案发行分列，1.0.1 官方说明为元数据更新。数据文件、内容等价和用途权限仍需原证。 | [档案版本对账](11_validation/audit_reports/g2_asset_identity_batch38/README.md) |
+| D-085 | 一级边界候选与待审范围 · 2026-12-11 | A01、A09、A11、A12、E05 补充局部边界。A09 和 E05 正向条件保持待证，全部节点继续按既定标准审查。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_fourth_review_next/README.md) |
+| D-086 | 传统字段与 AI 用途 · 2026-12-11 | 区分作者声明的输入、相邻候选产品、发布估计和独立评价。训练成员、独立真值与转换权需原证。 | [模型字段对账](11_validation/audit_reports/phase04_safe_role_crosswalk_next/README.md) |
+| D-087 | 论文引用档案及后续版本 · 2026-12-11 | 按论文声明固定 Zenodo 原档 7646486，同概念后档 8152491 分列。登记清单变化与内容核验分别记录。 | [档案版本对账](11_validation/audit_reports/g2_asset_identity_batch39/README.md) |

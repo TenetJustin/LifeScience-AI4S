@@ -1,0 +1,97 @@
+{
+  "sources": [
+    {
+      "id": "NLM-IMMUNE-DESCRIPTOR",
+      "url": "https://id.nlm.nih.gov/mesh/D007107.json",
+      "status_code": 200,
+      "effective_url": "https://id.nlm.nih.gov/mesh/D007107.json",
+      "retrieved_at_utc": "2026-12-10T22:43:19.269409+00:00",
+      "response_bytes": 3957,
+      "response_sha256": "2af78e7542d4bf06b314f8fac7ce7bf9469518e0f4254014139efef1a201f432",
+      "locator": "identifier / label / lastUpdated",
+      "captured_claims": {
+        "identifier": "D007107",
+        "label": {
+          "@language": "en",
+          "@value": "Immune System"
+        },
+        "lastUpdated": "2018-02-28"
+      },
+      "usage": "概念词定位，保留人工核定的概念角色"
+    },
+    {
+      "id": "NLM-MICROBIOTA-DESCRIPTOR",
+      "url": "https://id.nlm.nih.gov/mesh/D064307.json",
+      "status_code": 200,
+      "effective_url": "https://id.nlm.nih.gov/mesh/D064307.json",
+      "retrieved_at_utc": "2026-12-10T22:43:19.270047+00:00",
+      "response_bytes": 3233,
+      "response_sha256": "44b4a634e3e8608ea3312112b586b09527846317999b4315ba7e70443e0614b1",
+      "locator": "identifier / label / lastUpdated",
+      "captured_claims": {
+        "identifier": "D064307",
+        "label": {
+          "@language": "en",
+          "@value": "Microbiota"
+        },
+        "lastUpdated": "2018-02-28"
+      },
+      "usage": "概念词定位，保留人工核定的概念角色"
+    },
+    {
+      "id": "HUMAN-LONGITUDINAL-ARTICLE",
+      "url": "https://api.crossref.org/works/10.1111/j.1600-0897.1998.tb00389.x",
+      "status_code": 200,
+      "effective_url": "https://api.crossref.org/works/10.1111/j.1600-0897.1998.tb00389.x",
+      "retrieved_at_utc": "2026-12-10T22:43:19.270590+00:00",
+      "response_bytes": 7083,
+      "response_sha256": "325233731981b2a5797ce8cebe25a7be64edd8847284e38f126cd73ed4a93937",
+      "locator": "message DOI / title / published / type",
+      "captured_claims": {
+        "DOI": "10.1111/j.1600-0897.1998.tb00389.x",
+        "title": [
+          "Maternal Blood B‐Cell (CD19+) Percentages and Serum Immunoglobulin Concentrations Correlate with Breast‐feeding Behavior and Serum Prolactin Concentration"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1998,
+              7
+            ]
+          ]
+        },
+        "type": "journal-article"
+      },
+      "usage": "文章书目元数据。原有随访范围限于继承的专业核验。"
+    },
+    {
+      "id": "SEAFLOW-EXACT-RECORD",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.2678022",
+      "status_code": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.2678022",
+      "retrieved_at_utc": "2026-12-10T22:43:19.270986+00:00",
+      "response_bytes": 12290,
+      "response_sha256": "4884c5717bee66cbc1d55f610756c726a6fb9747e254ee35219656c592cfdea3",
+      "locator": "data attributes doi / titles / publicationYear / version / relatedIdentifiers / types",
+      "captured_claims": {
+        "doi": "10.5281/zenodo.2678022",
+        "titles": [
+          {
+            "title": "SeaFlow data 1.0: high-resolution abundance, size and biomass of small phytoplankton in the North Pacific"
+          }
+        ],
+        "publicationYear": 2019,
+        "version": "1.0",
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.2678021",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "resourceTypeGeneral": "Dataset"
+      },
+      "usage": "固定数据集条目，支持版本、摘要级范围和馆藏关系"
+    }
+  ]
+}

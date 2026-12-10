@@ -1,0 +1,30 @@
+{
+  "result": "passed_limited_exclusion_replay",
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "partial_nodes": [
+    "A09",
+    "E05"
+  ],
+  "candidate_exclusion_fields": 2,
+  "new_full_scope_reviews": 0,
+  "top_level_nodes_remaining_open": 5,
+  "fixed_reference_cases": 2,
+  "historical_cases_replayed": 3,
+  "source_receipts": 5,
+  "unbound_portal_responses": 1,
+  "synthetic_fixtures": {
+    "GENERAL_SOFTWARE_WITH_SCIENCE_KEYWORDS": "tool_reference_or_review_its_own_role",
+    "INDEPENDENT_BENCHMARK_USING_BIOLOGICAL_CONTENT": "A10_E06_only_if_direct_life_science_method",
+    "NATURAL_OBSERVATION_WITH_INSTRUMENT_CONTEXT": "review_natural_scientific_output",
+    "ORDINARY_WATER_REFERENCE_PROPERTY": "retain_nonlife_reference",
+    "PHYSICAL_PROPERTY_AS_REPORTED_BACKGROUND": "retain_background_without_primary_path",
+    "GENERIC_APPLICATION_LABEL_AND_UNKNOWN_RESULT": "hold_primary_classification",
+    "MULTIPLE_RESULTS_WITHOUT_COMPONENT_ID": "hold_primary_classification",
+    "HISTORICAL_DATASET_URL_RETURNS_GENERIC_PORTAL": "hold_release_identity"
+  },
+  "positive_performance_cases": 0,
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}

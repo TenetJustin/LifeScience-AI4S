@@ -1,0 +1,668 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "task": "04.15",
+  "recommendation": "partial",
+  "scope": "只分析公开生态、遥感与普通人群汇总字段的使用角色、制品粒度和再使用证据。",
+  "artifacts": {
+    "sal": "11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json",
+    "sal_assessment": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+    "river": "11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json",
+    "river_assessment": "11_validation/audit_reports/g2_asset_identity_batch28/review.json",
+    "health": "11_validation/audit_reports/g2_asset_identity_batch17/source_receipts.json",
+    "health_assessment": "11_validation/audit_reports/g2_asset_identity_batch17/review.json",
+    "gedi": "11_validation/audit_reports/g2_asset_identity_batch9/source_receipts.json",
+    "gedi_assessment": "11_validation/audit_reports/g2_asset_identity_batch9/review.json",
+    "forest": "02_taxonomy/science_review/g2_batch21/source_receipts.json",
+    "forest_assessment": "02_taxonomy/science_review/g2_batch21/review.json",
+    "trees_paper": "11_validation/audit_reports/phase04_model_transparency_next/evidence.json",
+    "trees_assessment": "11_validation/audit_reports/phase04_model_io_audit_next/evidence.json"
+  },
+  "receipts": {
+    "SAL-ARCHIVE": [
+      "sal",
+      [
+        "sources",
+        0
+      ],
+      "url",
+      "status",
+      "metadata_sha256"
+    ],
+    "SAL-PAPER": [
+      "sal",
+      [
+        "sources",
+        5
+      ],
+      "url",
+      "status",
+      "metadata_sha256"
+    ],
+    "OISST-METADATA": [
+      "sal",
+      [
+        "sources",
+        12
+      ],
+      "url",
+      "status",
+      "metadata_sha256"
+    ],
+    "RIVER-DOI": [
+      "river",
+      [
+        "sources",
+        0
+      ],
+      "url",
+      "status",
+      "metadata_sha256"
+    ],
+    "NEON-2025": [
+      "river",
+      [
+        "sources",
+        6
+      ],
+      "url",
+      "status",
+      "metadata_sha256"
+    ],
+    "HCAP-CORRECTION": [
+      "health",
+      [
+        "HC-01"
+      ],
+      "url",
+      "status",
+      "sha256"
+    ],
+    "HCAP-PAPER": [
+      "health",
+      [
+        "HC-03"
+      ],
+      "url",
+      "status",
+      "sha256"
+    ],
+    "GEDI-COLLECTION": [
+      "gedi",
+      [
+        "GEDI-05"
+      ],
+      "url",
+      "status",
+      "sha256"
+    ],
+    "GEDI-GRANULES": [
+      "gedi",
+      [
+        "GEDI-06"
+      ],
+      "url",
+      "status",
+      "sha256"
+    ],
+    "FLII-PUBLIC-PAPER": [
+      "forest",
+      [
+        "sources",
+        2
+      ],
+      "requested_url",
+      "http_status",
+      "sha256"
+    ],
+    "FLII-FORM-METADATA": [
+      "forest",
+      [
+        "sources",
+        10
+      ],
+      "requested_url",
+      "http_status",
+      "sha256"
+    ],
+    "TREES-ORIGINAL": [
+      "trees_paper",
+      [
+        "new_public_document_receipts",
+        "TREES-PAPER-REPLAY"
+      ],
+      "url",
+      "status",
+      "sha256"
+    ]
+  },
+  "selectors": {
+    "SL01": [
+      "sal_assessment",
+      [
+        "salish",
+        "temperature_input"
+      ],
+      "NOAA CoralTemp v3.1"
+    ],
+    "SL02": [
+      "sal_assessment",
+      [
+        "salish",
+        "oisst_used_by_study_verified"
+      ],
+      false
+    ],
+    "SL03": [
+      "sal_assessment",
+      [
+        "salish",
+        "paired_values_or_causal_recovery_verified"
+      ],
+      false
+    ],
+    "SL04": [
+      "sal_assessment",
+      [
+        "salish",
+        "dataset_license"
+      ],
+      "cc-by-4.0"
+    ],
+    "SL05": [
+      "sal_assessment",
+      [
+        "salish",
+        "underlying_source_terms_verified"
+      ],
+      false
+    ],
+    "SL06": [
+      "sal_assessment",
+      [
+        "salish",
+        "code_locator_history",
+        "code_license_from_repository_metadata"
+      ],
+      null
+    ],
+    "SL07": [
+      "sal",
+      [
+        "sources",
+        5,
+        "observed",
+        "anchors",
+        4
+      ],
+      "associations were weak"
+    ],
+    "RV01": [
+      "river_assessment",
+      [
+        "usgs",
+        "direct_process_rate_measurements_verified"
+      ],
+      false
+    ],
+    "RV02": [
+      "river_assessment",
+      [
+        "usgs",
+        "neon_water_quality_verified_as_usgs_input"
+      ],
+      false
+    ],
+    "RV03": [
+      "river_assessment",
+      [
+        "usgs",
+        "record_groups_are_exact_download_file_manifest"
+      ],
+      false
+    ],
+    "RV04": [
+      "river_assessment",
+      [
+        "neon",
+        "datacite_rights_label"
+      ],
+      "cc0 1.0"
+    ],
+    "RV05": [
+      "river_assessment",
+      [
+        "neon",
+        "publisher_release_page_current_license"
+      ],
+      "https://spdx.org/licenses/CC-BY-4.0"
+    ],
+    "RV06": [
+      "river_assessment",
+      [
+        "neon",
+        "particular_copy_rights_resolved"
+      ],
+      false
+    ],
+    "HC01": [
+      "health_assessment",
+      [
+        "historical_analysis_input",
+        "provider_confirmed_wave"
+      ],
+      2016
+    ],
+    "HC02": [
+      "health_assessment",
+      [
+        "historical_analysis_input",
+        "exact_release_id"
+      ],
+      null
+    ],
+    "HC03": [
+      "health_assessment",
+      [
+        "later_2024_published_release",
+        "independently_recomputed"
+      ],
+      false
+    ],
+    "HC04": [
+      "health_assessment",
+      [
+        "public_code_repository_refs",
+        0,
+        "listed_license"
+      ],
+      "MIT"
+    ],
+    "GD01": [
+      "gedi_assessment",
+      [
+        "cases",
+        "GEDI_L4B",
+        "scientific_unit"
+      ],
+      "源于抽样观测和 L4A 模型预测"
+    ],
+    "GD02": [
+      "gedi_assessment",
+      [
+        "cases",
+        "GEDI_L4B",
+        "versions",
+        "2.1",
+        "selected_granule_roles"
+      ],
+      [
+        "standard_error",
+        "aboveground_biomass_density"
+      ]
+    ],
+    "GD03": [
+      "gedi_assessment",
+      [
+        "cases",
+        "GEDI_L4B",
+        "registered_checksum_is_payload_verification"
+      ],
+      false
+    ],
+    "GD04": [
+      "gedi_assessment",
+      [
+        "cases",
+        "GEDI_L4B",
+        "versions",
+        "2.1",
+        "item_reuse_license"
+      ],
+      null
+    ],
+    "FL01": [
+      "forest_assessment",
+      [
+        "cases",
+        1,
+        "asset_version"
+      ],
+      null
+    ],
+    "FL02": [
+      "forest_assessment",
+      [
+        "cases",
+        1,
+        "asset_role"
+      ],
+      "landscape_integrity_metric"
+    ],
+    "TS01": [
+      "trees_assessment",
+      [
+        "cases",
+        1,
+        "training",
+        "actual_members_manifest"
+      ],
+      null
+    ],
+    "TS02": [
+      "trees_assessment",
+      [
+        "cases",
+        1,
+        "evaluation",
+        "reference_role"
+      ],
+      "benchmark_labels"
+    ],
+    "TS03": [
+      "trees_assessment",
+      [
+        "cases",
+        1,
+        "outputs",
+        0,
+        "role"
+      ],
+      "model_classification"
+    ],
+    "TS04": [
+      "trees_assessment",
+      [
+        "cases",
+        1,
+        "evaluation",
+        "independent_reference_verified"
+      ],
+      null
+    ]
+  },
+  "document_captures": {
+    "RIVER-PAPER-2026": {
+      "url": "https://www.nature.com/articles/sdata2018292",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:43:26+08:00",
+      "cache": "phase04_role_river_paper.html",
+      "bytes": 415893,
+      "sha256": "ab25e11dafb8c3173cfead9468e849a2a1a322bf8e1812507684aadf9dc65d3a",
+      "markers": [
+        "dissolved oxygen concentration, water temperature",
+        "4. Model inputs",
+        "6. Model outputs",
+        "7. Model diagnostics"
+      ]
+    },
+    "FLII-PAPER-2026": {
+      "url": "https://www.nature.com/articles/s41467-020-19493-3",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:43:26+08:00",
+      "cache": "phase04_role_integrity_paper.html",
+      "bytes": 581752,
+      "sha256": "2650035ad63b68c5ce7049d11b024c733ca9f51df04e3f8dc2f27acbbe1f3504",
+      "markers": [
+        "observed pressures (infrastructure, agriculture, tree cover loss)",
+        "inferred pressure modeled",
+        "Loss of forest connectivity",
+        "Forest Landscape Integrity Index (FLII)"
+      ]
+    }
+  },
+  "inherited_blockages": {
+    "USGS-SCIENCEBASE": [
+      "river",
+      [
+        "sources",
+        1,
+        "status"
+      ],
+      403,
+      "原论文及 DataCite 可回查角色与交付身份，分发待证。"
+    ],
+    "GEDI-ORNL": [
+      "gedi",
+      [
+        "GEDI-07",
+        "status"
+      ],
+      403,
+      "NASA CMR 正式集合和粒度记录可定位，未取得实际栅格。"
+    ]
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "case": "Salish Sea 自然冠层与海温关联",
+      "fields": [
+        {
+          "name": "年度冠层和床面积",
+          "role": "statistical_outcome",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "由 CoralTemp v3.1 衍生的环境温度及指标",
+          "role": "statistical_covariate",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "另版独立 NOAA OISST 产品",
+          "role": "candidate_example_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "v1 归档外层清单可核。成员、实际时间匹配和分析重跑待证。作者报告的是较弱关联，当前不是机器训练和独立评测实例。",
+      "rights_boundary": "精确 v1 归档声明 CC BY 4.0；底层 DNR 条款、代码许可及实际转换用途另核。",
+      "supports_independent_labels": null,
+      "sources": [
+        "SAL-ARCHIVE",
+        "SAL-PAPER",
+        "OISST-METADATA"
+      ],
+      "selectors": [
+        "SL01",
+        "SL02",
+        "SL03",
+        "SL04",
+        "SL05",
+        "SL06",
+        "SL07"
+      ]
+    },
+    {
+      "id": "C02",
+      "case": "USGS 河流研究与 NEON 独立现场水质产品",
+      "fields": [
+        {
+          "name": "作者表中的溶解氧浓度和水温字段",
+          "role": "model_input",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "各过程率估计",
+          "role": "model_output",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "拟合及结果诊断",
+          "role": "model_diagnostics",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "NEON 现场水质记录",
+          "role": "candidate_example_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "作者记录组有输入与产出定义。未获得确切下载清单或证明 NEON 输入关系，诊断不能作为已证独立测量。",
+      "rights_boundary": "USGS 数据 DOI 可定位，实际文件权利待证。NEON 目录与发布页保留 CC0/CC BY 声明及时间条件，未获复制份凭证。",
+      "supports_independent_labels": null,
+      "sources": [
+        "RIVER-DOI",
+        "NEON-2025",
+        "RIVER-PAPER-2026"
+      ],
+      "selectors": [
+        "RV01",
+        "RV02",
+        "RV03",
+        "RV04",
+        "RV05",
+        "RV06"
+      ]
+    },
+    {
+      "id": "C03",
+      "case": "HRS-HCAP 公开人群汇总与发放方勘误",
+      "fields": [
+        {
+          "name": "2016 早期调查波次的分类与抽样权重角色",
+          "role": "statistical_analysis_input",
+          "evidence_status": "provider_documented_role"
+        },
+        {
+          "name": "论文所报告的加权人群估计",
+          "role": "population_aggregate",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "后发 2024 文档、代码入口及发布日",
+          "role": "catalogue_or_documentation_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "只核人群汇总与历史早期输入，不复算真实人群结果或查看任何个体资料。后发版本内容不得充作历史分析精确输入或独立评测标签。",
+      "rights_boundary": "MIT 仅按已有代码库题录记录。早期研究资料的许可、转换与发布资格均缺对应证据。",
+      "supports_independent_labels": null,
+      "sources": [
+        "HCAP-CORRECTION",
+        "HCAP-PAPER"
+      ],
+      "selectors": [
+        "HC01",
+        "HC02",
+        "HC03",
+        "HC04"
+      ]
+    },
+    {
+      "id": "C04",
+      "case": "GEDI L4B v2.1 森林生物量统计制品",
+      "fields": [
+        {
+          "name": "抽样观测和 L4A 模型预测",
+          "role": "statistical_estimation_input",
+          "evidence_status": "provider_documented_role"
+        },
+        {
+          "name": "L4B 网格生物量密度估计",
+          "role": "derived_output",
+          "evidence_status": "provider_documented_role"
+        },
+        {
+          "name": "网格均值标准误",
+          "role": "uncertainty_output",
+          "evidence_status": "provider_documented_role"
+        },
+        {
+          "name": "CMR 的大小、摘要和目录计数",
+          "role": "catalogue_or_documentation_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "两种栅格角色可定位。公开摘要未按实际文件字节复验。相比独立现场测量，估计及其不确定性各有专门出处。",
+      "rights_boundary": "实际栅格访问及使用许可待证。两个公开元数据能定位版本和制品类型。",
+      "supports_independent_labels": null,
+      "sources": [
+        "GEDI-COLLECTION",
+        "GEDI-GRANULES"
+      ],
+      "selectors": [
+        "GD01",
+        "GD02",
+        "GD03",
+        "GD04"
+      ]
+    },
+    {
+      "id": "C05",
+      "case": "Forest Landscape Integrity Index 公布的景观指数",
+      "fields": [
+        {
+          "name": "观测压力、估计压力及森林连通性损失",
+          "role": "index_composition_input",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "综合森林景观完整性指数",
+          "role": "derived_output",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "论文、发布表单及地图服务身份",
+          "role": "catalogue_or_documentation_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "论文说明综合指数构成，底层处理与原作者指定栅格发行未绑定。连通性指标不提供独立的迁移、生态过程或物种观测标签。",
+      "rights_boundary": "存在访问表单，但未申请或取得实际栅格的完整授权。论文、服务和栅格的权限分别查证。",
+      "supports_independent_labels": null,
+      "sources": [
+        "FLII-PUBLIC-PAPER",
+        "FLII-FORM-METADATA",
+        "FLII-PAPER-2026"
+      ],
+      "selectors": [
+        "FL01",
+        "FL02"
+      ]
+    },
+    {
+      "id": "C06",
+      "case": "TreeSatAI 自然林分模型比较",
+      "fields": [
+        {
+          "name": "航空、雷达与光学林分图块",
+          "role": "training_feature",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "年份对应的林分管理标签",
+          "role": "supervised_or_benchmark_label",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "树种预测类别及作者比较指标",
+          "role": "model_and_benchmark_output",
+          "evidence_status": "author_reported_role"
+        },
+        {
+          "name": "v1.0.1 发行、归档链接及概念 DOI",
+          "role": "catalogue_or_documentation_only",
+          "evidence_status": "catalogue_only"
+        }
+      ],
+      "artifact_boundary": "可记录作者题材及训练/评测角色。发行身份没有绑定到模型实际采用的成员、拆分或独立参考标签。",
+      "rights_boundary": "未核定训练或评测所用每个组件的准确版本、编辑和再分发条款。",
+      "supports_independent_labels": null,
+      "sources": [
+        "TREES-ORIGINAL"
+      ],
+      "selectors": [
+        "TS01",
+        "TS02",
+        "TS03",
+        "TS04"
+      ]
+    }
+  ],
+  "scope_counts": {
+    "new_public_document_requests": 2,
+    "scientific_assets_read": 0,
+    "individual_records_read": 0,
+    "verified_ai_training_members": 0,
+    "independent_label_admissions": 0,
+    "granted_use_permissions": 0
+  }
+}

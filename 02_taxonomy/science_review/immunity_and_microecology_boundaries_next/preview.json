@@ -1,0 +1,79 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "status": "bounded_proposal_not_applied",
+  "candidate_fields": {
+    "A11": {
+      "candidate_exclusion": {
+        "before": "研究免疫系统的组成、识别、应答、记忆及调控机制。",
+        "earlier_unadopted": "专病临床结局、治疗性抗体专项研发",
+        "candidate": "以患者结局、人群健康指标或治疗产品为主要研究对象的记录，分别按临床、人群或药学范围复核。普通协变量和文献主题词不足以判定免疫数据主归属。原有其他免疫子域范围另待复核。"
+      },
+      "candidate_inclusion": {
+        "before": "免疫学相关科学研究数据资产",
+        "earlier_unadopted": "一般免疫识别、应答、记忆、调控",
+        "candidate": "纳入以自然状态下免疫系统的组成或可观察指标及其时间变化为主要研究结果的资料。健康人群自然随访可按实际测量类别及时间窗口复核，物种、分母与访问范围随原证记录。"
+      }
+    },
+    "A12": {
+      "candidate_exclusion": {
+        "before": "研究微生物及病毒特有的生命活动、群体组成、宿主互作及功能过程。",
+        "earlier_unadopted": "通用参考基因组、明确专项疾病或生产结果、工程制造",
+        "candidate": "生态系统通量、物理环境、专项疾病或生产结果为主要事实时，按对应范围复核，群落记录作为协变量或参见。通用参考目录按独立的编目角色处理，其余子域范围另待复核。"
+      },
+      "candidate_inclusion": {
+        "before": "微生物学与病毒学相关科学研究数据资产",
+        "earlier_unadopted": "微生物特有机制、病毒、微生物组及群落",
+        "candidate": "就非致病自然微观群落的观察资料，纳入以直接观测的群落组成、丰度、大小或生物量及其窗口分布为主要事实的记录。分组精度以档案明确的观测粒度为准。"
+      }
+    }
+  },
+  "authority_context": {
+    "ANZSRC-FOR:3103": {
+      "label": "Ecology",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 144 / 3103 / definition in Table 4"
+    },
+    "ANZSRC-FOR:3107": {
+      "label": "Microbiology",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 190 / 3107 / definition in Table 4"
+    },
+    "ANZSRC-FOR:3204": {
+      "label": "Immunology",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 275 / 3204 / definition in Table 4"
+    }
+  },
+  "inherited_replays": {
+    "DREQ-0578": {
+      "path": "01_research/phase_05/specialist_batch63/adjudications.psv",
+      "sha256": "7edc562549231dd1b9c7842ae1070856f2c36b23b1c77e97df1f2c57e7be8541"
+    },
+    "DREQ-0607": {
+      "path": "01_research/phase_05/specialist_batch66/adjudications.psv",
+      "sha256": "e6a4a90b8aca7cfc8f82870b2a4d6b3b67af758404ee38940f31c8f7d23eebed"
+    },
+    "DREQ-0595": {
+      "path": "01_research/phase_05/specialist_batch70/adjudications.psv",
+      "sha256": "100262aa1cec2fb5ee4161d19e79657db6efd477583622ea25176fda34813241"
+    }
+  },
+  "synthetic_scope_cases": {
+    "primary_immune_measurement": "A11",
+    "primary_clinical_outcome_with_immune_covariate": "A07",
+    "primary_health_indicator_with_immune_covariate": "A07",
+    "primary_natural_microcommunity_observation": "A12",
+    "primary_marine_flux_with_community_covariate": "A06",
+    "primary_reference_or_similarity_only": null
+  },
+  "limits": {
+    "g2": "open",
+    "formal_changes": 0,
+    "asset_assignments": 0,
+    "full_node_scope_accepted": false,
+    "authority_mapping_assertions": 0
+  }
+}

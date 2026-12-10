@@ -1,0 +1,84 @@
+{
+  "NOAA-MATRILINE": {
+    "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+    "retrieved_utc": "2026-12-10T22:45:43.689266+00:00",
+    "http_status": 200,
+    "effective_url": "https://www.fisheries.noaa.gov/species/killer-whale",
+    "response_bytes": 294630,
+    "content_type": "text/html",
+    "response_sha256": "d5f37efaf73245ab0e20fb9d17b94ffdb3b11b963fc34e508cce8201e7ac7cbd",
+    "metadata_checks": {
+      "group_scope": true,
+      "dependent_group_type": true
+    },
+    "state": "located"
+  },
+  "PMC-ARTICLE": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936675/",
+    "retrieved_utc": "2026-12-10T22:45:43.689723+00:00",
+    "http_status": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936675/",
+    "response_bytes": 179183,
+    "content_type": "text/html",
+    "response_sha256": "f37c3bb8298b389f7ddba0c027c9767f47c052fc91383e1a12f3c67c2553bab2",
+    "metadata_checks": {
+      "article_doi": true,
+      "referenced_annual_census": true,
+      "family_relationship_role": true,
+      "article_outcome": true
+    },
+    "state": "located"
+  },
+  "CROSSREF-ARTICLE": {
+    "url": "https://api.crossref.org/works/10.1073/pnas.1903844116",
+    "retrieved_utc": "2026-12-10T22:45:43.690176+00:00",
+    "http_status": 200,
+    "effective_url": "https://api.crossref.org/works/10.1073/pnas.1903844116",
+    "response_bytes": 23667,
+    "content_type": "application/json",
+    "response_sha256": "ca967a19ee1ce0e876a38fe58476463e17b1b231b869746766874b8d103e73c3",
+    "safe_fields": {
+      "doi": "10.1073/pnas.1903844116",
+      "published": [
+        [
+          2019,
+          12,
+          9
+        ]
+      ],
+      "type": "journal-article"
+    },
+    "metadata_checks": {
+      "article_doi": true,
+      "outcome_title": true
+    },
+    "state": "located"
+  },
+  "PNAS-ARTICLE": {
+    "url": "https://www.pnas.org/doi/10.1073/pnas.1903844116",
+    "retrieved_utc": "2026-12-10T22:45:43.690568+00:00",
+    "http_status": 403,
+    "state": "source_unavailable",
+    "error": "Forbidden"
+  },
+  "CENSUS-ACS-B11001": {
+    "url": "https://api.census.gov/data/2023/acs/acs5/groups/B11001.json",
+    "retrieved_utc": "2026-12-10T22:45:43.956612+00:00",
+    "http_status": 200,
+    "effective_url": "https://api.census.gov/data/2023/acs/acs5/groups/B11001.json",
+    "response_bytes": 209542,
+    "content_type": "application/json",
+    "response_sha256": "f2891ce79c1867d02b28d16bcda39922ed00b1218cb9b70580819f543e46a297",
+    "safe_fields": {
+      "concept": "Household Type (Including Living Alone)",
+      "label": "Estimate!!Total:",
+      "group": "B11001"
+    },
+    "metadata_checks": {
+      "aggregate_estimate": true,
+      "household_type": true,
+      "table_code": true
+    },
+    "state": "located"
+  }
+}

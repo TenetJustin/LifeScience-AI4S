@@ -369,3 +369,11 @@ Phase 05 第 74、75 批新增 2、2 项，累计 277/449，余 172，正式准�
 04.14 复跑六个科学问题与模型用途的 15 条阶段连接，保留已公开训练信息、推断与验证证据之间的边界；精确训练成员、独立评测及实际授权仍待证。NIST SRD 173 的两个 DOI 及 1.0.0 与 1.0.1 档案身份已固定，数据内容等价与再分发权限继续待证。 [问题—模型连接](11_validation/audit_reports/phase04_model_problem_links_next/README.md) · [版本复查](11_validation/audit_reports/g2_asset_identity_batch38/README.md)
 
 Phase 05 第 76、77 批新增 3、0 项，累计 280/449，余 169，正式准入为零。G2–G5 开放。 [发育与组织范围](02_taxonomy/science_review/g2_batch42/README.md) · [第 76 批](01_research/phase_05/specialist_batch76/README.md) · [第 77 批](01_research/phase_05/specialist_batch77/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch77.json) · [本轮证据索引](07_evidence/governance/autonomous_batch37.json)
+
+## 一级候选覆盖、模型字段和原档复核
+
+本轮 A01、A09、A11、A12 和 E05 新增 8 个局部候选字段。A/E 的 22 个一级节点及辅助类现均有局部字段候选，累计 50 个字段。A09、E05 仅有排除证据，正向收录条件及两轨各节点的科学验收继续开放。 [一级字段回放](02_taxonomy/science_review/first_level_scope_fourth_review_next/README.md) · [自然家系边界](11_validation/audit_reports/heredity_top_level_boundaries_next/README.md) · [自然免疫和群落观察](02_taxonomy/science_review/immunity_and_microecology_boundaries_next/README.md) · [工程边界](02_taxonomy/science_review/g2_batch43/README.md)
+
+04.15 已追溯六案 21 项字段的训练、运行、发布用途及独立评测条件。液态水研究数据声明直接引用 Zenodo 原档，后档属同一版本序列，登记文件清单从 19 到 20 项，内容和组件权限待证。 [模型字段](11_validation/audit_reports/phase04_safe_role_crosswalk_next/README.md) · [档案身份核验](11_validation/audit_reports/g2_asset_identity_batch39/README.md)
+
+Phase 05 第 78、79 批新增 3、2 项，累计 285/449，余 164，正式准入为零。G2–G5 开放。 [第 78 批](01_research/phase_05/specialist_batch78/README.md) · [第 79 批](01_research/phase_05/specialist_batch79/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch79.json) · [证据索引](07_evidence/governance/autonomous_batch38.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH38.md)

@@ -1,0 +1,189 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "source_locator": true,
+    "author_says_input": true,
+    "scientific_scope_match": true,
+    "exact_release_component": true,
+    "actual_run_binding": true,
+    "feature_values_verified": true,
+    "denominator_defined": true,
+    "independent_source_label": true,
+    "independent_split": true,
+    "observed_label_verified": true,
+    "derived_artifact_fixed": true,
+    "own_artifact_rights": true,
+    "upstream_component_rights": true,
+    "use_includes_transformation": true,
+    "derived_distribution_terms": true,
+    "copy_conditions_satisfied": true
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "claim": "documented_analysis_role",
+      "overrides": {},
+      "expected": "author_documented_role"
+    },
+    {
+      "id": "F02",
+      "claim": "documented_analysis_role",
+      "overrides": {
+        "author_says_input": false
+      },
+      "expected": "pending:author_says_input"
+    },
+    {
+      "id": "F03",
+      "claim": "documented_analysis_role",
+      "overrides": {
+        "scientific_scope_match": false
+      },
+      "expected": "pending:scientific_scope_match"
+    },
+    {
+      "id": "F04",
+      "claim": "training_feature_in_run",
+      "overrides": {},
+      "expected": "eligible_for_training_trace_review"
+    },
+    {
+      "id": "F05",
+      "claim": "training_feature_in_run",
+      "overrides": {
+        "actual_run_binding": false
+      },
+      "expected": "pending:actual_run_binding"
+    },
+    {
+      "id": "F06",
+      "claim": "training_feature_in_run",
+      "overrides": {
+        "exact_release_component": null
+      },
+      "expected": "pending:exact_release_component"
+    },
+    {
+      "id": "F07",
+      "claim": "training_feature_in_run",
+      "overrides": {
+        "feature_values_verified": false
+      },
+      "expected": "pending:feature_values_verified"
+    },
+    {
+      "id": "F08",
+      "claim": "independent_label",
+      "overrides": {},
+      "expected": "eligible_for_independent_reference_review"
+    },
+    {
+      "id": "F09",
+      "claim": "independent_label",
+      "overrides": {
+        "independent_source_label": false
+      },
+      "expected": "pending:independent_source_label"
+    },
+    {
+      "id": "F10",
+      "claim": "independent_label",
+      "overrides": {
+        "independent_split": null
+      },
+      "expected": "pending:independent_split"
+    },
+    {
+      "id": "F11",
+      "claim": "independent_label",
+      "overrides": {
+        "denominator_defined": false
+      },
+      "expected": "pending:denominator_defined"
+    },
+    {
+      "id": "F12",
+      "claim": "independent_label",
+      "overrides": {
+        "observed_label_verified": false
+      },
+      "expected": "pending:observed_label_verified"
+    },
+    {
+      "id": "F13",
+      "claim": "derived_artifact",
+      "overrides": {},
+      "expected": "derived_asset_ready_for_review"
+    },
+    {
+      "id": "F14",
+      "claim": "derived_artifact",
+      "overrides": {
+        "derived_artifact_fixed": false
+      },
+      "expected": "pending:derived_artifact_fixed"
+    },
+    {
+      "id": "F15",
+      "claim": "derived_artifact",
+      "overrides": {
+        "feature_values_verified": false
+      },
+      "expected": "pending:feature_values_verified"
+    },
+    {
+      "id": "F16",
+      "claim": "transformed_output_distribution",
+      "overrides": {},
+      "expected": "candidate_for_rights_review"
+    },
+    {
+      "id": "F17",
+      "claim": "transformed_output_distribution",
+      "overrides": {
+        "own_artifact_rights": false
+      },
+      "expected": "pending:own_artifact_rights"
+    },
+    {
+      "id": "F18",
+      "claim": "transformed_output_distribution",
+      "overrides": {
+        "upstream_component_rights": false
+      },
+      "expected": "pending:upstream_component_rights"
+    },
+    {
+      "id": "F19",
+      "claim": "transformed_output_distribution",
+      "overrides": {
+        "use_includes_transformation": false
+      },
+      "expected": "pending:use_includes_transformation"
+    },
+    {
+      "id": "F20",
+      "claim": "transformed_output_distribution",
+      "overrides": {
+        "derived_distribution_terms": false
+      },
+      "expected": "pending:derived_distribution_terms"
+    },
+    {
+      "id": "F21",
+      "claim": "transformed_output_distribution",
+      "overrides": {
+        "copy_conditions_satisfied": null
+      },
+      "expected": "pending:copy_conditions_satisfied"
+    },
+    {
+      "id": "F22",
+      "claim": "documented_analysis_role",
+      "overrides": {
+        "source_locator": false
+      },
+      "expected": "pending:source_locator"
+    }
+  ]
+}
