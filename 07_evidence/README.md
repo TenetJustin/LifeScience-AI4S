@@ -13,3 +13,7 @@
 [存储清单](storage_manifest.json)逐项登记公开仓库外置的第三方原始快照、复制件和部分用户资料。原证据注册表保持 ID、版本、来源及原始字节哈希。每项另有迁移时已核验的 Cloud 工作区位置及发布方定位。Cloud 留存位置依赖工作区访问，来源站重新获取的内容也可能变化，恢复时以登记 SHA-256 为准。
 
 公开仓库内保存研究表、结构结果、源证据索引和派生审查结果。两张大型标准化 JSONL 表以 gzip 存储，解压内容保留逐字节校验。运行 `python3 09_scripts/validators/verify.py --repository` 可核验 Git 仓库的全部结构和可用原件，报告另列外置原件。完整原件复核先从获准访问的镜像恢复材料并校验字节，再运行普通验收。
+
+## M1 补充证据
+
+本轮原始来源定位、实际响应、哈希与失败回执见 [M1 补充注册表](m1/source_observations.json)。Phase 05 V0.2 继承来源见 [证据锚点](../01_research/phase_07a/upstream/phase05_v0.2/phase05_batch02/evidence_anchors_v0.2.csv)。

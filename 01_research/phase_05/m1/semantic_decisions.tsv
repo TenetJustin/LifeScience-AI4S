@@ -1,0 +1,14 @@
+source_id	target_id	disposition	basis
+DREQ-0028	DREQ-0026	proposed_shared_content	DREQ-0028 的模型推断与 DREQ-0026 的功能结果共享研究对象。方法、证据及资产 ID 仍按版本区分。
+DREQ-0067	DREQ-0064	proposed_shared_content	坐标同属非复合物结构表征，预测置信度是属性。需要分别定位实测和模型输出。
+DREQ-0066	DREQ-0064	preserve_link	坐标和验证结果可以分别引用，配对交付按连接键提供验证版本，验证成绩不能视作坐标。
+DREQ-0123		proposed_split	区分生物学阴性、检测不足、技术失败和未测，分别保留判据及运行出处。
+DREQ-0312		proposed_split	神经疾病的影像与电生理观察单元不同，独立交付时按检查和受试者关系连接。
+DREQ-0392		keep_composite_if_linked	三类成分能依试验单位、时间地点及材料整合时保留配对，否则编目独立交付。
+DREQ-0425		proposed_split	饲料批次成分与个体或群组摄食的直接单位不同，编码分开，保留批次关联。
+DREQ-0485	DREQ-0486	preserve_distinction	组成状态表与性能观察采用同一系统标识，可以分别交付，避免以共同系统身份合并。
+DREQ-0549	DREQ-0548	preserve_subscope	检索和推理评测可以与任务答案共享题目版本，专业证据轴及真值规则另记。
+DREQ-0550	DREQ-0549	preserve_distinction	实际工具运行需要任务执行证据，静态检索推理题不提供执行轨迹。
+DREQ-0583		proposed_split	群体多样性统计和个体或分子层的识别证据具有不同解释单元及证据强度。
+DREQ-0624		keep_composite_if_linked	宿主与群落记录只有可验证的样本关系时作为联合交付，同分组统计不推出配对关系。
+DREQ-0672	DREQ-0673	preserve_distinction	食品自然微生物组成与按危害定义的污染记录交叉，背景组成不等同于判定违规或风险。

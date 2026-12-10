@@ -1,0 +1,42 @@
+{
+  "version": "m1-draft.1",
+  "independent_science_status": "pending",
+  "project_owner_g2": "open",
+  "items": [
+    {
+      "id": "M1-SCI-01",
+      "status": "open",
+      "scope": "642 个继承节点及新增节点的科学定义、父子包含与同级划分依据",
+      "evidence": ["02_taxonomy/m1/node_audit.json", "02_taxonomy/m1/node_edits.tsv"],
+      "acceptance": "逐节点对照专业证据、明确直接观测单位与反例，为同级重叠给出可应用的裁决或独立修改建议。"
+    },
+    {
+      "id": "M1-SCI-02",
+      "status": "open",
+      "scope": "权威标准对应语义、缺少锚点的节点及跨轨条件关系",
+      "evidence": ["02_taxonomy/m1/authority_audit.json", "02_taxonomy/m1/crosswalk.json"],
+      "acceptance": "区分专业参见、外延包含和候选等价。跨动物争议须提供有明确比较设计的发布样本和有确切范围的综合资产反例。"
+    },
+    {
+      "id": "M1-SCI-03",
+      "status": "open",
+      "scope": "资产身份、同一发布多个科学交付与竞赛任务边界",
+      "evidence": ["02_taxonomy/m1/stress_review.json", "07_evidence/m1/source_observations.json"],
+      "acceptance": "对四腔队列建立名称、登记与公开版本的独立绑定。仅当登记号、任务或子集可定位时使用独立研究归类。"
+    },
+    {
+      "id": "M1-SCI-04",
+      "status": "in_progress",
+      "scope": "Phase 05 候选逐项科学核验与准入",
+      "evidence": ["01_research/phase_05/m1/demand_registry_m1.jsonl", "01_research/phase_05/m1/semantic_decisions.tsv"],
+      "acceptance": "逐项对照可定位的专业证据与观察单位，审核纳排条件与 AI 适用性，登记同义、拆分、合并及不可核实的情况。"
+    },
+    {
+      "id": "M1-G2",
+      "status": "waiting_for_independent_science_and_owner",
+      "scope": "项目负责人对分类研究基线的 G2 签核",
+      "evidence": ["DECISIONS.md", "TASK_TRACKER.json"],
+      "acceptance": "以完成的独立科学审查和项目负责人在决策日志中的实际批准为准，供 Phase 06 制定正式分类号。"
+    }
+  ]
+}

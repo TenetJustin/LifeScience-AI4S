@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["registry_version", "publications"],
+  "properties": {
+    "registry_version": {"const": "1"},
+    "publications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["registry_id", "scheme", "scheme_version", "state", "release_reference", "codes"],
+        "properties": {
+          "registry_id": {"type": "string", "minLength": 1},
+          "scheme": {"enum": ["A", "E"]},
+          "scheme_version": {"type": "string", "minLength": 1},
+          "state": {"enum": ["published", "retired"]},
+          "release_reference": {"type": "string", "format": "uri"},
+          "codes": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^(?![Dd][Rr][Ee][Qq]-)\\S+$"}
+          }
+        }
+      }
+    }
+  }
+}

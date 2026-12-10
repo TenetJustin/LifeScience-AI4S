@@ -9,7 +9,10 @@
 | Phase 02 | 120 项对账、评分和权重复算已存三版，四腔心脏 v2 身份待核。 |
 | Phase 03 | A/E 重建 V1.0 与独立工程核验已存。节点、关系和源语义的科学签核待定。 |
 | Phase 04 | 可取得的研究前缀作为继承证据，完整报告尾部待补。 |
-| Phase 05 V0.2 / Phase 07-A | 已登记两份来源及独立验证记录，待冲突对账与合并审查。Phase 05 V0.2 保持候选研究状态，分类挂载依赖 Phase 03 科学签核及 Phase 06 正式编码。 [Phase 07-A 交接](01_research/phase_07a/README.md) · [Phase 05 V0.2 来源](01_research/phase_07a/upstream/phase05_v0.2/) |
+| Phase 05 V0.2 / Phase 07-A | PR #1 已合入 main，原始交接及版本独立保留。 [Phase 07-A 交接](01_research/phase_07a/README.md) · [Phase 05 V0.2 来源](01_research/phase_07a/upstream/phase05_v0.2/) |
+| M1 分类 | 18 项冲突和 23 项重点映射完成提案，产出 A/E 候选树、修订历史及资产压力案例。 [分类修订](02_taxonomy/m1/) |
+| M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
+| M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -22,3 +25,7 @@
 | [PROJECT_STATUS.md](PROJECT_STATUS.md) | 当前全局状态、下一项交接和阻塞 |
 
 后续从原始来源分支和提交定位接收材料，保留源版本、审查版和合并后的状态。未批准的节点定义和语义变更继续按候选记录。 [问题注册表](11_validation/issue_registry.json) · [证据存储清单](07_evidence/storage_manifest.json)
+
+## M1 关卡与交接
+
+继承主线提交 5a992b93b68ff128e45ea21f2fa84ceb911510ef。工程检查已通过。独立科学审查待完成，项目负责人 G2 继续开放。重点回查同级边界、权威映射外延、未定跨动物映射和四腔队列版本。工作在独立分支提交审查，正式编码前继续使用版本化研究路径。 [M1 独立复核](11_validation/audit_reports/m1/README.md) · [未解决问题](11_validation/audit_reports/m1/open_review_items.json) · [执行记录](12_logs/codex_execution/m1/EXECUTION.md)

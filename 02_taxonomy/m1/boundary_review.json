@@ -1,0 +1,175 @@
+{
+  "version": "m1-draft.1",
+  "items": [
+    {
+      "phase03": {
+        "affected_nodes": "A01.02.01,A01.02.02,A01.02.03",
+        "revision": "变异位点与单倍型可能描述同一批样本。按主要表达变异位点还是单倍型及其关系区分。",
+        "row": "1",
+        "status": "partial",
+        "scientific_review": "位点、规模、相位是不同判据；原边界有效，但同一文件同时表达时仍竞争。",
+        "revision_case": "记录主要数据单位；三类并行字段不能形成两条主链。",
+        "evidence": "P03-REVISION-10|GPT-PHASE01"
+      },
+      "m1": {
+        "row": "1",
+        "conflict_ref": "S01",
+        "m1_decision": "按交付单位区分位点与单倍型，并保留多尺度和相位标记。",
+        "pending": "混合表格没有明确主单位时手动裁决。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A02.03.01,A02.03.02",
+        "revision": "A02.03.01 限定为非复合物结构研究；A02.03.02 以复合物及结合空间关系为核心。",
+        "row": "2",
+        "status": "partial",
+        "scientific_review": "单体与复合物分界有用；核酸结构、预测与仿真，以及多链状态仍需元数据。",
+        "revision_case": "将“非复合物”明示到两轨定义。混合结构归父级，保留架构和证据模式。",
+        "evidence": "P02-SRC-07|P02-SRC-08G|P02-SRC-10"
+      },
+      "m1": {
+        "row": "2",
+        "conflict_ref": "S02",
+        "m1_decision": "另记录结构对象、实测或预测证据及单体复合体粒度。",
+        "pending": "综合结构快照不强制落单叶。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A03.02,A04.04",
+        "revision": "细胞衰老与整体衰老按直接科学问题区分。",
+        "row": "3",
+        "status": "supported",
+        "scientific_review": "细胞衰老与整体年龄变化可按直接结局尺度区分；同一项目可有两个可用子资产。",
+        "revision_case": "两轨均记录观察尺度与主要端点。",
+        "evidence": "P03-REVISION-10|GPT-PHASE04"
+      },
+      "m1": {
+        "row": "3",
+        "conflict_ref": "S03",
+        "m1_decision": "细胞衰老与整体年龄终点按直接观察层级分开。",
+        "pending": "跨层联合输出须核验是否具备独立资产。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A05.02.03",
+        "revision": "将原名称“动物类群特有生命机制”修订为“跨动物类群综合生物学”；按研究类群覆盖范围划分。",
+        "row": "4",
+        "status": "needs_revision",
+        "scientific_review": "“跨动物类群”与比较生物学还有交叠；包括多个脊椎物种不自动等同于跨脊椎及无脊椎两类。",
+        "revision_case": "明确同轨综合与比较问题，英文原名和修订名保留。",
+        "evidence": "P03-REVISION-10|GPT-PHASE02"
+      },
+      "m1": {
+        "row": "4",
+        "conflict_ref": "S04",
+        "m1_decision": "按跨谱系比较假设及可比较输出区分综合资产。",
+        "pending": "A05.02.03/E01.07.04.03 继续保留无预判关系。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A06.02,A01.03",
+        "revision": "群体遗传与一般遗传按演化过程中的遗传组成变化与遗传传递、性状机制区分。",
+        "row": "5",
+        "status": "partial",
+        "scientific_review": "群体演化与自然遗传共享样本；筛查选择或跨代历史同表型效应应按主要输出分。",
+        "revision_case": "增加两种研究目标与混合交付的审计例。",
+        "evidence": "P02-SRC-02|P02-SRC-16"
+      },
+      "m1": {
+        "row": "5",
+        "conflict_ref": "S11",
+        "m1_decision": "选择与跨代变化走群体演化，标记性状效应走数量遗传。",
+        "pending": "同时交付不同推断对象时复核发布边界。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A07.05.01,A07.05.03",
+        "revision": "A07.05.01 限定非神经退行性神经系统疾病；A07.05.03 保留神经退行性疾病。",
+        "row": "6",
+        "status": "partial",
+        "scientific_review": "非退行性限定解决广义神经病包容错误；临床认知障碍未必由退行性疾病导致。",
+        "revision_case": "E 同步限制，另加病因阈值或调整后半标签。",
+        "evidence": "P03-REVISION-10|GPT-PHASE02"
+      },
+      "m1": {
+        "row": "6",
+        "conflict_ref": "S05",
+        "m1_decision": "两轨都记录非退行性或未定病因，症状本身不能指认退行。",
+        "pending": "需专业病因证据。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A07.06",
+        "revision": "只有生命周期相关问题是研究核心时才归入生命周期医学。",
+        "row": "7",
+        "status": "partial",
+        "scientific_review": "生命阶段或生殖是直接问题时范围清楚，年龄队列本身不能排除器官临床领域。",
+        "revision_case": "记录终点与疾病或阶段的依赖；允许科学参见。",
+        "evidence": "P03-REVISION-10|P02-SRC-22"
+      },
+      "m1": {
+        "row": "7",
+        "conflict_ref": "S06",
+        "m1_decision": "只有生命阶段构成研究终点或科学假设才优先专科归属。",
+        "pending": "跨年龄多病混合时检查主要直接结局。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A08.01,A05.01",
+        "revision": "按是否以生产性状、育种及农艺研究目标为核心区分。",
+        "row": "8",
+        "status": "supported",
+        "scientific_review": "参考图谱和生产性状交付之间可用发布单元和直接终点验证，植物基础与农业分界落实。",
+        "revision_case": "并存的选育、驯化结果另成资产。",
+        "evidence": "P02-SRC-02|P02-SRC-16"
+      },
+      "m1": {
+        "row": "8",
+        "conflict_ref": "S15",
+        "m1_decision": "按参考组装、选育性能及生产性状的独立交付划分。",
+        "pending": "同一发布不得因来源物种自动定为农业。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A10.04,A10.05",
+        "revision": "通用模型能力评测归 A10.04；专门面向 Agent 工作能力的评测归 A10.05。",
+        "row": "9",
+        "status": "needs_revision",
+        "scientific_review": "规则指向科研任务能力，历史 LAB-Bench 记录仍放通用模型评测。",
+        "revision_case": "修订记录到 A10.05.01/E06.03.02.01，保留历史与参见。",
+        "evidence": "P02-SRC-20"
+      },
+      "m1": {
+        "row": "9",
+        "conflict_ref": "S07",
+        "m1_decision": "科研任务化评测与一般模型评测区分，以交付任务及评分轴判断。",
+        "pending": "LAB-Bench 任务执行是否实际调用工具需其他证据。"
+      }
+    },
+    {
+      "phase03": {
+        "affected_nodes": "A11.02.01,A11.02.02,A11.02.03",
+        "revision": "A11.02.03 主要收录免疫受体多样性、跨细胞类型的免疫记忆及识别关系。",
+        "row": "10",
+        "status": "partial",
+        "scientific_review": "跨细胞受体谱和记忆是有用主语，但受体多样性及记忆可专门针对单一 B/T 群。",
+        "revision_case": "判断主要解释单元；记忆为下游字段时仍按谱系，保留交叉引用。",
+        "evidence": "P03-REVISION-10|GPT-PHASE02"
+      },
+      "m1": {
+        "row": "10",
+        "conflict_ref": "S08",
+        "m1_decision": "判定主要解释单元是单一谱系，还是跨谱系受体及记忆机制。",
+        "pending": "多种标记或数据格式不足以换主归。"
+      }
+    }
+  ]
+}

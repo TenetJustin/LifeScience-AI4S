@@ -1,0 +1,1238 @@
+{
+  "version": "m1-draft.1",
+  "cases": [
+    {
+      "case_id": "P03-01",
+      "phase03": {
+        "case_id": "P03-01",
+        "asset": "T2T-CHM13v2.0",
+        "gpt_a": "A01.01.01",
+        "gpt_e": "E01.01.01.01",
+        "gpt_rationale": "参考基因组",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A01.01.01",
+        "trial_e": "E01.01.01.01",
+        "primary_a": "A01.01.01",
+        "primary_e": "E01.01.01.01",
+        "a_competing_or_reference": [],
+        "e_competing_or_reference": [],
+        "source_links": [
+          "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_009914755.1/dataset_report"
+        ],
+        "evidence_ids": [
+          "P02-SRC-01"
+        ],
+        "phase02_origin": "01",
+        "review_status": "supported_public_metadata",
+        "change_type": "same",
+        "rationale": "RefSeq GCF_009914755.1 命名和版本已验证；其主要交付是参考组装。人类样本不决定临床归属。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-01",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A01.01.01",
+        "primary_e": "E01.01.01.01",
+        "m1_reason": "以可定位的参考组装作资产单位，人类来源及下游临床用途作为背景。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-02",
+      "phase03": {
+        "case_id": "P03-02",
+        "asset": "Rice Super Pangenome 组装子集",
+        "gpt_a": "A01.01.02",
+        "gpt_e": "E01.01.01.02",
+        "gpt_rationale": "泛基因组",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A01.01.02",
+        "trial_e": "E01.01.01.02",
+        "primary_a": "A01.01.02",
+        "primary_e": "E01.01.01.02",
+        "a_competing_or_reference": [
+          "A08.01.01"
+        ],
+        "e_competing_or_reference": [
+          "E04.01.01.01"
+        ],
+        "source_links": [
+          "https://www.nature.com/articles/s41422-022-00685-z",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9525306/",
+          "https://api.datacite.org/dois/10.5281/zenodo.6602280"
+        ],
+        "evidence_ids": [
+          "P02-SRC-02",
+          "P02-SRC-02B",
+          "P02-SRC-02C"
+        ],
+        "phase02_origin": "02",
+        "review_status": "scope_confirmed",
+        "change_type": "boundary",
+        "rationale": "报告把范围收窄为参考组装和图谱，解决主归属；育种性状和驯化分析作为独立资产，不能继承相同归类。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-02",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A01.01.02",
+        "primary_e": "E01.01.01.02",
+        "m1_reason": "已限定参考组装交付，配套性状只有含独立发布边界时进入育种。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-03",
+      "phase03": {
+        "case_id": "P03-03",
+        "asset": "Tara Oceans 群落功能数据",
+        "gpt_a": "A12.04.02",
+        "gpt_e": "E02.02.02.02",
+        "gpt_rationale": "微生物群落功能",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A12.04.02",
+        "trial_e": "E02.02.02.02",
+        "primary_a": "A12.04.02",
+        "primary_e": "E02.02.02.02",
+        "a_competing_or_reference": [
+          "A01.01"
+        ],
+        "e_competing_or_reference": [
+          "E01.01.01"
+        ],
+        "source_links": [
+          "https://ocean-microbiome.embl.de/companion.html"
+        ],
+        "evidence_ids": [
+          "P02-SRC-03B"
+        ],
+        "phase02_origin": "03",
+        "review_status": "scope_confirmed",
+        "change_type": "boundary",
+        "rationale": "固定群落功能及丰度关联，不把微生物目录单独当群落。A12 独立后 A 侧提高专业直达，E 仍需记录生态与基因组边界。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-03",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A12.04.02",
+        "primary_e": "E02.02.02.02",
+        "m1_reason": "主要交付群落功能，基因组目录须有独立稳定标识再按分子或基因组主题。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-04",
+      "phase03": {
+        "case_id": "P03-04",
+        "asset": "GSE132465",
+        "gpt_a": "A07.02.02",
+        "gpt_e": "E03.01.02.02",
+        "gpt_rationale": "肿瘤微环境",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A07.02.02",
+        "trial_e": "E03.01.02.02",
+        "primary_a": "A07.02.02",
+        "primary_e": "E03.01.02.02",
+        "a_competing_or_reference": [
+          "A03.01.02"
+        ],
+        "e_competing_or_reference": [
+          "E01.05.01.02"
+        ],
+        "source_links": [
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465&targ=self&form=text&view=quick",
+          "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&id=200132465&retmode=json"
+        ],
+        "evidence_ids": [
+          "P02-SRC-04B",
+          "P02-SRC-04C"
+        ],
+        "phase02_origin": "04",
+        "review_status": "primary_with_reference",
+        "change_type": "rule",
+        "rationale": "发布围绕结直肠癌患者的微环境，病种优先。细胞类型解析是可追溯的参见，脱离病种且独立发布才触发新归类。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-04",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A07.02.02",
+        "primary_e": "E03.01.02.02",
+        "m1_reason": "患者病种和微环境定义资产，单细胞技术本身不改变主归。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-05",
+      "phase03": {
+        "case_id": "P03-05",
+        "asset": "OpenGenome2",
+        "gpt_a": "A01.01",
+        "gpt_e": "E01.01.01",
+        "gpt_rationale": "综合基因组序列资产",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A01.01",
+        "trial_e": "E01.01.01",
+        "primary_a": "A01.01",
+        "primary_e": "E01.01.01",
+        "a_competing_or_reference": [
+          "A10.04.01"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.01"
+        ],
+        "source_links": [
+          "https://huggingface.co/api/datasets/arcinstitute/opengenome2"
+        ],
+        "evidence_ids": [
+          "P02-SRC-05"
+        ],
+        "phase02_origin": "05",
+        "review_status": "competition_remaining",
+        "change_type": "boundary",
+        "rationale": "页面支持参考序列语料；父级合理，因为完整仓库未限制为单一参考种类。若交付固定为训练或模型基准，需登记区别，分类规则未消除 P02 竞争。",
+        "leaf_a": false,
+        "leaf_e": false
+      },
+      "m1": {
+        "case_id": "P03-05",
+        "m1_disposition": "competition_open",
+        "primary_a": "A01.01",
+        "primary_e": "E01.01.01",
+        "m1_reason": "参考语料父级适用于完整参考交付。若另行交付训练切片及评分，需取得资产清单。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-06",
+      "phase03": {
+        "case_id": "P03-06",
+        "asset": "AlphaGenome 调控专题资源",
+        "gpt_a": "A01.04",
+        "gpt_e": "E01.02.01",
+        "gpt_rationale": "功能基因组调控",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A01.04",
+        "trial_e": "E01.02.01",
+        "primary_a": "A01.04",
+        "primary_e": "E01.02.01",
+        "a_competing_or_reference": [
+          "A10.04.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.02"
+        ],
+        "source_links": [
+          "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+          "https://www.nature.com/articles/s41586-025-10014-0"
+        ],
+        "evidence_ids": [
+          "P02-SRC-06",
+          "P02-SRC-06B"
+        ],
+        "phase02_origin": "06",
+        "review_status": "conditional_subset",
+        "change_type": "boundary",
+        "rationale": "Phase 03 从训练资源集合改为调控专题。作者说明证明调控主题存在，独立专题的准确清单和发布号仍待核，原 P02 竞争保持。",
+        "leaf_a": false,
+        "leaf_e": false
+      },
+      "m1": {
+        "case_id": "P03-06",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": "A01.04",
+        "primary_e": "E01.02.01",
+        "m1_reason": "专题覆盖有继承凭证，独立专题清单和版本未确认，保留模型评测竞争归属。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-07",
+      "phase03": {
+        "case_id": "P03-07",
+        "asset": "PDB 完整实验结构快照",
+        "gpt_a": "A02.03",
+        "gpt_e": "E01.04.01",
+        "gpt_rationale": "单体及复合物结构综合资产",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A02.03",
+        "trial_e": "E01.04.01",
+        "primary_a": "A02.03",
+        "primary_e": "E01.04.01",
+        "a_competing_or_reference": [],
+        "e_competing_or_reference": [],
+        "source_links": [
+          "https://www.ebi.ac.uk/pdbe/news/wwpdb-time-stamped-copies-pdb-and-emdb-archives",
+          "https://snapshots.pdbj.org/20240101/"
+        ],
+        "evidence_ids": [
+          "P02-SRC-07",
+          "P02-SRC-07D"
+        ],
+        "phase02_origin": "07",
+        "review_status": "supported_public_metadata",
+        "change_type": "version",
+        "rationale": "固定 PDBj 20240101；发布含单体等不同结构条目。目录码与 PDBe 公告日期分开。父级比单一叶子更可复核。",
+        "leaf_a": false,
+        "leaf_e": false
+      },
+      "m1": {
+        "case_id": "P03-07",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A02.03",
+        "primary_e": "E01.04.01",
+        "m1_reason": "固定 PDBj 快照聚合多个结构单位，允许父级；不要从单个结构实例推断全库。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-08",
+      "phase03": {
+        "case_id": "P03-08",
+        "asset": "AlphaFold 人类预测结构",
+        "gpt_a": "A02.03.01",
+        "gpt_e": "E01.04.01.01",
+        "gpt_rationale": "非复合物预测结构",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A02.03.01",
+        "trial_e": "E01.04.01.01",
+        "primary_a": "A02.03.01",
+        "primary_e": "E01.04.01.01",
+        "a_competing_or_reference": [
+          "A02.03.02"
+        ],
+        "e_competing_or_reference": [
+          "E01.04.01.02"
+        ],
+        "source_links": [
+          "https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/",
+          "https://rest.uniprot.org/proteomes/UP000005640"
+        ],
+        "evidence_ids": [
+          "P02-SRC-08G",
+          "P02-SRC-08C"
+        ],
+        "phase02_origin": "08",
+        "review_status": "supported_public_metadata",
+        "change_type": "version",
+        "rationale": "EMBL-EBI 目录中 UP000005640 v6 以人类蛋白为单位；仅核对指定人类参考蛋白组预测单元，不能推至复合体库。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-08",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A02.03.01",
+        "primary_e": "E01.04.01.01",
+        "m1_reason": "限定指定人类参考蛋白组的预测结构，实验支持与下游用途另记。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-09",
+      "phase03": {
+        "case_id": "P03-09",
+        "asset": "RFdiffusion 实验验证记录",
+        "gpt_a": "A09.02.03",
+        "gpt_e": "E05.01.01",
+        "gpt_rationale": "工程化分子性能验证",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A09.02.03",
+        "trial_e": "E05.01.01",
+        "primary_a": "A09.02.03",
+        "primary_e": "E05.01.01",
+        "a_competing_or_reference": [
+          "A10.04.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.02"
+        ],
+        "source_links": [
+          "https://www.nature.com/articles/s41586-023-06415-8",
+          "https://api.crossref.org/works/10.1038/s41586-023-06415-8"
+        ],
+        "evidence_ids": [
+          "P02-SRC-09E",
+          "P02-SRC-09C"
+        ],
+        "phase02_origin": "09",
+        "review_status": "conditional_subset",
+        "change_type": "boundary",
+        "rationale": "对研究所述构件实证数据，项目可记录工程性能主归；生成算法的模型评测不同。未发现此研究子集合的统一数据号。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-09",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": "A09.02.03",
+        "primary_e": "E05.01.01",
+        "m1_reason": "实证子集的直接交付为构件评价，论文中的算法评价须另登记。子集独立资产号仍待核。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-10",
+      "phase03": {
+        "case_id": "P03-10",
+        "asset": "ATLAS 分子动力学",
+        "gpt_a": "A02.03.03",
+        "gpt_e": "E01.04.02",
+        "gpt_rationale": "分子构象动态",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A02.03.03",
+        "trial_e": "E01.04.02",
+        "primary_a": "A02.03.03",
+        "primary_e": "E01.04.02",
+        "a_competing_or_reference": [
+          "A10.03.01"
+        ],
+        "e_competing_or_reference": [
+          "E06.02.02.01"
+        ],
+        "source_links": [
+          "https://www.dsimb.inserm.fr/ATLAS/"
+        ],
+        "evidence_ids": [
+          "P02-SRC-10"
+        ],
+        "phase02_origin": "10",
+        "review_status": "supported_public_metadata",
+        "change_type": "same",
+        "rationale": "INSERM ATLAS 描述蛋白质轨迹，构象动态为科学主题。建模方法只有成为工作评价对象时另归。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-10",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A02.03.03",
+        "primary_e": "E01.04.02",
+        "m1_reason": "资产交付是蛋白质动态记录，模型拟合与方法效果若另交付则另外编目。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-11",
+      "phase03": {
+        "case_id": "P03-11",
+        "asset": "Tahoe-100M",
+        "gpt_a": "A03.02.03",
+        "gpt_e": "E01.05.02.04",
+        "gpt_rationale": "非遗传性细胞扰动",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A03.02.03",
+        "trial_e": "E01.05.02.04",
+        "primary_a": "A03.02.03",
+        "primary_e": "E01.05.02.04",
+        "a_competing_or_reference": [
+          "A13.02.03"
+        ],
+        "e_competing_or_reference": [
+          "E03.04.02.03"
+        ],
+        "source_links": [
+          "https://huggingface.co/api/datasets/tahoebio/Tahoe-100M",
+          "https://huggingface.co/datasets/tahoebio/Tahoe-100M/raw/main/README.md"
+        ],
+        "evidence_ids": [
+          "P02-SRC-11",
+          "P02-SRC-11B"
+        ],
+        "phase02_origin": "11",
+        "review_status": "competition_remaining",
+        "change_type": "rule",
+        "rationale": "药物引发的人源细胞分子响应支持非遗传扰动；发布有关药理响应。病例疗效另设资产阈值，不能只靠 L4 深度消除竞争。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-11",
+        "m1_disposition": "competition_open",
+        "primary_a": "A03.02.03",
+        "primary_e": "E01.05.02.04",
+        "m1_reason": "指定单轴处理的细胞响应，M1 不把剂量重复当多轴。药理研究仍可能因独立交付及直接端点另归。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-12",
+      "phase03": {
+        "case_id": "P03-12",
+        "asset": "HEST-1k",
+        "gpt_a": "A03.04.01",
+        "gpt_e": "E01.06.02.01",
+        "gpt_rationale": "组织形态与空间表达",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A03.04.01",
+        "trial_e": "E01.06.02.01",
+        "primary_a": "A03.04.01",
+        "primary_e": "E01.06.02.01",
+        "a_competing_or_reference": [
+          "A10.02.03"
+        ],
+        "e_competing_or_reference": [
+          "E06.02.01.03"
+        ],
+        "source_links": [
+          "https://huggingface.co/api/datasets/MahmoodLab/hest",
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html"
+        ],
+        "evidence_ids": [
+          "P02-SRC-12",
+          "P02-SRC-12C"
+        ],
+        "phase02_origin": "12",
+        "review_status": "competition_remaining",
+        "change_type": "boundary",
+        "rationale": "固定空间表达与切片的配对图谱支持组织科学；其方法基准和评分文件需单独定位。合并发布的双用途仍需标识。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-12",
+        "m1_disposition": "competition_open",
+        "primary_a": "A03.04.01",
+        "primary_e": "E01.06.02.01",
+        "m1_reason": "联合切片及空间观测构成组织研究。评分协议或任务分割清单需区分竞赛式派生资产。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-13",
+      "phase03": {
+        "case_id": "P03-13",
+        "asset": "10x PBMC Multiome 技术示范",
+        "gpt_a": "A10.01.01",
+        "gpt_e": "E06.01.01.01",
+        "gpt_rationale": "组学测量技术示范",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A10.01.01",
+        "trial_e": "E06.01.01.01",
+        "primary_a": "A10.01.01",
+        "primary_e": "E06.01.01.01",
+        "a_competing_or_reference": [
+          "A03.01.02"
+        ],
+        "e_competing_or_reference": [
+          "E01.05.01.02"
+        ],
+        "source_links": [
+          "https://www.10xgenomics.com/datasets/pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-2-0-0"
+        ],
+        "evidence_ids": [
+          "P02-SRC-13"
+        ],
+        "phase02_origin": "13",
+        "review_status": "scope_confirmed",
+        "change_type": "boundary",
+        "rationale": "10x 固定厂商发布是 Multiome 技术示范，细胞状态是次级用途。ARC 2.0.0 仅为分析软件版本。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-13",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A10.01.01",
+        "primary_e": "E06.01.01.01",
+        "m1_reason": "技术示范交付目的可支持方法主归。可独立复用的生物观察需明确切片边界，软件版本不代表资产版本。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-14",
+      "phase03": {
+        "case_id": "P03-14",
+        "asset": "ProteinGym 蛋白质功能子集",
+        "gpt_a": "A02.02.01",
+        "gpt_e": "E01.03.01.01",
+        "gpt_rationale": "蛋白质功能与突变效应",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A02.02.01",
+        "trial_e": "E01.03.01.01",
+        "primary_a": "A02.02.01",
+        "primary_e": "E01.03.01.01",
+        "a_competing_or_reference": [
+          "A10.04.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.02"
+        ],
+        "source_links": [
+          "https://api.github.com/repos/OATML-Markslab/ProteinGym",
+          "https://raw.githubusercontent.com/OATML-Markslab/ProteinGym/main/README.md"
+        ],
+        "evidence_ids": [
+          "P02-SRC-14B",
+          "P02-SRC-14C"
+        ],
+        "phase02_origin": "14",
+        "review_status": "conditional_subset",
+        "change_type": "boundary",
+        "rationale": "DMS 观察子样支持蛋白功能，项目还发布评测协议和模型成绩；确切发版及 indel/substitution 切片待记录。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-14",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": "A02.02.01",
+        "primary_e": "E01.03.01.01",
+        "m1_reason": "观察子集的直接单位为蛋白功能变化。具体独立发版及评分切片在继承证据中仍未闭合。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-15",
+      "phase03": {
+        "case_id": "P03-15",
+        "asset": "PrimeKG",
+        "gpt_a": "A07",
+        "gpt_e": "E03",
+        "gpt_rationale": "精准医学综合知识资源",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A07",
+        "trial_e": "E03",
+        "primary_a": "A07",
+        "primary_e": "E03",
+        "a_competing_or_reference": [
+          "A10.06.01"
+        ],
+        "e_competing_or_reference": [
+          "E06.04.01.01"
+        ],
+        "source_links": [
+          "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/IXA7BM"
+        ],
+        "evidence_ids": [
+          "P02-SRC-15"
+        ],
+        "phase02_origin": "15",
+        "review_status": "supported_public_metadata",
+        "change_type": "rule",
+        "rationale": "PrimeKG 发布立足精准医学，数据形式是图谱。范围横跨疾病、药物及表型。允许医学领域分支节点的经说明首选。",
+        "leaf_a": false,
+        "leaf_e": false
+      },
+      "m1": {
+        "case_id": "P03-15",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A07",
+        "primary_e": "E03",
+        "m1_reason": "图谱含多类直接临床语义，使用父级并保留知识工程参见。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-16",
+      "phase03": {
+        "case_id": "P03-16",
+        "asset": "G2F",
+        "gpt_a": "A08.01.03",
+        "gpt_e": "E04.02.01.02",
+        "gpt_rationale": "作物遗传—环境—表型关系",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A08.01.03",
+        "trial_e": "E04.02.01.02",
+        "primary_a": "A08.01.03",
+        "primary_e": "E04.02.01.02",
+        "a_competing_or_reference": [
+          "A01.03.02",
+          "A06.03.01"
+        ],
+        "e_competing_or_reference": [
+          "E01.01.03.02",
+          "E02.03.01.02"
+        ],
+        "source_links": [
+          "https://api.datacite.org/dois/10.25739/anqq-sg86",
+          "https://dc.cyverse.org/dataset/genomes_to_fields_2018_data_set"
+        ],
+        "evidence_ids": [
+          "P02-SRC-16",
+          "P02-SRC-16B"
+        ],
+        "phase02_origin": "16",
+        "review_status": "primary_with_reference",
+        "change_type": "rule",
+        "rationale": "固定 CyVerse 2018 年玉米试验是田间性状；科学配对要求保留遗传和环境参见，但主归属可依生产场景落定。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-16",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A08.01.03",
+        "primary_e": "E04.02.01.02",
+        "m1_reason": "已固定田间性状试验。可分离基因型及环境记录保持各自血缘。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-17",
+      "phase03": {
+        "case_id": "P03-17",
+        "asset": "TreeOfLife-10M",
+        "gpt_a": "A06.01.01",
+        "gpt_e": "E02.01.01.01",
+        "gpt_rationale": "生物分类及识别",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A06.01.01",
+        "trial_e": "E02.01.01.01",
+        "primary_a": "A06.01.01",
+        "primary_e": "E02.01.01.01",
+        "a_competing_or_reference": [
+          "A10.04.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.02"
+        ],
+        "source_links": [
+          "https://huggingface.co/api/datasets/imageomics/TreeOfLife-10M",
+          "https://huggingface.co/datasets/imageomics/TreeOfLife-10M/raw/main/README.md"
+        ],
+        "evidence_ids": [
+          "P02-SRC-17",
+          "P02-SRC-17B"
+        ],
+        "phase02_origin": "17",
+        "review_status": "competition_remaining",
+        "change_type": "boundary",
+        "rationale": "带物种分类标签的发布库支持分类鉴定；BioCLIP 训练/划分或独立方法成绩以另一个发布单元复验。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-17",
+        "m1_disposition": "competition_open",
+        "primary_a": "A06.01.01",
+        "primary_e": "E02.01.01.01",
+        "m1_reason": "带分类真值的生物图像内容可科学编目。训练抽样和评分协议需要独立定位。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-18",
+      "phase03": {
+        "case_id": "P03-18",
+        "asset": "GeoLifeCLEF",
+        "gpt_a": "A06.03.03",
+        "gpt_e": "E02.02.01.03",
+        "gpt_rationale": "物种空间分布",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A10.04.02",
+        "trial_e": "E06.03.01.02",
+        "primary_a": "A10.04.02",
+        "primary_e": "E06.03.01.02",
+        "a_competing_or_reference": [
+          "A06.03.03"
+        ],
+        "e_competing_or_reference": [
+          "E02.02.01.03"
+        ],
+        "source_links": [
+          "https://www.imageclef.org/node/317",
+          "https://www.kaggle.com/competitions/geolifeclef-2024/overview"
+        ],
+        "evidence_ids": [
+          "P02-SRC-18E",
+          "P02-SRC-18B"
+        ],
+        "phase02_origin": "18",
+        "review_status": "revision_proposed",
+        "change_type": "boundary",
+        "rationale": "官方 GeoLifeCLEF 2024 是物种分布预测竞赛，给定主办方任务和评估对象，应走方法。若指定独立出现数据，保留 GPT 的生态路径。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-18",
+        "m1_disposition": "targeted_source_confirmed",
+        "primary_a": "A10.04.02",
+        "primary_e": "E06.03.01.02",
+        "m1_reason": "2024 官方竞赛页确认预测任务。独立可定位的带地理物种出现记录仍走 A06.03.03/E02.02.01.03。",
+        "additional_evidence_ids": [
+          "M1-GEO"
+        ]
+      }
+    },
+    {
+      "case_id": "P03-19",
+      "phase03": {
+        "case_id": "P03-19",
+        "asset": "BacterAI 生长测量",
+        "gpt_a": "A12.01.02",
+        "gpt_e": "E01.10.01.02",
+        "gpt_rationale": "微生物生长与代谢",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A12.01.02",
+        "trial_e": "E01.10.01.02",
+        "primary_a": "A12.01.02",
+        "primary_e": "E01.10.01.02",
+        "a_competing_or_reference": [
+          "A10.05.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.02.02"
+        ],
+        "source_links": [
+          "https://api.crossref.org/works/10.1038/s41564-023-01376-0",
+          "https://www.nature.com/articles/s41564-023-01376-0"
+        ],
+        "evidence_ids": [
+          "P02-SRC-19",
+          "P02-SRC-19C"
+        ],
+        "phase02_origin": "19",
+        "review_status": "conditional_subset",
+        "change_type": "boundary",
+        "rationale": "独立微生物领域解决基本读出归属；作者论文报道生长测量与自动化能力。限定实验读出时留基础路径，平台能力另编。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-19",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A12.01.02",
+        "primary_e": "E01.10.01.02",
+        "m1_reason": "仅以独立生长测量作实体时保留直接内容；科研自动化性能另走方法。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-20",
+      "phase03": {
+        "case_id": "P03-20",
+        "asset": "LAB-Bench",
+        "gpt_a": "A10.04.02",
+        "gpt_e": "E06.03.01.02",
+        "gpt_rationale": "科学模型能力评测",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。 后续 GPT 指出可能应归 A10.05.01 / E06.03.02.01，需独立复核，不静默改写原结果。",
+        "trial_a": "A10.05.01",
+        "trial_e": "E06.03.02.01",
+        "primary_a": "A10.05.01",
+        "primary_e": "E06.03.02.01",
+        "a_competing_or_reference": [
+          "A10.04.02"
+        ],
+        "e_competing_or_reference": [
+          "E06.03.01.02"
+        ],
+        "source_links": [
+          "https://arxiv.org/abs/2407.10362",
+          "https://export.arxiv.org/api/query?id_list=2407.10362"
+        ],
+        "evidence_ids": [
+          "P02-SRC-20",
+          "P03-SRC-20B"
+        ],
+        "phase02_origin": "20",
+        "review_status": "revision_proposed",
+        "change_type": "rule",
+        "rationale": "基准评价模型在科研工作任务中的推断与作答能力。主归科研 Agent/研究推理；一般模型能力另作参见。题录可证明基准目标，不能推定每道题都运行外部工具。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-20",
+        "m1_disposition": "targeted_source_confirmed",
+        "primary_a": "A10.05.01",
+        "primary_e": "E06.03.02.01",
+        "m1_reason": "论文题录说明交付评测科学生物任务的模型表现。一般模型评测可参见，题录无法确认实际调用工具。",
+        "additional_evidence_ids": [
+          "M1-LAB"
+        ]
+      }
+    },
+    {
+      "case_id": "P03-21",
+      "phase03": {
+        "case_id": "P03-21",
+        "asset": "综合生命科学开放文献语料",
+        "gpt_a": "A00.01.02",
+        "gpt_e": "E00.01.02",
+        "gpt_rationale": "跨领域文献资源",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A00.01.02",
+        "trial_e": "E00.01.02",
+        "primary_a": "A00.01.02",
+        "primary_e": "E00.01.02",
+        "a_competing_or_reference": [],
+        "e_competing_or_reference": [],
+        "source_links": [
+          "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/"
+        ],
+        "evidence_ids": [
+          "P02-SRC-21"
+        ],
+        "phase02_origin": "21",
+        "review_status": "conditional_subset",
+        "change_type": "boundary",
+        "rationale": "Phase 02 的 PMC OA 为滚动跨学科许可汇编，Phase 03 改成综合生命科学语料。须有生命科学过滤、边界及不可拆理由，逐篇许可另验。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-21",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": "A00.01.02",
+        "primary_e": "E00.01.02",
+        "m1_reason": "仅在独立界定的综合生命科学语料成立时保持。未冻结语料清单，需逐篇确定复用范围。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-22",
+      "phase03": {
+        "case_id": "P03-22",
+        "asset": "MIMIC-IV v3.1",
+        "gpt_a": "A07.08.03",
+        "gpt_e": "E03.03.02.03",
+        "gpt_rationale": "综合临床记录",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A07.08.03",
+        "trial_e": "E03.03.02.03",
+        "primary_a": "A07.08.03",
+        "primary_e": "E03.03.02.03",
+        "a_competing_or_reference": [
+          "A07.07.02"
+        ],
+        "e_competing_or_reference": [
+          "E03.03.01.02"
+        ],
+        "source_links": [
+          "https://physionet.org/content/mimiciv/3.1/"
+        ],
+        "evidence_ids": [
+          "P02-SRC-22"
+        ],
+        "phase02_origin": "22",
+        "review_status": "supported_public_metadata",
+        "change_type": "same",
+        "rationale": "PhysioNet v3.1 整体跨住院发病、临床和 ICU。仅 ICU 子单元才以重症主题为主，受控数据未打开。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-22",
+        "m1_disposition": "retain_with_references",
+        "primary_a": "A07.08.03",
+        "primary_e": "E03.03.02.03",
+        "m1_reason": "完整发布为综合临床记录。切片只有可复查定位及范围后才进入重症路径。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-23",
+      "phase03": {
+        "case_id": "P03-23",
+        "asset": "USDA SR Legacy",
+        "gpt_a": "A14.01.01",
+        "gpt_e": "E04.06.01.01",
+        "gpt_rationale": "食品营养成分",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A14.01.01",
+        "trial_e": "E04.06.01.01",
+        "primary_a": "A14.01.01",
+        "primary_e": "E04.06.01.01",
+        "a_competing_or_reference": [
+          "A07.09"
+        ],
+        "e_competing_or_reference": [
+          "E03.05"
+        ],
+        "source_links": [
+          "https://fdc.nal.usda.gov/download-datasets"
+        ],
+        "evidence_ids": [
+          "P02-SRC-23"
+        ],
+        "phase02_origin": "23",
+        "review_status": "supported_public_metadata",
+        "change_type": "rule",
+        "rationale": "USDA SR Legacy 终版发布食品成分，人体营养健康是用途关系；A14 独立后专业范围更清晰。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-23",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A14.01.01",
+        "primary_e": "E04.06.01.01",
+        "m1_reason": "成分记录属于食品直接科学内容。人体摄入和健康结果在解释层优先用参见。",
+        "additional_evidence_ids": [
+          "M1-FOOD"
+        ]
+      }
+    },
+    {
+      "case_id": "P03-24",
+      "phase03": {
+        "case_id": "P03-24",
+        "asset": "四腔心脏疾病虚拟队列",
+        "gpt_a": "A07.04.01",
+        "gpt_e": "E03.02.01.01",
+        "gpt_rationale": "心血管疾病研究",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。 Codex 独立验证尚未确认原报告 v2，原归属仅保留为历史判断，不得作为已确认首选。",
+        "trial_a": null,
+        "trial_e": null,
+        "primary_a": null,
+        "primary_e": null,
+        "a_competing_or_reference": [
+          "A07.04.01",
+          "A04.01"
+        ],
+        "e_competing_or_reference": [
+          "E03.02.01.01",
+          "E01.07.01"
+        ],
+        "source_links": [
+          "https://api.datacite.org/dois/10.5281/zenodo.3890034",
+          "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235145",
+          "https://zenodo.org/api/records/3890034",
+          "https://zenodo.org/api/records/3890034/versions",
+          "https://zenodo.org/api/records/3890034/versions"
+        ],
+        "evidence_ids": [
+          "P02-SRC-24",
+          "P02-SRC-24B",
+          "P02-SRC-24C",
+          "P02-SRC-24D",
+          "P03-SRC-24"
+        ],
+        "phase02_origin": "24",
+        "review_status": "pending_identity",
+        "change_type": "version",
+        "rationale": "Zenodo 3890034 与心衰四腔网格匹配。版本历史仅一条，版本字段为空；期刊与题名检索未把原称 v2 绑定到该 DOI。保留候选及参见。",
+        "leaf_a": null,
+        "leaf_e": null
+      },
+      "m1": {
+        "case_id": "P03-24",
+        "m1_disposition": "identity_open",
+        "primary_a": null,
+        "primary_e": null,
+        "m1_reason": "四腔网格的登记号与原称虚拟队列未完成版本绑定。不得写入猜测版本，保持未归。",
+        "additional_evidence_ids": [
+          "M1-CARDIAC-DOI"
+        ]
+      }
+    },
+    {
+      "case_id": "P03-25",
+      "phase03": {
+        "case_id": "P03-25",
+        "asset": "小鼠原肠胚形成与早期器官发生图谱（E-MTAB-6967）",
+        "gpt_a": "A03.03.02",
+        "gpt_e": "E01.06.01.02",
+        "gpt_rationale": "胚胎发育过程中不同细胞状态及时间变化",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A03.03.02",
+        "trial_e": "E01.06.01.02",
+        "primary_a": "A03.03.02",
+        "primary_e": "E01.06.01.02",
+        "a_competing_or_reference": [
+          "A03.03.04"
+        ],
+        "e_competing_or_reference": [
+          "E01.06.01.04"
+        ],
+        "source_links": [
+          "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967"
+        ],
+        "evidence_ids": [
+          "P03-SRC-25"
+        ],
+        "phase02_origin": null,
+        "review_status": "supported_public_metadata",
+        "change_type": "same",
+        "rationale": "EMBL-EBI E-MTAB-6967 描述小鼠全胚时间序列。按全胚发育。独立器官发生只在可定位器官子资产时优先。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-25",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A03.03.02",
+        "primary_e": "E01.06.01.02",
+        "m1_reason": "全胚多阶段目录支持发育主归。多时间点不证明同个体自然转变，也不构成联合干预。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-26",
+      "phase03": {
+        "case_id": "P03-26",
+        "asset": "RAM Legacy Stock Assessment Database v4.66",
+        "gpt_a": "A08.07.03",
+        "gpt_e": "E04.03.02.02",
+        "gpt_rationale": "渔业资源利用背景的种群评估",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A08.07.03",
+        "trial_e": "E04.03.02.02",
+        "primary_a": "A08.07.03",
+        "primary_e": "E04.03.02.02",
+        "a_competing_or_reference": [
+          "A06.03.01"
+        ],
+        "e_competing_or_reference": [
+          "E02.02.01.01"
+        ],
+        "source_links": [
+          "https://api.datacite.org/dois/10.5281/zenodo.14043031",
+          "https://www.ramlegacy.org/"
+        ],
+        "evidence_ids": [
+          "P03-SRC-26",
+          "P03-SRC-26B"
+        ],
+        "phase02_origin": null,
+        "review_status": "supported_public_metadata",
+        "change_type": "version",
+        "rationale": "具体存档 10.5281/zenodo.14043031 为 2024-11-06 的 4.66 assessment-only。以渔业资源评估作主轴，天然种群动态仍有参见价值。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-26",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A08.07.03",
+        "primary_e": "E04.03.02.02",
+        "m1_reason": "继承证据锁定特定资源评估发布，天然种群趋势可参见。水产养殖与渔业资源评价分开。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-27",
+      "phase03": {
+        "case_id": "P03-27",
+        "asset": "TRY Plant Trait Database Version 7",
+        "gpt_a": "A06.01.03",
+        "gpt_e": "E02.01.01.03",
+        "gpt_rationale": "跨植物类群的生物功能性状及多样性",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。",
+        "trial_a": "A06.01.03",
+        "trial_e": "E02.01.01.03",
+        "primary_a": "A06.01.03",
+        "primary_e": "E02.01.01.03",
+        "a_competing_or_reference": [
+          "A05.01"
+        ],
+        "e_competing_or_reference": [
+          "E01.07.03"
+        ],
+        "source_links": [
+          "https://www.try-db.org/TryWeb/Home.php"
+        ],
+        "evidence_ids": [
+          "P03-SRC-27"
+        ],
+        "phase02_origin": null,
+        "review_status": "supported_public_metadata",
+        "change_type": "version",
+        "rationale": "发布方将 TRY 版本 7 定义为植物性状集合，跨植物的功能性状和多样性可挂参考主题。具体生理机制和生态因果需要另给资产范围。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-27",
+        "m1_disposition": "retain_inherited",
+        "primary_a": "A06.01.03",
+        "primary_e": "E02.01.01.03",
+        "m1_reason": "标准化跨物种植物性状是发布主轴。不能从性状汇编推断生理机制或因果效应。",
+        "additional_evidence_ids": []
+      }
+    },
+    {
+      "case_id": "P03-28",
+      "phase03": {
+        "case_id": "P03-28",
+        "asset": "WAHIS 动物传染病专题记录",
+        "gpt_a": "A08.06.01",
+        "gpt_e": "E04.04.01.01",
+        "gpt_rationale": "动物疾病发生及监测",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。 平台专题资源，未截取固定版本数据集。",
+        "trial_a": "A08.06.01",
+        "trial_e": "E04.04.01.01",
+        "primary_a": null,
+        "primary_e": null,
+        "a_competing_or_reference": [
+          "A07.03"
+        ],
+        "e_competing_or_reference": [
+          "E03.01.03"
+        ],
+        "source_links": [
+          "https://wahis.woah.org/",
+          "https://rr-asia.woah.org/app/uploads/2021/09/wahis.pdf"
+        ],
+        "evidence_ids": [
+          "P03-SRC-28",
+          "P03-SRC-28G"
+        ],
+        "phase02_origin": null,
+        "review_status": "portal_scope_only",
+        "change_type": "boundary",
+        "rationale": "官方 WAHIS 是动物健康信息入口，指定专题没有固定导出、地区/时间口径和记录号。动物疫情目录候选可保留，实例首选待冻结。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-28",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": null,
+        "primary_e": null,
+        "m1_reason": "官方页可确认动物卫生信息系统，仍未定位独立专题导出与版本，不填资源主归。",
+        "additional_evidence_ids": [
+          "M1-WOAH-WAHIS"
+        ]
+      }
+    },
+    {
+      "case_id": "P03-29",
+      "phase03": {
+        "case_id": "P03-29",
+        "asset": "GenomeTrakr 食品来源病原体记录",
+        "gpt_a": "A14.02.01",
+        "gpt_e": "E04.06.02.01",
+        "gpt_rationale": "食品安全相关病原体基因组及来源信息",
+        "gpt_caution": "原报告归属模拟，未重新核验资产内容及版本。 平台专题资源，未截取固定版本数据集。",
+        "trial_a": "A14.02.01",
+        "trial_e": "E04.06.02.01",
+        "primary_a": null,
+        "primary_e": null,
+        "a_competing_or_reference": [
+          "A12.01"
+        ],
+        "e_competing_or_reference": [
+          "E01.10.01"
+        ],
+        "source_links": [
+          "https://www.fda.gov/food/whole-genome-sequencing-wgs-program/genometrakr-network"
+        ],
+        "evidence_ids": [
+          "P03-SRC-29"
+        ],
+        "phase02_origin": null,
+        "review_status": "program_scope_only",
+        "change_type": "boundary",
+        "rationale": "FDA 描述 GenomeTrakr 食源监测网络。只有来源明确限定为食品且有固定查询结果的子集才套用路径，不能以整个网络代替该资产。",
+        "leaf_a": true,
+        "leaf_e": true
+      },
+      "m1": {
+        "case_id": "P03-29",
+        "m1_disposition": "asset_subset_open",
+        "primary_a": null,
+        "primary_e": null,
+        "m1_reason": "官方证据指向监测计划，不提供固定子集的发布清单。仅保留食品来源筛选需求。",
+        "additional_evidence_ids": []
+      }
+    }
+  ]
+}

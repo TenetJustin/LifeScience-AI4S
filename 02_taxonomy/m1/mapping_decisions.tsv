@@ -1,0 +1,24 @@
+a_node_id	e_node_id	relation	disposition	reason
+A01.04.01	E01.02.01.03	overlaps	retain_change	共有基因调控网络；单一元件和非基因联合网络不能推出双向包含。
+A02.01.01	E01.02.02.01	overlaps	retain_change	共同部分是 RNA 结构与功能关联；一般核酸物化测量与表达调控端点需分别限定。
+A02.01.03	E01.02.02.03	overlaps	retain_change	共有表达读出；按组织和细胞状态编的单元存在其他 E 路径。
+A02.05.02	E01.03.03	overlaps	retain_change	共有小分子探针的物理作用；大分子探针和无探针的互作不互含。
+A03.02.03	E01.05.02.05	broader_than	reframe_after_split	修订后 E 限定两个以上独立处理轴且直接输出细胞响应，落在 A 的处理与响应范围之内；未处理动态已迁至单独节点。
+A03.04.03	E01.06.02.03	overlaps	retain_change	共有多细胞系统的多组学动态；没有组织或多细胞语境的测量可能保留 A。
+A05.01.02	E01.07.03.02	broader_than	reframe_after_split	M1 的 E 限定整体植物的发育和繁殖功能，A 仍覆盖特有细胞和器官层次；独立分化与形成见 E01.06。
+A12.04.03	E02.02.02.03	overlaps	retain_change	共有宿主环境关联的群落过程；专病或者生产结局需要 E 的其他主轨路径。
+A07.06.01	E03.02.03.01	overlaps	retain_change	共有生殖阶段或妇产过程；不依赖特定阶段的生殖研究须逐项定位。
+A13.04.02	E03.04.04.02	overlaps	retain_change	共同范围是直接针对药品质量或稳定性的成果；独立通用制造评价留其他 E 路径。
+A08.02.02	E04.02.01.03	overlaps	retain_change	以生产性状为目标的园艺生理重叠；无园艺产出端点的自然生理资料有不同主轨。
+A09.06.01	E05.04.02	overlaps	retain_change	环境修复目标明确时有共同范围；纯制造资源化的目标既可能无环境评价也可能落其他类。
+A01.04.02	E01.02.01.04	overlaps	conditional_proposal	表达和调控关联的染色质三维结构与 A 重叠；没有功能语境的空间重建不能据标题认定等价。
+A01.04.03	E01.02.01.05	overlaps	conditional_proposal	DNA 和组蛋白修饰有重叠；E 的表观遗传表述需细分其他调控状态后才能认定严格包含。
+A02.03.03	E01.04.02	equivalent	conditional_proposal	候选同范围仅限相互对应的分子构象变化与动力学本身，并排除方法性能；须以审查实例核定边界。
+A03.02.01	E01.05.02.01	equivalent	conditional_proposal	候选同范围限定为细胞层级周期、衰老和死亡现象；排除整体年龄结果与单纯方法评估。
+A03.02.02	E01.05.02.02	equivalent	conditional_proposal	候选同范围限定直接测量或解释细胞通信与信号调控，不扩展到一般自发状态演变。
+A05.02.03	E01.07.04.03		hold	待用实际发布单位区分多个动物类群综合图谱与具有明确比较假设的资源，同名不证明相同外延。
+A08.06.03	E04.04.02	overlaps	conditional_proposal	共有动物诊疗、防疫及动物比较证据；以人类健康终点为主的比较医学可能转轨。
+A08.04.03	E04.05.02	overlaps	conditional_proposal	以农业生产系统优化为主的交付重叠；描述精准监测或可持续性却无优化设计时仍需复核。
+A09.01.01	E05.01.02	overlaps	conditional_proposal	只对人工工程评价对象的数据范围提出重叠；设计元件资料与系统评价需按交付边界分别判定。
+A09.04.03	E05.03.02	overlaps	conditional_proposal	围绕材料本体及生物界面性质的记录有共同范围；同时面向具体组织或临床结局的资产不能直接推定相同。
+A10.06.03	E06.04.02	overlaps	conditional_proposal	独立质量与复用方法评估之间有交叉；政策文本、本体事实内容和方法效果未必同范围。
