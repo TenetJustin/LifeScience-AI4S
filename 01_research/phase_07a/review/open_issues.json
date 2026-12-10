@@ -1,0 +1,131 @@
+{
+  "scope": "归档已记录的问题、裁决和证据边界。状态为归档时的原研究状态。",
+  "field_findings": [
+    {
+      "id": "ev-0059",
+      "fixture_id": "openneuro_internal",
+      "field_target": {
+        "record_type": "access_policy",
+        "record_id": "pol-on-asset",
+        "pointer": "/licenses"
+      },
+      "state": "conflict",
+      "note": "同标签下的两个资产层声明不一致。",
+      "resolution": {
+        "decision": "excluded_from_release",
+        "rationale": "两条声明指向同发行标签所携文件，权利主体与覆盖范围未获确认；开放元数据不授权训练或再分发。"
+      },
+      "raw": [
+        "CC0",
+        "PDDL v1.0"
+      ],
+      "source_ids": [
+        "onpin",
+        "onreadpin"
+      ],
+      "included_as_release_value": false
+    },
+    {
+      "id": "ev-0060",
+      "fixture_id": "openneuro_internal",
+      "field_target": {
+        "record_type": "dataset",
+        "record_id": "ds-openneuro-balloon",
+        "pointer": "/scale"
+      },
+      "state": "missing",
+      "note": "本次读取的 DataCite sizes 为空，未读取文件清单。",
+      "resolution": null,
+      "raw": null,
+      "source_ids": [
+        "onapi"
+      ],
+      "included_as_release_value": false
+    },
+    {
+      "id": "ev-0061",
+      "fixture_id": "openneuro_internal",
+      "field_target": {
+        "record_type": "dataset",
+        "record_id": "ds-openneuro-balloon",
+        "pointer": "/ai_uses"
+      },
+      "state": "insufficient",
+      "note": "Phase 05 仅提供候选任务；来源没有这个用途的实际验证。",
+      "resolution": null,
+      "raw": null,
+      "source_ids": [],
+      "included_as_release_value": false
+    },
+    {
+      "id": "ev-0062",
+      "fixture_id": "openneuro_internal",
+      "field_target": {
+        "record_type": "dataset",
+        "record_id": "ds-openneuro-balloon",
+        "pointer": "/quality"
+      },
+      "state": "pending",
+      "note": "README 提到 QA 的发布修订，尚无本次可复现的质量指标。",
+      "resolution": null,
+      "raw": null,
+      "source_ids": [],
+      "included_as_release_value": false
+    },
+    {
+      "id": "ev-0063",
+      "fixture_id": "openneuro_internal",
+      "field_target": {
+        "record_type": "dataset",
+        "record_id": "ds-openneuro-balloon",
+        "pointer": "/research_context/developmental_stages"
+      },
+      "state": "not_applicable",
+      "note": "测试记录描述任务 fMRI，未以发育阶段为其公开元数据范围。",
+      "resolution": null,
+      "raw": null,
+      "source_ids": [],
+      "included_as_release_value": false
+    },
+    {
+      "id": "ev-0213",
+      "fixture_id": "biostudies_internal",
+      "field_target": {
+        "record_type": "dataset",
+        "record_id": "ds-emtab-mouse-gastrulation",
+        "pointer": "/research_context/developmental_stages"
+      },
+      "state": "unavailable",
+      "note": "Phase 05 指出 HCA 项目标签与胚胎描述可能冲突。当前 HCA dcp49 项目端点返回 404，无法复核该标签。BioStudies 仅发布独立支持的日龄时窗，不将 HCA adult 或具体术语补入。",
+      "resolution": null,
+      "raw": null,
+      "source_ids": [
+        "hca"
+      ],
+      "included_as_release_value": false
+    }
+  ],
+  "external_dependencies": [
+    {
+      "id": "MERGE-01",
+      "state": "awaiting_external_input",
+      "issue": "正式 A/E 分类树、编码与全量正式数据类型目录。",
+      "basis": "Phase 07-A 仅实现独立 classification 字段，Phase 05 V0.1/V0.2 为候选来源。",
+      "gate": "等待 Phase 03 正式版本及 Phase 05 核证成果后再建立挂载映射。"
+    },
+    {
+      "id": "MERGE-02",
+      "state": "unverified_in_phase07a",
+      "issue": "真实资源完整载荷、专业格式原生验证、持续访问和逐用途授权。",
+      "basis": "源样例验证为元数据/证据/关系；存在访问和权利证据空缺。",
+      "gate": "使用对应专业规范和记录作用范围另行审查。"
+    },
+    {
+      "id": "MERGE-03",
+      "state": "no_historical_snapshot",
+      "issue": "Phase 07-A 内部中间草稿未形成独立保存版本。",
+      "basis": "已留存的正式归档是 0.1.0，存在原始工作脚本与决策记录。",
+      "gate": "可回查实现轨迹，外部合并不应把归档版号理解为 Schema 变更。"
+    }
+  ]
+}

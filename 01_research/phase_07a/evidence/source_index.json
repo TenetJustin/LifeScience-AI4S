@@ -1,0 +1,2588 @@
+{
+  "index_version": "1.1.0-public",
+  "source_id_basis": "历史抓取文件的短标识，作用域限此包。",
+  "receipt_count": 132,
+  "exact_body_count": 97,
+  "sources": {
+    "bids": {
+      "receipt": {
+        "url": "https://bids-specification.readthedocs.io/en/stable/",
+        "status": 200,
+        "resolved_url": "https://bids-specification.readthedocs.io/en/stable/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "42674fffccdf05394c1ab122b7c72a6707b08bccbe909ea7bc9b05071218b400",
+        "bytes": 44758
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "bids",
+          "applicable_version": "1.11.2",
+          "locator": "Stable documentation title",
+          "verified_excerpt": "Brain Imaging Data Structure 1.11.2"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/bids.raw"
+    },
+    "bidsd": {
+      "receipt": {
+        "url": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html",
+        "status": 200,
+        "resolved_url": "https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "4b58e4be156345eb541c1e912a30274c1600dea573222a62190e41adaaa9a5dd",
+        "bytes": 73432
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "bids",
+          "applicable_version": "1.11.2",
+          "locator": "dataset_description.json and derivatives",
+          "verified_excerpt": "BIDSVersion REQUIRED"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/bidsd.raw"
+    },
+    "bidsdoc": {
+      "receipt": {
+        "url": "https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html",
+        "status": 200,
+        "resolved_url": "https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "19d3bd1658c7b3518e054d13944accd77f2cc29259cde96b6238ab7c2b84519c",
+        "bytes": 417042
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "bids",
+          "applicable_version": "1.11.2",
+          "locator": "MRI sidecar, RepetitionTime",
+          "verified_excerpt": "RepetitionTime"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/bidsdoc.raw"
+    },
+    "bidsold": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/bids-standard/bids-specification/v1.0.0/src/03-modality-agnostic-files.md",
+        "status": 404,
+        "resolved_url": "https://raw.githubusercontent.com/bids-standard/bids-specification/v1.0.0/src/03-modality-agnostic-files.md",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+        "bytes": 14
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "bidstag": {
+      "receipt": {
+        "url": "https://api.github.com/repos/bids-standard/bids-specification/git/ref/tags/v1.0.0",
+        "status": 404,
+        "resolved_url": "https://api.github.com/repos/bids-standard/bids-specification/git/ref/tags/v1.0.0",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "e2e3c64edab172132f77ce89a0e8c190db1cd30936a096344f45893bd5b75f8a",
+        "bytes": 114
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "bidstags": {
+      "receipt": {
+        "url": "https://api.github.com/repos/bids-standard/bids-specification/tags?per_page=100",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/bids-standard/bids-specification/tags?per_page=100",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:51:57+00:00",
+        "client_exit": 0,
+        "sha256": "a4392fac33a204453726822c208a04c5f378e10e331bdf79547897119341620a",
+        "bytes": 34360
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/bidstags.raw"
+    },
+    "biopublication": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30787436%20AND%20SRC%3AMED&format=json",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30787436%20AND%20SRC%3AMED&format=json",
+        "content_type": "application/json;charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:38:33+00:00",
+        "client_exit": 0,
+        "sha256": "0497615affdc4354dfb945d81a4c21dd37c86d77163a50a819aa712606783bc8",
+        "bytes": 1316
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "biostudies_internal",
+        "biostudies_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/biopublication.raw"
+    },
+    "biosamples": {
+      "receipt": {
+        "url": "https://bioschemas.org/profiles/Sample/0.2-DRAFT",
+        "status": 404,
+        "resolved_url": "https://bioschemas.org/profiles/Sample/0.2-DRAFT",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "4f0c754ae3bd0f33552a4e3b7bcb556c487d90812aa02f5dc267874ab3396358",
+        "bytes": 16977
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "bioschemas": {
+      "receipt": {
+        "url": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+        "status": 200,
+        "resolved_url": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "77d9f01a45f5ed4895d593aa35199142c8f1925614310f5ebf32928cb4fc35fd",
+        "bytes": 128614
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "bioschemas",
+          "applicable_version": "Dataset 1.0-RELEASE",
+          "locator": "Version header and full specification",
+          "verified_excerpt": "1.0-RELEASE (12 July 2022)"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/bioschemas.raw"
+    },
+    "biosprofiles": {
+      "receipt": {
+        "url": "https://bioschemas.org/profiles/",
+        "status": 200,
+        "resolved_url": "https://bioschemas.org/profiles/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:18+00:00",
+        "client_exit": 0,
+        "sha256": "bf82b827c2bbc6fce546321346deab3b4ef3f9586809bf28630517c26caa7999",
+        "bytes": 159365
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/biosprofiles.raw"
+    },
+    "biostudy": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+        "content_type": "application/json;charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "a032a92f4c43204bd4c23b10956e6b4e11882988c5baa8cf38ef08af4343644b",
+        "bytes": 34192
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "biostudies_internal",
+        "biostudies_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/biostudy.raw"
+    },
+    "cc0": {
+      "receipt": {
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "status": 200,
+        "resolved_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "ead3ed533e9a2e2a9db04dac3ce360d769996092ebe533232026f961fd9fdf55",
+        "bytes": 32981
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/cc0.raw"
+    },
+    "ccby": {
+      "receipt": {
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "status": 200,
+        "resolved_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2",
+        "bytes": 49500
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/ccby.raw"
+    },
+    "chick": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-99aa-2f8b6cf95f2e",
+        "status": 404,
+        "resolved_url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-99aa-2f8b6cf95f2e",
+        "content_type": "text/plain",
+        "retrieved_at": "2026-12-10T10:38:30+00:00",
+        "client_exit": 0,
+        "sha256": "dee6b953279beaa8e524baaa1cf528a8ac97fffc600da97d56c2adf55d9b7fe1",
+        "bytes": 27
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "cl": {
+      "receipt": {
+        "url": "https://api.github.com/repos/obophenotype/cell-ontology/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/obophenotype/cell-ontology/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "3f4d8f8decfa049bc318dac9efb771339d1c7780d3335b2e8ac94631653d8d11",
+        "bytes": 103930
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "cl",
+          "applicable_version": "v2026-11-13",
+          "locator": "Release API tag_name",
+          "verified_excerpt": "v2026-11-13"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/cl.raw"
+    },
+    "clhome": {
+      "receipt": {
+        "url": "https://obophenotype.github.io/cell-ontology/",
+        "status": 200,
+        "resolved_url": "https://obophenotype.github.io/cell-ontology/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "f60aa457ad0c0ce010ecf1589e17abfd6a9ff457696c936e41f334d43e70d872",
+        "bytes": 23992
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "cl",
+          "applicable_version": "v2026-11-13",
+          "locator": "Cell Ontology overview",
+          "verified_excerpt": "cell types"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/clhome.raw"
+    },
+    "datacite": {
+      "receipt": {
+        "url": "https://schema.datacite.org/",
+        "status": 200,
+        "resolved_url": "https://schema.datacite.org/",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "874e5c1d87ed92cf8072109a0d690094ff123ee31377e967ac950529894f5e59",
+        "bytes": 6278
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "datacite",
+          "applicable_version": "4.7",
+          "locator": "Schema landing",
+          "verified_excerpt": "Schema 4.7"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/datacite.raw"
+    },
+    "dc46": {
+      "receipt": {
+        "url": "https://schema.datacite.org/meta/kernel-4.6/",
+        "status": 200,
+        "resolved_url": "https://schema.datacite.org/meta/kernel-4.6/",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "f6dbdb7cfc9bacade4487f91ebcff1a83fd1936576a62b8411c1da2f33ca0477",
+        "bytes": 6895
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dc46.raw"
+    },
+    "dc47": {
+      "receipt": {
+        "url": "https://schema.datacite.org/meta/kernel-4.7/",
+        "status": 200,
+        "resolved_url": "https://schema.datacite.org/meta/kernel-4.7/",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "a0a3dc12e8ec1464ffc78d722a38ed6fcb46706b0b942f6cf64c51c8ec6a6d40",
+        "bytes": 7004
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "datacite",
+          "applicable_version": "4.7",
+          "locator": "Release header and documentation",
+          "verified_excerpt": "Released 3 Mar 2026"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dc47.raw"
+    },
+    "dcat": {
+      "receipt": {
+        "url": "https://www.w3.org/TR/vocab-dcat-3/",
+        "status": 200,
+        "resolved_url": "https://www.w3.org/TR/vocab-dcat-3/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+        "bytes": 664822
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "dcat",
+          "applicable_version": "DCAT 3",
+          "locator": "W3C recommendation header, §§ 6, 11–12",
+          "verified_excerpt": "2024-08-22"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dcat.raw"
+    },
+    "dclatest": {
+      "receipt": {
+        "url": "https://schema.datacite.org/meta/kernel-4.7/doc/DataCite-MetadataKernel_v4.7.pdf",
+        "status": 404,
+        "resolved_url": "https://schema.datacite.org/meta/kernel-4.7/doc/DataCite-MetadataKernel_v4.7.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "04bbabcc6905484cfed0121c6589244087bbc9653904018777f64da9480783e0",
+        "bytes": 578
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "dcversiondoc": {
+      "receipt": {
+        "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/introduction/version-update",
+        "status": 200,
+        "resolved_url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/introduction/version-update/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:51:57+00:00",
+        "client_exit": 0,
+        "sha256": "1926f0314baec30c29cf69156fb9d9c55c5e2a950bb5bb7ad6ae33e9e98d7d47",
+        "bytes": 13962
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "datacite",
+          "applicable_version": "4.7",
+          "locator": "Version update, new subproperties",
+          "verified_excerpt": "relationTypeInformation"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dcversiondoc.raw"
+    },
+    "dcx": {
+      "receipt": {
+        "url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+        "status": 200,
+        "resolved_url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+        "content_type": "application/xml",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "be878f9afddeb677ec4cd274233de0c328246748305d9f58ee78352714412522",
+        "bytes": 42747
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "datacite",
+          "applicable_version": "4.7",
+          "locator": "XML XSD: resource/xs:all",
+          "verified_excerpt": "name=\"publicationYear\""
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dcx.raw"
+    },
+    "dcx46": {
+      "receipt": {
+        "url": "https://schema.datacite.org/meta/kernel-4.6/metadata.xsd",
+        "status": 200,
+        "resolved_url": "https://schema.datacite.org/meta/kernel-4.6/metadata.xsd",
+        "content_type": "application/xml",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "11341a599b41edd0f92145df8863d43e9067c6aea9ed6fcd549d1340ace0c522",
+        "bytes": 42288
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dcx46.raw"
+    },
+    "dwc": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/terms/",
+        "status": 200,
+        "resolved_url": "https://dwc.tdwg.org/terms/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+        "bytes": 624320
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "darwin-core",
+          "applicable_version": "List of Terms 2026-10-13 / occurrenceStatus term 2026-05-26",
+          "locator": "Quick Reference Guide terms",
+          "verified_excerpt": "occurrenceStatus"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dwc.raw"
+    },
+    "dwchist": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/changes/",
+        "status": 404,
+        "resolved_url": "https://dwc.tdwg.org/changes/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+        "bytes": 9379
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "dwcl": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/list/",
+        "status": 200,
+        "resolved_url": "https://dwc.tdwg.org/list/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "e9a88fa529742125a96ca3959158a0c296a25182225d5cf3821e9249d282668b",
+        "bytes": 1145746
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "darwin-core",
+          "applicable_version": "List of Terms 2026-10-13 / occurrenceStatus term 2026-05-26",
+          "locator": "List of Terms header and occurrenceStatus term",
+          "verified_excerpt": "2026-10-13"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dwcl.raw"
+    },
+    "dwcocc": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/oc/",
+        "status": 404,
+        "resolved_url": "https://dwc.tdwg.org/oc/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+        "bytes": 9379
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "dwcstatus": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/terms/#dwc:occurrenceStatus",
+        "status": 200,
+        "resolved_url": "https://dwc.tdwg.org/terms/#dwc:occurrenceStatus",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+        "bytes": 624320
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "darwin-core",
+          "applicable_version": "List of Terms 2026-10-13 / occurrenceStatus term 2026-05-26",
+          "locator": "dwc:occurrenceStatus term and notes",
+          "verified_excerpt": "detected and notDetected"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/dwcstatus.raw"
+    },
+    "dwcv": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/termlist/",
+        "status": 404,
+        "resolved_url": "https://dwc.tdwg.org/termlist/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+        "bytes": 9379
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "dwcversion": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/list/2026-10-13/",
+        "status": 404,
+        "resolved_url": "https://dwc.tdwg.org/list/2026-10-13/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+        "bytes": 9379
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "dwcvocab": {
+      "receipt": {
+        "url": "https://dwc.tdwg.org/occurrence/",
+        "status": 404,
+        "resolved_url": "https://dwc.tdwg.org/occurrence/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+        "bytes": 9379
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "ebiarsa": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/help/how-to-submit",
+        "status": 404,
+        "resolved_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/help/how-to-submit",
+        "content_type": "text/html;charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "259a49905960a17828f26e8fb9e0eaa937c6d3947999118b67319405be9dd375",
+        "bytes": 14751
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "edam": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/edamontology/edamontology/main/EDAM_dev.owl",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/edamontology/edamontology/main/EDAM_dev.owl",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "629b53b9f7bd4a5a9ba3dcee43eeb4cdad7595567e6cc20237d1ff78221c4249",
+        "bytes": 3425001
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/edam.raw"
+    },
+    "edamasset": {
+      "receipt": {
+        "url": "https://github.com/edamontology/edamontology/releases/download/1.25.20260626T1230Z/EDAM.owl",
+        "status": 200,
+        "resolved_url": "https://github.com/edamontology/edamontology/releases/download/1.25.20260626T1230Z/EDAM.owl",
+        "content_type": "application/octet-stream",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "278c5e606004c872311cd9d9d385eb578f01c1a3a38cb9ebeaa5e125e818ecc8",
+        "bytes": 3475749,
+        "resolved_url_published_as": "canonical_request_url"
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "edam",
+          "applicable_version": "1.25.20260626T1230Z",
+          "locator": "Ontology header and idspace branches",
+          "verified_excerpt": "http://edamontology.org/EDAM_1.25-20260626T1230Z"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/edamasset.raw"
+    },
+    "edambody": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/edamontology/edamontology/1.25.20260626T1230Z/EDAM_dev.owl",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/edamontology/edamontology/1.25.20260626T1230Z/EDAM_dev.owl",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "629b53b9f7bd4a5a9ba3dcee43eeb4cdad7595567e6cc20237d1ff78221c4249",
+        "bytes": 3425001
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/edambody.raw"
+    },
+    "edamhome": {
+      "receipt": {
+        "url": "https://edamontology.org/page",
+        "status": 200,
+        "resolved_url": "https://edamontology.org/page",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "c26b57001e12969d071eab1fb42b7d00b1a6eb7f508ca73724612c0e4d2e8a27",
+        "bytes": 17145
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/edamhome.raw"
+    },
+    "edampin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/edamontology/edamontology/1.25.20260626T1230Z/EDAM.owl",
+        "status": 404,
+        "resolved_url": "https://raw.githubusercontent.com/edamontology/edamontology/1.25.20260626T1230Z/EDAM.owl",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:18+00:00",
+        "client_exit": 0,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+        "bytes": 14
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "edamr": {
+      "receipt": {
+        "url": "https://api.github.com/repos/edamontology/edamontology/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/edamontology/edamontology/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "9877267dbe4b023c8ccc4a586e689058bf664ac2220630e14f02519a4edcc063",
+        "bytes": 11122
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "edam",
+          "applicable_version": "1.25.20260626T1230Z",
+          "locator": "Release tag and official download",
+          "verified_excerpt": "1.25.20260626T1230Z"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/edamr.raw"
+    },
+    "eml": {
+      "receipt": {
+        "url": "https://eml.ecoinformatics.org/schema/",
+        "status": 200,
+        "resolved_url": "https://eml.ecoinformatics.org/schema/",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "eea6ea691bd9966c8472905232a4e483f08b5892b142774b6a44c4b61f92edef",
+        "bytes": 492
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/eml.raw"
+    },
+    "emlds": {
+      "receipt": {
+        "url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+        "status": 200,
+        "resolved_url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "1185d00a58be190326e1cbb6d3df65538b757564d1fcfe3c899c287ab4bfc7b4",
+        "bytes": 569786
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "eml",
+          "applicable_version": "2.2.0",
+          "locator": "Dataset module model",
+          "verified_excerpt": "intellectualRights"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlds.raw"
+    },
+    "emlmain": {
+      "receipt": {
+        "url": "https://eml.ecoinformatics.org/",
+        "status": 200,
+        "resolved_url": "https://eml.ecoinformatics.org/",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "434ed8b40bc3728b7270dadeb8b1996fdf266b5b28a8883b5aa3bc751ea1613b",
+        "bytes": 50728
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlmain.raw"
+    },
+    "emlr": {
+      "receipt": {
+        "url": "https://api.github.com/repos/NCEAS/eml/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/NCEAS/eml/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "73b2b7c6dadfcbb34ba30203aa1c61a9c14dbe47b316e0b4c57a25b76566d6de",
+        "bytes": 12098
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "eml",
+          "applicable_version": "2.2.0",
+          "locator": "GitHub release tag",
+          "verified_excerpt": "RELEASE_EML_2_2_0"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlr.raw"
+    },
+    "emlroot": {
+      "receipt": {
+        "url": "https://eml.ecoinformatics.org/schema/eml_xsd.html",
+        "status": 200,
+        "resolved_url": "https://eml.ecoinformatics.org/schema/eml_xsd.html",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "020602bca1472ac58dfbb247dc9eda4a1213d17f374e5e9227aa860f45df8d48",
+        "bytes": 283927
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlroot.raw"
+    },
+    "emlrootpin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml.xsd",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml.xsd",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "031c5652982cca98b203eae3311739dd531c636cb3fa8eb6e17cb85176d1f004",
+        "bytes": 22368
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "eml",
+          "applicable_version": "2.2.0",
+          "locator": "eml root attributes and namespace",
+          "verified_excerpt": "packageId"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlrootpin.raw"
+    },
+    "emlrroot": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/eml.xsd",
+        "status": 404,
+        "resolved_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/eml.xsd",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:18+00:00",
+        "client_exit": 0,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+        "bytes": 14
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "emltree": {
+      "receipt": {
+        "url": "https://api.github.com/repos/NCEAS/eml/git/trees/RELEASE_EML_2_2_0?recursive=1",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/NCEAS/eml/git/trees/RELEASE_EML_2_2_0?recursive=1",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:49+00:00",
+        "client_exit": 0,
+        "sha256": "20009343496a153ca7f0a8d5550280a47c3bf4fa44bd8201b9bdec0a4d1ccd09",
+        "bytes": 331395
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emltree.raw"
+    },
+    "emlx": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/eml-dataset.xsd",
+        "status": 404,
+        "resolved_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/eml-dataset.xsd",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:18+00:00",
+        "client_exit": 0,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+        "bytes": 14
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "emlxpin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml-dataset.xsd",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml-dataset.xsd",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "d376054e440663adf5fbc35b536db2bd59f1d5fa664b943bff92b4c78cd35060",
+        "bytes": 28001
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/emlxpin.raw"
+    },
+    "ena": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/ena/submit/sra/#home",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/ena/submit/sra/#home",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "3f2e0c92a626dee89b81e5083431ed687869b9a9c7e094a0ab90476acab84932",
+        "bytes": 51459
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/ena.raw"
+    },
+    "fair": {
+      "receipt": {
+        "url": "https://www.nature.com/articles/sdata201618",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/sdata201618",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "c6fd24793beec20f5a450f602939dfd3c762e4d2e27c0102e1c3124f9a61967c",
+        "bytes": 451899,
+        "resolved_url_published_as": "canonical_request_url"
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "fair",
+          "applicable_version": "2016 原则论文",
+          "locator": "Box 2 The FAIR Guiding Principles; DOI 10.1038/sdata.2016.18",
+          "verified_excerpt": "The FAIR Guiding Principles"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/fair.raw"
+    },
+    "fair2": {
+      "receipt": {
+        "url": "https://www.go-fair.org/fair-principles/",
+        "status": 202,
+        "resolved_url": "https://www.go-fair.org/fair-principles/",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "481858af9f73e22172fdb54bd3b1c7065e96c10e743c0156a4bc1f9d05588612",
+        "bytes": 186
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "fgedmiame": {
+      "receipt": {
+        "url": "https://www.fged.org/projects/miame/",
+        "status": 200,
+        "resolved_url": "https://www.fged.org/projects/miame/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "5a72cad25c486d1fa2f7ed362e9a2979a14b3b2451c1f40ebceae3d82acfb471",
+        "bytes": 136421
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "miame",
+          "applicable_version": "2001 original paper",
+          "locator": "FGED checklist six elements",
+          "verified_excerpt": "The six most critical elements contributing towards MIAME"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/fgedmiame.raw"
+    },
+    "fgedmiame2": {
+      "receipt": {
+        "url": "https://www.fged.org/projects/miame",
+        "status": 200,
+        "resolved_url": "https://www.fged.org/projects/miame",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "2e869ab206f248415056c142c6d46da1143945c83a2649d0842b5b5795793e82",
+        "bytes": 136507
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/fgedmiame2.raw"
+    },
+    "gbif": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "a7a2f051b3c536f849b894355fe7d5a3dada33642396f9260bd9c20a8fc80d6a",
+        "bytes": 33055
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbif.raw"
+    },
+    "gbifeml": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e/document",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e/document",
+        "content_type": "application/xml",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "0922fff124d11e4ac8b18f45e67b8e633a187665cf4e8b7a3c2e0ca7ae99892a",
+        "bytes": 31613
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbifeml.raw"
+    },
+    "gbifocc": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=4fa7b334-ce0d-4e88-aaae-2e0c138d049e&limit=1",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/occurrence/search?dataset_key=4fa7b334-ce0d-4e88-aaae-2e0c138d049e&limit=1",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:32:25+00:00",
+        "client_exit": 0,
+        "sha256": "686853f46f397aa99b1ade410e914776aa76433c8f24aa948524f07b4c99caf3",
+        "bytes": 5169
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbifocc.raw"
+    },
+    "gbifone": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/occurrence/1195119796",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/occurrence/1195119796",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "37f07e76bf6929750f863867e3a14f1b4a0e7c34087350fa0741c274a1997dca",
+        "bytes": 5082
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbifone.raw"
+    },
+    "gbiforg": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/organization/e2e717bf-551a-4917-bdc9-4fa0f342c530",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/organization/e2e717bf-551a-4917-bdc9-4fa0f342c530",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "2b8aac21a529009474318975bc7e6efd395402bd9da916c1fe7ca10c07aaa6b5",
+        "bytes": 2256
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbiforg.raw"
+    },
+    "gbifreq": {
+      "receipt": {
+        "url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+        "status": 403,
+        "resolved_url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+        "content_type": "text/html; charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "bde938135fce8744a18153f89984460a4f6be41f6371eedea5f05cd7aa89dc6b",
+        "bytes": 5967
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "gbiftaxon": {
+      "receipt": {
+        "url": "https://api.gbif.org/v1/species/2489133",
+        "status": 200,
+        "resolved_url": "https://api.gbif.org/v1/species/2489133",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "cc311cbea9328270bbfab9fa171e33c43c9d4ca9f370617bbc86ce2e3bc8a2fb",
+        "bytes": 1010
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "ebird_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gbiftaxon.raw"
+    },
+    "geo": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5620",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5620",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "f5fb9b838f3f000d7c4356cebb55c34db381c9ded22a0dc72923f62b048a40c2",
+        "bytes": 21513
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "geoalt": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5630",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5630",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "e3ad4012cdc33bf2123fde06203db75c8365d2e3b9dfe0f68eaeb261e4edb67f",
+        "bytes": 21513
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "geomin": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html?report=objectonly",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html?report=objectonly",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "d8b601bdf5b7d7bae8849a092e5c49b3a35490f15974b11b7fe1680ab053a148",
+        "bytes": 21550
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "geomin2": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html?phase07a=1",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html?phase07a=1",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "b8eccabcabcce9e15b768f1256ea06439ee606c4bb220b3911919b21e9bef81a",
+        "bytes": 21511
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "go": {
+      "receipt": {
+        "url": "https://current.geneontology.org/ontology/go-basic.obo",
+        "status": 200,
+        "resolved_url": "https://current.geneontology.org/ontology/go-basic.obo",
+        "content_type": "text/obo",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+        "bytes": 32227785
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "go",
+          "applicable_version": "releases/2026-07-26 (go-basic)",
+          "locator": "OBO header and term stanzas",
+          "verified_excerpt": "data-version: releases/2026-07-26"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/go.raw"
+    },
+    "gohome": {
+      "receipt": {
+        "url": "https://geneontology.org/docs/go-ontology/",
+        "status": 404,
+        "resolved_url": "https://geneontology.org/docs/go-ontology/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "1731821c7bbafae5107dff55e82ed379f7d87e93db6cb5f1befc32f21cabb5c6",
+        "bytes": 15334
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "gohome2": {
+      "receipt": {
+        "url": "https://geneontology.org/docs/ontology-documentation/",
+        "status": 200,
+        "resolved_url": "https://geneontology.org/docs/ontology-documentation/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "1566fd2bb79fa35dd159571acc83434dbd9cdb90d182493d3b8280015f770469",
+        "bytes": 29139
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "go",
+          "applicable_version": "releases/2026-07-26 (go-basic)",
+          "locator": "Ontology Documentation",
+          "verified_excerpt": "molecular function"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/gohome2.raw"
+    },
+    "hca": {
+      "receipt": {
+        "url": "https://service.azul.data.humancellatlas.org/index/projects/1defdada-a365-44ad-9b29-443b06bd11d6?catalog=dcp49",
+        "status": 404,
+        "resolved_url": "https://service.azul.data.humancellatlas.org/index/projects/1defdada-a365-44ad-9b29-443b06bd11d6?catalog=dcp49",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "e21b795352b7e5fa65e3a71a7f4d163adf370ad2f19eb5f3f95d3920f0d5879b",
+        "bytes": 111
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "biostudies_internal"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/hca.raw"
+    },
+    "hcab": {
+      "receipt": {
+        "url": "https://api.cellxgene.cziscience.com/curation/v1/collections",
+        "status": 200,
+        "resolved_url": "https://api.cellxgene.cziscience.com/curation/v1/collections",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:26+00:00",
+        "client_exit": 0,
+        "sha256": "ca68527332e21628ac5d2fa4814b7c7250929f7bb42f1f0bce0ded5f3ca29ff1",
+        "bytes": 3265865
+      },
+      "retention": "receipt_only_unselected_collection_listing",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "iris": {
+      "receipt": {
+        "url": "https://api.datacite.org/dois/10.15468/dl.d9t3e8",
+        "status": 404,
+        "resolved_url": "https://api.datacite.org/dois/10.15468/dl.d9t3e8",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+        "bytes": 87
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "isa": {
+      "receipt": {
+        "url": "https://isa-specs.readthedocs.io/en/latest/isamodel.html",
+        "status": 200,
+        "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isamodel.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "3d9c46e9b96b234aa35d32ba36c29734b4bf9c7db13864a797f6b9d417d78f6c",
+        "bytes": 34778
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "isa",
+          "applicable_version": "ISA Model/Serialization 1.0; isa-specs v1.1",
+          "locator": "ISA Abstract Model",
+          "verified_excerpt": "Investigation"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/isa.raw"
+    },
+    "isajson": {
+      "receipt": {
+        "url": "https://isa-specs.readthedocs.io/en/latest/isajson.html",
+        "status": 200,
+        "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isajson.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "92ae7b1fe7d27cd9adb3f8097c2ff912619eacba727a66ec108721637d499a30",
+        "bytes": 103590
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "isa",
+          "applicable_version": "ISA Model/Serialization 1.0; isa-specs v1.1",
+          "locator": "ISA-JSON serialization",
+          "verified_excerpt": "processSequence"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/isajson.raw"
+    },
+    "isaref": {
+      "receipt": {
+        "url": "https://isa-specs.readthedocs.io/en/latest/isatab.html",
+        "status": 200,
+        "resolved_url": "https://isa-specs.readthedocs.io/en/latest/isatab.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "d9c78d34626a235b0a730ff91fdcf4f9e10c00d72525dfd98c474b0d5a63415d",
+        "bytes": 119699
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "isa",
+          "applicable_version": "ISA Model/Serialization 1.0; isa-specs v1.1",
+          "locator": "ISA-Tab Study and Assay serializations",
+          "verified_excerpt": "Sample Name"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/isaref.raw"
+    },
+    "isarepos": {
+      "receipt": {
+        "url": "https://api.github.com/repos/ISA-tools/isa-specs/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/ISA-tools/isa-specs/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "97d98a5ee6a8cb4e4a6867233ecc39245b8089ebc001e293d1de8573645fa8ce",
+        "bytes": 2378
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "isa",
+          "applicable_version": "ISA Model/Serialization 1.0; isa-specs v1.1",
+          "locator": "Release v1.1 and recommended citation",
+          "verified_excerpt": "minor update to v1.0"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/isarepos.raw"
+    },
+    "jsonschema": {
+      "receipt": {
+        "url": "https://json-schema.org/draft/2020-12",
+        "status": 200,
+        "resolved_url": "https://json-schema.org/draft/2020-12",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:51:56+00:00",
+        "client_exit": 0,
+        "sha256": "7b843192875be1b8acf1f7cb17c8b0286e94eb6734178431678b18951e80dc8d",
+        "bytes": 90245
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/jsonschema.raw"
+    },
+    "mesh": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+        "status": 200,
+        "resolved_url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "516c1eadbd29bc920ba9ca3569a7b553aebb1883530e8eaeef490f65fe263474",
+        "bytes": 22794
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "mesh",
+          "applicable_version": "2026 production; 2027 separately displayed",
+          "locator": "MeSH homepage, production and previews",
+          "verified_excerpt": "2026 MeSH files are now in production"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/mesh.raw"
+    },
+    "mesh2027": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/pubs/techbull/nd26/nd26_mesh_2027.html",
+        "status": 404,
+        "resolved_url": "https://www.nlm.nih.gov/pubs/techbull/nd26/nd26_mesh_2027.html",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:35:50+00:00",
+        "client_exit": 0,
+        "sha256": "39c637256fc4bdf685b2ca1b594481fb860d019377faa9b6ef16a82c2e88c583",
+        "bytes": 16471
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "meshdesc": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/mesh/intro_record_types.html",
+        "status": 200,
+        "resolved_url": "https://www.nlm.nih.gov/mesh/intro_record_types.html",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "5abde3ec8434695c053fe17af407f560eea030c65237edcb5d53d667fb0696d4",
+        "bytes": 25600
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/meshdesc.raw"
+    },
+    "meshprev": {
+      "receipt": {
+        "url": "https://meshb-prev.nlm.nih.gov/",
+        "status": 200,
+        "resolved_url": "https://meshb-prev.nlm.nih.gov/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "0b8b44ac4358641bc68af5f272549964e5e02d672b633a11b116eb5d7596d69a",
+        "bytes": 19047
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/meshprev.raw"
+    },
+    "meshtree": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/mesh/intro_trees.html",
+        "status": 200,
+        "resolved_url": "https://www.nlm.nih.gov/mesh/intro_trees.html",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "0b350b77f609c09885419a4807e35bfcc7d29d09a537f34e3a54f1af6b3698bd",
+        "bytes": 19608
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "mesh",
+          "applicable_version": "2026 production; 2027 separately displayed",
+          "locator": "Tree structure introduction",
+          "verified_excerpt": "tree"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/meshtree.raw"
+    },
+    "meshversion": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/mesh/whatsnew.html",
+        "status": 200,
+        "resolved_url": "https://www.nlm.nih.gov/mesh/whatsnew.html",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "85e070206ec4181973694e4de401da5d72398e8298473bde4a8a7463773fdfce",
+        "bytes": 27604
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/meshversion.raw"
+    },
+    "meshxml": {
+      "receipt": {
+        "url": "https://www.nlm.nih.gov/mesh/filelist.html",
+        "status": 302,
+        "resolved_url": "https://wayback.archive-it.org/org-350/20250108065255/http://www.nlm.nih.gov/mesh/filelist.html",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:36:10+00:00",
+        "client_exit": 28,
+        "error": "curl: (28) Operation timed out after 22752 milliseconds with 0 bytes received"
+      },
+      "retention": "receipt_no_response_body",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "miame": {
+      "receipt": {
+        "url": "https://www.nature.com/articles/ng1201-365",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/ng1201-365",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "dda41fbdf94ef06ded9b7154b0d89bfcbeb2b775fd915a8293318cb43c76f7c3",
+        "bytes": 290802,
+        "resolved_url_published_as": "canonical_request_url"
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "miame",
+          "applicable_version": "2001 original paper",
+          "locator": "Brazma et al. doi:10.1038/ng1201-365; abstract",
+          "verified_excerpt": "Minimum Information About a Microarray Experiment (MIAME)"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miame.raw"
+    },
+    "miappe": {
+      "receipt": {
+        "url": "https://www.miappe.org/",
+        "status": 200,
+        "resolved_url": "https://www.miappe.org/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "028376d83085ef4f401da8b11aa4d1048f46b0f1725666c51397f3f2db6f11ed",
+        "bytes": 17314
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miappe.raw"
+    },
+    "miappefields": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/master/MIAPPE_Checklist-Data-Model-v1.1.tsv",
+        "status": 404,
+        "resolved_url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/master/MIAPPE_Checklist-Data-Model-v1.1.tsv",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+        "bytes": 14
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "miappenotes": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/RELEASE-NOTES.md",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/RELEASE-NOTES.md",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "421ce0e3d95891f19991c1f434821ba13f411f3fe9303a6db2c6287bef3fa761",
+        "bytes": 3001
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miappenotes.raw"
+    },
+    "miappepin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/MIAPPE_Checklist_Data_Model.tsv",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/MIAPPE/MIAPPE/v1.2/MIAPPE_Checklist_Data_Model.tsv",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:48+00:00",
+        "client_exit": 0,
+        "sha256": "2296c8c5897ee72177da50138679b513605f21c3d3f767d9b92c572c8002062b",
+        "bytes": 26554
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "miappe",
+          "applicable_version": "1.2",
+          "locator": "Checklist TSV cardinality heading and sections",
+          "verified_excerpt": "MIAPPE Check list"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miappepin.raw"
+    },
+    "miapper": {
+      "receipt": {
+        "url": "https://api.github.com/repos/MIAPPE/MIAPPE/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/MIAPPE/MIAPPE/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "d05bb2b88d638d880a5756c78fd5afcbc2d3571081de5dd7166f292504648a32",
+        "bytes": 2204
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "miappe",
+          "applicable_version": "1.2",
+          "locator": "GitHub v1.2 release",
+          "verified_excerpt": "v1.2"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miapper.raw"
+    },
+    "miappetree": {
+      "receipt": {
+        "url": "https://api.github.com/repos/MIAPPE/MIAPPE/git/trees/v1.2?recursive=1",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/MIAPPE/MIAPPE/git/trees/v1.2?recursive=1",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "72a467e997b96cb3f392d74f667b9f6804df93625784cfacb43f0d3f307864ca",
+        "bytes": 4304
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/miappetree.raw"
+    },
+    "minfged": {
+      "receipt": {
+        "url": "https://www.fged.org/projects/minseqe/",
+        "status": 200,
+        "resolved_url": "https://www.fged.org/projects/minseqe/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "528ea8a4109ac784ee1872e772b29e9eb1df3003f518035490d786fa62a7d1f5",
+        "bytes": 145246
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "minseqe",
+          "applicable_version": "FGED published checklist (unnumbered snapshot)",
+          "locator": "FGED MINSEQE five elements",
+          "verified_excerpt": "The five elements of experimental description"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/minfged.raw"
+    },
+    "minfged2": {
+      "receipt": {
+        "url": "https://fged.org/projects/minseqe/",
+        "status": 404,
+        "resolved_url": "https://fged.org/projects/minseqe/",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "7515bf959b73b956ceb967351c7e299cbb3668a53d35f9c770eb72e00d93ced6",
+        "bytes": 10
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "minfged3": {
+      "receipt": {
+        "url": "https://www.fged.org/projects/minseqe",
+        "status": 200,
+        "resolved_url": "https://www.fged.org/projects/minseqe",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "c2a175217e46b52c55ca7fde49340d08500b03546ef68d6a422893716760ac0b",
+        "bytes": 144969
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/minfged3.raw"
+    },
+    "minseqe": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "eef2a101c2013b87d29ba5400acd170fb9bf808574c6900ea30d99b5826bb33d",
+        "bytes": 21446
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "mixs": {
+      "receipt": {
+        "url": "https://api.github.com/repos/GenomicsStandardsConsortium/mixs/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/GenomicsStandardsConsortium/mixs/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "cde98ddb58e3ab8d9323578ad8cf31bea160bf6854ad424611b06f551f63018e",
+        "bytes": 6117
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "mixs",
+          "applicable_version": "7.0.1",
+          "locator": "Release API v7.0.1 with compatibility notes",
+          "verified_excerpt": "v7.0.1"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/mixs.raw"
+    },
+    "mixshome": {
+      "receipt": {
+        "url": "https://genomicsstandardsconsortium.github.io/mixs/",
+        "status": 200,
+        "resolved_url": "https://genomicsstandardsconsortium.github.io/mixs/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "51219402af94ec373fa562c7e37112753feb439c822a21c4747c82790818ac73",
+        "bytes": 30023
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/mixshome.raw"
+    },
+    "mixsintro": {
+      "receipt": {
+        "url": "https://genomicsstandardsconsortium.github.io/mixs/understanding-mixs/",
+        "status": 404,
+        "resolved_url": "https://genomicsstandardsconsortium.github.io/mixs/understanding-mixs/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "37a7f98581476b294b3bc44c8f778ef75c550bd0cc4f048d5d56e9a5b58f157e",
+        "bytes": 19215
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "mixsy": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/GenomicsStandardsConsortium/mixs/v7.0.1/src/mixs/schema/mixs.yaml",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/GenomicsStandardsConsortium/mixs/v7.0.1/src/mixs/schema/mixs.yaml",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "4e7755dc52227d1c9f1abe7ebe2852054bcf8085edf997d6b85c54e59968c329",
+        "bytes": 882666
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "mixs",
+          "applicable_version": "7.0.1",
+          "locator": "LinkML version and slot_usage",
+          "verified_excerpt": "version: 7.0.1"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/mixsy.raw"
+    },
+    "neon": {
+      "receipt": {
+        "url": "https://data.neonscience.org/api/v0/products/DP4.00067.001",
+        "status": 200,
+        "resolved_url": "https://data.neonscience.org/api/v0/products/DP4.00067.001",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "a2ad9a3a0a0e2660bbbc9418489e19967ee16b781a700ac7d811e4389ca1ab14",
+        "bytes": 21290
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "neon_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/neon.raw"
+    },
+    "neonbundle": {
+      "receipt": {
+        "url": "https://data.neonscience.org/api/v0/products/DP4.00200.001",
+        "status": 200,
+        "resolved_url": "https://data.neonscience.org/api/v0/products/DP4.00200.001",
+        "content_type": "application/json",
+        "retrieved_at": "2026-12-10T10:35:49+00:00",
+        "client_exit": 0,
+        "sha256": "380fac686fafb2474cbb7d17edb4261f06e1d98f6b4f2f2d3648a87bb5c7a0ab",
+        "bytes": 507017
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "neon_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/neonbundle.raw"
+    },
+    "neonweb": {
+      "receipt": {
+        "url": "https://data.neonscience.org/data-products/DP4.00067.001",
+        "status": 200,
+        "resolved_url": "https://data.neonscience.org/data-products/DP4.00067.001",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:49+00:00",
+        "client_exit": 0,
+        "sha256": "49eeb76f1e5322a7e540ea3a53b706d89e9e9e5413c7347f1a99549f16cd4452",
+        "bytes": 28049
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/neonweb.raw"
+    },
+    "nwb": {
+      "receipt": {
+        "url": "https://api.github.com/repos/NeurodataWithoutBorders/nwb-schema/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/NeurodataWithoutBorders/nwb-schema/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "8a194db9e364b2dc21a6f346de39f917a50c94175fb49f1cb9653d12101d89d7",
+        "bytes": 4090
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "nwb",
+          "applicable_version": "nwb-schema 2.11.0",
+          "locator": "GitHub release 2.11.0",
+          "verified_excerpt": "2.11.0"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/nwb.raw"
+    },
+    "nwbdoc": {
+      "receipt": {
+        "url": "https://nwb-schema.readthedocs.io/en/latest/format.html",
+        "status": 200,
+        "resolved_url": "https://nwb-schema.readthedocs.io/en/latest/format.html",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "c8654fab551beaa622f59be85ccc83f3632b820b6f293976c21b492b1cc2f192",
+        "bytes": 1355869
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "nwb",
+          "applicable_version": "nwb-schema 2.11.0",
+          "locator": "Format version and type definitions",
+          "verified_excerpt": "2.11.0"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/nwbdoc.raw"
+    },
+    "obi": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/obi-ontology/obi/master/obi.owl",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/obi-ontology/obi/master/obi.owl",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "467e12b47f5fffcae3231e9b9b6747b5903deb314887175482e3999a174babd9",
+        "bytes": 10337462
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/obi.raw"
+    },
+    "obidoc": {
+      "receipt": {
+        "url": "https://obi-ontology.org/info/overview",
+        "status": 404,
+        "resolved_url": "https://obi-ontology.org/info/overview",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:48:17+00:00",
+        "client_exit": 0,
+        "sha256": "270b1f6f94b3a6a8b74f35c704fc8379cacb749e6fb07a2d081334b7c5d1715d",
+        "bytes": 2297
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "obihome": {
+      "receipt": {
+        "url": "https://obi-ontology.org/",
+        "status": 200,
+        "resolved_url": "https://obi-ontology.org/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:18+00:00",
+        "client_exit": 0,
+        "sha256": "8d8e5fbb6ab05f314f6c573895ff9659c877f3d925c07dcfe017c8fedbab30ea",
+        "bytes": 6039
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/obihome.raw"
+    },
+    "obipin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "467e12b47f5fffcae3231e9b9b6747b5903deb314887175482e3999a174babd9",
+        "bytes": 10337462
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "obi",
+          "applicable_version": "v2026-11-03",
+          "locator": "OWL ontology header and classes",
+          "verified_excerpt": "http://purl.obolibrary.org/obo/obi/2026-11-03/obi.owl"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/obipin.raw"
+    },
+    "obir": {
+      "receipt": {
+        "url": "https://api.github.com/repos/obi-ontology/obi/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/obi-ontology/obi/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "a7194f39bb8c3d51d7943880e06fc36486473a8847c2062efbabb148fbd4cc1d",
+        "bytes": 6306
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "obi",
+          "applicable_version": "v2026-11-03",
+          "locator": "GitHub release tag",
+          "verified_excerpt": "v2026-11-03"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/obir.raw"
+    },
+    "on": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/dataset_description.json",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/dataset_description.json",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "082f6097dffc2343224238821fae6d6a4e17790b7b4a2bcfddce52852b52c2b5",
+        "bytes": 615
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/on.raw"
+    },
+    "onapi": {
+      "receipt": {
+        "url": "https://api.datacite.org/dois/10.18112/openneuro.ds000001.v1.0.0",
+        "status": 200,
+        "resolved_url": "https://api.datacite.org/dois/10.18112/openneuro.ds000001.v1.0.0",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "8c3b5f742da62aa56761c646e91c6baaa6fbff59fe5bdf08e8b63549aec5ff9e",
+        "bytes": 3510
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "openneuro_internal",
+        "openneuro_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onapi.raw"
+    },
+    "onbids": {
+      "receipt": {
+        "url": "https://bids-specification.readthedocs.io/en/v1.0.0/",
+        "status": 404,
+        "resolved_url": "https://bids-specification.readthedocs.io/en/v1.0.0/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:35:49+00:00",
+        "client_exit": 0,
+        "sha256": "67faa611477f41d245b59e7a01489d7fd6f08a7d792bec29281ab4abe07fc0b2",
+        "bytes": 43528
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "onbold": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/task-balloonanalogrisktask_bold.json",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/task-balloonanalogrisktask_bold.json",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "ed4db48953f7d3ceaf80c56b5dc0060c658f391860408e7b189620d3602afbca",
+        "bytes": 73
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onbold.raw"
+    },
+    "onboldpin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/task-balloonanalogrisktask_bold.json",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/task-balloonanalogrisktask_bold.json",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "ed4db48953f7d3ceaf80c56b5dc0060c658f391860408e7b189620d3602afbca",
+        "bytes": 73
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "openneuro_internal",
+        "openneuro_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onboldpin.raw"
+    },
+    "onlicense": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/README",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/master/README",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "c4125c2a11befec7b2f35d99be099ed0811052b0969011e30e59a1a72306a64b",
+        "bytes": 1175
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onlicense.raw"
+    },
+    "onpaper": {
+      "receipt": {
+        "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00080/full",
+        "status": 200,
+        "resolved_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00080/full",
+        "content_type": "text/html;charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "0b07aeb7c2fefb68c5dfa95ce4c92c5b8a0cb0fd27fba558f1acdf380e6c8c47",
+        "bytes": 973008
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "openneuro_internal",
+        "openneuro_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onpaper.raw"
+    },
+    "onpin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/dataset_description.json",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/dataset_description.json",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "082f6097dffc2343224238821fae6d6a4e17790b7b4a2bcfddce52852b52c2b5",
+        "bytes": 615
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "openneuro_internal",
+        "openneuro_release"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onpin.raw"
+    },
+    "onreadpin": {
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/README",
+        "status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/README",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "c4125c2a11befec7b2f35d99be099ed0811052b0969011e30e59a1a72306a64b",
+        "bytes": 1175
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [],
+      "fixture_ids": [
+        "openneuro_internal"
+      ],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onreadpin.raw"
+    },
+    "ontag": {
+      "receipt": {
+        "url": "https://api.github.com/repos/OpenNeuroDatasets/ds000001/git/ref/tags/1.0.0",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/OpenNeuroDatasets/ds000001/git/ref/tags/1.0.0",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:19+00:00",
+        "client_exit": 0,
+        "sha256": "e9761fe1506b0c11d918dd2835f9bfa531b247d85987d49bef7b34067e49436f",
+        "bytes": 359
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/ontag.raw"
+    },
+    "onui": {
+      "receipt": {
+        "url": "https://openneuro.org/datasets/ds000001/versions/1.0.0",
+        "status": 200,
+        "resolved_url": "https://openneuro.org/datasets/ds000001/versions/1.0.0",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "54d34e4ec9fcec00f3d063a83b251ff828760ee59c5ec67edbeed8bf9666542f",
+        "bytes": 993
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/onui.raw"
+    },
+    "pddl": {
+      "receipt": {
+        "url": "https://opendatacommons.org/licenses/pddl/1-0/",
+        "status": 200,
+        "resolved_url": "https://opendatacommons.org/licenses/pddl/1-0/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "40df1180e82d7f40288ff7be41c4eb4b0cc9d58e4722dd090c63245dcf2141e9",
+        "bytes": 41513
+      },
+      "retention": "supporting_original_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/pddl.raw"
+    },
+    "prov": {
+      "receipt": {
+        "url": "https://www.w3.org/TR/prov-dm/",
+        "status": 200,
+        "resolved_url": "https://www.w3.org/TR/prov-dm/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+        "bytes": 271572
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "prov",
+          "applicable_version": "PROV-DM / PROV-O 2013-04-30",
+          "locator": "Recommendation and Core Structures",
+          "verified_excerpt": "30 April 2013"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/prov.raw"
+    },
+    "provo": {
+      "receipt": {
+        "url": "https://www.w3.org/TR/prov-o/",
+        "status": 200,
+        "resolved_url": "https://www.w3.org/TR/prov-o/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:21+00:00",
+        "client_exit": 0,
+        "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+        "bytes": 464179
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "prov",
+          "applicable_version": "PROV-DM / PROV-O 2013-04-30",
+          "locator": "Recommendation PROV-O, terms",
+          "verified_excerpt": "qualifiedGeneration"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/provo.raw"
+    },
+    "rembi": {
+      "receipt": {
+        "url": "https://www.nature.com/articles/s41592-021-01166-8",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41592-021-01166-8",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "967360e350e61b6238fa4da6823cb6ae1704d14f4a59f919585b733c635276b6",
+        "bytes": 421486,
+        "resolved_url_published_as": "canonical_request_url"
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "rembi",
+          "applicable_version": "2021 REMBI paper; BioImage Archive model 1.5",
+          "locator": "Original paper doi:10.1038/s41592-021-01166-8",
+          "verified_excerpt": "REMBI"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/rembi.raw"
+    },
+    "rembib": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/bioimage-archive/rembi/",
+        "status": 404,
+        "resolved_url": "https://www.ebi.ac.uk/bioimage-archive/rembi/",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:32:23+00:00",
+        "client_exit": 0,
+        "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
+        "bytes": 146
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "rembim": {
+      "receipt": {
+        "url": "https://www.ebi.ac.uk/bioimage-archive/rembi-model-reference/",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/bioimage-archive/rembi-model-reference/",
+        "content_type": "text/html",
+        "retrieved_at": "2026-12-10T10:33:20+00:00",
+        "client_exit": 0,
+        "sha256": "7156d328ca1f005cfeb306df5da6d981241857a35819105cbf7f798d943e53f7",
+        "bytes": 100779
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "rembi",
+          "applicable_version": "2021 REMBI paper; BioImage Archive model 1.5",
+          "locator": "BioImage Archive reference header and required flags",
+          "verified_excerpt": "REMBI version: 1.5"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/rembim.raw"
+    },
+    "tax": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK53758/",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/books/NBK53758/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "76b71c771b21a440da5bca858e7386a15493262a37bfcd1b7c524a553a04c827",
+        "bytes": 21434
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "taxarab": {
+      "receipt": {
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3702",
+        "status": 200,
+        "resolved_url": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/redirect/?id=3702",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:24+00:00",
+        "client_exit": 0,
+        "sha256": "8271bf5018a86dcba0c4f14dda0d262b2bd065f85911b2ad6efa4c51044e8e3b",
+        "bytes": 21519
+      },
+      "retention": "receipt_only_challenge_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "taxarchive": {
+      "receipt": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_archive/",
+        "status": 200,
+        "resolved_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_archive/",
+        "content_type": "text/html;charset=UTF-8",
+        "retrieved_at": "2026-12-10T10:51:57+00:00",
+        "client_exit": 0,
+        "sha256": "6617d876440455a2a6d180c35bf28f0c66c866b5248d498ef7567333d5754fef",
+        "bytes": 22321
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "ncbitaxon",
+          "applicable_version": "taxdmp_2026-12-01 (recommended dated snapshot)",
+          "locator": "NCBI monthly archive listing, classic taxdump",
+          "verified_excerpt": "taxdmp_2026-12-01.zip"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/taxarchive.raw"
+    },
+    "taxdump": {
+      "receipt": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+        "status": 200,
+        "resolved_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+        "content_type": "text/plain; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "b13c3f74ffe5bd39be773fbaf465b5a6e6e962431c7e82aad8fd1553f519ffcb",
+        "bytes": 5437
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "ncbitaxon",
+          "applicable_version": "taxdmp_2026-12-01 (recommended dated snapshot)",
+          "locator": "NCBI taxdump readme nodes/names files",
+          "verified_excerpt": "merged.dmp"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/taxdump.raw"
+    },
+    "taxdumptrue": {
+      "receipt": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/new_taxdump_readme.txt",
+        "status": 404,
+        "resolved_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/new_taxdump_readme.txt",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:38:29+00:00",
+        "client_exit": 0,
+        "sha256": "04b10f58e3f1340fc897c7057a0001c82ebd216d8ced1a96a2f05676b5d22494",
+        "bytes": 990
+      },
+      "retention": "receipt_only_unsuccessful_or_unselected_response",
+      "standard_claims": [],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only"
+    },
+    "uberon": {
+      "receipt": {
+        "url": "https://api.github.com/repos/obophenotype/uberon/releases/latest",
+        "status": 200,
+        "resolved_url": "https://api.github.com/repos/obophenotype/uberon/releases/latest",
+        "content_type": "application/json; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "148412fc8eaecc70ff47a4f3cf3d10e1160766a742101728df4406ce165e16ec",
+        "bytes": 215544
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "uberon",
+          "applicable_version": "v2026-11-05",
+          "locator": "Release API tag_name",
+          "verified_excerpt": "v2026-11-05"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/uberon.raw"
+    },
+    "uberonhome": {
+      "receipt": {
+        "url": "https://obophenotype.github.io/uberon/",
+        "status": 200,
+        "resolved_url": "https://obophenotype.github.io/uberon/",
+        "content_type": "text/html; charset=utf-8",
+        "retrieved_at": "2026-12-10T10:32:22+00:00",
+        "client_exit": 0,
+        "sha256": "3ca4fc20e19c3d27ff606eac63210c781a06fddb56d243852ce3502f3deedf51",
+        "bytes": 31157
+      },
+      "retention": "cited_evidence_response",
+      "standard_claims": [
+        {
+          "standard_id": "uberon",
+          "applicable_version": "v2026-11-05",
+          "locator": "Uberon official introduction",
+          "verified_excerpt": "anatomy"
+        }
+      ],
+      "fixture_ids": [],
+      "git_storage": "receipt_and_excerpt_only",
+      "local_archive_member": "phase07a_review/evidence/responses/uberonhome.raw"
+    }
+  },
+  "git_retention_note": "第三方响应未加入 Git。原指针和摘录保留；local_archive_member 标识原本地归档中的位置。"
+}

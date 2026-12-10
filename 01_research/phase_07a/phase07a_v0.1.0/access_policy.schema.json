@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/access_policy.schema.json",
+  "title": "access_policy",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "schema_version": {
+      "const": "0.1.0",
+      "description": "本项目记录 Schema 版本。"
+    },
+    "dataset_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "metadata",
+            "distribution",
+            "asset"
+          ],
+          "description": "政策适用对象。"
+        },
+        "distribution_key": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "明确分发对象、版本、主体、用途或其他限定。"
+        }
+      },
+      "required": [
+        "kind",
+        "description"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "distribution"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "distribution_key"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "asset"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "distribution_key"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "metadata"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "distribution_key"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "description": "政策或观察适用范围。"
+    },
+    "access_mode": {
+      "type": "string",
+      "enum": [
+        "public",
+        "registered",
+        "controlled",
+        "embargoed",
+        "unavailable"
+      ],
+      "description": "来源声明的访问制度。"
+    },
+    "observations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "accessible",
+              "authentication_required",
+              "application_required",
+              "forbidden",
+              "not_found",
+              "error",
+              "embargoed"
+            ],
+            "description": "检查目标当时的访问结果。"
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^(?:https?|ftp|sftp|s3|gs|az|globus|ipfs)://[^\\s]+$",
+            "description": "分发或检查对象的绝对 URI，支持常见研究数据传输协议。"
+          },
+          "checked_at": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time",
+            "description": "含时区的 RFC 3339 时间。"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "http_get",
+              "http_head",
+              "repository_status",
+              "manual_check"
+            ],
+            "description": "实际检查采用的方法。"
+          },
+          "http_status": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 599,
+            "description": "观察到的 HTTP 响应码。"
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1,
+            "description": "访问主体、实际响应类型或限制说明，排除凭据。"
+          }
+        },
+        "required": [
+          "status",
+          "target",
+          "checked_at",
+          "method"
+        ],
+        "additionalProperties": false,
+        "description": "有时间和范围的访问检查。"
+      },
+      "description": "实际访问观测记录。"
+    },
+    "licenses": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "按源资料给出的许可证名称。"
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$",
+            "description": "用于回查来源或条款的 HTTP(S) URL。"
+          },
+          "identifier": {
+            "type": "string",
+            "minLength": 1,
+            "description": "SPDX 或权威许可标识。"
+          },
+          "jurisdiction": {
+            "type": "string",
+            "minLength": 1,
+            "description": "适用司法辖区或移植版本。"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "additionalProperties": false,
+        "description": "本范围内资料声明的许可证。"
+      },
+      "description": "本范围内的许可证。"
+    },
+    "agreements": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "协议或附加条款名称。"
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$",
+            "description": "用于回查来源或条款的 HTTP(S) URL。"
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1,
+            "description": "协议版本。"
+          }
+        },
+        "required": [
+          "title",
+          "url"
+        ],
+        "additionalProperties": false,
+        "description": "协议记录。"
+      },
+      "description": "访问和使用协议。"
+    },
+    "restrictions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "access",
+              "redistribution",
+              "training",
+              "inference",
+              "retrieval",
+              "evaluation",
+              "commercial_use",
+              "publication"
+            ],
+            "description": "动作。"
+          },
+          "determination": {
+            "type": "string",
+            "enum": [
+              "permitted",
+              "prohibited",
+              "conditional"
+            ],
+            "description": "有明确来源支持的动作条款。"
+          },
+          "clause": {
+            "type": "string",
+            "minLength": 1,
+            "description": "具体条款或授权文本，保留其范围和条件。"
+          },
+          "authority_url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$",
+            "description": "用于回查来源或条款的 HTTP(S) URL。"
+          },
+          "conditions": {
+            "type": "string",
+            "minLength": 1,
+            "description": "例外、主体及其他先决条件。"
+          }
+        },
+        "required": [
+          "action",
+          "determination",
+          "clause",
+          "authority_url"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "determination": {
+                  "const": "conditional"
+                }
+              },
+              "required": [
+                "determination"
+              ]
+            },
+            "then": {
+              "required": [
+                "conditions"
+              ]
+            }
+          }
+        ],
+        "description": "动作级证据和限制。"
+      },
+      "description": "可证实的动作级约束。"
+    },
+    "effective_from": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date",
+      "description": "生效日期。"
+    },
+    "effective_until": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date",
+      "description": "终止日期。"
+    }
+  },
+  "required": [
+    "id",
+    "schema_version",
+    "dataset_id",
+    "scope"
+  ],
+  "additionalProperties": false,
+  "description": "分离访问制度、实际可达及特定动作的授权。"
+}

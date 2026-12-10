@@ -1,0 +1,1045 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/dataset.schema.json",
+  "title": "dataset",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "schema_version": {
+      "const": "0.1.0",
+      "description": "本项目记录 Schema 版本。"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "数据资产发行标题。"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "资产科学内容及范围。"
+    },
+    "asset_kind": {
+      "type": "string",
+      "enum": [
+        "dataset",
+        "collection",
+        "database",
+        "benchmark",
+        "data_product"
+      ],
+      "description": "编目资源种类。"
+    },
+    "identifiers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/identifier",
+        "description": ""
+      },
+      "description": "持久或发行方分配的标识。"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "发行库或来源名称。"
+        },
+        "record_url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://[^\\s]+$",
+          "description": "用于回查来源或条款的 HTTP(S) URL。"
+        },
+        "record_key": {
+          "type": "string",
+          "minLength": 1,
+          "description": "源记录键。"
+        }
+      },
+      "required": [
+        "name",
+        "record_url"
+      ],
+      "additionalProperties": false,
+      "description": "主来源记录。"
+    },
+    "version": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "发行者声明的数据版本。"
+        },
+        "release_date": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date",
+          "description": "发行日期。"
+        },
+        "publication_year": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999,
+          "description": "来源给出的出版年。"
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1,
+          "description": "数据发布或快照标记。"
+        },
+        "supersedes": {
+          "$ref": "#/$defs/reference_list",
+          "description": "替代的资产记录。"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "独立保存数据版本与标准版本。"
+    },
+    "agents": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "源资料中的署名。"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "creator",
+              "contributor",
+              "publisher",
+              "custodian",
+              "funder"
+            ],
+            "description": "贡献者角色。"
+          },
+          "identifiers": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/identifier",
+              "description": ""
+            },
+            "description": "可解析标识。"
+          }
+        },
+        "required": [
+          "name",
+          "role"
+        ],
+        "additionalProperties": false,
+        "description": "署名人或机构。"
+      },
+      "description": "具名数据贡献者。"
+    },
+    "research_context": {
+      "type": "object",
+      "properties": {
+        "objects": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "entity_id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+                "description": "本项目稳定记录 ID，跨集合唯一。"
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "subject",
+                  "organism",
+                  "tissue",
+                  "cell_type",
+                  "donor",
+                  "sample",
+                  "specimen",
+                  "control",
+                  "target",
+                  "model_system"
+                ],
+                "description": "在资产中的作用。"
+              }
+            },
+            "required": [
+              "entity_id",
+              "role"
+            ],
+            "additionalProperties": false,
+            "description": "资产中的研究对象或材料。"
+          },
+          "description": "具角色的研究对象和样本。"
+        },
+        "study_design": {
+          "type": "string",
+          "minLength": 1,
+          "description": "研究设计与适用范围。"
+        },
+        "observation_unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "记录的观测单元和粒度。"
+        },
+        "sampling_frame": {
+          "type": "string",
+          "minLength": 1,
+          "description": "样本抽取范围及选择条件。"
+        },
+        "protocols": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/term",
+            "description": ""
+          },
+          "description": "术语标识的协议或检测。"
+        },
+        "spatial_scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "地理或空间范围与坐标系说明。"
+        },
+        "temporal_scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "时段或数据时间分辨率。"
+        },
+        "developmental_stages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "term": {
+                "$ref": "#/$defs/term",
+                "description": ""
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1,
+                "description": "相关阶段适用的研究对象或范围。"
+              }
+            },
+            "required": [
+              "term",
+              "role"
+            ],
+            "additionalProperties": false,
+            "description": "发育、生长阶段的术语引用。"
+          },
+          "description": "发育阶段的作用范围。"
+        },
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/condition",
+            "description": ""
+          },
+          "description": "仪器、环境或实验处理条件。"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "数据集层面的科学上下文。"
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "origin_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "experimental_observation",
+              "repository_report",
+              "computational_derivation",
+              "human_design",
+              "ai_prediction",
+              "statistical_inference",
+              "curated_knowledge",
+              "mixed"
+            ],
+            "description": "科学内容的产生方式或认知类型。"
+          },
+          "description": "数据内容的产生方式或认知类型。"
+        },
+        "modalities": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/term",
+            "description": ""
+          },
+          "description": "多值科学模态。"
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/format",
+            "description": ""
+          },
+          "description": "涉及的格式。"
+        },
+        "profiles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "standard_id": {
+                "type": "string",
+                "minLength": 1,
+                "description": "标准注册表中的标准 ID。"
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1,
+                "description": "数据源声明使用的标准版本。"
+              },
+              "profile": {
+                "type": "string",
+                "minLength": 1,
+                "description": "检查表、模态、扩展或细化规范。"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "declared",
+                  "validated",
+                  "detected"
+                ],
+                "description": "资料声明、通过对应标准的验证或自动发现。"
+              }
+            },
+            "required": [
+              "standard_id",
+              "version",
+              "status"
+            ],
+            "additionalProperties": false,
+            "description": "资产的互操作标准。"
+          },
+          "description": "来源声明或实际验证过的标准。"
+        },
+        "generation_method": {
+          "type": "string",
+          "minLength": 1,
+          "description": "科学内容产生或计算的方式和适用范围。"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "资产内容、技术表示和来源方法。"
+    },
+    "scale": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string",
+            "enum": [
+              "bytes",
+              "files",
+              "records",
+              "events",
+              "samples",
+              "subjects",
+              "observations",
+              "features",
+              "timepoints"
+            ],
+            "description": "明确计量对象。"
+          },
+          "quantity": {
+            "$ref": "#/$defs/quantity",
+            "description": "计量值。"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1,
+            "description": "统计范围、过滤条件或发布粒度。"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "publisher_reported",
+              "api_count",
+              "manifest_count",
+              "calculated",
+              "estimate"
+            ],
+            "description": "统计口径。"
+          },
+          "as_of": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time",
+            "description": "含时区的 RFC 3339 时间。"
+          }
+        },
+        "required": [
+          "metric",
+          "quantity",
+          "scope",
+          "method"
+        ],
+        "additionalProperties": false,
+        "description": "区分统计对象与单位的规模度量。"
+      },
+      "description": "数据规模与统计时点。"
+    },
+    "distributions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "description": "本项目稳定记录 ID，跨集合唯一。"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "landing_page",
+              "download",
+              "api",
+              "stream",
+              "controlled_request",
+              "archive_bundle"
+            ],
+            "description": "分发对象的功能。"
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^(?:https?|ftp|sftp|s3|gs|az|globus|ipfs)://[^\\s]+$",
+            "description": "分发或检查对象的绝对 URI，支持常见研究数据传输协议。"
+          },
+          "format": {
+            "$ref": "#/$defs/format",
+            "description": "分发格式。"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1,
+            "description": "仅此分发对象实际覆盖的范围。"
+          }
+        },
+        "required": [
+          "key",
+          "kind",
+          "url",
+          "scope"
+        ],
+        "additionalProperties": false,
+        "description": "资产的访问入口或表示形式。"
+      },
+      "description": "访问入口及分发。"
+    },
+    "quality": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/assessment",
+        "description": ""
+      },
+      "description": "质量、局限或适用性检查。"
+    },
+    "uncertainty": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/assessment",
+        "description": ""
+      },
+      "description": "数据或估计的不确定性。"
+    },
+    "ai_uses": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "purpose": {
+            "type": "string",
+            "enum": [
+              "training",
+              "inference_input",
+              "retrieval_index",
+              "evaluation"
+            ],
+            "description": "AI 应用环节。"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "input",
+              "target",
+              "ground_truth",
+              "benchmark",
+              "reference",
+              "corpus",
+              "feature"
+            ],
+            "description": "数据在该用途中的角色。"
+          },
+          "qualification": {
+            "type": "string",
+            "enum": [
+              "documented_validated",
+              "documented_asserted",
+              "proposed"
+            ],
+            "description": "AI 用途的证据强度，发布只接受前两项。"
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1,
+            "description": "任务、适用范围、切分或评测限制。"
+          }
+        },
+        "required": [
+          "purpose",
+          "role",
+          "qualification",
+          "context"
+        ],
+        "additionalProperties": false,
+        "description": "用途陈述，不承载授权。"
+      },
+      "description": "已记录或候选的 AI 用途。"
+    },
+    "access_policy_ids": {
+      "$ref": "#/$defs/reference_list",
+      "description": "访问和条款记录。"
+    },
+    "update": {
+      "type": "object",
+      "properties": {
+        "frequency": {
+          "type": "string",
+          "minLength": 1,
+          "description": "更新频率，可用 ISO 8601 Duration 或来源描述。"
+        },
+        "mechanism": {
+          "type": "string",
+          "minLength": 1,
+          "description": "更新机制和变更入口。"
+        },
+        "last_modified_at": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time",
+          "description": "含时区的 RFC 3339 时间。"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "资产的更新机制。"
+    },
+    "classification": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "scheme": {
+            "type": "string",
+            "enum": [
+              "A",
+              "E"
+            ],
+            "description": "正式分类所属轨。"
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?![Dd][Rr][Ee][Qq]-)\\S+$",
+            "description": "由正式分类发布方提供的完整分类号。"
+          },
+          "scheme_version": {
+            "type": "string",
+            "minLength": 1,
+            "description": "正式分类发行版本。"
+          }
+        },
+        "required": [
+          "scheme",
+          "code",
+          "scheme_version"
+        ],
+        "additionalProperties": false,
+        "description": "外接分类号，保留多个 A/E 引用。"
+      },
+      "description": "独立正式分类字段，由已发布编码表挂载。"
+    }
+  },
+  "required": [
+    "id",
+    "schema_version",
+    "title",
+    "asset_kind",
+    "identifiers",
+    "source"
+  ],
+  "additionalProperties": false,
+  "description": "通用科学数据资产。",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "identifier": {
+      "type": "object",
+      "properties": {
+        "scheme": {
+          "type": "string",
+          "enum": [
+            "DOI",
+            "ARK",
+            "Handle",
+            "accession",
+            "repository_key",
+            "ORCID",
+            "ROR",
+            "PMID",
+            "URI",
+            "CURIE"
+          ],
+          "description": "标识方案。"
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "description": "来源标识值，规范化规则由方案确定。"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "concept",
+            "version",
+            "record",
+            "agent",
+            "publication",
+            "term"
+          ],
+          "description": "标识所指范围。"
+        },
+        "authority": {
+          "type": "string",
+          "minLength": 1,
+          "description": "发号机构、库或命名空间。"
+        },
+        "resolver": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://[^\\s]+$",
+          "description": "用于回查来源或条款的 HTTP(S) URL。"
+        }
+      },
+      "required": [
+        "scheme",
+        "value",
+        "scope",
+        "authority"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "DOI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^10\\.[0-9]{4,}/\\S+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "CURIE"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^[^:\\s]+:[^:\\s]+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "URI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "format": "uri"
+              }
+            }
+          }
+        }
+      ],
+      "description": "命名空间化唯一标识。"
+    },
+    "quantity": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number",
+          "description": "数值。"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "原样保留物理量、计数或无量纲单位。"
+        },
+        "unit_system": {
+          "type": "string",
+          "enum": [
+            "UCUM",
+            "SI",
+            "IEC",
+            "project",
+            "source"
+          ],
+          "description": "单位的命名系统。"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "unit_system"
+      ],
+      "additionalProperties": false,
+      "description": "带单位的数值。"
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "system": {
+          "type": "string",
+          "minLength": 1,
+          "description": "术语表或本体名称。"
+        },
+        "term": {
+          "type": "string",
+          "minLength": 1,
+          "description": "源术语 ID。"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "当前释放版本中的显示标签。"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "术语表版本或可重现快照标识。"
+        },
+        "uri": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://[^\\s]+$",
+          "description": "用于回查来源或条款的 HTTP(S) URL。"
+        }
+      },
+      "required": [
+        "system",
+        "term",
+        "version"
+      ],
+      "additionalProperties": false,
+      "description": "有发行版本的术语引用。"
+    },
+    "condition": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "条件或参数名。"
+        },
+        "value": {
+          "$ref": "#/$defs/quantity",
+          "description": "定量条件。"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "定性条件或原始描述。"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "适用样本、模态、分布或实验步骤。"
+        },
+        "term": {
+          "$ref": "#/$defs/term",
+          "description": "可选标准术语。"
+        }
+      },
+      "required": [
+        "name",
+        "scope"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "text"
+          ]
+        }
+      ],
+      "description": "明确适用范围的科学条件。"
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "type": "string",
+          "minLength": 1,
+          "description": "质量或不确定性指标。"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "评估或不确定性的范围。"
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "description": "统计定义、质量检查或实验方法。"
+        },
+        "value": {
+          "$ref": "#/$defs/quantity",
+          "description": "定量指标值。"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "定性判定或限制。"
+        },
+        "interval": {
+          "type": "object",
+          "properties": {
+            "lower": {
+              "type": "number",
+              "description": "下界。"
+            },
+            "upper": {
+              "type": "number",
+              "description": "上界。"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "description": "区间单位。"
+            },
+            "level": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "exclusiveMaximum": 1,
+              "description": "置信或可信水平。"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "confidence",
+                "credible",
+                "range",
+                "detection_limit"
+              ],
+              "description": "区间含义。"
+            }
+          },
+          "required": [
+            "lower",
+            "upper",
+            "unit",
+            "kind"
+          ],
+          "additionalProperties": false,
+          "description": "报告的区间。"
+        }
+      },
+      "required": [
+        "metric",
+        "scope",
+        "method"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "description"
+          ]
+        },
+        {
+          "required": [
+            "interval"
+          ]
+        }
+      ],
+      "description": "质量与不确定性评估。"
+    },
+    "timestamp": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time",
+      "description": "含时区的 RFC 3339 时间。"
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "格式或容器名称。"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "description": "IANA 或源系统媒体类型。"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "独立的格式版本。"
+        },
+        "profile": {
+          "$ref": "#/$defs/term",
+          "description": "EDAM 或其他格式词汇。"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "additionalProperties": false,
+      "description": "资产解释或交换所需的文件格式。"
+    },
+    "reference_list": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+        "description": "本项目稳定记录 ID，跨集合唯一。"
+      },
+      "description": "关联的项目记录。"
+    },
+    "entity_kind": {
+      "type": "string",
+      "enum": [
+        "taxon",
+        "gene",
+        "protein",
+        "biological_process",
+        "phenotype",
+        "anatomy",
+        "cell_type",
+        "chemical",
+        "disease",
+        "assay",
+        "sample",
+        "experiment",
+        "sampling_event",
+        "literature",
+        "model",
+        "location",
+        "ontology_term"
+      ],
+      "description": "科学实体种类。"
+    }
+  }
+}

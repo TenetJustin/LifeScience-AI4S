@@ -1,0 +1,608 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/relationship.schema.json",
+  "title": "relationship",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "description": "本项目稳定记录 ID，跨集合唯一。"
+    },
+    "schema_version": {
+      "const": "0.1.0",
+      "description": "本项目记录 Schema 版本。"
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "dataset",
+            "scientific_entity",
+            "relationship",
+            "access_policy",
+            "provenance"
+          ],
+          "description": "项目记录所属集合。"
+        },
+        "record_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        }
+      },
+      "required": [
+        "record_type",
+        "record_id"
+      ],
+      "additionalProperties": false,
+      "description": "带类型的关系端点。"
+    },
+    "predicate": {
+      "type": "string",
+      "enum": [
+        "associated_with",
+        "causes",
+        "measured_in",
+        "observed_in",
+        "predicts",
+        "curated_link",
+        "inferred_from",
+        "about_entity",
+        "cites",
+        "has_sample",
+        "derived_from",
+        "packaged_in",
+        "generated_by",
+        "version_of"
+      ],
+      "description": "项目内部方向性谓词。"
+    },
+    "object": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "dataset",
+            "scientific_entity",
+            "relationship",
+            "access_policy",
+            "provenance"
+          ],
+          "description": "项目记录所属集合。"
+        },
+        "record_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        }
+      },
+      "required": [
+        "record_type",
+        "record_id"
+      ],
+      "additionalProperties": false,
+      "description": "带类型的关系端点。"
+    },
+    "epistemic_type": {
+      "type": "string",
+      "enum": [
+        "scientific_association",
+        "causal_assertion",
+        "experimental_measurement",
+        "field_observation",
+        "model_prediction",
+        "human_curation",
+        "statistical_inference",
+        "provenance_statement"
+      ],
+      "description": "关系陈述的认知类型。"
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "陈述适用的空间、时间、人群、数据、实验或端点范围。"
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "description": "研究设计、关系建立方法或元数据取值方式。"
+        },
+        "experiment_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "model_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "sample_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "dataset.schema.json#/$defs/condition",
+            "description": ""
+          },
+          "description": "关系限定条件。"
+        },
+        "measurement": {
+          "$ref": "dataset.schema.json#/$defs/quantity",
+          "description": "关系对应的测量量。"
+        },
+        "uncertainty": {
+          "$ref": "dataset.schema.json#/$defs/assessment",
+          "description": "估计或测量的不确定性。"
+        },
+        "occurrence_status": {
+          "type": "string",
+          "enum": [
+            "detected",
+            "not_detected"
+          ],
+          "description": "在明确调查范围内来源记录的检测结果。"
+        },
+        "sampling_event_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "description": "本项目稳定记录 ID，跨集合唯一。"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "positive",
+            "negative",
+            "mixed",
+            "unspecified"
+          ],
+          "description": "来源所报告的作用或关联方向。"
+        }
+      },
+      "required": [
+        "scope",
+        "method"
+      ],
+      "additionalProperties": false,
+      "description": "限定具体陈述的上下文。"
+    },
+    "external_predicate": {
+      "$ref": "dataset.schema.json#/$defs/term",
+      "description": "经过同义或近义映射的外部关系词项。"
+    }
+  },
+  "required": [
+    "id",
+    "schema_version",
+    "subject",
+    "predicate",
+    "object",
+    "epistemic_type",
+    "context"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "associated_with"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "scientific_association"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "causes"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "causal_assertion"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "measured_in"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "experimental_measurement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "observed_in"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "field_observation"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "predicts"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "model_prediction"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "curated_link"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "human_curation"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "inferred_from"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "statistical_inference"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "about_entity"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "human_curation"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "cites"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "has_sample"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "derived_from"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "packaged_in"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "generated_by"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "version_of"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "epistemic_type": {
+            "const": "provenance_statement"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "context": {
+            "required": [
+              "occurrence_status"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "context": {
+            "required": [
+              "sampling_event_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "observed_in"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "context": {
+            "required": [
+              "sampling_event_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "predicts"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "context": {
+            "required": [
+              "model_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "causes"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "context": {
+            "required": [
+              "experiment_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "predicate": {
+            "const": "measured_in"
+          }
+        },
+        "required": [
+          "predicate"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "context": {
+            "anyOf": [
+              {
+                "required": [
+                  "experiment_id"
+                ]
+              },
+              {
+                "required": [
+                  "sample_id"
+                ]
+              },
+              {
+                "required": [
+                  "sampling_event_id"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "description": "具来源与认知上下文的科学关系。"
+}

@@ -1,0 +1,966 @@
+{
+  "passed": true,
+  "summary": {
+    "cases": 35,
+    "passed": 35,
+    "positive": 7,
+    "negative": 28
+  },
+  "cases": [
+    {
+      "case_id": "openneuro_release",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "openneuro_internal",
+      "fixture": "openneuro_internal",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "ebird_release",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "neon_release",
+      "fixture": "neon_release",
+      "asset_ids": [
+        "ds-neon-carbon-flux",
+        "ds-neon-eddy-bundle",
+        "ds-neon-eddy-release-2026"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "biostudies_release",
+      "fixture": "biostudies_release",
+      "asset_ids": [
+        "ds-emtab-mouse-gastrulation"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "biostudies_internal",
+      "fixture": "biostudies_internal",
+      "asset_ids": [
+        "ds-emtab-mouse-gastrulation"
+      ],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "synthetic_knowledge_shapes_internal",
+      "fixture": "synthetic_knowledge_shapes_internal",
+      "asset_ids": [],
+      "passed": true,
+      "expected_codes": [],
+      "actual_codes": {},
+      "diagnostics": []
+    },
+    {
+      "case_id": "missing-original-evidence",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "missing_evidence": 1
+      },
+      "diagnostics": [
+        {
+          "code": "missing_evidence",
+          "location": "ds-openneuro-balloon/title",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "changed-title-rejected",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_value",
+          "location": "ev-0001",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "wrong-relative-pointer",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_value",
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "evidence_value": 1,
+        "missing_evidence": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_value",
+          "location": "ev-0001",
+          "message": "Verified evidence must match the target scalar."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-openneuro-balloon/title",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "project-design-cannot-be-released",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "release_evidence",
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "release_evidence": 1,
+        "missing_evidence": 1
+      },
+      "diagnostics": [
+        {
+          "code": "release_evidence",
+          "location": "ev-0001",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-openneuro-balloon/title",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "phase05-attachment-not-source-of-fact",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "release_evidence"
+      ],
+      "actual_codes": {
+        "release_evidence": 1
+      },
+      "diagnostics": [
+        {
+          "code": "release_evidence",
+          "location": "ev-0001",
+          "message": "Phase 05 design input cannot substantiate a release field."
+        }
+      ]
+    },
+    {
+      "case_id": "invalid-date",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "schema"
+      ],
+      "actual_codes": {
+        "schema": 1
+      },
+      "diagnostics": [
+        {
+          "code": "schema",
+          "location": "/records/evidence/0/reviewed_at",
+          "message": "'2026-14-99T99:00:00Z' is not a 'date-time'"
+        }
+      ]
+    },
+    {
+      "case_id": "review-before-retrieval",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "time_order"
+      ],
+      "actual_codes": {
+        "time_order": 1
+      },
+      "diagnostics": [
+        {
+          "code": "time_order",
+          "location": "ev-0001",
+          "message": "Evidence reviewed before the source was retrieved."
+        }
+      ]
+    },
+    {
+      "case_id": "changed-raw-without-transform",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "normalization"
+      ],
+      "actual_codes": {
+        "normalization": 1
+      },
+      "diagnostics": [
+        {
+          "code": "normalization",
+          "location": "ev-0001",
+          "message": "A changed raw value needs a normalization rule."
+        }
+      ]
+    },
+    {
+      "case_id": "normalized-unit-mismatch",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_unit"
+      ],
+      "actual_codes": {
+        "evidence_unit": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_unit",
+          "location": "ev-0016",
+          "message": "Normalized unit does not match the associated quantity."
+        }
+      ]
+    },
+    {
+      "case_id": "license-conflict-cannot-enter-release",
+      "fixture": "openneuro_internal",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "empty_release_policy",
+        "release_evidence",
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "empty_release_policy": 1,
+        "release_evidence": 5,
+        "missing_evidence": 4
+      },
+      "diagnostics": [
+        {
+          "code": "empty_release_policy",
+          "location": "pol-on-asset",
+          "message": "Release policy needs at least one supported access or rights statement."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0059",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0060",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0061",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0062",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0063",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-openneuro-balloon/access_policy_ids/1",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/dataset_id",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/scope/kind",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/scope/description",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "schema-rejects-disguised-causal-claim",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "schema"
+      ],
+      "actual_codes": {
+        "schema": 2
+      },
+      "diagnostics": [
+        {
+          "code": "schema",
+          "location": "/records/relationship/0/epistemic_type",
+          "message": "'causal_assertion' was expected"
+        },
+        {
+          "code": "schema",
+          "location": "/records/relationship/0/context",
+          "message": "'experiment_id' is a required property"
+        }
+      ]
+    },
+    {
+      "case_id": "undocumented-absence-is-not-detection",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_value",
+          "location": "ev-0124",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "occurrence-cannot-move-to-ungrounded-event",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "reference",
+        "occurrence_scope",
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "reference": 1,
+        "occurrence_scope": 1,
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "reference",
+          "location": "rel-ebird-taxon-detection",
+          "message": "'unknown-event' must resolve to sampling_event."
+        },
+        {
+          "code": "occurrence_scope",
+          "location": "rel-ebird-taxon-detection",
+          "message": "Occurrence status belongs to the identified observation event."
+        },
+        {
+          "code": "evidence_value",
+          "location": "ev-0123",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "archive-url-is-not-download-verification",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "missing_evidence": 5
+      },
+      "diagnostics": [
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/observations/0/status",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/observations/0/target",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/observations/0/checked_at",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/observations/0/method",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/observations/0/http_status",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "synthetic-training-approval-rejected",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "missing_evidence": 4
+      },
+      "diagnostics": [
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/action",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/determination",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/clause",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/authority_url",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "bundling-cannot-infer-derivation",
+      "fixture": "neon_release",
+      "asset_ids": [
+        "ds-neon-carbon-flux",
+        "ds-neon-eddy-bundle",
+        "ds-neon-eddy-release-2026"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "evidence_value",
+          "location": "ev-0164",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "provenance-missing-endpoint",
+      "fixture": "neon_release",
+      "asset_ids": [
+        "ds-neon-carbon-flux",
+        "ds-neon-eddy-bundle",
+        "ds-neon-eddy-release-2026"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "reference",
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "reference": 1,
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "reference",
+          "location": "prov-neon-flux-computation",
+          "message": "'unknown-asset' must resolve to dataset."
+        },
+        {
+          "code": "evidence_value",
+          "location": "ev-0181",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "derived-cycle",
+      "fixture": "neon_release",
+      "asset_ids": [
+        "ds-neon-carbon-flux",
+        "ds-neon-eddy-bundle",
+        "ds-neon-eddy-release-2026"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "derivation_cycle",
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "derivation_cycle": 1,
+        "evidence_value": 2
+      },
+      "diagnostics": [
+        {
+          "code": "derivation_cycle",
+          "location": "/records/dataset",
+          "message": "Dataset version or derivation graph has a cycle."
+        },
+        {
+          "code": "evidence_value",
+          "location": "ev-0164",
+          "message": "Verified evidence must match the target scalar."
+        },
+        {
+          "code": "evidence_value",
+          "location": "ev-0166",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "undefined-standard",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "unknown_standard",
+        "evidence_value"
+      ],
+      "actual_codes": {
+        "unknown_standard": 1,
+        "evidence_value": 1
+      },
+      "diagnostics": [
+        {
+          "code": "unknown_standard",
+          "location": "ds-openneuro-balloon",
+          "message": "unregistered-standard"
+        },
+        {
+          "code": "evidence_value",
+          "location": "ev-0023",
+          "message": "Verified evidence must match the target scalar."
+        }
+      ]
+    },
+    {
+      "case_id": "invented-a-classification",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "schema"
+      ],
+      "actual_codes": {
+        "schema": 1
+      },
+      "diagnostics": [
+        {
+          "code": "schema",
+          "location": "/records/dataset/0/classification/0/code",
+          "message": "'DREQ-0168' does not match '^(?![Dd][Rr][Ee][Qq]-)\\\\S+$'"
+        }
+      ]
+    },
+    {
+      "case_id": "proposed-ai-use-release-rejected",
+      "fixture": "biostudies_release",
+      "asset_ids": [
+        "ds-emtab-mouse-gastrulation"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "proposed_ai_use",
+        "missing_evidence"
+      ],
+      "actual_codes": {
+        "proposed_ai_use": 1,
+        "missing_evidence": 4
+      },
+      "diagnostics": [
+        {
+          "code": "proposed_ai_use",
+          "location": "ds-emtab-mouse-gastrulation",
+          "message": "training"
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-emtab-mouse-gastrulation/ai_uses/0/purpose",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-emtab-mouse-gastrulation/ai_uses/0/role",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-emtab-mouse-gastrulation/ai_uses/0/qualification",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-emtab-mouse-gastrulation/ai_uses/0/context",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "internal-hca-unavailability-is-not-a-publishable-fact",
+      "fixture": "biostudies_internal",
+      "asset_ids": [
+        "ds-emtab-mouse-gastrulation"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "release_evidence"
+      ],
+      "actual_codes": {
+        "release_evidence": 1
+      },
+      "diagnostics": [
+        {
+          "code": "release_evidence",
+          "location": "ev-0213",
+          "message": "Release evidence must be verified and source-backed or observed."
+        }
+      ]
+    },
+    {
+      "case_id": "no-model-for-prediction",
+      "fixture": "synthetic_knowledge_shapes_internal",
+      "asset_ids": [],
+      "passed": true,
+      "expected_codes": [
+        "schema"
+      ],
+      "actual_codes": {
+        "schema": 1
+      },
+      "diagnostics": [
+        {
+          "code": "schema",
+          "location": "/records/relationship/3/context",
+          "message": "'model_id' is a required property"
+        }
+      ]
+    },
+    {
+      "case_id": "sample-parent-cycle",
+      "fixture": "synthetic_knowledge_shapes_internal",
+      "asset_ids": [],
+      "passed": true,
+      "expected_codes": [
+        "sample_cycle"
+      ],
+      "actual_codes": {
+        "sample_cycle": 1
+      },
+      "diagnostics": [
+        {
+          "code": "sample_cycle",
+          "location": "/records/scientific_entity",
+          "message": "Sample parent graph has a cycle."
+        }
+      ]
+    },
+    {
+      "case_id": "rights-conflict-cannot-be-silently-selected",
+      "fixture": "openneuro_internal",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "release_evidence",
+        "missing_evidence",
+        "unresolved_conflict"
+      ],
+      "actual_codes": {
+        "release_evidence": 5,
+        "missing_evidence": 5,
+        "unresolved_conflict": 1
+      },
+      "diagnostics": [
+        {
+          "code": "release_evidence",
+          "location": "ev-0059",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0060",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0061",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0062",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "release_evidence",
+          "location": "ev-0063",
+          "message": "Release evidence must be verified and source-backed or observed."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "ds-openneuro-balloon/access_policy_ids/1",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/dataset_id",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/scope/kind",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/scope/description",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-on-asset/licenses/0/label",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "unresolved_conflict",
+          "location": "pol-on-asset/licenses/0/label",
+          "message": "ev-0059"
+        }
+      ]
+    },
+    {
+      "case_id": "primary-selection-requires-review-record",
+      "fixture": "openneuro_internal",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "conflict_resolution"
+      ],
+      "actual_codes": {
+        "conflict_resolution": 1
+      },
+      "diagnostics": [
+        {
+          "code": "conflict_resolution",
+          "location": "ev-0001",
+          "message": "Selection must cite the older conflict evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "conflicting-usage-terms",
+      "fixture": "ebird_release",
+      "asset_ids": [
+        "ds-gbif-ebird"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "missing_evidence",
+        "policy_conflict"
+      ],
+      "actual_codes": {
+        "policy_conflict": 1,
+        "missing_evidence": 8
+      },
+      "diagnostics": [
+        {
+          "code": "policy_conflict",
+          "location": "pol-gbif-ebird",
+          "message": "Competing unconditional declarations for redistribution."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/action",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/determination",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/clause",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/0/authority_url",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/1/action",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/1/determination",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/1/clause",
+          "message": "Each released scalar field needs source-backed evidence."
+        },
+        {
+          "code": "missing_evidence",
+          "location": "pol-gbif-ebird/restrictions/1/authority_url",
+          "message": "Each released scalar field needs source-backed evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "invalid-transport-host",
+      "fixture": "openneuro_release",
+      "asset_ids": [
+        "ds-openneuro-balloon"
+      ],
+      "passed": true,
+      "expected_codes": [
+        "schema"
+      ],
+      "actual_codes": {
+        "schema": 1
+      },
+      "diagnostics": [
+        {
+          "code": "schema",
+          "location": "/records/dataset/0/distributions/0/url",
+          "message": "'https://:123' is not a 'uri'"
+        }
+      ]
+    }
+  ],
+  "artifact_contract": {
+    "passed": true,
+    "errors": [],
+    "standards": 22,
+    "mapped_fields": 87,
+    "dictionary_fields": 392,
+    "controlled_enum_locations": 55,
+    "fixture_source_receipts": 16
+  },
+  "validator": {
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0"
+  },
+  "execution": "2026-12-10T18:52:19+08:00",
+  "input_sha256": {
+    "validation_cases.json": "aaa92c18c10531cff9ed0caa2e257b6b71ba74bb9ca913e331419aca59ef83ac",
+    "metadata_standards_registry.json": "b68f77566c8dceffa894c862d9ef9e4758cdbaa2fb7e2ac69368bc61df5f87b7",
+    "validate.py": "5f28d0305cbbc842b006c2c7d1b2691113dd55be5d09331768e4b25a616440f0",
+    "common_metadata_dictionary.json": "c07bb00182b967c9b671a5279609b325fd763c0d976a60a13630f5ae5a260ba5",
+    "standard_field_mapping.csv": "8a640a087a1e71f66edb17a814b2124969fe17d40a142496368f607832f2055d",
+    "dataset.schema.json": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb",
+    "scientific_entity.schema.json": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1",
+    "relationship.schema.json": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+    "access_policy.schema.json": "ed69129c9aa46e6174fa8b791f6f5e3171368007f37d1205f0c79eaa00874766",
+    "provenance.schema.json": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d",
+    "evidence.schema.json": "2d28b34e6c6bf712c9e7d2cfa3c9dfb0cffd31c1aa309fb22eecf1f9d06b4d5f"
+  }
+}

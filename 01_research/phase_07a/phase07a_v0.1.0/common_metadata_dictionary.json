@@ -1,0 +1,5600 @@
+{
+  "dictionary_version": "0.1.0",
+  "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+  "pointer_convention": "RFC 6901 形式；字典 / 映射中的 * 表示任一数组索引，证据实例必须写实际索引。",
+  "required_convention": "required_in_parent 约束已存在父对象。数组存在时按 minItems / maxItems 验证。conditional_rules 复制所在父级对象的 JSON Schema 条件；根对象约束见 root_rules。",
+  "profile_rules": {
+    "internal": "允许草稿值与保留证据处理状态；只有 verified 状态要求证据标准化值精确吻合存在字段。",
+    "release": "所有非管理原子值关联 verified 来源陈述或实际观察；内部草稿、未处理授权争议和候选分类不能发布。已授权范围需逐项证明。",
+    "schema_version": "0.1.0",
+    "unknown_handling": "缺少的字段留空缺；证据记录状态与原因独立保存。禁止用零、空字符串、unknown 或默认枚举填补源资料。",
+    "evidence_boundary": "raw 是原值或明确范围内的来源片段，normalized 是指针对应的原子值；数值型单位转化改变单位时必须注明。说明句和作用范围也需要依据。",
+    "role_boundary": "科学产生方式 content.origin_types，与 evidence.basis 证据来源方式、关系 epistemic_type、权利授权与 AI 适用用途分别记录。"
+  },
+  "field_groups": {
+    "dataset": {
+      "identity": [
+        "/id",
+        "/identifiers",
+        "/source",
+        "/version",
+        "/agents"
+      ],
+      "science": [
+        "/research_context",
+        "/content",
+        "/quality",
+        "/uncertainty",
+        "/scale"
+      ],
+      "distribution": [
+        "/distributions",
+        "/access_policy_ids"
+      ],
+      "reuse_and_change": [
+        "/ai_uses",
+        "/update",
+        "/classification"
+      ]
+    },
+    "evidence": {
+      "claim": [
+        "/target",
+        "/raw",
+        "/normalized",
+        "/raw_unit",
+        "/normalized_unit"
+      ],
+      "audit": [
+        "/sources",
+        "/reviewed_at",
+        "/reviewer",
+        "/basis",
+        "/state",
+        "/resolution"
+      ]
+    },
+    "relationship": {
+      "claim": [
+        "/subject",
+        "/object",
+        "/predicate",
+        "/epistemic_type",
+        "/context"
+      ]
+    }
+  },
+  "root_rules": {
+    "dataset": {
+      "required": [
+        "id",
+        "schema_version",
+        "title",
+        "asset_kind",
+        "identifiers",
+        "source"
+      ]
+    },
+    "scientific_entity": {
+      "required": [
+        "id",
+        "schema_version",
+        "entity_kind",
+        "label",
+        "identifiers"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "sample_context"
+            ]
+          },
+          "then": {
+            "properties": {
+              "entity_kind": {
+                "const": "sample"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "model_context"
+            ]
+          },
+          "then": {
+            "properties": {
+              "entity_kind": {
+                "const": "model"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "relationship": {
+      "required": [
+        "id",
+        "schema_version",
+        "subject",
+        "predicate",
+        "object",
+        "epistemic_type",
+        "context"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "associated_with"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "scientific_association"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "causes"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "causal_assertion"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "measured_in"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "experimental_measurement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "observed_in"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "field_observation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "predicts"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "model_prediction"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "curated_link"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "human_curation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "inferred_from"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "statistical_inference"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "about_entity"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "human_curation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "cites"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "has_sample"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "derived_from"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "packaged_in"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "generated_by"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "version_of"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "epistemic_type": {
+                "const": "provenance_statement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "context": {
+                "required": [
+                  "occurrence_status"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "context": {
+                "required": [
+                  "sampling_event_id"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "observed_in"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "context": {
+                "required": [
+                  "sampling_event_id"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "predicts"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "context": {
+                "required": [
+                  "model_id"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "causes"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "context": {
+                "required": [
+                  "experiment_id"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "predicate": {
+                "const": "measured_in"
+              }
+            },
+            "required": [
+              "predicate"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "context": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "experiment_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "sample_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "sampling_event_id"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "access_policy": {
+      "required": [
+        "id",
+        "schema_version",
+        "dataset_id",
+        "scope"
+      ]
+    },
+    "provenance": {
+      "required": [
+        "id",
+        "schema_version",
+        "activity_kind",
+        "label",
+        "agents",
+        "method"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "inputs"
+          ]
+        },
+        {
+          "required": [
+            "outputs"
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "required": [
+        "id",
+        "schema_version",
+        "target",
+        "state",
+        "basis",
+        "reviewed_at",
+        "reviewer"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "sources",
+              "normalized",
+              "raw"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "insufficient"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unavailable"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "conflict"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "not_applicable"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "missing"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "pending"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "note"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "conflict"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "required": [
+              "sources",
+              "resolution"
+            ],
+            "properties": {
+              "sources": {
+                "minItems": 2
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "normalized"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "normalized_unit"
+            ]
+          },
+          "then": {
+            "required": [
+              "raw_unit",
+              "normalized"
+            ],
+            "properties": {
+              "normalized": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "controlled_enumerations": {
+    "dataset:/asset_kind": [
+      "dataset",
+      "collection",
+      "database",
+      "benchmark",
+      "data_product"
+    ],
+    "dataset:/identifiers/*/scheme": [
+      "DOI",
+      "ARK",
+      "Handle",
+      "accession",
+      "repository_key",
+      "ORCID",
+      "ROR",
+      "PMID",
+      "URI",
+      "CURIE"
+    ],
+    "dataset:/identifiers/*/scope": [
+      "concept",
+      "version",
+      "record",
+      "agent",
+      "publication",
+      "term"
+    ],
+    "dataset:/agents/*/role": [
+      "creator",
+      "contributor",
+      "publisher",
+      "custodian",
+      "funder"
+    ],
+    "dataset:/agents/*/identifiers/*/scheme": [
+      "DOI",
+      "ARK",
+      "Handle",
+      "accession",
+      "repository_key",
+      "ORCID",
+      "ROR",
+      "PMID",
+      "URI",
+      "CURIE"
+    ],
+    "dataset:/agents/*/identifiers/*/scope": [
+      "concept",
+      "version",
+      "record",
+      "agent",
+      "publication",
+      "term"
+    ],
+    "dataset:/research_context/objects/*/role": [
+      "subject",
+      "organism",
+      "tissue",
+      "cell_type",
+      "donor",
+      "sample",
+      "specimen",
+      "control",
+      "target",
+      "model_system"
+    ],
+    "dataset:/research_context/conditions/*/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "dataset:/content/origin_types/*": [
+      "experimental_observation",
+      "repository_report",
+      "computational_derivation",
+      "human_design",
+      "ai_prediction",
+      "statistical_inference",
+      "curated_knowledge",
+      "mixed"
+    ],
+    "dataset:/content/profiles/*/status": [
+      "declared",
+      "validated",
+      "detected"
+    ],
+    "dataset:/scale/*/metric": [
+      "bytes",
+      "files",
+      "records",
+      "events",
+      "samples",
+      "subjects",
+      "observations",
+      "features",
+      "timepoints"
+    ],
+    "dataset:/scale/*/quantity/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "dataset:/scale/*/method": [
+      "publisher_reported",
+      "api_count",
+      "manifest_count",
+      "calculated",
+      "estimate"
+    ],
+    "dataset:/distributions/*/kind": [
+      "landing_page",
+      "download",
+      "api",
+      "stream",
+      "controlled_request",
+      "archive_bundle"
+    ],
+    "dataset:/quality/*/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "dataset:/quality/*/interval/kind": [
+      "confidence",
+      "credible",
+      "range",
+      "detection_limit"
+    ],
+    "dataset:/uncertainty/*/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "dataset:/uncertainty/*/interval/kind": [
+      "confidence",
+      "credible",
+      "range",
+      "detection_limit"
+    ],
+    "dataset:/ai_uses/*/purpose": [
+      "training",
+      "inference_input",
+      "retrieval_index",
+      "evaluation"
+    ],
+    "dataset:/ai_uses/*/role": [
+      "input",
+      "target",
+      "ground_truth",
+      "benchmark",
+      "reference",
+      "corpus",
+      "feature"
+    ],
+    "dataset:/ai_uses/*/qualification": [
+      "documented_validated",
+      "documented_asserted",
+      "proposed"
+    ],
+    "dataset:/classification/*/scheme": [
+      "A",
+      "E"
+    ],
+    "scientific_entity:/entity_kind": [
+      "taxon",
+      "gene",
+      "protein",
+      "biological_process",
+      "phenotype",
+      "anatomy",
+      "cell_type",
+      "chemical",
+      "disease",
+      "assay",
+      "sample",
+      "experiment",
+      "sampling_event",
+      "literature",
+      "model",
+      "location",
+      "ontology_term"
+    ],
+    "scientific_entity:/identifiers/*/scheme": [
+      "DOI",
+      "ARK",
+      "Handle",
+      "accession",
+      "repository_key",
+      "ORCID",
+      "ROR",
+      "PMID",
+      "URI",
+      "CURIE"
+    ],
+    "scientific_entity:/identifiers/*/scope": [
+      "concept",
+      "version",
+      "record",
+      "agent",
+      "publication",
+      "term"
+    ],
+    "scientific_entity:/sample_context/specimen_role": [
+      "biological_sample",
+      "technical_replicate",
+      "biological_replicate",
+      "aliquot",
+      "specimen",
+      "control"
+    ],
+    "scientific_entity:/sample_context/conditions/*/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "relationship:/subject/record_type": [
+      "dataset",
+      "scientific_entity",
+      "relationship",
+      "access_policy",
+      "provenance"
+    ],
+    "relationship:/predicate": [
+      "associated_with",
+      "causes",
+      "measured_in",
+      "observed_in",
+      "predicts",
+      "curated_link",
+      "inferred_from",
+      "about_entity",
+      "cites",
+      "has_sample",
+      "derived_from",
+      "packaged_in",
+      "generated_by",
+      "version_of"
+    ],
+    "relationship:/object/record_type": [
+      "dataset",
+      "scientific_entity",
+      "relationship",
+      "access_policy",
+      "provenance"
+    ],
+    "relationship:/epistemic_type": [
+      "scientific_association",
+      "causal_assertion",
+      "experimental_measurement",
+      "field_observation",
+      "model_prediction",
+      "human_curation",
+      "statistical_inference",
+      "provenance_statement"
+    ],
+    "relationship:/context/conditions/*/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "relationship:/context/measurement/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "relationship:/context/uncertainty/value/unit_system": [
+      "UCUM",
+      "SI",
+      "IEC",
+      "project",
+      "source"
+    ],
+    "relationship:/context/uncertainty/interval/kind": [
+      "confidence",
+      "credible",
+      "range",
+      "detection_limit"
+    ],
+    "relationship:/context/occurrence_status": [
+      "detected",
+      "not_detected"
+    ],
+    "relationship:/context/direction": [
+      "positive",
+      "negative",
+      "mixed",
+      "unspecified"
+    ],
+    "access_policy:/scope/kind": [
+      "metadata",
+      "distribution",
+      "asset"
+    ],
+    "access_policy:/access_mode": [
+      "public",
+      "registered",
+      "controlled",
+      "embargoed",
+      "unavailable"
+    ],
+    "access_policy:/observations/*/status": [
+      "accessible",
+      "authentication_required",
+      "application_required",
+      "forbidden",
+      "not_found",
+      "error",
+      "embargoed"
+    ],
+    "access_policy:/observations/*/method": [
+      "http_get",
+      "http_head",
+      "repository_status",
+      "manual_check"
+    ],
+    "access_policy:/restrictions/*/action": [
+      "access",
+      "redistribution",
+      "training",
+      "inference",
+      "retrieval",
+      "evaluation",
+      "commercial_use",
+      "publication"
+    ],
+    "access_policy:/restrictions/*/determination": [
+      "permitted",
+      "prohibited",
+      "conditional"
+    ],
+    "provenance:/activity_kind": [
+      "acquisition",
+      "measurement",
+      "computation",
+      "curation",
+      "normalization",
+      "merge",
+      "validation",
+      "release",
+      "revision",
+      "annotation"
+    ],
+    "provenance:/inputs/*/record_type": [
+      "dataset",
+      "scientific_entity",
+      "relationship",
+      "access_policy",
+      "provenance"
+    ],
+    "provenance:/outputs/*/record_type": [
+      "dataset",
+      "scientific_entity",
+      "relationship",
+      "access_policy",
+      "provenance"
+    ],
+    "provenance:/agents/*/role": [
+      "operator",
+      "curator",
+      "software",
+      "publisher",
+      "reviewer",
+      "responsible_team"
+    ],
+    "provenance:/agents/*/identifier/scheme": [
+      "DOI",
+      "ARK",
+      "Handle",
+      "accession",
+      "repository_key",
+      "ORCID",
+      "ROR",
+      "PMID",
+      "URI",
+      "CURIE"
+    ],
+    "provenance:/agents/*/identifier/scope": [
+      "concept",
+      "version",
+      "record",
+      "agent",
+      "publication",
+      "term"
+    ],
+    "evidence:/target/record_type": [
+      "dataset",
+      "scientific_entity",
+      "relationship",
+      "access_policy",
+      "provenance"
+    ],
+    "evidence:/state": [
+      "verified",
+      "insufficient",
+      "unavailable",
+      "conflict",
+      "not_applicable",
+      "missing",
+      "pending"
+    ],
+    "evidence:/basis": [
+      "source_statement",
+      "direct_observation",
+      "project_calculation",
+      "scientific_inference",
+      "project_design"
+    ],
+    "evidence:/sources/*/source_kind": [
+      "specification",
+      "repository_metadata",
+      "original_paper",
+      "license_text",
+      "vocabulary",
+      "http_observation",
+      "project_attachment"
+    ],
+    "evidence:/sources/*/locator/kind": [
+      "json_pointer",
+      "xpath",
+      "section",
+      "table_cell",
+      "line_span",
+      "figure",
+      "repository_field",
+      "http_response"
+    ],
+    "evidence:/resolution/decision": [
+      "selected_primary",
+      "scoped_separately",
+      "withdrawn",
+      "unresolved",
+      "excluded_from_release"
+    ]
+  },
+  "fields": [
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/title",
+      "definition": "数据资产发行标题。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/description",
+      "definition": "资产科学内容及范围。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/asset_kind",
+      "definition": "编目资源种类。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "dataset",
+        "collection",
+        "database",
+        "benchmark",
+        "data_product"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers",
+      "definition": "持久或发行方分配的标识。",
+      "type": "array",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*",
+      "definition": "命名空间化唯一标识。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "DOI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^10\\.[0-9]{4,}/\\S+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "CURIE"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^[^:\\s]+:[^:\\s]+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "URI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "format": "uri"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*/scheme",
+      "definition": "标识方案。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "DOI",
+        "ARK",
+        "Handle",
+        "accession",
+        "repository_key",
+        "ORCID",
+        "ROR",
+        "PMID",
+        "URI",
+        "CURIE"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*/value",
+      "definition": "来源标识值，规范化规则由方案确定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*/scope",
+      "definition": "标识所指范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "concept",
+        "version",
+        "record",
+        "agent",
+        "publication",
+        "term"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*/authority",
+      "definition": "发号机构、库或命名空间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/identifiers/*/resolver",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/source",
+      "definition": "主来源记录。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/source/name",
+      "definition": "发行库或来源名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/source/record_url",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/source/record_key",
+      "definition": "源记录键。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version",
+      "definition": "独立保存数据版本与标准版本。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/label",
+      "definition": "发行者声明的数据版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/release_date",
+      "definition": "发行日期。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/publication_year",
+      "definition": "来源给出的出版年。",
+      "type": "integer",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/edition",
+      "definition": "数据发布或快照标记。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/supersedes",
+      "definition": "替代的资产记录。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/version/supersedes/*",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents",
+      "definition": "具名数据贡献者。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*",
+      "definition": "署名人或机构。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/name",
+      "definition": "源资料中的署名。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/role",
+      "definition": "贡献者角色。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "creator",
+        "contributor",
+        "publisher",
+        "custodian",
+        "funder"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers",
+      "definition": "可解析标识。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*",
+      "definition": "命名空间化唯一标识。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "DOI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^10\\.[0-9]{4,}/\\S+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "CURIE"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^[^:\\s]+:[^:\\s]+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "URI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "format": "uri"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*/scheme",
+      "definition": "标识方案。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "DOI",
+        "ARK",
+        "Handle",
+        "accession",
+        "repository_key",
+        "ORCID",
+        "ROR",
+        "PMID",
+        "URI",
+        "CURIE"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*/value",
+      "definition": "来源标识值，规范化规则由方案确定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*/scope",
+      "definition": "标识所指范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "concept",
+        "version",
+        "record",
+        "agent",
+        "publication",
+        "term"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*/authority",
+      "definition": "发号机构、库或命名空间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/agents/*/identifiers/*/resolver",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context",
+      "definition": "数据集层面的科学上下文。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/objects",
+      "definition": "具角色的研究对象和样本。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/objects/*",
+      "definition": "资产中的研究对象或材料。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/objects/*/entity_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/objects/*/role",
+      "definition": "在资产中的作用。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "subject",
+        "organism",
+        "tissue",
+        "cell_type",
+        "donor",
+        "sample",
+        "specimen",
+        "control",
+        "target",
+        "model_system"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/study_design",
+      "definition": "研究设计与适用范围。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/observation_unit",
+      "definition": "记录的观测单元和粒度。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/sampling_frame",
+      "definition": "样本抽取范围及选择条件。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols",
+      "definition": "术语标识的协议或检测。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*",
+      "definition": "有发行版本的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/protocols/*/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/spatial_scope",
+      "definition": "地理或空间范围与坐标系说明。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/temporal_scope",
+      "definition": "时段或数据时间分辨率。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages",
+      "definition": "发育阶段的作用范围。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*",
+      "definition": "发育、生长阶段的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term",
+      "definition": "有发行版本的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/term/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/developmental_stages/*/role",
+      "definition": "相关阶段适用的研究对象或范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions",
+      "definition": "仪器、环境或实验处理条件。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*",
+      "definition": "明确适用范围的科学条件。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "text"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/name",
+      "definition": "条件或参数名。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/value",
+      "definition": "定量条件。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/text",
+      "definition": "定性条件或原始描述。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/scope",
+      "definition": "适用样本、模态、分布或实验步骤。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term",
+      "definition": "可选标准术语。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/research_context/conditions/*/term/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content",
+      "definition": "资产内容、技术表示和来源方法。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/origin_types",
+      "definition": "数据内容的产生方式或认知类型。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/origin_types/*",
+      "definition": "科学内容的产生方式或认知类型。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "experimental_observation",
+        "repository_report",
+        "computational_derivation",
+        "human_design",
+        "ai_prediction",
+        "statistical_inference",
+        "curated_knowledge",
+        "mixed"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities",
+      "definition": "多值科学模态。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*",
+      "definition": "有发行版本的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/modalities/*/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats",
+      "definition": "涉及的格式。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*",
+      "definition": "资产解释或交换所需的文件格式。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/label",
+      "definition": "格式或容器名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/media_type",
+      "definition": "IANA 或源系统媒体类型。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/version",
+      "definition": "独立的格式版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile",
+      "definition": "EDAM 或其他格式词汇。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/formats/*/profile/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles",
+      "definition": "来源声明或实际验证过的标准。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles/*",
+      "definition": "资产的互操作标准。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles/*/standard_id",
+      "definition": "标准注册表中的标准 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles/*/version",
+      "definition": "数据源声明使用的标准版本。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles/*/profile",
+      "definition": "检查表、模态、扩展或细化规范。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/profiles/*/status",
+      "definition": "资料声明、通过对应标准的验证或自动发现。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "declared",
+        "validated",
+        "detected"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/content/generation_method",
+      "definition": "科学内容产生或计算的方式和适用范围。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale",
+      "definition": "数据规模与统计时点。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*",
+      "definition": "区分统计对象与单位的规模度量。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/metric",
+      "definition": "明确计量对象。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "bytes",
+        "files",
+        "records",
+        "events",
+        "samples",
+        "subjects",
+        "observations",
+        "features",
+        "timepoints"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/quantity",
+      "definition": "计量值。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/quantity/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/quantity/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/quantity/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/scope",
+      "definition": "统计范围、过滤条件或发布粒度。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/method",
+      "definition": "统计口径。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "publisher_reported",
+        "api_count",
+        "manifest_count",
+        "calculated",
+        "estimate"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/scale/*/as_of",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions",
+      "definition": "访问入口及分发。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*",
+      "definition": "资产的访问入口或表示形式。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/key",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/kind",
+      "definition": "分发对象的功能。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "landing_page",
+        "download",
+        "api",
+        "stream",
+        "controlled_request",
+        "archive_bundle"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/url",
+      "definition": "分发或检查对象的绝对 URI，支持常见研究数据传输协议。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^(?:https?|ftp|sftp|s3|gs|az|globus|ipfs)://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format",
+      "definition": "分发格式。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/label",
+      "definition": "格式或容器名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/media_type",
+      "definition": "IANA 或源系统媒体类型。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/version",
+      "definition": "独立的格式版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile",
+      "definition": "EDAM 或其他格式词汇。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/format/profile/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/distributions/*/scope",
+      "definition": "仅此分发对象实际覆盖的范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality",
+      "definition": "质量、局限或适用性检查。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*",
+      "definition": "质量与不确定性评估。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "description"
+          ]
+        },
+        {
+          "required": [
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/metric",
+      "definition": "质量或不确定性指标。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/scope",
+      "definition": "评估或不确定性的范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/method",
+      "definition": "统计定义、质量检查或实验方法。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/value",
+      "definition": "定量指标值。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/description",
+      "definition": "定性判定或限制。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval",
+      "definition": "报告的区间。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval/lower",
+      "definition": "下界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval/upper",
+      "definition": "上界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval/unit",
+      "definition": "区间单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval/level",
+      "definition": "置信或可信水平。",
+      "type": "number",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/quality/*/interval/kind",
+      "definition": "区间含义。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "confidence",
+        "credible",
+        "range",
+        "detection_limit"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty",
+      "definition": "数据或估计的不确定性。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*",
+      "definition": "质量与不确定性评估。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "description"
+          ]
+        },
+        {
+          "required": [
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/metric",
+      "definition": "质量或不确定性指标。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/scope",
+      "definition": "评估或不确定性的范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/method",
+      "definition": "统计定义、质量检查或实验方法。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/value",
+      "definition": "定量指标值。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/description",
+      "definition": "定性判定或限制。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval",
+      "definition": "报告的区间。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval/lower",
+      "definition": "下界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval/upper",
+      "definition": "上界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval/unit",
+      "definition": "区间单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval/level",
+      "definition": "置信或可信水平。",
+      "type": "number",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/uncertainty/*/interval/kind",
+      "definition": "区间含义。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "confidence",
+        "credible",
+        "range",
+        "detection_limit"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses",
+      "definition": "已记录或候选的 AI 用途。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses/*",
+      "definition": "用途陈述，不承载授权。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses/*/purpose",
+      "definition": "AI 应用环节。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "training",
+        "inference_input",
+        "retrieval_index",
+        "evaluation"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses/*/role",
+      "definition": "数据在该用途中的角色。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "input",
+        "target",
+        "ground_truth",
+        "benchmark",
+        "reference",
+        "corpus",
+        "feature"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses/*/qualification",
+      "definition": "AI 用途的证据强度，发布只接受前两项。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "documented_validated",
+        "documented_asserted",
+        "proposed"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/ai_uses/*/context",
+      "definition": "任务、适用范围、切分或评测限制。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/access_policy_ids",
+      "definition": "访问和条款记录。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/access_policy_ids/*",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/update",
+      "definition": "资产的更新机制。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/update/frequency",
+      "definition": "更新频率，可用 ISO 8601 Duration 或来源描述。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/update/mechanism",
+      "definition": "更新机制和变更入口。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/update/last_modified_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/classification",
+      "definition": "独立正式分类字段，由已发布编码表挂载。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/classification/*",
+      "definition": "外接分类号，保留多个 A/E 引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/classification/*/scheme",
+      "definition": "正式分类所属轨。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/classification/*/code",
+      "definition": "由正式分类发布方提供的完整分类号。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^(?![Dd][Rr][Ee][Qq]-)\\S+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "dataset",
+      "pointer_pattern": "/classification/*/scheme_version",
+      "definition": "正式分类发行版本。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/entity_kind",
+      "definition": "本记录引用的实体类。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "taxon",
+        "gene",
+        "protein",
+        "biological_process",
+        "phenotype",
+        "anatomy",
+        "cell_type",
+        "chemical",
+        "disease",
+        "assay",
+        "sample",
+        "experiment",
+        "sampling_event",
+        "literature",
+        "model",
+        "location",
+        "ontology_term"
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/label",
+      "definition": "来源可回查的科学实体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers",
+      "definition": "主标识和其他来源标识。",
+      "type": "array",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*",
+      "definition": "命名空间化唯一标识。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "DOI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^10\\.[0-9]{4,}/\\S+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "CURIE"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^[^:\\s]+:[^:\\s]+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "URI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "format": "uri"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*/scheme",
+      "definition": "标识方案。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "DOI",
+        "ARK",
+        "Handle",
+        "accession",
+        "repository_key",
+        "ORCID",
+        "ROR",
+        "PMID",
+        "URI",
+        "CURIE"
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*/value",
+      "definition": "来源标识值，规范化规则由方案确定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*/scope",
+      "definition": "标识所指范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "concept",
+        "version",
+        "record",
+        "agent",
+        "publication",
+        "term"
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*/authority",
+      "definition": "发号机构、库或命名空间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/identifiers/*/resolver",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms",
+      "definition": "有版本的外部术语。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*",
+      "definition": "有发行版本的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/terms/*/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/description",
+      "definition": "实体定义或标本说明。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context",
+      "definition": "样本上下文，外部标识可使用脱敏后发号值。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/specimen_role",
+      "definition": "样本角色。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "biological_sample",
+        "technical_replicate",
+        "biological_replicate",
+        "aliquot",
+        "specimen",
+        "control"
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/parent_sample_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/organism_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/anatomy_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/cell_type_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/collection_method",
+      "definition": "样本采集方式。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions",
+      "definition": "样本级条件。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*",
+      "definition": "明确适用范围的科学条件。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "text"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/name",
+      "definition": "条件或参数名。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/value",
+      "definition": "定量条件。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/text",
+      "definition": "定性条件或原始描述。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/scope",
+      "definition": "适用样本、模态、分布或实验步骤。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term",
+      "definition": "可选标准术语。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/sample_context/conditions/*/term/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/model_context",
+      "definition": "计算模型上下文。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minProperties": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/model_context/version",
+      "definition": "模型或权重版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/model_context/architecture",
+      "definition": "架构及来源命名。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "scientific_entity",
+      "pointer_pattern": "/model_context/method",
+      "definition": "运行或推断方法。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/subject",
+      "definition": "带类型的关系端点。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/subject/record_type",
+      "definition": "项目记录所属集合。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "dataset",
+        "scientific_entity",
+        "relationship",
+        "access_policy",
+        "provenance"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/subject/record_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/predicate",
+      "definition": "项目内部方向性谓词。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "associated_with",
+        "causes",
+        "measured_in",
+        "observed_in",
+        "predicts",
+        "curated_link",
+        "inferred_from",
+        "about_entity",
+        "cites",
+        "has_sample",
+        "derived_from",
+        "packaged_in",
+        "generated_by",
+        "version_of"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/object",
+      "definition": "带类型的关系端点。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/object/record_type",
+      "definition": "项目记录所属集合。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "dataset",
+        "scientific_entity",
+        "relationship",
+        "access_policy",
+        "provenance"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/object/record_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/epistemic_type",
+      "definition": "关系陈述的认知类型。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "scientific_association",
+        "causal_assertion",
+        "experimental_measurement",
+        "field_observation",
+        "model_prediction",
+        "human_curation",
+        "statistical_inference",
+        "provenance_statement"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context",
+      "definition": "限定具体陈述的上下文。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/scope",
+      "definition": "陈述适用的空间、时间、人群、数据、实验或端点范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/method",
+      "definition": "研究设计、关系建立方法或元数据取值方式。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/experiment_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/model_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/sample_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions",
+      "definition": "关系限定条件。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*",
+      "definition": "明确适用范围的科学条件。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "text"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/name",
+      "definition": "条件或参数名。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/value",
+      "definition": "定量条件。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/text",
+      "definition": "定性条件或原始描述。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/scope",
+      "definition": "适用样本、模态、分布或实验步骤。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term",
+      "definition": "可选标准术语。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/conditions/*/term/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/measurement",
+      "definition": "关系对应的测量量。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/measurement/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/measurement/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/measurement/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty",
+      "definition": "估计或测量的不确定性。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "any_of": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "description"
+          ]
+        },
+        {
+          "required": [
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/metric",
+      "definition": "质量或不确定性指标。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/scope",
+      "definition": "评估或不确定性的范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/method",
+      "definition": "统计定义、质量检查或实验方法。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/value",
+      "definition": "定量指标值。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/value/value",
+      "definition": "数值。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/value/unit",
+      "definition": "原样保留物理量、计数或无量纲单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/value/unit_system",
+      "definition": "单位的命名系统。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "UCUM",
+        "SI",
+        "IEC",
+        "project",
+        "source"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/description",
+      "definition": "定性判定或限制。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval",
+      "definition": "报告的区间。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval/lower",
+      "definition": "下界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval/upper",
+      "definition": "上界。",
+      "type": "number",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval/unit",
+      "definition": "区间单位。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval/level",
+      "definition": "置信或可信水平。",
+      "type": "number",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/uncertainty/interval/kind",
+      "definition": "区间含义。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "confidence",
+        "credible",
+        "range",
+        "detection_limit"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/occurrence_status",
+      "definition": "在明确调查范围内来源记录的检测结果。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "detected",
+        "not_detected"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/sampling_event_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/context/direction",
+      "definition": "来源所报告的作用或关联方向。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "positive",
+        "negative",
+        "mixed",
+        "unspecified"
+      ]
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate",
+      "definition": "经过同义或近义映射的外部关系词项。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "relationship",
+      "pointer_pattern": "/external_predicate/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/dataset_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/scope",
+      "definition": "政策或观察适用范围。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "distribution"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "distribution_key"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "asset"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "distribution_key"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "metadata"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "distribution_key"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/scope/kind",
+      "definition": "政策适用对象。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "metadata",
+        "distribution",
+        "asset"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/scope/distribution_key",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/scope/description",
+      "definition": "明确分发对象、版本、主体、用途或其他限定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/access_mode",
+      "definition": "来源声明的访问制度。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "public",
+        "registered",
+        "controlled",
+        "embargoed",
+        "unavailable"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations",
+      "definition": "实际访问观测记录。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*",
+      "definition": "有时间和范围的访问检查。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/status",
+      "definition": "检查目标当时的访问结果。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "accessible",
+        "authentication_required",
+        "application_required",
+        "forbidden",
+        "not_found",
+        "error",
+        "embargoed"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/target",
+      "definition": "分发或检查对象的绝对 URI，支持常见研究数据传输协议。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^(?:https?|ftp|sftp|s3|gs|az|globus|ipfs)://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/checked_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/method",
+      "definition": "实际检查采用的方法。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "http_get",
+        "http_head",
+        "repository_status",
+        "manual_check"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/http_status",
+      "definition": "观察到的 HTTP 响应码。",
+      "type": "integer",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minimum": 100,
+      "maximum": 599
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/observations/*/detail",
+      "definition": "访问主体、实际响应类型或限制说明，排除凭据。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses",
+      "definition": "本范围内的许可证。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses/*",
+      "definition": "本范围内资料声明的许可证。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses/*/label",
+      "definition": "按源资料给出的许可证名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses/*/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses/*/identifier",
+      "definition": "SPDX 或权威许可标识。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/licenses/*/jurisdiction",
+      "definition": "适用司法辖区或移植版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/agreements",
+      "definition": "访问和使用协议。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/agreements/*",
+      "definition": "协议记录。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/agreements/*/title",
+      "definition": "协议或附加条款名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/agreements/*/url",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/agreements/*/version",
+      "definition": "协议版本。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions",
+      "definition": "可证实的动作级约束。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*",
+      "definition": "动作级证据和限制。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "determination": {
+                "const": "conditional"
+              }
+            },
+            "required": [
+              "determination"
+            ]
+          },
+          "then": {
+            "required": [
+              "conditions"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*/action",
+      "definition": "动作。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "access",
+        "redistribution",
+        "training",
+        "inference",
+        "retrieval",
+        "evaluation",
+        "commercial_use",
+        "publication"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*/determination",
+      "definition": "有明确来源支持的动作条款。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "permitted",
+        "prohibited",
+        "conditional"
+      ]
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*/clause",
+      "definition": "具体条款或授权文本，保留其范围和条件。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*/authority_url",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/restrictions/*/conditions",
+      "definition": "例外、主体及其他先决条件。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/effective_from",
+      "definition": "生效日期。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date",
+      "minLength": 1
+    },
+    {
+      "record_type": "access_policy",
+      "pointer_pattern": "/effective_until",
+      "definition": "终止日期。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "project_managed_identifier_or_schema_version",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/activity_kind",
+      "definition": "记录处理活动的用途。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "acquisition",
+        "measurement",
+        "computation",
+        "curation",
+        "normalization",
+        "merge",
+        "validation",
+        "release",
+        "revision",
+        "annotation"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/label",
+      "definition": "活动名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/inputs",
+      "definition": "输入的科学数据或实体。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/inputs/*",
+      "definition": "带类型的关系端点。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/inputs/*/record_type",
+      "definition": "项目记录所属集合。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "dataset",
+        "scientific_entity",
+        "relationship",
+        "access_policy",
+        "provenance"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/inputs/*/record_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/outputs",
+      "definition": "活动生成的科学数据或实体。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/outputs/*",
+      "definition": "带类型的关系端点。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/outputs/*/record_type",
+      "definition": "项目记录所属集合。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "dataset",
+        "scientific_entity",
+        "relationship",
+        "access_policy",
+        "provenance"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/outputs/*/record_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents",
+      "definition": "活动的具名责任方。",
+      "type": "array",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*",
+      "definition": "责任主体和身份。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/name",
+      "definition": "责任主体。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/role",
+      "definition": "活动角色。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "operator",
+        "curator",
+        "software",
+        "publisher",
+        "reviewer",
+        "responsible_team"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier",
+      "definition": "命名空间化唯一标识。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "conditional_rules": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "DOI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^10\\.[0-9]{4,}/\\S+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "CURIE"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "pattern": "^[^:\\s]+:[^:\\s]+$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "URI"
+              }
+            },
+            "required": [
+              "scheme"
+            ]
+          },
+          "then": {
+            "required": [],
+            "properties": {
+              "value": {
+                "format": "uri"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier/scheme",
+      "definition": "标识方案。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "DOI",
+        "ARK",
+        "Handle",
+        "accession",
+        "repository_key",
+        "ORCID",
+        "ROR",
+        "PMID",
+        "URI",
+        "CURIE"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier/value",
+      "definition": "来源标识值，规范化规则由方案确定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier/scope",
+      "definition": "标识所指范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "enum": [
+        "concept",
+        "version",
+        "record",
+        "agent",
+        "publication",
+        "term"
+      ]
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier/authority",
+      "definition": "发号机构、库或命名空间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/agents/*/identifier/resolver",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/started_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/ended_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/method",
+      "definition": "方法、脚本入口、参数版本或可重复处理说明。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms",
+      "definition": "用于说明加工操作的外部受控术语。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*",
+      "definition": "有发行版本的术语引用。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*/system",
+      "definition": "术语表或本体名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*/term",
+      "definition": "源术语 ID。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*/label",
+      "definition": "当前释放版本中的显示标签。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*/version",
+      "definition": "术语表版本或可重现快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/operation_terms/*/uri",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/software",
+      "definition": "运行的软件及版本。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "verified_for_each_present_scalar_leaf",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/software/*",
+      "definition": "软件环境。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "verified_for_each_present_scalar_leaf"
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/software/*/name",
+      "definition": "工具名称。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/software/*/version",
+      "definition": "软件版本。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/software/*/url",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/run_id",
+      "definition": "运行或流程实例标识。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "provenance",
+      "pointer_pattern": "/change_summary",
+      "definition": "转化、版本修订或新增内容说明。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "required_for_scalar",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/schema_version",
+      "definition": "本项目记录 Schema 版本。",
+      "type": "constant",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "const": "0.1.0"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/target",
+      "definition": "被核验的记录字段。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/target/record_type",
+      "definition": "项目记录所属集合。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "dataset",
+        "scientific_entity",
+        "relationship",
+        "access_policy",
+        "provenance"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/target/record_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/target/pointer",
+      "definition": "指向目标记录中原子字段的 RFC 6901 JSON Pointer。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^(?:/(?:[^~/]|~[01])*)+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/state",
+      "definition": "核验状态，面向内部的处理过程。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "verified",
+        "insufficient",
+        "unavailable",
+        "conflict",
+        "not_applicable",
+        "missing",
+        "pending"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/basis",
+      "definition": "数据原值、观察或推断的证据基础。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "source_statement",
+        "direct_observation",
+        "project_calculation",
+        "scientific_inference",
+        "project_design"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/reviewed_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/reviewer",
+      "definition": "核验人或责任角色。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources",
+      "definition": "支持本证据或导致不同判断的原始来源。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*",
+      "definition": "一条可定位的来源。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/url",
+      "definition": "用于回查来源或条款的 HTTP(S) URL。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/document_id",
+      "definition": "原始文献 DOI、资源登录号或其他来源记录 ID。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/version",
+      "definition": "发行版本或来源快照标识。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/source_kind",
+      "definition": "来源类型。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "specification",
+        "repository_metadata",
+        "original_paper",
+        "license_text",
+        "vocabulary",
+        "http_observation",
+        "project_attachment"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/retrieved_at",
+      "definition": "含时区的 RFC 3339 时间。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "format": "date-time",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/sha256",
+      "definition": "实际获取字节的 SHA-256。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^[a-f0-9]{64}$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/locator",
+      "definition": "源资料定位。",
+      "type": "object",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/locator/kind",
+      "definition": "可回查定位类型。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "json_pointer",
+        "xpath",
+        "section",
+        "table_cell",
+        "line_span",
+        "figure",
+        "repository_field",
+        "http_response"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/locator/value",
+      "definition": "项目内可重复解释的具体原始位置。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/sources/*/excerpt",
+      "definition": "支撑字段的最小摘录、可核对响应片段或可重现的转换输入。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/raw",
+      "definition": "基于来源取得的原值，可为结构化片段。",
+      "type": [
+        "string",
+        "number",
+        "boolean",
+        "object",
+        "array",
+        "null"
+      ],
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/raw_unit",
+      "definition": "原单位。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/normalized",
+      "definition": "与目标字段相同的原子标准化值。",
+      "type": [
+        "string",
+        "number",
+        "boolean"
+      ],
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/normalized_unit",
+      "definition": "归一单位，需与关联数量单元一致。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/normalization",
+      "definition": "从原始值到标准值的转换步骤与依据。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/note",
+      "definition": "复核说明、无法获取、证据不足、冲突或不适用的原因。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution",
+      "definition": "保留原有证据、范围差异及裁决记录。",
+      "type": "object",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata"
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/decision",
+      "definition": "冲突处理决定。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "enum": [
+        "selected_primary",
+        "scoped_separately",
+        "withdrawn",
+        "unresolved",
+        "excluded_from_release"
+      ]
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/rationale",
+      "definition": "处置依据及范围。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/prev_evidence_ids",
+      "definition": "被复核的旧证据 ID。",
+      "type": "array",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/prev_evidence_ids/*",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": true,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/superseded_by_id",
+      "definition": "本项目稳定记录 ID，跨集合唯一。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "minLength": 1
+    },
+    {
+      "record_type": "evidence",
+      "pointer_pattern": "/resolution/audit_reference",
+      "definition": "经过审核的内部裁决记录或审计封包标识。",
+      "type": "string",
+      "required_in_parent": false,
+      "release_evidence": "evidence_record_metadata",
+      "minLength": 1
+    }
+  ]
+}

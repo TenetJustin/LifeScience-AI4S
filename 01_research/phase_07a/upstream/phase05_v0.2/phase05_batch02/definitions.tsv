@@ -1,0 +1,161 @@
+0100|Subcellular and organelle images|记录细胞内部结构及细胞器可辨识形态的成像测量。|图像/体素|仅定位坐标、仅组织级图像|保留
+0101|Subcellular localization measurements|以明确细胞内部坐标或空间区域表示分子或结构所在位置。|细胞×对象×位置|无位置参照的表达量|保留
+0102|Organelle composition and function measurements|细胞器的组分丰度及功能终点测量，可分别发布。|细胞器×组分或终点|仅结构形态|拆分：组分与功能
+0103|Cellular molecular state atlas|按细胞或细胞核组织的分子状态测量集合。|细胞×分子特征|只有细胞类型名称的词表|保留
+0104|Cell type and state annotations|将可识别细胞关联到类型或状态标签及其注释证据。|细胞×注释|本体术语表本身|关联：通常为图谱注释，独立注释集可编目
+0105|Sample-level cellular composition and abundance|在样本尺度记录各细胞类型的计数、比例或经校正丰度。|样本×细胞类型|单细胞表达矩阵、未区分分母的比例|保留
+0106|Cross-tissue or developmental reference atlas|跨组织或发育阶段的可对齐细胞参考状态集合。|细胞×组织或阶段|无共同标识的多个研究列表|关联：综合图谱而非原子类型
+0107|Cell morphology microscopy images|表现细胞外形及可辨识形态结构的显微图像。|细胞或视野×图像|纯亚细胞定位表|保留
+0108|Quantitative cell morphology features|从影像或其他测量获得的细胞形态特征值。|细胞×形态特征|未加工图像、无样本对应的特征说明|保留
+0109|Cellular functional measurements|描述细胞活动或功能的定量、定性实验终点。|细胞或样本×终点|仅预测功能标签|保留
+0110|Paired cell morphology and function|将细胞形态测量与相同或明确对应单元的功能终点配对。|配对单元|无配准或样本对应的并列数据|保留复合
+0111|Cell cycle states and timing|记录细胞所处周期阶段及可核验的周期时间或持续时间。|细胞×阶段或时间|仅细胞类型注释|保留
+0112|Cellular senescence phenotypes|以明确判据记录细胞衰老相关形态、分子或功能表型。|细胞或样本×指标|个体年龄、一般静态表达|保留
+0113|Cell death events and outcomes|记录细胞死亡事件、类型或经定义的死亡相关功能测量。|细胞或样本×事件或终点|实验操作失败、未观测记录|保留
+0114|Cell cycle and fate dynamics|记录细胞周期与后续命运状态之间的时序关系。|细胞或群体×时点|未区分推断和实测的拟时序|保留复合
+0115|Cell signalling activity measurements|记录信号分子活化、活性或相关定量功能测量。|细胞×信号分子×条件|仅分子存在或表达标签|保留
+0116|Ligand–receptor communication associations|记录配体与受体及相关细胞之间的通信关联与依据。|配体×受体×细胞对|仅共表达且无通信判定|保留：证据区分预测/实测
+0117|Cell signalling pathway states|记录通路成员或通路整体的活性、状态及其计算依据。|细胞或样本×通路|仅静态通路知识图|保留
+0118|Paired signalling and functional responses|将细胞通信或信号事件与可对应的功能响应组织为配对数据。|实验单元×信号×响应|无配对依据的独立测量|保留复合
+0119|Genetic perturbation–cell state pairs|记录遗传扰动身份与对照、响应细胞状态的对应关系。|干预条件×细胞或群体|无明确干预的静态表达|保留复合
+0120|Non-genetic perturbation–cell state pairs|记录非遗传干预条件与相应对照及细胞状态结果。|干预条件×细胞或群体|遗传干预、无干预信息的状态|保留复合
+0121|Combined perturbation–cell state pairs|记录多类不可分割联合干预及对应的细胞响应。|联合条件×细胞或群体|独立单因素实验的简单拼接|保留复合
+0122|Perturbation response time series|记录特定干预后多个可辨别时点的细胞响应。|干预×时点×响应|无真实时间的拟时序|保留：干预性质为属性/挂载条件
+0123|Null and failed perturbation outcomes|保存实际阴性结果与不可评价的实验失败记录及原因。|干预试次×结果状态|缺失值被自动填为阴性|拆分：科学阴性结果与过程失败
+0124|Stem cell identity and potency measurements|记录干细胞类型及分化潜能的测量或注释依据。|细胞或细胞系×终点|仅未经功能验证的类型预测|拆分：身份注释与潜能测量
+0125|Cell lineage and fate tracking|记录祖先与后代细胞、命运及追踪证据。|细胞×谱系边或事件|仅表达相似性、无追踪依据的图|保留
+0126|Differentiation trajectories and states|记录分化过程的状态序列或明确标示的计算轨迹。|细胞或群体×时间或拟时序|将拟时序解释为实际经过时间|保留
+0127|Differentiation condition–fate pairs|关联分化条件与观察到或明确预测的命运终点。|条件×实验单元×命运|条件说明而无结果|保留复合
+0128|Embryonic stage and cell state atlas|按物种及胚胎发育阶段组织的细胞状态测量集合。|胚胎×阶段×细胞|不含阶段证据的普通单细胞图谱|保留
+0129|Embryonic morphology and spatial organization|记录胚胎形态、空间结构及组织位置。|胚胎×空间位置或图像|仅分子表达无空间信息|保留
+0130|Developmental time series and lineage relationships|记录发育时间序列及谱系关系，并保存各自来源。|胚胎或细胞×时点或谱系边|将时间截面误作同个体追踪|拆分：时序与谱系；可配对
+0131|Germ cell development and maturation measurements|记录生殖细胞发育阶段和成熟相关测量终点。|生殖细胞×阶段或终点|仅亲本个体生殖史|保留
+0132|Germ cell molecular and morphological traits|记录生殖细胞分子或形态特征。|生殖细胞×特征|受精结局、个体生殖临床记录|拆分：分子与形态；可配对
+0133|Fertilization and early state transitions|记录受精事件及可对应的早期状态变化。|生殖或胚胎事件×时间|单独的临床受孕统计|保留复合
+0134|Organogenesis stage and spatial atlas|记录器官发生阶段与组织空间结构的图谱。|器官×阶段×空间单位|成熟器官静态图谱|保留
+0135|Developmental regulation and expression relationships|记录发育调控因子与基因表达之间的测量或推断关系。|因子×靶标×阶段|缺少发育条件的普通调控关系|保留
+0136|Dynamic organ formation measurements|按时间记录器官形成中的状态、形态或生长变化。|器官×时点×变量|单时点成熟器官结构|保留
+0137|Organ developmental state–function pairs|将器官发育状态与相应功能终点配对。|器官×阶段×功能|无关联键的独立测量|保留复合
+0138|Spatial molecular expression in tissues|记录组织空间单元中的分子表达及位置参照。|细胞或空间点×分子|无坐标的表达矩阵|保留
+0139|Tissue morphology images|记录组织形态及空间组织的影像。|切片或组织×图像|仅表达矩阵、无组织定位的细胞图像|保留
+0140|Cell spatial positions and adjacency|记录细胞位置及依据明确的空间邻接关系。|细胞×位置或邻接边|仅表达相似性网络|拆分：坐标与派生邻接
+0141|Paired tissue morphology and spatial expression|将组织形态影像与空间分子表达通过可验证的定位关系关联。|切片或空间单元×配对测量|同器官但不可配准的独立图像与表达|保留复合
+0142|Multicellular tissue composition and distribution|记录组织内不同细胞类别的组成和空间分布。|组织×细胞类型×区域|仅无空间参照的表达|保留
+0143|Intercellular interactions and tissue communication|记录组织内细胞间相互作用或通信关系及证据。|组织×细胞对×关系|空间共现未有互作证据|保留
+0144|Tissue homeostasis and repair dynamics|记录组织稳态和修复过程的时间相关状态及测量。|组织×时点×状态|工程组织构建过程、单纯伤病诊断|保留
+0145|Matched multi-omics measurements|对同一明确样本或细胞的多个组学测量建立对应关系。|样本或细胞×模态|仅同类样本的非配对数据|保留复合
+0146|Cellular system state transition trajectories|描述细胞系统状态随时间或明确推断顺序变化的轨迹。|细胞系统×状态×顺序|单一静态状态；未声明推断来源|保留
+0147|Multi-omics regulatory model and validation records|描述多组学系统调控模型输出及对应的验证结果。|模型×预测对象×验证项|仅模型代码或无科学验证的参数|拆分：模型、输出、验证及关联
+0148|Cross-scale biological state correspondence|记录不同生命系统尺度之间可回查的状态映射。|尺度A单元×尺度B单元|仅将多尺度数据并列而无对应关系|保留复合
+0149|Circulatory physiological time series|记录循环功能相关连续或重复时间测量。|个体×时间×信号|仅疾病诊断或单一分类标签|保留
+0150|Respiratory gas exchange and pulmonary function|记录呼吸系统气体交换和功能终点。|个体×时间或终点|仅影像形态、无功能结果|保留
+0151|Cardiorespiratory coupling and workload responses|将运动或其他负荷与同步心肺功能响应配对。|个体×负荷×时点|独立未同步的波形|保留复合
+0152|Digestive and absorptive function measurements|记录消化道消化、吸收相关的生理功能终点。|个体×部位×终点|食品本身营养成分|保留
+0153|Nutrient intake–metabolic response pairs|记录营养摄取与相应体内代谢或生理响应。|个体×摄取事件×结果|只有饮食记录|保留复合
+0154|Digestive motility and secretion time series|记录消化系统运动和分泌过程的时间测量。|个体×部位×时间|静态解剖、无时间信息的测量|保留
+0155|Hormone concentration and secretion time series|记录激素浓度或分泌测量随时间的变化。|样本×激素×时点|用浓度直接代替分泌速率|保留：量纲分离
+0156|Physiological homeostasis measurements|记录体温、体液及其他稳态变量和调节状态。|个体×变量×条件|单纯诊断标签|保留
+0157|Endocrine stimulus–system response pairs|关联内分泌刺激及其对应系统响应。|个体×刺激×响应|无基线或刺激标识的独立测量|保留复合
+0158|Muscular and motor function measurements|记录肌肉力量、运动系统性能等功能测量。|个体×功能终点|只有动物位置轨迹|保留
+0159|Renal excretion and fluid regulation measurements|记录肾脏排泄及相关体液调节测量。|个体×终点×时点|仅肾病诊断|保留
+0160|Other organ function and workload responses|记录未在邻近主题独立定义的器官功能及负荷响应。|器官×条件×终点|已明确归入其他器官功能的测量|重新细分：不作为泛化原子类型
+0161|Neural cell molecular and morphological features|记录神经细胞的分子特征或形态结构。|神经元×特征|神经环路整体连接图|拆分：分子与形态；可配对
+0162|Synaptic connectivity and functional measurements|记录突触连接关系及相应功能测量。|神经元对×突触或终点|仅统计相关未有突触依据|拆分：连接与功能；可配对
+0163|Single-neuron electrophysiological time series|记录单神经元的电活动随时间变化。|神经元×通道×时间|多神经元聚合而不可区分的信号|保留
+0164|Neural connectomes and circuit structures|记录神经元或脑区之间的结构连接及环路组织。|节点对×连接|只有功能相关的网络|保留
+0165|Population neural activity time series|记录多个神经元或神经群体的时间活动。|神经元或区域×时间|静态连接结构|保留
+0166|Spatial and functional maps of brain activity|记录脑活动的空间分布及功能映射。|脑区或体素×活动指标|纯解剖影像|保留
+0167|Stimulus–neural activity pairs|关联刺激事件和时间对齐的神经活动。|试次×刺激×信号|无刺激标识或同步依据的信号|保留复合
+0168|Cognitive task–neural activity pairs|关联认知任务试次与对应神经活动。|个体×试次×神经信号|独立神经活动且无任务信息|保留复合
+0169|Neural representations and computational states|记录神经活动中测量或推断的表征与计算状态。|单元或群体×表征变量|未区分模型状态与实测变量|保留
+0170|Cognition–behaviour–neural temporal relations|记录认知行为事件与神经活动的时间对应关系。|试次×事件×时间|只有静态任务标签|保留复合
+0171|Animal pose keypoints and movement trajectories|记录动物身体关键点位置或其时间轨迹。|个体×关键点×时间|未标注原始视频|保留
+0172|Action event annotations|为可辨认的行为事件标注动作类型、时间或区间。|个体×动作事件|仅行为分类词表|关联：独立标注集可编目
+0173|Paired behavioural video and motion states|将行为视频帧或片段与对应运动状态关联。|个体×帧或片段×标签|无同步依据的视频与轨迹|保留复合
+0174|Learning and memory task behaviour records|记录学习和记忆任务中的可观察行为与表现。|个体×试次×结果|只有任务说明|保留
+0175|Decision choices and reaction time|记录决策任务的选择与反应时。|个体×试次|未响应直接填为零|保留
+0176|Training history–behaviour change time series|记录训练经历及其相应行为变化的时序。|个体×训练阶段×行为|横断面数据冒充纵向|保留复合
+0177|Social interaction events and networks|记录个体间实际或推断的社会交互及关系网络。|个体对×事件或边|仅空间共处且无交互证据|拆分：事件与聚合网络
+0178|Biological communication signals|记录生物用于通信的声、视觉、化学等信号测量。|个体×信号事件|没有通信语境的普通信号|保留
+0179|Social environment–behaviour response pairs|关联社会环境条件与个体或群体行为响应。|个体或群体×条件×响应|无对应键的独立社会记录|保留复合
+0180|Longitudinal individual life-course measurements|随同一可识别个体记录跨生命周期的重复测量。|个体×时点×变量|仅年龄标签或横断面分组|保留
+0181|Whole-organism ageing phenotypes|记录个体整体衰老相关生理和功能表型。|个体×指标|仅细胞衰老、疾病诊断|保留
+0182|Lifespan and healthspan observations|记录生存时长或按明确判据确定的健康寿命结局。|个体×事件或删失|未随访到事件却填为死亡|保留
+0183|Circadian and other biological rhythm time series|记录周期性生命活动随统一时间基准的重复测量。|个体×时间×变量|未具备重复时点的单次测量|保留
+0184|Stress physiology and recovery trajectories|记录生理应激状态及后续恢复的动态过程。|个体×时间×指标|只有刺激条件|保留
+0185|Environmental stimulus–system adaptation pairs|关联环境刺激与个体系统适应性响应。|个体×刺激×结果|群落尺度变化、无生物响应的环境数据|保留复合
+0186|Plant photosynthesis and gas exchange measurements|记录植物或叶片光合相关气体交换和效率。|植株或叶片×终点|生态系统净碳通量|保留
+0187|Plant water and nutrient physiology|记录植物水分、营养吸收及相关生理指标。|植株×组织或终点|仅土壤环境观测|保留
+0188|Light condition–plant physiological response pairs|关联光照条件及其对应植物生理响应。|植株×条件×响应|没有响应的光照记录|保留复合
+0189|Plant tissue and organ development atlas|按发育阶段组织植物组织及器官状态和结构。|植株×器官×阶段|成熟植物的普通分类标本|保留
+0190|Flowering and reproductive phenology|记录开花、结实等繁殖物候的时点或阶段。|植株或种群×事件|未经观测的缺省日期|保留
+0191|Plant reproductive development and function|记录植物生殖组织发育及功能终点。|植株×生殖组织×终点|仅一般物候日期|保留
+0192|Natural plant defence phenotypes|记录自然生境或基础研究中的植物防御相关表型。|植株×防御终点|以农业防治为主题的专项结果|保留
+0193|Environmental stress–plant physiology pairs|关联非生产专项环境胁迫与植物生理响应。|植株×环境条件×响应|作物产量及农艺专项数据|保留复合
+0194|Plant defence molecules and functional measurements|记录植物防御相关分子及相应功能证据。|植株或组织×分子×终点|只有非防御相关分子组成|拆分：分子测量与功能证据
+0195|Vertebrate-specific anatomy and function|记录脊椎动物类群特有结构及相关功能。|个体或标本×结构或功能|一般器官生理、单纯分类鉴定|拆分：结构与功能；可配对
+0196|Vertebrate life-history measurements|记录脊椎动物生活史事件、时长或阶段特征。|个体或物种×生活史特征|只有物种名称|保留
+0197|Vertebrate-specific physiological phenotypes|记录脊椎动物类群特有生理表型。|个体×生理指标|普通跨类群生理数据|保留
+0198|Invertebrate-specific structures and functions|记录无脊椎动物类群特有结构及功能。|个体或标本×结构或终点|一般分子结构数据|拆分：结构与功能；可配对
+0199|Invertebrate life-history measurements|记录无脊椎动物生活史阶段、时间和事件。|个体或物种×生活史特征|仅分类身份|保留
+0200|Invertebrate-specific physiological phenotypes|记录无脊椎动物类群特有生理表型。|个体×指标|一般跨类群生理测量|保留
+0201|Cross-animal-taxon comparable morphology|按可解释的共同特征比较多个动物类群的形态。|类群或个体×特征|无可比定义的并列图像|保留复合
+0202|Cross-animal-taxon physiological comparison|按统一量纲或可追溯转换比较多个动物类群的生理功能。|类群×功能终点|单一类群专题测量|保留复合
+0203|Cross-animal-taxon life-history records|在多个动物类群间组织可比的生活史记录。|类群×生活史特征|不说明阶段对应的列表|保留复合
+0204|Comparative anatomical structures|记录跨生物类群的解剖结构及明确的对应或同源关系。|类群×结构或结构对|未经依据的同源断言|保留
+0205|Functional morphology and biomechanics|记录形态相关的力学与功能测量。|个体或结构×力学指标|只有形态标签无功能测量|保留
+0206|Morphology–function pairs|将对应解剖形态与功能测量配对。|个体或结构×配对指标|无法回查配对依据的并列数据|保留复合
+0207|Comparative life-course records|按可比较的生命周期阶段及事件组织跨类群记录。|类群×阶段或事件|单一类群纵向记录|保留复合
+0208|Cross-taxon organismal physiological traits|记录具有可比定义的跨类群整体生理性状。|类群×性状|不区分物种均值与个体观测|保留复合
+0209|Paired life-history and functional traits|在共同个体或类群单位上组织生活史和功能性状对应。|个体或类群×配对性状|两个无共同单位的表格|保留复合
+0210|Taxonomic entities and identification evidence|记录分类单元及可回查的鉴定证据。|分类单元或鉴定事件|仅出现位置而无鉴定信息|拆分：分类实体与鉴定事件
+0211|Specimen and taxonomic identification images|记录具备标本或分类身份对应关系的鉴定影像。|标本或个体×图像|无可追溯身份的通用图像|保留
+0212|Molecular markers matched to taxonomic identity|将用于鉴定的分子标记与可追溯分类身份对应。|标本或序列×分类单元|只有匿名序列|保留复合
+0213|Phylogenetic trees and branch support|记录系统发育拓扑、分支信息和支持度。|树×节点或分支|仅距离矩阵|保留
+0214|Homologous character or sequence alignments|记录用于同源比较的可对齐性状或序列矩阵。|分类单元×比对位置或性状|未经对齐的独立序列|保留
+0215|Evolutionary distances and taxonomic relationships|记录演化距离或分类关系及估计依据。|分类单元对×距离或关系|将距离直接等同为树拓扑|拆分：距离与关系
+0216|Species occurrences and survey records|记录物种在明确时空范围内的调查检测事实或事件。|调查事件×物种|无调查依据的存在/不存在推断|保留
+0217|Standardized organismal functional traits|记录标准化生物功能性状测量及单位。|个体或物种×性状|仅分类名称及物种清单|保留
+0218|Regional species inventories and diversity metrics|记录区域物种清单及可追溯的多样性统计。|区域×物种或指标|无法确定空间范围的总体列表|拆分：清单与派生指数
+0219|Palaeontological specimens and fossil traits|记录化石标本及可观察形态或性状。|化石标本×性状|未验证的古生物复原图|保留
+0220|Fossil stratigraphic ages and occurrence records|记录化石出现的地层、年代范围及地点。|标本或出现事件×年代范围|缺少地层或时间依据的推断|保留
+0221|Early-life observations and evolutionary model outputs|记录生命早期演化相关观测证据或模拟结果。|样本或模型×变量|将模型输出当作观测事实|拆分：观测、模型输出；专题证据不足需专项核验
+0222|Cross-species homologous sequences and orthologues|记录跨物种同源序列及正交关系和依据。|基因或序列对×关系|仅序列相似性且未确定同源关系|保留
+0223|Comparative genomic synteny and evolutionary differences|记录跨基因组对应区段、共线性及可识别的演化差异。|基因组区间对×关系|无基因组坐标的相似性描述|保留
+0224|Molecular evolutionary rates and ancestral state estimates|记录分子演化速率或祖先状态估计及模型依据。|位点或分支×估计值|将推断祖先序列视为实测|拆分：速率与祖先状态
+0225|Population allele frequencies and structure|记录种群等位基因频率及群体遗传结构测量或估计。|种群×位点或群体结构变量|缺少分母的频率|拆分：频率与群体结构
+0226|Population genetic diversity and migration associations|记录种群遗传多样性及基因流或迁移关联估计。|种群×指标或种群对|把基因流推断当成个体追踪|拆分：多样性指标与迁移推断
+0227|Population genetic histories and evolutionary model outputs|记录遗传历史、人口史及演化模型的推断结果。|种群×时间或模型参数|没有模型和证据说明的结论|保留
+0228|Natural selection signals and genetic evidence|记录选择相关统计信号及其遗传证据。|位点或区段×统计量|未区分统计关联与因果适应|保留
+0229|Adaptive trait–environment pairs|将适应相关性状与对应环境条件组织为配对记录。|个体或种群×性状×环境|无对应键的环境独立数据|保留复合
+0230|Natural-population fitness measurements|记录自然种群的生存、繁殖等明确适应度终点。|个体或种群×终点|仅相关性状而无适应度定义|保留
+0231|Population abundance and density time series|记录种群数量或密度随时间变化。|种群×地区×时间|相对丰度当作绝对数量|保留
+0232|Individual survival and reproductive demography|记录个体存活、繁殖及相关人口统计事件。|个体×事件或删失|未观测直接填为死亡|保留
+0233|Population movement and dynamic estimates|记录种群迁移或动态估计及其来源。|种群×地点或时间|将统计估计当作个体追踪|拆分：观测迁移与估计
+0234|Community species composition and abundance matrices|记录多个物种在样地或样本中的组成和丰度。|样地或样本×物种|只包含地区物种名录|保留
+0235|Species interaction and food-web relationships|记录种间互作、营养关系及证据。|物种对×关系|只有共现或相关性|保留
+0236|Temporal changes in community composition and function|记录群落组成与功能随时间的变化。|样地×时间×组成或功能|静态群落清单|保留复合
+0237|Species detection and non-detection surveys|在规定调查范围和努力下记录物种检测或未检测。|调查事件×目标物种|未调查区域或无记录即视为不存在|保留
+0238|Spatial species distribution layers|在明确空间网格或区域上记录物种分布的观测汇总或模型预测。|物种×空间单元|将预测分布作为独立实地观测|保留
+0239|Species occurrence–environment pairs|将物种调查记录与同一时空的环境变量对应。|调查记录×环境变量|缺少空间时间匹配的环境数据|保留复合
+0240|Ecosystem productivity and material flux|记录生态系统生产力及物质交换通量。|站点×时间×通量|将储量直接当作通量|保留
+0241|Ecosystem elemental stocks and cycling|记录碳氮等元素储量或循环相关过程量。|生态系统×元素×变量|无生态关联的环境浓度|拆分：储量与循环过程
+0242|Ecosystem process observations and model outputs|记录生态过程时序观测或计算模型输出。|站点或模型×时间×变量|无来源区分的混合事实|拆分：观测/模型结果按内容及来源组织
+0243|Ecologically linked environmental observations|记录与明确生物或生态研究对象相关的环境变化观测。|站点×时间×变量|无生命科学关联的通用环境数据|保留：限定研究关联
+0244|Joint biological and environmental time series|记录时间对齐的生物群体状态和环境变量。|地点×时点×配对变量|无空间时间对应的拼接|保留复合
+0245|Habitat change–biological function responses|关联生境变化与生物功能响应的观测或估计。|地点或种群×变化×响应|将相关直接称作因果|保留复合
+0246|Environmental contaminant exposure measurements|记录生态受体暴露相关的污染物浓度或剂量及测量条件。|污染物×受体或环境×时间|仅化学物质身份|保留
+0247|Ecotoxicological effect endpoints|记录生态受体的毒性或其他效应终点。|受体×终点×条件|将未检测等同无效应|保留
+0248|Contaminant exposure–ecological effect pairs|关联污染物暴露与对应生态效应测量。|试验或调查×暴露×效应|无共同试验或调查标识的两张表|保留复合
+0249|Habitat and landscape spatial patterns|记录生境或景观结构的空间分布及特征。|空间单元×生境属性|无生物生态意义的通用底图|保留
+0250|Habitat connectivity and species movement|记录生境连通性及物种移动的观测或推断。|地点对或个体×移动或连通指标|把地图连通性直接当成实测移动|拆分：连通性与移动轨迹；可关联
+0251|Landscape change–community response pairs|关联景观变化与对应群落变化。|地点×时间×配对指标|无基线或时间对齐的结果|保留复合
+0252|Threatened-species range and population status|记录受威胁物种分布及种群状态与依据。|物种×区域×状态|仅风险类别无数据依据|保留：风险评估与观测分开
+0253|Protected-area biodiversity monitoring|记录保护区域内可定位的生物多样性观测。|保护区域×调查事件×物种或指标|只有保护区边界无生物观测|保留
+0254|Conservation action–population or habitat change pairs|关联保护行动与种群或生境的变化记录。|保护单元×行动×结果|未经对照即宣称因果成效|保留复合
+0255|Ecosystem degradation and baseline observations|记录生态退化状态及用于比较的基线测量。|地点×时间×指标|未定义参照的退化结论|保留
+0256|Before-and-after restoration measurements|在可比地点及指标上记录生态修复前后测量。|地点×阶段×指标|不可比地点的任意配对|保留复合
+0257|Ecological recovery and functional assessment time series|记录生态恢复过程及功能评价随时间变化。|地点×时间×功能指标|仅单时点工程验收结果|保留
+0258|Alien-species introduction and occurrence records|记录外来物种的引入及相关出现记录。|物种×地点×事件|仅凭非本地身份断言入侵损害|保留
+0259|Invasion spread observations|记录入侵或扩散过程在时空上的可观测变化。|物种×地点×时间|仅初次记录且无过程信息|保留
+0260|Ecological impact and risk assessment evidence|记录生态影响测量及风险评估所依据的科学证据。|物种或过程×影响终点或风险评估|把风险估计视为已发生损害|拆分：实测影响与风险评估
