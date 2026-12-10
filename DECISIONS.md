@@ -73,3 +73,5 @@
 | D-037 | 研究候选 · 2026-12-11 | R01 辅助组按实际交付对象及科学用途分开事实图谱、文献语料和可回查的综合结论。保留 S13 对技术载体的限制及两轨各自证据。修订仅在联合预览中复跑。 | [R01 裁决](02_taxonomy/science_review/g2_batch20/README.md) · [联合核验](02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json) |
 | D-038 | 研究候选 · 2026-12-11 | 第 98 条的条件同范围候选按直接交付的景观结构或空间生态过程取证。遥感作为输入、物种适生模型、保护用途分别保留，模型指标不作为实测迁移证据。 | [第 98 条候选及固定原证](02_taxonomy/science_review/g2_batch21/README.md) |
 | D-039 | 研究候选 · 2026-12-11 | 第 99 条的条件同范围候选有一项独立发行的保护区内外站点对照支持。保护区清查、压力指标、观察性比较和因果证据分别记录。历史输入未绑定，尚不能按两轨直接转换。 | [第 99 条独立复核](02_taxonomy/science_review/g2_batch22/README.md) |
+| D-040 | 研究候选 · 2026-12-11 | P14-R13 以可选研究审计修复已知量纲反例。使用同一 JSON 的十进制原值与精确表示，分别处理待证符号和明确冲突。默认验证、正式 Schema 及关卡保持各自当前状态。 | [修复回执](11_validation/audit_reports/quantity_repair_candidate_next/repair_result.json) |
+| D-041 | 研究候选 · 2026-12-11 | 第 91 条以已定位的实地调查、调查范围及分析派生关系限定同范围。未检出、未调查、覆盖未知和预测分别记录，真实编码还需文件证据。 | [自然物种分布的原证](02_taxonomy/science_review/g2_batch23/README.md) |

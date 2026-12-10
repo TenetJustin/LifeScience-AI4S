@@ -34,3 +34,5 @@ python -B "$report_dir/verify.py" | cmp "$report_dir/verification.json" -
 ```
 
 从仓库根目录复跑，使用现有 Python、`jsonschema` 与 `referencing`。复跑将检查固定文件摘要，不访问网络或生成正式发放包。
+
+P14-R13 修订开始后，固定仓库工件的摘要以原基线提交核对。当前默认验证仍与原回执逐字对照；新增的可选研究数量审计另有独立复验。 [修复候选](../quantity_repair_candidate_next/README.md)

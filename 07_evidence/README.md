@@ -156,3 +156,9 @@
 [三份分类快照拓扑](../11_validation/audit_reports/taxonomy_topology_audit_next/verification.json) · [字段与单位规范证据](../11_validation/audit_reports/field_schema_audit_next/source_receipts.json) · [事实与推断抽查](../11_validation/audit_reports/fact_inference_review_next/fact_audit.json) · [修复任务原证绑定](../11_validation/audit_reports/repair_intake_next/verification.json) · [报告大纲与需求落点](../13_deliverables/report/REPORT_OUTLINE.md)
 
 [第 99 条保护范围原证](../02_taxonomy/science_review/g2_batch22/source_receipts.json) · [FLII 和森林栅格发行回执](../11_validation/audit_reports/g2_asset_identity_batch21/source_receipts.json) · [第三十六批计量与知识图谱](../01_research/phase_05/specialist_batch36/evidence_receipts.json) · [第三十七批自然植物观测](../01_research/phase_05/specialist_batch37/evidence_receipts.json)
+
+## 精确数量校验、发行标识和设计决策
+
+[单位修复的独立黑盒记录](../11_validation/audit_reports/quantity_semantic_recheck_next/verification.json) · [发行和原始链接抽查](../11_validation/audit_reports/dataset_identity_review_next/source_receipts.json) · [内部关键设计决定](../13_deliverables/report/design_decisions/index.json)
+
+[第 91 条自然动物调查原证](../02_taxonomy/science_review/g2_batch23/source_receipts.json) · [第三十八批普通物性与食品观察](../01_research/phase_05/specialist_batch38/evidence_receipts.json) · [第三十九批自然植物视野和野外表型](../01_research/phase_05/specialist_batch39/evidence_receipts.json)

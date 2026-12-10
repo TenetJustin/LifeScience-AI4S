@@ -166,7 +166,8 @@ def main():
     assert all(row["status"] == 200 and row["sha256"] and row["anchors"] for row in provenance["sources"].values())
     paths_match = []
     for item in provenance["fixed_repository_artifacts"]:
-        digest = hashlib.sha256((ROOT / item["path"]).read_bytes()).hexdigest()
+        payload = subprocess.check_output(["git", "show", f"{policy['baseline']}:{item['path']}"], cwd=ROOT)
+        digest = hashlib.sha256(payload).hexdigest()
         paths_match.append(digest == item["sha256"])
     checkers = {LEGACY: original.BundleValidator(ORIGINAL), CANDIDATE: M1Validator()}
     shape_cases = []

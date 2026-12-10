@@ -1,0 +1,197 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "task": "16.15",
+  "scope": "internal_design_rationale",
+  "status_labels": {
+    "effective": "决策已生效，范围由对应决策和关卡规定",
+    "engineering_pass_pending_science": "工程验证通过，适用范围和科学签核分别保留",
+    "research_candidate": "保留原件和建议，未形成正式发布或准入",
+    "superseded_in_part": "所列历史条款已替代，其余要求和原始记录继续保留",
+    "pending_verification": "相关证据待补或验收未完成"
+  },
+  "records": [
+    {
+      "id": "R01",
+      "title": "G1 确认 A/E 双轨",
+      "status": "effective",
+      "chapters": ["2", "3", "5"],
+      "decisions": ["D-011", "D-018"],
+      "history": ["D-002", "D-008", "D-010", "D-013"],
+      "rationale": "默认与治理权重两边都偏 E，检索权重两边都偏 A；等权时 GPT 持平而 Codex 偏 E。项目负责人确认两轨各自建设并共享科学资产、证据及字典，允许跨轨非一一映射。",
+      "boundary": "双轨研究身份已生效。G1 没有批准具体科学边界、正式主分类号或淘汰任何一轨。",
+      "sources": [
+        ["DECISIONS.md", "接受非一一映射"],
+        ["02_taxonomy/phase_02/reconciliation/RECONCILIATION.md", "使用同一检索权重时两侧同见 A 优势"],
+        ["02_taxonomy/phase_02/reconciliation/score-comparison.json", "same_weight_comparison"]
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "独立对账及资产边界",
+      "status": "effective",
+      "chapters": ["1", "2", "4", "7"],
+      "decisions": ["D-008", "D-013", "D-031"],
+      "history": ["D-009"],
+      "rationale": "保留 120 行交接表、Codex 150 行含补样原试判和 120 行证据修订。原件仅有竞争与特殊符号，逐行理由按原证和规则解释，原 GPT 未提供的理由留空。",
+      "boundary": "对账可说明规则或资产边界分歧；题录身份、版本或具体载荷未绑定时保留待证。四腔队列原发行、软件派生和历史 v2 分别核对。",
+      "sources": [
+        ["02_taxonomy/phase_02/reconciliation/RECONCILIATION.md", "附件没有逐项竞争列表或理由文本"],
+        ["02_taxonomy/phase_02/reconciliation/gpt-original.json", "P03-PHASE02-WORKBOOK"],
+        ["11_validation/audit_reports/g2_asset_identity_batch13/README.md", "10.5281/zenodo.3890034"]
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "两轨研究基线、候选修订与迁移",
+      "status": "research_candidate",
+      "chapters": ["2", "5", "7"],
+      "decisions": ["D-012", "D-019", "D-027", "D-032"],
+      "history": [],
+      "rationale": "保留 Phase 03 来源和 M1 修改。节点分拆按实有资产裁决；旧路径可能指向多个候选，跨轨关系列条件及返回方向。外部标准各保留分类命名空间。",
+      "boundary": "候选树的结构、路径和原码定位工程检查有结果；层级科学包含性、外部语义等价和正式迁移仍由 G2 证据审查。",
+      "sources": [
+        ["02_taxonomy/m1/README.md", "旧版全部 642 个路径及目标"],
+        ["02_taxonomy/m1/node_history.json", "formal_migration"],
+        ["11_validation/audit_reports/m1/README.md", "专业等价关系仍须比对明示的收录范围与反例"],
+        ["DECISIONS.md", "各自命名空间"]
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "科研内容、独立评测与跨域归属",
+      "status": "research_candidate",
+      "chapters": ["2", "4", "7"],
+      "decisions": ["D-019", "D-028", "D-036", "D-038", "D-039"],
+      "history": [],
+      "rationale": "对象、直接交付及科学问题共同确定候选路径。独立评价任务与自然出现数据各有发行边界，跨领域标签保留证据关系，单一用途或输入格式不自动触发改归。",
+      "boundary": "已复判的示例只支持限定资产或主题范围；推断结果不得充当独立观测，待证历史输入不触发直接互换。",
+      "sources": [
+        ["11_validation/audit_reports/m1/README.md", "GeoLifeCLEF 2024 官方页明确竞赛目标"],
+        ["02_taxonomy/science_review/g2_batch6/README.md", "One Health"],
+        ["02_taxonomy/science_review/g2_batch21/README.md", "第 98 条"],
+        ["02_taxonomy/science_review/g2_batch22/README.md", "第 99 条"]
+      ]
+    },
+    {
+      "id": "R05",
+      "title": "Phase 07-A 四种标识及发布范围",
+      "status": "engineering_pass_pending_science",
+      "chapters": ["5", "7", "附录"],
+      "decisions": ["D-018", "D-020"],
+      "history": ["D-016"],
+      "rationale": "0.1.0 标识原研究与原 Schema，1.0.0 标识历史归档，1.0.1-public 标识公开交付，其数据集 Schema 仍是 0.1.0。0.2.0-m1 标识修订候选，伴随记录仍沿用 0.1.0。",
+      "boundary": "归档或公开交付版本不能替代当前 Schema 标识；候选新增字段随校验剖面和正式发布状态解读。",
+      "sources": [
+        ["01_research/phase_07a/README.md", "完整历史归档"],
+        ["01_research/phase_07a/m1/metadata-version.json", "research_candidate"],
+        ["01_research/phase_07a/history/revision_notes.md", "1.0.1-public"]
+      ]
+    },
+    {
+      "id": "R06",
+      "title": "每轨单一正式主分类及注册表约束",
+      "status": "engineering_pass_pending_science",
+      "chapters": ["5", "7"],
+      "decisions": ["D-020", "D-022"],
+      "history": [],
+      "rationale": "候选 Schema 以 A/E 对象键限制主值，读取时拒绝重复 JSON 键，业务校验验证发布状态、轨、版和实际代码。历史、参见、候选各有字段，当前无主分类可省略。",
+      "boundary": "测试通过的业务约束与目录单位科学语义独立。项目正式发布列表为空；合成代码与候选路径不得写入正式主字段。",
+      "sources": [
+        ["01_research/phase_07a/m1/README.md", "读取 JSON 时拒绝重复键"],
+        ["01_research/phase_07a/m1/test_classification.py", "duplicate-json-key-refused"],
+        ["04_standards/m1/formal_classification_registry.json", "\"publications\": []"],
+        ["11_validation/audit_reports/field_schema_audit_next/README.md", "单位缺口"]
+      ]
+    },
+    {
+      "id": "R07",
+      "title": "DREQ 身份、专业研究和类型准入",
+      "status": "research_candidate",
+      "chapters": ["3", "4", "7"],
+      "decisions": ["D-021", "D-023", "D-033"],
+      "history": ["D-024"],
+      "rationale": "V0.2 的 698 个 ID 贯穿迁移和专业编研。定义、观测单位、纳排及上下文构成逐项提案；类型、复合交付、拆分、共享内容、元数据和证据关系按科学外延与实际发行复核。",
+      "boundary": "DREQ-0666 的样本级组成提议仅进入独立审查，DREQ-0671 保留证据关系，DREQ-0682 缺实际前后测量配对。此批无正式准入。",
+      "sources": [
+        ["01_research/phase_05/m1/README.md", "逐行保留 698 个原始 DREQ"],
+        ["01_research/phase_05/specialist/README.md", "独立数据类型提案需有可区分的观察单位"],
+        ["11_validation/audit_reports/g2_type_intake_next/review.json", "ready_for_independent_type_review"]
+      ]
+    },
+    {
+      "id": "R08",
+      "title": "证据保存、使用许可和访问状态",
+      "status": "effective",
+      "chapters": ["1", "4", "6", "7", "附录"],
+      "decisions": ["D-004", "D-017", "D-018"],
+      "history": ["D-016"],
+      "rationale": "公开库保留结构、索引及可公开历史，外置原证留版本、位置及字节哈希。公开元数据、实际访问、单独分发和按用途获得的许可分别核验。训练、评测和再分发记录各自权利层。",
+      "boundary": "可查原典、HTTP 回执和许可各有证明范围；未知许可待审，第三方内容、未检查载荷和跨发行适用性不可随来源推定。",
+      "sources": [
+        ["07_evidence/README.md", "发布条款和再分发许可分别"],
+        ["07_evidence/storage_manifest.json", "publication_review"],
+        ["11_validation/audit_reports/training_rights_research_next/README.md", "训练、评测、再分发"],
+        ["11_validation/audit_reports/fact_inference_review_next/verification.json", "full_catalogue_blinded_acceptance"]
+      ]
+    },
+    {
+      "id": "R09",
+      "title": "已替代的关卡授权条款",
+      "status": "superseded_in_part",
+      "chapters": ["2", "6", "7", "附录"],
+      "decisions": ["D-025"],
+      "history": ["D-014", "D-015", "D-022", "D-024"],
+      "rationale": "固定 GPT 审查、每次由项目负责人签核等后续流程条款由 D-025 替代。历史审查、科学标准、风险要求和分别记录工程、科学与实际批准的要求继续保留。",
+      "boundary": "有新权限不等于已有批准。项目负责人仍保留目标、重大范围、撤销授权和最终验收。",
+      "sources": [
+        ["DECISIONS.md", "替代 D-014、D-015、D-022"],
+        ["08_governance/GATE_AUTHORITY.md", "实际决定和负责人"]
+      ]
+    },
+    {
+      "id": "R10",
+      "title": "现行自治、专项调度和关卡证据",
+      "status": "effective",
+      "chapters": ["6", "7", "附录"],
+      "decisions": ["D-025", "D-026", "D-029"],
+      "history": [],
+      "rationale": "Codex 满足原验收、科学证据和风险控制后可批准 G2–G5；ChatGPT 按需专项，按真实依赖并行。实际批准要关联版本、反例、风险和审查记录。",
+      "boundary": "基线 G1 已批准，G2–G5 全开放。G3 是大规模资源研究前置，G5 的交付准备判断与项目负责人最终接收分别记录。",
+      "sources": [
+        ["08_governance/GATE_AUTHORITY.md", "工程核验、科学审查、来源和风险核验各自给出结果"],
+        ["11_validation/audit_reports/governance/gate_checkpoint.json", "\"authority_decision\": \"D-025\""],
+        ["TASK_TRACKER.json", "passed_dual_track"]
+      ]
+    },
+    {
+      "id": "R11",
+      "title": "原型采用合成快照并保留实测边界",
+      "status": "engineering_pass_pending_science",
+      "chapters": ["5", "6", "7"],
+      "decisions": [],
+      "history": [],
+      "rationale": "本地回环浏览器用七条合成题录演示共同资产、分轨分类、证据定位、关系浏览、发行及快照变更。用实际浏览器记录和文件哈希检验工程行为。",
+      "boundary": "11 项通过限定为本地工程场景。实际资产访问、授权决定、真实用户验收均为零；13.15 仍为部分完成。",
+      "sources": [
+        ["10_prototype/dataset_catalog/README.md", "公开合成目录格式"],
+        ["11_validation/audit_reports/dataset_catalog_prototype_next/README.md", "真实用户验收会话均为 0"],
+        ["11_validation/audit_reports/dataset_catalog_prototype_next/verification.json", "app_paths_sha256"]
+      ]
+    },
+    {
+      "id": "R12",
+      "title": "交付大纲已核后的报告边界",
+      "status": "pending_verification",
+      "chapters": ["1", "2", "3", "4", "5", "6", "7", "8", "附录"],
+      "decisions": ["D-026"],
+      "history": [],
+      "rationale": "以 16.01 已验大纲为落点，引用时将生效决定、候选修订、实测指标和待证范围对应到各章节。",
+      "boundary": "正文、数字一致、最终验收与对外交付仍依各自任务、关卡和项目负责人确认；当前索引可随新证据增量修订。",
+      "sources": [
+        ["13_deliverables/report/REPORT_OUTLINE.md", "16.01 完成章节结构及来源落点"],
+        ["PROJECT_STATUS.md", "正式报告章节结构已明确"],
+        ["TASK_TRACKER.json", "检查报告中引用、数字、图表与数据库是否一致"]
+      ]
+    }
+  ]
+}

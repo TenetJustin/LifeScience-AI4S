@@ -1,0 +1,25 @@
+{
+  "result": "passed_occurrence_evidence_state_and_fixed_release_replay",
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "mapping_row": 91,
+  "candidate_relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_boundary_cases": 5,
+  "qualified_event_non_detections_verified": 0,
+  "synthetic_fixtures": {
+    "DETECTED_DURING_LOCATED_EVENT": "observed_presence_candidate",
+    "QUALIFIED_REPORTED_NOT_DETECTED": "within_event_non_detection",
+    "EMPTY_ROW_WITHOUT_VISIT": "not_surveyed",
+    "BLANK_WITH_UNCERTAIN_VISIT": "survey_coverage_unknown",
+    "TARGET_OUTSIDE_SURVEY_SCOPE": "survey_scope_insufficient",
+    "EMPTY_ROW_DESPITE_DOCUMENTED_VISIT": "not_reported_or_unknown",
+    "GAP_PREDICTION_NOT_FIELD_PRESENCE": "predicted_distribution_only",
+    "COMPETITION_METRIC": "separate_evaluation_asset"
+  },
+  "source_receipts": 12,
+  "used_source_receipts": 8,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

@@ -1,0 +1,205 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "USGS_BBS_OWNER",
+      "requested_url": "https://www.usgs.gov/programs/eastern-ecological-science-center/science/north-american-breeding-bird-survey",
+      "retrieved_utc": "2026-12-10T19:15:44.477781+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "直接访问阻塞与替代记录",
+      "observed": {
+        "scope": "候选项目页面返回 404，改用数据发布者的 DOI 记录。"
+      }
+    },
+    {
+      "id": "GBIF_SAMPLING_GUIDE",
+      "requested_url": "https://www.gbif.org/sampling-event-data",
+      "retrieved_utc": "2026-12-10T19:15:44.480904+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "直接访问阻塞与替代记录",
+      "observed": {
+        "scope": "GBIF 简介页返回 403，改查 GBIF docs 原出版指南。"
+      }
+    },
+    {
+      "id": "USGS_BBS_DATA_2025",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P14SNUV4",
+      "retrieved_utc": "2026-12-10T19:16:04.429926+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/P14SNUV4",
+      "bytes": 12153,
+      "sha256": "f0eef85766050449b2c28a417e9165c83be05eeb5dce53123e1f418bc4c303f9",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "USGS 数据 DOI 原登记描述、标题与版次字段",
+      "observed": {
+        "doi": "10.5066/p14snuv4",
+        "version": null,
+        "published_year": 2025,
+        "title": "2025 Release - North American Breeding Bird Survey Dataset (1966 - 2024)",
+        "historical_superseded": true,
+        "scope": "2025 历史发布的鸟类点计数观测，与后续合并版及分析结果分开。未核原观测表字段的缺失编码。"
+      }
+    },
+    {
+      "id": "USGS_BBS_ANALYSIS_2025",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P13NU2PR",
+      "retrieved_utc": "2026-12-10T19:16:04.430725+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/P13NU2PR",
+      "bytes": 11275,
+      "sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "USGS 派生数据 DOI 原登记摘要",
+      "observed": {
+        "doi": "10.5066/p13nu2pr",
+        "version": null,
+        "published_year": 2025,
+        "title": "The North American Breeding Bird Survey, Analysis Results 1966 - 2024",
+        "input_doi": "10.5066/p14snuv4",
+        "scope": "种群趋势和估计的丰度年度指数为另一个交付对象。直接用途为动态度量，不能取代地面观察或判定空间缺测。"
+      }
+    },
+    {
+      "id": "USGS_BBS_DATA_SCIENCEBASE",
+      "requested_url": "https://www.sciencebase.gov/catalog/item/691cfb53d4be021d1d89b482?format=json",
+      "retrieved_utc": "2026-12-10T19:16:04.431376+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "直接访问阻塞与替代记录",
+      "observed": {
+        "scope": "机构 ScienceBase 直查返回 403，数据发布者在 DataCite 的登记可用。"
+      }
+    },
+    {
+      "id": "NEON_BIRDS_2025",
+      "requested_url": "https://api.datacite.org/dois/10.48443/3nka-yg96",
+      "retrieved_utc": "2026-12-10T19:16:04.431948+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.48443/3nka-yg96",
+      "bytes": 40983,
+      "sha256": "f157e0c476274dd7585483e12145cbde60c5594434a5197dd8cd9a32b1b37a1e",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 发布号、采集与发行日期、产品描述",
+      "observed": {
+        "doi": "10.48443/3nka-yg96",
+        "version": "RELEASE-2025",
+        "collected_interval": "2013-06-01/2023-07-31",
+        "issued": "2025-01-28",
+        "scope": "陆鸟点计数原采样分辨率观测。物种识别和用于检测概率分析的元数据可区分观察对象。未据元数据推断任一空行表示缺失。"
+      }
+    },
+    {
+      "id": "NEON_BIRDS_API",
+      "requested_url": "https://data.neonscience.org/api/v0/products/DP1.10003.001",
+      "retrieved_utc": "2026-12-10T19:16:04.433305+00:00",
+      "http_status": 200,
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP1.10003.001",
+      "bytes": 82457,
+      "sha256": "dda59677409e2b1542313668dab996d06e3eaf69d3e71c8e625db22010a57df3",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "NEON 原数据产品 API 的 releases 条目",
+      "observed": {
+        "product_code": "DP1.10003.001",
+        "version": "RELEASE-2025",
+        "doi_url": "https://doi.org/10.48443/3nka-yg96",
+        "scope": "产品 API 确认具体版次及其 DOI 关联，generationDate 不用作采集日期。"
+      }
+    },
+    {
+      "id": "EBIRD_COMPLETE_CHECKLIST_CANDIDATE",
+      "requested_url": "https://support.ebird.org/en/support/solutions/articles/1000196097-what-is-a-complete-checklist",
+      "retrieved_utc": "2026-12-10T19:16:04.434193+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "直接访问阻塞与替代记录",
+      "observed": {
+        "scope": "候选支持页面返回 404。GBIF 的事件出版指南支持一般术语边界，eBird 具体清单规则仍未核。"
+      }
+    },
+    {
+      "id": "GBIF_SAMPLING_GUIDE_ALT",
+      "requested_url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "retrieved_utc": "2026-12-10T19:16:04.437649+00:00",
+      "http_status": 200,
+      "effective_url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "bytes": 506397,
+      "sha256": "e24bc7a8bac1d727759195d5b6c203b0ba0e5d78dfa73a3ab7e3dc80c60f2a0c",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "GBIF 发布生物调查数据指南中的缺失和未检出说明",
+      "observed": {
+        "anchors": [
+          "an explicitly stated target taxonomic scope",
+          "occurrenceStatus = notDetected",
+          "should not be inferred up or down an Event hierarchy"
+        ],
+        "scope": "发布指南要求将明确目标分类范围内的未检出与无资料区分，不能自上而下、由下而上推及其他事件。"
+      }
+    },
+    {
+      "id": "NEON_GBIF_RECORD",
+      "requested_url": "https://api.gbif.org/v1/dataset/516eb7c0-3586-4dfc-bc18-c1fc1e765b7f",
+      "retrieved_utc": "2026-12-10T19:16:40.901159+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.gbif.org/v1/dataset/516eb7c0-3586-4dfc-bc18-c1fc1e765b7f",
+      "bytes": 13811,
+      "sha256": "47b49b14d2ca8f7616d7d5a9d826a9cd3bb582b6710905b73b808fd74bf39d6a",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "GBIF 注册 API 的数据类型、DOI 与 pubDate 字段",
+      "observed": {
+        "doi": "10.15468/3vd2zk",
+        "version": null,
+        "type": "SAMPLING_EVENT",
+        "published": "2026-09-15T00:00:00.000+00:00",
+        "scope": "GBIF 注册的采样事件交付具有独立 DOI。未固定数据修订号或完全对应原 RELEASE-2025 的记录。"
+      }
+    },
+    {
+      "id": "NEON_GBIF_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.15468/3vd2zk",
+      "retrieved_utc": "2026-12-10T19:16:40.902169+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.15468/3vd2zk",
+      "bytes": 8248,
+      "sha256": "cf359428ab00bfd4c43d6d463362af1757eec9fee94707b0e4c1ad99945c6cb9",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 装载 GBIF 注册 DOI 和版本字段",
+      "observed": {
+        "doi": "10.15468/3vd2zk",
+        "version": null,
+        "scope": "确认另一个 DOI。不能从题名一致推同一发布版本或样点完整范围。"
+      }
+    },
+    {
+      "id": "EBIRD_GBIF_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.15468/aomfnb",
+      "retrieved_utc": "2026-12-10T19:16:40.902713+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.15468/aomfnb",
+      "bytes": 313601,
+      "sha256": "0c6f5ce1581d87ee3dd7ce8b4711d014c172fe8352d4df32285d61a4456264d1",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "Cornell eBird EOD 在 GBIF 的 DOI 登记",
+      "observed": {
+        "doi": "10.15468/aomfnb",
+        "version": null,
+        "title": "EOD – eBird Observation Dataset",
+        "scope": "确认观测数据汇编的身份。没有核定它的某版实际调查事件完整性或缺行含义，也未识别到一套独立预测地图。"
+      }
+    }
+  ]
+}

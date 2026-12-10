@@ -1,0 +1,957 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "data_payload_requests": 0,
+  "form_submissions": 0,
+  "sources": [
+    {
+      "id": "WC_OWNER",
+      "method": "GET",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "retrieved_utc": "2026-12-10T19:19:41.983864+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "47499"
+      },
+      "metadata_bytes": 47499,
+      "metadata_sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc",
+      "observed": {
+        "anchors": [
+          "10.5281/zenodo.5571936",
+          "10.5281/zenodo.7254221",
+          "Three band GeoTIFF providing three per pixel quality indicators"
+        ],
+        "public_license_link": true
+      }
+    },
+    {
+      "id": "WC_IQ_N00_LIST",
+      "method": "GET",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/?list-type=2&prefix=v200%2F2021%2Finputquality%2FESA_WorldCover_10m_2021_v200_N00E006_InputQuality.tif&max-keys=2",
+      "retrieved_utc": "2026-12-10T19:19:41.984833+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/xml"
+      },
+      "metadata_bytes": 318,
+      "metadata_sha256": "025faebd9a85fa2b86add221f5e4cfc64cffef35491e3ca63442a0a5240fd184",
+      "observed": {
+        "prefix": "v200/2021/inputquality/ESA_WorldCover_10m_2021_v200_N00E006_InputQuality.tif",
+        "truncated": "false",
+        "objects": []
+      }
+    },
+    {
+      "id": "WC_IQ_S51_LIST",
+      "method": "GET",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/?list-type=2&prefix=v200%2F2021%2Finputquality%2FESA_WorldCover_10m_2021_v200_S51W066_InputQuality.tif&max-keys=2",
+      "retrieved_utc": "2026-12-10T19:19:41.985576+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/xml"
+      },
+      "metadata_bytes": 592,
+      "metadata_sha256": "abe0bfb78246264b1d2609cc6f2097ec34f6a2091d0dfb9866c6ac277e62f615",
+      "observed": {
+        "prefix": "v200/2021/inputquality/ESA_WorldCover_10m_2021_v200_S51W066_InputQuality.tif",
+        "truncated": "false",
+        "objects": [
+          {
+            "key": "v200/2021/inputquality/ESA_WorldCover_10m_2021_v200_S51W066_InputQuality.tif",
+            "bytes": 489250,
+            "etag": "\"51d32f3419b08344f81579a3f21acdc9\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "NEON_PRODUCT",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10058.001",
+      "retrieved_utc": "2026-12-10T19:19:41.986074+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 147099,
+      "metadata_sha256": "722d1876cd0956dd756afacb27560ed5f14b2f60a4d68d6718d8c29d07d35167",
+      "observed": {
+        "product": "DP1.10058.001",
+        "title": "Plant presence and percent cover",
+        "releases": [
+          {
+            "release": "RELEASE-2025",
+            "generationDate": "2025-01-29T00:07:30Z",
+            "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+            "productDoi": {
+              "generationDate": "2025-01-29T01:02:59Z",
+              "url": "https://doi.org/10.48443/zp67-s364"
+            }
+          },
+          {
+            "release": "RELEASE-2026",
+            "generationDate": "2026-01-23T00:07:49Z",
+            "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+            "productDoi": {
+              "generationDate": "2026-01-23T01:10:15Z",
+              "url": "https://doi.org/10.48443/9g4s-hq52"
+            }
+          }
+        ],
+        "harv_releases": [
+          "PROVISIONAL",
+          "RELEASE-2026"
+        ],
+        "harv_releases_with_2021_07": [
+          "RELEASE-2026"
+        ],
+        "harv_month_is_catalogued": true
+      }
+    },
+    {
+      "id": "NEON_POLICY",
+      "method": "GET",
+      "url": "https://www.neonscience.org/impact/observatory-blog/getting-started-what-new-users-should-know-about-neon-data",
+      "retrieved_utc": "2026-12-10T19:19:41.986535+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "74835",
+        "ETag": "\"1796929122\""
+      },
+      "metadata_bytes": 74835,
+      "metadata_sha256": "503fa94975ea7c854cb913f13c6562c4a34cfb53c16e3c3556435b48da189d17",
+      "observed": {
+        "anchors": [
+          "June 30, 2026",
+          "Going forward, downloaded data will require attribution",
+          "Data downloaded before this change remain under the previous Creative Commons Zero (CC0) license",
+          "users will need to log in to download data"
+        ]
+      }
+    },
+    {
+      "id": "AT_PAPER",
+      "method": "GET",
+      "url": "https://www.nature.com/articles/s41597-022-01364-9",
+      "retrieved_utc": "2026-12-10T19:19:41.987697+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 780465,
+      "metadata_sha256": "47f03dd6f2622deee583f038880f8459d4fd9eede48efc5245af9a2466557f14",
+      "observed": {
+        "reference_anchor": "ref-CR20",
+        "reference": "McLean, D. J. AnimalTraits (v1.0.7). Zenodo. https://doi.org/10.5281/zenodo.6468938 (2022).",
+        "publisher_article_doi": "10.1038/s41597-022-01364-9"
+      }
+    },
+    {
+      "id": "AT_V107_LICENSE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/6468938/files/LICENSE/content",
+      "retrieved_utc": "2026-12-10T19:19:41.990937+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream,application/octet-stream",
+        "Content-Length": "7048"
+      },
+      "metadata_bytes": 7048,
+      "metadata_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "observed": {
+        "document_md5_for_archive_match": "65d3616852dbf7b1a6d4b53b00626032",
+        "cc0_text": true
+      }
+    },
+    {
+      "id": "WC_MAP_N00",
+      "method": "HEAD",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N00E006_Map.tif",
+      "retrieved_utc": "2026-12-10T19:19:41.998990+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "binary/octet-stream",
+        "Content-Length": "2552807",
+        "ETag": "\"538b1565852adffcaa05809eadc682e1\""
+      }
+    },
+    {
+      "id": "WC_IQ_N00",
+      "method": "HEAD",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/inputquality/ESA_WorldCover_10m_2021_v200_N00E006_InputQuality.tif",
+      "retrieved_utc": "2026-12-10T19:19:42.322377+00:00",
+      "status": 404
+    },
+    {
+      "id": "WC_MAP_S51",
+      "method": "HEAD",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S51W066_Map.tif",
+      "retrieved_utc": "2026-12-10T19:19:42.361428+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "binary/octet-stream",
+        "Content-Length": "2022528",
+        "ETag": "\"091f93432a3c2646a8dc252b47345fa9\""
+      }
+    },
+    {
+      "id": "WC_IQ_S51",
+      "method": "HEAD",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/inputquality/ESA_WorldCover_10m_2021_v200_S51W066_InputQuality.tif",
+      "retrieved_utc": "2026-12-10T19:19:42.618106+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "binary/octet-stream",
+        "Content-Length": "489250",
+        "ETag": "\"51d32f3419b08344f81579a3f21acdc9\""
+      }
+    },
+    {
+      "id": "WC_V100_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/5571936",
+      "retrieved_utc": "2026-12-10T19:19:42.655969+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "5953",
+        "ETag": "\"2\""
+      },
+      "metadata_bytes": 5953,
+      "metadata_sha256": "f7145141149e64939d4b82f3b7b38928dc7524011b6e6e80d598126b3c42e311",
+      "observed": {
+        "doi": "10.5281/zenodo.5571936",
+        "concept": "10.5281/zenodo.5571935",
+        "title": "ESA WorldCover 10 m 2020 v100",
+        "version": "v100",
+        "archive_date": "2021-10-20",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "cites_worldcover_v100": false,
+        "files": [
+          {
+            "name": "ESA_WorldCover_10m_2020_v100_Map.tar.gz",
+            "bytes": 120064234637,
+            "archive_md5": "md5:4752a704f36844d0de2f5fd624221c5f",
+            "url": "https://zenodo.org/api/records/5571936/files/ESA_WorldCover_10m_2020_v100_Map.tar.gz/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WC_V200_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/7254221",
+      "retrieved_utc": "2026-12-10T19:19:42.707568+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "11633",
+        "ETag": "\"2\""
+      },
+      "metadata_bytes": 11633,
+      "metadata_sha256": "51b492d671d7622820051b2e3522cd30697694e227628b607c13532ab892127c",
+      "observed": {
+        "doi": "10.5281/zenodo.7254221",
+        "concept": "10.5281/zenodo.7254220",
+        "title": "ESA WorldCover 10 m 2021 v200",
+        "version": "v200",
+        "archive_date": "2022-10-28",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "cites_worldcover_v100": true,
+        "files": [
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E060.zip",
+            "bytes": 17510510137,
+            "archive_md5": "md5:b9cbda5908d3fbb68d39dde98dcdf6c3",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E000.zip",
+            "bytes": 13712334718,
+            "archive_md5": "md5:71efca549e6a414c3c6ac2653c6539f2",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E000.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W180.zip",
+            "bytes": 146711343,
+            "archive_md5": "md5:a38f838be36dae5d733f73b5c504388e",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W180.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E000.zip",
+            "bytes": 609319476,
+            "archive_md5": "md5:414cef887e8641c0928ca4ae4677a3af",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E000.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W120.zip",
+            "bytes": 19617193482,
+            "archive_md5": "md5:9e279bb25b71d46fc55f49e09086227b",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W120.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W060.zip",
+            "bytes": 3435986143,
+            "archive_md5": "md5:ffa461675783b5bd1ecf4bfb5dd29bde",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W060.zip",
+            "bytes": 8462235877,
+            "archive_md5": "md5:9ae04c1e1fac6c669d901e855f9900bc",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W180.zip",
+            "bytes": 4845400,
+            "archive_md5": "md5:c2e9414f79e7e415b8813465bc924200",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W180.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W120.zip",
+            "bytes": 2318621709,
+            "archive_md5": "md5:ce46ba40acc33ad2e0215dbb7ba4b0d2",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W120.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W060.zip",
+            "bytes": 456548289,
+            "archive_md5": "md5:214ec64485f20d8d0a6980e8a4ba0147",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90W060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E120.zip",
+            "bytes": 8847356284,
+            "archive_md5": "md5:b593c232c6134939fccb851d3a5ff799",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30E120.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E060.zip",
+            "bytes": 256199438,
+            "archive_md5": "md5:30af4fe1732e30a74e34148aba4af3f7",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E060.zip",
+            "bytes": 9857651313,
+            "archive_md5": "md5:3db87bb302c57a516f06faaa9723d49c",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E060.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E000.zip",
+            "bytes": 18566197213,
+            "archive_md5": "md5:5180f52a16c5f8325ce0dc9e49b946a9",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E000.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W180.zip",
+            "bytes": 5657519579,
+            "archive_md5": "md5:4e210e9a109b6e18c74d5b9589abaa30",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_N30W180.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W120.zip",
+            "bytes": 6660554441,
+            "archive_md5": "md5:3040df6fb17783904ff9cb9684e2bfd6",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30W120.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E120.zip",
+            "bytes": 6140377503,
+            "archive_md5": "md5:c4c02a74f1b2b28c8dd272a701aea997",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S30E120.zip/content"
+          },
+          {
+            "name": "ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E120.zip",
+            "bytes": 1768219523,
+            "archive_md5": "md5:5b2e7f015556bb42bac3e9efe02b2997",
+            "url": "https://zenodo.org/api/records/7254221/files/ESA_WorldCover_10m_2021_v200_60deg_macrotile_S90E120.zip/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT_V106_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/6354650",
+      "retrieved_utc": "2026-12-10T19:19:42.708349+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "4731",
+        "ETag": "\"4\""
+      },
+      "metadata_bytes": 4731,
+      "metadata_sha256": "13cbb8f82d6cd10cd0da42fdc4908696c3ca4db4a21ab481c65cf82a40450675",
+      "observed": {
+        "doi": "10.5281/zenodo.6354650",
+        "concept": "10.5281/zenodo.5565641",
+        "title": "AnimalTraits",
+        "version": "v1.0.6",
+        "archive_date": "2022-02-23",
+        "license": "other-open",
+        "access": "open",
+        "cites_worldcover_v100": false,
+        "files": [
+          {
+            "name": "observations.csv",
+            "bytes": 1644415,
+            "archive_md5": "md5:79ccdf4e022800e76e5444f9fbfecdc1",
+            "url": "https://zenodo.org/api/records/6354650/files/observations.csv/content"
+          },
+          {
+            "name": "observations.xlsx",
+            "bytes": 629177,
+            "archive_md5": "md5:dac5aa2d60f479703ca3a576d5498840",
+            "url": "https://zenodo.org/api/records/6354650/files/observations.xlsx/content"
+          },
+          {
+            "name": "animaltraits.github.io-1.0.6.zip",
+            "bytes": 2105675,
+            "archive_md5": "md5:136edc2761da9794f7058e412c9fa2c6",
+            "url": "https://zenodo.org/api/records/6354650/files/animaltraits.github.io-1.0.6.zip/content"
+          },
+          {
+            "name": "column-documentation.csv",
+            "bytes": 4082,
+            "archive_md5": "md5:0bb24bd2c9bebf77119af385bf602a46",
+            "url": "https://zenodo.org/api/records/6354650/files/column-documentation.csv/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT_V107_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/6468938",
+      "retrieved_utc": "2026-12-10T19:19:42.904996+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "4951",
+        "ETag": "\"3\""
+      },
+      "metadata_bytes": 4951,
+      "metadata_sha256": "c794b1e303e6c19b4f5076abde93160f94a7f9db0198685b948dd590375fd7b2",
+      "observed": {
+        "doi": "10.5281/zenodo.6468938",
+        "concept": "10.5281/zenodo.5565641",
+        "title": "AnimalTraits",
+        "version": "v1.0.7",
+        "archive_date": "2022-02-23",
+        "license": "other-open",
+        "access": "open",
+        "cites_worldcover_v100": false,
+        "files": [
+          {
+            "name": "observations.csv",
+            "bytes": 1644415,
+            "archive_md5": "md5:79ccdf4e022800e76e5444f9fbfecdc1",
+            "url": "https://zenodo.org/api/records/6468938/files/observations.csv/content"
+          },
+          {
+            "name": "LICENSE",
+            "bytes": 7048,
+            "archive_md5": "md5:65d3616852dbf7b1a6d4b53b00626032",
+            "url": "https://zenodo.org/api/records/6468938/files/LICENSE/content"
+          },
+          {
+            "name": "observations.xlsx",
+            "bytes": 629177,
+            "archive_md5": "md5:dac5aa2d60f479703ca3a576d5498840",
+            "url": "https://zenodo.org/api/records/6468938/files/observations.xlsx/content"
+          },
+          {
+            "name": "animaltraits.github.io-1.0.7.zip",
+            "bytes": 2106096,
+            "archive_md5": "md5:cf5f7f899783318d16a9d770e8536ba2",
+            "url": "https://zenodo.org/api/records/6468938/files/animaltraits.github.io-1.0.7.zip/content"
+          },
+          {
+            "name": "column-documentation.csv",
+            "bytes": 4082,
+            "archive_md5": "md5:0bb24bd2c9bebf77119af385bf602a46",
+            "url": "https://zenodo.org/api/records/6468938/files/column-documentation.csv/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WC_V100_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5571936",
+      "retrieved_utc": "2026-12-10T19:19:43.054322+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"b6ae3c536ce135ca92e42d306b9a13ec\""
+      },
+      "metadata_bytes": 29625,
+      "metadata_sha256": "b6ae3c536ce135ca92e42d306b9a13ec26933e46d739c31ce335a4cadf1cba30",
+      "observed": {
+        "doi": "10.5281/zenodo.5571936",
+        "titles": [
+          {
+            "title": "ESA WorldCover 10 m 2020 v100"
+          }
+        ],
+        "version": "v100",
+        "dates": [
+          {
+            "date": "2021-10-20",
+            "dateType": "Issued"
+          }
+        ],
+        "url": "https://zenodo.org/record/5571936",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.5571935",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WC_V200_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "retrieved_utc": "2026-12-10T19:19:43.326507+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"219ed2977f5f8e3007b83e7eeccbabf3\""
+      },
+      "metadata_bytes": 32112,
+      "metadata_sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276",
+      "observed": {
+        "doi": "10.5281/zenodo.7254221",
+        "titles": [
+          {
+            "title": "ESA WorldCover 10 m 2021 v200"
+          }
+        ],
+        "version": "v200",
+        "dates": [
+          {
+            "date": "2022-10-28",
+            "dateType": "Issued"
+          }
+        ],
+        "url": "https://zenodo.org/record/7254221",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.7254220",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT_V106_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6354650",
+      "retrieved_utc": "2026-12-10T19:19:43.524917+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"28cf770ee0b26741d829165a4cdabc25\""
+      },
+      "metadata_bytes": 5286,
+      "metadata_sha256": "28cf770ee0b26741d829165a4cdabc258ef5f86330812cd9928549a6926a8952",
+      "observed": {
+        "doi": "10.5281/zenodo.6354650",
+        "titles": [
+          {
+            "title": "AnimalTraits"
+          }
+        ],
+        "version": "v1.0.6",
+        "dates": [
+          {
+            "date": "2022-02-23",
+            "dateType": "Issued"
+          }
+        ],
+        "url": "https://zenodo.org/record/6354650",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "https://github.com/animaltraits/animaltraits.github.io",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.5565641",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT_V107_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6468938",
+      "retrieved_utc": "2026-12-10T19:19:43.554613+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"b98a6a46e5e0a056375765807235126a\""
+      },
+      "metadata_bytes": 5360,
+      "metadata_sha256": "b98a6a46e5e0a056375765807235126a839856b7fed3f7a772194ad2d723c210",
+      "observed": {
+        "doi": "10.5281/zenodo.6468938",
+        "titles": [
+          {
+            "title": "AnimalTraits"
+          }
+        ],
+        "version": "v1.0.7",
+        "dates": [
+          {
+            "date": "2022-02-23",
+            "dateType": "Issued"
+          }
+        ],
+        "url": "https://zenodo.org/record/6468938",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "https://github.com/animaltraits/animaltraits.github.io",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.5565641",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NEON_V2025_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48443/zp67-s364",
+      "retrieved_utc": "2026-12-10T19:19:43.649061+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"295be413700d44f23f21517fcfd33471\""
+      },
+      "metadata_bytes": 38501,
+      "metadata_sha256": "295be413700d44f23f21517fcfd334714640e55e792abe65e08e7c5a4701931a",
+      "observed": {
+        "doi": "10.48443/zp67-s364",
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "Plant presence and percent cover (DP1.10058.001)"
+          },
+          {
+            "lang": "en-US",
+            "title": "RELEASE-2025",
+            "titleType": "Subtitle"
+          }
+        ],
+        "version": "RELEASE-2025",
+        "dates": [
+          {
+            "date": "2013-06-01/2023-12-31",
+            "dateType": "Collected",
+            "dateInformation": "Date range covering data collection dates in this release"
+          },
+          {
+            "date": "2025-01-28",
+            "dateType": "Issued",
+            "dateInformation": "Date that this release was published"
+          }
+        ],
+        "url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2025",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "lang": "en-US",
+            "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0 1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": []
+      }
+    },
+    {
+      "id": "NEON_V2026_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48443/9g4s-hq52",
+      "retrieved_utc": "2026-12-10T19:19:43.676271+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"f161dd264230e7afadfd04017917d355\""
+      },
+      "metadata_bytes": 38594,
+      "metadata_sha256": "f161dd264230e7afadfd04017917d35518c4342e5c9e4c4ccfeebe73a86260e4",
+      "observed": {
+        "doi": "10.48443/9g4s-hq52",
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "Plant presence and percent cover (DP1.10058.001)"
+          },
+          {
+            "lang": "en-US",
+            "title": "RELEASE-2026",
+            "titleType": "Subtitle"
+          }
+        ],
+        "version": "RELEASE-2026",
+        "dates": [
+          {
+            "date": "2013-06-01/2024-12-31",
+            "dateType": "Collected",
+            "dateInformation": "Date range covering data collection dates in this release"
+          },
+          {
+            "date": "2026-01-22",
+            "dateType": "Issued",
+            "dateInformation": "Date that this release was published"
+          }
+        ],
+        "url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "lang": "en-US",
+            "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0 1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": []
+      }
+    },
+    {
+      "id": "AT_CONCEPT_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5565641",
+      "retrieved_utc": "2026-12-10T19:19:43.752824+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"2cf5987186c6b7cde52a266eb213e34f\""
+      },
+      "metadata_bytes": 7315,
+      "metadata_sha256": "2cf5987186c6b7cde52a266eb213e34f0cbb12802279f1fceef6fb411f538125",
+      "observed": {
+        "doi": "10.5281/zenodo.5565641",
+        "titles": [
+          {
+            "title": "AnimalTraits"
+          }
+        ],
+        "version": "v1.0.7",
+        "dates": [
+          {
+            "date": "2022-02-23",
+            "dateType": "Issued"
+          }
+        ],
+        "url": "https://zenodo.org/record/5565641",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "https://github.com/animaltraits/animaltraits.github.io",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5565642",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5574413",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5574421",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6233982",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6239186",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6354650",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.6468938",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NEON_2025_PAGE",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2025",
+      "retrieved_utc": "2026-12-10T19:19:43.781063+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 54378,
+      "metadata_sha256": "e9103ee0c15080aca7b291b3cc8d553957628215587ca3fc4e1018ef7719fd26",
+      "observed": {
+        "@type": "Dataset",
+        "identifier": "https://doi.org/10.48443/zp67-s364",
+        "name": "NEON (National Ecological Observatory Network) Plant presence and percent cover (DP1.10058.001), RELEASE-2025",
+        "version": "RELEASE-2025",
+        "license": "https://spdx.org/licenses/CC-BY-4.0",
+        "temporalCoverage": "2013-06/2023-12"
+      }
+    },
+    {
+      "id": "NEON_2025_FILE",
+      "method": "HEAD",
+      "url": "https://data.neonscience.org/api/v0/data/DP1.10058.001/HARV/2021-07?release=RELEASE-2025",
+      "retrieved_utc": "2026-12-10T19:19:43.821949+00:00",
+      "status": 403
+    },
+    {
+      "id": "NEON_2026_PAGE",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026",
+      "retrieved_utc": "2026-12-10T19:19:43.881377+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 54377,
+      "metadata_sha256": "cfadfcdc975a9000f981213b3222591f61cea4268b4d2d34fb09c34f5eea0bd5",
+      "observed": {
+        "@type": "Dataset",
+        "identifier": "https://doi.org/10.48443/9g4s-hq52",
+        "name": "NEON (National Ecological Observatory Network) Plant presence and percent cover (DP1.10058.001), RELEASE-2026",
+        "version": "RELEASE-2026",
+        "license": "https://spdx.org/licenses/CC-BY-4.0",
+        "temporalCoverage": "2013-06/2024-12"
+      }
+    },
+    {
+      "id": "NEON_2026_FILE",
+      "method": "HEAD",
+      "url": "https://data.neonscience.org/api/v0/data/DP1.10058.001/HARV/2021-07?release=RELEASE-2026",
+      "retrieved_utc": "2026-12-10T19:19:43.882284+00:00",
+      "status": 403
+    }
+  ]
+}

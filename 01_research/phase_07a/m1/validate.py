@@ -187,15 +187,45 @@ def prediction_generation_models(records, prediction_datasets, entity_kinds):
     return by_dataset
 
 
+def validate_with_quantities(validator, args):
+    from quantity_semantics import audit_quantities, load_native_and_exact, unavailable
+
+    bundle, exact = load_native_and_exact(args.bundle)
+    if args.run_bindings:
+        bindings = original.load_json(args.run_bindings)
+        catalog = original.load_json(args.run_binding_catalog) if args.run_binding_catalog else None
+        result = validator.validate_with_run_bindings(bundle, bindings, catalog)
+    else:
+        errors = validator.validate(bundle)
+        result = {"passed": not errors, "bundle_valid": not errors, "errors": errors}
+    context = original.load_json(args.quantity_context)
+    audit = audit_quantities(exact, context) if result["bundle_valid"] else unavailable()
+    result["quantity_audit"] = audit
+    result["passed"] = result["passed"] and audit["status"] in {"bounded_check_passed", "not_applicable"}
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path)
     parser.add_argument("--run-bindings", type=Path, help="Audit a candidate run binding sidecar.")
     parser.add_argument("--run-binding-catalog", type=Path, help="Independently supplied references for the sidecar audit.")
+    parser.add_argument("--quantity-context", type=Path, help="Opt into the bounded research quantity audit with this JSON context.")
     args = parser.parse_args()
     if args.run_binding_catalog and not args.run_bindings:
         parser.error("--run-binding-catalog requires --run-bindings")
     validator = M1Validator()
+    if args.quantity_context:
+        try:
+            result = validate_with_quantities(validator, args)
+        except (ValueError, OSError) as error:
+            from quantity_semantics import unavailable
+
+            result = {"passed": False, "bundle_valid": None,
+                      "errors": [{"code": "invalid_quantity_input", "message": str(error)}],
+                      "quantity_audit": unavailable()}
+        print(original.json_text({"dataset_schema_version": VERSION, **result}), end="")
+        raise SystemExit(not result["passed"])
     if args.run_bindings:
         try:
             bundle = original.load_json(args.bundle)

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 37.1%（95/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 37.5%（96/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -211,3 +211,9 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 14.07、14.13、14.15 部分完成。候选标识和继承、现有元数据约束、单位语义及少数实际事实与推断案例已核。两版校验未拦截 11 个量纲、单位和转换负例，已单列修复。正式编码、有量纲的专业字段完整性、实际数据及全库盲审继续留证。 [字段复核](11_validation/audit_reports/field_schema_audit_next/README.md) · [事实与推断](11_validation/audit_reports/fact_inference_review_next/README.md)
 
 第 99 条保留生物多样性保护的条件同范围候选，固定发行的数据对照尚不足作因果评价。已进一步核到 FLII 公开地图服务身份，作者栅格正式发行与可取权仍待证。Phase 05 两批新增 3 项范围证据，累计 215 项，剩余 234 项。正式类型准入为 0，G2 保持开放。 [保护边界](02_taxonomy/science_review/g2_batch22/README.md) · [栅格及来源发行](11_validation/audit_reports/g2_asset_identity_batch21/README.md) · [第 36 批](01_research/phase_05/specialist_batch36/README.md) · [第 37 批](01_research/phase_05/specialist_batch37/README.md) · [去重复核](11_validation/audit_reports/g2_scope_coverage_batch37.json)
+
+## 精确单位校验、资产标识抽查及决策梳理
+
+14.21 部分完成。P14-R13 的研究校验接入 M1 可选入口，覆盖原 11 个量纲、计数、换算和区间漏检，保留默认行为。独立黑盒验证通过 80 项，另补区间单独出现以及已验证证据里的精确小数回查。专业单位、正式发布验证和其他修复事项仍待。14.12 部分完成，分别核对 WorldCover、NEON 与 AnimalTraits 的实际题录标识、分发入口和许可字段。16.15 已将确切项目决策、证据、候选和开放关卡的差异组织为可回查的内部索引。 [单位修复](11_validation/audit_reports/quantity_repair_candidate_next/README.md) · [独立复跑](11_validation/audit_reports/quantity_semantic_recheck_next/README.md) · [标识核验](11_validation/audit_reports/dataset_identity_review_next/README.md) · [设计决策](13_deliverables/report/design_decisions/README.md)
+
+第 91 条的自然物种分布关系保持有条件的同范围候选。实际出现、受调查事件限定的未检出、无调查、覆盖未知和派生预测分别保留。Phase 05 新增 5 项范围证据，累计 220、余 229。正式类型准入为 0，G2 保持开放。 [第 91 条复核](02_taxonomy/science_review/g2_batch23/README.md) · [第 38 批](01_research/phase_05/specialist_batch38/README.md) · [第 39 批](01_research/phase_05/specialist_batch39/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch39.json)
