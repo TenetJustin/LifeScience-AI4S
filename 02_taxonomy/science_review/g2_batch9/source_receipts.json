@@ -1,0 +1,242 @@
+{
+  "sources": [
+    {
+      "id": "MIMIC4_RELEASE31",
+      "requested_url": "https://physionet.org/content/mimiciv/3.1/",
+      "retrieved_utc": "2026-12-10T16:52:31.860145+00:00",
+      "http_status": 200,
+      "effective_url": "https://physionet.org/content/mimiciv/3.1/",
+      "sha256": "e4ade83b5dfcbf9f968b05bd82e5ab75255552d61c49404aedef587965a2f6e9",
+      "bytes": 89302,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "PhysioNet",
+      "version_or_snapshot": "MIMIC-IV 3.1，2024-10-11",
+      "locator": "Data Description / hosp, icu；Release Notes；Access > Access Policy, License, Data Use Agreement；Discovery DOI",
+      "scope": "固定发行说明、内置模块、凭证与 Data Use Agreement 要求。",
+      "used_for_adjudication": true,
+      "observed": {
+        "title": "MIMIC-IV",
+        "doi": "10.13026/kpb9-mt58",
+        "published": "2024-10-11",
+        "version": "3.1",
+        "access_state": "credentialed_dua",
+        "license_label": "PhysioNet Credentialed Health Data License 1.5.0"
+      }
+    },
+    {
+      "id": "MIMIC4_31_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.13026/kpb9-mt58",
+      "retrieved_utc": "2026-12-10T16:52:31.860806+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.13026/kpb9-mt58",
+      "sha256": "7f309117b6f2cb5f1fb411f261c5a60559e8e15136cc3d4cb6107c617c8655ff",
+      "bytes": 22151,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / PhysioNet",
+      "version_or_snapshot": "10.13026/kpb9-mt58 / 3.1",
+      "locator": "attributes.doi、version、types、relatedIdentifiers、rightsList",
+      "scope": "固定版本身份与概念 DOI 关系。未以空的 rightsList 推定为开放。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.13026/kpb9-mt58",
+        "version": "3.1",
+        "resource_type": "Dataset",
+        "related_identifiers": {
+          "IsVersionOf": [
+            "10.13026/07hj-2a80"
+          ],
+          "HasVersion": []
+        },
+        "rights_count": 0
+      }
+    },
+    {
+      "id": "MIMIC4_ICU_DOC",
+      "requested_url": "https://mimic.mit.edu/docs/iv/modules/icu/",
+      "retrieved_utc": "2026-12-10T16:52:31.861224+00:00",
+      "http_status": 200,
+      "effective_url": "https://mimic.mit.edu/docs/iv/modules/icu/",
+      "sha256": "f8091197451eb79236ce71d16bc127a9efa7fe36847e6f41623818ef0fbe6de8",
+      "bytes": 32098,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "MIT MIMIC Documentation",
+      "version_or_snapshot": "公开文档快照，页面未绑定固定版本",
+      "locator": "MIMIC-IV ICU 正文第一、二段",
+      "scope": "ICU 组件来自重症临床信息系统。组件范围与固定母版的 Data Description 并读。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "MIMIC4_HOSP_DOC",
+      "requested_url": "https://mimic.mit.edu/docs/iv/modules/hosp/",
+      "retrieved_utc": "2026-12-10T16:52:31.862002+00:00",
+      "http_status": 200,
+      "effective_url": "https://mimic.mit.edu/docs/iv/modules/hosp/",
+      "sha256": "8f28e364c2f62f5d3c5ebb00c95943fca47f56b0f84cdb384c2761626d2119ee",
+      "bytes": 33299,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "MIT MIMIC Documentation",
+      "version_or_snapshot": "公开文档快照，页面未绑定固定版本",
+      "locator": "MIMIC-IV Hosp 正文第一段",
+      "scope": "Hosp 来自医院范围 EHR，部分记录可在院外形成。仅按工作说明确定科学边界，固定发布由 PhysioNet 核对。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "MIMIC4_ED_RELEASE22",
+      "requested_url": "https://physionet.org/content/mimic-iv-ed/2.2/",
+      "retrieved_utc": "2026-12-10T16:52:31.865274+00:00",
+      "http_status": 200,
+      "effective_url": "https://physionet.org/content/mimic-iv-ed/2.2/",
+      "sha256": "e514308cff41624cb159e33b22a1000270d38592cb5564dbc37904dbb5204adb",
+      "bytes": 66091,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "PhysioNet",
+      "version_or_snapshot": "MIMIC-IV-ED 2.2，2023-01-05",
+      "locator": "Data Description / edstays；Access；Discovery DOI",
+      "scope": "急诊独立发行、可连接的标识语境及受控访问。具体兼容版本待核。",
+      "used_for_adjudication": true,
+      "observed": {
+        "title": "MIMIC-IV-ED",
+        "doi": "10.13026/5ntk-km72",
+        "published": "2023-01-05",
+        "version": "2.2",
+        "access_state": "credentialed_dua",
+        "license_label": "PhysioNet Credentialed Health Data License 1.5.0"
+      }
+    },
+    {
+      "id": "MIMIC4_DEMO_RELEASE22",
+      "requested_url": "https://physionet.org/content/mimic-iv-demo/2.2/",
+      "retrieved_utc": "2026-12-10T16:52:31.866914+00:00",
+      "http_status": 200,
+      "effective_url": "https://physionet.org/content/mimic-iv-demo/2.2/",
+      "sha256": "5ebcd2efb2e1b9bddf290c11f444235e5b07cc1d80a525309970be54a6d8e270",
+      "bytes": 51877,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "PhysioNet",
+      "version_or_snapshot": "MIMIC-IV Clinical Database Demo 2.2，2023-01-31",
+      "locator": "Abstract；Data Description；Access；Discovery DOI",
+      "scope": "独立 Demo 跨住院和 ICU，公开授权适用于此发行。",
+      "used_for_adjudication": true,
+      "observed": {
+        "title": "MIMIC-IV Clinical Database Demo",
+        "doi": "10.13026/dp1f-ex47",
+        "published": "2023-01-31",
+        "version": "2.2",
+        "access_state": "open_under_stated_license",
+        "license_label": "Open Data Commons Open Database License v1.0"
+      }
+    },
+    {
+      "id": "MIMIC4_ICU_DIRECTORY",
+      "requested_url": "https://physionet.org/content/mimiciv/3.1/icu/",
+      "retrieved_utc": "2026-12-10T16:52:31.870918+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "PhysioNet",
+      "version_or_snapshot": null,
+      "locator": "目录 URL",
+      "scope": "HTTP 403，仅用已读取母包与官方组件页判断范围。未申请访问或取载荷。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "MIMIC4_ED22_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.13026/5ntk-km72",
+      "retrieved_utc": "2026-12-10T16:53:20.176843+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.13026/5ntk-km72",
+      "sha256": "312b3f4b9d704ce751aacb8fdbebf1707e572d0b155a31781ab7fa3bb6130a68",
+      "bytes": 7862,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / PhysioNet",
+      "version_or_snapshot": "10.13026/5ntk-km72 / 2.2",
+      "locator": "attributes.doi、version、types、relatedIdentifiers",
+      "scope": "ED 版本登记的 IsVersionOf 指向独立 ED 概念。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.13026/5ntk-km72",
+        "version": "2.2",
+        "resource_type": "Dataset",
+        "related_identifiers": {
+          "IsVersionOf": [
+            "10.13026/1cjn-2370"
+          ],
+          "HasVersion": []
+        },
+        "rights_count": 0
+      }
+    },
+    {
+      "id": "MIMIC4_DEMO22_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.13026/dp1f-ex47",
+      "retrieved_utc": "2026-12-10T16:53:20.177787+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.13026/dp1f-ex47",
+      "sha256": "16e3c72fe4cf86f3a7e088ee0efcd6c04b42de56851032746f4bfaa9f902e5c8",
+      "bytes": 7121,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / PhysioNet",
+      "version_or_snapshot": "10.13026/dp1f-ex47 / 2.2",
+      "locator": "attributes.doi、version、types、relatedIdentifiers",
+      "scope": "Demo 版本登记指向自己的概念 DOI。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.13026/dp1f-ex47",
+        "version": "2.2",
+        "resource_type": "Dataset",
+        "related_identifiers": {
+          "IsVersionOf": [
+            "10.13026/ng9m-3n32"
+          ],
+          "HasVersion": []
+        },
+        "rights_count": 0
+      }
+    },
+    {
+      "id": "MIMIC4_RELEASE_NOTES",
+      "requested_url": "https://mimic.mit.edu/docs/iv/about/changelog/",
+      "retrieved_utc": "2026-12-10T16:53:20.178526+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "MIT MIMIC Documentation",
+      "version_or_snapshot": null,
+      "locator": "猜测的单独文档 URL",
+      "scope": "HTTP 404；改用固定 PhysioNet 3.1 页面的 Release Notes。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "MIMIC4_MAIN_CONCEPT_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.13026/07hj-2a80",
+      "retrieved_utc": "2026-12-10T16:53:20.179465+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.13026/07hj-2a80",
+      "sha256": "7b9c4d4b6db1ddf0f701872f60f34b1cce6d44cb59e89728865d48d9fc8ebe42",
+      "bytes": 12190,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / PhysioNet",
+      "version_or_snapshot": "10.13026/07hj-2a80 / latest 概念记录",
+      "locator": "attributes.doi、version、relatedIdentifiers",
+      "scope": "一个概念对应多个发行，明确排除固定单版身份。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.13026/07hj-2a80",
+        "version": "latest",
+        "resource_type": "Dataset",
+        "related_identifiers": {
+          "IsVersionOf": [],
+          "HasVersion": [
+            "10.13026/a2mm-bn44",
+            "10.13026/a3wn-hq05",
+            "10.13026/s6n6-xd98",
+            "10.13026/7vcr-e114",
+            "10.13026/rrgf-xw32",
+            "10.13026/6mm1-ek67",
+            "10.13026/hxp0-hg59",
+            "10.13026/kpb9-mt58"
+          ]
+        },
+        "rights_count": 0
+      }
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 18.4%（47/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 18.8%（48/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -101,3 +101,7 @@ Phase 05 第七批解释 9 项临床候选范围，按原始 ID 跨批次复算�
 ## AI 适用性、访问权和仿真研究
 
 04.08 完成科学世界模型与过程仿真研究。07.06 与 07.09 的共同训练适用性、访问权限及合规属性设计验收，26 项新合成检查通过。真实资产训练许可、数据获取、实际模型运行和 G2、G3 继续依各自标准判定。 [科学过程仿真](11_validation/audit_reports/phase04_scientific_simulation_next/README.md) · [训练适用性](11_validation/audit_reports/ai_training_attribute_design_next/README.md) · [权限及合规属性](11_validation/audit_reports/access_policy_design_next/README.md)
+
+07.13 的科学实体、实验与模型关联规则已通过设计范围验收。运行绑定现可从 M1 候选入口选用，原 19 项草案测试及新增 23 项集成测试通过。正式标准发布、真实运行、来源验证和动作授权继续依各自任务审查。 [可选运行绑定及验收说明](11_validation/audit_reports/run_bindings_integration_next/README.md)
+
+S18 复查综合病历母包、ICU 组件和独立急诊发行，形成六项候选预览。另核清 GEDI 2/2.1 的发布身份，以及 SPRINT 高龄分析与 BioLINCC 母包的关系，具体载荷和使用权保持待证。Phase 05 第十、十一批新增 17 项范围证据，待补由 371 降至 354，正式类型准入另行判定。 [S18 复判](02_taxonomy/science_review/g2_batch9/README.md) · [压力案例资产身份](11_validation/audit_reports/g2_asset_identity_batch9/README.md) · [逐项补证去重复核](11_validation/audit_reports/g2_scope_coverage_batch11.json)

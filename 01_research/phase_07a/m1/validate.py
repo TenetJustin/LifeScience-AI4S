@@ -9,6 +9,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
 
 from build_schema import HERE, UPSTREAM, VERSION
+from run_bindings import audit_run_bindings
 
 ROOT = HERE.parents[2]
 spec = importlib.util.spec_from_file_location("phase07a_original", UPSTREAM / "validate.py")
@@ -67,6 +68,27 @@ class M1Validator(original.BundleValidator):
                 ))
         errors.extend(self.relation_consistency_errors(bundle["records"]))
         return errors
+
+    def validate_with_run_bindings(self, bundle, bindings, catalog=None):
+        errors = self.validate(bundle)
+        if errors:
+            return {
+                "passed": False,
+                "bundle_valid": False,
+                "errors": errors,
+                "run_binding_audit": {
+                    "status": "not_checked",
+                    "scope": "candidate_metadata_review",
+                    "issues_actual_authorization": False,
+                },
+            }
+        audit = audit_run_bindings(bundle["records"], bindings, catalog)
+        return {
+            "passed": audit["status"] == "matched_for_review",
+            "bundle_valid": True,
+            "errors": [],
+            "run_binding_audit": audit,
+        }
 
     @staticmethod
     def relation_consistency_errors(records):
@@ -168,8 +190,29 @@ def prediction_generation_models(records, prediction_datasets, entity_kinds):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path)
+    parser.add_argument("--run-bindings", type=Path, help="Audit a candidate run binding sidecar.")
+    parser.add_argument("--run-binding-catalog", type=Path, help="Independently supplied references for the sidecar audit.")
     args = parser.parse_args()
+    if args.run_binding_catalog and not args.run_bindings:
+        parser.error("--run-binding-catalog requires --run-bindings")
     validator = M1Validator()
+    if args.run_bindings:
+        try:
+            bundle = original.load_json(args.bundle)
+            bindings = original.load_json(args.run_bindings)
+            catalog = original.load_json(args.run_binding_catalog) if args.run_binding_catalog else None
+            result = validator.validate_with_run_bindings(bundle, bindings, catalog)
+        except (ValueError, OSError) as error:
+            result = {
+                "passed": False,
+                "bundle_valid": None,
+                "errors": [{"code": "invalid_run_binding_input", "message": str(error)}],
+                "run_binding_audit": {
+                    "status": "not_checked", "scope": "candidate_metadata_review", "issues_actual_authorization": False,
+                },
+            }
+        print(original.json_text({"dataset_schema_version": VERSION, **result}), end="")
+        raise SystemExit(not result["passed"])
     try:
         errors = validator.validate(original.load_json(args.bundle))
     except ValueError as error:

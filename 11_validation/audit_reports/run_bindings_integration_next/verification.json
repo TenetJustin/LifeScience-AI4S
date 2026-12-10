@@ -1,0 +1,633 @@
+{
+  "baseline": "631d8306ee64780125f63ae0546843b194df472c",
+  "draft_replay": {
+    "passed": 19,
+    "total": 19,
+    "matches_frozen_receipt": true
+  },
+  "synthetic_integration": {
+    "passed": 23,
+    "total": 23,
+    "cases": [
+      {
+        "case": "training_model_output_and_two_asset_inputs",
+        "status": "matched_for_review",
+        "expected_state": "matched",
+        "result": {
+          "passed": true,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "matched_for_review",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              },
+              {
+                "binding_id": "input-1",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "evaluation_model_input_and_independent_reference",
+        "status": "matched_for_review",
+        "expected_state": "matched",
+        "result": {
+          "passed": true,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "matched_for_review",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              },
+              {
+                "binding_id": "input-1",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "inference_model_input",
+        "status": "matched_for_review",
+        "expected_state": "matched",
+        "result": {
+          "passed": true,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "matched_for_review",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "independent_catalog_absent",
+        "status": "pending",
+        "expected_state": "pending_independent_release_catalog",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_independent_release_catalog",
+                "observation_state": "pending_independent_observation",
+                "authorization_state": "pending_authorization_reference"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "activity_absent",
+        "status": "pending",
+        "expected_state": "pending_core_activity",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "pending_core_activity",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_activity_link",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "activity_run_id_disagrees",
+        "status": "blocked",
+        "expected_state": "conflict_core_run_id",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "conflict_core_run_id",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_activity_link",
+                "observation_state": "conflict_observation_scope",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "model_input_not_established",
+        "status": "pending",
+        "expected_state": "pending_core_model_activity_link",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "pending_core_model_activity_link",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_activity_link",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "input_asset_absent_from_valid_activity",
+        "status": "pending",
+        "expected_state": "pending_core_asset_input",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_asset_input",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              },
+              {
+                "binding_id": "input-1",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "unknown_asset_id_in_sidecar",
+        "status": "pending",
+        "expected_state": "pending_core_asset",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_asset",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "missing_model_version_pending",
+        "status": "pending",
+        "expected_state": "pending_core_model_version",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "pending_core_model_version",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_activity_link",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "model_release_conflict",
+        "status": "blocked",
+        "expected_state": "conflict_core_model_version",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "conflict_core_model_version",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "pending_core_activity_link",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "core_asset_edition_conflict",
+        "status": "blocked",
+        "expected_state": "conflict_core_asset_version",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "conflict_core_asset_version",
+                "observation_state": "conflict_observation_scope",
+                "authorization_state": "conflict_authorization_scope"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "independent_core_edition_alias",
+        "status": "matched_for_review",
+        "expected_state": "matched",
+        "result": {
+          "passed": true,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "matched_for_review",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "wrong_hash_for_registered_component",
+        "status": "blocked",
+        "expected_state": "conflict_fixed_release_component_or_digest",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "conflict_fixed_release_component_or_digest",
+                "observation_state": "conflict_observation_scope",
+                "authorization_state": "conflict_authorization_scope"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "unknown_sidecar_field",
+        "status": "invalid",
+        "expected_state": "bindings_schema",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "invalid",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "errors": [
+              {
+                "code": "bindings_schema",
+                "location": "/bindings/inputs/0",
+                "message": "Additional properties are not allowed ('unrecognized' was unexpected)"
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "unknown_catalog_field",
+        "status": "invalid",
+        "expected_state": "catalog_schema",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "invalid",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "errors": [
+              {
+                "code": "catalog_schema",
+                "location": "/catalog/decisions/0",
+                "message": "Additional properties are not allowed ('invented' was unexpected)"
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "role_knowledge_absent",
+        "status": "pending",
+        "expected_state": "pending_input_role",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "pending_input_role",
+                "authorization_state": "matched"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "authorization_absent",
+        "status": "pending",
+        "expected_state": "pending_authorization_reference",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "pending_authorization_reference"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "authorization_denied",
+        "status": "blocked",
+        "expected_state": "declared_denied",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "declared_denied"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "authorization_conditions_unverified",
+        "status": "pending",
+        "expected_state": "pending_authorization_conditions",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "pending",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "pending_authorization_conditions"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "authorization_scope_conflict",
+        "status": "blocked",
+        "expected_state": "conflict_authorization_scope",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "blocked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "run_state": "matched",
+            "inputs": [
+              {
+                "binding_id": "input-0",
+                "asset_state": "matched",
+                "observation_state": "matched",
+                "authorization_state": "conflict_authorization_scope"
+              }
+            ],
+            "errors": []
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "catalog_duplicate_ids_rejected",
+        "status": "invalid",
+        "expected_state": "duplicate_catalog_identity",
+        "result": {
+          "passed": false,
+          "bundle_valid": true,
+          "errors": [],
+          "run_binding_audit": {
+            "status": "invalid",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false,
+            "errors": [
+              {
+                "code": "duplicate_catalog_identity",
+                "location": "/catalog/decisions",
+                "message": "Independent catalog identities must be unique."
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      {
+        "case": "existing_bundle_errors_keep_priority",
+        "status": "not_checked",
+        "expected_state": "schema",
+        "result": {
+          "passed": false,
+          "bundle_valid": false,
+          "errors": [
+            {
+              "code": "schema",
+              "location": "/records/dataset/0",
+              "message": "'title' is a required property"
+            }
+          ],
+          "run_binding_audit": {
+            "status": "not_checked",
+            "scope": "candidate_metadata_review",
+            "issues_actual_authorization": false
+          }
+        },
+        "passed": true
+      }
+    ]
+  },
+  "cli": {
+    "legacy_exit_code": 0,
+    "legacy": {
+      "dataset_schema_version": "0.2.0-m1",
+      "passed": true,
+      "errors": []
+    },
+    "opt_in_exit_code": 0,
+    "opt_in_status": "matched_for_review",
+    "without_catalog_exit_code": 1,
+    "without_catalog_status": "pending",
+    "passed": true
+  },
+  "real_authorizations": 0,
+  "g2": "open",
+  "g3": "open"
+}

@@ -1831,7 +1831,7 @@
       "title": "设计数据集与科学实体、实验、模型之间的关联规则",
       "owner": "GPT",
       "phase": "07",
-      "status": "partial",
+      "status": "completed",
       "depends_on": [],
       "execution_log": "11_validation/audit_reports/metadata_entity_relations_next/README.md",
       "outputs": [
@@ -1840,7 +1840,9 @@
         "11_validation/audit_reports/metadata_entity_relations_next/REVISION.md",
         "11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json",
         "11_validation/audit_reports/run_bindings_next/README.md",
-        "11_validation/audit_reports/run_bindings_next/verification.json"
+        "11_validation/audit_reports/run_bindings_next/verification.json",
+        "11_validation/audit_reports/run_bindings_integration_next/README.md",
+        "11_validation/audit_reports/run_bindings_integration_next/verification.json"
       ],
       "evidence_ids": []
     },
@@ -3723,7 +3725,8 @@
       "depends_on": [],
       "outputs": [
         "02_taxonomy/science_review/mapping_proposals.jsonl",
-        "02_taxonomy/science_review/g2_batch8/verification.json"
+        "02_taxonomy/science_review/g2_batch8/verification.json",
+        "02_taxonomy/science_review/g2_batch9/verification.json"
       ]
     },
     {
@@ -3733,7 +3736,8 @@
       "depends_on": [],
       "outputs": [
         "07_evidence/governance/source_rechecks.json",
-        "11_validation/audit_reports/g2_asset_identity_batch8/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch8/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch9/verification.json"
       ]
     },
     {
@@ -3745,7 +3749,8 @@
         "01_research/phase_05/specialist/registry.jsonl",
         "11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json",
         "11_validation/audit_reports/g2_type_intake_batch7/review.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch9.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch9.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch11.json"
       ]
     },
     {
@@ -3924,10 +3929,16 @@
     },
     "fourth_goal_continuation": {
       "baseline": "631d8306ee64780125f63ae0546843b194df472c",
-      "completed_task_ids": ["04.08", "07.06", "07.09"],
+      "completed_task_ids": ["04.08", "07.06", "07.09", "07.13"],
       "simulation_evidence": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
       "training_attributes_verified": "11_validation/audit_reports/ai_training_attribute_design_next/verification.json",
-      "access_attributes_verified": "11_validation/audit_reports/access_policy_design_next/verification.json"
+      "access_attributes_verified": "11_validation/audit_reports/access_policy_design_next/verification.json",
+      "run_binding_integration": "11_validation/audit_reports/run_bindings_integration_next/verification.json",
+      "clinical_release_scope": "02_taxonomy/science_review/g2_batch9/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch9/verification.json",
+      "new_phase05_scope_reviews": 17,
+      "phase05_remaining_scope_reviews": 354,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch11.json"
     }
   }
 }

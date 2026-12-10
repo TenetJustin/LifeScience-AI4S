@@ -78,3 +78,5 @@
 ## 科学仿真与数据适用性属性
 
 [科学过程仿真原证](../11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json) · [训练适用性标准和原证](../11_validation/audit_reports/ai_training_attribute_design_next/source_receipts.json) · [访问与许可属性原证](../11_validation/audit_reports/access_policy_design_next/source_receipts.json)
+
+[综合病历与组件来源](../02_taxonomy/science_review/g2_batch9/source_receipts.json) · [GEDI 与 SPRINT 发布证据](../11_validation/audit_reports/g2_asset_identity_batch9/source_receipts.json) · [第十批生态候选原证](../01_research/phase_05/specialist_batch10/evidence_receipts.json) · [第十一批临床候选原证](../01_research/phase_05/specialist_batch11/evidence_receipts.json) · [运行级数据绑定集成复验](../11_validation/audit_reports/run_bindings_integration_next/verification.json)
