@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 27.0%（69/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 28.1%（72/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -153,3 +153,11 @@ Phase 05 第 20、21 批新增 14 项范围证据，包括计量、软件与评�
 05.15 部分完成，新增食品组成实测、健康证据关系及配对实测三项权威原证复判。DREQ-0666 达候选独立评审，DREQ-0671 归证据关系，DREQ-0682 缺前后状态的同样本或同批实测。S15 区分作物阶段的面积统计、产量年报和观赏物候事件，已通过双轨候选预览。AnimalTraits v1.0.7 的独立许可验证完成，v1.0.6 仍待证，FRA 2025 的统计子集发行待证。 [类型复判](11_validation/audit_reports/g2_type_intake_next/README.md) · [S15](02_taxonomy/science_review/g2_batch15/README.md) · [分类预览](02_taxonomy/science_review/combined_scoped_preview/verification_through15.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch15/README.md)
 
 Phase 05 第 22、23 批新增 11 项范围证据，累计补齐 172 项，余 277 项。已审三项仍缺实际消费暴露与结局、同批多时点品质或包装储藏与品质的配对记录。正式类型准入为 0，G2 保持开放。 [科研方法补证](01_research/phase_05/specialist_batch22/README.md) · [食品领域补证](01_research/phase_05/specialist_batch23/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch23.json)
+
+## 加工溯源、科学检索与类型重叠
+
+12.07、12.11 与 12.13 通过研究和方法验证。科学检索分别记录书目发行、可引用片段、科学陈述和回答依据。九步加工流程联动同版授权、质量、划分和发布前复核，32 项合成检查通过。合成加工由两条源观察得到汇总值，可回查各自的固定版、记录位置、摘要和加工活动。多个生产者、掉包回执、过期输入或无证引用继续待证或拦截。 [科学知识与检索组织](11_validation/audit_reports/scientific_retrieval_organization_next/README.md) · [加工流程](11_validation/audit_reports/ai_ready_workflow_next/README.md) · [加工溯源](11_validation/audit_reports/processing_lineage_next/README.md)
+
+05.13 起步，五对近邻 DREQ 已对照用途、观测单位和证据。复核区分词表内关系与跨方案映射、约束验证与 FAIR 评测、单端实测与实际配对，以及重复性与校准。S03 批次区分细胞状态代理、局部组织和个体功能随访，BLSA 底层版本仍待证。另定位 HRS-HCAP 的两项 2024 年正式数据发行，2022 年论文所用快照仍未绑定。纽约市树木普查的具体版本和许可待核。 [近邻复验](11_validation/audit_reports/g2_type_overlap_next/README.md) · [S03 原证](02_taxonomy/science_review/g2_batch16/README.md) · [双轨候选](02_taxonomy/science_review/combined_scoped_preview/verification_through16.json) · [版本与访问证据](11_validation/audit_reports/g2_asset_identity_batch16/README.md)
+
+Phase 05 第 24、25 批新增 12 项重点范围证据，累计 184 项，剩余 265 项。DREQ-0538 的同一资产跨接口误差和独立验证，以及 DREQ-0209 的生活史与功能性状配对，继续待证。正式类型准入为 0，G2 保持开放。 [计量与科研方法](01_research/phase_05/specialist_batch24/README.md) · [自然动物观察](01_research/phase_05/specialist_batch25/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch25.json)

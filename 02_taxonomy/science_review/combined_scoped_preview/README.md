@@ -32,3 +32,9 @@ python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through
 ```sh
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 15 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through15.json
 ```
+
+第十六批加入 S03 的细胞状态、组织观察及个体功能证据，共回放 89 个字段和 48 个节点，保留已有三项字段对账和各自独立复核。 [S03 复判](../g2_batch16/README.md) · [联合复跑](verification_through16.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 16 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through16.json
+```

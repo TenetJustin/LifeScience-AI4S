@@ -1,0 +1,107 @@
+{
+  "baseline": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S03",
+  "recommended_resolution": "clarify_cell_tissue_individual_scale_on_candidate_patch_application",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "先核定独立交付和主要科学问题，再区分直接个体、组织及细胞观测。年龄可为分层或统计协变量，不能据此改变观测尺度。",
+    "细胞级状态代理仍可支持该细胞主题，但代理、确证依据和组织语境分别记录。历史单一状态指标的性质不能被年龄关联改写。",
+    "跨年龄样本、同一个体重复观测以及模型估计的变化率分开记录。整合性个体功能结果候选为整体生命历程，临床专病及老年综合征另校。",
+    "组织厚度和组织力学可以直接描述组织，但不等同细胞状态或整体个体衰老。跨尺度组件保留可核的关联和独立主结果。"
+  ],
+  "candidate_mappings": [
+    {"row": 33, "pair": ["A03.02.01", "E01.05.02.01"], "status": "conditional_same_scope"},
+    {"row": 43, "pair": ["A03.04.02", "E01.06.02.02"], "status": "conditional_same_scope"},
+    {"row": 49, "pair": ["A04.04.01", "E01.07.02.01"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S03-DIMRI-HUMAN-SKIN-OBSERVATION",
+      "kind": "published_observational_scope",
+      "source_ids": ["DIMRI_CROSSREF", "DIMRI_NLM_LOOKUP", "DIMRI_NLM", "SENNET_EVIDENCE_LIMIT"],
+      "identity": null,
+      "data_version": null,
+      "scope": "cell_state_proxy",
+      "observation_model": "cell_localized_state_measure_and_donor_age_comparison",
+      "evidence_level": "observed_proxy",
+      "nodes": ["A03.02.01", "E01.05.02.01"],
+      "disposition": "cell_topic_candidate_with_proxy_limit",
+      "finding": "原论文包含正常人皮肤中可定位的细胞状态代理观察及供者年龄比较。该交付部分支持细胞状态主题，代理证据须标记，未证实逐细胞永久状态、同一供者随访、整体衰老结局或独立数据版本。"
+    },
+    {
+      "id": "S03-FACIAL-SKIN-THICKNESS",
+      "kind": "published_observational_scope",
+      "source_ids": ["SKIN_THICKNESS_NLM_LOOKUP", "SKIN_THICKNESS_NLM"],
+      "identity": null,
+      "data_version": null,
+      "scope": "localized_tissue_age_association",
+      "observation_model": "site_specific_skin_thickness_and_elasticity",
+      "evidence_level": "observed_tissue_measure",
+      "nodes": [],
+      "disposition": "hold_specific_tissue_scope",
+      "finding": "正常人体不同部位皮肤厚度及弹性与年龄的比较具有组织尺度结果。不能从年龄分组和组织厚度推断细胞状态或整体衰老，组织生理的细分还需要可定位的交付边界及对应直接机制。"
+    },
+    {
+      "id": "S03-BLSA-AEROBIC-FUNCTION",
+      "kind": "published_observational_scope",
+      "source_ids": ["AEROBIC_NLM", "AEROBIC_NLM_LOOKUP", "AEROBIC_CROSSREF", "BLSA_ABOUT"],
+      "identity": null,
+      "data_version": null,
+      "scope": "individual_integrated_function_over_time",
+      "observation_model": "serial_individual_function_measurements_and_modelled_change_rate",
+      "evidence_level": "serial_observation_with_modelled_estimates",
+      "nodes": ["A04.04.01", "E01.07.02.01"],
+      "disposition": "organism_ageing_scope_candidate",
+      "finding": "作者针对社区人群的同一个体进行长期有氧能力观测，并以模型估计随年龄的变化率。研究主问题是正常衰老时的整合身体机能，非细胞状态或老年疾病特异结局。论文 DOI 不作为底层数据版。"
+    },
+    {
+      "id": "S03-BLSA-PROGRAM-IDENTITY",
+      "kind": "official_cohort_metadata",
+      "source_ids": ["BLSA_ABOUT", "BLSA_DATA_USE_OFFICIAL"],
+      "identity": null,
+      "data_version": null,
+      "scope": "unbound_cohort_program",
+      "observation_model": "cohort_program_documentation",
+      "evidence_level": "program_metadata",
+      "nodes": [],
+      "disposition": "hold_unknown_cohort_release",
+      "finding": "官方说明队列研究内容及数据申请方式。项目首页不能直接替代某期、某组变量的独立数据版本，也不把所有内容赋整体衰老的主类。"
+    },
+    {
+      "id": "S03-AGE-ONLY-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "data_version": null,
+      "scope": "age_without_target_outcome",
+      "observation_model": "donor_age_metadata_only",
+      "evidence_level": "no_direct_outcome",
+      "nodes": [],
+      "disposition": "hold_no_ageing_outcome",
+      "finding": "有参与者年龄但没有细胞状态、组织变化或个体功能结果，年龄字段不决定科学主类。"
+    },
+    {
+      "id": "S03-COEQUAL-PANEL-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "data_version": null,
+      "scope": "unbound_coequal_scales",
+      "observation_model": "indivisible_panel_without_primary_outcome",
+      "evidence_level": "mixed_secondary_measures",
+      "nodes": [],
+      "disposition": "hold_mixed_scale_without_primary_result",
+      "finding": "同一组参与者既有局部组织指标也有整合功能记录，现有交付没有主结果，且未定位可独立复验的部分。保留关系，避免以条目数量选择主归。"
+    }
+  ],
+  "unresolved": [
+    "真实的观测论文范围、数据变量登记与文件级许可须分开核验；本批未取得独立病人或队列文件。",
+    "单一组织年龄指标和复合跨尺度面板未凭有限范围裁定 A/E 主类。",
+    "第 33、43、49 条均保持条件候选。与 S06 有参见关系，本批未修订其老年临床节点。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

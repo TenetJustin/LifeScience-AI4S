@@ -1,0 +1,47 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "scope": "public_repository_metadata_documentation_and_response_headers_only",
+  "cases": {
+    "HRS-HCAP": {
+      "existing_test": "02_taxonomy/science_review/g2_batch10/review.json",
+      "prior_publication": {
+        "doi": "10.1001/jamaneurol.2022.3543",
+        "publication_year": 2022,
+        "scientific_primary_outcome": "人群痴呆与轻度认知障碍患病率估计"
+      },
+      "public_metadata_products": [
+        {"doi":"10.7826/CAQJ5681","version":"Final V2.0","published":"2024-09","scope":"受访者和知情人数据，机构说明列诊断算法类别和抽样权重。"},
+        {"doi":"10.7826/CVDB3973","version":"Final V1.0","published":"2024-09","scope":"认知与功能汇总措施，机构说明还列出源自受访者资料的诊断算法变量。"}
+      ],
+      "asset_reuse_permission": null,
+      "published_access": "高校公开题录；受控健康数据须批准后登录下载。",
+      "exact_2022_analysis_release": null,
+      "candidate_a": "A07.09.01",
+      "candidate_e": "E03.05.01.01",
+      "disposition": "两个后发数据版本可固定，2022 论文使用的具体快照和当前使用许可保持待核。"
+    },
+    "NYC-2015-STREET-TREE": {
+      "existing_test": "02_taxonomy/science_review/g2_batch6/review.json",
+      "identifier": "uvpi-gqnh",
+      "entity": "NYC Department of Parks and Recreation",
+      "census_year": 2015,
+      "directory_data_updated_at": "2017-10-04T13:41:26+0000",
+      "directory_metadata_updated_at": "2024-11-12T14:28:19+0000",
+      "dictionary_attachment_id": "8705bfd6-993c-40c5-8620-0c81191c7e25",
+      "scientific_scope": "街道树木观察，记录树种、直径和观察者对树木状况的判断。死树或树桩可不填该判断。",
+      "tree_id_directory_non_null_count": 683788,
+      "anonymous_csv_head_http_status": 200,
+      "http_response_content_length": 0,
+      "actual_csv_bytes_measured": null,
+      "exact_immutable_release_id": null,
+      "dataset_specific_license": null,
+      "candidate_a": "A06.03.03",
+      "candidate_e": "E02.02.01.03",
+      "disposition": "生态观测候选有公开题录、字典和分发定位，固定快照版本、文件摘要和数据集许可待核。"
+    }
+  },
+  "requested_clinical_data_or_ecological_payload": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

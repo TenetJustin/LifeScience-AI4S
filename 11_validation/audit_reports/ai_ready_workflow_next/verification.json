@@ -1,0 +1,580 @@
+{
+  "base": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "scope": "workflow_design_and_synthetic_metadata_only",
+  "official_sources_verified": 5,
+  "passed": 32,
+  "total": 32,
+  "cases": [
+    {
+      "case": "supervised_complete_candidate",
+      "profile": "supervised",
+      "stage": "review",
+      "state": "matched",
+      "reason": "scoped_synthetic_independent_replay_matched",
+      "disposition": "candidate_workflow_matched",
+      "unrun_stages": [],
+      "passed": true
+    },
+    {
+      "case": "multimodal_complete_candidate",
+      "profile": "multimodal",
+      "stage": "review",
+      "state": "matched",
+      "reason": "scoped_synthetic_independent_replay_matched",
+      "disposition": "candidate_workflow_matched",
+      "unrun_stages": [],
+      "passed": true
+    },
+    {
+      "case": "forecast_complete_candidate",
+      "profile": "forecast",
+      "stage": "review",
+      "state": "matched",
+      "reason": "scoped_synthetic_independent_replay_matched",
+      "disposition": "candidate_workflow_matched",
+      "unrun_stages": [],
+      "passed": true
+    },
+    {
+      "case": "retrieval_complete_candidate",
+      "profile": "retrieval",
+      "stage": "review",
+      "state": "matched",
+      "reason": "scoped_synthetic_independent_replay_matched",
+      "disposition": "candidate_workflow_matched",
+      "unrun_stages": [],
+      "passed": true
+    },
+    {
+      "case": "missing_evaluation_right",
+      "profile": "supervised",
+      "stage": "rights",
+      "state": "pending",
+      "reason": "action_scope_or_conditions_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "snapshot",
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "explicitly_restricted_use_stops_before_acquisition",
+      "profile": "supervised",
+      "stage": "rights",
+      "state": "blocked",
+      "reason": "action_rights_restricted",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "snapshot",
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "retrieval_requires_its_own_index_permission",
+      "profile": "retrieval",
+      "stage": "rights",
+      "state": "pending",
+      "reason": "purpose_specific_index_or_embedding_decision_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "snapshot",
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "wrong_source_release_stops_intake",
+      "profile": "supervised",
+      "stage": "snapshot",
+      "state": "blocked",
+      "reason": "original_asset_release_mismatch",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "retired_source_stops_intake",
+      "profile": "forecast",
+      "stage": "snapshot",
+      "state": "blocked",
+      "reason": "original_release_withdrawn",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_byte_digest_keeps_snapshot_unresolved",
+      "profile": "forecast",
+      "stage": "snapshot",
+      "state": "pending",
+      "reason": "file_digest_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "file_digest_mismatch_blocks",
+      "profile": "multimodal",
+      "stage": "snapshot",
+      "state": "blocked",
+      "reason": "file_digest_mismatch",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "normalize",
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "data_dependent_process_does_not_run_before_split",
+      "profile": "forecast",
+      "stage": "normalize",
+      "state": "blocked",
+      "reason": "data_dependent_transform_before_split",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "wrong_source_unit_preserves_unresolved_input",
+      "profile": "forecast",
+      "stage": "normalize",
+      "state": "pending",
+      "reason": "source_unit_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "task_alignment",
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unknown_label_does_not_produce_supervised_target",
+      "profile": "supervised",
+      "stage": "task_alignment",
+      "state": "pending",
+      "reason": "label_quality_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "paired_observation_lacks_calibrated_transform",
+      "profile": "multimodal",
+      "stage": "task_alignment",
+      "state": "pending",
+      "reason": "multimodal_pair_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "heldout_answers_cannot_enter_retrieval_corpus",
+      "profile": "retrieval",
+      "stage": "task_alignment",
+      "state": "blocked",
+      "reason": "held_out_answer_in_retrieval_corpus",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "quality",
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "quality_receipt_requires_fixed_scope",
+      "profile": "forecast",
+      "stage": "quality",
+      "state": "pending",
+      "reason": "quality_report_scope_or_rule_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "partial_quality_coverage_is_not_ready",
+      "profile": "multimodal",
+      "stage": "quality",
+      "state": "pending",
+      "reason": "quality_not_ready",
+      "disposition": "pending",
+      "unrun_stages": [
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "changed_observation_inventory_requires_new_quality_report",
+      "profile": "multimodal",
+      "stage": "quality",
+      "state": "pending",
+      "reason": "quality_report_observation_inventory_stale",
+      "disposition": "pending",
+      "unrun_stages": [
+        "split",
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "cross_source_family_overlap_blocks_split",
+      "profile": "retrieval",
+      "stage": "split",
+      "state": "blocked",
+      "reason": "split_independence_or_time_scope_unresolved",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "future_feature_blocks_forecast_split",
+      "profile": "forecast",
+      "stage": "split",
+      "state": "blocked",
+      "reason": "split_independence_or_time_scope_unresolved",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "same_id_and_split_cannot_swap_unrelated_audit_receipt",
+      "profile": "forecast",
+      "stage": "split",
+      "state": "pending",
+      "reason": "leakage_check_observation_scope_does_not_match_frozen_split",
+      "disposition": "pending",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "audit_time_cutoff_must_match_frozen_observation",
+      "profile": "forecast",
+      "stage": "split",
+      "state": "pending",
+      "reason": "leakage_check_observation_scope_does_not_match_frozen_split",
+      "disposition": "pending",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_frozen_source_digest_keeps_leakage_unverified",
+      "profile": "supervised",
+      "stage": "split",
+      "state": "pending",
+      "reason": "split_observation_digest_group_or_time_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unseen_pretraining_inventory_stays_pending",
+      "profile": "supervised",
+      "stage": "split",
+      "state": "pending",
+      "reason": "split_independence_or_time_scope_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "prepare",
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stale_split_invalidates_fitting_checkpoint",
+      "profile": "supervised",
+      "stage": "prepare",
+      "state": "blocked",
+      "reason": "stale_split_checkpoint",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "training_fitting_may_not_include_evaluation",
+      "profile": "supervised",
+      "stage": "prepare",
+      "state": "blocked",
+      "reason": "fit_uses_nontraining_records",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "package",
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "incomplete_package_inventory_keeps_review_paused",
+      "profile": "multimodal",
+      "stage": "package",
+      "state": "pending",
+      "reason": "package_inventory_or_checksum_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stale_packaged_inputs_block_review",
+      "profile": "multimodal",
+      "stage": "package",
+      "state": "blocked",
+      "reason": "package_source_snapshot_stale",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_answers_must_be_fenced_in_training_package",
+      "profile": "supervised",
+      "stage": "package",
+      "state": "blocked",
+      "reason": "public_package_holdout_boundary_unverified",
+      "disposition": "blocked",
+      "unrun_stages": [
+        "review"
+      ],
+      "passed": true
+    },
+    {
+      "case": "operator_signature_is_not_independent_replay",
+      "profile": "retrieval",
+      "stage": "review",
+      "state": "pending",
+      "reason": "independent_reviewer_unverified",
+      "disposition": "pending",
+      "unrun_stages": [],
+      "passed": true
+    },
+    {
+      "case": "replay_evidence_must_bind_exact_package",
+      "profile": "retrieval",
+      "stage": "review",
+      "state": "pending",
+      "reason": "independent_review_or_replay_unresolved",
+      "disposition": "pending",
+      "unrun_stages": [],
+      "passed": true
+    }
+  ],
+  "retained_unknown_fixture": {
+    "observation_id": "withheld-obs",
+    "raw_value": -9999,
+    "raw_unit": "tenths_celsius",
+    "native_file_id": "synthetic-time-table",
+    "source_locator": "fixture/record/1",
+    "canonical_value": null,
+    "canonical_unit": "celsius",
+    "state": "unknown",
+    "selected": false
+  },
+  "sample_stage_log": {
+    "status": "candidate_workflow_matched",
+    "profile": "supervised",
+    "stages": {
+      "rights": {
+        "state": "matched",
+        "reason": "prescribed_actions_matched_in_synthetic_receipts",
+        "actions": {
+          "acquire_data": "ready_for_review",
+          "train": "ready_for_review",
+          "evaluate": "ready_for_review",
+          "release_output": "ready_for_review"
+        }
+      },
+      "snapshot": {
+        "state": "matched",
+        "reason": "fixed_source_manifest_matched",
+        "input_snapshot_sha256": "7e23061bccaa6908cce426f129411da7dde4d6549f52e6f34d1aa03dfa8e3bce"
+      },
+      "normalize": {
+        "state": "matched",
+        "reason": "fixed_transform_preserves_raw_values",
+        "normalized": [
+          {
+            "observation_id": "obs-1",
+            "raw_value": 250,
+            "raw_unit": "tenths_celsius",
+            "native_file_id": "synthetic-time-table",
+            "source_locator": "fixture/record/1",
+            "canonical_value": "25",
+            "canonical_unit": "celsius",
+            "state": "observed",
+            "selected": true
+          },
+          {
+            "observation_id": "obs-2",
+            "raw_value": 0,
+            "raw_unit": "tenths_celsius",
+            "native_file_id": "synthetic-time-table",
+            "source_locator": "fixture/record/2",
+            "canonical_value": "0",
+            "canonical_unit": "celsius",
+            "state": "observed",
+            "selected": true
+          },
+          {
+            "observation_id": "obs-3",
+            "raw_value": 100,
+            "raw_unit": "tenths_celsius",
+            "native_file_id": "synthetic-time-table",
+            "source_locator": "fixture/record/3",
+            "canonical_value": "10",
+            "canonical_unit": "celsius",
+            "state": "observed",
+            "selected": true
+          }
+        ],
+        "eligible_observation_ids": [
+          "obs-1",
+          "obs-2",
+          "obs-3"
+        ]
+      },
+      "task_alignment": {
+        "state": "matched",
+        "reason": "declared_task_contract_matched"
+      },
+      "quality": {
+        "state": "matched",
+        "reason": "scoped_quality_receipt_matched"
+      },
+      "split": {
+        "state": "matched",
+        "reason": "synthetic_split_and_leakage_checks_matched",
+        "split_sha256": "3302bd64b02cf292889e85829c3452a1605ad40dd08ea491712268953ec27333"
+      },
+      "prepare": {
+        "state": "matched",
+        "reason": "fitting_scope_matches_declared_split",
+        "definition_sha256": "ac0e97e8b5a3eab1efdaceb9ab6337d84bbf8af18ac58f87a97be0aeea15969c"
+      },
+      "package": {
+        "state": "matched",
+        "reason": "internal_candidate_manifest_matched",
+        "manifest_sha256": "8d4b60a5b08cd255c8efd1483d80d3830347e9dc1690216883b8a1e9b52456d3"
+      },
+      "review": {
+        "state": "matched",
+        "reason": "scoped_synthetic_independent_replay_matched"
+      }
+    },
+    "grants_production_or_study_approval": false,
+    "phase_12_13_lineage_validation": false
+  },
+  "actual_asset_payloads_read": 0,
+  "model_runs": 0,
+  "g2": "open",
+  "g3": "open"
+}

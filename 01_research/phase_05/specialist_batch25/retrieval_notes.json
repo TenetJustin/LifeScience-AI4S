@@ -1,0 +1,80 @@
+[
+  {
+    "source_id": "AMNIOTE",
+    "url": "https://www.nature.com/articles/sdata201519",
+    "retrieved_at": "2026-12-10T18:03:09+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.nature.com/articles/sdata201519?error=cookies_not_supported&code=0407bdf2-77a3-424d-9a6c-4894a94ddbcc",
+    "content_type": "text/html",
+    "bytes": 425878,
+    "sha256": "333ba66e20141c206a0e64379751f11776820c0e2aa72494b353896de059c910",
+    "extension": "html",
+    "error": "网页题名和 DOI 对应的是其他文章，未将其作为生活史引用。",
+    "result": "http_ok_wrong_article_rejected",
+    "substitute_anchor_ids": [
+      "AMNIOTE-LIFE"
+    ]
+  },
+  {
+    "source_id": "AMNIOTE-ORIGINAL",
+    "url": "https://api.crossref.org/works/10.1890/15-0846R.1",
+    "retrieved_at": "2026-12-10T18:03:54+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "http_429_used_official_archives",
+    "substitute_anchor_ids": [
+      "AMNIOTE-LIFE"
+    ]
+  },
+  {
+    "source_id": "AMNIOTE-DOI",
+    "url": "https://doi.org/10.1890/15-0846R.1",
+    "retrieved_at": "2026-12-10T18:05:20+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_used_official_archives",
+    "substitute_anchor_ids": [
+      "AMNIOTE-LIFE"
+    ]
+  },
+  {
+    "source_id": "MONARCH-ABOUT",
+    "url": "https://monarchjointventure.org/mlmp/about",
+    "retrieved_at": "2026-12-10T18:03:54+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_used_official_project_overview",
+    "substitute_anchor_ids": [
+      "MONARCH-LONG",
+      "MONARCH-EVENT"
+    ]
+  },
+  {
+    "source_id": "MORPH-SRC",
+    "url": "https://docs.morphosource.org/",
+    "retrieved_at": "2026-12-10T18:03:10+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "tunnel_http_403_used_published_observational_source",
+    "substitute_anchor_ids": [
+      "AVONET-MORPH",
+      "AVONET-AGG"
+    ]
+  },
+  {
+    "source_id": "MORPH-SOURCE-ALTERNATE",
+    "url": "https://www.morphosource.org/about",
+    "retrieved_at": "2026-12-10T18:03:54+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.morphosource.org/about",
+    "content_type": "text/html",
+    "bytes": 7261,
+    "sha256": "c88b121e99a8ab97f2d6b614cd8e0961a051ec1a8f5dd64cb7726b567dc07724",
+    "extension": "html",
+    "actual_page_title": "Making sure you're not a bot!",
+    "result": "http_ok_verification_page_used_original_published_summary",
+    "substitute_anchor_ids": [
+      "AVONET-MORPH",
+      "AVONET-AGG"
+    ]
+  }
+]

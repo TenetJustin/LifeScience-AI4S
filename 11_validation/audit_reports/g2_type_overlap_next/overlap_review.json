@@ -1,0 +1,43 @@
+{
+  "baseline": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "review_scope": "five evidence-backed pairs of Phase 05 candidates",
+  "g2": "open",
+  "formal_types_merged": 0,
+  "pairs": [
+    {
+      "left": "DREQ-0558", "right": "DREQ-0559",
+      "relation": "related", "automatic_merge": false,
+      "observation_boundary": "前项的单位是有版本的词表概念或其内部语义关系，后项是两个指定方案与版本间的一条人工或规则核定的映射关系。",
+      "same_primary_goal": false, "same_observation_unit": false, "same_inclusion_and_exclusion": false, "same_output_role": false,
+      "sources": ["SKOS"]
+    },
+    {
+      "left": "DREQ-0563", "right": "DREQ-0565",
+      "relation": "partially_overlapping", "automatic_merge": false,
+      "observation_boundary": "图验证检查的是形状和数据图的一次执行，FAIR 评价检查固定研究对象的可发现、可访问、可互操作和可复用证据。结构验证可以作为 FAIR 子证据，两种报告的目的和分母仍各自定义。",
+      "same_primary_goal": false, "same_observation_unit": false, "same_inclusion_and_exclusion": false, "same_output_role": false,
+      "sources": ["SHACL", "F-UJI"]
+    },
+    {
+      "left": "DREQ-0666", "right": "DREQ-0682",
+      "relation": "conditional_component_of", "automatic_merge": false,
+      "observation_boundary": "经证实的状态前后观测对含两个有来源的成分实测记录。单个样本分析可做组成观测，派生估值也不能代替第二个真实实测。",
+      "same_primary_goal": false, "same_observation_unit": false, "same_inclusion_and_exclusion": false, "same_output_role": false,
+      "sources": ["FDC", "RETENTION6"]
+    },
+    {
+      "left": "DREQ-0671", "right": "DREQ-0695",
+      "relation": "related", "automatic_merge": false,
+      "observation_boundary": "健康主张的证据关系需要科学对象、结局和论证。文献图表、段落或语句标注记录具体版本与可定位片段，可提供出处，但不能仅凭标注推断临床或营养主张获证。",
+      "same_primary_goal": false, "same_observation_unit": false, "same_inclusion_and_exclusion": false, "same_output_role": false,
+      "sources": ["EFSA", "WEB-ANNOTATION"]
+    },
+    {
+      "left": "DREQ-0510", "right": "DREQ-0517",
+      "relation": "partially_overlapping", "automatic_merge": false,
+      "observation_boundary": "重复性资料针对固定对象和重复条件估计变化；校准针对测量响应与可追溯参照在规定范围内的关系。校准可包含重复测量，独立重复性分析不自动取得校准的对应值与范围。",
+      "same_primary_goal": false, "same_observation_unit": false, "same_inclusion_and_exclusion": false, "same_output_role": false,
+      "sources": ["NIST-REPEAT", "NIST-CALIBRATION"]
+    }
+  ]
+}

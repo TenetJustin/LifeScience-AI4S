@@ -116,3 +116,9 @@
 [组成实测与健康证据关系的来源](../11_validation/audit_reports/g2_type_intake_next/source_receipts.json) · [标签质量原证](../11_validation/audit_reports/supervised_label_quality_next/source_receipts.json) · [多模态配对原证](../11_validation/audit_reports/multimodal_alignment_next/alignment_evidence.json) · [划分原则原证](../11_validation/audit_reports/split_design_next/source_receipts.json)
 
 [S15 作物状态与农业统计原证](../02_taxonomy/science_review/g2_batch15/source_receipts.json) · [AnimalTraits 和 FRA 发布证据](../11_validation/audit_reports/g2_asset_identity_batch15/source_receipts.json) · [第二十二批科研方法候选](../01_research/phase_05/specialist_batch22/evidence_receipts.json) · [第二十三批食品领域候选](../01_research/phase_05/specialist_batch23/evidence_receipts.json)
+
+## 加工及证据溯源、候选重叠复核
+
+[加工溯源规范](../11_validation/audit_reports/processing_lineage_next/source_receipts.json) · [加工流程原证](../11_validation/audit_reports/ai_ready_workflow_next/source_receipts.json) · [知识图谱及检索组织原证](../11_validation/audit_reports/scientific_retrieval_organization_next/retrieval_organization.json) · [候选数据类型重叠原证](../11_validation/audit_reports/g2_type_overlap_next/source_receipts.json)
+
+[S03 候选与研究原证](../02_taxonomy/science_review/g2_batch16/source_receipts.json) · [HRS-HCAP 和城市树木发布证据](../11_validation/audit_reports/g2_asset_identity_batch16/source_receipts.json) · [第二十四批科研方法候选](../01_research/phase_05/specialist_batch24/evidence_receipts.json) · [第二十五批领域复核](../01_research/phase_05/specialist_batch25/evidence_receipts.json)

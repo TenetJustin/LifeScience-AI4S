@@ -1,0 +1,95 @@
+{
+  "sources": {
+    "MLC-CROISSANT-10": {
+      "url": "https://docs.mlcommons.org/croissant/docs/croissant-spec.html",
+      "effective_url": "https://docs.mlcommons.org/croissant/docs/croissant-spec.html",
+      "retrieved_at": "2026-12-10T18:01:53+00:00",
+      "status": 200,
+      "bytes": 179898,
+      "sha256": "17efd81c21a5be46690ac0ad9503d4c5bf18ff79321c5fe15b24ef402546fd60",
+      "exit_code": 0,
+      "error": null,
+      "edition": "MLCommons Croissant 1.0 public specification",
+      "locator": "Overview: Recordsets and versioned structure",
+      "excerpt": "A set of homogeneous data records"
+    },
+    "ROC-12-OFFICIAL": {
+      "url": "https://www.researchobject.org/ro-crate/specification/1.2/",
+      "effective_url": "https://www.researchobject.org/ro-crate/specification/1.2/",
+      "retrieved_at": "2026-12-10T18:02:37+00:00",
+      "status": 200,
+      "bytes": 32215,
+      "sha256": "5955838c3f0a17e3395a10e66cda3017e33dbb9b0a859a4985ad6b05ca168441",
+      "exit_code": 0,
+      "error": null,
+      "edition": "RO-Crate 1.2 public specification",
+      "locator": "Versioned specification / Root Data Entity",
+      "excerpt": "RO-Crate 1.2"
+    },
+    "ROC-12-STRUCTURE-OFFICIAL": {
+      "url": "https://www.researchobject.org/ro-crate/specification/1.2/structure.html",
+      "effective_url": "https://www.researchobject.org/ro-crate/specification/1.2/structure.html",
+      "retrieved_at": "2026-12-10T18:02:37+00:00",
+      "status": 200,
+      "bytes": 44450,
+      "sha256": "7e8a75aec3c0f368b996208ab80e61c417e7ccc3c4076a4c27e887f937000a0c",
+      "exit_code": 0,
+      "error": null,
+      "edition": "RO-Crate 1.2 public specification",
+      "locator": "RO-Crate Structure / RO-Crate Metadata Document",
+      "excerpt": "ro-crate-metadata.json"
+    },
+    "SKLEARN-LEAKAGE": {
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage",
+      "effective_url": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage",
+      "retrieved_at": "2026-12-10T18:01:52+00:00",
+      "status": 200,
+      "bytes": 110154,
+      "sha256": "ec6550771792208784ef2a4e173d12679fa5ee114c1f8e03b21438d8b216a7f2",
+      "exit_code": 0,
+      "error": null,
+      "edition": "scikit-learn 1.10.0 documentation snapshot",
+      "locator": "§12.2.1 How to avoid data leakage",
+      "excerpt": "Always split the data into train and test subsets first"
+    },
+    "RFC8493": {
+      "url": "https://www.rfc-editor.org/rfc/rfc8493.html",
+      "effective_url": "https://www.rfc-editor.org/rfc/rfc8493.html",
+      "retrieved_at": "2026-12-10T18:01:52+00:00",
+      "status": 200,
+      "bytes": 63600,
+      "sha256": "f801a6d8685e3910354079fe2194b223f574343b74f0897d505a32bf313925f2",
+      "exit_code": 0,
+      "error": null,
+      "edition": "RFC 8493 BagIt File Packaging Format, October 2018",
+      "locator": "§2.1.3 Payload Manifest",
+      "excerpt": "A payload manifest file provides a complete listing of each payload"
+    }
+  },
+  "failed_attempts": [
+    {
+      "id": "ROC-12",
+      "url": "https://www.researchobject.org/ro-crate/1.2/",
+      "effective_url": "https://www.researchobject.org/ro-crate/1.2/",
+      "retrieved_at": "2026-12-10T18:01:53+00:00",
+      "status": 404,
+      "bytes": 9379,
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "exit_code": 0,
+      "error": null,
+      "resolution": "The official specification/1.2/ path and its structure page were found and both returned HTTP 200."
+    },
+    {
+      "id": "ROC-12-STRUCTURE",
+      "url": "https://www.researchobject.org/ro-crate/1.2/structure.html",
+      "effective_url": "https://www.researchobject.org/ro-crate/1.2/structure.html",
+      "retrieved_at": "2026-12-10T18:01:53+00:00",
+      "status": 404,
+      "bytes": 9379,
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "exit_code": 0,
+      "error": null,
+      "resolution": "The official specification/1.2/ path and its structure page were found and both returned HTTP 200."
+    }
+  ]
+}

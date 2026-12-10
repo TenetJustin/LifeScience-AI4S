@@ -1,0 +1,49 @@
+{
+  "base": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "policy_version": "12.11-0.1.0-draft",
+  "task_id": "12.11",
+  "scope": "workflow_design_and_synthetic_metadata_only",
+  "stages": [
+    {"id": "rights", "needs": [], "outputs": ["fixed_action_scope", "rights_review_receipt_ids"], "failure_followup": "Resolve action and conditions before acquiring or processing the affected scope."},
+    {"id": "snapshot", "needs": ["rights"], "outputs": ["pinned_release", "observed_file_inventory"], "failure_followup": "Reacquire or re-evidence the precise version and file digest."},
+    {"id": "normalize", "needs": ["snapshot"], "outputs": ["stable_observation_ids", "canonical_metadata", "quarantine_receipt"], "failure_followup": "Retain source values and unknown states and revise the fixed mapping."},
+    {"id": "task_alignment", "needs": ["normalize"], "outputs": ["task_manifest", "label_or_pair_review_receipt"], "failure_followup": "Resolve the subject, role, label reference, pairing or corpus boundaries."},
+    {"id": "quality", "needs": ["task_alignment"], "outputs": ["scoped_quality_report", "selection_and_exclusion_counts"], "failure_followup": "Keep intended coverage and unresolved reasons. Review quality before inclusion."},
+    {"id": "split", "needs": ["quality"], "outputs": ["frozen_split_inventory", "known_leakage_and_unknown_coverage_report"], "failure_followup": "Quarantine overlapping components or unknown grouping and rebuild the prospective split."},
+    {"id": "prepare", "needs": ["split"], "outputs": ["fitting_scope_or_stateless_rule", "code_config_and_environment_references"], "failure_followup": "Discard the affected candidate run and restart from the locked split after correcting the transformation plan."},
+    {"id": "package", "needs": ["prepare"], "outputs": ["manifest", "machine_description", "allowed_output_and_withheld_items"], "failure_followup": "Correct package membership, checksums, rule versions and withheld field policy before review."},
+    {"id": "review", "needs": ["package"], "outputs": ["independent_review_receipt", "replay_result"], "failure_followup": "Obtain independent scope, permissions, sample and reproducibility review."}
+  ],
+  "profiles": {
+    "supervised": {
+      "roles": "Observation and task-dependent target have distinct scope. A held-out reference is separately audited and protected.",
+      "rights_actions": ["acquire_data", "train", "evaluate", "release_output"],
+      "split_profile": "clinical_cohort",
+      "leakage_group_axis": "subject"
+    },
+    "multimodal": {
+      "roles": "Preserve actual per-modality entities, native keys, match direction, cardinality, unmatched coverage and accepted calibration.",
+      "rights_actions": ["acquire_data", "evaluate", "release_output"],
+      "split_profile": "spatiotemporal",
+      "leakage_group_axis": "scene_block"
+    },
+    "forecast": {
+      "roles": "Use features available at the cutoff. Document measured target, forecast horizon, exclusion window and independent time or location scope.",
+      "rights_actions": ["acquire_data", "train", "evaluate", "release_output"],
+      "split_profile": "spatiotemporal",
+      "leakage_group_axis": "scene_block"
+    },
+    "retrieval": {
+      "roles": "Keep claim and evidence versions, source-document family, vetted fragments, fenced held-out answers, and purpose-specific index rights.",
+      "rights_actions": ["acquire_data", "evaluate", "release_output"],
+      "additional_action": "index_or_embed",
+      "split_profile": "source_document_family",
+      "leakage_group_axis": "document_family"
+    }
+  },
+  "handoff_keys_for_phase_12_13": [
+    "input_release_and_file_ids", "original_sha256", "scope_id", "derived_id", "activity_id",
+    "code_commit", "config_sha256", "environment_lock", "observation_ids", "field_evidence_ids"
+  ],
+  "reference_formats": ["MLC-CROISSANT-10", "ROC-12-OFFICIAL", "ROC-12-STRUCTURE-OFFICIAL", "SKLEARN-LEAKAGE", "RFC8493"]
+}
