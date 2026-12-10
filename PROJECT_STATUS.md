@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 30.5%（78/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 32.4%（83/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -177,3 +177,15 @@ HRS 官方说明确认 2022 年患病率论文使用 2016 波次早期发行。2
 第 225 条区分书目摘要、开放全文、跨学科语料和独立问答评测，仍为部分重叠候选。四个原始发行支持上述边界差异，尚缺两轨各自覆盖及拆分可恢复性的实证。第 224 条补齐 OpenBiodiv 正式图谱 v0.0.3 及 KnowWhereGraph 种子图 v1 的发行身份。图事实内容及生产图库对应情况仍待证。 [第 225 条](02_taxonomy/science_review/g2_batch18/README.md) · [第 224 条资产发行](11_validation/audit_reports/g2_asset_identity_batch18/README.md)
 
 Phase 05 第 28、29 批共新增 5 项重点范围证据，累计 202 项，余 247 项。新增项涉及文献筛查的回顾对照、自然动植物个体和兽医非感染性测量。历史反馈仍缺单运行事件，生活史与功能及动物实际摄入仍缺对应记录。范围证据、待证案例及基线再核分别保留，正式类型准入为 0。G2 保持开放。 [第 28 批](01_research/phase_05/specialist_batch28/README.md) · [第 29 批](01_research/phase_05/specialist_batch29/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch29.json)
+
+## 科学检索、研发流程及知识关系
+
+13.01、13.02、13.03、13.06、13.07 通过独立研究和设计范围验收。科研目录检索把科学用途、具体发行、观察单位、访问与复用证据分步核查。GBIF 对现有生态案例明示 v1.6，DataCite 的版次字段为空。AI 研发数据筛选把候选分母、用途权利、切分、用于拟合的分区及运行输入分别固定。科学实体设计分开科学观察、文献引证、版本与派生，以及 A/E 概念映射，保留同范围相反结论。实际模型、目录及知识图谱生产验证仍未执行。 [科研人员流程](11_validation/audit_reports/researcher_data_discovery_next/README.md) · [AI 研发流程](11_validation/audit_reports/ai_developer_data_workflow_next/README.md) · [科学实体与关系](11_validation/audit_reports/scientific_entity_relationship_next/README.md)
+
+国内外基础设施对照按服务声明、标准和运行证据记录标识、保存、发现、访问、分发权及公开接口。 [基础设施案例](01_research/infrastructure_cases/phase13_case_study/README.md)
+
+跨学科及模态关系设计明确了同一对象、时空相交和语义关联各自需要的证据。 [关联机制](11_validation/audit_reports/cross_domain_modal_linkage_next/README.md)
+
+第 226 条对照可定位的科学综合知识、专题报告和其他研究资产，保留候选与真实两轨条件。第 225 条补证固定了历史 S2ORC 的发布、覆盖截止及其当时的分发条款。重新实现的当代 API 发布另存。BioASQ 2025 的训练分发匿名重定向至登录。两条映射均未达到科学冻结条件。 [第 226 条条件与原证](02_taxonomy/science_review/g2_batch19/README.md) · [第 225 条资产发行](11_validation/audit_reports/g2_asset_identity_batch19/README.md) · [三条联合对账](02_taxonomy/science_review/auxiliary_mapping_review_next/README.md)
+
+Phase 05 第 30、31 批新增 4 项重点范围证据，累计 206 项，剩余 243 项。苹果同次采收来源的分组品质时序 DREQ-0688 和人体营养定量吸收 DREQ-0152 补齐范围；单果多时点和实际原始人群载荷未验证。跨接口误差、历史逐事件反馈及包装关联仍待证。正式类型准入为 0，历史状态保留。G2 保持开放。 [第 30 批](01_research/phase_05/specialist_batch30/README.md) · [第 31 批](01_research/phase_05/specialist_batch31/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch31.json)

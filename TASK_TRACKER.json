@@ -133,7 +133,7 @@
         "09",
         "10"
       ],
-      "status": "planned"
+      "status": "partial"
     },
     {
       "id": "14",
@@ -2961,10 +2961,16 @@
       "title": "研究国内外科学数据基础设施建设案例",
       "owner": "GPT",
       "phase": "13",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "01_research/infrastructure_cases/phase13_case_study/README.md",
+      "outputs": [
+        "01_research/infrastructure_cases/phase13_case_study/README.md",
+        "01_research/infrastructure_cases/phase13_case_study/case_comparison.json",
+        "01_research/infrastructure_cases/phase13_case_study/source_receipts.json",
+        "01_research/infrastructure_cases/phase13_case_study/verification.json",
+        "01_research/infrastructure_cases/phase13_case_study/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -2972,10 +2978,15 @@
       "title": "分析科研人员的数据检索与使用流程",
       "owner": "GPT",
       "phase": "13",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/researcher_data_discovery_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/researcher_data_discovery_next/README.md",
+        "11_validation/audit_reports/researcher_data_discovery_next/check_examples.py",
+        "11_validation/audit_reports/researcher_data_discovery_next/discovery_workflow.json",
+        "11_validation/audit_reports/researcher_data_discovery_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -2983,10 +2994,15 @@
       "title": "分析 AI 研发人员的数据筛选与训练流程",
       "owner": "GPT",
       "phase": "13",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/ai_developer_data_workflow_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/ai_developer_data_workflow_next/README.md",
+        "11_validation/audit_reports/ai_developer_data_workflow_next/source_receipts.json",
+        "11_validation/audit_reports/ai_developer_data_workflow_next/verification.json",
+        "11_validation/audit_reports/ai_developer_data_workflow_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3016,10 +3032,16 @@
       "title": "设计科学实体及知识关系模型",
       "owner": "GPT",
       "phase": "13",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/scientific_entity_relationship_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/scientific_entity_relationship_next/README.md",
+        "11_validation/audit_reports/scientific_entity_relationship_next/model.json",
+        "11_validation/audit_reports/scientific_entity_relationship_next/source_receipts.json",
+        "11_validation/audit_reports/scientific_entity_relationship_next/verification.json",
+        "11_validation/audit_reports/scientific_entity_relationship_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3027,10 +3049,15 @@
       "title": "设计跨学科与跨模态数据关联机制",
       "owner": "GPT",
       "phase": "13",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/cross_domain_modal_linkage_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/cross_domain_modal_linkage_next/README.md",
+        "11_validation/audit_reports/cross_domain_modal_linkage_next/check_examples.py",
+        "11_validation/audit_reports/cross_domain_modal_linkage_next/relation_design.json",
+        "11_validation/audit_reports/cross_domain_modal_linkage_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -3904,7 +3931,9 @@
         "02_taxonomy/science_review/g2_batch16/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification_through16.json",
         "02_taxonomy/science_review/g2_batch17/verification.json",
-        "02_taxonomy/science_review/g2_batch18/verification.json"
+        "02_taxonomy/science_review/g2_batch18/verification.json",
+        "02_taxonomy/science_review/g2_batch19/verification.json",
+        "02_taxonomy/science_review/auxiliary_mapping_review_next/verification.json"
       ]
     },
     {
@@ -3924,7 +3953,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch15/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch16/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch17/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch18/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch18/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch19/verification.json"
       ]
     },
     {
@@ -3948,7 +3978,8 @@
         "11_validation/audit_reports/g2_type_overlap_next/verification.json",
         "11_validation/audit_reports/g2_scope_coverage_batch25.json",
         "11_validation/audit_reports/g2_scope_coverage_batch27.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch29.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch29.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch31.json"
       ]
     },
     {
@@ -4260,6 +4291,27 @@
       "new_phase05_scope_reviews": 5,
       "phase05_remaining_scope_reviews": 247,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch29.json"
+    },
+    "fourteenth_goal_continuation": {
+      "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+      "completed_task_ids": [
+        "13.01",
+        "13.02",
+        "13.03",
+        "13.06",
+        "13.07"
+      ],
+      "ai_developer_workflow": "11_validation/audit_reports/ai_developer_data_workflow_next/verification.json",
+      "researcher_discovery": "11_validation/audit_reports/researcher_data_discovery_next/verification.log",
+      "scientific_entity_relationships": "11_validation/audit_reports/scientific_entity_relationship_next/verification.json",
+      "g2_mapping_review": "02_taxonomy/science_review/g2_batch19/verification.json",
+      "auxiliary_mapping_gaps": "02_taxonomy/science_review/auxiliary_mapping_review_next/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch19/verification.json",
+      "new_phase05_scope_reviews": 4,
+      "phase05_remaining_scope_reviews": 243,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch31.json",
+      "infrastructure_case_study": "01_research/infrastructure_cases/phase13_case_study/README.md",
+      "cross_domain_modal_linkage": "11_validation/audit_reports/cross_domain_modal_linkage_next/README.md"
     }
   }
 }

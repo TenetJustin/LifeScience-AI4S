@@ -1,0 +1,37 @@
+{
+  "version": "13.06-draft.1",
+  "status": "design_research",
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "records": {
+    "entity": ["record_id", "kind", "identity_authority", "namespace_release_if_vocab", "display_label"],
+    "publication": ["record_id", "series", "release_id", "publisher", "persistent_identifier", "component_scope"],
+    "assertion": ["assertion_id", "revision", "subject", "predicate", "object", "scope", "method", "polarity", "review_state"],
+    "evidence_link": ["assertion_id", "assertion_revision", "release_id", "component", "selector", "bearing", "access_scope"],
+    "activity": ["activity_id", "kind", "used_input_identity", "generated_output_identity", "context", "actor_or_software_identity"]
+  },
+  "entity_kinds": ["individual_feature", "sampling_event", "observable_property", "dataset_series", "dataset_release", "distribution", "publication_release", "vocabulary_concept", "model_run"],
+  "scope_keys": ["observation_unit", "population_or_sampling_frame", "spatial_support", "time_support", "effect_or_target_definition"],
+  "claim_predicates": {
+    "measured_in": {"subject": "observable_property", "object": "individual_feature", "requires": "actual_measurement_evidence"},
+    "observed_in": {"subject": "individual_feature", "object": "sampling_event", "requires": "reported_observation_evidence"},
+    "associated_with": {"subject": "observable_property", "object": "observable_property", "requires": "bounded_estimate"}
+  },
+  "relationship_layers": {
+    "asset_release": ["version_of", "packaged_in"],
+    "bibliographic": ["cites"],
+    "processing": ["derived_from", "generated_by"],
+    "terminology": ["exact_match_candidate", "broad_match_candidate", "related_match_candidate"],
+    "science": ["measured_in", "observed_in", "associated_with"]
+  },
+  "evidence_bearings": ["supports", "contradicts", "inconclusive"],
+  "review_states": ["source_reported", "independent_recheck_pending", "independently_rechecked", "superseded"],
+  "storage_rules": [
+    "Keep endpoint identity, release and display strings separate.",
+    "Record definitions and scoped claims independently of the citation graph.",
+    "Distinguish the citing work, the evidence release and the statement actually addressed.",
+    "Retain both statements when comparable claims disagree; consider incompatible scopes separately.",
+    "Represent cross-scheme mapping in its own relation set, without collapsing scientific entities.",
+    "An evidence-access restriction applies to the scoped component and locator, even if its title is public."
+  ],
+  "relation_reports_to": ["Phase 07-A relationship and scientific_entity research schemas", "M1 metadata version boundary", "Phase 13 search and association design"]
+}

@@ -1,0 +1,29 @@
+{
+  "passed": 15,
+  "standards": 7,
+  "baseline_schema_hashes": {
+    "relationship.schema.json": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+    "scientific_entity.schema.json": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1",
+    "provenance.schema.json": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d",
+    "evidence.schema.json": "2d28b34e6c6bf712c9e7d2cfa3c9dfb0cffd31c1aa309fb22eecf1f9d06b4d5f"
+  },
+  "fixture_outcomes": {
+    "typed_measurement": "scoped_candidate_ready_for_review",
+    "bibliographic_edge": "nonscientific_edge_needs_separate_layer",
+    "terminology_edge": "nonscientific_edge_needs_separate_layer",
+    "lineage_edge": "nonscientific_edge_needs_separate_layer",
+    "concept_is_not_feature": "wrong_endpoint_kind_or_direction",
+    "implicit_reverse": "wrong_endpoint_kind_or_direction",
+    "cross_population_unspecified": "unknown_or_incomplete_scientific_scope",
+    "model_output_promoted_to_measurement": "evidence_does_not_resolve_claim_type",
+    "cited_but_no_raw_line": "missing_evidence_selector_or_scope",
+    "evidence_for_superseded_statement": "evidence_binds_other_claim_revision",
+    "same_labels_other_archive": "component_not_bound_to_declared_release",
+    "rights_infer_from_catalogue": "evidence_access_requires_separate_review",
+    "review_pending": "candidate_pending_independent_recheck",
+    "opposite_same_scope": "same_scope_disagreement_preserve_both",
+    "opposite_different_time": "noncomparable_statement_scope"
+  },
+  "production_writes": 0,
+  "actual_assertion_admissions": 0
+}

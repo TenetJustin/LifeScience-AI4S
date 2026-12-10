@@ -1,0 +1,82 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "official_receipts": 8,
+  "prior_outputs": {
+    "workflow": "ebb4d74c313c00463670374e2158f8c17bedd15a8769096ebcc338e012a3c8f2",
+    "matching": "729b67c04520a20866f6f3175bf2741da4befb8193e67e2dbb38fd9fb0895f59",
+    "corpus": "58725312e5e0588a13571324485bd6303a06453f0dadac6b0b74727615424fe3"
+  },
+  "synthetic_cases": 12,
+  "evaluations": {
+    "immutable_environmental_inventory": {
+      "candidate_handoff": true,
+      "findings": []
+    },
+    "independent_review_after_document_scope_change": {
+      "candidate_handoff": true,
+      "findings": []
+    },
+    "date_only_concept_later_latest": {
+      "candidate_handoff": false,
+      "findings": [
+        "catalog_and_fixed_release_mismatch"
+      ]
+    },
+    "dataset_terms_cover_storage_not_training": {
+      "candidate_handoff": false,
+      "findings": [
+        "purpose_rights_unresolved"
+      ]
+    },
+    "missing_spatial_support": {
+      "candidate_handoff": false,
+      "findings": [
+        "scientific_unit_or_label_unresolved"
+      ]
+    },
+    "lost_exclusion_count": {
+      "candidate_handoff": false,
+      "findings": [
+        "candidate_or_exclusion_denominator_unresolved"
+      ]
+    },
+    "overlapping_scene_time_family": {
+      "candidate_handoff": false,
+      "findings": [
+        "training_and_heldout_group_overlap"
+      ]
+    },
+    "scaler_sees_evaluation": {
+      "candidate_handoff": false,
+      "findings": [
+        "transform_fitted_outside_training"
+      ]
+    },
+    "reference_has_common_origin": {
+      "candidate_handoff": false,
+      "findings": [
+        "independent_evaluation_reference_unresolved"
+      ]
+    },
+    "detached_result_report": {
+      "candidate_handoff": false,
+      "findings": [
+        "evaluation_lineage_detached_from_frozen_manifest"
+      ]
+    },
+    "run_log_holds_name_only": {
+      "candidate_handoff": false,
+      "findings": [
+        "run_record_missing_pinned_version"
+      ]
+    },
+    "rights_changed_after_inclusion": {
+      "candidate_handoff": false,
+      "findings": [
+        "changed_candidate_requires_review"
+      ]
+    }
+  },
+  "real_runs": 0,
+  "released_data": 0
+}

@@ -1,0 +1,231 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "IPBES_OWNER",
+      "requested_url": "https://www.ipbes.net/nexus-assessment",
+      "retrieved_utc": "2026-12-10T18:33:52.943604+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "IPBES Nexus Assessment 项目入口",
+      "observed": {
+        "scope": "主页返回 403，改查报告作者在 Zenodo 的具体版本及 DataCite 登记。"
+      }
+    },
+    {
+      "id": "NAP_DRI_CATALOGUE",
+      "requested_url": "https://nap.nationalacademies.org/catalog/26818/dietary-reference-intakes-for-energy",
+      "retrieved_utc": "2026-12-10T18:33:52.945540+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nationalacademies.org/projects/HMD-FNB-21-04/publication/26818",
+      "bytes": 458155,
+      "sha256": "fea6606fa5a3fc3eb458a4752e88fdcba3186e1d6f47c306c7b7cfcd161d8007",
+      "content_type": "text/html; charset=UTF-8",
+      "used": true,
+      "locator": "National Academies 报告卡片与参考量摘要",
+      "anchors": [
+        "Dietary Reference Intakes for Energy",
+        "Consensus Study Report · 2023",
+        "The Dietary Reference Intakes (DRIs) are a set of reference values"
+      ],
+      "observed": {
+        "scope": "发布者把交付明确标为 Consensus Study Report，直接综合能量摄入参考量。不同人群与证据输入服务同一主题。"
+      }
+    },
+    {
+      "id": "NAP_DRI_DOI",
+      "requested_url": "https://api.crossref.org/works/10.17226/26818",
+      "retrieved_utc": "2026-12-10T18:33:52.946129+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.17226/26818",
+      "bytes": 1815,
+      "sha256": "4db70ee45bd682f318e35de7bcbb3f90b1c49938d3c7a977d96026a870d94d5b",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "出版社 DOI 的 Crossref 题名和发布年",
+      "observed": {
+        "doi": "10.17226/26818",
+        "year": 2023,
+        "type": "edited-book",
+        "scope": "该 DOI 绑定报告，不推断报告引用的任何数据身份。"
+      }
+    },
+    {
+      "id": "CENTRAL_OWNER",
+      "requested_url": "https://www.cochranelibrary.com/central/about-central",
+      "retrieved_utc": "2026-12-10T18:33:52.947564+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.cochranelibrary.com/central/about-central",
+      "bytes": 108524,
+      "sha256": "cc870be7c87f5a7b11f58cd108c57f5635e5108976a954988518265779ae3801",
+      "content_type": "text/html;charset=UTF-8",
+      "used": true,
+      "locator": "Cochrane Library 的 About CENTRAL",
+      "anchors": [
+        "CENTRAL is a rich database of bibliographic reports of randomized controlled trials"
+      ],
+      "observed": {
+        "scope": "书目报告的数据库，发布者元数据说明定位索引内容。未选定具体发行。"
+      }
+    },
+    {
+      "id": "CENTRAL_MANUAL",
+      "requested_url": "https://www.cochrane.org/intervention/central",
+      "retrieved_utc": "2026-12-10T18:33:52.950959+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "Cochrane 候选路径",
+      "observed": {
+        "scope": "候选路径返回 404，改查 Cochrane Library 的 CENTRAL 发布者说明。"
+      }
+    },
+    {
+      "id": "OPENBIODIV_PUBLISHER",
+      "requested_url": "https://bdj.pensoft.net/article/67671/",
+      "retrieved_utc": "2026-12-10T18:33:52.954930+00:00",
+      "http_status": 200,
+      "effective_url": "https://bdj.pensoft.net/article/67671/",
+      "bytes": 64804,
+      "sha256": "73e0e7ffe2ca8d539babf627dd11e7562bf7dbb39b9be3307b49750fea41038f",
+      "content_type": "text/html; charset=UTF-8",
+      "used": true,
+      "locator": "Pensoft 论文标题和 DOI 记录",
+      "anchors": [
+        "Infrastructure and Population of the OpenBiodiv Biodiversity Knowledge Graph",
+        "10.3897/BDJ.9.e67671"
+      ],
+      "observed": {
+        "doi": "10.3897/bdj.9.e67671",
+        "scope": "发表论文描述开放生物多样性知识图谱。论文 DOI 不标识某次事实图谱发布。"
+      }
+    },
+    {
+      "id": "IPBES_SPECIFIC",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.15673657",
+      "retrieved_utc": "2026-12-10T18:34:23.624445+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.15673657",
+      "bytes": 32152,
+      "sha256": "a889768c13cf415a58eea3df90d7fc80a51fc790ec96e3824d57bb3af211e0dc",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "对应版本 DOI 的 title、dates 和 relatedIdentifiers",
+      "observed": {
+        "doi": "10.5281/zenodo.15673657",
+        "version": null,
+        "issued": "2025-06-16",
+        "parent_doi": "10.5281/zenodo.13850289",
+        "scope": "版本 DOI 记录的 version 字段为空，v5 字段来自 Zenodo 上的原版发布页。"
+      }
+    },
+    {
+      "id": "IPBES_CONCEPT",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.13850289",
+      "retrieved_utc": "2026-12-10T18:34:23.625034+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.13850289",
+      "bytes": 32592,
+      "sha256": "b146fb8017585fc7433f08f2acbbb60142f24671c3b61b042a32b32d4c4fd652",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "概念 DOI 的 HasVersion 登记",
+      "observed": {
+        "doi": "10.5281/zenodo.13850289",
+        "version_dois": [
+          "10.5281/zenodo.15082544",
+          "10.5281/zenodo.15017206",
+          "10.5281/zenodo.13850290",
+          "10.5281/zenodo.15646553",
+          "10.5281/zenodo.15673657"
+        ],
+        "scope": "概念 DOI 汇集发布版次。用版本 DOI 指认实际被审产品。"
+      }
+    },
+    {
+      "id": "IPBES_VERSION_NATIVE",
+      "requested_url": "https://zenodo.org/records/15673657",
+      "retrieved_utc": "2026-12-10T18:34:23.625432+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/15673657",
+      "bytes": 194150,
+      "sha256": "e09b75777bf92036bc01d98c170cc2874ae022895b10fa5c49cc8d5893a22572",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "报告发布记录页面头部、Description 及 Suggested citation",
+      "anchors": [
+        "Published June 16, 2025 | Version v5",
+        "Interlinkages among Biodiversity, Water, Food and Health",
+        "approved by the IPBES Plenary",
+        "IPBES (2024)"
+      ],
+      "observed": {
+        "doi": "10.5281/zenodo.15673657",
+        "version": "v5",
+        "issued": "2025-06-16",
+        "suggested_citation_year": 2024,
+        "scope": "联合综合报告。其政策摘要覆盖生物多样性、水、食物和健康的关联；建议引用年与本次发行日期分开。"
+      }
+    },
+    {
+      "id": "IPBES_PREVIOUS_NATIVE",
+      "requested_url": "https://zenodo.org/records/13850290",
+      "retrieved_utc": "2026-12-10T18:34:23.625768+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/13850290",
+      "bytes": 185082,
+      "sha256": "cf0be96ccf1ab0ec78f2806c81844aa900c892cb2c91fce2afed33e9d7ace738",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "较早的具体版本记录页面头部",
+      "anchors": [
+        "Published December 16, 2024 | Version v1"
+      ],
+      "observed": {
+        "doi": "10.5281/zenodo.13850290",
+        "version": "v1",
+        "issued": "2024-12-16",
+        "scope": "独立早期版本。当前核验不继承其文本或版次给 v5。"
+      }
+    },
+    {
+      "id": "COL_VERSIONED",
+      "requested_url": "https://api.datacite.org/dois/10.48580/dfvgk.v34",
+      "retrieved_utc": "2026-12-10T18:34:23.626387+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.48580/dfvgk.v34",
+      "bytes": 5169,
+      "sha256": "af01f931a65049c977e8cc7c9e2c28ee94720ea0037426e947734ff3ce532d42",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "ChecklistBank 指定导入的 DataCite 注册 DOI 和 version 字段",
+      "observed": {
+        "doi": "10.48580/dfvgk.v34",
+        "title": "Catalogue of Life China 2023 Annual Checklist",
+        "version": "2024-02-21",
+        "scope": "ChecklistBank 单独登记的版本化导入。没有核两个仓储的内容字节同一。"
+      }
+    },
+    {
+      "id": "COL_GBIF_RECORD",
+      "requested_url": "https://api.gbif.org/v1/dataset/7e276a96-73ea-4efc-8ffb-e74ef573ef6c",
+      "retrieved_utc": "2026-12-10T18:34:23.626795+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.gbif.org/v1/dataset/7e276a96-73ea-4efc-8ffb-e74ef573ef6c",
+      "bytes": 8334,
+      "sha256": "8e7a901962aa5cf103fd4716225be04d2e39873d4a67023f094f244042aaf0a4",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "GBIF 注册 API 中的交付类型、标题、版次和创作者说明",
+      "observed": {
+        "doi": "10.15468/ae6ush",
+        "title": "Catalogue of Life China 2023 Annual Checklist",
+        "version": "1.1",
+        "type": "CHECKLIST",
+        "scope": "中国生物物种名录的 GBIF Checklist 登记。多物种覆盖是专题分类和地理范围，不能代表多科学一级。"
+      }
+    }
+  ]
+}

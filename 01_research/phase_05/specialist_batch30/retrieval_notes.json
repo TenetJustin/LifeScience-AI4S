@@ -1,0 +1,298 @@
+[
+  {
+    "source_id": "SENSORY-CEREAL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22sensory+shelf+life%22+AND+%28TITLE_ABS%3Acookie+OR+TITLE_ABS%3Abiscuit+OR+TITLE_ABS%3Acereal%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22sensory+shelf+life%22+AND+%28TITLE_ABS%3Acookie+OR+TITLE_ABS%3Abiscuit+OR+TITLE_ABS%3Acereal%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未获取可评估结果。",
+    "substitute_anchor_ids": [
+      "APPLE-PUBLISHED-QUALITY"
+    ]
+  },
+  {
+    "source_id": "SENSORY-FRUIT",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22sensory+quality%22%29+AND+TITLE_ABS%3A%28%22storage+period%22%29+AND+%28TITLE_ABS%3Aapple+OR+TITLE_ABS%3Apear+OR+TITLE_ABS%3Abanana%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22sensory+quality%22%29+AND+TITLE_ABS%3A%28%22storage+period%22%29+AND+%28TITLE_ABS%3Aapple+OR+TITLE_ABS%3Apear+OR+TITLE_ABS%3Abanana%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 3562,
+    "diagnostic": "",
+    "result": "命中若干食品品质论文，选取正式公开且记录实际分时子样的原文。",
+    "substitute_anchor_ids": [
+      "APPLE-OBSERVATION-WINDOWS"
+    ]
+  },
+  {
+    "source_id": "SENSORY-PACKAGED",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28packaging+AND+%22sensory+quality%22+AND+%22storage+period%22+AND+%28cookie+OR+biscuit+OR+%22breakfast+cereal%22+OR+pasta%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28packaging+AND+%22sensory+quality%22+AND+%22storage+period%22+AND+%28cookie+OR+biscuit+OR+%22breakfast+cereal%22+OR+pasta%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未确认真实批次配对。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "CLIMATE-INTERFACE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22uncertainty+propagation%22+AND+%28%22multiple+scales%22+OR+%22spatial+scales%22%29+AND+%28climate+OR+meteorology+OR+weather%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22uncertainty+propagation%22+AND+%28%22multiple+scales%22+OR+%22spatial+scales%22%29+AND+%28climate+OR+meteorology+OR+weather%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 307,
+    "diagnostic": "",
+    "result": "定向搜索未命中适用论文，不采为跨模型误差对照。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "REVIEW-ACTUAL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22active+learning%22+AND+%22systematic+review%22+AND+%28%22screening+decisions%22+OR+%22screening+log%22%29+AND+%22recorded%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22active+learning%22+AND+%22systematic+review%22+AND+%28%22screening+decisions%22+OR+%22screening+log%22%29+AND+%22recorded%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 305,
+    "diagnostic": "",
+    "result": "窄检索未命中实际文献事件记录。",
+    "substitute_anchor_ids": [
+      "REVIEW-PROSPECTIVE-ACCESS"
+    ]
+  },
+  {
+    "source_id": "COOKIE-SENSORY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abiscuits+AND+TITLE_ABS%3Asensory+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abiscuits+AND+TITLE_ABS%3Asensory+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 5971,
+    "diagnostic": "",
+    "result": "定向书目有命中，以工艺和配方为主，未取载荷或将其作为本批依据。",
+    "substitute_anchor_ids": [
+      "APPLE-PUBLISHED-QUALITY"
+    ]
+  },
+  {
+    "source_id": "FRUIT-PACK",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Astorage+AND+TITLE_ABS%3Asensory+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Astorage+AND+TITLE_ABS%3Asensory+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未确认普通包装与品质的真实批次关联。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "FRUIT-SENSORY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3A%22sensory+evaluation%22+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3A%22sensory+evaluation%22+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 5639,
+    "diagnostic": "",
+    "result": "定向检索检得候选，采用可读且具有代表性子样随时间观察的原研究。",
+    "substitute_anchor_ids": [
+      "APPLE-SENSORY-SCOPE"
+    ]
+  },
+  {
+    "source_id": "CEREAL-LABEL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22date+label%22+AND+TITLE_ABS%3Asensory+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22date+label%22+AND+TITLE_ABS%3Asensory+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14004 milliseconds with 0 bytes received",
+    "result": "定向检索请求超时，以后续取得的包装市场调查为证据。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "PACK-FOOD-Q",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Acookie+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Acookie+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Astorage+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=6",
+    "http_status": 200,
+    "bytes": 986,
+    "diagnostic": "",
+    "result": "题录命中为非目标记录，未作为包装质量证据。",
+    "substitute_anchor_ids": [
+      "CEREAL-COMPOSITION-ROLE"
+    ]
+  },
+  {
+    "source_id": "FOOD-DATE-USDA",
+    "request_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+    "effective_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+    "http_status": 403,
+    "bytes": 508,
+    "diagnostic": "",
+    "result": "美国农业部日期说明路径返回 403，未引用该内容，不把标签日期等同观测。",
+    "substitute_anchor_ids": [
+      "APPLE-PUBLISHED-QUALITY"
+    ]
+  },
+  {
+    "source_id": "FDA-FDC-META",
+    "request_url": "https://fdc.nal.usda.gov/data-documentation/",
+    "effective_url": "https://fdc.nal.usda.gov/data-documentation/",
+    "http_status": 200,
+    "bytes": 117771,
+    "diagnostic": "",
+    "result": "USDA FoodData Central 数据说明可读，不能证明同批包装—实际储藏—品质的链接。",
+    "substitute_anchor_ids": [
+      "CEREAL-COMPOSITION-ROLE"
+    ]
+  },
+  {
+    "source_id": "REVIEW-SCREENING",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3AASReview+AND+TITLE_ABS%3Aprospective+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3AASReview+AND+TITLE_ABS%3Aprospective+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 5001,
+    "diagnostic": "",
+    "result": "窄范围书目找到前瞻与回顾论文，分别追到真实观察与补充归档说明。",
+    "substitute_anchor_ids": [
+      "REVIEW-PROSPECTIVE-HUMAN"
+    ]
+  },
+  {
+    "source_id": "PACK-APPLE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Aquality+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aapple+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3Aquality+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 4911,
+    "diagnostic": "",
+    "result": "检索命中以加工、工程或处理为主题，无符合本批范围的批次记录。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "PACK-BISCUIT",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abiscuit+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3A%22shelf+life%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abiscuit+AND+TITLE_ABS%3Apackaging+AND+TITLE_ABS%3A%22shelf+life%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，无可用结果。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "PACK-CEREAL",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22breakfast+cereal%22+AND+TITLE_ABS%3Apackaging+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22breakfast+cereal%22+AND+TITLE_ABS%3Apackaging+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 4967,
+    "diagnostic": "",
+    "result": "定向书目命中独立市场观察论文，未扩展为全量食品目录。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "METRO-CROSSSCALE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Auncertainty+AND+TITLE_ABS%3Adownscaling+AND+TITLE_ABS%3Avalidation+AND+TITLE_ABS%3A%22in+situ%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Auncertainty+AND+TITLE_ABS%3Adownscaling+AND+TITLE_ABS%3Avalidation+AND+TITLE_ABS%3A%22in+situ%22+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=5",
+    "http_status": 200,
+    "bytes": 1147,
+    "diagnostic": "",
+    "result": "检得另有范围的前沿运行方法论文，未能提供可核的既有跨接口记录，未采用。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "APPLE-ORIGINAL-PUBLISHER",
+    "request_url": "https://doi.org/10.3390/foods12091876",
+    "effective_url": "https://www.mdpi.com/2304-8158/12/9/1876",
+    "http_status": 200,
+    "bytes": 730704,
+    "diagnostic": "",
+    "result": "出版方原文页面可读，与 PMC 同一出版物，不重复计来源。",
+    "substitute_anchor_ids": [
+      "APPLE-PUBLISHED-QUALITY"
+    ]
+  },
+  {
+    "source_id": "REVIEW-PUBLIC-DIRECTORY",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents",
+    "http_status": 200,
+    "bytes": 12567,
+    "diagnostic": "",
+    "result": "作者归档顶层索引可读，追踪明确的模拟发布路径，未读取下游载荷。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-FILE-LIST"
+    ]
+  },
+  {
+    "source_id": "REVIEW-PUBLIC-RECORD",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening",
+    "http_status": 200,
+    "bytes": 6446,
+    "diagnostic": "",
+    "result": "作者归档项目信息可读，使用论文数据声明与模拟文件列表直接支持资产角色。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-SOURCE"
+    ]
+  },
+  {
+    "source_id": "FDA-LABEL-GENERAL",
+    "request_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "effective_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "http_status": 200,
+    "bytes": 58444,
+    "diagnostic": "",
+    "result": "FDA 标签通用说明可读，使用已核实际市场标签观察支持新证据层级。",
+    "substitute_anchor_ids": [
+      "CEREAL-LABEL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "REVIEW-RESULTS-DIRECTORY",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/results",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/results",
+    "http_status": 200,
+    "bytes": 994,
+    "diagnostic": "",
+    "result": "该结果目录没有可确证的已发布逐事件史，只查看文件列表。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-FILE-LIST"
+    ]
+  },
+  {
+    "source_id": "REVIEW-OUTPUT-DIRECTORY",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output",
+    "http_status": 200,
+    "bytes": 3009,
+    "diagnostic": "",
+    "result": "上级模拟目录可读，选用含实际文件元数据的层级。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-FILE-LIST"
+    ]
+  },
+  {
+    "source_id": "REVIEW-RECORD-DOC",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/readme",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/readme",
+    "http_status": 200,
+    "bytes": 8329,
+    "diagnostic": "",
+    "result": "作者的说明文档可读取；只采论文档案声明和目录元数据，未复述运行方法。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-SOURCE"
+    ]
+  },
+  {
+    "source_id": "REVIEW-ADAPTED-DIRECTORY",
+    "request_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output/simulations_adapted_datasets",
+    "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output/simulations_adapted_datasets",
+    "http_status": 200,
+    "bytes": 1366223,
+    "diagnostic": "",
+    "result": "另一个回顾性模拟目录可读，只验证其列出文件；本批使用原数据模拟的索引代表实际证据。",
+    "substitute_anchor_ids": [
+      "REVIEW-SIMULATION-FILE-LIST"
+    ]
+  }
+]

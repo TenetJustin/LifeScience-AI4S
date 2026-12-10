@@ -1,0 +1,33 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 226,
+      "field": "scope_condition",
+      "before": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "after": "固定实际交付的知识产品和版本，先依主要用途区分综合判断、本体或专业名录、可查询事实图谱、文献语料和文献索引。针对综合知识交付，分别按两轨逐条定位至少两个一级领域的实质结论、支撑的原始证据、适用范围与跨领域联系。检验按主题拆分后，已发布的交叉引用、证据和标识是否足以恢复原综合判断及其语义范围。单专题综合、多物种覆盖、共用编目或统一排版均不单独证明跨域及不可恢复。保留分轨的已证与待证，候选部分重叠不得自动转换。"
+    }
+  ],
+  "neighbors": [
+    {
+      "batch": "../g2_batch17/proposed_edits.json",
+      "row": 224,
+      "same_field": false,
+      "note": "第 224 条优先识别可查询事实图谱的发布，第 226 条优先识别综合结论与知识边界的交付。"
+    },
+    {
+      "batch": "../g2_batch18/proposed_edits.json",
+      "row": 225,
+      "same_field": false,
+      "note": "第 225 条优先识别独立发布的文本集合，第 226 条验证证据指向的综合知识判断。"
+    },
+    {
+      "batch": "../g2_batch12/proposed_edits.json",
+      "issue": "S13",
+      "same_field": false,
+      "note": "邻接于方法、治理和图谱，但两个知识资源叶均无本批前值重合。"
+    }
+  ]
+}

@@ -134,3 +134,9 @@
 [基础模型语料组织原证](../11_validation/audit_reports/foundation_corpus_organization_next/source_receipts.json) · [天气生成、情景与引证评估原证](../11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json) · [科研 Agent 只读记录原证](../11_validation/audit_reports/scientific_agent_data_next/source_receipts.json) · [既有案例的证据缺口](../11_validation/audit_reports/ai_ready_gap_register_next/registered_gaps.json)
 
 [第 225 条文献语料边界](../02_taxonomy/science_review/g2_batch18/source_receipts.json) · [OpenBiodiv 与 KnowWhereGraph 发行证据](../11_validation/audit_reports/g2_asset_identity_batch18/source_receipts.json) · [第二十八批科研方法](../01_research/phase_05/specialist_batch28/evidence_receipts.json) · [第二十九批专业范围](../01_research/phase_05/specialist_batch29/evidence_receipts.json)
+
+## 科学数据基础设施和知识关系
+
+[国内外基础设施原证](../01_research/infrastructure_cases/phase13_case_study/source_receipts.json) · [科研人员检索行为与原证](../11_validation/audit_reports/researcher_data_discovery_next/discovery_workflow.json) · [AI 研发工作流原证](../11_validation/audit_reports/ai_developer_data_workflow_next/source_receipts.json) · [科学关系的七项规范](../11_validation/audit_reports/scientific_entity_relationship_next/source_receipts.json) · [跨模态关联机制原证](../11_validation/audit_reports/cross_domain_modal_linkage_next/relation_design.json)
+
+[第 226 条综合知识的版本与边界](../02_taxonomy/science_review/g2_batch19/source_receipts.json) · [三条辅助映射待证账](../02_taxonomy/science_review/auxiliary_mapping_review_next/gap_ledger.json) · [S2ORC 和 BioASQ 发行证据](../11_validation/audit_reports/g2_asset_identity_batch19/source_receipts.json) · [第三十批食品与方法](../01_research/phase_05/specialist_batch30/evidence_receipts.json) · [第三十一批人体观察与计量](../01_research/phase_05/specialist_batch31/evidence_receipts.json)

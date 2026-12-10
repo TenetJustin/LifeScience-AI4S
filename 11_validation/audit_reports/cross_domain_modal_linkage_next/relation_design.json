@@ -1,0 +1,273 @@
+{
+  "master_task": "13.07",
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "review_recommendation": "completed_for_standalone_design",
+  "sources": {
+    "SOSA": {
+      "title": "W3C SOSA/SSN Recommendation 2017-10-19",
+      "url": "https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 673275,
+      "sha256": "f563c81c267c36d9a59a163c0a1cafcd75a0eedb5664e20a778fed8547fee31f",
+      "locators": {
+        "sample": "id=\"SOSASample\"",
+        "sample_of": "id=\"SOSAisSampleOf\"",
+        "observation": "id=\"SOSAObservation\"",
+        "feature": "id=\"SOSAhasFeatureOfInterest\"",
+        "time": "id=\"SOSAphenomenonTime\""
+      }
+    },
+    "DWC": {
+      "title": "TDWG Darwin Core terms snapshot",
+      "url": "https://dwc.tdwg.org/terms/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 624320,
+      "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+      "locators": {
+        "event": "id=\"dwc:eventID\"",
+        "parent": "id=\"dwc:parentEventID\"",
+        "occurrence": "id=\"dwc:occurrenceID\"",
+        "effort": "id=\"dwc:samplingEffort\""
+      }
+    },
+    "OGC-GEO": {
+      "title": "OGC GeoSPARQL 1.1 document 22-047r1",
+      "url": "https://docs.ogc.org/is/22-047r1/22-047r1.html",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 1222777,
+      "sha256": "3824c298f53c0b294fdfb117c8db750308a34449aeecef3aa3aa4684712e8eb6",
+      "locators": {
+        "relations": "id=\"sf_relations\"",
+        "intersect": "geo:sfIntersects",
+        "geometry_equal": "geo:sfEquals"
+      }
+    },
+    "SKOS": {
+      "title": "W3C SKOS Reference Recommendation 2009-08-18",
+      "url": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 227150,
+      "sha256": "3aa00cd16ee4d86d3a19b75501bb317d0b0c134e1f4029e9f3098c4dd3669e4c",
+      "locators": {
+        "mapping": "id=\"div-mapping\"",
+        "cycles": "id=\"mapping-cycles-exactMatch\"",
+        "mapping_props": "id=\"mappingRelation\""
+      }
+    },
+    "PROV-O": {
+      "title": "W3C PROV-O Recommendation 2013-04-30",
+      "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "locators": {
+        "derived": "id=\"wasDerivedFrom\"",
+        "generated": "id=\"wasGeneratedBy\"",
+        "activity": "id=\"Activity\"",
+        "input": "id=\"used\""
+      }
+    },
+    "ANN": {
+      "title": "W3C Web Annotation Data Model Recommendation 2017-02-23",
+      "url": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+      "status": 200,
+      "retrieved_at": "2026-12-11T02:38:26+08:00",
+      "bytes": 284185,
+      "sha256": "a7513e022f56c0a6f4e99ac11aec03f3451d1ff1ce14054780b3ccfb38fa7980",
+      "locators": {
+        "quote": "id=\"text-quote-selector\"",
+        "position": "id=\"text-position-selector\"",
+        "snapshot": "id=\"time-state\""
+      }
+    }
+  },
+  "inherits": {
+    "13.06": {
+      "relative_path": "../scientific_entity_relationship_next/model.json",
+      "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+      "sha256_at_review": "5888ece2822f97c7e7289ededde309b1ed3c3764313b5571fb27c2e42498baad"
+    },
+    "12.05": {
+      "relative_path": "../multimodal_alignment_next/alignment_evidence.json",
+      "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+      "sha256_at_review": "5b88eb0be919944f2134badcb667bb570cd593fcc3f091bf5ef64729d5382542"
+    }
+  },
+  "rules": [
+    {
+      "relation": "same_sample_candidate",
+      "layer": "实体身份",
+      "subject_kind": "sample_record",
+      "object_kind": "sample_record",
+      "direction": "symmetric_candidate",
+      "cardinality": "per_source_authority",
+      "required_evidence": [
+        "权威命名空间",
+        "固定来源发行",
+        "原生标识或有证登记映射",
+        "样本粒度及同一性证据"
+      ],
+      "excluded_inference": "同名实体、相邻图块和术语映射只能产生待审线索。禁止自动合并两个原记录。",
+      "sources": [
+        "SOSA:sample",
+        "SOSA:sample_of",
+        "DWC:event",
+        "DWC:occurrence"
+      ]
+    },
+    {
+      "relation": "same_observation_candidate",
+      "layer": "观测一致性",
+      "subject_kind": "observation",
+      "object_kind": "observation",
+      "direction": "symmetric_candidate",
+      "cardinality": "scoped_by_source",
+      "required_evidence": [
+        "事件键",
+        "被测实体和属性",
+        "实际时段及时间语义",
+        "单位和粒度",
+        "版本及配对来源"
+      ],
+      "excluded_inference": "同个体测得的两个属性、同变量的不同统计窗口或多期调查分别保留。",
+      "sources": [
+        "SOSA:observation",
+        "SOSA:feature",
+        "SOSA:time",
+        "DWC:event"
+      ]
+    },
+    {
+      "relation": "spatiotemporal_overlap",
+      "layer": "覆盖关系",
+      "subject_kind": "spatiotemporal_extent",
+      "object_kind": "spatiotemporal_extent",
+      "direction": "symmetric_scoped",
+      "cardinality": "many_to_many",
+      "required_evidence": [
+        "来源几何与等效坐标框架",
+        "实际时间窗口",
+        "交集方法和转换依据",
+        "尺度与用途"
+      ],
+      "excluded_inference": "几何相交可形成相关线索。范围相同也不能自动确定同一样本或同一次采集。",
+      "sources": [
+        "OGC-GEO:relations",
+        "OGC-GEO:intersect",
+        "OGC-GEO:geometry_equal",
+        "SOSA:time"
+      ]
+    },
+    {
+      "relation": "reported_cooccurrence",
+      "layer": "出现记录的事件关联",
+      "subject_kind": "occurrence_record",
+      "object_kind": "occurrence_record",
+      "direction": "symmetric_with_event_scope",
+      "cardinality": "many_to_many",
+      "required_evidence": [
+        "各记录实际存在状态",
+        "共同事件及采样上下文",
+        "可回查事件或调查层级",
+        "分母与采样尺度"
+      ],
+      "excluded_inference": "同样带、不同时段、根级目录或缺测不得当共现。记录的共现与机制、因果、缺失的判断分开。",
+      "sources": [
+        "DWC:event",
+        "DWC:parent",
+        "DWC:occurrence",
+        "DWC:effort"
+      ]
+    },
+    {
+      "relation": "derived_from",
+      "layer": "加工谱系",
+      "subject_kind": "derived_component",
+      "object_kind": "source_component",
+      "direction": "directed_subject_to_object",
+      "cardinality": "many_to_many",
+      "required_evidence": [
+        "生成输出及输入版本与组件",
+        "活动运行记录",
+        "来源及变换版本",
+        "适用内容和许可"
+      ],
+      "excluded_inference": "端点方向反转须修复。派生和直接观测保持不同来源，衍生链不能充当独立重复。",
+      "sources": [
+        "PROV-O:derived",
+        "PROV-O:generated",
+        "PROV-O:activity",
+        "PROV-O:input"
+      ]
+    },
+    {
+      "relation": "concept_mapping_candidate",
+      "layer": "术语映射",
+      "subject_kind": "vocabulary_concept",
+      "object_kind": "vocabulary_concept",
+      "direction": "explicit_predicate_direction",
+      "cardinality": "many_to_many",
+      "required_evidence": [
+        "词表方案、版本及概念 ID",
+        "定义与纳排依据",
+        "关系类型及方向",
+        "科学范围和证据"
+      ],
+      "excluded_inference": "宽/窄按方向保存，关联明示强度。跨方案候选映射不自动写入个体等价、映射闭包或 A/E 定稿。",
+      "sources": [
+        "SKOS:mapping",
+        "SKOS:cycles",
+        "SKOS:mapping_props"
+      ]
+    },
+    {
+      "relation": "cited_evidence",
+      "layer": "文献及证据定位",
+      "subject_kind": "scientific_claim",
+      "object_kind": "publication_passage",
+      "direction": "directed_claim_to_passage",
+      "cardinality": "many_to_many",
+      "required_evidence": [
+        "实际陈述版本",
+        "来源发布、固定定位和恰当的证据方向",
+        "主题语境及访问/显示权益"
+      ],
+      "excluded_inference": "书目引证与证据支持、反驳和不足分别记录。撤回或保留范围需要有时点的单独判断。",
+      "sources": [
+        "ANN:quote",
+        "ANN:position",
+        "ANN:snapshot",
+        "PROV-O:derived"
+      ]
+    }
+  ],
+  "generic_edge_fields": [
+    "subject_and_object_id_and_kind",
+    "source_authority_and_record_version",
+    "direction_and_relation_type",
+    "cardinality_by_domain",
+    "applicable_scientific_scope",
+    "evidence_locator_and_assertion_role",
+    "forbidden_inferences",
+    "endpoint_and_relation_use_rights",
+    "confidence_and_review_state",
+    "pending_or_conflicting_reason"
+  ],
+  "rights": "端点访问、配对处理、证据片段展示和派生发布分别核对。受限条件下即使逻辑关系成立也只保存依法且获准的内部状态与公开题录。",
+  "scope_limits": [
+    "仅自然生态、地球观测和公开文献的无害构造示例。实际资产配对、术语科学等价、实体合并及正式编码均未执行。",
+    "候选关系可用于后续实证。正式 Schema、A/E 分类基线和项目关卡依主线独立决策。"
+  ],
+  "verification": {
+    "sources_http_200": 6,
+    "locators_verified": 22,
+    "relation_rules": 7,
+    "actual_edge_merges": 0,
+    "real_payload_acquisitions": 0
+  }
+}

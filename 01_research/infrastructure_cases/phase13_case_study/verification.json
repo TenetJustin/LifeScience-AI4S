@@ -1,0 +1,146 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "scope": "offline structural and synthetic design checks",
+  "passed": 21,
+  "total": 21,
+  "public_documents": 18,
+  "other_attempts": 13,
+  "case_dimension_rows": 32,
+  "documented": 25,
+  "partially_documented": 5,
+  "unverified": 2,
+  "actual_asset_list_searches": 0,
+  "actual_assets_accessed": 0,
+  "runtime_services_tested": 0,
+  "gates": {
+    "G2": "open",
+    "G3": "open"
+  },
+  "cases": [
+    {
+      "name": "case_and_source_review_matrix",
+      "review_issues": [],
+      "passed": true
+    },
+    {
+      "name": "unobserved_operation_cannot_be_promoted",
+      "review_issues": [
+        "documentary_observation_used_as_runtime"
+      ],
+      "passed": true
+    },
+    {
+      "name": "cross_provider_policy_does_not_support_service_claim",
+      "review_issues": [
+        "out_of_scope_case_evidence"
+      ],
+      "passed": true
+    },
+    {
+      "name": "national_rule_cannot_prove_repo_access",
+      "review_issues": [
+        "out_of_scope_case_evidence"
+      ],
+      "passed": true
+    },
+    {
+      "name": "own_terms_do_not_prove_independent_assessment",
+      "review_issues": [
+        "independence_mislabelled"
+      ],
+      "passed": true
+    },
+    {
+      "name": "unknown_redistribution_needs_no_invented_license",
+      "review_issues": [
+        "unsupported_observation"
+      ],
+      "passed": true
+    },
+    {
+      "name": "source_receipt_missing_digest",
+      "review_issues": [
+        "incomplete_source_receipt"
+      ],
+      "passed": true
+    },
+    {
+      "name": "retained_case_design_cannot_approve_a_gate",
+      "review_issues": [
+        "scope_promotion"
+      ],
+      "passed": true
+    },
+    {
+      "name": "missing_traceable_anchor",
+      "review_issues": [
+        "missing_anchor"
+      ],
+      "passed": true
+    },
+    {
+      "name": "edition_identifier_at_exact_scope",
+      "synthetic_value": "identified_fixture_edition",
+      "passed": true
+    },
+    {
+      "name": "resource_family_pid_not_fixed_edition",
+      "synthetic_value": "pending_exact_edition",
+      "passed": true
+    },
+    {
+      "name": "public_catalogue_without_license",
+      "synthetic_value": "pending_scope_rights",
+      "passed": true
+    },
+    {
+      "name": "past_version_license_not_reused",
+      "synthetic_value": "pending_scope_rights",
+      "passed": true
+    },
+    {
+      "name": "same_edition_license_can_enter_audit",
+      "synthetic_value": "candidate_fixture_redistribution",
+      "passed": true
+    },
+    {
+      "name": "a_path_does_not_generate_e_path",
+      "synthetic_value": [
+        "A"
+      ],
+      "passed": true
+    },
+    {
+      "name": "e_path_is_its_own_versioned_assertion",
+      "synthetic_value": [
+        "E"
+      ],
+      "passed": true
+    },
+    {
+      "name": "wrong_asset_path_does_not_join",
+      "synthetic_value": "pending_path_instance",
+      "passed": true
+    },
+    {
+      "name": "metadata_and_tables_declared_preservation",
+      "synthetic_value": "declared_component_coverage",
+      "passed": true
+    },
+    {
+      "name": "binary_asset_remains_unknown",
+      "synthetic_value": "unknown_component_coverage",
+      "passed": true
+    },
+    {
+      "name": "independent_repository_certification_is_not_runtime_uptime",
+      "synthetic_value": "production_not_tested",
+      "passed": true
+    },
+    {
+      "name": "direct_observation_confined_to_synthetic_environment",
+      "synthetic_value": "fixture_operation_observed",
+      "passed": true
+    }
+  ]
+}

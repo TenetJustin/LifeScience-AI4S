@@ -1,0 +1,721 @@
+{
+  "task": "13.01",
+  "scope": "Public institutional documents, terms, standards and a certification report. No resource listing, dataset access, search endpoint use or operations were tested.",
+  "sources": {
+    "CN-STATE-RULE": {
+      "url": "https://www.gov.cn/zhengce/content/2018-04/02/content_5279272.htm",
+      "effective_url": "https://www.gov.cn/zhengce/content/2018-04/02/content_5279272.htm",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:07+00:00",
+      "bytes": 46616,
+      "sha256": "bfc87962623d25ffa51ffa56c041010205c67a9500186f630578592b14b1a813",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "国务院办公厅",
+      "document_kind": "governing_instrument",
+      "edition": "国办发〔2018〕17号",
+      "case_id": null,
+      "evidence_format": "html_visible",
+      "snapshot_filename": "CN-STATE-RULE.bytes",
+      "anchors": {
+        "identity": {
+          "locator": "公文登记及发文落款",
+          "excerpt": "国办发〔2018〕17号"
+        },
+        "scope": {
+          "locator": "第十九条",
+          "excerpt": "政府预算资金资助形成的科学数据应当按照开放为常态、不开放为例外的原则"
+        },
+        "access": {
+          "locator": "第二十条",
+          "excerpt": "明确科学数据的密级和保密期限、开放条件、开放对象和审核程序等"
+        },
+        "reuse": {
+          "locator": "第二十三条",
+          "excerpt": "科学数据使用者应遵守知识产权相关规定"
+        },
+        "continuity": {
+          "locator": "第二十九条",
+          "excerpt": "科学数据中心应建立应急管理和容灾备份机制"
+        }
+      }
+    },
+    "SCIDB-INTRO": {
+      "url": "https://www.scidb.cn/about/introduction",
+      "effective_url": "https://www.scidb.cn/about/introduction",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:41+00:00",
+      "bytes": 835986,
+      "sha256": "9d5e87ec7738c556b900a47c9b716d4fc3389c7d441c09e7f43aef71942bb369",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "中国科学院计算机网络信息中心 / ScienceDB",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "CN-SCIDB",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "SCIDB-INTRO.bytes",
+      "anchors": {
+        "operator": {
+          "locator": "平台介绍",
+          "excerpt": "ScienceDB由中国科学院计算机网络信息中心建设维护。"
+        },
+        "identity": {
+          "locator": "关键特性",
+          "excerpt": "出版资源唯一标识"
+        },
+        "versions": {
+          "locator": "关键特性",
+          "excerpt": "数据更新可追溯"
+        },
+        "discovery": {
+          "locator": "关键特性",
+          "excerpt": "出版数据可发现"
+        },
+        "preservation": {
+          "locator": "平台简介",
+          "excerpt": "提供科学数据存储、长期保存、出版、共享和获取等服务。"
+        }
+      }
+    },
+    "SCIDB-TERMS": {
+      "url": "https://www.scidb.cn/about/terms",
+      "effective_url": "https://www.scidb.cn/about/terms",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 853981,
+      "sha256": "3c6c2fb32c8bdc958f8815dedfc7ae8f8dc2510b831bdcf753288002be1c44bb",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "中国科学院计算机网络信息中心 / ScienceDB",
+      "document_kind": "provider_policy",
+      "edition": null,
+      "case_id": "CN-SCIDB",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "SCIDB-TERMS.bytes",
+      "anchors": {
+        "reuse": {
+          "locator": "Rules of use",
+          "excerpt": "the reuse and redistribution of the data(set) shall abide by the corresponding data license."
+        },
+        "registration": {
+          "locator": "Registration",
+          "excerpt": "You can browse this site without account registration at the site. But for certain services"
+        },
+        "harvest": {
+          "locator": "OAI Service",
+          "excerpt": "ScienceDB provides OAI-PMH (Open Archives Initiative, Protocol for Metadata Harvesting) service"
+        },
+        "limits": {
+          "locator": "Modifications to terms of use",
+          "excerpt": "this site has the right to modify or replace the terms of use at any time at its discretion."
+        }
+      }
+    },
+    "SCIDB-WIDGETS": {
+      "url": "https://www.scidb.cn/help?p=widgets_component",
+      "effective_url": "https://www.scidb.cn/help?p=widgets_component",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:36:12+00:00",
+      "bytes": 833101,
+      "sha256": "9794cfb9820919a730f8a834a15bc056b96e0e9c4e6afb59995d7941d704ce49",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "中国科学院计算机网络信息中心 / ScienceDB",
+      "document_kind": "provider_help_embedded",
+      "edition": null,
+      "case_id": "CN-SCIDB",
+      "evidence_format": "html_embedded",
+      "snapshot_filename": "SCIDB-WIDGETS.bytes",
+      "anchors": {
+        "identifier_types": {
+          "locator": "组件介绍页 HTML 内嵌中文组件说明 identifer.description",
+          "excerpt": "数据集的标识，可以设置成 CSTR 或者 DOI（必选项）。"
+        }
+      }
+    },
+    "GEODATA-ABOUT": {
+      "url": "https://www.geodata.cn/aboutus.html",
+      "effective_url": "https://www.geodata.cn/aboutus.html",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:43+00:00",
+      "bytes": 95863,
+      "sha256": "14d7761df0c06ae7fa91bc02248118ac604bf8a8503d79f3a06dbf5c7dc58a5e",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "国家地球系统科学数据中心",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "CN-GEODATA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "GEODATA-ABOUT.bytes",
+      "anchors": {
+        "operator": {
+          "locator": "国家地球系统科学数据中心简介",
+          "excerpt": "依托中国科学院地理科学与资源研究所共享共建20余年"
+        },
+        "custody": {
+          "locator": "中心主要发展目标（1）",
+          "excerpt": "中心履行国家地球系统科学领域数据汇交、收集与保藏及开放共享服务职责"
+        },
+        "zones": {
+          "locator": "中心多层次加工段",
+          "excerpt": "圈层系统-学科分类-典型区域"
+        }
+      }
+    },
+    "GEODATA-HELP": {
+      "url": "https://www.geodata.cn/help/dataRetrieval.html",
+      "effective_url": "https://www.geodata.cn/help/dataRetrieval.html",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 57793,
+      "sha256": "9ef244a2f152d6bea6ed46b6bbb336f412548c718eb3b4bf56c1f485331b11a6",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "国家地球系统科学数据中心",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "CN-GEODATA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "GEODATA-HELP.bytes",
+      "anchors": {
+        "facets": {
+          "locator": "关键词检索、精确筛选条件",
+          "excerpt": "关键词筛选、时间范围筛选"
+        },
+        "delivery": {
+          "locator": "排序条件第4项",
+          "excerpt": "在线下载/离线申请"
+        },
+        "federation": {
+          "locator": "按分平台检索",
+          "excerpt": "选择【数据管理方】"
+        },
+        "updated": {
+          "locator": "排序条件",
+          "excerpt": "最新更新时间"
+        }
+      }
+    },
+    "ZENODO-DOI": {
+      "url": "https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/",
+      "effective_url": "https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 16493,
+      "sha256": "bba1328ba7405bd6a8028efa7d7299fba543da703eab92ad6a59a850329f6010",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "Zenodo / CERN",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "INT-ZENODO",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "ZENODO-DOI.bytes",
+      "anchors": {
+        "reserve": {
+          "locator": "Reserve a DOI",
+          "excerpt": "The reserved DOI can then be included in files"
+        },
+        "existing": {
+          "locator": "Use an existing DOI",
+          "excerpt": "If you already shared or uploaded your record to another repository or journal, you may already have a DOI."
+        }
+      }
+    },
+    "ZENODO-VERSION": {
+      "url": "https://help.zenodo.org/docs/deposit/manage-versions/",
+      "effective_url": "https://help.zenodo.org/docs/deposit/manage-versions/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:04+00:00",
+      "bytes": 16661,
+      "sha256": "a3b42284363ca2110d33e1b07909f647450fc2de00e624618ec9b818adb28ecb",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "Zenodo / CERN",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "INT-ZENODO",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "ZENODO-VERSION.bytes",
+      "anchors": {
+        "new": {
+          "locator": "Manage versions",
+          "excerpt": "separate metadata, files and persistent identifier, but it is linked to all previous and future versions."
+        },
+        "edit": {
+          "locator": "Edit metadata of previous version",
+          "excerpt": "Edit metadata of previous version"
+        }
+      }
+    },
+    "ZENODO-POLICY": {
+      "url": "https://about.zenodo.org/policies/",
+      "effective_url": "https://about.zenodo.org/policies/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:04+00:00",
+      "bytes": 16650,
+      "sha256": "18e0a54451152803056b2e65383b767164d09914676586c49efd49ddcf82499b",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "Zenodo / CERN",
+      "document_kind": "provider_policy",
+      "edition": null,
+      "case_id": "INT-ZENODO",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "ZENODO-POLICY.bytes",
+      "anchors": {
+        "access": {
+          "locator": "Access and Reuse, Access to data objects",
+          "excerpt": "Files may be deposited under closed, open, or embargoed access."
+        },
+        "reuse": {
+          "locator": "Access and Reuse, Use and re-use of data objects",
+          "excerpt": "Use and re-use is subject to the license under which the data objects were deposited."
+        },
+        "metadata": {
+          "locator": "Access and Reuse, Metadata access and reuse",
+          "excerpt": "Metadata is licensed under CC0, except for email addresses."
+        },
+        "formats": {
+          "locator": "Metadata types and sources",
+          "excerpt": "MARCXML, Dublin Core, and DataCite Metadata Schema"
+        },
+        "harvest": {
+          "locator": "Access and Reuse",
+          "excerpt": "All metadata is exported via OAI-PMH and can be harvested."
+        },
+        "tombstone": {
+          "locator": "Removal, Withdrawal",
+          "excerpt": "the reason for the withdrawal will be indicated on a tombstone page"
+        },
+        "fixity": {
+          "locator": "Longevity, Fixity and authenticity",
+          "excerpt": "All data files are stored along with a MD5 checksum of the file content."
+        },
+        "limitations": {
+          "locator": "Longevity, Functional preservation",
+          "excerpt": "Zenodo makes no promises of usability and understandability of deposited objects over time."
+        }
+      }
+    },
+    "ZENODO-INFRA": {
+      "url": "https://about.zenodo.org/infrastructure/",
+      "effective_url": "https://about.zenodo.org/infrastructure/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 22992,
+      "sha256": "e3e01e9e21f2575047ca5be8282403c2152d04b045ac380661f57c194cf2231b",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "Zenodo / CERN",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "INT-ZENODO",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "ZENODO-INFRA.bytes",
+      "anchors": {
+        "operator": {
+          "locator": "Overview",
+          "excerpt": "Organisationally Zenodo is embedded in the IT Department"
+        },
+        "continuity": {
+          "locator": "Storage and backup retention",
+          "excerpt": "The backup retention policy keeps the last 7 daily backups"
+        },
+        "metadata_internal": {
+          "locator": "Metadata storage",
+          "excerpt": "All changes to metadata records on Zenodo are versioned"
+        }
+      }
+    },
+    "PANGAEA-ABOUT": {
+      "url": "https://www.pangaea.de/about/",
+      "effective_url": "https://www.pangaea.de/about/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:05+00:00",
+      "bytes": 25995,
+      "sha256": "3368ad3ce7ac46bb564ebe5ba63d0e2bfd3d45b9ca2e66533b361caa2a8ab4c2",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "PANGAEA / AWI and MARUM",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "PANGAEA-ABOUT.bytes",
+      "anchors": {
+        "purpose": {
+          "locator": "Mission and Scope",
+          "excerpt": "operated as an Open Access library to archive, publish and distribute georeferenced data"
+        },
+        "assessment_link": {
+          "locator": "Certification",
+          "excerpt": "https://doi.org/10.34894/YWNXKE"
+        }
+      }
+    },
+    "PANGAEA-TERMS": {
+      "url": "https://www.pangaea.de/about/terms.php",
+      "effective_url": "https://www.pangaea.de/about/terms.php",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:40+00:00",
+      "bytes": 32015,
+      "sha256": "3ac64f70c4302c5d616c571f2b76b52fabd7d7c39d02479acb73ab62a37ed4c1",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "PANGAEA / AWI and MARUM",
+      "document_kind": "provider_policy",
+      "edition": null,
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "PANGAEA-TERMS.bytes",
+      "anchors": {
+        "discovery": {
+          "locator": "3.1.2 Data Discovery",
+          "excerpt": "PANGAEA provides an open access data portal"
+        },
+        "access": {
+          "locator": "3.1.1 Data Publication",
+          "excerpt": "A moratorium can be assigned to data so that access may be restricted"
+        },
+        "rights": {
+          "locator": "6.2 Creative Commons licenses",
+          "excerpt": "Creative Commons license CC0 for metadata and CC-BY for data."
+        },
+        "exception": {
+          "locator": "6.2 license exceptions",
+          "excerpt": "Exceptions have to be negotiated on an individual basis with PANGAEA."
+        }
+      }
+    },
+    "PANGAEA-PRESERVATION": {
+      "url": "https://www.pangaea.de/about/preservation.php",
+      "effective_url": "https://www.pangaea.de/about/preservation.php",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:41+00:00",
+      "bytes": 33091,
+      "sha256": "b56d56184664ee2d63ce2e432cbd6fe3d00459b8a45a239ecb2890d8ddc07edb",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "PANGAEA / AWI and MARUM",
+      "document_kind": "provider_policy",
+      "edition": null,
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "PANGAEA-PRESERVATION.bytes",
+      "anchors": {
+        "doi": {
+          "locator": "Versioning and Persistent Identifiers",
+          "excerpt": "Every published dataset is assigned a universally unique Digital Object Identifier (DOI) minted at DataCite."
+        },
+        "version": {
+          "locator": "Versioning and Persistent Identifiers",
+          "excerpt": "A new identifier is issued when a published dataset undergoes a substantive revision of data or metadata"
+        },
+        "minor": {
+          "locator": "Versioning and Persistent Identifiers",
+          "excerpt": "Minor editorial corrections that do not affect scientific content are applied without creating a new identifier."
+        },
+        "custody": {
+          "locator": "Principles / Custody Transfer and Decommissioning",
+          "excerpt": "for a minimum of ten years following any formal decommissioning"
+        },
+        "replica": {
+          "locator": "Off-Site Replica at MARUM",
+          "excerpt": "Full representations of tabular data publications"
+        },
+        "binary_scope": {
+          "locator": "Off-Site Replica at MARUM",
+          "excerpt": "Extension of the replica to include binary data files is under active development"
+        }
+      }
+    },
+    "PANGAEA-SERVICES": {
+      "url": "https://www.pangaea.de/about/services.php",
+      "effective_url": "https://www.pangaea.de/about/services.php",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 14316,
+      "sha256": "f7fcd22eb1d609389da118f632b496d083a87f49802368901910d172e33d651d",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "PANGAEA / AWI and MARUM",
+      "document_kind": "provider_service_description",
+      "edition": null,
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "PANGAEA-SERVICES.bytes",
+      "anchors": {
+        "harvest": {
+          "locator": "Interoperability and Services",
+          "excerpt": "OAI-PMH for metadata harvesting"
+        },
+        "schema": {
+          "locator": "Interoperability and Services",
+          "excerpt": "All PANGAEA datasets also ship with Schema.org/Dataset metadata."
+        }
+      }
+    },
+    "PANGAEA-CERTIFICATION": {
+      "url": "https://doi.org/10.34894/YWNXKE",
+      "effective_url": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/YWNXKE",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:35:07+00:00",
+      "bytes": 173858,
+      "sha256": "148da6b71643710d0f0331bed9f9186fa6c1c049cc7e406aec76d17afb8c2430",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "CoreTrustSeal collection / DataverseNL (DANS)",
+      "document_kind": "independent_assessment_record",
+      "edition": "DOI 10.34894/YWNXKE, Dataverse Version 1.0",
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "html_visible",
+      "snapshot_filename": "PANGAEA-CERTIFICATION.bytes",
+      "anchors": {
+        "assessment_identity": {
+          "locator": "Metadata, Dataset Persistent ID and Publication Date",
+          "excerpt": "Publication Date 2026-09-03"
+        },
+        "assessment_doc": {
+          "locator": "Title",
+          "excerpt": "CoreTrustSeal Requirements 2026-2028"
+        }
+      }
+    },
+    "PANGAEA-CERTIFICATION-PDF": {
+      "url": "https://dataverse.nl/api/access/datafile/673075",
+      "effective_url": "https://objectstore.surf.nl/store/10.34894/YWNXKE/1a06798cf20-d857db21dadf",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:36:13+00:00",
+      "bytes": 236677,
+      "sha256": "54d52fae7a631cf8808f252ffae341cc4a2074690ff530364de37b2fc9cf3d6b",
+      "exit_code": 0,
+      "error": null,
+      "redirect_query": "Ephemeral redirect query withheld. Reproduce using the stable requested URL.",
+      "publisher": "CoreTrustSeal Board",
+      "document_kind": "independent_assessment_report",
+      "edition": "CoreTrustSeal Requirements 2026-2028 (printed Requirements version field)",
+      "case_id": "INT-PANGAEA",
+      "evidence_format": "pdf_text",
+      "snapshot_filename": "PANGAEA-CERTIFICATION-PDF.bytes",
+      "anchors": {
+        "period": {
+          "locator": "PDF page 1, Assessment Information",
+          "excerpt": "Sept. 3, 2026 - 02 September 2029"
+        },
+        "requirements": {
+          "locator": "PDF page 1, Requirements version",
+          "excerpt": "Requirements version: CoreTrustSeal Requirements 2026-2028"
+        },
+        "review": {
+          "locator": "PDF page 1, assessor identification",
+          "excerpt": "CoreTrustSeal Board"
+        }
+      }
+    },
+    "DCAT3": {
+      "url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "effective_url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:05+00:00",
+      "bytes": 664822,
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "World Wide Web Consortium",
+      "document_kind": "technical_standard",
+      "edition": "W3C Recommendation 22 August 2024",
+      "case_id": null,
+      "evidence_format": "html_visible",
+      "snapshot_filename": "DCAT3.bytes",
+      "anchors": {
+        "distribution": {
+          "locator": "DCAT overview, Dataset/Distribution/DataService",
+          "excerpt": "represents an accessible form of a dataset such as a downloadable file."
+        },
+        "access": {
+          "locator": "Distribution, access rights",
+          "excerpt": "A rights statement that concerns how the distribution"
+        }
+      }
+    },
+    "DATACITE-VERSION": {
+      "url": "https://support.datacite.org/docs/versioning",
+      "effective_url": "https://support.datacite.org/docs/versioning",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:35:05+00:00",
+      "bytes": 362768,
+      "sha256": "db3369ae6609085130adc5911bcff7737d4f9fa012764d4feda00b2d22495ed9",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "DataCite",
+      "document_kind": "technical_guidance",
+      "edition": null,
+      "case_id": null,
+      "evidence_format": "html_visible",
+      "snapshot_filename": "DATACITE-VERSION.bytes",
+      "anchors": {
+        "minor": {
+          "locator": "Minor versions: Update DOI metadata",
+          "excerpt": "For minor content changes, a new version may be represented with the"
+        },
+        "major": {
+          "locator": "Major versions: Register a new DOI and add related identifiers",
+          "excerpt": "We recommend assigning a new DOI when there is a new major version"
+        },
+        "family": {
+          "locator": "HasVersion and IsVersionOf",
+          "excerpt": "HasVersion : Indicates A has a version B."
+        }
+      }
+    }
+  },
+  "other_attempts": {
+    "SCIDB-PUBLIC-ROOT": {
+      "url": "https://www.scidb.cn/en",
+      "effective_url": "https://www.scidb.cn/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:06+00:00",
+      "bytes": 861666,
+      "sha256": "4be9f4a82a676770c83e600bc07992690f03b46d4b92308bb134943e36bf57f9",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "Navigation only. The language path redirected to the Chinese root."
+    },
+    "SCIDB-CN-ROOT": {
+      "url": "https://www.scidb.cn/",
+      "effective_url": "https://www.scidb.cn/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:05+00:00",
+      "bytes": 861666,
+      "sha256": "80d68717ba4dca72e5e370246e9cb1b4ca538c57d80b04dff94992b1b080b2e3",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "Public help and Terms navigation only."
+    },
+    "SCIDB-CAST-DOCUMENT": {
+      "url": "https://www.csdata.org/",
+      "effective_url": "https://www.csdata.org/",
+      "status": 503,
+      "retrieved_at": "2026-12-10T18:34:05+00:00",
+      "bytes": 98,
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "Public journal site returned HTTP 503. The operator Terms supplied alternative service evidence."
+    },
+    "GEODATA-PUBLIC-ROOT": {
+      "url": "https://www.geodata.cn/",
+      "effective_url": "https://www.geodata.cn/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:08+00:00",
+      "bytes": 53924,
+      "sha256": "14a7821184d91866dff2b136554b67125c1cdfeee45a1b7907d547a4c1c5631f",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "Public about and help navigation only."
+    },
+    "ZENODO-VERSION-ALT": {
+      "url": "https://help.zenodo.org/docs/deposit/versions/",
+      "effective_url": "https://help.zenodo.org/docs/deposit/versions/",
+      "status": 404,
+      "retrieved_at": "2026-12-10T18:34:03+00:00",
+      "bytes": 9379,
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 404. The reachable Manage versions route is cited instead."
+    },
+    "PANGAEA-FAQ": {
+      "url": "https://www.pangaea.de/about/faq/",
+      "effective_url": "https://www.pangaea.de/about/faq/",
+      "status": 404,
+      "retrieved_at": "2026-12-10T18:34:05+00:00",
+      "bytes": 10212,
+      "sha256": "3cecd5303d22c29995473936ca70fbe2c68184c8180914a99e7d897ad5d9ebc5",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 404. The About navigation led to Preservation Plan and Terms of Use."
+    },
+    "PANGAEA-POLICY": {
+      "url": "https://www.pangaea.de/about/policies/",
+      "effective_url": "https://www.pangaea.de/about/policies/",
+      "status": 404,
+      "retrieved_at": "2026-12-10T18:34:04+00:00",
+      "bytes": 10232,
+      "sha256": "9ce84bed14a4980f9f5f0ea1c18a407931bef2bf2325caa9eca603db12693467",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 404. The About navigation led to Preservation Plan and Terms of Use."
+    },
+    "SCIDB-POLICY": {
+      "url": "https://www.scidb.cn/help?p=data_policy",
+      "effective_url": "https://www.scidb.cn/help?p=data_policy",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:41+00:00",
+      "bytes": 833101,
+      "sha256": "e52e6f51617e5b55528eca28c96b8a8d70afb467fdf906b73ef2669323731db5",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "The operator link returned HTTP 200 but the extracted document body held only the navigation shell; the accessible Terms of Service supports the narrower reuse statement."
+    },
+    "SCIDB-PUBLISH": {
+      "url": "https://www.scidb.cn/help?p=publishing_process",
+      "effective_url": "https://www.scidb.cn/help?p=publishing_process",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:41+00:00",
+      "bytes": 833101,
+      "sha256": "d24f388b69fa727363c2779ef3bc8ce429e3d2d8c9d72991a0a8f35d683e2e95",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 200 returned a navigation shell without a publishing workflow body. The introduction supports only a general change-traceability feature claim."
+    },
+    "SCIDB-OAI": {
+      "url": "https://www.scidb.cn/help?p=oai_pmh",
+      "effective_url": "https://www.scidb.cn/help?p=oai_pmh",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:34:42+00:00",
+      "bytes": 833101,
+      "sha256": "9a5570a7f39ffb22ef66d25742482e9e5127803fb4728e8ae0b20431eb7ace1f",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 200 returned a navigation shell. Public Terms of Service gives an OAI-PMH statement with scope."
+    },
+    "PANGAEA-PUBLISHER-PAPER": {
+      "url": "https://doi.org/10.1038/s41597-023-02269-x",
+      "effective_url": "https://www.nature.com/articles/s41597-023-02269-x",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:35:07+00:00",
+      "bytes": 313322,
+      "sha256": "694e198f681232423bb7dcdaa74d0f6b8ff8539461f45ec5d2f6f5182676e189",
+      "exit_code": 0,
+      "error": null,
+      "redirect_query": "Ephemeral redirect query withheld. Reproduce using the stable requested URL.",
+      "disposition": "Operator-authored publication considered for background; the provider terms and external assessment report are the evidence used."
+    },
+    "SCIDB-INFLUENCE": {
+      "url": "https://www.scidb.cn/about/influence",
+      "effective_url": "https://www.scidb.cn/about/influence",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:36:12+00:00",
+      "bytes": 833491,
+      "sha256": "0f7532092e0b63355c1aea425cc7e011a2a69b67b94dde867eb481861dff385e",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 200 supplied a navigation shell without independent accreditation text. No certification is claimed for this case."
+    },
+    "GEODATA-USAGE": {
+      "url": "https://www.geodata.cn/help/dataApply.html",
+      "effective_url": "https://www.geodata.cn/help/dataApply.html",
+      "status": 404,
+      "retrieved_at": "2026-12-10T18:36:15+00:00",
+      "bytes": 39049,
+      "sha256": "40a04efae231075c2d23929e9f1ad2c0569474ae21767ecddebd12af9b75600d",
+      "exit_code": 0,
+      "error": null,
+      "disposition": "HTTP 404. Public retrieval help documents the narrower online/offline distinction."
+    }
+  }
+}
