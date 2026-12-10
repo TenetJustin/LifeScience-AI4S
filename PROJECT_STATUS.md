@@ -25,6 +25,7 @@
 | [DECISIONS.md](DECISIONS.md) | 按时间累积的项目决策及生效范围 |
 | [TASK_TRACKER.json](TASK_TRACKER.json) | 逐项状态、证据和后续交接队列 |
 | [PROJECT_STATUS.md](PROJECT_STATUS.md) | 当前全局状态、下一项交接和阻塞 |
+| [交付路线图](08_governance/DELIVERY_ROADMAP.md) | 阶段流程图、剩余小任务和可并行工作 |
 
 后续从原始来源分支和提交定位接收材料，保留源版本、审查版和合并后的状态。未批准的节点定义和语义变更继续按候选记录。 [问题注册表](11_validation/issue_registry.json) · [证据存储清单](07_evidence/storage_manifest.json)
 
