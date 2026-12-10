@@ -36,4 +36,4 @@ A 给习惯按传统学科查找的科研人员提供入口。E 从研究对象�
 
 ## 执行与复跑
 
-`python -B 13_deliverables/interview/verify.py` 核验本问答的编号、文件引用与固定基线断言，结果存于 [验证回执](verification.json)。现场演练与用户质询另由 16.17 验收。
+`python -B 13_deliverables/interview/verify.py` 核验本问答的编号、文件引用与固定基线断言，结果存于 [验证回执](verification.json)。16.17 内部模拟另有实际答辩、独立评分与追问复验。 [模拟面试记录](mock_panel/README.md)

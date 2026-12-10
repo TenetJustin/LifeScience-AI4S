@@ -1,0 +1,72 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "task": "M1-SCI-03",
+  "mapping_index": 89,
+  "selected_case_count": 2,
+  "collection": {
+    "uuid": "d8844dbe-4b21-4643-b9ad-ac1ca15f964d",
+    "title": "United Kingdom Butterfly Monitoring Scheme (UKBMS) 1976-2024 data",
+    "metadata_url": "https://catalogue.ceh.ac.uk/documents/d8844dbe-4b21-4643-b9ad-ac1ca15f964d?format=json",
+    "shared_collection_proves_exact_file_lineage": false
+  },
+  "releases": [
+    {
+      "source_prefix": "COLLATED",
+      "uuid": "a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "year_label": 2024,
+      "catalogue_extent": "2024-01-01/2024-12-31",
+      "publisher_publication_date": "2025-12-18",
+      "datacite_structured_version": null,
+      "distribution_field_format": "text/csv",
+      "asset_role": "annual species-specific collated relative-abundance index across monitored sites",
+      "is_absolute_population_size": false,
+      "is_multispecies_composite": false,
+      "distribution_landing_url": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "content_zip": {"url": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip", "name": "a70d8b0b-0ef5-484e-8195-42bcfd818229.zip", "head_status": 200, "usage": "CSV data distribution wrapped in ZIP", "bytes": null, "digest": null},
+      "support_zip": {"url": "https://data-package.ceh.ac.uk/sd/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip", "name": "a70d8b0b-0ef5-484e-8195-42bcfd818229.zip", "head_status": 200, "usage": "separate supporting information", "bytes": null, "digest": null},
+      "internal_file_manifest_verified": false
+    },
+    {
+      "source_prefix": "TRENDS",
+      "uuid": "4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "year_label": 2024,
+      "catalogue_extent": "2024-01-01/2024-12-31",
+      "publisher_publication_date": "2025-12-17",
+      "datacite_structured_version": null,
+      "distribution_field_format": "text/csv",
+      "asset_role": "published trends for individual species derived from annual collated indices over documented time windows",
+      "is_absolute_population_size": false,
+      "is_multispecies_composite": false,
+      "distribution_landing_url": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "content_zip": {"url": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip", "name": "4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip", "head_status": 200, "usage": "CSV data distribution wrapped in ZIP", "bytes": null, "digest": null},
+      "support_zip": {"url": "https://data-package.ceh.ac.uk/sd/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip", "name": "4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip", "head_status": 200, "usage": "separate supporting information", "bytes": null, "digest": null},
+      "internal_file_manifest_verified": false
+    }
+  ],
+  "lineage_boundary": {
+    "source_document_reports": "EIDC trends metadata identifies per-species annually collated indices as input type. The EIDC collection and individual records cross-reference membership; no exact input release DOI or file checksum binds this pair.",
+    "exact_derivation_relation_verified": false,
+    "species_level_coverage_or_counts_verified": false,
+    "raw_observation_sources_replaced_by_indices": false
+  },
+  "authorization": {
+    "resource_specific_license": "Open Government Licence - UKBMS",
+    "terms_url": "https://eidc.ac.uk/licences/ogl-ukbms/plain",
+    "publisher_requires_complete_citation_including_doi": true,
+    "publisher_requires_derived_information_or_image_attribution": true,
+    "general_ogl_url_status": 403,
+    "archive_license_transfers_to_unobtained_raw_records": false,
+    "raw_data_request_form_required_per_publisher": true,
+    "application_submitted": false
+  },
+  "limits": {
+    "mapping_status": "same_local_conditions_candidate",
+    "g2": "open",
+    "data_payloads_fetched": 0,
+    "changes_to_historical_mappings": false,
+    "file_contents_or_exact_hashes_checked": false,
+    "formal_asset_admission": false
+  }
+}

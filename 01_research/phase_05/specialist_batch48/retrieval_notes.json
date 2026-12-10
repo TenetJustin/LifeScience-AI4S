@@ -1,0 +1,434 @@
+[
+  {
+    "source_id": "WEED-SAME-FIELD-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=observational+survey+weed+density+grain+yield+measured+individual+fields+farmland+weed+census+crop+yield+observational+survey&rows=6&select=DOI%2Ctitle%2Cabstract",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=observational+survey+weed+density+grain+yield+measured+individual+fields+farmland+weed+census+crop+yield+observational+survey&rows=6&select=DOI%2Ctitle%2Cabstract",
+    "http_status": 200,
+    "bytes": 7359,
+    "diagnostic": "",
+    "result": "限定田间题录多为设计比较，未当作自然观测配对。",
+    "substitute_anchor_ids": [
+      "B48-WEED-TIME"
+    ]
+  },
+  {
+    "source_id": "WEED-SAME-WINDOW-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22weed+density%22+AND+TITLE_ABS%3A%22crop+yield%22+AND+%28TITLE_ABS%3A%22observational%22+OR+TITLE_ABS%3A%22field+survey%22%29%29&format=json&pageSize=10",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22weed+density%22+AND+TITLE_ABS%3A%22crop+yield%22+AND+%28TITLE_ABS%3A%22observational%22+OR+TITLE_ABS%3A%22field+survey%22%29%29&format=json&pageSize=10",
+    "http_status": 200,
+    "bytes": 932,
+    "diagnostic": "",
+    "result": "限定摘要检索返回方法型条目，未取操作证据。",
+    "substitute_anchor_ids": [
+      "B48-WEED-TIME"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PATH-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=morphological+phylogeny+fossil+cladogram+patristic+distances+morphology+branch+length+Table+between+taxa+without+molecular&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=morphological+phylogeny+fossil+cladogram+patristic+distances+morphology+branch+length+Table+between+taxa+without+molecular&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1259,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-MICROFOSSIL-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22foraminiferal+taxonomy%22+OR+TITLE_ABS%3A%22foraminifera+of+the%22%29+AND+%28TITLE_ABS%3A%22illustrated%22+OR+TITLE_ABS%3A%22atlas%22+OR+TITLE_ABS%3A%22morphology%22%29+AND+OPEN_ACCESS%3AY&format=json&pageSize=9",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22foraminiferal+taxonomy%22+OR+TITLE_ABS%3A%22foraminifera+of+the%22%29+AND+%28TITLE_ABS%3A%22illustrated%22+OR+TITLE_ABS%3A%22atlas%22+OR+TITLE_ABS%3A%22morphology%22%29+AND+OPEN_ACCESS%3AY&format=json&pageSize=9",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "题录请求超时，改走精确 DOI 和本地原文核对。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "NEON-ECOOBS-PRODUCT",
+    "request_url": "https://data.neonscience.org/data-products/DP1.10058.001",
+    "effective_url": "https://data.neonscience.org/data-products/DP1.10058.001",
+    "http_status": 200,
+    "bytes": 54119,
+    "diagnostic": "",
+    "result": "官方产品为植物出现与覆盖观测，未定位农业实收配对。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "NEON-ECOOBS-DOCUMENT",
+    "request_url": "https://data.neonscience.org/api/v0/products/DP1.10058.001",
+    "effective_url": "https://data.neonscience.org/api/v0/products/DP1.10058.001",
+    "http_status": 200,
+    "bytes": 147099,
+    "diagnostic": "",
+    "result": "官方接口确认植物出现与覆盖产品身份，无该 DREQ 要求的田级收获响应。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "WEED-OBS-DIVERSITY-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=weed+species+diversity+grain+yield+organic+wheat+farmers+fields+weed+cover+crop+yield+survey+agricultural+landscape+field+observational+weed+abundance+and+crop+productivity&rows=9&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=weed+species+diversity+grain+yield+organic+wheat+farmers+fields+weed+cover+crop+yield+survey+agricultural+landscape+field+observational+weed+abundance+and+crop+productivity&rows=9&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1773,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "WEED-CROP-OBS-PMC",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22weed+diversity%22%5BTitle%5D+OR+%22weed+abundance%22%5BTitle%5D+OR+%22weed+communities%22%5BTitle%5D%29+AND+%28%22grain+yield%22%5BTitle%2FAbstract%5D+OR+%22crop+yield%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=10",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22weed+diversity%22%5BTitle%5D+OR+%22weed+abundance%22%5BTitle%5D+OR+%22weed+communities%22%5BTitle%5D%29+AND+%28%22grain+yield%22%5BTitle%2FAbstract%5D+OR+%22crop+yield%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=10",
+    "http_status": 200,
+    "bytes": 359,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-ILLUSTRATED-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=open+access+Fossil+planktonic+foraminifera+illustrated+taxonomy+type+specimens+specimen+size+scale+bar+taxonomic+revised+original+palaeontology&rows=8&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=open+access+Fossil+planktonic+foraminifera+illustrated+taxonomy+type+specimens+specimen+size+scale+bar+taxonomic+revised+original+palaeontology&rows=8&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1612,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "GEOSLAYER-IPCC-ATLAS",
+    "request_url": "https://www.ipcc.ch/report/ar6/wg1/chapter/atlas/",
+    "effective_url": "https://www.ipcc.ch/report/ar6/wg1/chapter/atlas/",
+    "http_status": 200,
+    "bytes": 1614307,
+    "diagnostic": "",
+    "result": "原档案说明联合气候层，未开发为本批 DREQ 或多一级边界证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-TAXONOMY"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-LEAF-PATH-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=fossil+leaf+morphometric+patristic+distances+published+matrix+morphological+phylogeny+patristic&rows=8&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=fossil+leaf+morphometric+patristic+distances+published+matrix+morphological+phylogeny+patristic&rows=8&select=DOI%2Ctitle",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "题录返回 429，未核得固定树上的形态路径距离。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-TAXONOMY"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MIKROTAX-TAXON",
+    "request_url": "https://www.mikrotax.org/pforams/cenozoic/Globigerina_bulloides",
+    "effective_url": "https://www.mikrotax.org/pforams/cenozoic/Globigerina_bulloides",
+    "http_status": 200,
+    "bytes": 193630,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "WEED-OBS-PMC-SUMMARY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12897063%2C12456788%2C11272534%2C5323402&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12897063%2C12456788%2C11272534%2C5323402&retmode=json",
+    "http_status": 200,
+    "bytes": 3273,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "FORAM-JURASSIC-PMC-IDENTITY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1186%2Fs13358-020-00214-8%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1186%2Fs13358-020-00214-8%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 355,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-DISTANCE-ARTICLE",
+    "request_url": "https://peerj.com/articles/3200/",
+    "effective_url": "https://peerj.com/articles/3200/",
+    "http_status": 403,
+    "bytes": 5793,
+    "diagnostic": "",
+    "result": "出版方原文入口返回 403，未把题录中的形态距离当作枝长。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-TAXONOMY"
+    ]
+  },
+  {
+    "source_id": "FORAM-MIOCENE-DOI-META",
+    "request_url": "https://api.crossref.org/works/10.1080/14772019.2021.1991500",
+    "effective_url": "https://api.crossref.org/works/10.1080/14772019.2021.1991500",
+    "http_status": 200,
+    "bytes": 14119,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "WEST-AFRICAN-YIELD-GAP-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=rice+yield+gap+weed+infestation+weed+density+actual+farmers+fields+observational+surveys+yield+constraints+field+survey+West+Africa&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=rice+yield+gap+weed+infestation+weed+density+actual+farmers+fields+observational+surveys+yield+constraints+field+survey+West+Africa&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1247,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "WHEAT-YIELD-GAP-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=wheat+grain+yield+weed+infestation+farmers+fields+survey+yield+limiting+factors+field+observation+commercial+fields+without+treatments+density&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=wheat+grain+yield+weed+infestation+farmers+fields+survey+yield+limiting+factors+field+observation+commercial+fields+without+treatments+density&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1179,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "WEED-ON-FARM-FRENCH-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=on-farm+survey+crop+yield+weed+abundance+France+winter+wheat+landscape+organic+actual+yield+weeds+spontaneous+weed+density+observational+published+study&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=on-farm+survey+crop+yield+weed+abundance+France+winter+wheat+landscape+organic+actual+yield+weeds+spontaneous+weed+density+observational+published+study&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1260,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "WEED-DIVERSITY-DIRECT-PMC",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272534/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272534/",
+    "http_status": 200,
+    "bytes": 216906,
+    "diagnostic": "",
+    "result": "原著同时设立了实验性比较，本批可验证范围仅由商业生产田观察原著支持。",
+    "substitute_anchor_ids": [
+      "B48-WEED-TIME"
+    ]
+  },
+  {
+    "source_id": "PLOT-LOSS-LONG-TERM-DIRECT-PMC",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5323402/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5323402/",
+    "http_status": 200,
+    "bytes": 222099,
+    "diagnostic": "",
+    "result": "原著为长期实验，不作为自然被动田块配对的证据。",
+    "substitute_anchor_ids": [
+      "B48-WEED-TIME"
+    ]
+  },
+  {
+    "source_id": "BIODIVERSITY-LAND-CLIMATE-ATLAS",
+    "request_url": "https://www.ipbes.net/assessment-reports/land-degradation-and-restoration",
+    "effective_url": "https://www.ipbes.net/assessment-reports/land-degradation-and-restoration",
+    "http_status": 403,
+    "bytes": 4830,
+    "diagnostic": "",
+    "result": "入口返回 403，未读取原材料。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-TAXONOMY"
+    ]
+  },
+  {
+    "source_id": "OILSEED-OBS-FIELD-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1051/agro:2008026",
+    "effective_url": "https://api.crossref.org/works/10.1051/agro:2008026",
+    "http_status": 200,
+    "bytes": 20590,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "OILSEED-FIELD-HAL-INDEX",
+    "request_url": "https://api.archives-ouvertes.fr/search/?q=doiId_s%3A%2210.1051%2Fagro%3A2008026%22&fl=halId_s%2Ctitle_s%2Curi_s%2Cabstract_s%2CfileMain_s&rows=3",
+    "effective_url": "https://api.archives-ouvertes.fr/search/?q=doiId_s%3A%2210.1051%2Fagro%3A2008026%22&fl=halId_s%2Ctitle_s%2Curi_s%2Cabstract_s%2CfileMain_s&rows=3",
+    "http_status": 200,
+    "bytes": 116,
+    "diagnostic": "",
+    "result": "HAL 精确 DOI 查询无同条记录，使用实际可读的出版方摘要。",
+    "substitute_anchor_ids": [
+      "B48-WEED-OILSEED"
+    ]
+  },
+  {
+    "source_id": "IVORY-COAST-PRIMARY-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1016/j.fcr.2021.108209",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.fcr.2021.108209",
+    "http_status": 200,
+    "bytes": 26492,
+    "diagnostic": "",
+    "result": "限定书目或摘要线索不证明自然同田配对；改用可读原文和同研究固定发布。",
+    "substitute_anchor_ids": [
+      "B48-WEED-PAIR"
+    ]
+  },
+  {
+    "source_id": "OILSEED-EDP-PRIMARY",
+    "request_url": "https://www.agronomy-journal.org/articles/agro/full_html/2009/03/a8026/a8026.html",
+    "effective_url": "https://www.agronomy-journal.org/articles/agro/full_html/2009/03/a8026/a8026.html",
+    "http_status": 403,
+    "bytes": 780,
+    "diagnostic": "",
+    "result": "旧全文入口返回 403，未读取全文。",
+    "substitute_anchor_ids": [
+      "B48-WEED-OILSEED"
+    ]
+  },
+  {
+    "source_id": "OILSEED-EDP-ABSTRACT",
+    "request_url": "https://www.agronomy-journal.org/articles/agro/abs/2009/03/a8026/a8026.html",
+    "effective_url": "https://www.agronomy-journal.org/articles/agro/abs/2009/03/a8026/a8026.html",
+    "http_status": 403,
+    "bytes": 780,
+    "diagnostic": "",
+    "result": "旧摘要入口返回 403，摘要以正向 DOI 跳转所得原发布记录为准。",
+    "substitute_anchor_ids": [
+      "B48-WEED-OILSEED"
+    ]
+  },
+  {
+    "source_id": "SNAP-BEAN-REPOSITORY-METADATA",
+    "request_url": "https://api.figshare.com/v2/articles?resource_doi=10.1371/journal.pone.0332925",
+    "effective_url": "https://api.figshare.com/v2/articles?resource_doi=10.1371/journal.pone.0332925",
+    "http_status": 200,
+    "bytes": 7636,
+    "diagnostic": "",
+    "result": "出版方资源 DOI 枚举定位所需附件，引用正式固定版本而非多成员根清单。",
+    "substitute_anchor_ids": [
+      "B48-WEED-ARCHIVE"
+    ]
+  },
+  {
+    "source_id": "SNAP-BEAN-S1-VERSION-INDEX",
+    "request_url": "https://api.figshare.com/v2/articles/30191052/versions",
+    "effective_url": "https://api.figshare.com/v2/articles/30191052/versions",
+    "http_status": 200,
+    "bytes": 83,
+    "diagnostic": "",
+    "result": "版本索引确认版本 1，随后单独核对同版附件元数据和发布者哈希。",
+    "substitute_anchor_ids": [
+      "B48-WEED-ARCHIVE"
+    ]
+  },
+  {
+    "source_id": "JURASSIC-MICROTAX-ARTICLE",
+    "request_url": "https://www.mikrotax.org/pforams/mesozoic/Praegubkinella_turgescens",
+    "effective_url": "https://www.mikrotax.org/pforams/mesozoic/Praegubkinella_turgescens",
+    "http_status": 200,
+    "bytes": 852,
+    "diagnostic": "",
+    "result": "备选索引未取得匹配的成像定标或同发表资产范围，仅采用出版社原著。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-TAXONOMY"
+    ]
+  },
+  {
+    "source_id": "MICROFOSSIL-IMAGE-ARCHIVE-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=3D+morphology+planktonic+foraminifera+fossil+X-ray+tomography+calibrated+dataset+palaeontological+morphology+taxonomic+type+specimens+public&rows=6&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=3D+morphology+planktonic+foraminifera+fossil+X-ray+tomography+calibrated+dataset+palaeontological+morphology+taxonomic+type+specimens+public&rows=6&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1192,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FORAM-PANGAEA-OBS-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=PANGAEA+foraminiferal+test+size+sediment+fossil+imaging+microCT+scale+planktonic+foraminifera+specimen+archive&rows=6&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=PANGAEA+foraminiferal+test+size+sediment+fossil+imaging+microCT+scale+planktonic+foraminifera+specimen+archive&rows=6&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 993,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-IMAGE-PEERJ-IDENTITY",
+    "request_url": "https://api.crossref.org/works/10.7717/peerj.21437",
+    "effective_url": "https://api.crossref.org/works/10.7717/peerj.21437",
+    "http_status": 200,
+    "bytes": 34604,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-IMAGE-PEERJ-PMC-IDENTITY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.7717%2Fpeerj.21437%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.7717%2Fpeerj.21437%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 258,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-TAXON-SIZE-OGS",
+    "request_url": "https://api.crossref.org/works/10.2113/gsjfr.25.1.24",
+    "effective_url": "https://api.crossref.org/works/10.2113/gsjfr.25.1.24",
+    "http_status": 200,
+    "bytes": 1800,
+    "diagnostic": "",
+    "result": "书目或索引线索，仅用于定位；未将题录当作实际尺度、图像身份或分类证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-SCALE"
+    ]
+  },
+  {
+    "source_id": "FORAM-ZENODO-V2-DATACITE",
+    "request_url": "https://api.datacite.org/dois/10.5281/zenodo.18310748",
+    "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.18310748",
+    "http_status": 200,
+    "bytes": 18427,
+    "diagnostic": "",
+    "result": "注册方 DOI 交叉检查归档身份，采用 Zenodo 固定版响应作正式证据。",
+    "substitute_anchor_ids": [
+      "B48-FORAM-ARCHIVE"
+    ]
+  }
+]

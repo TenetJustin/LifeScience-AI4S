@@ -186,3 +186,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch22.json) · [第 89 条种群动态原证](../02_taxonomy/science_review/g2_batch27/source_receipts.json) · [Salish 与 OISST 独立发行原证](../11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json) · [第 46 批范围原证](../01_research/phase_05/specialist_batch46/evidence_receipts.json) · [第 47 批范围原证](../01_research/phase_05/specialist_batch47/evidence_receipts.json)
 
 [参考资料、原件和日志索引](../13_deliverables/report/evidence_and_logs/index.json) · [内部报告一致性基线](../11_validation/audit_reports/report_consistency_next/verification.json) · [三类引用修订复核](../11_validation/audit_reports/report_consistency_next/correction_recheck.json) · [AI 科研发展原证与范围](../11_validation/audit_reports/phase04_development_next/evidence.json)
+
+## 物种清查、虚拟器官方法与模拟质询
+
+[本轮证据索引及回执哈希](governance/autonomous_batch23.json) · [第 84 条清查与性状参考原证](../02_taxonomy/science_review/g2_batch28/source_receipts.json) · [UKBMS 分发与版本原证](../11_validation/audit_reports/g2_asset_identity_batch24/source_receipts.json) · [第 48 批范围原证](../01_research/phase_05/specialist_batch48/evidence_receipts.json) · [第 49 批范围原证](../01_research/phase_05/specialist_batch49/evidence_receipts.json)
+
+[虚拟器官模型研究原证](../11_validation/audit_reports/phase04_virtual_organs_next/evidence.json) · [模拟质询独立意见](../13_deliverables/interview/mock_panel/reviewer.json) · [模拟质询复验](../13_deliverables/interview/mock_panel/verification.json)

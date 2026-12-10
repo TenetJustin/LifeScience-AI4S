@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "RED-CELL-DM",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22erythrocyte%20deformability%22%20AND%20TITLE_ABS%3A%22type%202%20diabetes%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T20:07:59+00:00",
+    "error": "The read operation timed out",
+    "result": "首轮糖尿病红细胞索引读取超时，使用能够实际获取的原文核对机械响应。",
+    "substitute_anchor_ids": [
+      "RBC-SINGLE-DI",
+      "RBC-ELONGATION"
+    ]
+  },
+  {
+    "source_id": "RED-CELL-SECOND-DOI",
+    "url": "https://doi.org/10.1016/j.diabet.2016.04.008",
+    "retrieved_at": "2026-12-10T20:09:00+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "候选临床对照原文的出版方请求通过网络隧道时返回 HTTP 403，采用已实际取得的独立原文替代。",
+    "substitute_anchor_ids": [
+      "RBC-OUTPATIENT",
+      "RBC-CURVE"
+    ]
+  },
+  {
+    "source_id": "CONE-SEGMENT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22outer%20segment%20length%22%20AND%20TITLE_ABS%3A%22individual%20cones%22%20AND%20TITLE_ABS%3A%22optical%20coherence%20tomography%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T20:07:59+00:00",
+    "error": "The read operation timed out",
+    "result": "活体锥细胞区段索引读取超时，改由可取得的原文核对单细胞和物理标尺。",
+    "substitute_anchor_ids": [
+      "CONE-TARGET",
+      "CONE-SCALE"
+    ]
+  },
+  {
+    "source_id": "CONE-LENGTH-RECENT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE_ABS%3A%22outer%20segment%20length%22%20AND%20TITLE_ABS%3A%22single%20photoreceptor%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T20:09:21+00:00",
+    "error": "The read operation timed out",
+    "result": "眼科定位检索索引读取超时，改用完整原文而非题录确定同细胞的轴向位置。",
+    "substitute_anchor_ids": [
+      "CONE-3D",
+      "CONE-DISTANCES"
+    ]
+  },
+  {
+    "source_id": "CONE-INNER-DOI",
+    "url": "https://doi.org/10.1167/iovs.67.10.47",
+    "retrieved_at": "2026-12-10T20:10:06+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "备选原文 DOI 返回 HTTP 403。实际单细胞轴向位置证据来自已核实的独立全文。",
+    "substitute_anchor_ids": [
+      "CONE-DISTANCES",
+      "CONE-UNCERTAINTY"
+    ]
+  }
+]

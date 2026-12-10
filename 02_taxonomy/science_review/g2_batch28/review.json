@@ -1,0 +1,175 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "mapping": 84,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 84,
+    "a": "A06.01.03",
+    "e": "E02.01.01.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "AN",
+    "scope_condition": "若E接受无物种级记录的群体汇总而A仅物种单元，则A较窄；若两轨仅可追溯物种清查则改CE。",
+    "source_comment": 7588313421,
+    "proposed_relation": "narrower_than_candidate",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "以物种为可追溯观察单元的多样性清查及性状特征汇编。",
+        "candidate_inclusion": "以物种为可追溯观察单元的多样性清查及性状特征汇编。",
+        "candidate_exclusion": "直接解释环境关系、自然种群变化或训练模型评分的研究。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.01",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "以群体或物种身份汇总的生物多样性清查与多类群性状参考记录。",
+        "candidate_inclusion": "以群体或物种身份汇总的生物多样性清查与多类群性状参考记录。",
+        "candidate_exclusion": "单一生命机制、自然互作关系解释、或以模型识别评分为目标的发布。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.01.01",
+        "E02.01",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "WCVP_FROZEN_CHECKLIST",
+      "role": "taxonomic_inventory_reference",
+      "doi": "10.48580/d4dz.v246",
+      "version_label": "2026-12-02",
+      "repository_import_id": "246",
+      "taxonomy_resolution": "species_identity_and_related_taxonomic_names",
+      "source_ids": [
+        "WCVP_CHECKLIST_FROZEN",
+        "WCVP_CHECKLIST_FULL",
+        "WCVP_NATIVE_REGISTRY",
+        "WCVP_PAPER",
+        "WCVP_PUBLISHER_EDIT10"
+      ],
+      "candidate_paths": [
+        "A06.01.03",
+        "E02.01.01.03"
+      ],
+      "e_exclusive_verified": false,
+      "limits": "清查可作为物种身份可追溯的证据。不同仓储版本登记分开，未逐项验证全名录或全部异名和分类阶元。"
+    },
+    {
+      "id": "GWDD_V22_REFERENCE_AND_MEASUREMENTS",
+      "role": "species_trait_reference_and_individual_observations",
+      "doi": "10.5281/zenodo.20815517",
+      "version_label": "v2.2 (with metadata)",
+      "taxonomy_resolution": "mixed_individual_and_species",
+      "source_ids": [
+        "GWDD_VERSION_22",
+        "GWDD_VERSION_NATIVE"
+      ],
+      "candidate_paths": [
+        "A06.01.03",
+        "E02.01.01.03"
+      ],
+      "e_exclusive_verified": false,
+      "limits": "只支持资料按物种汇编的参考科学用途候选。个体测量、发表的物种参考值与估计值不能当成同一观察单位；未查边界子表的独立性。"
+    },
+    {
+      "id": "WCVP_STANDARDISED_GEOGRAPHIC_OCCURRENCE",
+      "role": "species_occurrence_archive",
+      "doi": "10.5281/zenodo.24733222",
+      "version_label": "1.0.0",
+      "taxonomy_resolution": "species_identity_as_classification_axis",
+      "source_ids": [
+        "WCVP_OCCURRENCES_RELEASE",
+        "WCVP_OCCURRENCES_NATIVE",
+        "WCVP_OCCURRENCES_GBIF"
+      ],
+      "candidate_paths": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "e_exclusive_verified": false,
+      "limits": "已定位独立发布的地点出现资料。尽管记录可追溯到物种，主交付为出现和空间分布，不成为物种清查参考。"
+    },
+    {
+      "id": "RICHNESS_RASTER_IN_MIXED_V2_ARCHIVE",
+      "role": "aggregated_richness_model_component",
+      "doi": "10.5061/dryad.cjsxksn28",
+      "version_label": "2",
+      "taxonomy_resolution": "cell_level_richness_output_not_species_roster",
+      "source_ids": [
+        "RICHNESS_ARCHIVE_DOI"
+      ],
+      "candidate_paths": [],
+      "e_exclusive_verified": false,
+      "limits": "已定位混合研究档案及作为模型输出的栅格角色。该输出的丰富度总数不提供物种名单。无法由原样地数据自动传给栅格独立资产身份。E是否纳入这类汇总仍未知。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "TRACEABLE_SPECIES_CHECKLIST",
+      "scope": "species_checklist",
+      "release_fixed": true,
+      "expected": "local_shared_scope_candidate"
+    },
+    {
+      "id": "SPECIES_ASSOCIATED_TRAIT_REFERENCE",
+      "scope": "species_trait_reference",
+      "release_fixed": true,
+      "expected": "local_shared_scope_candidate"
+    },
+    {
+      "id": "INDIVIDUAL_TRAIT_ONLY",
+      "scope": "individual_observations",
+      "release_fixed": true,
+      "expected": "hold_species_reference_role"
+    },
+    {
+      "id": "NAMED_GROUP_SUMMARY_NO_SPECIES_LINK",
+      "scope": "group_summary_without_taxon_link",
+      "release_fixed": true,
+      "expected": "hold_e_admission"
+    },
+    {
+      "id": "RICHNESS_CELL_COUNTS",
+      "scope": "aggregated_model_output",
+      "release_fixed": true,
+      "expected": "separate_model_component"
+    },
+    {
+      "id": "GEOGRAPHIC_OCCURRENCES_WITH_NAMES",
+      "scope": "spatial_occurrence",
+      "release_fixed": true,
+      "expected": "distribution_role_separate"
+    },
+    {
+      "id": "HYPOTHETIC_E_EXCLUSIVE_WITNESS",
+      "scope": "hypothetical_e_extra",
+      "release_fixed": true,
+      "expected": "direction_needs_a_containment"
+    },
+    {
+      "id": "NO_RELEASE_IDENTITY",
+      "scope": "species_checklist",
+      "release_fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "open": [
+    "A 项原规则的物种可追溯要求明确，E 的群体/类群汇总入围条件没有定型。还缺真实 E 入围而 A 排除的案例和 A 整体在 E 内的包含性证据。",
+    "有物种可定位的角色边界已有归档原证，未读取任何观测、坐标、性状值或栅格细节。",
+    "各主关联来自登记。本轮没有证明导入数据逐行一致、名录绝对完整或模型输出可以逆解并恢复物种列表。"
+  ]
+}

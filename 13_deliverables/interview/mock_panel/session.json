@@ -1,0 +1,84 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "task": "16.17",
+  "scope": "internal_codex_mock_interview",
+  "participants": {
+    "respondent": "codex_primary",
+    "interviewer": "codex_quality_preflight",
+    "project_owner_participated": false
+  },
+  "exchanges": [
+    {
+      "id": "Q1",
+      "round": 1,
+      "question": "你收到一个只标注 GeoLifeCLEF、同时提到竞赛测试与生态观测的交付记录。面向生态学检索与研究评测两个用途，你会怎样分别在 A/E 保留一个主归属并处理相关入口？哪些上下文改变你的取舍，什么状态会让你暂缓填主分类？",
+      "answer": "先定位实际发布。若是 GeoLifeCLEF 2024 竞赛交付，候选主归 A10.04.02 / E06.03.01.02。生态检索用物种分布主题和相关链接查回该包。独立地理出现记录如能定位其发行，按 A06.03.03 / E02.02.01.03 另行编目。每轨在给定版本一个主归，查询用途只影响发现入口。同名混合说明且无法绑定实际文件、主要输出或版本时，两轨主值待证。见 02_taxonomy/m1/stress_review.json P03-18 的 m1。",
+      "evidence": [
+        {"path": "02_taxonomy/m1/stress_review.json", "locator": "P03-18, primary_a and primary_e"}
+      ]
+    },
+    {
+      "id": "Q2",
+      "round": 1,
+      "question": "仍用第 1 题。发布页面出现比赛说明和生态科学数据链接。要把它编为两条独立资产，你要求哪些最少的发布、版本、文件或直接交付证据？如果实际只有同一比赛包里的参与任务说明与其输入文件，你会怎样记录资产范围和关系，如何向用户解释计数？",
+      "answer": "两条独立资产各要有发布者可解析的资产标识、固定发行或同等版本证据、所辖文件或正式交付清单，并能证实出现记录与竞赛有独立交付范围。稳定组件标识有帮助，但需核独立使用与发布的证据。只有赛题和输入时计一个竞赛包，文件按 hasPart/输入角色登记。确证独立引用后才加资产间复用关系。资产计数按实际资产标识去重，版本、组件分列。见 P03-18 和 11_validation/audit_reports/dataset_identity_review_next/README.md。",
+      "evidence": [
+        {"path": "02_taxonomy/m1/stress_review.json", "locator": "P03-18, m1_reason"},
+        {"path": "11_validation/audit_reports/dataset_identity_review_next/README.md", "locator": "新定位的组件缺口"}
+      ]
+    },
+    {
+      "id": "Q3",
+      "round": 1,
+      "question": "若两个 A/E 末端名称相近，跨轨匹配模型预测为高置信等价，而正文只能证明观测单位相同且研究目标、纳排范围不同，你如何在报告和机器记录中保留模型判断、证据、实质关系和待审条件？请给可以推翻你裁定的最小反证。",
+      "answer": "单位相同支持共同的观测语义，仍不足以选定两侧覆盖范围的映射关系。保留模型等价建议、概率、模型及输入版本，独立保存原文定位、纳排差异和审查状态；正式关系留待证。若能找到同一固定发行实际同时满足两边纳排，可支持局部重叠候选。若要支持等价，最少需权威适用范围补充说明消解目前差异，并逐侧通过同一边界反例核验。见 02_taxonomy/science_review/g2_batch17/README.md 第224条。",
+      "evidence": [
+        {"path": "02_taxonomy/science_review/g2_batch17/README.md", "locator": "第 224 条跨轨综合科学图谱映射复核"}
+      ]
+    },
+    {
+      "id": "Q4",
+      "round": 1,
+      "question": "若一份引用在公开 Git 中无法打开，外置证据清单只有定位、版本与哈希，同时目录显示某固定发行可访问，怎样分别判断原证可回查性、公开再分发及特定 AI 训练用途？在权利字段仍未知时，你会允许什么输出、必须保留什么阻塞？",
+      "answer": "外置登记的哈希只用来核对获准取得的具体原件。公开目录与 HEAD 成功各有可见范围。对每个实际文件或副本，按权利来源、发布时间/副本取得、主体和用途分别核对再分发和训练。未知时可保留可公开的元数据、定位与缺证说明，暂停该副本的正文再发布及指定训练，记录待确认条款和有权确认的发布者。见 07_evidence/storage_manifest.json 与 11_validation/audit_reports/rights_scope_independent_next/README.md 的 NEON 与 WorldCover 例。",
+      "evidence": [
+        {"path": "07_evidence/storage_manifest.json", "locator": "external_evidence"},
+        {"path": "11_validation/audit_reports/rights_scope_independent_next/README.md", "locator": "NEON 植被出现及盖度 RELEASE-2026"},
+        {"path": "11_validation/audit_reports/rights_scope_independent_next/README.md", "locator": "ESA WorldCover 2021 v200"}
+      ]
+    },
+    {
+      "id": "Q5",
+      "round": 1,
+      "question": "你作为主执行 Agent 接收当前交付，请指定一项能自证成功的复跑命令、应核对的结果和它的适用限度。若复跑成功，你如何独立判定 G2、G3 或 G5 仍欠哪些证据？请在固定提交中定位当前关卡及正式发布状态。",
+      "answer": "在仓库根目录运行 set -o pipefail; python -B 09_scripts/validators/verify.py --repository，预期 pass_with_external_evidence，基线任务 256、238 条中心证据，220 条原件仅为外置。脚本核的是结构、登记与仓库内可用原件。TASK_TRACKER.json#/gates 的 G1 已通过、G2–G5 开放，04_standards/m1/formal_classification_registry.json#/publications 为空。G2 需要 A/E 科学边界和独立类型准入，G3 需合规真实试点、使用和复验结果，G5 需 G4 后正式材料、完整性及发布审查。最终接收由项目负责人保留。见 08_governance/GATE_AUTHORITY.md 和 MASTER_PLAN.md 阶段依赖。",
+      "evidence": [
+        {"path": "09_scripts/validators/verify.py", "locator": "pass_with_external_evidence"},
+        {"path": "TASK_TRACKER.json", "locator": "gates"},
+        {"path": "04_standards/m1/formal_classification_registry.json", "locator": "publications"},
+        {"path": "08_governance/GATE_AUTHORITY.md", "locator": "关卡判定"},
+        {"path": "MASTER_PLAN.md", "locator": "G4 验收"}
+      ]
+    },
+    {
+      "id": "F1",
+      "round": 2,
+      "question": "GeoLifeCLEF 既有竞赛发行下，一个生态观测文件有稳定而可直接下载的 URL 和哈希，但发布者只把它列为同版赛包输入，并未声明独立产品、发行或关闭任务依赖。请二选一给资产计数，并分别指定关系角色、公开主分类输出，以及一条真正足以改变裁决的证据。若前答中的 hasPart 无对应候选字段，也请说明机器记录实际可回落到哪一层。",
+      "answer": "计一个竞赛资产。该文件按同版赛包的输入分发记录，稳定 URL 与摘要用来定位这个分发。第一轮的 hasPart 是概念称呼，M1 候选合同没有这个关系字段。实际落到母记录的 distributions[]，以 key/kind/url/scope 记录分发和输入角色，哈希随同获取证据存放。A10.04.02/E06.03.01.02 是竞赛的内部候选，每轨正式主号当前均为空，公开题录可提供主题发现入口。若发布方之后给出独立的可定位发行和文件清单，明确直接交付为可独立使用的生态发生记录，才进入单独计数与生态候选。见 01_research/phase_07a/m1/dataset.schema.json#/properties/distributions 和项目候选注册表。",
+      "evidence": [
+        {"path": "01_research/phase_07a/m1/dataset.schema.json", "locator": "/properties/distributions"},
+        {"path": "04_standards/m1/formal_classification_registry.json", "locator": "/publications"}
+      ]
+    },
+    {
+      "id": "F2",
+      "round": 2,
+      "question": "对第224条假设资产，同一固定发行可满足两轨的纳排，另有仅满足 A 的稳定反例，E 独有样本未找到。请精确说明这组材料能排除哪种关系、尚不能区分什么，如何登记候选与最小下一条反证；同时说明在第224条真实资料上还必须核查哪个条件。",
+      "answer": "以已核纳排为集合，一个共同发行证明交集非空，一个 A 独有发行排除等价，也排除 A 为 E 的子集。E 真包含于 A 与两侧各有独有范围的真部分重叠仍无法区分。某项尚未发现应保留为未证。候选记录分别保存两个证据和可行关系，正式关系留空。最小下一条反证是同条件下一个确证 E 独有的固定发行，把 E⊂A 也排除，从而支持真部分重叠。若要确认 E⊂A，需要证明 E 全范围受 A 覆盖，继续穷举无反例不足以确认。真实第224条仍要在同一个固定发行分别核各轨至少两个一级主题、实质事实关系，且检查按域拆分后稳定关联能否恢复共同科学用途。见 02_taxonomy/science_review/g2_batch17/README.md。",
+      "evidence": [
+        {"path": "02_taxonomy/science_review/g2_batch17/README.md", "locator": "按领域拆分后"},
+        {"path": "02_taxonomy/science_review/g2_batch17/review.json", "locator": "overlap_candidate"}
+      ]
+    }
+  ]
+}

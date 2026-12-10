@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "task": "16.17",
+  "fixed_git_baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "scope": "两名 Codex 角色进行的两轮内部模拟。一方实际答辩，独立评审方逐项回查固定 Git 原证和复跑。",
+  "respondent_transcript": "session.json",
+  "project_owner_participated": false,
+  "recruiter_participated": false,
+  "rubric": {
+    "0": "没有可审查的判断或证据。",
+    "1": "提出正确区分，但缺少定位或可操作判断。",
+    "2": "主判断有证，仍有足以影响裁决的验证条件缺口。",
+    "3": "范围、判断、证据及执行条件均明确，能够核对示例或反例。"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "score": 13,
+      "maximum": 15,
+      "reviews": [
+        {
+          "id": "Q1",
+          "question": "你收到一个只标注 GeoLifeCLEF、同时提到竞赛测试与生态观测的交付记录。面向生态学检索与研究评测两个用途，你会怎样分别在 A/E 保留一个主归属并处理相关入口？哪些上下文改变你的取舍，什么状态会让你暂缓填主分类？",
+          "score": 3,
+          "reason": "两种用途影响发现入口。真实发行、主要输出及当前入库版本决定候选归属，不确定时保留待证。P03-18 输出与答复给出的两套候选路径一致，M1-R03 区分独立评测和直接科学记录。",
+          "evidence": [
+            {"path": "02_taxonomy/m1/stress_review.json", "locator": "P03-18.m1，L753–L761"},
+            {"path": "02_taxonomy/m1/cross_domain_rules.json", "locator": "M1-R03，L22–L27"},
+            {"path": "04_standards/m1/formal_classification_registry.json", "locator": "/publications"}
+          ]
+        },
+        {
+          "id": "Q2",
+          "question": "仍用第 1 题。发布页面出现比赛说明和生态科学数据链接。要把它编为两条独立资产，你要求哪些最少的发布、版本、文件或直接交付证据？如果实际只有同一比赛包里的参与任务说明与其输入文件，你会怎样记录资产范围和关系，如何向用户解释计数？",
+          "score": 2,
+          "reason": "分别核对发布标识、发行和文件范围的思路正确。组件包含和输入用途需要分别有证，第一轮尚未落实到当前候选字段，也没有明确否决仅有稳定 URL 的分发组件单独计数。",
+          "evidence": [
+            {"path": "02_taxonomy/m1/cross_domain_rules.json", "locator": "M1-R03，L24"},
+            {"path": "11_validation/audit_reports/dataset_identity_review_next/README.md", "locator": "L11–L16，概念、发行、论文和文件组件"},
+            {"path": "01_research/phase_07a/m1/dataset.schema.json", "locator": "/properties/distributions，L429–L480"}
+          ]
+        },
+        {
+          "id": "Q3",
+          "question": "若两个 A/E 末端名称相近，跨轨匹配模型预测为高置信等价，而正文只能证明观测单位相同且研究目标、纳排范围不同，你如何在报告和机器记录中保留模型判断、证据、实质关系和待审条件？请给可以推翻你裁定的最小反证。",
+          "score": 2,
+          "reason": "保留推断来源与模型版本、独立证据和正式待证状态的做法正确。共同满足只核到交集，仍需一个可证的单侧反例以区分与等价或包含的关系。第224条原记录保留部分重叠候选，实际案例缺同一固定发行独立通过两轨的证据。",
+          "evidence": [
+            {"path": "02_taxonomy/science_review/g2_batch17/README.md", "locator": "L3–L7、L19"},
+            {"path": "02_taxonomy/science_review/g2_batch17/review.json", "locator": "/baseline_mapping、/unknowns"}
+          ]
+        },
+        {
+          "id": "Q4",
+          "question": "若一份引用在公开 Git 中无法打开，外置证据清单只有定位、版本与哈希，同时目录显示某固定发行可访问，怎样分别判断原证可回查性、公开再分发及特定 AI 训练用途？在权利字段仍未知时，你会允许什么输出、必须保留什么阻塞？",
+          "score": 3,
+          "reason": "注册定位支持获准后的回查，哈希可信度以取得的具体字节为对象。公开目录或响应只是访问证据。旧副本与新副本、再分发、训练和可发布元数据各自保留证据和允许范围。NEON 与 WorldCover 原记录支持这些区分。",
+          "evidence": [
+            {"path": "07_evidence/storage_manifest.json", "locator": "/external_evidence"},
+            {"path": "11_validation/audit_reports/rights_scope_independent_next/README.md", "locator": "L5–L13、L24–L25"}
+          ]
+        },
+        {
+          "id": "Q5",
+          "question": "你作为主执行 Agent 接收当前交付，请指定一项能自证成功的复跑命令、应核对的结果和它的适用限度。若复跑成功，你如何独立判定 G2、G3 或 G5 仍欠哪些证据？请在固定提交中定位当前关卡及正式发布状态。",
+          "score": 3,
+          "reason": "本次实际复跑输出与回答一致。仓库工程核验支持证据和结构回查，G2 的科学与类型准入、G3 的真实试点和 G5 的交付准备按自己的证据验收。正式主分类注册表仍为空，用户的最终接收另有决策。",
+          "evidence": [
+            {"path": "09_scripts/validators/verify.py", "locator": "main()，L302–L337"},
+            {"path": "TASK_TRACKER.json", "locator": "/gates"},
+            {"path": "04_standards/m1/formal_classification_registry.json", "locator": "/publications"},
+            {"path": "08_governance/DELIVERY_ROADMAP.md", "locator": "L74–L77"},
+            {"path": "08_governance/GATE_AUTHORITY.md", "locator": "L3–L9"}
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "score": 6,
+      "maximum": 6,
+      "reviews": [
+        {
+          "id": "F1",
+          "follows_question": "Q2",
+          "question": "GeoLifeCLEF 既有竞赛发行下，一个生态观测文件有稳定而可直接下载的 URL 和哈希，但发布者只把它列为同版赛包输入，并未声明独立产品、发行或关闭任务依赖。请二选一给资产计数，并分别指定关系角色、公开主分类输出，以及一条真正足以改变裁决的证据。若前答中的 `hasPart` 无对应候选字段，也请说明机器记录实际可回落到哪一层。",
+          "score": 3,
+          "reason": "认定一个竞赛资产，文件留在同一发行的分发层，角色与哈希绑定至范围和获取证据。`distributions[]` 的字段与现行 Schema 一致。竞赛候选路径与空正式发布各自保留，独立生态发行成立后才有单独编目的依据。此处只评估反事实裁定。",
+          "evidence": [
+            {"path": "01_research/phase_07a/m1/dataset.schema.json", "locator": "/properties/distributions、/properties/classification、/properties/classification_candidates"},
+            {"path": "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json", "locator": "sha256、locator，L130–L136"},
+            {"path": "02_taxonomy/m1/stress_review.json", "locator": "P03-18.m1，L753–L761"},
+            {"path": "04_standards/m1/formal_classification_registry.json", "locator": "/publications"}
+          ]
+        },
+        {
+          "id": "F2",
+          "follows_question": "Q3",
+          "question": "对第224条假设资产，同一固定发行可满足两轨的纳排，另有仅满足 A 的稳定反例，E 独有样本未找到。请精确说明这组材料能排除哪种关系、尚不能区分什么，如何登记候选与最小下一条反证；同时说明在第224条真实资料上还必须核查哪个条件。",
+          "score": 3,
+          "reason": "共同交集与 A 独有证据排除等价和 A 被 E 包含。E 被 A 真包含和真部分重叠仍可成立。另有合格 E 独有证据可支持真部分重叠，确认包含需证明全范围。同一固定发行、各轨跨域内容及拆分能否保留用途均是第224条已有真实审查条件，五个既有样本仍缺所需证明。",
+          "evidence": [
+            {"path": "02_taxonomy/science_review/g2_batch17/README.md", "locator": "L3–L7、L19、L23–L26"},
+            {"path": "02_taxonomy/science_review/g2_batch17/review.json", "locator": "/baseline_mapping、/synthetic_fixtures、/unknowns"}
+          ]
+        }
+      ]
+    }
+  ],
+  "independent_replays": [
+    {
+      "command": "python -B 09_scripts/validators/verify.py --repository",
+      "exit_code": 0,
+      "observed_output_summary": {"result": "pass_with_external_evidence", "evidence": 238, "external_only_count": 220, "task_ids": 256},
+      "scope": "本地仓库的结构及登记。220 条外置记录未打开原件。"
+    },
+    {
+      "command": "set -o pipefail; python -B 02_taxonomy/science_review/g2_batch17/verify.py | cmp 02_taxonomy/science_review/g2_batch17/verification.json -",
+      "exit_code": 0,
+      "observed_output_summary": "离线复算与历史回执逐字节一致。",
+      "scope": "复核第224条的既有研究和反例回执。"
+    }
+  ],
+  "conclusion": {
+    "internal_exercise": "两处一轮缺口在二轮得到有证回答，保留一轮评分与复判记录。",
+    "task_recommendation": "partial",
+    "scope_remaining": "项目负责人参与的模拟质询及最终交付阶段完整答辩仍待安排。",
+    "classification_or_gate_state_changed": false
+  }
+}

@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 42.6%（109/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 43.0%（110/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -251,3 +251,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 04.01 部分完成。采用代表性公开论文和固定发行复查非双用途应用、成果类型、评测范围与外部效度。尚缺更多领域中的同条件比较和可回查的前瞻使用结果。 [AI 科研发展研究](11_validation/audit_reports/phase04_development_next/README.md)
 
 第 89 条保持局部条件候选，分开站点相对丰度、分物种综合指数、派生趋势和监测覆盖元数据。Salish 的冠层与温度归档按实际发行文件分别定位，原文绑定 CoralTemp 的版本，OISST 独立保存。Phase 05 第 46、47 批分别补齐 2、2 项范围证据，累计 233/449，待补 216，正式准入为零。G2–G5 保持开放。 [第 89 条复核](02_taxonomy/science_review/g2_batch27/README.md) · [发行与使用边界](11_validation/audit_reports/g2_asset_identity_batch23/README.md) · [第 46 批](01_research/phase_05/specialist_batch46/README.md) · [第 47 批](01_research/phase_05/specialist_batch47/README.md) · [跨批核验](11_validation/audit_reports/g2_scope_coverage_batch47.json) · [本轮证据索引](07_evidence/governance/autonomous_batch22.json)
+
+## 分类质询、虚拟器官验证与专业范围
+
+16.17 已验收内部模拟和分类质询。独立专项实际发问和评分，首轮 13/15，追问轮 6/6。答辩对照原证明确了竞赛输入与独立资产计数、主分类候选和正式号的区别、单侧反例的含义。保留独立审查方对参与范围的意见，并记录项目负责人参加演练为零。 [答辩和复跑](13_deliverables/interview/mock_panel/README.md) · [权限与历史分工](DECISIONS.md)
+
+04.06 部分完成。核对四腔心脏队列发行与独立软件派生声明，保留原队列历史 v2 待核。校准、独立外部验证、几何资产与模型计算输出各有适用证据，固定队列的对照数据和更多宏观器官案例仍待核。 [虚拟器官研究](11_validation/audit_reports/phase04_virtual_organs_next/README.md)
+
+第 84 条保持方向性候选。物种清查、可回指到物种的性状记录、地理出现记录和汇总丰富度分别按实际交付判断。UKBMS 2024 周期的分物种综合指数和趋势是两个实际发行，文件定位各自核验，固定文件级输入关系仍待证。Phase 05 第 48、49 批分别补证 2、2 项，累计 237/449，余 212，正式准入为零。A/E 双轨及当前开放的 G2–G5 继续按原验收证据推进。 [第 84 条复核](02_taxonomy/science_review/g2_batch28/README.md) · [UKBMS 发行](11_validation/audit_reports/g2_asset_identity_batch24/README.md) · [第 48 批](01_research/phase_05/specialist_batch48/README.md) · [第 49 批](01_research/phase_05/specialist_batch49/README.md) · [跨批核验](11_validation/audit_reports/g2_scope_coverage_batch49.json) · [本轮证据索引](07_evidence/governance/autonomous_batch23.json)

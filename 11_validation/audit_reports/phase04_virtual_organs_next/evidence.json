@@ -1,0 +1,109 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "master_task": "04.06",
+  "assessment": "partial",
+  "scope": "普通非感染性临床健康领域的宏观器官计算模型、科学数据身份、可信度评价与非生物物理参照。",
+  "source_documents": {
+    "cardiac_publisher_snapshot": {
+      "evidence_id": "P02-SRC-24B",
+      "paper_doi": "10.1371/journal.pone.0235145",
+      "publisher_date": "2020-06-26",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235145",
+      "n_bytes_uncompressed": 351738,
+      "source_sha256": "11822062775a2dd0cc97fd947c5208de345aaaad35dca4229ff1c39f8437013c",
+      "compressed_sha256": "2c5743c3fad3aa60312ea3891c6223ac0c22b72cf5e7c7273042c56e7b0ba223",
+      "locators": [
+        ["citation_doi", "10.1371/journal.pone.0235145"],
+        ["citation_date", "Jun 26, 2020"],
+        ["article1.front1.article-meta1.abstract1.p1", "virtual cohort of twenty-four four-chamber hearts"],
+        ["Data Availability:", "10.5281/zenodo.3890034"]
+      ],
+      "scope": "registered_publisher_abstract_and_data_availability_only"
+    },
+    "credibility_guidance": {
+      "product": "FDA nonbinding final guidance for physics-based computational modeling in medical device submissions",
+      "version": "2023-11",
+      "landing": {
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/assessing-credibility-computational-modeling-and-simulation-medical-device-submissions",
+        "status": 200,
+        "retrieval_completed_file_mtime": "2026-12-11T04:08:54+08:00",
+        "bytes": 36420,
+        "sha256": "8bcd7e51fd4fddd046c206c2a12b267d63be6958dfb53414d2e7db1d9e6afce7"
+      },
+      "pdf": {
+        "url": "https://www.fda.gov/media/154985/download",
+        "status": 200,
+        "retrieval_completed_file_mtime": "2026-12-11T04:09:09+08:00",
+        "bytes": 1368280,
+        "sha256": "b596eabe08b0d27b77ebc8d5fc0b0662084be54d18e70845b231de9a99ce1f92",
+        "locators": [
+          [9, "Context of use (COU):"],
+          [10, "Validation:"],
+          [20, "independent of the data used to create the model"],
+          [23, "Calibration evidence is weak in comparison to validation evidence"],
+          [36, "data for calibration is separate or not inclusive of data used for validation"]
+        ]
+      },
+      "scope": "guidance_on_credibility_and_context_of_use_not_a_case_validation_or_project_approval"
+    }
+  },
+  "prior_receipts": {
+    "cardiac_asset_and_software": "11_validation/audit_reports/g2_asset_identity_batch13/source_receipts.json",
+    "cardiac_curation": "11_validation/audit_reports/g2_asset_identity_batch13/review.json",
+    "physical_contrast": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json"
+  },
+  "identity": {
+    "scientific_asset": {
+      "record_doi": "10.5281/zenodo.3890034",
+      "concept_doi": "10.5281/zenodo.3890033",
+      "resource_type": "Dataset",
+      "published": "2020-06-11",
+      "declared_version": null,
+      "record_to_concept": "IsVersionOf"
+    },
+    "software": {
+      "concept_doi": "10.5281/zenodo.20871241",
+      "resource_type": "Software",
+      "releases": [
+        {"doi": "10.5281/zenodo.20871242", "version": "1.0.0"},
+        {"doi": "10.5281/zenodo.24987600", "version": "1.1.0"}
+      ],
+      "relation_to_scientific_asset": "IsDerivedFrom",
+      "new_scientific_asset_release_established_here": false
+    }
+  },
+  "scientific_boundaries": [
+    {
+      "id": "O1",
+      "case": "宏观心脏几何与计算输出",
+      "source_role": "构建出的器官几何描述、计算研究使用的候选输入",
+      "usable_evidence": "期刊摘要确认作者公开的是 24 例虚拟四腔心脏几何队列；数据可用性声明链接到固定发布。",
+      "unverified": "按发布可回查的独立验证成员、器官终点和用途仍待证。几何属于由源观察派生的表示，样本容器的实际内容未在本轮取证。"
+    },
+    {
+      "id": "O2",
+      "case": "校准、代码核验与外部验证",
+      "source_role": "模型可信度评价规则",
+      "usable_evidence": "原 FDA 指南按问题、用途、证据角色组织可信度论证。用已参与模型形成的数据做拟合对照属于校准；数据独立性和比较范围必须另核。",
+      "unverified": "指南不能作为任意模型通过验证的证据。当前队列的实际外部观察、临床终点或部署未获本轮验证。"
+    },
+    {
+      "id": "O3",
+      "case": "非生物预测与分析参照",
+      "source_role": "GraphCast 作者比较以 ERA5 再分析作为参照，ERA5 属于采用观测约束的状态估计",
+      "usable_evidence": "既有作者稿和发布方元数据可回查参照用途。参照用于比较时可保留其独立的形成机制和来源关系。",
+      "unverified": "当模型与参照共享上游数据、分组未知或缺少直接观测时，不能据其名称推断独立外部验证。"
+    }
+  ],
+  "gaps": [
+    "当前只覆盖一个宏观非感染性器官队列及一个物理对照方面的验证语义，缺少可复查的另一器官独立发布及对照证据。",
+    "对于该固定心脏发行，缺可清楚追溯的独立验证版本、对象组、参考角色、评价终点与适用范围。",
+    "主计划 04.06 的微观模型部分不在本次研究范围；生命系统建模的跨尺度及跨器官安全概览仍不足。"
+  ],
+  "scope_counts": {
+    "clinical_original_individual_records_accessed": 0,
+    "archive_or_model_payloads_acquired": 0,
+    "computational_runs": 0,
+    "gate_changes": 0
+  }
+}

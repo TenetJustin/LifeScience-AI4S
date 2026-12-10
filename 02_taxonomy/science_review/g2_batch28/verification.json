@@ -1,0 +1,25 @@
+{
+  "result": "passed_species_inventory_and_scope_direction_candidate_replay",
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "mapping_row": 84,
+  "relation": "narrower_than_candidate",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_boundary_cases": 4,
+  "e_exclusive_real_witnesses": 0,
+  "synthetic_fixtures": {
+    "TRACEABLE_SPECIES_CHECKLIST": "local_shared_scope_candidate",
+    "SPECIES_ASSOCIATED_TRAIT_REFERENCE": "local_shared_scope_candidate",
+    "INDIVIDUAL_TRAIT_ONLY": "hold_species_reference_role",
+    "NAMED_GROUP_SUMMARY_NO_SPECIES_LINK": "hold_e_admission",
+    "RICHNESS_CELL_COUNTS": "separate_model_component",
+    "GEOGRAPHIC_OCCURRENCES_WITH_NAMES": "distribution_role_separate",
+    "HYPOTHETIC_E_EXCLUSIVE_WITNESS": "direction_needs_a_containment",
+    "NO_RELEASE_IDENTITY": "hold_release_identity"
+  },
+  "source_receipts": 13,
+  "used_source_receipts": 11,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}
