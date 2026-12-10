@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "SKIN-KUNMING-PUBLISHER",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12857",
+    "retrieved_at": "2026-12-11T06:33:59+08:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "论文 DOI 页 HTTP 403。Europe PMC 已实取期刊原始摘要，证据范围仅及摘要。",
+    "substitute_anchor_ids": [
+      "B77-SKIN-FLUX",
+      "B77-SKIN-SITES"
+    ]
+  },
+  {
+    "source_id": "SKIN-GUANGZHOU-PUBLISHER",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.12741",
+    "retrieved_at": "2026-12-11T06:33:59+08:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "论文 DOI 页 HTTP 403。用出版者通过 Crossref 提交的原始摘要定位语义，不冒充论文全文。",
+    "substitute_anchor_ids": [
+      "B77-SKIN-ROOM",
+      "B77-SKIN-CLIMATE"
+    ]
+  },
+  {
+    "source_id": "SKIN-GUANGZHOU",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111%2Fijd.12741&format=json&resultType=core",
+    "retrieved_at": "2026-12-11T06:32:56+08:00",
+    "error": "The read operation timed out",
+    "result": "Europe PMC 指定原 DOI 查询读取超时。独立取得相同 DOI Crossref 的出版社原始摘要。",
+    "substitute_anchor_ids": [
+      "B77-SKIN-ROOM",
+      "B77-SKIN-CLIMATE"
+    ]
+  }
+]

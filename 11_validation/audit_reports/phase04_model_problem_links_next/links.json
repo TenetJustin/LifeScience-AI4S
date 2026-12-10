@@ -1,0 +1,138 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "task": "04.14",
+  "recommendation": "partial",
+  "scope": "公开生态、土地观测、气候和文献核证的科学问题、研究阶段与数据角色。",
+  "artifacts": {
+    "io": "11_validation/audit_reports/phase04_model_io_audit_next/evidence.json",
+    "cards": "11_validation/audit_reports/phase04_model_transparency_next/evidence.json",
+    "mapping": "11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json",
+    "weather": "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+    "worldcover": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+    "worldcover_ref": "11_validation/asset_pilot_precheck_next/reference_review.json",
+    "worldcover_results": "11_validation/asset_pilot_precheck_next/check_result.json",
+    "worldcover_receipts": "11_validation/asset_pilot_precheck_next/source_receipts.json",
+    "rights": "11_validation/audit_reports/training_rights_research_next/rights_evidence.json",
+    "simulation": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+    "scifact": "11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json"
+  },
+  "publisher_receipts": {
+    "PRITHVI-CARD": ["cards", ["new_public_document_receipts", "PRITHVI-PINNED-CARD"], "url", "status", "sha256"],
+    "PRITHVI-PAPER": ["cards", ["new_public_document_receipts", "PRITHVI-PAPER-V3"], "url", "status", "sha256"],
+    "TREES-PAPER": ["cards", ["new_public_document_receipts", "TREES-PAPER-REPLAY"], "url", "status", "sha256"],
+    "GENCAST-PAPER": ["weather", ["primary_sources", "GENCAST"], "official_url", "http_status", "sha256"],
+    "GENCAST-ERA5": ["weather", ["primary_sources", "ERA5"], "official_url", "http_status", "sha256"],
+    "WC-RELEASE": ["rights", ["sources", "WORLDCOVER"], "official_url", "http_status", "sha256"],
+    "WC-METHOD": ["worldcover_receipts", ["WC-R02"], "url", "status", "sha256"],
+    "NEURALGCM-PAPER": ["simulation", ["sources", "NEURALGCM"], "url", "http_status", "source_sha256"],
+    "SCIFACT-PAPER": ["scifact", ["sources", "SCIFACT-OPEN"], "official_url", "http_status", "source_sha256"]
+  },
+  "selectors": {
+    "P_INPUT": ["io", ["cases", 0, "inputs", 0, "role"], "model_features"],
+    "P_OUTPUT": ["io", ["cases", 0, "outputs", 0, "role"], "model_reconstruction"],
+    "P_F1": ["io", ["cases", 0, "evaluation", "metrics", 0, "value"], 76.0],
+    "P_VARIANT": ["cards", ["cases", 0, "author_evaluation"], "8% 概述指 600M-TL"],
+    "T_LABEL": ["io", ["cases", 1, "inputs", 1, "role"], "supervised_labels"],
+    "T_TIME": ["io", ["cases", 1, "inputs", 0, "unit"], "与标签年匹配的林分图块"],
+    "T_RUN": ["io", ["cases", 1, "training", "actual_members_manifest"], null],
+    "M_TREES": ["mapping", ["mappings", 3, "mapping_id"], "P04-MAP-04"],
+    "G_TWO": ["io", ["cases", 2, "inputs", 0, "unit"], "连续两个历史大气分析状态"],
+    "G_TRAIN": ["weather", ["requirements_by_task", 0, "training_data_boundary"], "1979–2018 重训，2019 测试"],
+    "G_REF": ["weather", ["requirements_by_task", 0, "validation_reference"], "ERA5 参照和对照系统的 HRES-fc0 分析参考"],
+    "G_N": ["io", ["cases", 2, "evaluation", "metrics", 0, "denominator_n"], 1320],
+    "M_WEATHER": ["mapping", ["mappings", 4, "mapping_id"], "P04-MAP-05"],
+    "W_DOI": ["worldcover", ["worldcover", "release_dois", "v200", "doi"], "10.5281/zenodo.7254221"],
+    "W_LIC": ["worldcover", ["worldcover", "registered_rights"], "cc-by-4.0"],
+    "W_SCOPE": ["worldcover_ref", ["candidate", "distribution", "access"], "not_public_per_publisher"],
+    "W_SELECT": ["worldcover_ref", ["candidate", "label_provenance", "uses_candidate_map_for_sample_selection"], true],
+    "W_LOCAL": ["worldcover_results", ["checks", "tile_intersection_by_labelled_unit"], false],
+    "W_ALLOW": ["worldcover_ref", ["candidate", "distribution", "rights_verified"], false],
+    "N_BOUND": ["io", ["cases", 3, "inputs", 1, "role"], "prescribed_boundary_condition"],
+    "N_N": ["io", ["cases", 3, "evaluation", "metrics", 0, "denominator_n"], 37],
+    "N_STABLE": ["io", ["cases", 3, "evaluation", "metrics", 0, "value"], 22],
+    "M_NEURAL": ["mapping", ["mappings", 5, "mapping_id"], "P04-MAP-06"],
+    "S_REF": ["io", ["cases", 4, "evaluation", "reference_role"], "pooled_benchmark_annotations"],
+    "S_TRAIN": ["io", ["cases", 4, "training", "author_disclosed"], "VERT5ERINI 的证据选择模型用 SciFact 训练"],
+    "S_RANGE": ["io", ["cases", 4, "evaluation", "metrics", 0, "value"], [15, 30]],
+    "M_FACT": ["mapping", ["mappings", 6, "mapping_id"], "P04-MAP-07"]
+  },
+  "research_links": [
+    {
+      "id": "R01", "model": "Prithvi-EO-2.0-300M", "scientific_question": "多时相地表影像能否支持固定 Sen4Map 场景的地表覆盖分类？",
+      "unit": "多时相栅格样本及下游类别标签",
+      "stage_links": [
+        {"stage": "pretraining", "input_role": "HLS V2 imagery temporal sequence", "output_role": "model masked reconstruction", "status": "author_documented"},
+        {"stage": "evaluation", "input_role": "Sen4Map surface-cover task and benchmark labels", "output_role": "300M class predictions and author weighted F1 76.0 (SD 0.3)", "status": "author_documented"}
+      ],
+      "existing_mapping": null, "existing_dreq_links": [], "existing_pilot_links": [],
+      "unresolved": "预训练样本清单、确切训练运行、各数据集具体组件权利和实际模型制品待核。禁止用卡片中的 600M-TL 汇总评价转给此变体。",
+      "rights": {"declaration": null, "scope": null, "training": "unknown", "evaluation": "unknown", "redistribution": "unknown"},
+      "selectors": ["P_INPUT", "P_OUTPUT", "P_F1", "P_VARIANT"], "receipts": ["PRITHVI-CARD", "PRITHVI-PAPER"]
+    },
+    {
+      "id": "R02", "model": "TreeSatAI 作者模型比较", "scientific_question": "同一林分按相应参考年组织的不同遥感输入能否支持树种多标签分类？",
+      "unit": "林分空间图块与标签有效年",
+      "stage_links": [
+        {"stage": "training", "input_role": "remote sensing image patches and forestry labels", "output_role": "models for forest species classification", "status": "author_documented"},
+        {"stage": "evaluation", "input_role": "comparisons of sets with distinct sensors", "output_role": "multi-label predictions and author weighted F1/mAP comparisons", "status": "author_documented"}
+      ],
+      "existing_mapping": "P04-MAP-04", "existing_dreq_links": ["DREQ-0420"], "existing_pilot_links": ["P08A-01"],
+      "unresolved": "林分与同一株或同一事件不是相同单位。版本 1.0.1、训练记录、准确拆分和这次比较实施输入尚未绑定。原候选仅时空配对类比。",
+      "rights": {"declaration": null, "scope": null, "training": "unknown", "evaluation": "unknown", "redistribution": "unknown"},
+      "selectors": ["T_LABEL", "T_TIME", "T_RUN", "M_TREES"], "receipts": ["TREES-PAPER"]
+    },
+    {
+      "id": "R03", "model": "GenCast", "scientific_question": "给定两个已可用的分析状态，未来集合同期在作者测试窗口对照 ENS 有何技能？",
+      "unit": "分析或预测栅格状态、提前期及评测目标组合",
+      "stage_links": [
+        {"stage": "training", "input_role": "ERA5 analyses; refit 1979–2018", "output_role": "author-described forecast model", "status": "author_documented"},
+        {"stage": "inference", "input_role": "two preceding analysis states", "output_role": "weather ensemble trajectories", "status": "author_documented"},
+        {"stage": "evaluation", "input_role": "2019 ERA5 and HRES-fc0 analysis references by system", "output_role": "author comparison across 1,320 interdependent targets", "status": "author_documented"}
+      ],
+      "existing_mapping": null, "analogy_mapping": "P04-MAP-05", "existing_dreq_links": [], "existing_pilot_links": [],
+      "unresolved": "P04-MAP-05 原条为 GraphCast，不能标成 GenCast 的原项目映射。ERA5 分期仍有来源依赖。精确时间可得性、训练成员、现场独立参照及所用快照均待证。",
+      "rights": {"declaration": null, "scope": null, "training": "unknown", "evaluation": "unknown", "redistribution": "unknown"},
+      "selectors": ["G_TWO", "G_TRAIN", "G_REF", "G_N", "M_WEATHER"], "receipts": ["GENCAST-PAPER", "GENCAST-ERA5"]
+    },
+    {
+      "id": "R04", "model": "ESA WorldCover v200 产品评价", "scientific_question": "固定 2021 地图的指定图幅能否用时间、位置及语义匹配的独立参照检验？",
+      "unit": "地图模型预测图幅与目标年实际对应的标注单元",
+      "stage_links": [
+        {"stage": "inference", "input_role": "producer-documented product context; exact training and input members unknown", "output_role": "land-cover Map classification in release v200", "status": "release_metadata_confirmed"},
+        {"stage": "evaluation", "input_role": "regional validation methodology and partially map-conditioned sample selection", "output_role": "regional/global method evidence; no verified metric for the chosen tile", "status": "reference_documented_component_unavailable"}
+      ],
+      "existing_mapping": null, "analogy_mapping": "P04-MAP-05", "existing_dreq_links": [], "existing_pilot_links": ["P08A-09"],
+      "unresolved": "独立参照不公开、无具体覆盖单元或权利回执。报告中部分样本重访以候选地图辅助选择。图幅预测及其许可不可提供标签、测试人数或分母。",
+      "rights": {"declaration": "CC BY 4.0", "scope": "WorldCover v200 version DOI 10.5281/zenodo.7254221; does not establish reference-label rights", "training": "not_adjudicated", "evaluation": "reference_access_blocked", "redistribution": "not_adjudicated"},
+      "selectors": ["W_DOI", "W_LIC", "W_SCOPE", "W_SELECT", "W_LOCAL", "W_ALLOW", "M_WEATHER"], "receipts": ["WC-RELEASE", "WC-METHOD"]
+    },
+    {
+      "id": "R05", "model": "NeuralGCM 历史条件模拟", "scientific_question": "按固定大气初始状态和海面条件生成的历史模拟对规定时长有多少次运行保持稳定？",
+      "unit": "模型运行成员与条件轨迹",
+      "stage_links": [
+        {"stage": "training", "input_role": "author-disclosed ERA5 source family", "output_role": "simulation model", "status": "author_documented"},
+        {"stage": "simulation", "input_role": "initial condition and prescribed ocean boundary", "output_role": "conditional simulated trajectory", "status": "author_documented"},
+        {"stage": "evaluation", "input_role": "fixed 40-year design and run stability status", "output_role": "22 stable of 37 author-reported runs", "status": "author_documented"}
+      ],
+      "existing_mapping": "P04-MAP-06", "existing_dreq_links": ["DREQ-0242", "DREQ-0524"], "existing_pilot_links": ["P08A-08"],
+      "unresolved": "作者聚焦稳定运行的统计与全体 37 次分母须分开。观测站时序与运行成员不同，暂无实际输入绑定或独立实测参照。",
+      "rights": {"declaration": null, "scope": null, "training": "unknown", "evaluation": "unknown", "redistribution": "unknown"},
+      "selectors": ["N_BOUND", "N_N", "N_STABLE", "M_NEURAL"], "receipts": ["NEURALGCM-PAPER"]
+    },
+    {
+      "id": "R06", "model": "SciFact-Open 中的公开文献核验系统", "scientific_question": "开放候选摘要范围内能否找出具体主张的可核证据，并作限定范围的关系判断？",
+      "unit": "主张、来源摘要、证据跨度及该候选的标注状态",
+      "stage_links": [
+        {"stage": "training", "input_role": "SciFact as named source for a VERT5ERINI evidence selector", "output_role": "model for local evidence selection", "status": "author_documented"},
+        {"stage": "inference", "input_role": "scientific claim and candidate abstracts", "output_role": "retrieved passages and relative claim labels", "status": "author_documented"},
+        {"stage": "evaluation", "input_role": "pool-annotated SciFact-Open reference vs SciFact-Orig", "output_role": "author 15–30 F1 point drop in open setting", "status": "author_documented"}
+      ],
+      "existing_mapping": "P04-MAP-07", "existing_dreq_links": ["DREQ-0695", "DREQ-0698"], "existing_pilot_links": [],
+      "unresolved": "候选池外资料保持未标注，未检出不能作为反驳。论文可读并未解决各摘要及评测标签的实际训练或再分发权限。",
+      "rights": {"declaration": null, "scope": null, "training": "unknown", "evaluation": "unknown", "redistribution": "unknown"},
+      "selectors": ["S_REF", "S_TRAIN", "S_RANGE", "M_FACT"], "receipts": ["SCIFACT-PAPER"]
+    }
+  ],
+  "case_verification": {"training_manifest": null, "actual_project_run": null, "independent_reference": null, "use_authorization": null},
+  "counts": {"network_requests": 0, "model_or_dataset_payloads": 0, "actual_training_members": 0, "independent_test_replays": 0, "formal_policy_approvals": 0, "pilot_admissions": 0}
+}

@@ -115,3 +115,6 @@
 | D-079 | 一级范围候选 · 2026-12-11 | 新增跨域辅助、比较生物、农业生产和方法学共 7 个一级字段审查候选，累计 13 个。已定位的综合报告仍需逐轨领域与拆分影响证据。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_extension_next/README.md) |
 | D-080 | 模型输入输出 · 2026-12-11 | 模型任务、原始输入出处、推断输出与论文评测结果分别保存，精确训练成员和独立评测继续待证。 | [模型证据](11_validation/audit_reports/phase04_model_io_audit_next/README.md) |
 | D-081 | 统计分发复核 · 2026-12-11 | SEER 1975–2017 与 1975–2018 的刊物和分发结构分别登记，出版统计汇编与动态 Explorer 或底层库各有范围。 | [两年版组件](11_validation/audit_reports/g2_asset_identity_batch37/README.md) |
+| D-082 | 一级范围候选 · 2026-12-11 | 新增 A02、A03、A13、A14 的范围候选，累计 17 个。化学标识、诊断测量、药品产品和食品单位分别按可核角色保存。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_third_review_next/README.md) |
+| D-083 | 模型科学问题映射 · 2026-12-11 | 保存六项科学问题与训练、推断和评估阶段的出处及界限。真实训练成员、许可与独立评价继续待证。 | [模型问题连接](11_validation/audit_reports/phase04_model_problem_links_next/README.md) |
+| D-084 | 固定档案复核 · 2026-12-11 | NIST SRD 173 两个 DOI 与两次档案发行分列，1.0.1 官方说明为元数据更新。数据文件、内容等价和用途权限仍需原证。 | [档案版本对账](11_validation/audit_reports/g2_asset_identity_batch38/README.md) |

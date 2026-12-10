@@ -1,0 +1,87 @@
+{
+  "AMS-APPLE": {
+    "requested_url": "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+    "retrieved_utc": "2026-12-10T22:33:47.179807+00:00",
+    "http_status": 200,
+    "effective_url": "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+    "response_bytes": 51905,
+    "content_type": "text/html",
+    "sha256": "47929c5f43e037179b953e9a253f848f6229522f31323130a8f0fb966e26e4d0",
+    "markers": {
+      "grade_listing": true,
+      "class_label": true
+    },
+    "status": "metadata_verified"
+  },
+  "FDA-LABEL": {
+    "requested_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "retrieved_utc": "2026-12-10T22:33:47.180565+00:00",
+    "http_status": 200,
+    "effective_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "response_bytes": 58444,
+    "content_type": "text/html",
+    "sha256": "10ed4fd8b45d93afd7305469a4b565ee910dd9902277ea4fb7196bd5bbde180e",
+    "markers": {
+      "label_purpose": true,
+      "serving_basis": true,
+      "declared_daily_value": true
+    },
+    "page_content_date": "03/05/2024",
+    "status": "metadata_verified"
+  },
+  "EFSA-LIVE": {
+    "requested_url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+    "retrieved_utc": "2026-12-10T22:33:47.181207+00:00",
+    "http_status": 200,
+    "effective_url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+    "response_bytes": 76356,
+    "content_type": "text/html",
+    "sha256": "eef25f0422d2a964a4b2e67b6a37201ae7347331230cac3648b8984f730fc372",
+    "markers": {
+      "scheme": true,
+      "identity_function": true
+    },
+    "status": "metadata_verified"
+  },
+  "EFSA-DOI": {
+    "requested_url": "https://api.crossref.org/works/10.2903/sp.efsa.2015.EN-804",
+    "retrieved_utc": "2026-12-10T22:33:47.181569+00:00",
+    "http_status": 200,
+    "effective_url": "https://api.crossref.org/works/10.2903/sp.efsa.2015.EN-804",
+    "response_bytes": 3169,
+    "content_type": "application/json",
+    "sha256": "491e7803e530de6de32b6e598d6644ca96869aca317f630d78d6edcea8838b1e",
+    "fields": {
+      "doi": "10.2903/sp.efsa.2015.en-804",
+      "title": [
+        "The food classification and description system FoodEx 2 (revision 2)"
+      ],
+      "published": [
+        [
+          2015,
+          5
+        ]
+      ],
+      "publisher": "Wiley"
+    },
+    "markers": {
+      "registered_doi": true,
+      "classification_and_version": true
+    },
+    "status": "metadata_verified"
+  },
+  "EFSA-ORIGINAL-LANDING": {
+    "requested_url": "https://www.efsa.europa.eu/en/supporting/pub/en-804",
+    "retrieved_utc": "2026-12-10T22:33:47.442179+00:00",
+    "status": "http_unavailable",
+    "http_status": 403,
+    "error": "Forbidden"
+  },
+  "AMS-SLUG-INITIAL": {
+    "requested_url": "https://www.ams.usda.gov/grades-standards/apples-grades-standards",
+    "retrieved_utc": "2026-12-10T22:33:47.586971+00:00",
+    "status": "http_unavailable",
+    "http_status": 404,
+    "error": "Not Found"
+  }
+}

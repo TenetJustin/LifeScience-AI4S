@@ -270,3 +270,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch36.json) · [一级范围回放](../02_taxonomy/science_review/first_level_scope_extension_next/verification.json) · [辅助及比较范围原证](../02_taxonomy/science_review/composite_and_organism_boundaries_next/source_receipts.json) · [方法学边界](../11_validation/audit_reports/methods_top_level_boundaries_next/verification.json) · [模型输入输出](../11_validation/audit_reports/phase04_model_io_audit_next/verification.json)
 
 [生产范围原证](../02_taxonomy/science_review/g2_batch41/source_receipts.json) · [第 37 批发行原证](../11_validation/audit_reports/g2_asset_identity_batch37/source_receipts.json) · [第 74 批范围原证](../01_research/phase_05/specialist_batch74/evidence_receipts.json) · [第 75 批范围原证](../01_research/phase_05/specialist_batch75/evidence_receipts.json)
+
+## 一级范围续审、模型关系与档案版本
+
+[本轮证据索引及回执哈希](governance/autonomous_batch37.json) · [一级范围回放](../02_taxonomy/science_review/first_level_scope_third_review_next/verification.json) · [分子与药学原证](../02_taxonomy/science_review/molecular_and_therapeutic_boundaries_next/source_receipts.json) · [食品范围](../11_validation/audit_reports/food_top_level_boundaries_next/verification.json) · [模型问题连接](../11_validation/audit_reports/phase04_model_problem_links_next/verification.json)
+
+[发育与组织原证](../02_taxonomy/science_review/g2_batch42/source_receipts.json) · [第 38 批档案原证](../11_validation/audit_reports/g2_asset_identity_batch38/source_receipts.json) · [第 76 批范围原证](../01_research/phase_05/specialist_batch76/evidence_receipts.json) · [第 77 批范围原证](../01_research/phase_05/specialist_batch77/evidence_receipts.json)

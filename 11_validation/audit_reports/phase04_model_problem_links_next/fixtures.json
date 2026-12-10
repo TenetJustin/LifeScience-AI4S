@@ -1,0 +1,176 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "question_scope_matches": true,
+    "compatible_unit": true,
+    "role_supported": true,
+    "component_exact": true,
+    "variant_matches": true,
+    "author_anchor": true,
+    "actual_member_manifest": true,
+    "separated_training_reference": true,
+    "reference_time_matches": true,
+    "reference_labels_available": true,
+    "source_supports_independence": true,
+    "evaluation_metric_scope": true,
+    "exact_rights_object": true,
+    "actor_and_purpose_bound": true,
+    "terms_confirmed": true,
+    "distinct_component_rights": true,
+    "actual_access_confirmed": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "disclosed_mapping",
+      "overrides": {},
+      "expected": "question_and_role_documented"
+    },
+    {
+      "id": "T02",
+      "claim": "disclosed_mapping",
+      "overrides": {
+        "compatible_unit": false
+      },
+      "expected": "pending:compatible_unit"
+    },
+    {
+      "id": "T03",
+      "claim": "disclosed_mapping",
+      "overrides": {
+        "role_supported": false
+      },
+      "expected": "pending:role_supported"
+    },
+    {
+      "id": "T04",
+      "claim": "disclosed_mapping",
+      "overrides": {
+        "variant_matches": false
+      },
+      "expected": "pending:variant_matches"
+    },
+    {
+      "id": "T05",
+      "claim": "training_use",
+      "overrides": {},
+      "expected": "candidate_training_trace"
+    },
+    {
+      "id": "T06",
+      "claim": "training_use",
+      "overrides": {
+        "actual_member_manifest": null
+      },
+      "expected": "pending:actual_member_manifest"
+    },
+    {
+      "id": "T07",
+      "claim": "training_use",
+      "overrides": {
+        "component_exact": false
+      },
+      "expected": "pending:component_exact"
+    },
+    {
+      "id": "T08",
+      "claim": "independent_eval",
+      "overrides": {},
+      "expected": "candidate_reference_for_review"
+    },
+    {
+      "id": "T09",
+      "claim": "independent_eval",
+      "overrides": {
+        "separated_training_reference": false
+      },
+      "expected": "pending:separated_training_reference"
+    },
+    {
+      "id": "T10",
+      "claim": "independent_eval",
+      "overrides": {
+        "reference_time_matches": false
+      },
+      "expected": "pending:reference_time_matches"
+    },
+    {
+      "id": "T11",
+      "claim": "independent_eval",
+      "overrides": {
+        "reference_labels_available": false
+      },
+      "expected": "pending:reference_labels_available"
+    },
+    {
+      "id": "T12",
+      "claim": "independent_eval",
+      "overrides": {
+        "source_supports_independence": null
+      },
+      "expected": "pending:source_supports_independence"
+    },
+    {
+      "id": "T13",
+      "claim": "independent_eval",
+      "overrides": {
+        "evaluation_metric_scope": false
+      },
+      "expected": "pending:evaluation_metric_scope"
+    },
+    {
+      "id": "T14",
+      "claim": "declared_use_rights",
+      "overrides": {},
+      "expected": "candidate_for_rights_review"
+    },
+    {
+      "id": "T15",
+      "claim": "declared_use_rights",
+      "overrides": {
+        "exact_rights_object": false
+      },
+      "expected": "pending:exact_rights_object"
+    },
+    {
+      "id": "T16",
+      "claim": "declared_use_rights",
+      "overrides": {
+        "distinct_component_rights": false
+      },
+      "expected": "pending:distinct_component_rights"
+    },
+    {
+      "id": "T17",
+      "claim": "declared_use_rights",
+      "overrides": {
+        "actor_and_purpose_bound": false
+      },
+      "expected": "pending:actor_and_purpose_bound"
+    },
+    {
+      "id": "T18",
+      "claim": "declared_use_rights",
+      "overrides": {
+        "actual_access_confirmed": false
+      },
+      "expected": "pending:actual_access_confirmed"
+    },
+    {
+      "id": "T19",
+      "claim": "declared_use_rights",
+      "overrides": {
+        "terms_confirmed": false
+      },
+      "expected": "pending:terms_confirmed"
+    },
+    {
+      "id": "T20",
+      "claim": "disclosed_mapping",
+      "overrides": {
+        "author_anchor": false
+      },
+      "expected": "pending:author_anchor"
+    }
+  ]
+}

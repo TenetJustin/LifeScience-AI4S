@@ -1,0 +1,613 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "status": "detached_a14_bounded_comparison",
+  "apply_to_active_tree": false,
+  "fixed_inputs": {
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/science_review/proposal_scope.json": "b8dae460274bb0725aeef47ed473c978bceaed3585bf9cd1eecbcef16e6b105a"
+  },
+  "proposals": [
+    {
+      "node_id": "A14",
+      "current_node": {
+        "path": "02_taxonomy/m1/candidate_nodes.json",
+        "pointer": "/nodes/299"
+      },
+      "earlier_unadopted_proposal": {
+        "path": "02_taxonomy/science_review/proposal_scope.json",
+        "pointer": "/nodes/14"
+      },
+      "earlier_proposal_comment": 7587684076,
+      "eligible_for_field_review": {
+        "candidate_definition": "研究食品的生物及化学组成、营养属性、安全、品质、加工过程和保藏机制。对已核的组成与品质范围，以可回查的食品身份、条目、样品或批次及其主要科学结果界定研究对象。",
+        "candidate_inclusion": "收录直接交付可定位食品条目、样品或批次的可食部成分、营养含量和实际品质记录。标明观测、参考或声明的出处与量测基准，食品分类编码和等级规范按参考角色记录。其他既有食品分支按各自专业范围和证据审查。",
+        "candidate_exclusion": "以农业初级产量、人群膳食行为、临床或人群健康结果、通用工业制造为主要交付时，按实际观测对象判断。食品名称、分类码和营养或等级声明不足以证明成分实测。并列多个主要结果且独立分发未证时，保留竞争归属。"
+      },
+      "apply_policy": "detached_scientific_review_only"
+    }
+  ],
+  "read_only_see_also": {
+    "node_id": "E04.06",
+    "node": {
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "pointer": "/nodes/579"
+    },
+    "parent": {
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "pointer": "/nodes/540"
+    },
+    "retained_relation": "related",
+    "formal_mapping_changed": false,
+    "scope": "只复用两个食品组成子路径在已核 SR Legacy 题录中的局部共覆盖。两轨层级与其他支系仍按各自独立规则审查。",
+    "historical_leaf_crosswalk": {
+      "path": "02_taxonomy/m1/crosswalk.json",
+      "pointer": "/mappings/178"
+    },
+    "historical_leaf_disposition": "phase03_conditional_carried",
+    "historical_leaf_previous_status": "conditional_shared_scope"
+  },
+  "authority": [
+    {
+      "node_id": "A14",
+      "endpoint": "ANZSRC-FOR:3006",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1641"
+      },
+      "relation": "related",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 68 / 3006 / definition in Table 4",
+      "source": {
+        "id": "ANZSRC-FOR-XLSX",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/1"
+        },
+        "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+        "retrieved_at": "2026-12-09T23:46:22+08:00",
+        "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A14",
+      "endpoint": "GB-T-13745:550",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1642"
+      },
+      "relation": "related",
+      "version": "GB/T 13745-2009",
+      "locator": "GB-ONLINE / 目次 / viewer id=2 / 行 550",
+      "source": {
+        "id": "GB-PREVIEW-01",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/38"
+        },
+        "url": "https://openstd.samr.gov.cn/bzgk/std/viewGbImg?fileName=9k4eticRDu6WguHQ49m2onmMKtmMDez89D08pSDZWrvGiDjzA1%2B3nbGsi1qqK93O",
+        "retrieved_at": "2026-12-09T23:33:30+08:00",
+        "sha256": "c0b465d9ef1bd57eee860e8a8600ae704d797fd3bf29fc4c2d5ef6fc59f70133",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A14",
+      "endpoint": "NSFC:C20",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1643"
+      },
+      "relation": "related",
+      "version": "2026",
+      "locator": "2026 申请代码原图 / 行 C20",
+      "source": {
+        "id": "NSFC-C-04",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/106"
+        },
+        "url": "https://www.nsfc.gov.cn/u/cms/www/202601/161714325nc8.jpg",
+        "retrieved_at": "2026-12-09T23:33:27+08:00",
+        "sha256": "4a20af5f7fc4ec5fc2c04ec071ff54f08f456838ff4f615a0b380289e19f2789",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "A14",
+      "endpoint": "OECD-FORD:4",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/1645"
+      },
+      "relation": "related",
+      "version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 4",
+      "source": {
+        "id": "FORD-2015",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/31"
+        },
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+        "retrieved_at": "2026-12-09T23:29:49+08:00",
+        "sha256": "98e19466a97c2c63e2d8070fe66de7ac8ad18db253429d979349f8a2e72f3775",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E04.06",
+      "endpoint": "ANZSRC-FOR:30",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/4888"
+      },
+      "relation": "related",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 11 / 30 / definition in Table 4",
+      "source": {
+        "id": "ANZSRC-FOR-XLSX",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/1"
+        },
+        "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+        "retrieved_at": "2026-12-09T23:46:22+08:00",
+        "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E04.06",
+      "endpoint": "NSFC:C20",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/4896"
+      },
+      "relation": "related",
+      "version": "2026",
+      "locator": "2026 申请代码原图 / 行 C20",
+      "source": {
+        "id": "NSFC-C-04",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/106"
+        },
+        "url": "https://www.nsfc.gov.cn/u/cms/www/202601/161714325nc8.jpg",
+        "retrieved_at": "2026-12-09T23:33:27+08:00",
+        "sha256": "4a20af5f7fc4ec5fc2c04ec071ff54f08f456838ff4f615a0b380289e19f2789",
+        "http_status": 200
+      }
+    },
+    {
+      "node_id": "E04.06",
+      "endpoint": "OECD-FORD:4",
+      "audit": {
+        "path": "02_taxonomy/m1/authority_audit.json",
+        "pointer": "/mappings/4898"
+      },
+      "relation": "related",
+      "version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 4",
+      "source": {
+        "id": "FORD-2015",
+        "receipt": {
+          "path": "07_evidence/evidence_registry.json",
+          "pointer": "/evidence/31"
+        },
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+        "retrieved_at": "2026-12-09T23:29:49+08:00",
+        "sha256": "98e19466a97c2c63e2d8070fe66de7ac8ad18db253429d979349f8a2e72f3775",
+        "http_status": 200
+      }
+    }
+  ],
+  "public_cases": [
+    {
+      "id": "USDA_SR_LEGACY_2018_04",
+      "role": "food_composition",
+      "unit": "food_and_nutrient_per_100g_edible",
+      "expected": "local_food_support",
+      "anchor": {
+        "historical_case": {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+          "pointer": "/cases/P03-23"
+        },
+        "values": {
+          "/edition_month": "2018-04",
+          "/asset": "USDA FoodData Central SR Legacy final",
+          "/official_rights": "CC0-1.0",
+          "/actual_file_rows_verified": false,
+          "/content_hash_verified": false,
+          "/candidate_a": "A14.01.01",
+          "/candidate_e": "E04.06.01.01"
+        }
+      },
+      "historical_sources": [
+        {
+          "id": "SR-01",
+          "receipt": {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/SR-01"
+          },
+          "url": "https://fdc.nal.usda.gov/download-datasets/",
+          "retrieved_at": "2026-12-11T01:16:24+08:00",
+          "sha256": "b1ebc882b23f9b741daf1b228e4cfecd2952ffb74a80ec38fbca5bf2bc95dc3d",
+          "http_status": 200
+        },
+        {
+          "id": "SR-04",
+          "receipt": {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/SR-04"
+          },
+          "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+          "retrieved_at": "2026-12-11T01:16:25+08:00",
+          "sha256": "fdc33442adb5707d448676e92b54f9adeaad63b6df267b683b5fe728307391cf",
+          "http_status": 200
+        }
+      ],
+      "limit": "正式发行层可定位。按食品条目、营养素和每 100 克可食部表明主要数据内容。来源有分析、计算、插补，未从题录验证单条数值。"
+    },
+    {
+      "id": "AMS_APPLE_GRADE_REFERENCE",
+      "role": "grade_reference",
+      "unit": "grade_definition_for_product_class",
+      "expected": "reference_role",
+      "anchor": {
+        "new_source": "AMS-APPLE",
+        "values": {
+          "/markers/grade_listing": true,
+          "/markers/class_label": true
+        }
+      },
+      "historical_sources": [],
+      "limit": "官方标准确认商品等级及适用对象。仅定位等级条款，未证实际批次或样品被测、评级或符合该等级。"
+    },
+    {
+      "id": "FDA_NUTRITION_FACTS_DECLARATION",
+      "role": "label_declaration_reference",
+      "unit": "nutrition_declaration_per_serving",
+      "expected": "reference_role",
+      "anchor": {
+        "new_source": "FDA-LABEL",
+        "values": {
+          "/markers/serving_basis": true,
+          "/markers/declared_daily_value": true,
+          "/page_content_date": "03/05/2024"
+        }
+      },
+      "historical_sources": [],
+      "limit": "只核营养标签说明的份量口径与参考值字段。声明、日参考值百分比和食品每 100 克定量记录分开。没有单个产品声明或实验测值。"
+    },
+    {
+      "id": "EFSA_FOODEX2_CLASSIFICATION",
+      "role": "food_identity_reference",
+      "unit": "scheme_and_food_class_code",
+      "expected": "reference_role",
+      "anchor": {
+        "new_source": "EFSA-LIVE",
+        "values": {
+          "/markers/scheme": true,
+          "/markers/identity_function": true
+        }
+      },
+      "historical_sources": [
+        {
+          "id": "FOOD-EFSA",
+          "receipt": {
+            "path": "07_evidence/phase_05_specialist/receipts.json",
+            "pointer": "/sources/41"
+          },
+          "url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+          "retrieved_at": "2026-12-10T21:23:10+08:00",
+          "sha256": "4dfe3effcd8b63f03c9f46c4c360262908d40fae2ec774d601e736252049c27d",
+          "http_status": 200
+        }
+      ],
+      "limit": "官方页面确认 FoodEx2 分类描述用途。版次另凭 DOI 登记并限对应给定版本。类别描述不绑定唯一产品、样品或营养观测。"
+    },
+    {
+      "id": "USDA_NASS_CROP_PRODUCTION_2024",
+      "role": "primary_production",
+      "unit": "land_yield_or_production_aggregate",
+      "expected": "domain_or_context",
+      "anchor": {
+        "historical_case": {
+          "path": "02_taxonomy/science_review/g2_batch15/review.json",
+          "pointer": "/cases/1"
+        },
+        "values": {
+          "/id": "S15-NASS-2024-CORN-HARVEST",
+          "/scope": "crop_production_indicator",
+          "/publication_version": "2025-01-10",
+          "/nodes": [
+            "A08.01.02",
+            "E04.02.01.01"
+          ]
+        }
+      },
+      "historical_sources": [
+        {
+          "id": "NAL_CROP_2024_ISSUE",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch15/source_receipts.json",
+            "pointer": "/sources/10"
+          },
+          "url": "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10",
+          "retrieved_at": "2026-12-10T17:55:12.633844+00:00",
+          "sha256": "9edd00f9338107b1956837edaac09653e136a44e1d27516944f6b1cad8d3cc74",
+          "http_status": 200
+        },
+        {
+          "id": "NAL_CROP_2024_REPORT",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch15/source_receipts.json",
+            "pointer": "/sources/11"
+          },
+          "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/qn59s0097/cropan25.pdf",
+          "retrieved_at": "2026-12-10T17:55:12.634407+00:00",
+          "sha256": "0e3add3bc4c95c8ea5061d8e1e75d166e5d9a4a73dcf9204784be6697e94c0c9",
+          "http_status": 200
+        }
+      ],
+      "limit": "区域和国家种植面积、单产及产量属于农业产出，品名本身无法支持同一食品成分、品质或摄入数据的结论。"
+    },
+    {
+      "id": "NHS_QOF_REGISTERED_PREVALENCE_2023_24",
+      "role": "population_health_result",
+      "unit": "people_on_condition_register",
+      "expected": "domain_or_context",
+      "anchor": {
+        "historical_case": {
+          "path": "02_taxonomy/science_review/g2_batch36/review.json",
+          "pointer": "/metadata_cases/2"
+        },
+        "values": {
+          "/id": "NHS_QOF_REGISTERED_PREVALENCE_2023_24",
+          "/edition": "2023–24",
+          "/issued": "2024-08-29",
+          "/unit": "people_on_condition_register",
+          "/candidate_paths": [
+            "A07.09.01",
+            "E03.05.01.01"
+          ],
+          "/verified_payload": false
+        }
+      },
+      "historical_sources": [
+        {
+          "id": "NHS_QOF_2023_24",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch36/source_receipts.json",
+            "pointer": "/sources/4"
+          },
+          "url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24",
+          "retrieved_at": "2026-12-10T21:34:37.142898+00:00",
+          "sha256": "dc1af960e3892036568489bb5b9f55f361b7c30ae0c63eb28e8ce2a496a6181c",
+          "http_status": 200
+        },
+        {
+          "id": "NHS_QOF_ANNEX_2023_24",
+          "receipt": {
+            "path": "02_taxonomy/science_review/g2_batch36/source_receipts.json",
+            "pointer": "/sources/5"
+          },
+          "url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/technical-annex",
+          "retrieved_at": "2026-12-10T21:35:27.517811+00:00",
+          "sha256": "463876f5e8c89feda7df19399551ebb10cc13d1f05136c855b9fc769cebff674",
+          "http_status": 200
+        }
+      ],
+      "limit": "临床登记汇总的观察单位是已登记者，分母为服务所登记人群，不代表具体食品属性或同一地区所有居民。"
+    }
+  ],
+  "known_references": {
+    "foodeX2_deposit": "EFSA-DOI",
+    "blocked_direct": "EFSA-ORIGINAL-LANDING",
+    "initial_apple_slug": "AMS-SLUG-INITIAL",
+    "usable_apple_reference": "AMS-APPLE",
+    "version_and_scope_split": "EFSA 可访问官方网页核食品分类描述范围，以 Crossref 出版者登记核 revision 2 与 2015-05。报告原落地页 HTTP 403 暂不能确认实际完整正文。"
+  },
+  "rule": {
+    "food_roles": [
+      "food_composition",
+      "food_quality_observation"
+    ],
+    "reference_roles": [
+      "grade_reference",
+      "label_declaration_reference",
+      "food_identity_reference"
+    ],
+    "neighbor_roles": [
+      "primary_production",
+      "human_consumption",
+      "population_health_result"
+    ],
+    "basis": "食品和人口数量以实际发布的观测对象、分母或单位分开。食品编码、声明和测量来源单列，可比上下文无法证明测值等价。"
+  },
+  "shadow_cases": [
+    {
+      "id": "F01",
+      "scope_located": true,
+      "roles": [
+        "food_composition"
+      ],
+      "expected": "local_food_support",
+      "description": "明确食品条目和可食部基准的成分参考值。"
+    },
+    {
+      "id": "F02",
+      "scope_located": true,
+      "roles": [
+        "food_quality_observation"
+      ],
+      "expected": "local_food_support",
+      "description": "可定位食品批次的直接品质观测，明确区分观察与等级赋值。"
+    },
+    {
+      "id": "F03",
+      "scope_located": true,
+      "roles": [
+        "grade_reference"
+      ],
+      "expected": "reference_role",
+      "description": "只交付评级标准，不包含实际食品批次评价。"
+    },
+    {
+      "id": "F04",
+      "scope_located": true,
+      "roles": [
+        "label_declaration_reference"
+      ],
+      "expected": "reference_role",
+      "description": "两件商品只提供营养声明和参考百分比，测定出处不明。"
+    },
+    {
+      "id": "F05",
+      "scope_located": true,
+      "roles": [
+        "food_identity_reference"
+      ],
+      "expected": "reference_role",
+      "description": "两个条目共享 FoodEx2 类别，仍缺少唯一食品与样本身份。"
+    },
+    {
+      "id": "F06",
+      "scope_located": true,
+      "roles": [
+        "human_consumption"
+      ],
+      "expected": "domain_or_context",
+      "description": "个人摄入的信息汇总来自公开题录，主要研究对象是人群膳食行为。"
+    },
+    {
+      "id": "F07",
+      "scope_located": true,
+      "roles": [
+        "population_health_result"
+      ],
+      "expected": "domain_or_context",
+      "description": "人群健康结果，食品身份仅为协变量。"
+    },
+    {
+      "id": "F08",
+      "scope_located": true,
+      "roles": [
+        "primary_production"
+      ],
+      "expected": "domain_or_context",
+      "description": "年度苹果收获量，无可定位成分和品质主要结果。"
+    },
+    {
+      "id": "F09",
+      "scope_located": true,
+      "roles": [
+        "food_quality_observation",
+        "grade_reference"
+      ],
+      "expected": "local_food_support",
+      "description": "有食品批次实测质量主结果，等级标准作为辅助参照。"
+    },
+    {
+      "id": "F10",
+      "scope_located": true,
+      "roles": [
+        "food_composition",
+        "population_health_result"
+      ],
+      "expected": "competition_pending",
+      "description": "同一已定位发行包含食品成分和人群临床两个实质主交付，单独版次未证。"
+    },
+    {
+      "id": "F11",
+      "scope_located": true,
+      "roles": [
+        "food_quality_observation",
+        "primary_production"
+      ],
+      "expected": "competition_pending",
+      "description": "同版并列农场生产绩效和批次食品品质结果，无法证实独立组件。"
+    },
+    {
+      "id": "F12",
+      "scope_located": false,
+      "roles": [
+        "food_composition"
+      ],
+      "expected": "identity_pending",
+      "description": "只有成分项目首页，尚未定位资产或食品版次。"
+    },
+    {
+      "id": "F13",
+      "scope_located": true,
+      "roles": [
+        "food_composition",
+        "unknown"
+      ],
+      "expected": "role_pending",
+      "description": "成分范围可证，但第二个被描述为主要结果的部分尚未核实。"
+    },
+    {
+      "id": "F14",
+      "scope_located": true,
+      "roles": [],
+      "expected": "role_pending",
+      "description": "只有商品名和链接，无法确定交付是标准、声明还是测值。"
+    }
+  ],
+  "comparability_cases": [
+    {
+      "id": "B01",
+      "item_identity": "exact_item",
+      "quantity_kind": "same_nutrient",
+      "basis": "same_edible_mass",
+      "conversion_evidence": false,
+      "expected": "context_comparable",
+      "description": "相同具体食品、营养物和已核可食基准。只证上下文可对照。"
+    },
+    {
+      "id": "B02",
+      "item_identity": "same_category_only",
+      "quantity_kind": "same_nutrient",
+      "basis": "same_edible_mass",
+      "conversion_evidence": false,
+      "expected": "identity_pending",
+      "description": "共有 FoodEx2 类别，仍未知是否同一具体食品。"
+    },
+    {
+      "id": "B03",
+      "item_identity": "exact_item",
+      "quantity_kind": "same_nutrient",
+      "basis": "serving_vs_edible_mass",
+      "conversion_evidence": false,
+      "expected": "basis_pending",
+      "description": "声明每份，对照源每 100 克可食部，缺少可回查的份量基准。"
+    },
+    {
+      "id": "B04",
+      "item_identity": "exact_item",
+      "quantity_kind": "same_nutrient",
+      "basis": "serving_vs_edible_mass",
+      "conversion_evidence": true,
+      "expected": "context_comparable",
+      "description": "跨基准有可证被比较口径，本检查仍不转换或认定数值等价。"
+    },
+    {
+      "id": "B05",
+      "item_identity": "exact_item",
+      "quantity_kind": "daily_value_vs_nutrient_mass",
+      "basis": "same_edible_mass",
+      "conversion_evidence": true,
+      "expected": "quantity_role_incompatible",
+      "description": "日参考值百分比与食品含量是不同量。"
+    }
+  ],
+  "pending": [
+    "尚无经本轮核过的实际食品批次品质标注数据，标准仅可定位等级。",
+    "FoodEx2 rev.2 原机构报告落地页有访问限制，当前只核官方说明和相应出版者登记。",
+    "未抽查的既有专业食品分支和较早提案保持原位。未推动候选正树、正式跨轨关系或 G2。"
+  ]
+}

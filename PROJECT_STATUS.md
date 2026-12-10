@@ -361,3 +361,11 @@ NHS QOF 三个年度及 2023–24 更正公告的两个 v1.1 附件分别固定�
 04.13 继续定点核对模型输入、输出、训练材料与评测结果，实际训练成员及独立评测留待复核。NCI SEER 两个统计年版的刊物、公开分发组件及专题迁往动态 Explorer 的时间均已固定，底层资料仍按其独立可得性核验。 [模型输入输出](11_validation/audit_reports/phase04_model_io_audit_next/README.md) · [统计分发](11_validation/audit_reports/g2_asset_identity_batch37/README.md)
 
 Phase 05 第 74、75 批新增 2、2 项，累计 277/449，余 172，正式准入为零。G2–G5 开放。 [生产范围](02_taxonomy/science_review/g2_batch41/README.md) · [第 74 批](01_research/phase_05/specialist_batch74/README.md) · [第 75 批](01_research/phase_05/specialist_batch75/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch75.json) · [本轮证据索引](07_evidence/governance/autonomous_batch36.json)
+
+## 一级范围续审、模型关系与档案身份
+
+一级候选在上一轮 13 个节点的基础上增加 4 个，覆盖传统 A 轨的分子、发育、药学及食品边界，累计覆盖 22 个中的 17 个。保留原字段、早期草案和候选前后值。E 轨已有位置按参见核验，另外 5 个一级节点仍待专门科学复核。 [一级字段预览](02_taxonomy/science_review/first_level_scope_third_review_next/README.md) · [分子与药学范围](02_taxonomy/science_review/molecular_and_therapeutic_boundaries_next/README.md) · [食品范围](11_validation/audit_reports/food_top_level_boundaries_next/README.md)
+
+04.14 复跑六个科学问题与模型用途的 15 条阶段连接，保留已公开训练信息、推断与验证证据之间的边界；精确训练成员、独立评测及实际授权仍待证。NIST SRD 173 的两个 DOI 及 1.0.0 与 1.0.1 档案身份已固定，数据内容等价与再分发权限继续待证。 [问题—模型连接](11_validation/audit_reports/phase04_model_problem_links_next/README.md) · [版本复查](11_validation/audit_reports/g2_asset_identity_batch38/README.md)
+
+Phase 05 第 76、77 批新增 3、0 项，累计 280/449，余 169，正式准入为零。G2–G5 开放。 [发育与组织范围](02_taxonomy/science_review/g2_batch42/README.md) · [第 76 批](01_research/phase_05/specialist_batch76/README.md) · [第 77 批](01_research/phase_05/specialist_batch77/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch77.json) · [本轮证据索引](07_evidence/governance/autonomous_batch37.json)

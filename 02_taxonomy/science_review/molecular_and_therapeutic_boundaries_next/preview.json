@@ -1,0 +1,125 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "status": "review_only",
+  "candidate_fields": {
+    "A02": {
+      "candidate_exclusion": {
+        "before": "研究生物分子的性质、组成、结构、相互作用及生化反应。排除具有明确药物应用目标的分子研究及人工工程化分子性能研究。",
+        "earlier_unadopted": "遗传传递、专用治疗分子及人工工程性能",
+        "candidate": "以遗传传递、整体生理、疾病临床结局、治疗物质问题、人工构件性能及独立方法测评为主要成果时，按相邻候选领域复核。一般参考材料、数据库词项或方法对照的记录，先核其交付角色及实际观察证据。"
+      },
+      "candidate_inclusion": {
+        "before": "分子生物学、生物化学与生物物理学相关科学研究数据资产",
+        "earlier_unadopted": "生物分子组成、构象、功能、生化反应",
+        "candidate": "现有分子科学子域继续按各自主要交付范围。普通天然小分子身份、定量、结构或生化性质是直接科学结果时，区分实测值、相对读数、推断及参考词标识，再按实际观察单位对照具体子节点。"
+      }
+    },
+    "A13": {
+      "candidate_exclusion": {
+        "before": "研究治疗性物质的发现、性质、作用机制、安全性、制剂及药物相关科学过程。",
+        "earlier_unadopted": "一般分子化学、综合临床结局、动物诊疗专项",
+        "candidate": "一般生物分子性质、食品成分及独立方法评测按其主要成果分别复核。以患者健康结局、护理服务或全人群健康估计为主的临床与公共卫生成果走相应医学路径，药物为协变量或背景时保留参见。动物诊疗专项与通用工程产品按各自对象及用途另审。"
+      },
+      "candidate_inclusion": {
+        "before": "药学与治疗科学相关科学研究数据资产",
+        "earlier_unadopted": "治疗物质发现、药理、药代、安全、制剂",
+        "candidate": "保留现有以治疗性物质为中心的科学领域。资料以药用物质身份及分类、特定药学性质、质量或药物安全性为直接成果时，区分成分、具体产品、分发版本、监管记录、报告事件和已核准信息。具体科研范围依相应子节点与直接证据。"
+      }
+    }
+  },
+  "authority_context": {
+    "ANZSRC-FOR:3101": {
+      "label": "Biochemistry and cell biology",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 118 / 3101 / definition in Table 4",
+      "mapping_scope": "authority_context_only"
+    },
+    "ANZSRC-FOR:3205": {
+      "label": "Medical biochemistry and metabolomics",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 286 / 3205 / definition in Table 4",
+      "mapping_scope": "authority_context_only"
+    },
+    "ANZSRC-FOR:3214": {
+      "label": "Pharmacology and pharmaceutical sciences",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "locator": "Table 3 row 356 / 3214 / definition in Table 4",
+      "mapping_scope": "authority_context_only"
+    },
+    "OECD-FORD:1.6": {
+      "label": "Biological sciences",
+      "version": "Frascati Manual 2015",
+      "evidence_id": "FORD-2015",
+      "locator": "Table 2.2. Fields of R&D classification / 1.6",
+      "mapping_scope": "authority_context_only"
+    },
+    "OECD-FORD:3.1": {
+      "label": "Basic medicine",
+      "version": "Frascati Manual 2015",
+      "evidence_id": "FORD-2015",
+      "locator": "Table 2.2. Fields of R&D classification / 3.1",
+      "mapping_scope": "authority_context_only"
+    }
+  },
+  "inherited_replays": {
+    "ordinary_sample_metabolite_observation": {
+      "path": "01_research/phase_05/specialist_batch65/verification.json",
+      "sha256": "33ae617d2e7ddacf9fa148c8498e7dd796f88f6a64a0fcfd8361d0592e7f8b93"
+    },
+    "reference_certificate_and_study_roles": {
+      "path": "11_validation/audit_reports/g2_asset_identity_batch35/verification.json",
+      "sha256": "81c1641682d23bcad926c20910cea5200609b2a82d253ef173a87e5c832095b8"
+    },
+    "patient_or_population_outcome": {
+      "path": "02_taxonomy/science_review/health_top_level_boundaries_next/verification.json",
+      "sha256": "f2c80b3755718bf3026c569916850443b8e94f75aa1d554be825d014a7694caf"
+    }
+  },
+  "synthetic_scope_cases": {
+    "naturally_observed_metabolite_by_sample": {
+      "A": "A02",
+      "E": "E01"
+    },
+    "biological_molecule_property_is_output": {
+      "A": "A02",
+      "E": "E01"
+    },
+    "identity_ontology_only": {
+      "A": null,
+      "E": null
+    },
+    "drug_product_document_as_main_object": {
+      "A": "A13",
+      "E": "E03"
+    },
+    "drug_specific_safety_reporting_output": {
+      "A": "A13",
+      "E": "E03"
+    },
+    "clinical_recovery_with_drug_covariate": {
+      "A": "A07",
+      "E": "E03"
+    },
+    "technique_performance_for_assay": {
+      "A": "A10",
+      "E": "E06"
+    },
+    "multiple_unresolved_drug_and_patient_outputs": {
+      "A": null,
+      "E": null
+    },
+    "food_composition_as_primary_context": {
+      "A": "A14",
+      "E": "E04"
+    }
+  },
+  "limits": {
+    "g2": "open",
+    "formal_changes": 0,
+    "automatic_conversion": false,
+    "full_subfield_science_review": false
+  }
+}

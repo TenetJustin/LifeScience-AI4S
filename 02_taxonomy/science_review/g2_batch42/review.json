@@ -1,0 +1,214 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "g2": "open",
+  "formal_acceptance": false,
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "unchanged_leaf_paths": true,
+  "old_A03_scope": {
+    "candidate_definition": "研究细胞状态、细胞命运、生命发育过程及自然组织的形成和协作。",
+    "candidate_inclusion": "细胞、发育与组织生物学相关科学研究数据资产",
+    "candidate_exclusion": "研究细胞状态、细胞命运、生命发育过程及自然组织的形成和协作。"
+  },
+  "new_publications": [
+    {
+      "id": "FETAL_CARDIAC_NORMAL_CROSS_SECTION_1992",
+      "doi": "10.1046/j.1469-0705.1992.02030175.x",
+      "issued": "1992-05",
+      "edition": "Ultrasound in Obstetrics & Gynecology 2(3)",
+      "source_ids": [
+        "FETAL_STRUCT_1992_REGISTRY"
+      ],
+      "primary_delivery": "developmental_organ_morphology_reference",
+      "observation_unit": "organ_structural_dimension_in_cross_sectional_reference",
+      "possible_roots": [
+        "A03",
+        "E01"
+      ],
+      "candidate_children": [
+        "A03.03",
+        "E01.06"
+      ],
+      "same_entity_repeat_verified": false,
+      "limit": "不同时期的正常心脏尺寸提供形态基准。以妊娠期横断面参考为主，不能外推同一胎儿持续轨迹、直接机制或临床诊断结果。Crossref 另记在线日期 2003-03-05。",
+      "underlying_data_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "FETAL_FORAMEN_OVALE_FLOW_2021",
+      "doi": "10.1186/s12947-021-00247-0",
+      "issued": "2021-05-05",
+      "edition": "Cardiovascular Ultrasound 19, article 18",
+      "source_ids": [
+        "FETAL_FLOW_2021_PUBLISHER",
+        "FETAL_FLOW_2021_REGISTRY"
+      ],
+      "primary_delivery": "normal_cardiovascular_function",
+      "observation_unit": "organ_flow_estimate_with_anatomical_input",
+      "possible_roots": [
+        "A04",
+        "E01"
+      ],
+      "candidate_children": [
+        "A04.01",
+        "E01.07"
+      ],
+      "same_entity_repeat_verified": false,
+      "limit": "主要结果为正常心脏血流的估计。解剖面积是输入量，不能将流量研究视同器官结构发育。此处不推定诊断价值。",
+      "underlying_data_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "CLINICAL_FETAL_CARDIAC_DIAGNOSES_2022",
+      "doi": "10.1111/aogs.14423",
+      "issued": "2022-07-12",
+      "edition": "Acta Obstetricia et Gynecologica Scandinavica 101(10)",
+      "source_ids": [
+        "FETAL_CLINICAL_2022_REPOSITORY",
+        "FETAL_CLINICAL_2022_REGISTRY"
+      ],
+      "primary_delivery": "clinical_diagnostic_result",
+      "observation_unit": "prenatal_and_postnatal_diagnostic_record_comparison",
+      "possible_roots": [
+        "A07",
+        "E03"
+      ],
+      "candidate_children": [],
+      "same_entity_repeat_verified": null,
+      "limit": "作者研究围绕先天心脏病病例的临床诊断差异和临床照护结局。正常解剖及孕龄可提供临床语境，数据联系及病例序列未核。",
+      "underlying_data_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "ULTRASOUND_PLANE_ALGORITHM_EVALUATION_2020",
+      "doi": "10.1038/s41598-020-67076-5",
+      "issued": "2020-06-23",
+      "edition": "Scientific Reports 10, article 10200",
+      "source_ids": [
+        "FETAL_METHOD_2020_PUBLISHER"
+      ],
+      "primary_delivery": "independent_method_evaluation",
+      "observation_unit": "image_plane_classifier_performance",
+      "possible_roots": [
+        "A10",
+        "E06"
+      ],
+      "candidate_children": [],
+      "same_entity_repeat_verified": null,
+      "limit": "解剖平面来自研究参照；主要交付是分类表现。未借由论文验证单独影像数据资产、病例结局或正常发育参考。",
+      "underlying_data_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "FETAL_STRUCTURE_AND_HEMODYNAMIC_RATIOS_2025",
+      "doi": "10.1515/jpm-2024-0591",
+      "issued": "2025-04-17",
+      "edition": "Journal of Perinatal Medicine 53(5)",
+      "source_ids": [
+        "FETAL_RATIOS_2025_REGISTRY"
+      ],
+      "primary_delivery": "coissued_structure_and_function",
+      "observation_unit": "structure_and_flow_reference_ratio_components",
+      "possible_roots": [],
+      "candidate_children": [],
+      "same_entity_repeat_verified": false,
+      "limit": "同一论文交付结构参考和血流动力学参考。未定位独立结构及功能数据组件的确切版本，主归保留竞争。临床潜在应用不独自决定其科学对象。",
+      "underlying_data_version": null,
+      "asset_payload_verified": false
+    }
+  ],
+  "prior_cases": [
+    {
+      "id": "S10-3D-HUMAN-EMBRYO-ATLAS",
+      "batch": 13,
+      "primary_paths": [
+        "A03.03.02",
+        "E01.06.01.02"
+      ],
+      "scope": "整胚结构的阶段图谱，不能由器官标签推定独立器官层级。"
+    },
+    {
+      "id": "S10-3D-ATLAS-ORGAN-LABELS",
+      "batch": 13,
+      "primary_paths": [],
+      "scope": "嵌套标签可帮助导航，只有定位实际独立发表且以器官发育为主的交付才可另行判定。"
+    },
+    {
+      "id": "S14-HF003-WOODY-PHENOLOGY-37",
+      "batch": 14,
+      "primary_paths": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ],
+      "scope": "整株物候与局部器官形成分开，植物专题的 A/E 竞争不因此统一。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FETAL_REFERENCE_DIMENSIONS",
+      "primary_delivery": "morphology",
+      "fixed": true,
+      "expected": "A03_E01_06_morphology_reference"
+    },
+    {
+      "id": "FLOW_ESTIMATE_WITH_STRUCTURE_AS_INPUT",
+      "primary_delivery": "function",
+      "fixed": true,
+      "expected": "A04_E01_07_function"
+    },
+    {
+      "id": "DIAGNOSIS_WITH_STRUCTURE_AS_EVIDENCE",
+      "primary_delivery": "clinical",
+      "fixed": true,
+      "expected": "A07_E03_clinical"
+    },
+    {
+      "id": "PLANE_ACCURACY_USING_ANATOMICAL_LABELS",
+      "primary_delivery": "benchmark",
+      "fixed": true,
+      "expected": "A10_E06_method"
+    },
+    {
+      "id": "ORGAN_LABEL_IN_WHOLE_ATLAS",
+      "primary_delivery": "nested_label",
+      "fixed": true,
+      "expected": "retain_parent_scope_hold_independent_organ"
+    },
+    {
+      "id": "CROSS_SECTION_CLAIMING_SAME_FETUS_SERIES",
+      "primary_delivery": "cross_section_labeled_longitudinal",
+      "fixed": true,
+      "expected": "retain_stage_reference_hold_trajectory"
+    },
+    {
+      "id": "MIXED_STRUCTURE_AND_FLOW_UNBOUND",
+      "primary_delivery": "mixed",
+      "fixed": true,
+      "expected": "hold_main_assignment"
+    },
+    {
+      "id": "PLANT_PHENOLOGY_WHOLE_ORGANISM",
+      "primary_delivery": "whole_plant",
+      "fixed": true,
+      "expected": "retain_A05_E01_07_plant_scope"
+    },
+    {
+      "id": "ACTUAL_NATURAL_TISSUE_FORMATION_OUTCOME",
+      "primary_delivery": "tissue_formation",
+      "fixed": true,
+      "expected": "A03_E01_06_preserve_structure_question"
+    },
+    {
+      "id": "FETAL_PAPER_TITLE_WITH_UNKNOWN_RELEASE",
+      "primary_delivery": "morphology",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "not_independently_reviewed": [
+    "成熟组织稳态、细胞状态及命运的其他专项、非自然变化的研究路径均保留原树。",
+    "既有三级和四级分类不因本批修改。免疫与工程排除仍为继承范围，本批未研究实际科学机制或方法。",
+    "所有正式出版案例保留底层分发为待核。原始诊断数据、跟踪关系与不同尺度组件均未当作已证。",
+    "候选文字符合本次临床/功能/方法的有限对照。天然发育的阶段样本不能直接作为个体纵向或因果证据。"
+  ]
+}
