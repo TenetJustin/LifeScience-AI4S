@@ -628,12 +628,13 @@
       "title": "提出不同一级分类方案",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.01.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/candidates.json",
-        "02_taxonomy/phase_02/schema.json"
+        "02_taxonomy/phase_02/schema.json",
+        "11_validation/audit_reports/phase_02_integrity.json"
       ],
       "evidence_ids": [
         "GPT-PHASE02"
@@ -644,12 +645,13 @@
       "title": "比较各方案的科学合理性",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.02.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "11_validation/taxonomy_tests/phase_02_independent_verification.md",
-        "02_taxonomy/phase_02/external_mappings.json"
+        "02_taxonomy/phase_02/external_mappings.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
       ],
       "evidence_ids": [
         "GPT-PHASE02",
@@ -661,13 +663,14 @@
       "title": "比较各方案的层级包含性与同级一致性",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.03.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/candidates.json",
         "02_taxonomy/phase_02/evaluation.json",
-        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
       ],
       "evidence_ids": [
         "GPT-PHASE02"
@@ -678,12 +681,14 @@
       "title": "比较各方案对四大建设目标的适用程度",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.04.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/evaluation.json",
-        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/reconciliation/score-comparison.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
       ],
       "evidence_ids": [
         "GPT-PHASE02",
@@ -695,12 +700,13 @@
       "title": "分析基础科学、应用科学与方法科学之间的边界",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.05.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "11_validation/taxonomy_tests/phase_02_independent_verification.md",
-        "02_taxonomy/phase_02/conflict_register.json"
+        "02_taxonomy/phase_02/conflict_register.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
       ],
       "evidence_ids": [
         "GPT-PHASE02",
@@ -715,13 +721,15 @@
       "title": "分析医学、农业、生态、生物工程等领域的归属",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.06.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/assignments.json",
         "02_taxonomy/phase_02/external_mappings.json",
-        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/reconciliation/audited-revision.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
       ],
       "evidence_ids": [
         "GPT-PHASE02",
@@ -736,9 +744,9 @@
       "title": "研究一级分类的交叉冲突及潜在遗漏",
       "owner": "GPT",
       "phase": "02",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_02/02.07.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/conflict_register.json",
         "11_validation/taxonomy_tests/phase_02_independent_verification.md"
@@ -757,14 +765,16 @@
       "title": "利用代表性学科和典型数据资产进行压力测试",
       "owner": "GPT + Codex",
       "phase": "02",
-      "status": "partial",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_03/02.08.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_02/reconciliation/reconciliation.csv",
         "02_taxonomy/phase_02/reconciliation/audited-revision.json",
         "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
-        "02_taxonomy/phase_03/review/stress_cases.json"
+        "02_taxonomy/phase_03/review/stress_cases.json",
+        "11_validation/audit_reports/phase_02_integrity.json",
+        "02_taxonomy/science_review/g2_batch1/adjudications.json"
       ],
       "evidence_ids": [
         "P03-PHASE02-WORKBOOK",
@@ -1004,12 +1014,14 @@
       "title": "制定分类树停止细分的判断标准",
       "owner": "GPT",
       "phase": "03",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": "12_logs/codex_execution/phase_03/03.11.md",
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
       "outputs": [
         "02_taxonomy/phase_03/README.md",
-        "11_validation/taxonomy_tests/phase_03_independent_verification.md"
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md",
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "02_taxonomy/science_review/g2_batch1/adjudications.json"
       ],
       "evidence_ids": [
         "P03-HANDOFF-REPORT"
@@ -1250,10 +1262,14 @@
       "title": "建立细分研究主题的数据需求分析模板",
       "owner": "GPT",
       "phase": "05",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "01_research/phase_05/specialist/README.md",
+        "11_validation/audit_reports/phase_05_specialist/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1393,10 +1409,13 @@
       "title": "明确数据类型与数据格式的区别",
       "owner": "GPT",
       "phase": "05",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md"
+      ],
       "evidence_ids": []
     },
     {
@@ -1591,10 +1610,14 @@
       "title": "研究 FAIR 科学数据原则",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/review/independent_verification.md",
+        "07_evidence/g2_batch1/source_receipts.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1602,10 +1625,14 @@
       "title": "研究 DataCite、DCAT、Bioschemas 等元数据标准",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/phase07a_v0.1.0/standard_field_mapping.csv",
+        "01_research/phase_07a/review/independent_verification.md"
+      ],
       "evidence_ids": []
     },
     {
@@ -1668,10 +1695,14 @@
       "title": "设计来源、证据及数据溯源属性",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+        "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1690,10 +1721,15 @@
       "title": "设计数据版本、更新与生命周期属性",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+        "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+        "01_research/gpt_independent_08a_11_12_14/phase-11.md",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1756,10 +1792,14 @@
       "title": "建立字段级证据及事实核验机制",
       "owner": "Codex",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+        "01_research/phase_07a/evidence/field_evidence_index.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1767,10 +1807,14 @@
       "title": "制定缺失值、未知值及不适用字段的处理规范",
       "owner": "GPT + Codex",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "12_logs/codex_execution/g2_batch1/EXECUTION.md",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3640,5 +3684,14 @@
         "11_validation/audit_reports/governance/phase14_recheck.json"
       ]
     }
-  ]
+  ],
+  "g2_batch1": {
+    "scope": "优先科学边界及原证复判",
+    "adjudicated_items": 8,
+    "outputs": [
+      "02_taxonomy/science_review/g2_batch1/adjudications.json",
+      "11_validation/audit_reports/g2_batch1/task_acceptance.json"
+    ],
+    "g2": "open"
+  }
 }

@@ -1,0 +1,209 @@
+{
+  "base_commit": "a392897dd67916f1a97a409c434ac2718a633070",
+  "task_count": 256,
+  "completed_before": 12,
+  "completed_after": 29,
+  "retrospectively_reconciled": [
+    "02.01",
+    "02.02",
+    "02.03",
+    "02.04",
+    "02.05",
+    "02.06",
+    "02.07",
+    "02.08",
+    "05.01",
+    "05.14",
+    "07.01",
+    "07.02",
+    "07.08",
+    "07.10",
+    "07.16",
+    "07.17"
+  ],
+  "new_deliverable_completion": [
+    "03.11"
+  ],
+  "items": [
+    {
+      "id": "02.01",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "五套可机读一级分类候选已保存，可逐项核对类别、划分依据和版本。",
+      "outputs": [
+        "02_taxonomy/phase_02/candidates.json",
+        "11_validation/audit_reports/phase_02_integrity.json"
+      ]
+    },
+    {
+      "id": "02.02",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "五套方案均有科学合理性比较及影响结论，原评分和独立复判分开归档。",
+      "outputs": [
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ]
+    },
+    {
+      "id": "02.03",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "层级包含及同级一致性纳入五套候选比较，明确了尺度、研究对象和研究目的混用的原因。",
+      "outputs": [
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/evaluation.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ]
+    },
+    {
+      "id": "02.04",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "四大建设目标下的评价及权重敏感性已完成，检索和治理偏好下的排序分别保留。",
+      "outputs": [
+        "02_taxonomy/phase_02/reconciliation/score-comparison.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ]
+    },
+    {
+      "id": "02.05",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "基础科学、专项应用和方法评测的边界已通过竞争案例比较，保留对同发布多个科学主结果的处理。",
+      "outputs": [
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ]
+    },
+    {
+      "id": "02.06",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "医学、农业、生态和工程的典型争议已逐资产比较，主结果及参见关系分别登记。",
+      "outputs": [
+        "02_taxonomy/phase_02/reconciliation/audited-revision.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ]
+    },
+    {
+      "id": "02.07",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "一级交叉冲突及覆盖风险已调查，并作为 Phase 03 问题输入留存。",
+      "outputs": [
+        "02_taxonomy/phase_02/conflict_register.json",
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+      ]
+    },
+    {
+      "id": "02.08",
+      "prior_status": "partial",
+      "result": "completed",
+      "basis": "24 组基准及 6 组补样共执行 150 次试判。四腔心脏身份异常单列继续核验。",
+      "outputs": [
+        "11_validation/audit_reports/phase_02_integrity.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+        "02_taxonomy/science_review/g2_batch1/adjudications.json"
+      ]
+    },
+    {
+      "id": "03.11",
+      "prior_status": "gpt_draft_received",
+      "result": "completed",
+      "basis": "已给出可用的停止细分判断，并用三个专业、资产和观测类型边界示范。",
+      "outputs": [
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "02_taxonomy/science_review/g2_batch1/adjudications.json"
+      ]
+    },
+    {
+      "id": "05.01",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "需求模板实用于 698 项逐项登记，定义、单元、条件、纳排、证据和状态均可追溯。",
+      "outputs": [
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "01_research/phase_05/specialist/README.md",
+        "11_validation/audit_reports/phase_05_specialist/verification.json"
+      ]
+    },
+    {
+      "id": "05.14",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "已区分科学内容类型、编码格式与资产分发，并按 DCAT 和既有 Schema 给出示例。",
+      "outputs": [
+        "02_taxonomy/science_review/g2_batch1/granularity_and_types.md",
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md"
+      ]
+    },
+    {
+      "id": "07.01",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "FAIR 的原则、认证访问与许可边界有可查来源，回看原始论文并确认授权访问条款。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/review/independent_verification.md",
+        "07_evidence/g2_batch1/source_receipts.json"
+      ]
+    },
+    {
+      "id": "07.02",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "DataCite、DCAT 和 Bioschemas 规范版本、强制字段及数据集、分发、服务的定位均已按原证对照。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/phase07a_v0.1.0/standard_field_mapping.csv",
+        "01_research/phase_07a/review/independent_verification.md"
+      ]
+    },
+    {
+      "id": "07.08",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "通用数据来源、证据和活动溯源属性有机器规则、字段字典及实现测试。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+        "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ]
+    },
+    {
+      "id": "07.10",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "通用版本、发布状态、更新与生命周期按版本、溯源和访问规则分别记录，保留治理设计及测试依据。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+        "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+        "01_research/gpt_independent_08a_11_12_14/phase-11.md",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ]
+    },
+    {
+      "id": "07.16",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "字段级出处、证据状态及事实陈述已经有可执行规则和样例，现有验证用例复跑通过。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+        "01_research/phase_07a/evidence/field_evidence_index.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ]
+    },
+    {
+      "id": "07.17",
+      "prior_status": "planned",
+      "result": "completed",
+      "basis": "缺失、证据不足、无法获取、冲突、不适用及待验等状态已区分，未确认字段按正式和候选语境执行。",
+      "outputs": [
+        "01_research/phase_07a/phase07a_v0.1.0/phase07a_research_report.md",
+        "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+        "11_validation/audit_reports/g2_batch1/phase07_recheck.json"
+      ]
+    }
+  ]
+}
