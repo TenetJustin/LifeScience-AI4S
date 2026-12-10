@@ -1,0 +1,974 @@
+{
+  "fixed_commit": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "historical_version": "phase03-v1.0",
+  "candidate_version": "m1-draft.1",
+  "fixed_source_sha256": {
+    "02_taxonomy/phase_03/review/definitions.json": "19a4a0190f6ee8a36d2902fe02799224c90ddeacf45792c2d0cdde8af60c3eb6",
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/m1/node_history.json": "3f7c0710c68c8c478e36b4cad5aff38610818df1584b7d299907fa9334aa4cfe",
+    "11_validation/audit_reports/taxonomy_alias_acceptance_next/history_name_lineage.json": "4ebb77799f89fa835d1520485e7015c100eebe8a0cad86436c9af3b287256248",
+    "07_evidence/phase_03/gpt_v1.0/taxonomy_a_nodes.json": "0da15a831e1cc675b7b1306feebe100ff097f9eedd10a0d668cf6ee8648a7c73",
+    "07_evidence/phase_03/gpt_v1.0/taxonomy_e_nodes.json": "26ed70b616de850e4c7c39d2bf459065fb8ff094321e0c229a28f86b9a9b66a5"
+  },
+  "entries": [
+    {
+      "normalized_sha256": "6a29ad58c812b028b70addcc24bd094abbc800f500a358fd72764d971a8d1f26",
+      "historical_node_id": "A03.02",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/44/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/44",
+        "action": "revision_same_id",
+        "target_ids": [
+          "A03.02"
+        ]
+      },
+      "lookup_reasons": [
+        "normalization_variant"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "b827cd4597fb1bc51d55da33a5c337e68b8702f195bf53d528f16f743a5c3ef9",
+      "historical_node_id": "A03.02.03",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/47/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/47",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A03.02.03",
+          "A03.02.04",
+          "A03.05"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "42701e4d42b74b6d278b5515506842b8f78feb9c3e70078dc0b08d65b9b44404",
+      "historical_node_id": "A03.02.03",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/47/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/47",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A03.02.03",
+          "A03.02.04",
+          "A03.05"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "0f3331103fea108a6bf9eb8a106d7991cd87ea2da7db4e4a1968047061910089",
+      "historical_node_id": "A05.02.03",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/82/aliases/1"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/82",
+        "action": "unchanged",
+        "target_ids": [
+          "A05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "recorded_historical_alias"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false,
+      "original_label_provenance": {
+        "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_a_nodes.json",
+        "pointer": "/82/original_name_en",
+        "evidence_id": "P03-A-NODES-JSON"
+      }
+    },
+    {
+      "normalized_sha256": "69598a931c28d04e9a4862e542102405d9c92cce9df54c2476605316113bd15d",
+      "historical_node_id": "A05.02.03",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/82/aliases/0"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/82",
+        "action": "unchanged",
+        "target_ids": [
+          "A05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "recorded_historical_alias"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false,
+      "original_label_provenance": {
+        "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_a_nodes.json",
+        "pointer": "/82/original_name_zh",
+        "evidence_id": "P03-A-NODES-JSON"
+      }
+    },
+    {
+      "normalized_sha256": "8501d8c9ab570ffcef337a02a6857a1d8eb1c0ab2b695da7e08043f689750994",
+      "historical_node_id": "A07.05.01",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/131/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/131",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A07.05.01",
+          "A07.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "03ba8445817e095cae98e1b586d0eca0faeed382ee240a4032d6344ea8039d75",
+      "historical_node_id": "A07.05.01",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/131/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/131",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A07.05.01",
+          "A07.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "0b2eca5ca2fd33ab08cd47ee0934bb1cd3f5e463c614c4ecbc06bbff7f082a23",
+      "historical_node_id": "A07.05.03",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/133/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/133",
+        "action": "revision_same_id",
+        "target_ids": [
+          "A07.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "cffb755c9b6029835155480dbcea17f32747b93aa5ebaddbe51e6574e7ee16d5",
+      "historical_node_id": "A07.05.03",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/133/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/133",
+        "action": "revision_same_id",
+        "target_ids": [
+          "A07.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "89a9230d30f85f9f033b72d020414921742f0e7f6f8ee96d3ea9a8e59627b41b",
+      "historical_node_id": "A09.01.03",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/200/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/200",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A09.01.03",
+          "A09.04.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "537b7a31536337560afe8856d3ea63fbd8f1c5ef1b93e9762a078e0946f8175a",
+      "historical_node_id": "A09.01.03",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/200/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/200",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "A09.01.03",
+          "A09.04.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "69e857a11d50aa572d8128abe549bc6289e655636017e7e5c5616a95d3868336",
+      "historical_node_id": "A09.04.01",
+      "track": "A",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/210/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/210",
+        "action": "revision_same_id",
+        "target_ids": [
+          "A09.04.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "d98ea0961c182c8809ccef6abde8ced3f8af715452d68ab7c788b13b6228e54e",
+      "historical_node_id": "A09.04.01",
+      "track": "A",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/210/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/210",
+        "action": "revision_same_id",
+        "target_ids": [
+          "A09.04.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "7c01833544eda5883f65100470ac12bd2a68a048ca9776426c6d8379051210dc",
+      "historical_node_id": "E01.05",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/352/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/352",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E01.05"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "e90a15884127b0ffce5ec14a27d6caa7ae32616c04a93ce51e16d7c9708cd284",
+      "historical_node_id": "E01.05.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/357/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/357",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E01.05.02"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "5ed4ace22cfed4869a7af5a532022bb73832ca26d60cd9bd5d926ccca63ae1dc",
+      "historical_node_id": "E01.05.02",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/357/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/357",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E01.05.02"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "2bd5428670dcf9589dd3b60309550dcf90c5e30cf99a042bec76233b89ecd3fc",
+      "historical_node_id": "E01.05.02.05",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/362/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/362",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E01.05.02.05",
+          "E01.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "dabf729f6dbe38c668ce8247cd31e93fccb02dba6fa126736eb3eaaca537540e",
+      "historical_node_id": "E01.05.02.05",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/362/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/362",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E01.05.02.05",
+          "E01.05.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "b345a2dcf60099635ccb7a09d8b9b96f928c83a047cf1e68ded008c13bac8c21",
+      "historical_node_id": "E01.07.03.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/384/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/384",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E01.07.03.02",
+          "E01.06"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "e3a695fe1cbe9d9f076b905ef6984ff101f61474d786fc906619c0474c226910",
+      "historical_node_id": "E01.07.03.02",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/384/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/384",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E01.07.03.02",
+          "E01.06"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "0f3331103fea108a6bf9eb8a106d7991cd87ea2da7db4e4a1968047061910089",
+      "historical_node_id": "E01.07.04.03",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/389/aliases/1"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/389",
+        "action": "unchanged",
+        "target_ids": [
+          "E01.07.04.03"
+        ]
+      },
+      "lookup_reasons": [
+        "recorded_historical_alias"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false,
+      "original_label_provenance": {
+        "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_e_nodes.json",
+        "pointer": "/79/original_name_en",
+        "evidence_id": "P03-E-NODES-JSON"
+      }
+    },
+    {
+      "normalized_sha256": "69598a931c28d04e9a4862e542102405d9c92cce9df54c2476605316113bd15d",
+      "historical_node_id": "E01.07.04.03",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/389/aliases/0"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/389",
+        "action": "unchanged",
+        "target_ids": [
+          "E01.07.04.03"
+        ]
+      },
+      "lookup_reasons": [
+        "recorded_historical_alias"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false,
+      "original_label_provenance": {
+        "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_e_nodes.json",
+        "pointer": "/79/original_name_zh",
+        "evidence_id": "P03-E-NODES-JSON"
+      }
+    },
+    {
+      "normalized_sha256": "8501d8c9ab570ffcef337a02a6857a1d8eb1c0ab2b695da7e08043f689750994",
+      "historical_node_id": "E03.02.02.01",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/481/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/481",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E03.02.02.01",
+          "E03.02.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "03ba8445817e095cae98e1b586d0eca0faeed382ee240a4032d6344ea8039d75",
+      "historical_node_id": "E03.02.02.01",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/481/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/481",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E03.02.02.01",
+          "E03.02.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "0b2eca5ca2fd33ab08cd47ee0934bb1cd3f5e463c614c4ecbc06bbff7f082a23",
+      "historical_node_id": "E03.02.02.03",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/483/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/483",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E03.02.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "cffb755c9b6029835155480dbcea17f32747b93aa5ebaddbe51e6574e7ee16d5",
+      "historical_node_id": "E03.02.02.03",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/483/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/483",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E03.02.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "0c878d685ed27ef538b51dfcbca293ae832e17ea56b633468dddbfe79c539a7a",
+      "historical_node_id": "E05.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/587/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/587",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E05.02"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "84347b3fd0c8c1e779e3dd0cabeef91857d0aed5e1c0925d2b0a33882fea9615",
+      "historical_node_id": "E05.02.01",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/588/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/588",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E05.02.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "89a9230d30f85f9f033b72d020414921742f0e7f6f8ee96d3ea9a8e59627b41b",
+      "historical_node_id": "E05.02.01.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/590/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/590",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E05.02.01.02",
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "537b7a31536337560afe8856d3ea63fbd8f1c5ef1b93e9762a078e0946f8175a",
+      "historical_node_id": "E05.02.01.02",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/590/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/590",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E05.02.01.02",
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "b0c7dd7959788bb1865e8848023df8e471bab93a956bb130d23bf200b588b3c2",
+      "historical_node_id": "E05.02.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/591/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/591",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E05.02.02"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "d2ab9671b0af9e21d8feafdd1ca992d03933f377c8b242ddd069ca08908cc814",
+      "historical_node_id": "E05.02.02.02",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/593/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/593",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E05.02.02.02",
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "2cb2379f463b36135037a153c22c05150a1e11697435c6aa6ac84d5c5fd979ab",
+      "historical_node_id": "E05.02.02.02",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/593/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/593",
+        "action": "manual_asset_reassessment",
+        "target_ids": [
+          "E05.02.02.02",
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name",
+        "multiple_migration_candidates"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "7d14ae0d507775dec877d46819437f06844b2adfcaf78d49fd0ddb996e592cdf",
+      "historical_node_id": "E05.03.01",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/596/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/596",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E05.03.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "38418ec3c555ff8883e17acb81779c228243ca6315f070478d672dcea9a174dd",
+      "historical_node_id": "E05.03.01",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/596/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/596",
+        "action": "revision_same_id",
+        "target_ids": [
+          "E05.03.01"
+        ]
+      },
+      "lookup_reasons": [
+        "historical_preferred_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "69e857a11d50aa572d8128abe549bc6289e655636017e7e5c5616a95d3868336",
+      "historical_node_id": "E05.03.01.01",
+      "track": "E",
+      "language": "en",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/597/name_en"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/597",
+        "action": "reparented",
+        "target_ids": [
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "retired_path_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    },
+    {
+      "normalized_sha256": "d98ea0961c182c8809ccef6abde8ced3f8af715452d68ab7c788b13b6228e54e",
+      "historical_node_id": "E05.03.01.01",
+      "track": "E",
+      "language": "zh",
+      "historical_name": {
+        "path": "02_taxonomy/phase_03/review/definitions.json",
+        "pointer": "/nodes/597/name_zh"
+      },
+      "candidate_migration": {
+        "path": "02_taxonomy/m1/node_history.json",
+        "pointer": "/historical_paths/597",
+        "action": "reparented",
+        "target_ids": [
+          "E05.02.03"
+        ]
+      },
+      "lookup_reasons": [
+        "retired_path_name"
+      ],
+      "semantic_relation_state": "pending",
+      "accepted_synonym": false,
+      "automatic_assignment": false
+    }
+  ],
+  "multi_target_source_ids": [
+    "A03.02.03",
+    "A07.05.01",
+    "A09.01.03",
+    "E01.05.02.05",
+    "E01.07.03.02",
+    "E03.02.02.01",
+    "E05.02.01.02",
+    "E05.02.02.02"
+  ],
+  "candidate_nodes_without_alias_field": [
+    "A03.02.04",
+    "A03.05",
+    "E01.05.03",
+    "E01.11"
+  ],
+  "formal_migration": false
+}

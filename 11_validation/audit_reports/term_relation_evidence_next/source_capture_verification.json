@@ -1,0 +1,124 @@
+{
+  "task": "03.08",
+  "fixed_project_commit": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "recommendation": "partial",
+  "g2": "open",
+  "attempted_public_metadata_lookups": 9,
+  "response_counts": {
+    "200": 6,
+    "403": 2,
+    "404": 1
+  },
+  "successful_sources_used_for_terminology": 5,
+  "registered_evidence_excerpts": 9,
+  "samples": [
+    {
+      "id": "BIOLOGICAL_DIVERSITY",
+      "source_relation": "authoritative_multilingual_forms_of_same_concept",
+      "candidate_relation": "topic_context_not_whole_node_synonym",
+      "candidate_preferred_names": {
+        "A06.01.03": [
+          "生物多样性清查与物种特征",
+          "Biodiversity inventories and species traits"
+        ],
+        "E02.01.01.03": [
+          "生物多样性清查与物种特征",
+          "Biodiversity inventories and species traits"
+        ]
+      }
+    },
+    {
+      "id": "ECOSYSTEM",
+      "source_relation": "authoritative_multilingual_forms_of_same_concept",
+      "candidate_relation": "topic_context_not_whole_node_synonym",
+      "candidate_preferred_names": {
+        "A06.04": [
+          "生态系统与环境生物学",
+          "Ecosystem and Environmental Biology"
+        ],
+        "E02.03.01": [
+          "生态系统与环境过程",
+          "Ecosystem and environmental processes"
+        ]
+      }
+    },
+    {
+      "id": "LANDSCAPE_SPATIAL_ECOLOGY",
+      "source_relation": "same_preferred_english_label_across_two_candidate_nodes",
+      "candidate_relation": "same_spelling_discovery_candidates_no_equivalence_from_terminology",
+      "candidate_preferred_names": {
+        "A06.04.04": [
+          "景观与空间生态学",
+          "Landscape and spatial ecology"
+        ],
+        "E02.03.01.04": [
+          "景观与空间生态学",
+          "Landscape and spatial ecology"
+        ]
+      }
+    },
+    {
+      "id": "FOSSIL_OCCURRENCE",
+      "source_relation": "related_record_and_discipline_non_synonymous",
+      "candidate_relation": "record_role_is_part_of_evidence_for_related_candidate_fields",
+      "candidate_preferred_names": {
+        "A06.02.01": [
+          "生命起源与古生物学",
+          "Origins of life and palaeobiology"
+        ],
+        "E02.01.02.01": [
+          "生命起源与古生物学",
+          "Origins of life and palaeobiology"
+        ]
+      }
+    }
+  ],
+  "formal_synonym_relations_added_to_AE": 0,
+  "offline_scope": "fingerprints of receipt excerpts, scope links and fixed-version candidate label comparisons",
+  "checked_original_capture_bytes_and_locators": [
+    {
+      "id": "CBD_EN",
+      "sha256": "9acd3886bfb0b3c3a4d75b254b53dd4ab084d7ad59915f09f03bbe92cdc75517",
+      "matched_excerpt_ids": [
+        "TERM_BIODIVERSITY_EN",
+        "TERM_ECOSYSTEM_EN",
+        "LANG_AUTHENTIC_EN"
+      ]
+    },
+    {
+      "id": "CBD_ZH",
+      "sha256": "ee273881d9f119ba3b28904794ec72c5c4109f90d022139c3132cb44561f5036",
+      "matched_excerpt_ids": [
+        "TERM_BIODIVERSITY_ZH",
+        "TERM_ECOSYSTEM_ZH",
+        "LANG_AUTHENTIC_ZH"
+      ]
+    },
+    {
+      "id": "IALE",
+      "sha256": "6c0642f2387e8dbb58ef3df845c3262cdd2464b142f331d7503e0b94f605bd69",
+      "matched_excerpt_ids": []
+    },
+    {
+      "id": "PBDB_OCCURRENCES",
+      "sha256": "2ae7ea2687f4e24fd1932716ffedeaa87b1e302227b74318747e0dee3b29c16c",
+      "matched_excerpt_ids": [
+        "FOSSIL_OCCURRENCE_SCOPE"
+      ]
+    },
+    {
+      "id": "SMITHSONIAN_PALEOBIOLOGY",
+      "sha256": "8539169590548d360aa5e25ec35111f0f7a1cbb8bb905c5f323c4fb30231e952",
+      "matched_excerpt_ids": [
+        "PALEOBIOLOGY_SCOPE"
+      ]
+    },
+    {
+      "id": "IALE_ABOUT",
+      "sha256": "5dc5587d1931df9e3775b51da095effec7c8e762b76faee01a9a65c016150118",
+      "matched_excerpt_ids": [
+        "LANDSCAPE_SCALES"
+      ]
+    }
+  ]
+}

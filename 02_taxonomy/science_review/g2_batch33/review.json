@@ -1,0 +1,157 @@
+{
+  "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "mapping_row": 97,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 97,
+    "a": "A06.04.03",
+    "e": "E02.03.01.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "污染对生态受体的影响；人类药物毒性与纯污染浓度另编。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "污染等胁迫对物种、群落和生态系统的影响。",
+        "candidate_inclusion": "污染等胁迫对物种、群落和生态系统的影响。",
+        "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.04",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "污染等胁迫对物种、群落和生态系统的影响。",
+        "candidate_inclusion": "污染等胁迫对物种、群落和生态系统的影响。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.01",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "GFZ_NIGHT_SKY_ATLAS_V11",
+      "role": "physical_exposure_radiance_model",
+      "doi": "10.5880/gfz.1.4.2016.001",
+      "version": "1.1",
+      "paper_doi": "10.1126/sciadv.1600377",
+      "source_ids": [
+        "FALCHI_ATLAS_DATA_CANDIDATE",
+        "FALCHI_ATLAS_NATIVE",
+        "FALCHI_ARTICLE"
+      ],
+      "candidate_paths": [],
+      "causal_impact_verified": false,
+      "limit": "物理模拟图层作为独立反例。未从图层证实生态受体结局，也未核其是否作为上述鸟类数据的具体输入版。"
+    },
+    {
+      "id": "NPS_GEOPHYSICAL_SOUND_PROFILE",
+      "role": "published_physical_model_description",
+      "doi": null,
+      "version": null,
+      "reference_profile": "2217356",
+      "source_ids": [
+        "NPS_SOUND_MODEL_NATIVE"
+      ],
+      "candidate_paths": [],
+      "causal_impact_verified": false,
+      "limit": "原论文引用项目资料页，但当前只有物理声环境模型说明。实际版本、用于研究的文件及配对均待证。"
+    },
+    {
+      "id": "NESTWATCH_SENSORY_ASSOCIATION_V9",
+      "role": "paired_environment_and_biotic_observation",
+      "doi": "10.5061/dryad.dbrv15dzc",
+      "version": "9",
+      "paper_doi": "10.1038/s41586-020-2903-7",
+      "source_ids": [
+        "NESTWATCH_SENSORY_DRYAD_DOI",
+        "NESTWATCH_SENSORY_DRYAD_NATIVE",
+        "NESTWATCH_SENSORY_PAPER_CANDIDATE",
+        "NESTWATCH_SENSORY_NATIVE_PAPER"
+      ],
+      "candidate_paths": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "competing_paths": [
+        "A06.04.03",
+        "E02.03.01.03"
+      ],
+      "causal_impact_verified": false,
+      "limit": "在同一发表研究内以现场鸟类繁殖观察与已有噪声、光环境资料作关联。存在人为环境胁迫的问题界定；第96与97最终主归未定。未证毒理和保护成效。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "MODELLED_LIGHT_EXPOSURE",
+      "role": "physical_exposure_only",
+      "fixed": true,
+      "expected": "physical_context"
+    },
+    {
+      "id": "NOISE_PROJECT_OVERVIEW_ONLY",
+      "role": "description_only",
+      "fixed": false,
+      "expected": "hold_fixed_asset"
+    },
+    {
+      "id": "BIOLOGICAL_ENVIRONMENT_ASSOCIATION",
+      "role": "environment_and_observed_biology",
+      "fixed": true,
+      "expected": "row96_candidate"
+    },
+    {
+      "id": "POLLUTION_QUESTION_WITH_FIELD_ASSOCIATION",
+      "role": "pollution_stress_observational_association",
+      "fixed": true,
+      "expected": "row96_97_competition_no_causality"
+    },
+    {
+      "id": "INDEPENDENT_OUTCOME_EVIDENCE_LIMITED_TO_SCOPE",
+      "role": "documented_ecological_impact",
+      "fixed": true,
+      "expected": "row97_candidate_only_within_documentation"
+    },
+    {
+      "id": "COVARIATES_NOT_PAIRED_TO_OUTCOME",
+      "role": "unlinked_fields",
+      "fixed": true,
+      "expected": "hold_subject_link"
+    },
+    {
+      "id": "BIOLOGICAL_RECORDS_ONLY",
+      "role": "independent_biological_observation",
+      "fixed": true,
+      "expected": "separate_biological_asset"
+    },
+    {
+      "id": "PAPER_TITLE_CLAIM_WITHOUT_DATA",
+      "role": "pollution_stress_observational_association",
+      "fixed": false,
+      "expected": "hold_fixed_asset"
+    }
+  ],
+  "open": [
+    "本批没有以实际观测载荷验证结局、对照或因果。唯一声光—生物同版案例支持局部候选竞争，不能推出生态毒理完成。",
+    "NPS 物理声环境的独立数据发行和对应图层待证。GFZ 图层无证据是实际合入的准确版本。",
+    "第97条的其他暴露类型及更广层级未在本批审查，节点定义保持原值。"
+  ]
+}

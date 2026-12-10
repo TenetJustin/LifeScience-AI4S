@@ -291,3 +291,9 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 03.08 仍为部分完成。四条已登记旧别名均可定位，两个唯一词形在 A/E 都有记录，相关映射待证。另有 18 个保留标识节点改名，经规范化仍有差异的 30 个旧词形未入当前别名表。06.01 完成三份官方文档和六条固定父边的前置比较，区分主题类号、索书号的文献部分、分类单元标识和显式谱系。正式 Phase 06 依原关卡启动。 [别名验收复核](11_validation/audit_reports/taxonomy_alias_acceptance_next/README.md) · [编码前置研究](11_validation/audit_reports/classification_notation_research_next/README.md)
 
 第 101 条保留条件同范围候选，一般出现、自然化状态、观察关联和生态影响各有证据门槛。发行复核分别保存河流生态过程估计和水质实测的版本、角色及权利。Phase 05 第 56、57 批新增 0、1 项范围补证，累计 246/449，余 203，正式准入为零。G2–G5 开放。 [第 101 条复核](02_taxonomy/science_review/g2_batch32/README.md) · [发行复核](11_validation/audit_reports/g2_asset_identity_batch28/README.md) · [第 56 批](01_research/phase_05/specialist_batch56/README.md) · [第 57 批](01_research/phase_05/specialist_batch57/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch57.json) · [本轮证据索引](07_evidence/governance/autonomous_batch27.json)
+
+## 历史词形索引、术语来源和预测角色
+
+03.08 已加入 37 条可查的历史记录，覆盖 30 处规范化后仍不同的旧词形及 8 条多目标迁移。公约中的中英文词形、候选树内同名与不同科学范围分别核对，正式同义关系继续待审。05.07 复查六项安全案例的模拟、预测窗、分析日期和派生输出，真实运行绑定和独立参照仍待核。 [历史词形索引](02_taxonomy/science_review/historical_name_index_next/README.md) · [术语原证](11_validation/audit_reports/term_relation_evidence_next/README.md) · [预测数据角色](11_validation/audit_reports/phase05_predicted_role_next/README.md)
+
+第 97 条保留局部条件候选。在声光与鸟类繁殖观测的联合发行中保留与第 96 条的竞争范围，物理背景、实测及生态影响各自判断。SeaFlux 与 NOAA 的物理通量和热储量分发按实际发行分别核验。Phase 05 第 58、59 批新增 1、2 项，累计 249/449，余 200，正式准入为零。G2–G5 开放。 [第 97 条复核](02_taxonomy/science_review/g2_batch33/README.md) · [物理环境发行](11_validation/audit_reports/g2_asset_identity_batch29/README.md) · [第 58 批](01_research/phase_05/specialist_batch58/README.md) · [第 59 批](01_research/phase_05/specialist_batch59/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch59.json) · [本轮证据索引](07_evidence/governance/autonomous_batch28.json)

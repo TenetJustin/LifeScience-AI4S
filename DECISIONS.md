@@ -90,3 +90,5 @@
 | D-054 | 来源验收复核 · 2026-12-11 | 《中图法》第五版新增东京都立中央图书馆馆藏互证。馆藏可用、出版身份、授权获取及正式详表各自登记，01.09 仍有正式来源缺口。 | [权威来源复核](11_validation/audit_reports/authority_source_acceptance_next/README.md) |
 | D-055 | 前置研究 · 2026-12-11 | 国会图书馆大纲、MARC 字段和 NCBI 格式的原证用于比较分类位置、文献定位、节点身份及显式父级。保留体系版次和同码反例，Phase 06 的正式编码依 G2 验收。 | [编码逻辑前置研究](11_validation/audit_reports/classification_notation_research_next/README.md) |
 | D-056 | 研究候选 · 2026-12-11 | 第 101 条以来源记录的身份、状态和生态结果分开判断。一般分布和保护研究按各自实际交付回查，生态影响及因果归因分别取证。 | [第 101 条分类边界](02_taxonomy/science_review/g2_batch32/README.md) |
+| D-057 | 检索预览 · 2026-12-11 | 历史词形检索带轨道、语言、版本及源字段定位。一词多轨及多目标迁移保留全部候选，科学同义和正式迁移分别待审。 | [历史词形索引与复跑](02_taxonomy/science_review/historical_name_index_next/README.md) |
+| D-058 | 研究候选 · 2026-12-11 | 第 97 条的被动声光资料按物理背景、配对观测和生态结果分别审查。联合研究保留与第 96 条的竞争范围，毒理结论与因果归因须另有直接证据。 | [被动观测范围复核](02_taxonomy/science_review/g2_batch33/README.md) |

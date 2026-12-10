@@ -1004,7 +1004,17 @@
         "11_validation/audit_reports/taxonomy_alias_acceptance_next/README.md",
         "11_validation/audit_reports/taxonomy_alias_acceptance_next/history_name_lineage.json",
         "11_validation/audit_reports/taxonomy_alias_acceptance_next/verification.json",
-        "11_validation/audit_reports/taxonomy_alias_acceptance_next/verify.py"
+        "11_validation/audit_reports/taxonomy_alias_acceptance_next/verify.py",
+        "02_taxonomy/science_review/historical_name_index_next/README.md",
+        "02_taxonomy/science_review/historical_name_index_next/index.json",
+        "02_taxonomy/science_review/historical_name_index_next/lookup.py",
+        "02_taxonomy/science_review/historical_name_index_next/verification.json",
+        "11_validation/audit_reports/term_relation_evidence_next/README.md",
+        "11_validation/audit_reports/term_relation_evidence_next/source_capture_verification.json",
+        "11_validation/audit_reports/term_relation_evidence_next/source_receipts.json",
+        "11_validation/audit_reports/term_relation_evidence_next/term_relations.json",
+        "11_validation/audit_reports/term_relation_evidence_next/verification.json",
+        "11_validation/audit_reports/term_relation_evidence_next/verify.py"
       ],
       "evidence_ids": [
         "P03-A-NODES-JSON",
@@ -1441,10 +1451,16 @@
       "title": "分析各主题的计算模拟及预测数据需求",
       "owner": "GPT + Codex",
       "phase": "05",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase05_predicted_role_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase05_predicted_role_next/EXECUTION.md",
+        "11_validation/audit_reports/phase05_predicted_role_next/README.md",
+        "11_validation/audit_reports/phase05_predicted_role_next/requirements.json",
+        "11_validation/audit_reports/phase05_predicted_role_next/verification.json",
+        "11_validation/audit_reports/phase05_predicted_role_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -4254,7 +4270,8 @@
         "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
         "02_taxonomy/science_review/g2_batch31/verification.json",
         "11_validation/audit_reports/parent_child_scope_next/verification.json",
-        "02_taxonomy/science_review/g2_batch32/verification.json"
+        "02_taxonomy/science_review/g2_batch32/verification.json",
+        "02_taxonomy/science_review/g2_batch33/verification.json"
       ]
     },
     {
@@ -4297,7 +4314,8 @@
         "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
         "02_taxonomy/science_review/g2_batch31/verification.json",
         "11_validation/audit_reports/parent_child_scope_next/verification.json",
-        "02_taxonomy/science_review/g2_batch32/verification.json"
+        "02_taxonomy/science_review/g2_batch32/verification.json",
+        "02_taxonomy/science_review/g2_batch33/verification.json"
       ]
     },
     {
@@ -4329,7 +4347,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch25/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch26/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch27/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch28/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch28/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch29/verification.json"
       ]
     },
     {
@@ -4368,7 +4387,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch53.json",
         "11_validation/audit_reports/g2_scope_coverage_batch55.json",
         "11_validation/audit_reports/g2_type_observation_overlap_next/verification.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch57.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch57.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch59.json"
       ]
     },
     {
@@ -4961,6 +4981,23 @@
       "phase05_remaining_scope_reviews": 203,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch57.json",
       "evidence_index": "07_evidence/governance/autonomous_batch27.json"
+    },
+    "twenty_eighth_goal_continuation": {
+      "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+      "completed_task_ids": [],
+      "partial_task_ids": [
+        "03.08",
+        "05.07"
+      ],
+      "historical_name_index": "02_taxonomy/science_review/historical_name_index_next/verification.json",
+      "term_relation_source_recheck": "11_validation/audit_reports/term_relation_evidence_next/verification.json",
+      "simulation_prediction_roles": "11_validation/audit_reports/phase05_predicted_role_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch33/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch29/verification.json",
+      "new_phase05_scope_reviews": 3,
+      "phase05_remaining_scope_reviews": 200,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch59.json",
+      "evidence_index": "07_evidence/governance/autonomous_batch28.json"
     }
   }
 }

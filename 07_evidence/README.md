@@ -216,3 +216,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch27.json) · [权威来源原证和访问回执](../11_validation/audit_reports/authority_source_acceptance_next/source_observations.json) · [别名与历史词形核对](../11_validation/audit_reports/taxonomy_alias_acceptance_next/verification.json) · [编码文档及定位](../11_validation/audit_reports/classification_notation_research_next/source_receipts.json) · [编码原文复跑](../11_validation/audit_reports/classification_notation_research_next/source_replay.json)
 
 [第 101 条生态范围原证](../02_taxonomy/science_review/g2_batch32/source_receipts.json) · [第 28 批精确发行原证](../11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json) · [第 56 批范围原证](../01_research/phase_05/specialist_batch56/evidence_receipts.json) · [第 57 批范围原证](../01_research/phase_05/specialist_batch57/evidence_receipts.json)
+
+## 历史词形、术语证据与派生结果边界
+
+[本轮证据索引及回执哈希](governance/autonomous_batch28.json) · [历史词形索引](../02_taxonomy/science_review/historical_name_index_next/verification.json) · [术语证据复核](../11_validation/audit_reports/term_relation_evidence_next/README.md) · [模拟与预测输出](../11_validation/audit_reports/phase05_predicted_role_next/verification.json)
+
+[第 97 条声光观测原证](../02_taxonomy/science_review/g2_batch33/source_receipts.json) · [第 29 批物理环境发行](../11_validation/audit_reports/g2_asset_identity_batch29/source_receipts.json) · [第 58 批范围原证](../01_research/phase_05/specialist_batch58/evidence_receipts.json) · [第 59 批范围原证](../01_research/phase_05/specialist_batch59/evidence_receipts.json)

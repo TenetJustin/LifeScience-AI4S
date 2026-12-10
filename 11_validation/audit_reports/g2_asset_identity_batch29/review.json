@@ -1,0 +1,59 @@
+{
+  "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "task": "M1-SCI-03",
+  "mapping_index": 95,
+  "scientific_cases_reviewed": 2,
+  "seaflux": {
+    "dataset_doi": "10.5281/zenodo.5482547",
+    "concept_doi": "10.5281/zenodo.4133802",
+    "release_version": "2021.04.03",
+    "issued": "2021-07-07",
+    "archive_file_count": 9,
+    "archive_license": "cc-by-4.0",
+    "underlying_input_product_licenses_verified_separately": false,
+    "preprint_doi_in_archive_registry": "10.5194/essd-2021-16",
+    "author_article_doi": "10.5194/essd-13-4693-2021",
+    "article_exact_data_availability_link_verified": true,
+    "other_record_same_version_and_issued": {
+      "doi": "10.5281/zenodo.5148795",
+      "version": "2021.04.03",
+      "issued": "2021-07-07",
+      "changed_manifest_names": ["SeaFlux_v2021.04_fgco2_all_winds_products.nc"],
+      "earlier_gridded_manifest_md5": "md5:42531c59633f5389dcac97cb7ed24a75",
+      "earlier_gridded_manifest_size_bytes": 1512921759,
+      "may_be_substituted_for_exact_author_release": false
+    },
+    "verified_attachment_heads": [
+      {"id": "SEA_GLOBAL_HEAD", "name": "SeaFlux_v2021.04_fgco2_global.nc", "size_bytes": 55832, "archive_md5": "md5:16a773bf5e936be7f9c77bb6f6602fab", "role": "globally integrated estimated sea-air CO2 exchange"},
+      {"id": "SEA_GRID_HEAD", "name": "SeaFlux_v2021.04_fgco2_all_winds_products.nc", "size_bytes": 1512922026, "archive_md5": "md5:91d68a18f267efc7d9503b60d683f166", "role": "gridded estimated sea-air CO2 exchange by input products"},
+      {"id": "SEA_STATE_HEAD", "name": "SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc", "size_bytes": 215151856, "archive_md5": "md5:8e336ba5ad98f0616a83a5048b914d4a", "role": "marine surface partial-pressure products used as upstream state inputs"}
+    ],
+    "primary_scientific_output": "estimated interface-scale carbon dioxide net exchange and its integrated summaries",
+    "source_state_table_is_flux_measurement": false,
+    "physical_output_contains_inferred_biological_contribution_by_itself": false,
+    "direct_flux_observations_or_payload_hashes_verified": false
+  },
+  "noaa_ocean_heat": {
+    "dataset_doi": "10.7289/v53f4mvp",
+    "accession": "0164586",
+    "owner_metadata_catalogue": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.nodc:0164586/html",
+    "structured_version": null,
+    "dataset_doi_license_declaration": null,
+    "owner_usage_terms_require_indicating_used_subset_and_access_date_in_citation": true,
+    "owner_disclaimer_observed": true,
+    "public_headers_prove_reuse_license": false,
+    "verified_attachment_heads": [
+      {"id": "NOAA_HEAT_HEAD", "name": "heat_content_anomaly_0-2000_yearly.nc", "size_bytes": 5752131, "http_etag": "\"57c543-64844e892aa59\"", "http_last_modified": "Tue, 13 Jan 2026 13:24:17 GMT", "role": "annual ocean heat-content anomaly; derived storage quantity"},
+      {"id": "NOAA_TEMPERATURE_HEAD", "name": "mean_temperature_anomaly_0-2000_yearly.nc", "size_bytes": 5752282, "http_etag": "\"57c5da-648451300a6eb\"", "http_last_modified": "Tue, 13 Jan 2026 13:36:09 GMT", "role": "annual mean temperature anomaly; derived physical state summary"}
+    ],
+    "primary_scientific_output": "physical heat-content and state anomalies calculated from in-situ subsurface profiles",
+    "individual_in_situ_observations_or_actual_file_values_examined": false,
+    "http_header_dates_prove_immutable_release_history": false,
+    "reported_content_or_change_is_boundary_energy_flux": false,
+    "payload_hash_verified": false
+  },
+  "diagnostics": {"noaa_alternate_thredds_preliminary_result": "timeout", "noaa_registry_accession_route": "checked separately from the Geoportal and public HTTPS directory"},
+  "limits": {"research_payload_requests": 0, "station_coordinate_records_retained": 0, "g2": "open",
+             "mapping_status": "same_local_conditions_candidate", "formal_asset_admission": false,
+             "biological_cause_or_driver_attributed": false, "historical_mapping_changed": false}
+}

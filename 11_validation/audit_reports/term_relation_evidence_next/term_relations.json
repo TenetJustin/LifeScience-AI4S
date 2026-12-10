@@ -1,0 +1,52 @@
+{
+  "fixed_project_commit": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "application_scope": "四个无害自然生态或化石史术语样本。裁定指向公开术语的科学概念及资料角色，A/E 节点仍是 M1 候选。",
+  "terms": [
+    {
+      "id": "BIOLOGICAL_DIVERSITY",
+      "labels": {"zh": "生物多样性", "en": "biological diversity"},
+      "source_relation": "authoritative_multilingual_forms_of_same_concept",
+      "source_scope": "《生物多样性公约》第2条术语及第42条作准文本，两语言共同覆盖物种内部、物种之间和生态系统的多样性。",
+      "evidence": ["TERM_BIODIVERSITY_EN", "TERM_BIODIVERSITY_ZH", "LANG_AUTHENTIC_EN", "LANG_AUTHENTIC_ZH"],
+      "candidate_ids": ["A06.01.03", "E02.01.01.03"],
+      "candidate_relation": "topic_context_not_whole_node_synonym",
+      "reason": "A/E 的节点以生物多样性清查和物种特征为研究主题，公约术语说明核心对象，不能覆盖整个节点。",
+      "unverified": "英文短式 biodiversity 的独立明确等义证据未从此次另外检索的候选页面取得，沿用仓库首选名称原文。"
+    },
+    {
+      "id": "ECOSYSTEM",
+      "labels": {"zh": "生态系统", "en": "ecosystem"},
+      "source_relation": "authoritative_multilingual_forms_of_same_concept",
+      "source_scope": "《生物多样性公约》第2条与第42条，生物群落和非生物环境相互作用形成的功能单位。",
+      "evidence": ["TERM_ECOSYSTEM_EN", "TERM_ECOSYSTEM_ZH", "LANG_AUTHENTIC_EN", "LANG_AUTHENTIC_ZH"],
+      "candidate_ids": ["A06.04", "E02.03.01"],
+      "candidate_relation": "topic_context_not_whole_node_synonym",
+      "reason": "科研节点还指向环境生物学或环境过程。生态系统作为研究对象有双语对照，节点的内容和边界仍由其定义及纳排解释。"
+    },
+    {
+      "id": "LANDSCAPE_SPATIAL_ECOLOGY",
+      "labels": {"en_catalogue_shared": "Landscape and spatial ecology", "en_IALE": "landscape ecology"},
+      "source_relation": "same_preferred_english_label_across_two_candidate_nodes",
+      "source_scope": "IALE 的学科说明从时空尺度、景观变异和作用过程讨论景观生态学。项目两个叶节点共享英文首选名。",
+      "evidence": ["LANDSCAPE_SCALES"],
+      "candidate_ids": ["A06.04.04", "E02.03.01.04"],
+      "candidate_relation": "same_spelling_discovery_candidates_no_equivalence_from_terminology",
+      "reason": "机构术语与项目节点有景观结构、尺度和过程的共同语义，IALE 说明的跨学科范围与项目较长标签之间仍缺同范围词条级证据。双轨源记录只作候选检索，独立映射仍限局部条件。",
+      "local_scope_record": "02_taxonomy/science_review/g2_batch21/README.md"
+    },
+    {
+      "id": "FOSSIL_OCCURRENCE",
+      "labels": {"en_data_record": "fossil occurrence", "en_scientific_research": "paleobiology"},
+      "source_relation": "related_record_and_discipline_non_synonymous",
+      "source_scope": "PBDB Data Service v1.2 定义的是按分类、时间等筛选的化石出现记录。Smithsonian 页面介绍古生物学研究范围和不同类群资料。",
+      "evidence": ["FOSSIL_OCCURRENCE_SCOPE", "PALEOBIOLOGY_SCOPE"],
+      "candidate_ids": ["A06.02.01", "E02.01.02.01"],
+      "candidate_relation": "record_role_is_part_of_evidence_for_related_candidate_fields",
+      "reason": "具体化石出现记录可支持候选范围中的地质时间生物历史。两条项目路径还包含生命早期起源，不能把出现记录、古生物研究主题及整个节点设为同义。",
+      "local_scope_record": "02_taxonomy/science_review/g2_batch29/README.md"
+    }
+  ],
+  "formal_synonym_relations_added_to_AE": 0,
+  "recommended_03_08_state": "partial",
+  "g2": "open"
+}
