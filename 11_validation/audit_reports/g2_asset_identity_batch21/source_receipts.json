@@ -1,0 +1,466 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "payload_requests": 0,
+  "form_submissions": 0,
+  "sources": [
+    {
+      "id": "FLII_PAPER",
+      "method": "GET",
+      "url": "https://www.nature.com/articles/s41467-020-19493-3",
+      "retrieved_utc": "2026-12-10T19:09:43.924029+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 581754,
+      "metadata_sha256": "a82686c83e5e687c08d8f6810f74354f55bddb33cedde3ce522b5d4257dc2712",
+      "observed": {
+        "literal_terms": [
+          "all data supporting the findings of this study are available at",
+          "www.forestlandscapeintegrity.com"
+        ]
+      }
+    },
+    {
+      "id": "FLII_CORRECTION",
+      "method": "GET",
+      "url": "https://www.nature.com/articles/s41467-021-20999-7",
+      "retrieved_utc": "2026-12-10T19:09:43.924475+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 328252,
+      "metadata_sha256": "8251d619f7f50cc40080cbd5cbfdbce189f62567cf484cc94f6009778d814238",
+      "observed": {
+        "literal_terms": [
+          "The original version of this Article contained an error in Table 2",
+          "Protected area category II"
+        ]
+      }
+    },
+    {
+      "id": "FLII_CROSSREF",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1038/s41467-020-19493-3",
+      "retrieved_utc": "2026-12-10T19:09:43.924894+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 35637,
+      "metadata_sha256": "e46cd9440a1adb4b304a33497a61bb23d2401e4540e708f55a9fe3d361f063b3",
+      "observed": {
+        "DOI": "10.1038/s41467-020-19493-3",
+        "title": [
+          "Anthropogenic modification of forests means only 40% of remaining forests have high ecosystem integrity"
+        ],
+        "type": "journal-article",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              8
+            ]
+          ]
+        },
+        "relation": {},
+        "authors": [
+          "H. S. Grantham",
+          "A. Duncan",
+          "T. D. Evans",
+          "K. R. Jones",
+          "H. L. Beyer",
+          "R. Schuster",
+          "J. Walston",
+          "J. C. Ray",
+          "J. G. Robinson",
+          "M. Callow",
+          "T. Clements",
+          "H. M. Costa",
+          "A. DeGemmis",
+          "P. R. Elsen",
+          "J. Ervin",
+          "P. Franco",
+          "E. Goldman",
+          "S. Goetz",
+          "A. Hansen",
+          "E. Hofsvang",
+          "P. Jantz",
+          "S. Jupiter",
+          "A. Kang",
+          "P. Langhammer",
+          "W. F. Laurance",
+          "S. Lieberman",
+          "M. Linkie",
+          "Y. Malhi",
+          "S. Maxwell",
+          "M. Mendez",
+          "R. Mittermeier",
+          "N. J. Murray",
+          "H. Possingham",
+          "J. Radachowsky",
+          "S. Saatchi",
+          "C. Samper",
+          "J. Silverman",
+          "A. Shapiro",
+          "B. Strassburg",
+          "T. Stevens",
+          "E. Stokes",
+          "R. Taylor",
+          "T. Tear",
+          "R. Tizard",
+          "O. Venter",
+          "P. Visconti",
+          "S. Wang",
+          "J. E. M. Watson"
+        ]
+      }
+    },
+    {
+      "id": "FLII_AUTHOR",
+      "method": "GET",
+      "url": "https://www.forestlandscapeintegrity.com/download-data",
+      "retrieved_utc": "2026-12-10T19:09:43.925295+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 118789,
+      "metadata_sha256": "8e9b52dfd707240d314a7e54c9b13c5b9d1e47ed31b760f9051c7702fce68d15",
+      "observed": {
+        "literal_terms": [
+          "Please click here to access the data download"
+        ],
+        "links_to_form": true
+      }
+    },
+    {
+      "id": "FLII_FORM",
+      "method": "GET",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4wCjtMBTXGHbStrlyO2Fy5sMlCSFiJbgGem8bWgxm3P8YvA/viewform?usp=sf_link",
+      "retrieved_utc": "2026-12-10T19:09:43.925692+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 89629,
+      "metadata_sha256": "cc6633d71f35f7d33acb2b706c161b2cf2e1e787301c710c1189c5840d3abe60",
+      "observed": {
+        "literal_terms": [
+          "Please fill to reveal global dataset download link"
+        ]
+      }
+    },
+    {
+      "id": "MAP_ITEM",
+      "method": "GET",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/e2731a0273024529be24e68c9a1ba6da?f=json",
+      "retrieved_utc": "2026-12-10T19:09:43.926026+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8"
+      },
+      "metadata_bytes": 5827,
+      "metadata_sha256": "582205ab65aa57ea44c22045ccd7e9a011beee215ce07af365896c76f2222abe",
+      "observed": {
+        "id": "e2731a0273024529be24e68c9a1ba6da",
+        "title": "Forest Landscape Integrity Index",
+        "type": "Map Service",
+        "url": "https://tiles.arcgis.com/tiles/SYpad0iYlEFm2dV1/arcgis/rest/services/Forest_Landscape_Integrity_Index/MapServer",
+        "access": "public",
+        "licenseInfo": null,
+        "accessInformation": null,
+        "created": 1642105637000,
+        "modified": 1676924826000,
+        "cites_publisher_article": true
+      }
+    },
+    {
+      "id": "MAP_SERVICE",
+      "method": "GET",
+      "url": "https://tiles.arcgis.com/tiles/SYpad0iYlEFm2dV1/arcgis/rest/services/Forest_Landscape_Integrity_Index/MapServer?f=json",
+      "retrieved_utc": "2026-12-10T19:09:43.926413+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "Content-Length": "7718",
+        "ETag": "\"5fec95923d1ead67ea159b265c8b0004\""
+      },
+      "metadata_bytes": 7718,
+      "metadata_sha256": "535aa563d28b97ff84ac41fa6d6cfaa21a3153a07ab52577d484564f99842bf3",
+      "observed": {
+        "serviceItemId": "e2731a0273024529be24e68c9a1ba6da",
+        "type": "MapServer",
+        "capabilities": "Map,TilesOnly,Tilemap",
+        "access": "SECURE",
+        "copyrightText": "",
+        "exportTilesAllowed": false,
+        "singleFusedMapCache": true,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        },
+        "minLOD": 0,
+        "maxLOD": 8
+      }
+    },
+    {
+      "id": "MAP_LAYER",
+      "method": "GET",
+      "url": "https://tiles.arcgis.com/tiles/SYpad0iYlEFm2dV1/arcgis/rest/services/Forest_Landscape_Integrity_Index/MapServer/0?f=json",
+      "retrieved_utc": "2026-12-10T19:09:43.926696+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "Content-Length": "182",
+        "ETag": "\"-141275031\""
+      },
+      "metadata_bytes": 182,
+      "metadata_sha256": "ba4bbc529ff6748cbf59afef5ece934e908f77f179fc5e28270a54cdca4c722c",
+      "observed": {
+        "id": 0,
+        "name": "flii_earth_20220113.tif",
+        "type": "Raster Layer",
+        "defaultVisibility": true
+      }
+    },
+    {
+      "id": "GFW_PATH",
+      "method": "GET",
+      "url": "https://data-api.globalforestwatch.org/dataset/forest_landscape_integrity_index",
+      "retrieved_utc": "2026-12-10T19:09:44.210023+00:00",
+      "status": 404
+    },
+    {
+      "id": "FIG_VERSION",
+      "method": "GET",
+      "url": "https://api.figshare.com/v2/articles/22951232/versions/1",
+      "retrieved_utc": "2026-12-10T19:09:44.311801+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "3451"
+      },
+      "metadata_bytes": 3451,
+      "metadata_sha256": "153846e6631fd042ef8b9d3a1ce31ed386344b6745c57de93b00619ccf69b9ef",
+      "observed": {
+        "id": 22951232,
+        "doi": "10.6084/m9.figshare.22951232.v1",
+        "title": "<strong>Global forest fragmentation change from 2000 to 2020</strong>",
+        "version": 1,
+        "published_date": "2023-06-12T01:57:51Z",
+        "license": {
+          "value": null,
+          "name": null,
+          "url": null
+        },
+        "references": [],
+        "description": "<p>This folder includes datasets and related codes for the Forest Fragmentation Index in 2000 and 2020.</p>",
+        "authors": [
+          "Jun Ma",
+          "Jiawei Li",
+          "Wanben Wu",
+          "Jiajia Liu"
+        ],
+        "files": [
+          {
+            "id": 40688258,
+            "name": "FFI2000.tif",
+            "size": 115848240,
+            "is_link_only": false,
+            "download_url": "https://ndownloader.figshare.com/files/40688258",
+            "supplied_md5": "b95c43c636573f7394f3282a830a37c3",
+            "computed_md5": "b95c43c636573f7394f3282a830a37c3",
+            "mimetype": "image/tiff"
+          },
+          {
+            "id": 40688306,
+            "name": "FFI2020.tif",
+            "size": 115848238,
+            "is_link_only": false,
+            "download_url": "https://ndownloader.figshare.com/files/40688306",
+            "supplied_md5": "2c4b713d218caf229fe4733c23baa281",
+            "computed_md5": "2c4b713d218caf229fe4733c23baa281",
+            "mimetype": "image/tiff"
+          },
+          {
+            "id": 40692662,
+            "name": "Calculate landscape pattern index.R",
+            "size": 961,
+            "is_link_only": false,
+            "download_url": "https://ndownloader.figshare.com/files/40692662",
+            "supplied_md5": "1e509fb827c0fd9750a2f6ed8f12f660",
+            "computed_md5": "1e509fb827c0fd9750a2f6ed8f12f660",
+            "mimetype": "text/plain"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIG_DATACITE",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.22951232.v1",
+      "retrieved_utc": "2026-12-10T19:09:44.318775+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"6c3eb1d8643aeae82ae7c64c692fcdb3\""
+      },
+      "metadata_bytes": 10276,
+      "metadata_sha256": "6c3eb1d8643aeae82ae7c64c692fcdb35f09fddaf2259cd53d99e722a077ff81",
+      "observed": {
+        "doi": "10.6084/m9.figshare.22951232.v1",
+        "titles": [
+          {
+            "title": "<strong>Global forest fragmentation change from 2000 to 2020</strong>"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2023-06-12",
+            "dateType": "Created"
+          },
+          {
+            "date": "2023-07-14",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2023",
+            "dateType": "Issued"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsPreviousVersionOf",
+            "relatedIdentifier": "10.6084/m9.figshare.22951232",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIG_PUBLIC",
+      "method": "GET",
+      "url": "https://figshare.com/articles/dataset/Global_forest_fragmentation_change_from_2000_to_2020/22951232/1",
+      "retrieved_utc": "2026-12-10T19:09:44.501958+00:00",
+      "status": 403
+    },
+    {
+      "id": "FIG_PAPER",
+      "method": "GET",
+      "url": "https://www.nature.com/articles/s41467-023-39221-x",
+      "retrieved_utc": "2026-12-10T19:09:44.505813+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 457869,
+      "metadata_sha256": "2939c3316236a6b38bed5d912d8fc9af4c409bd64c41f1744cf16a2b7b3b039b",
+      "observed": {
+        "literal_terms": [
+          "https://figshare.com/s/21dbf1f50250aeb7f5a0",
+          "code used to calculate the landscape pattern index",
+          "Data availability",
+          "Code availability"
+        ],
+        "contains_exact_figshare_version_doi": false
+      }
+    },
+    {
+      "id": "FIG_PAPER_CROSSREF",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1038/s41467-023-39221-x",
+      "retrieved_utc": "2026-12-10T19:09:44.653583+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 25281,
+      "metadata_sha256": "2408529165f209bf89534f17e1ec123fbbaf62de5f0964ee2408ff57a0fc19f6",
+      "observed": {
+        "DOI": "10.1038/s41467-023-39221-x",
+        "title": [
+          "Global forest fragmentation change from 2000 to 2020"
+        ],
+        "type": "journal-article",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              11
+            ]
+          ]
+        },
+        "relation": {
+          "is-referenced-by": [
+            {
+              "id-type": "doi",
+              "id": "10.1007/s10342-025-01799-w",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "authors": [
+          "Jun Ma",
+          "Jiawei Li",
+          "Wanben Wu",
+          "Jiajia Liu"
+        ]
+      }
+    },
+    {
+      "id": "FIG_PAPER_SHARE",
+      "method": "GET",
+      "url": "https://figshare.com/s/21dbf1f50250aeb7f5a0",
+      "retrieved_utc": "2026-12-10T19:09:44.684970+00:00",
+      "status": 403
+    },
+    {
+      "id": "FIG_OBJECT_40688258",
+      "method": "HEAD",
+      "url": "https://ndownloader.figshare.com/files/40688258",
+      "retrieved_utc": "2026-12-10T19:09:44.994041+00:00",
+      "status": 302,
+      "redirect_host": "44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com",
+      "followup_head_status": 403
+    },
+    {
+      "id": "FIG_OBJECT_40688306",
+      "method": "HEAD",
+      "url": "https://ndownloader.figshare.com/files/40688306",
+      "retrieved_utc": "2026-12-10T19:09:45.081319+00:00",
+      "status": 302,
+      "redirect_host": "44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com",
+      "followup_head_status": 403
+    },
+    {
+      "id": "FIG_OBJECT_40692662",
+      "method": "HEAD",
+      "url": "https://ndownloader.figshare.com/files/40692662",
+      "retrieved_utc": "2026-12-10T19:09:45.185173+00:00",
+      "status": 302,
+      "redirect_host": "44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com",
+      "followup_head_status": 403
+    }
+  ]
+}

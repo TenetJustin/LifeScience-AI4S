@@ -1,0 +1,40 @@
+{
+  "task": "14.13",
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "scope": "six shared metadata record kinds and bounded synthetic scientific unit evidence",
+  "scope_note": "Native structure, whole-bundle semantics and the small audit-only unit profile are independent outputs. The fixture units do not form the project's adopted vocabulary. No payloads, permissions or gate approvals are implied.",
+  "versions": {
+    "legacy_dataset_schema": "0.1.0",
+    "historical_archive": "1.0.0",
+    "public_archive": "1.0.1-public",
+    "candidate_dataset_schema": "0.2.0-m1",
+    "candidate_companion_schema": "0.1.0"
+  },
+  "sources": ["JSON-SCHEMA-2020-12", "SI-BIPM", "UCUM", "NIST-BINARY", "NIST-CI"],
+  "unit_fixture_registry": {
+    "SI:m": {"dimension": "length", "scale": "1", "offset": "0", "basis": "SI-BIPM"},
+    "SI:cm": {"dimension": "length", "scale": "0.01", "offset": "0", "basis": "SI-BIPM"},
+    "SI:s": {"dimension": "time", "scale": "1", "offset": "0", "basis": "SI-BIPM"},
+    "SI:K": {"dimension": "temperature_absolute", "scale": "1", "offset": "0", "basis": "SI-BIPM"},
+    "UCUM:Cel": {"dimension": "temperature_absolute", "scale": "1", "offset": "273.15", "basis": "UCUM"},
+    "IEC:B": {"dimension": "information", "scale": "1", "offset": "0", "basis": "NIST-BINARY"},
+    "IEC:KiB": {"dimension": "information", "scale": "1024", "offset": "0", "basis": "NIST-BINARY"},
+    "IEC:kB": {"dimension": "information", "scale": "1000", "offset": "0", "basis": "NIST-BINARY"},
+    "project:records": {"dimension": "count:records", "scale": "1", "offset": "0", "basis": "fixture_project_count_label_only"},
+    "project:files": {"dimension": "count:files", "scale": "1", "offset": "0", "basis": "fixture_project_count_label_only"}
+  },
+  "representative_dimensions": {"bytes": "information", "records": "count:records", "files": "count:files",
+    "fixture-length": "length", "fixture-ambient-temperature": "temperature_absolute"},
+  "formal_disposition": {
+    "dictionary_and_structure": "representative_engineering_checks_supported",
+    "scientific_unit_and_dimension": "representative_audit_only_with_native_gaps",
+    "phase14_13": "partial",
+    "gates": {"G2": "open", "G3": "open", "G4": "not_approved"}
+  },
+  "open_differences": {
+    "U01_metric_quantity_kind": {"paths": ["dataset:/scale/*/metric", "dataset:/scale/*/quantity/unit", "dataset:/scale/*/quantity/unit_system"], "gap": "Two independently valid field values can name different measured properties. Count dimension alone cannot transfer a count of files to records.", "acceptance_dependency": "Domain quantity kinds, unit namespace and matched counted object and scope."},
+    "U02_conversion_dimension_and_arithmetic": {"paths": ["evidence:/raw_unit", "evidence:/normalized_unit", "evidence:/normalization"], "gap": "The native rules require a matching normalized label and explanatory prose. They do not check dimensional compatibility, arithmetic, unit namespace or absolute-versus-difference semantics.", "acceptance_dependency": "Context-bound unit standard, typed transform, original and converted quantity, rounding and evidence-scoped numerical comparison."},
+    "U03_intervals_and_confidence_context": {"paths": ["dataset:/quality/*/interval/unit", "dataset:/quality/*/interval/level", "dataset:/uncertainty/*/interval"], "gap": "The native validator checks interval order and bounds on a declared level. A confidence interval may omit its level, and the unit text alone cannot bind the interval to the assessed quantity.", "acceptance_dependency": "Exact interval type, level where required for the stated use, unit evidence and aligned measured property."},
+    "U04_unknown_symbols_and_exact_cardinality": {"paths": ["dataset:/scale/*/quantity/unit", "dataset:/scale/*/quantity/value"], "gap": "Source-local or unknown strings may be retained but do not establish recognized units. Fractional byte values are accepted structurally and by the native business rule even when an exact manifest byte count is claimed.", "acceptance_dependency": "Controlled dictionary coverage and evidence status for native symbols; exact bytes integer after valid conversion, while scaled representations may be fractional."}
+  }
+}

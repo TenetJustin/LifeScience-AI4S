@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 35.9%（92/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 37.1%（95/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -203,3 +203,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 13.10–13.14 达到原型工程验收。页面支持 A/E 分轨浏览、示例索书号检索、未分类公开题录发现、组合属性筛选、快照内证据指针、相关题录、历史发行及本地 JSON 导入导出。实际运行使用明确标记的 7 条合成元数据。13.15 登记为部分完成，已保存代表性交互复跑，真实资产、正式索书号、真实权限和科研用户评价等待试点。 [目录原型](10_prototype/dataset_catalog/README.md) · [独立浏览器核验](11_validation/audit_reports/dataset_catalog_prototype_next/README.md)
 
 第 98 条复核区分景观结构和连通性研究、上游遥感覆盖、物种分布模型及保护用途。记录了实际固定发行和近邻反例，正式节点和映射仍待科学实证。Phase 05 第 34、35 批新增 4 项范围证据，累计 212 项，余 237 项。正式数据类型准入为 0，G2 保持开放。 [空间生态边界](02_taxonomy/science_review/g2_batch21/README.md) · [第 34 批](01_research/phase_05/specialist_batch34/README.md) · [第 35 批](01_research/phase_05/specialist_batch35/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch35.json)
+
+## 拓扑独立核验、修复登记及报告结构
+
+14.08、14.20 与 16.01 通过各项验收。Phase 03 两轨与 M1 候选树共三份快照的根、路径和拓扑复跑未检出循环、孤立和无效路径。M1 的 642 条历史路径均能指到新候选，正式编码仍待核。13 项已知修复工作有实际证据、闭环条件和对应主计划任务，当前未关闭。正式报告章节结构已明确，原招聘问题、内部任务和证据落点可回查，正式正文另行编写。 [拓扑验收](11_validation/audit_reports/taxonomy_topology_audit_next/README.md) · [修复任务](11_validation/audit_reports/repair_intake_next/README.md) · [报告大纲](13_deliverables/report/REPORT_OUTLINE.md)
+
+14.07、14.13、14.15 部分完成。候选标识和继承、现有元数据约束、单位语义及少数实际事实与推断案例已核。两版校验未拦截 11 个量纲、单位和转换负例，已单列修复。正式编码、有量纲的专业字段完整性、实际数据及全库盲审继续留证。 [字段复核](11_validation/audit_reports/field_schema_audit_next/README.md) · [事实与推断](11_validation/audit_reports/fact_inference_review_next/README.md)
+
+第 99 条保留生物多样性保护的条件同范围候选，固定发行的数据对照尚不足作因果评价。已进一步核到 FLII 公开地图服务身份，作者栅格正式发行与可取权仍待证。Phase 05 两批新增 3 项范围证据，累计 215 项，剩余 234 项。正式类型准入为 0，G2 保持开放。 [保护边界](02_taxonomy/science_review/g2_batch22/README.md) · [栅格及来源发行](11_validation/audit_reports/g2_asset_identity_batch21/README.md) · [第 36 批](01_research/phase_05/specialist_batch36/README.md) · [第 37 批](01_research/phase_05/specialist_batch37/README.md) · [去重复核](11_validation/audit_reports/g2_scope_coverage_batch37.json)

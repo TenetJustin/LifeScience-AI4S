@@ -1,0 +1,116 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "scope": "fixed_known_issues_with_traceable_repair_tasks",
+  "registered_repairs": 13,
+  "repair_states": {
+    "blocked_prerequisite": 3,
+    "blocked_source": 6,
+    "candidate_review": 4
+  },
+  "current_source_bindings": {
+    "P14-R01": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "11_validation/audit_reports/authority_coverage_next/verification.json": "ad9918327cf7c0fb032167dc0b575837ab4c43ad905a2fcabd0a755d5bc4004e"
+      }
+    },
+    "P14-R02": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "11_validation/audit_reports/phase04_coverage_gap_next/coverage_checks.json": "b9fba06c550735fdef6e43af0fccda883c1bb0ce5030ea6566331cacc6772b7e"
+      }
+    },
+    "P14-R03": {
+      "state": "candidate_review",
+      "evidence_sha256": {
+        "02_taxonomy/science_review/g2_batch20/review.json": "eae6cb045f1c7108bbe3c3845e7f92edc0e1528da6c53ae173790962531e9aa9",
+        "02_taxonomy/science_review/auxiliary_mapping_review_next/gap_ledger.json": "cd1b372bf541defc5f06cb2e75498a0ea71c7146bc62d8454e13d2c8b4d0de04"
+      }
+    },
+    "P14-R04": {
+      "state": "candidate_review",
+      "evidence_sha256": {
+        "02_taxonomy/science_review/g2_batch21/verification.json": "d3b1aeedba7571f2c415c81913833eafbfbfe3f9f162bc7cdaab944483493c2d"
+      }
+    },
+    "P14-R05": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "11_validation/audit_reports/g2_asset_identity_batch17/review.json": "8640bd43b2b3a33376039d5369bbe009503b692b6071d773aee791f27ebc0b34"
+      }
+    },
+    "P14-R06": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "11_validation/audit_reports/g2_asset_identity_batch13/README.md": "4128cb243760429e9f43d79542880b9e52f8a2ec4bea9b43ab74a71578fe9fca",
+        "11_validation/asset_pilot_precheck_next/reference_review.json": "79536e28e3542f19416cae251e597481d77a7859516e0e95d239d27d59c831d2"
+      }
+    },
+    "P14-R07": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "01_research/phase_05/specialist_batch32/README.md": "b43d1d2abc8b79653ea0317ab9168120b85aee117c912c65cad30a2b99b4c1b7",
+        "01_research/phase_05/specialist_batch34/README.md": "d1579183e81917f19631a4b8562b621cb6f8289c095906cebe52640b49c92e2f"
+      }
+    },
+    "P14-R08": {
+      "state": "candidate_review",
+      "evidence_sha256": {
+        "11_validation/audit_reports/g2_scope_coverage_batch35.json": "037af105e69fda8ba8b72b056527bd41796af7e43fec0eb7147a1a911c6285cb",
+        "11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json": "d97f39891c1b39a1faf7b340124bd9e19c3ba591f1743473c58ca8f43146e9d3"
+      }
+    },
+    "P14-R09": {
+      "state": "blocked_source",
+      "evidence_sha256": {
+        "11_validation/asset_pilot_precheck_next/reference_review.json": "79536e28e3542f19416cae251e597481d77a7859516e0e95d239d27d59c831d2"
+      }
+    },
+    "P14-R10": {
+      "state": "blocked_prerequisite",
+      "evidence_sha256": {
+        "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json": "f89502dbd8de8b7e06ff415f67e4889faf22973d5dea48739458ee876c0842ee",
+        "11_validation/audit_reports/governance/phase14_recheck.json": "1b0dc8a8846f2ce90e4da564418b379f03a8438370d978e85385044407bddf4a"
+      }
+    },
+    "P14-R11": {
+      "state": "blocked_prerequisite",
+      "evidence_sha256": {
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee",
+        "11_validation/audit_reports/governance/gate_checkpoint.json": "2ef4a0dea9fae970776a58369cb65e70e2b23ff44883a8bfaa637434687875b1"
+      }
+    },
+    "P14-R12": {
+      "state": "blocked_prerequisite",
+      "evidence_sha256": {
+        "11_validation/audit_reports/governance/gate_checkpoint.json": "2ef4a0dea9fae970776a58369cb65e70e2b23ff44883a8bfaa637434687875b1",
+        "MASTER_PLAN.md": "6e64510c77c3411deb43616fbc36ed9e8f01ad4183f2efa1bf3c570f33066fcd"
+      }
+    },
+    "P14-R13": {
+      "state": "candidate_review",
+      "evidence_sha256": {
+        "11_validation/audit_reports/field_schema_audit_next/verification.json": "a3819e3e53f6e54b6aaf38b6d89800a259fcd0a971d7380c1d5a811cac4bf6ff"
+      }
+    }
+  },
+  "inherited_worklists": {
+    "02_taxonomy/m1/conflict_review.json": {
+      "referenced_issues": 18,
+      "anchors_checked": 18
+    },
+    "11_validation/audit_reports/g2_scope_coverage_batch35.json": {
+      "referenced_issues": 15,
+      "anchors_checked": 2
+    }
+  },
+  "rejected_incomplete_fixtures": [
+    "repair_without_evidence",
+    "claimed_closure_before_regression",
+    "unknown_phase_task",
+    "uncitable_local_reference",
+    "gate_unrelated_to_active_evidence"
+  ],
+  "repairs_closed": 0,
+  "approved_gates": []
+}

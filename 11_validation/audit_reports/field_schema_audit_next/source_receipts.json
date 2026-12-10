@@ -1,0 +1,172 @@
+{
+  "scope": "Public official validation and metrology documents, plus current repository files at the fixed audit baseline. No real scientific asset or payload accessed.",
+  "sources": {
+    "JSON-SCHEMA-2020-12": {
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation.html",
+      "effective_url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "status": 200,
+      "retrieved_at": "2026-12-10T19:05:07+00:00",
+      "bytes": 169423,
+      "sha256": "0d687db840f57d4ab10fb98737434c2b7559c53fe17bd03742ea2c8a29d22a16",
+      "exit_code": 0,
+      "error": null,
+      "edition": "JSON Schema Validation draft 2020-12",
+      "locator": "§6.1.1 type, §6.1.2 enum, §6.5.3 required",
+      "anchors": [
+        "The value of this keyword MUST be either a string or an array.",
+        "An instance validates successfully against this keyword if its value is equal",
+        "every item in the array is the name of a property in the instance."
+      ]
+    },
+    "SI-BIPM": {
+      "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+      "effective_url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+      "status": 200,
+      "retrieved_at": "2026-12-10T19:05:10+00:00",
+      "bytes": 3503078,
+      "sha256": "1122cf38e25b23d780a30607c68f7350b2b6d1f9970a89947aaa87a45ecbb20a",
+      "exit_code": 0,
+      "error": null,
+      "edition": "SI Brochure 9th edition, V4.01 June 2026",
+      "locator": "PDF 1-based page 113 title, 131 Celsius temperature, 140 prefix table",
+      "anchors": [
+        "V4.01 June 2026",
+        "T0 = 273.15 K",
+        "The unit of Celsius temperature is the degree Celsius, symbol °C",
+        "10−2 centi"
+      ]
+    },
+    "UCUM": {
+      "url": "https://ucum.org/ucum",
+      "effective_url": "https://ucum.org/ucum",
+      "status": 200,
+      "retrieved_at": "2026-12-10T19:05:08+00:00",
+      "bytes": 522540,
+      "sha256": "8ef8d48dc7f577405aaa09374934dc6b479c8273025dd1572951d802c0f62106",
+      "exit_code": 0,
+      "error": null,
+      "edition": "UCUM specification 2.2 dated 2024-06-17",
+      "locator": "Version header and §2 / special unit conversion examples",
+      "anchors": [
+        "Version: 2.2 Revision: N/A Date: 2024-06-17",
+        "Cel CEL yes",
+        "x - 273.15 to convert from kelvin to degree Celsius"
+      ]
+    },
+    "NIST-BINARY": {
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "effective_url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "status": 200,
+      "retrieved_at": "2026-12-10T19:05:07+00:00",
+      "bytes": 13531,
+      "sha256": "e275f1fb1f0988a67372ce2b428cdae0fec94e07f4793b59d7eb9bba700c63e6",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Prefixes for binary multiples, factor table and Examples and comparisons with SI prefixes",
+      "anchors": [
+        "2 10 kibi Ki",
+        "1 MiB = 2 20 B",
+        "1 MB = 10 6 B"
+      ]
+    },
+    "NIST-CI": {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "effective_url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "status": 200,
+      "retrieved_at": "2026-12-10T19:05:07+00:00",
+      "bytes": 14168,
+      "sha256": "b86e076136375027eef2faf11f684ef7fbd3c1ab516d14ffadb39f88224f2e79",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Engineering Statistics Handbook §1.3.5.2, confidence level and interval definition",
+      "anchors": [
+        "terms of a confidence coefficient",
+        "the confidence coefficient is 1 - α"
+      ]
+    }
+  },
+  "fixed_repository_artifacts": [
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "2d28b34e6c6bf712c9e7d2cfa3c9dfb0cffd31c1aa309fb22eecf1f9d06b4d5f"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "ed69129c9aa46e6174fa8b791f6f5e3171368007f37d1205f0c79eaa00874766"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/common_metadata_dictionary.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "c07bb00182b967c9b671a5279609b325fd763c0d976a60a13630f5ae5a260ba5"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/validate.py",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "5f28d0305cbbc842b006c2c7d1b2691113dd55be5d09331768e4b25a616440f0"
+    },
+    {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/validation_cases.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "aaa92c18c10531cff9ed0caa2e257b6b71ba74bb9ca913e331419aca59ef83ac"
+    },
+    {
+      "path": "01_research/phase_07a/m1/dataset.schema.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85"
+    },
+    {
+      "path": "01_research/phase_07a/m1/validate.py",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "b7f22d911e24ceecfdd15c020dfa94174031c1c3e990b69dc0287f27286d4c66"
+    },
+    {
+      "path": "01_research/phase_07a/m1/test_classification.py",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "5f7a2da626cdd76569dedd6fee4845f4999a0f18fd0e149504851f6662d29bb6"
+    },
+    {
+      "path": "01_research/phase_07a/m1/metadata-version.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "dd73ff543479216ad09267f30da4fc85fbdd5c338f3d8f641c6d70fd5d71eb54"
+    },
+    {
+      "path": "01_research/phase_07a/m1/field_dictionary_update/classification_field_dictionary.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "44fe976b781c68748a58a4e94cd6f6ccd43e26e3aac5587eb2012f8f796387f6"
+    },
+    {
+      "path": "11_validation/audit_reports/machine_dictionary_release_next/verify.py",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "6f8ae18729dd22779e6c18693f5db1e430b5513c5142bba46477433444b8e925"
+    },
+    {
+      "path": "11_validation/audit_reports/machine_dictionary_release_next/verification.json",
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "sha256": "64ce288e3e2de46dac205b9a2efb5a476823f4dd23324b2eb489ee15713403d5"
+    }
+  ]
+}

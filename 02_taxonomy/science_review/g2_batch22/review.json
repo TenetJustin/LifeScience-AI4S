@@ -1,0 +1,190 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "mapping": 99,
+  "issue_neighbor": "S17",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "original_mapping": {
+    "row": 99,
+    "a": "A06.05.01",
+    "e": "E02.03.02.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "明确保护目标与措施；一般多样性清查不因可用于保护而改归。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "为保持自然多样性、物种或生境的保护评估和措施。",
+        "candidate_inclusion": "为保持自然多样性、物种或生境的保护评估和措施。",
+        "candidate_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.05",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "为保持自然多样性、物种或生境的保护评估和措施。",
+        "candidate_inclusion": "为保持自然多样性、物种或生境的保护评估和措施。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.02",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "GRAY_PROTECTED_SITE_COMPARISON",
+      "role": "direct_biodiversity_protection_comparison",
+      "asset": {
+        "doi": "10.5519/0095544",
+        "version_number": null,
+        "published_year": 2015
+      },
+      "supporting_paper_doi": "10.1038/ncomms12306",
+      "paper_year": 2016,
+      "source_ids": [
+        "GRAY_NHM",
+        "GRAY_DATA_DOI",
+        "GRAY_PAPER"
+      ],
+      "paths": [
+        "A06.05.01",
+        "E02.03.02.01"
+      ],
+      "observational_unit": "terrestrial_survey_site",
+      "endpoint": "measured_biodiversity_summary_in_protected_status_comparison",
+      "causal_effect_verified": false,
+      "note": "两个保护状态的地面样点观测；并非保护登记边界或泛多样性清查。PREDICTS 2014-11 和 WDPA 2014-07 来自发布说明，未据此确定输入文件。"
+    },
+    {
+      "id": "PREDICTS_RELEASE_2016",
+      "role": "general_biodiversity_observation_collection",
+      "asset": {
+        "doi": "10.5519/0066354",
+        "version_number": null,
+        "published_year": 2016,
+        "edition": "2016 release",
+        "superseded": true
+      },
+      "source_ids": [
+        "NATURAL_PREDICTS_DOI"
+      ],
+      "paths": [],
+      "observational_unit": "terrestrial_sampling_site",
+      "endpoint": "general_local_biodiversity_measurements",
+      "causal_effect_verified": false,
+      "note": "跨多个压力与用地背景组装的一般观测库，作为 Gray 具体派生资产的近邻反例。它与 Gray 派生研究采用的 2014 年输入版身份不同。"
+    },
+    {
+      "id": "PAD_US_4",
+      "role": "administrative_boundary_inventory",
+      "asset": {
+        "doi": "10.5066/p96wbchs",
+        "version_number": "4",
+        "version_authority": "dataset_title",
+        "published_year": 2024
+      },
+      "source_ids": [
+        "PADUS4_OWNER",
+        "PADUS4_DOI"
+      ],
+      "paths": [],
+      "observational_unit": "inventory_area_records",
+      "endpoint": "designation_management_and_territorial_coverage",
+      "causal_effect_verified": false,
+      "note": "指定、范围、治理可用于保护措施证据；不能仅凭几何或不同版本差异当作单独的生态成效数据。"
+    },
+    {
+      "id": "THPI_V2",
+      "role": "independent_human_pressure_raster_input",
+      "asset": {
+        "doi": "10.5061/dryad.p8cz8w9kf",
+        "version_number": "2",
+        "published_year": 2019
+      },
+      "source_ids": [
+        "THPI_DATACITE"
+      ],
+      "paths": [],
+      "observational_unit": "geospatial_index_unit",
+      "endpoint": "estimated_human_pressure_change",
+      "causal_effect_verified": false,
+      "note": "此发布是压力指标输入。即使与保护评价合用也不会取得该项派生比较或地面生物响应的资产身份。"
+    },
+    {
+      "id": "GELDMANN_PROTECTION_PRESSURE_ARTICLE",
+      "role": "published_protection_pressure_comparison",
+      "asset": null,
+      "supporting_paper_doi": "10.1073/pnas.1908221116",
+      "institutional_article_doi": "10.17863/cam.44811",
+      "source_ids": [
+        "GELDMANN_PMC",
+        "GELDMANN_DATA_DOI"
+      ],
+      "paths": [],
+      "observational_unit": "protected_area_and_matched_unprotected_area",
+      "endpoint": "compound_pressure_change_as_proxy",
+      "causal_effect_verified": false,
+      "note": "期刊论文及机构归档不是完整派生成效数据包。METT 申请源和独立的 THPI 指数不能填补处理后比较资产的交付证据。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FIXED_PAIRED_BIODIVERSITY",
+      "role": "direct_protection_evaluation",
+      "fixed_asset": true,
+      "expected": [
+        "A06.05.01",
+        "E02.03.02.01"
+      ]
+    },
+    {
+      "id": "FIXED_PROTECTION_PRESSURE_PROXY",
+      "role": "direct_protection_evaluation",
+      "fixed_asset": true,
+      "expected": [
+        "A06.05.01",
+        "E02.03.02.01"
+      ]
+    },
+    {
+      "id": "PROTECT_LABELED_POINT_MAP",
+      "role": "context",
+      "fixed_asset": true,
+      "expected": []
+    },
+    {
+      "id": "REGISTRY_EDITION_CHANGE",
+      "role": "context",
+      "fixed_asset": true,
+      "expected": []
+    },
+    {
+      "id": "EVALUATION_PAPER_NO_DATA",
+      "role": "direct_protection_evaluation",
+      "fixed_asset": false,
+      "expected": []
+    }
+  ],
+  "still_open": [
+    "WDPA 2014-07 与 PREDICTS 2014-11 未核独立下载版本或原文件。站点派生交付身份可证。",
+    "保护评价文章的完整站点/区域派生表未核，管理评价数据申请与完整发布身份分开。",
+    "候选结论来自发布记录与科学终点。本批未验证数据实测值、归因或可比性。"
+  ]
+}

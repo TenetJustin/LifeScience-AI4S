@@ -72,3 +72,4 @@
 | D-036 | 研究候选 · 2026-12-11 | 第 224–226 条继续保留分轨候选。事实关系、文本语料与可回查结论分别审查。IPBES Nexus 摘要 v5 支持核验综合主题，逐项支撑与拆分后可恢复性仍待证。 | [三条映射联合复核](02_taxonomy/science_review/auxiliary_mapping_review_next/README.md) |
 | D-037 | 研究候选 · 2026-12-11 | R01 辅助组按实际交付对象及科学用途分开事实图谱、文献语料和可回查的综合结论。保留 S13 对技术载体的限制及两轨各自证据。修订仅在联合预览中复跑。 | [R01 裁决](02_taxonomy/science_review/g2_batch20/README.md) · [联合核验](02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json) |
 | D-038 | 研究候选 · 2026-12-11 | 第 98 条的条件同范围候选按直接交付的景观结构或空间生态过程取证。遥感作为输入、物种适生模型、保护用途分别保留，模型指标不作为实测迁移证据。 | [第 98 条候选及固定原证](02_taxonomy/science_review/g2_batch21/README.md) |
+| D-039 | 研究候选 · 2026-12-11 | 第 99 条的条件同范围候选有一项独立发行的保护区内外站点对照支持。保护区清查、压力指标、观察性比较和因果证据分别记录。历史输入未绑定，尚不能按两轨直接转换。 | [第 99 条独立复核](02_taxonomy/science_review/g2_batch22/README.md) |

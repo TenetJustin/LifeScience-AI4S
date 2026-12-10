@@ -150,3 +150,9 @@
 ## 目录原型与景观生态边界
 
 [目录原型的合成快照](../10_prototype/dataset_catalog/catalog.fixture.json) · [独立浏览器功能实测](../11_validation/audit_reports/dataset_catalog_prototype_next/verification.json) · [景观与空间生态学的官方原证](../02_taxonomy/science_review/g2_batch21/source_receipts.json) · [第三十四批误差和队列范围](../01_research/phase_05/specialist_batch34/evidence_receipts.json) · [第三十五批动物营养观察范围](../01_research/phase_05/specialist_batch35/evidence_receipts.json)
+
+## 拓扑、字段语义和报告结构
+
+[三份分类快照拓扑](../11_validation/audit_reports/taxonomy_topology_audit_next/verification.json) · [字段与单位规范证据](../11_validation/audit_reports/field_schema_audit_next/source_receipts.json) · [事实与推断抽查](../11_validation/audit_reports/fact_inference_review_next/fact_audit.json) · [修复任务原证绑定](../11_validation/audit_reports/repair_intake_next/verification.json) · [报告大纲与需求落点](../13_deliverables/report/REPORT_OUTLINE.md)
+
+[第 99 条保护范围原证](../02_taxonomy/science_review/g2_batch22/source_receipts.json) · [FLII 和森林栅格发行回执](../11_validation/audit_reports/g2_asset_identity_batch21/source_receipts.json) · [第三十六批计量与知识图谱](../01_research/phase_05/specialist_batch36/evidence_receipts.json) · [第三十七批自然植物观测](../01_research/phase_05/specialist_batch37/evidence_receipts.json)

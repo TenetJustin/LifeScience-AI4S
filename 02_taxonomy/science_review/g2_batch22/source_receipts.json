@@ -1,0 +1,205 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "GRAY_PAPER",
+      "requested_url": "https://www.nature.com/articles/ncomms12306",
+      "retrieved_utc": "2026-12-10T19:04:22.457463+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/ncomms12306?error=cookies_not_supported&code=25cd84cd-b29d-42aa-bbc5-66ba13e1690a",
+      "bytes": 421815,
+      "sha256": "d7710b2ed61bb35c1eb3e2b6ad66d26cb4e3ea717c2c3ed184dd802502235e7d",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Nature Communications 作者文章的数据可用性与保护内外比较",
+      "anchors": [
+        "10.5519/0095544",
+        "inside and outside protected areas"
+      ],
+      "observed": {
+        "scope": "把数据 DOI 与 2016 年论文 DOI 分开。作者报告保护地与非保护地的观测对照及多种生态响应。"
+      }
+    },
+    {
+      "id": "WDPA_SOURCE",
+      "requested_url": "https://www.unep-wcmc.org/en/our-work/projects/world-database-on-protected-areas",
+      "retrieved_utc": "2026-12-10T19:04:22.460177+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "候选访问记录",
+      "observed": {
+        "scope": "UNEP-WCMC 候选页面返回 404，未因此认定历史版本不可获取。Gray 发布者明确写明输入版期，但本轮未核具体历史交付。"
+      }
+    },
+    {
+      "id": "NATURAL_PREDICTS_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5519/0066354",
+      "retrieved_utc": "2026-12-10T19:04:22.460836+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5519/0066354",
+      "bytes": 207710,
+      "sha256": "cbe1962727ebddd3e59f2773c9bf65fbdb6be73d5daba9675cb24b2266b75619",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DOI 注册元数据中的类型、版本、描述或日期字段",
+      "observed": {
+        "doi": "10.5519/0066354",
+        "version_number": null,
+        "publication_year": 2016,
+        "edition_label": "2016 release",
+        "superseded": true,
+        "scope": "固定历史版，登记明确已被修订版替代。该综合库不冒充 Gray 使用的 2014-11 版本或其独立派生资产。"
+      }
+    },
+    {
+      "id": "GRAY_DATA_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5519/0095544",
+      "retrieved_utc": "2026-12-10T19:04:49.286370+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5519/0095544",
+      "bytes": 13897,
+      "sha256": "ccf2ae6da145b765245f3627fc1581875540fbc0346fbc211a1f934a0b9d24bd",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DOI 注册元数据中的类型、版本、描述或日期字段",
+      "observed": {
+        "doi": "10.5519/0095544",
+        "version_number": null,
+        "publication_year": 2015,
+        "parent_input_label": "PREDICTS November 2014",
+        "designation_input_label": "WDPA July 2014",
+        "scope": "数据登记描述以保护区内外样点为研究对照，包含多个多样性结果。输入日期与交付版次独立。"
+      }
+    },
+    {
+      "id": "GELDMANN_DATA_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.17863/cam.44811",
+      "retrieved_utc": "2026-12-10T19:04:49.287906+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.17863/cam.44811",
+      "bytes": 11127,
+      "sha256": "7215992203e3daa7bf819d154f22fb1a113664ec9813d5fd5c4c99bf97b122dc",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DOI 注册元数据中的类型、版本、描述或日期字段",
+      "observed": {
+        "doi": "10.17863/cam.44811",
+        "version_number": null,
+        "publication_year": 2019,
+        "resource_type": "JournalArticle",
+        "scope": "Cambridge DOI 登记是期刊论文归档，不是独立的保护成效分析表。"
+      }
+    },
+    {
+      "id": "PADUS4_OWNER",
+      "requested_url": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-download",
+      "retrieved_utc": "2026-12-10T19:04:49.288403+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-download",
+      "bytes": 94705,
+      "sha256": "730742307fb8cb15794a042d2075e0334c0fc4ab1734bfc26efb626249c15672",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "USGS PAD-US 下载说明及 NOTE ON COMPARING VERSIONS",
+      "anchors": [
+        "10.5066/P96WBCHS",
+        "We strongly discourage comparing two PAD-US versions"
+      ],
+      "observed": {
+        "scope": "发布者明确不建议用相邻数据库版本直接判断保护变化，地图或登记改善亦可改变现象。"
+      }
+    },
+    {
+      "id": "GRAY_NHM",
+      "requested_url": "https://data.nhm.ac.uk/dataset/2121aeab-8505-4a94-99c9-6c218a9d866b",
+      "retrieved_utc": "2026-12-10T19:05:10.492018+00:00",
+      "http_status": 200,
+      "effective_url": "https://data.nhm.ac.uk/dataset/xa",
+      "bytes": 31409,
+      "sha256": "42f15a6065c4eab23be8c9b6120e63f0addb225a1d72a0ff80d19d5e875d99e2",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "NHM 数据门户原发布描述与 DOI 字段",
+      "anchors": [
+        "10.5519/0095544",
+        "November 2014",
+        "inside and outside protected areas"
+      ],
+      "observed": {
+        "scope": "能定位具体独立派生资产。站点保护分组和观测结果并列，且输入有明确版期。"
+      }
+    },
+    {
+      "id": "PADUS4_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P96WBCHS",
+      "retrieved_utc": "2026-12-10T19:05:10.492798+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/P96WBCHS",
+      "bytes": 12226,
+      "sha256": "9c35d9e2ff50291bfafa4f5241949c8316dd9cace65053f7dc55d8ce14d7a610",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DOI 注册元数据中的类型、版本、描述或日期字段",
+      "observed": {
+        "doi": "10.5066/p96wbchs",
+        "version_number": null,
+        "publication_year": 2024,
+        "title": "Protected Areas Database of the United States (PAD-US) 4",
+        "scope": "USGS 保护地及公共用途土地清查。第 4 版的发布身份明确。边界和指定字段不能单独证明生态效果。"
+      }
+    },
+    {
+      "id": "GELDMANN_PMC",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6859326/",
+      "retrieved_utc": "2026-12-10T19:05:38.114524+00:00",
+      "http_status": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6859326/",
+      "bytes": 188021,
+      "sha256": "533d93c5f210d4f27fa0a86986f563f0d8ca8dc599401d8693411b486b084da4",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "作者论文的摘要与 Data Availability",
+      "anchors": [
+        "METT data related to this paper is available upon request",
+        "10.5061/dryad.p8cz8w9kf",
+        "matched unprotected areas"
+      ],
+      "observed": {
+        "scope": "论文主要对照保护区和匹配的未保护区压力变化。作者分别指向管理评价资料和 THPI 输入。没有证明完整派生成效表独立发布。"
+      }
+    },
+    {
+      "id": "PADUS4_SCIENCEBASE",
+      "requested_url": "https://www.sciencebase.gov/catalog/item/65294599d34e44db0e2ed7cf?format=json",
+      "retrieved_utc": "2026-12-10T19:05:38.115182+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "候选访问记录",
+      "observed": {
+        "scope": "ScienceBase 直接元数据访问返回 403。使用 USGS 原版说明与其 DataCite 替代。"
+      }
+    },
+    {
+      "id": "THPI_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.5061/dryad.p8cz8w9kf",
+      "retrieved_utc": "2026-12-10T19:05:55.524772+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.p8cz8w9kf",
+      "bytes": 21682,
+      "sha256": "70386a694c5b3dc156de8ce8c23756f162b7961270b7a4f1756607e6e090c8bf",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DOI 注册元数据中的类型、版本、描述或日期字段",
+      "observed": {
+        "doi": "10.5061/dryad.p8cz8w9kf",
+        "version_number": "2",
+        "publication_year": 2019,
+        "issued": "2019-10-19T00:00:00Z",
+        "scope": "固定人类活动压力指数版次。指标表达地理压力变化、不直接度量自然种群或生境结果。"
+      }
+    }
+  ]
+}

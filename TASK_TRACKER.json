@@ -144,7 +144,7 @@
         "12",
         "13"
       ],
-      "status": "planned"
+      "status": "partial"
     },
     {
       "id": "15",
@@ -162,7 +162,7 @@
         "14",
         "15"
       ],
-      "status": "planned"
+      "status": "partial"
     }
   ],
   "tasks": [
@@ -3287,10 +3287,14 @@
       "title": "检查分类编码唯一性与继承性",
       "owner": "Codex",
       "phase": "14",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/taxonomy_topology_audit_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/taxonomy_topology_audit_next/README.md",
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3298,10 +3302,14 @@
       "title": "检查分类树循环、孤立节点及无效路径",
       "owner": "Codex",
       "phase": "14",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/taxonomy_topology_audit_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/taxonomy_topology_audit_next/README.md",
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3353,10 +3361,16 @@
       "title": "检查字段类型、枚举值、计量单位及必填属性",
       "owner": "Codex",
       "phase": "14",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/field_schema_audit_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/field_schema_audit_next/README.md",
+        "11_validation/audit_reports/field_schema_audit_next/audit_policy.json",
+        "11_validation/audit_reports/field_schema_audit_next/source_receipts.json",
+        "11_validation/audit_reports/field_schema_audit_next/verification.json",
+        "11_validation/audit_reports/field_schema_audit_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3375,10 +3389,16 @@
       "title": "检查原始事实与 AI 推断是否明确区分",
       "owner": "GPT",
       "phase": "14",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/fact_inference_review_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/fact_inference_review_next/README.md",
+        "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+        "11_validation/audit_reports/fact_inference_review_next/original_byte_replay.json",
+        "11_validation/audit_reports/fact_inference_review_next/verification.json",
+        "11_validation/audit_reports/fact_inference_review_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3430,10 +3450,15 @@
       "title": "对错误及不足建立修复任务",
       "owner": "Codex",
       "phase": "14",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/repair_intake_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/repair_intake_next/README.md",
+        "11_validation/audit_reports/repair_intake_next/repair_register.json",
+        "11_validation/audit_reports/repair_intake_next/verification.json",
+        "11_validation/audit_reports/repair_intake_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3584,10 +3609,14 @@
       "title": "确定正式研究报告的章节结构",
       "owner": "GPT",
       "phase": "16",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "13_deliverables/report/REPORT_OUTLINE.md",
+      "outputs": [
+        "13_deliverables/report/REPORT_OUTLINE.md",
+        "11_validation/audit_reports/report_outline_next/verification.json",
+        "11_validation/audit_reports/report_outline_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3975,7 +4004,8 @@
         "02_taxonomy/science_review/group_reviews.json",
         "02_taxonomy/science_review/candidate_scope_batch8/verification.json",
         "02_taxonomy/science_review/g2_batch20/verification.json",
-        "02_taxonomy/science_review/g2_batch21/verification.json"
+        "02_taxonomy/science_review/g2_batch21/verification.json",
+        "02_taxonomy/science_review/g2_batch22/verification.json"
       ]
     },
     {
@@ -4005,7 +4035,8 @@
         "02_taxonomy/science_review/g2_batch19/verification.json",
         "02_taxonomy/science_review/auxiliary_mapping_review_next/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json",
-        "02_taxonomy/science_review/g2_batch21/verification.json"
+        "02_taxonomy/science_review/g2_batch21/verification.json",
+        "02_taxonomy/science_review/g2_batch22/verification.json"
       ]
     },
     {
@@ -4027,7 +4058,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch17/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch18/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch19/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch20/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch20/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch21/verification.json"
       ]
     },
     {
@@ -4054,7 +4086,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch29.json",
         "11_validation/audit_reports/g2_scope_coverage_batch31.json",
         "11_validation/audit_reports/g2_scope_coverage_batch33.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch35.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch35.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch37.json"
       ]
     },
     {
@@ -4425,6 +4458,29 @@
       "new_phase05_scope_reviews": 4,
       "phase05_remaining_scope_reviews": 237,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch35.json"
+    },
+    "seventeenth_goal_continuation": {
+      "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+      "completed_task_ids": [
+        "14.08",
+        "14.20",
+        "16.01"
+      ],
+      "partial_task_ids": [
+        "14.07",
+        "14.13",
+        "14.15"
+      ],
+      "taxonomy_topology": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+      "field_schema_review": "11_validation/audit_reports/field_schema_audit_next/verification.json",
+      "fact_inference_sampling": "11_validation/audit_reports/fact_inference_review_next/verification.json",
+      "repair_intake": "11_validation/audit_reports/repair_intake_next/verification.json",
+      "report_outline": "11_validation/audit_reports/report_outline_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch22/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch21/verification.json",
+      "new_phase05_scope_reviews": 3,
+      "phase05_remaining_scope_reviews": 234,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch37.json"
     }
   }
 }
