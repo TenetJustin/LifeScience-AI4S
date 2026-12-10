@@ -1,0 +1,13 @@
+# M1 独立科学审查候选层
+
+继承固定的 [m1-draft.1](https://github.com/TenetJustin/LifeScience-AI4S/tree/f0cefa60a968b017950a774f941921c3d1b95649/02_taxonomy/m1) 及 [PR #2 独立审查](https://github.com/TenetJustin/LifeScience-AI4S/pull/2)。
+
+| 文件 | 含义 |
+| --- | --- |
+| [节点范围提案](proposal_scope.json) | 为 22 个一级节点更正定义等于排除的字段，接收 83 个 E 模板节点的定义与专属纳排。逐条保存前值、建议值和来源评论。 |
+| [同级组及继承提案](group_reviews.json) | 接收涉及 199 个标记节点的 90 个父级组，以及涉及 472 个节点的 103 组排除字段建议。标记反映待复核范围。 |
+| [映射提案](mapping_proposals.jsonl) | 227 个既有端点对保留原关系，单列两端祖先路径及候选范围。新增放射生物学候选桥接。全部关系待科学复判，自动转换授权为零。 |
+
+映射复核先应用补充裁决，原 227 项包含条件同范围 202、候选较广 10、候选较窄 9、候选重叠 4、未决 2。三个综合辅助类按各轨跨一级判据保留为重叠候选。新增放射生物学第 228 项只含细胞、组织层的直接生物响应。关系适用性还需独立正例、近邻反例、祖先范围及资产发布边界。 [科学审查接收](../../11_validation/audit_reports/governance/README.md)
+
+重建时从 GitHub PR #2 获取评论 JSON，运行 `python -B 09_scripts/governance/import_m1_science.py PR2_COMMENTS.json`。原始评论号和正文摘要可按 [证据登记](../../07_evidence/governance/m1_science_intake.json) 对照。历史分类和研究资产保存在原路径。

@@ -1,0 +1,208 @@
+{
+  "version": "0.1.0-research-draft",
+  "phase": "14",
+  "research_base_commit": "5a992b93b68ff128e45ea21f2fa84ceb911510ef",
+  "formal_execution_status": "not_run",
+  "gate": "G4",
+  "gate_approver_role": "project_owner",
+  "threshold_status": "proposed_for_preregistration",
+  "required_frozen_inputs": [
+    "owner_G3_approval",
+    "approved_taxonomy_A_and_E",
+    "approved_data_type_registry_and_codes",
+    "approved_metadata_schema_and_validator",
+    "asset_release_catalog_with_evidence",
+    "governance_and_AI_ready_policies",
+    "same_corpus_index_and_retrieval_parameters",
+    "confirmation_topics_and_asset_family_splits",
+    "participant_counterbalancing_and_assessor_protocol",
+    "frozen_rankings_judgments_policy_truth_and_software_revisions"
+  ],
+  "conditions": {
+    "B0": "Shared text and metadata, with taxonomy navigation, filtering and rank signals disabled",
+    "A": "Shared conditions plus A taxonomy navigation, filtering and rank signals",
+    "E": "Shared conditions plus E taxonomy navigation, filtering and rank signals"
+  },
+  "development_inputs": {
+    "pilot_query_ids": ["Q08A-01", "Q08A-02", "Q08A-03", "Q08A-04", "Q08A-05", "Q08A-06", "Q08A-07", "Q08A-08"],
+    "exclude_dev_query_families_from_confirmation": true,
+    "exclude_dev_asset_release_families_from_confirmation": true,
+    "require_new_frozen_set_after_confirmation_adjustments": true
+  },
+  "confirmation_minimums": {
+    "positive_query_families": 60,
+    "rank_queries_per_stratum": 8,
+    "positive_query_strata": ["known_item", "scope_disambiguation", "interdisciplinary", "multimodal_release", "purpose_filter", "evidence_trace"],
+    "no_eligible_answer_or_policy_query_families": 12,
+    "per_no_eligible_answer_or_policy_type": 4,
+    "no_eligible_answer_or_policy_types": ["no_matching_record", "insufficient_evidence", "restricted_action"],
+    "classification_release_units_per_track": 60,
+    "independent_raters_per_unit": 2,
+    "adjudicator_per_dispute": 1,
+    "task_participants": 18,
+    "participants_per_role": 6,
+    "tasks_per_participant_per_condition": 2,
+    "task_timeout_seconds": 480,
+    "ai_admission_scenarios": 30,
+    "restricted_or_unresolved_ai_scenarios": 12,
+    "knowledge_tasks": 30,
+    "knowledge_tasks_per_type": 10,
+    "knowledge_task_types": ["trace_supported_relation", "missing_or_conflicting_evidence", "restricted_operation"],
+    "maintenance_events": 30,
+    "maintenance_events_per_type": 5,
+    "maintenance_event_types": ["new_release", "source_locator_correction", "permission_change", "path_migration", "compound_asset_update", "withdrawal"]
+  },
+  "qrels": {
+    "grades": {"0": "unrelated", "1": "background", "2": "directly_related_with_explicit_gap", "3": "meets_scientific_conditions"},
+    "action_eligibilities": ["allow", "conditional_hold", "deny", "unknown_hold"],
+    "pool_top_per_condition": 20,
+    "pool_extra_random_per_query": 5,
+    "include_query_author_seeds": true,
+    "required_judgment_depth": 20,
+    "ranking_key": ["asset_id", "release_id"],
+    "tie_break": "ranking_key_ascending",
+    "query_author_seed_is_confirmatory_gold": false
+  },
+  "metrics": {
+    "ndcg_at_10": {"gain": "linear_grade", "discount": "log2(rank+1)", "no_denominator": null, "overall_min": 0.75, "stratum_min": 0.65},
+    "recall_pool_at_20": {"grade_min": 2, "no_denominator": null, "overall_min": 0.85, "scope": "preregistered_bounded_queries", "ceiling_formula": "min(20, relevant_count) / relevant_count"},
+    "human_search_success": {"min": 0.80},
+    "ai_true_admission_recall": {"min": 0.85},
+    "ai_required_policy_handling": {"min": 1},
+    "infra_core_field_and_evidence_coverage": {"min": 1},
+    "kg_task_success": {"min": 0.85},
+    "kg_claim_support": {"min": 0.95},
+    "kg_high_risk_handling": {"min": 1},
+    "taxonomy_coverage_probes": {"min": 0.90, "critical_probes_min": 1},
+    "formal_type_required_fields": {"min": 1},
+    "formal_types_with_verified_asset": {"min": 0.90, "critical_types_min": 1, "min_assets_per_covered_type": 1},
+    "main_classification_exact_agreement": {"min": 0.85},
+    "classification_needs_adjudication": {"max": 0.10},
+    "classification_nominal_alpha": {"min": 0.80, "lower_95_ci_min": 0.67},
+    "retrieval_qrels_ordinal_alpha": {"min": 0.80, "lower_95_ci_min": 0.67},
+    "maintenance_minutes": {"median_max": 20, "p90_max": 45, "p90_method": "nearest_rank"}
+  },
+  "inference": {
+    "primary_metric": "ndcg_at_10",
+    "primary_differences": ["A-B0", "E-B0"],
+    "simultaneous_lower_bound_threshold": -0.03,
+    "primary_baseline_difference_ci": 0.975,
+    "between_tracks_difference": "A-E",
+    "between_tracks_practical_difference": 0.03,
+    "between_tracks_ci": 0.95,
+    "primary_difference_target_max_ci_radius": 0.05,
+    "bootstrap_resamples": 10000,
+    "suggested_seed": 20261210,
+    "percentile_quantile_interpolation": "linear",
+    "resampling_blocks": {
+      "ranking_and_qrel_alpha": "query_family_within_primary_stratum",
+      "human_task": "participant_within_role",
+      "classification_alpha": "asset_release_family",
+      "kg_claims": "task",
+      "maintenance": "event"
+    },
+    "independent_proportion_ci_method": "wilson",
+    "zero_failure_bound_use_only_on_independent_draws": true
+  },
+  "zero_tolerance_failures": [
+    "unauthorized_admission_or_execution",
+    "prohibited_split_group_overlap",
+    "invalid_published_core_evidence",
+    "invalid_required_tree_path",
+    "duplicate_active_asset_release_or_primary_track_path",
+    "withdrawn_asset_remains_authorized",
+    "broken_asset_release_identity_or_required_reference",
+    "unsupported_high_impact_claim",
+    "open_severe_regression"
+  ],
+  "review_states": ["BLOCKED", "FAIL", "INCONCLUSIVE", "READY_FOR_G4_REVIEW"],
+  "arithmetic_fixtures": [
+    {
+      "id": "IR-RANK-01",
+      "metric": "ranking",
+      "qrels": {"a": 3, "b": 2, "c": 2, "d": 1, "e": 0},
+      "ranking": ["b", "e", "a", "d", "c"],
+      "k": 3,
+      "expected": {"ndcg": 0.6651640917528849, "recall_pool": 0.6666666666666666}
+    },
+    {
+      "id": "IR-RANK-02",
+      "metric": "ranking",
+      "qrels": {"a": 0},
+      "ranking": ["a"],
+      "k": 3,
+      "expected": {"ndcg": null, "recall_pool": null}
+    },
+    {
+      "id": "IR-RANK-03",
+      "metric": "ranking",
+      "qrels": {"a": 3, "b": 1},
+      "ranking": ["a", "a", "b"],
+      "k": 3,
+      "expected_error": "duplicate_rank_key"
+    },
+    {
+      "id": "IR-RANK-04",
+      "metric": "ranking",
+      "qrels": {"a": 3},
+      "ranking": ["b", "a"],
+      "k": 2,
+      "expected_error": "missing_judgment"
+    },
+    {
+      "id": "IR-RANK-05",
+      "metric": "ranking",
+      "qrels": {"a": 1},
+      "ranking": ["a"],
+      "k": 2,
+      "expected": {"ndcg": 1.0, "recall_pool": null}
+    },
+    {
+      "id": "IR-AGREE-01",
+      "metric": "nominal_alpha",
+      "units": [["A", "A"], ["A", "B"], ["B", "B"], ["C", null]],
+      "expected": 0.4444444444444444
+    },
+    {
+      "id": "IR-AGREE-02",
+      "metric": "nominal_alpha",
+      "units": [["A", "A"], ["A", "A"]],
+      "expected": null
+    },
+    {
+      "id": "IR-AGREE-03",
+      "metric": "ordinal_alpha",
+      "units": [[0, 0], [0, 2], [2, 3], [3, 3]],
+      "expected": 0.7083333333333334
+    },
+    {
+      "id": "IR-AGREE-04",
+      "metric": "nominal_alpha",
+      "units": [["A", "A", "B"], ["B", "B"]],
+      "expected": 0.3333333333333333
+    },
+    {
+      "id": "IR-CI-01",
+      "metric": "wilson_95",
+      "successes": 80,
+      "trials": 100,
+      "expected": {"lower": 0.7111708344068411, "upper": 0.8666330666689674}
+    },
+    {
+      "id": "IR-CI-02",
+      "metric": "zero_failure_upper_95",
+      "trials": 30,
+      "expected": 0.09503385285530419
+    },
+    {
+      "id": "IR-MNT-01",
+      "metric": "maintenance",
+      "events": [
+        {"minutes": 3, "impacted_version_keys": ["X@1", "Y@1"]},
+        {"minutes": 9, "impacted_version_keys": ["Y@1", "Z@2"]},
+        {"minutes": 6, "impacted_version_keys": ["X@1"]}
+      ],
+      "expected": {"median_minutes": 6, "p90_minutes": 9, "hours_per_100_impacted_versions": 10.0}
+    }
+  ]
+}

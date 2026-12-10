@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "LifeScience-AI4S",
   "plan_task_count": 256,
-  "scope": "G1 已批准 A/E 双轨。PR #1 已合并，M1 继承 Phase 03、Phase 05 V0.2 及 Phase 07-A。M1 工程核验、独立科学审查和人工 G2 签核分别跟踪。",
+  "scope": "G1 已批准 A/E 双轨。PR #1 原始输入已合并，PR #2、#4 及 PR #3 按固定来源纳入自治执行基线。Codex 依据证据批准 G2–G5，科学、工程及风险核验分别追踪。",
   "phase_dependencies_basis": "MASTER_PLAN.md 第四节及各阶段关卡。逐任务依赖按本轮直接前置关系登记。",
   "gates": {
     "G1": "passed_dual_track",
@@ -3420,9 +3420,24 @@
   "execution_model": {
     "effective_on": "2026-12-10",
     "lead_agent": "Codex",
-    "approval_owner": "项目负责人",
     "task_owner_field": "historical_work_allocation",
-    "decision_id": "D-015"
+    "decision_id": "D-025",
+    "previous_approval_owner": "项目负责人",
+    "gate_authority": {
+      "G1": "project_owner_historical",
+      "G2": "Codex",
+      "G3": "Codex",
+      "G4": "Codex",
+      "G5": "Codex"
+    },
+    "project_owner_reserved": [
+      "project_objectives",
+      "major_scope_changes",
+      "revoke_authority",
+      "final_acceptance"
+    ],
+    "chatgpt_role": "on_demand_specialist_research",
+    "continue_by_dependencies": true
   },
   "integration_queue": [
     {
@@ -3448,12 +3463,7 @@
     "source_pr": 1,
     "branch": "codex/m1-joint-research",
     "engineering_validation": "passed",
-    "independent_science_review": "pending",
-    "owner_signoff": {
-      "gate": "G2",
-      "state": "open",
-      "signed_by": null
-    },
+    "independent_science_review": "proposals_ingested_acceptance_open",
     "tasks": [
       {
         "id": "M1-01",
@@ -3531,7 +3541,18 @@
         "execution_log": "12_logs/codex_execution/m1/EXECUTION.md"
       }
     ],
-    "open_review_items": "11_validation/audit_reports/m1/open_review_items.json"
+    "open_review_items": "11_validation/audit_reports/m1/open_review_items.json",
+    "gate_signoff": {
+      "gate": "G2",
+      "state": "open",
+      "authority": "Codex",
+      "decision_id": "D-026"
+    },
+    "historical_owner_signoff_at_m1": {
+      "gate": "G2",
+      "state": "open",
+      "signed_by": null
+    }
   },
   "phase05_specialist": {
     "id": "M1-SCI-04",
@@ -3553,5 +3574,71 @@
     "evidence": "07_evidence/phase_05_specialist/README.md",
     "validation": "11_validation/audit_reports/phase_05_specialist/verification.json",
     "execution_log": "12_logs/codex_execution/phase_05_specialist/EXECUTION.md"
-  }
+  },
+  "governance_checkpoint": "11_validation/audit_reports/governance/gate_checkpoint.json",
+  "critical_path": "08_governance/CRITICAL_PATH.md",
+  "active_followups": [
+    {
+      "id": "M1-SCI-01",
+      "lead": "Codex",
+      "status": "candidate_patches_imported_pending_science_retest",
+      "depends_on": [],
+      "outputs": [
+        "02_taxonomy/science_review/proposal_scope.json",
+        "02_taxonomy/science_review/group_reviews.json"
+      ]
+    },
+    {
+      "id": "M1-SCI-02",
+      "lead": "Codex",
+      "status": "proposals_imported_pending_counterexamples",
+      "depends_on": [],
+      "outputs": [
+        "02_taxonomy/science_review/mapping_proposals.jsonl"
+      ]
+    },
+    {
+      "id": "M1-SCI-03",
+      "lead": "Codex",
+      "status": "metadata_rechecked_asset_scope_open",
+      "depends_on": [],
+      "outputs": [
+        "07_evidence/governance/source_rechecks.json"
+      ]
+    },
+    {
+      "id": "M1-SCI-04",
+      "lead": "Codex",
+      "status": "specialist_449_scope_checks_and_type_admission_pending",
+      "depends_on": [],
+      "outputs": [
+        "01_research/phase_05/specialist/registry.jsonl"
+      ]
+    },
+    {
+      "id": "M1-G2",
+      "lead": "Codex",
+      "status": "open_evidence_pending",
+      "depends_on": [
+        "M1-SCI-01",
+        "M1-SCI-02",
+        "M1-SCI-03",
+        "M1-SCI-04"
+      ],
+      "outputs": [
+        "11_validation/audit_reports/governance/gate_checkpoint.json"
+      ]
+    },
+    {
+      "id": "PHASE-08A-11-12-14",
+      "lead": "Codex",
+      "status": "research_inputs_imported_fixture_checks_pass",
+      "depends_on": [],
+      "outputs": [
+        "01_research/gpt_independent_08a_11_12_14/README.md",
+        "11_validation/audit_reports/governance/phase12_recheck.json",
+        "11_validation/audit_reports/governance/phase14_recheck.json"
+      ]
+    }
+  ]
 }

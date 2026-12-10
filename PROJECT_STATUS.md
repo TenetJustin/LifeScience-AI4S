@@ -1,6 +1,6 @@
 # LifeScience-AI4S 项目状态
 
-更新于 2026-12-10（北京时间）。Codex 统一负责研究与工程，项目负责人批准关键决策及验收。仓库同步的分支、提交和验证结果见 Git 历史及 [执行记录](12_logs/codex_execution/github_migration.md)。
+更新于 2026-12-10（北京时间）。Codex 自治负责规划、调度、科研、工程及符合标准的 G2–G5 批准。项目负责人保留重大方向与范围调整、授权撤销及最终验收。仓库同步的分支、提交和验证结果见 Git 历史及 [执行记录](12_logs/codex_execution/github_migration.md)。
 
 | 范围 | 当前状态 |
 | --- | --- |
@@ -28,8 +28,15 @@
 
 ## M1 关卡与交接
 
-继承主线提交 5a992b93b68ff128e45ea21f2fa84ceb911510ef。工程检查已通过。独立科学审查待完成，项目负责人 G2 继续开放。重点回查同级边界、权威映射外延、未定跨动物映射和四腔队列版本。工作在独立分支提交审查，正式编码前继续使用版本化研究路径。 [M1 独立复核](11_validation/audit_reports/m1/README.md) · [未解决问题](11_validation/audit_reports/m1/open_review_items.json) · [执行记录](12_logs/codex_execution/m1/EXECUTION.md)
+继承主线提交 5a992b93b68ff128e45ea21f2fa84ceb911510ef。工程检查已通过。独立科学审查待完成，G2 继续开放。重点回查同级边界、权威映射外延、未定跨动物映射和四腔队列版本。工作在独立分支提交审查，正式编码前继续使用版本化研究路径。 [M1 独立复核](11_validation/audit_reports/m1/README.md) · [未解决问题](11_validation/audit_reports/m1/open_review_items.json) · [执行记录](12_logs/codex_execution/m1/EXECUTION.md)
 
 ## Phase 05 专业研究深化
 
 从 M1 已审查分支隔离继续。698 个 DREQ 均有逐项撰写的观测单位、定义、上下文和类型提案，含原规则生成的 490 项。249 项有重点原证解释，其余 449 项已定位支持范围，等待更细的专业证据复核。独立科学验收待定，G2 开放。 [研究登记](01_research/phase_05/specialist/) · [科学复核](11_validation/audit_reports/phase_05_specialist/) · [取证与执行](12_logs/codex_execution/phase_05_specialist/EXECUTION.md)
+
+
+## 自治治理启动与当前关键路径
+
+- 已直接复读《生命科学数据集研究方案》的近期记录。PR #2 的 8 条 SCI-01/02 研究评论已固化定位及摘要。已建立 22 个一级节点纳排、83 个模板定义的候选修订层。227 条原映射及一条新增候选均保留历史和科学状态。
+- PR #3 的 Phase 08-A、11、12、14 研究设计已接收至本轮集成分支。Phase 12 的 17 个与 Phase 14 的 12 个合成用例均复跑通过。已复查 OpenNeuro 同版许可声明，继续保留逐用途判定。
+- 先推进 G2 核心科学范围、压力资产身份及 Phase 05 类型准入，同时推进试点准备。跨动物综合映射和四腔队列 v2 仍待证。G2–G5 当前开放。 [关卡复评](11_validation/audit_reports/governance/gate_checkpoint.json) · [关键路径](08_governance/CRITICAL_PATH.md) · [证据登记](07_evidence/governance/)
