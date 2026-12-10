@@ -87,3 +87,6 @@
 | D-051 | 研究候选 · 2026-12-11 | 第 82、83 条按实际交付分别核对形态鉴定、分类订正、形态矩阵、推断树与独立评测。登记层级和真实研究输出共同界定候选。 | [两条相邻分类的复核](02_taxonomy/science_review/g2_batch30/README.md) |
 | D-052 | 研究候选 · 2026-12-11 | 五组类型候选依科学目的、单位、实际纳排和交付角色复核，保留两组部分重叠与三组相关。DREQ-0130 的同对象时序或母子关系仍待证。 | [候选类型重叠复核](11_validation/audit_reports/g2_type_observation_overlap_next/README.md) |
 | D-053 | 研究候选 · 2026-12-11 | 第 95 条按水生生态结果、实测物理输入、物理储量和边界通量复核。量的类别与证据来源分别记录，候选生物响应须有对应观测与厘清的归因。 | [水生生态范围复核](02_taxonomy/science_review/g2_batch31/README.md) |
+| D-054 | 来源验收复核 · 2026-12-11 | 《中图法》第五版新增东京都立中央图书馆馆藏互证。馆藏可用、出版身份、授权获取及正式详表各自登记，01.09 仍有正式来源缺口。 | [权威来源复核](11_validation/audit_reports/authority_source_acceptance_next/README.md) |
+| D-055 | 前置研究 · 2026-12-11 | 国会图书馆大纲、MARC 字段和 NCBI 格式的原证用于比较分类位置、文献定位、节点身份及显式父级。保留体系版次和同码反例，Phase 06 的正式编码依 G2 验收。 | [编码逻辑前置研究](11_validation/audit_reports/classification_notation_research_next/README.md) |
+| D-056 | 研究候选 · 2026-12-11 | 第 101 条以来源记录的身份、状态和生态结果分开判断。一般分布和保护研究按各自实际交付回查，生态影响及因果归因分别取证。 | [第 101 条分类边界](02_taxonomy/science_review/g2_batch32/README.md) |

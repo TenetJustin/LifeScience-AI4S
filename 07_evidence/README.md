@@ -210,3 +210,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch26.json) · [第 95 条水生生态原证](../02_taxonomy/science_review/g2_batch31/source_receipts.json) · [第 27 批形态档案发行证据](../11_validation/audit_reports/g2_asset_identity_batch27/source_receipts.json) · [第 54 批范围原证](../01_research/phase_05/specialist_batch54/evidence_receipts.json) · [第 55 批范围原证](../01_research/phase_05/specialist_batch55/evidence_receipts.json)
 
 [候选类型重叠复核](../11_validation/audit_reports/g2_type_observation_overlap_next/verification.json) · [负结果和推断边界](../11_validation/audit_reports/phase05_negative_evidence_next/README.md) · [父子包含关系复核](../11_validation/audit_reports/parent_child_scope_next/README.md)
+
+## 分类体系出版证据、名称沿革和编码前置研究
+
+[本轮证据索引及回执哈希](governance/autonomous_batch27.json) · [权威来源原证和访问回执](../11_validation/audit_reports/authority_source_acceptance_next/source_observations.json) · [别名与历史词形核对](../11_validation/audit_reports/taxonomy_alias_acceptance_next/verification.json) · [编码文档及定位](../11_validation/audit_reports/classification_notation_research_next/source_receipts.json) · [编码原文复跑](../11_validation/audit_reports/classification_notation_research_next/source_replay.json)
+
+[第 101 条生态范围原证](../02_taxonomy/science_review/g2_batch32/source_receipts.json) · [第 28 批精确发行原证](../11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json) · [第 56 批范围原证](../01_research/phase_05/specialist_batch56/evidence_receipts.json) · [第 57 批范围原证](../01_research/phase_05/specialist_batch57/evidence_receipts.json)

@@ -1,0 +1,26 @@
+[
+  {
+    "source_id": "RETINA-NATURAL-XREF",
+    "url": "https://api.crossref.org/works?rows=5&filter=type:journal-article&query.title=Natural%20history%20longitudinal%20adaptive%20optics%20cone%20photoreceptor%20morphology%20follow-up%20age%20related%20macular%20degeneration",
+    "retrieved_at": "2026-12-10T20:47:27+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "视网膜自然病程的题录服务返回 HTTP 429。改用可取得的纵向临床正式原文核对复诊和状态。",
+    "substitute_anchor_ids": [
+      "REMNANT-VISITS",
+      "RECOVERY-REGION"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-SCALED-DOI",
+    "url": "https://doi.org/10.1098/rsbl.2025.0205",
+    "retrieved_at": "2026-12-10T20:48:27+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "发表方 DOI 请求返回 HTTP 403。PMC 已取得同 DOI 发表全文并核实比较层级。",
+    "substitute_anchor_ids": [
+      "FOSSIL-MATRIX",
+      "FOSSIL-TREE-SPACE"
+    ]
+  }
+]

@@ -1,0 +1,318 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "requests": [
+    {
+      "source_id": "CLC-BING-ISBN-PUBLISHER",
+      "request_url": "https://www.bing.com/search?q=%229787501343935%22+%22%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95%22+site%3Anlcpress.com&format=rss",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.bing.com/search?q=%229787501343935%22+%22%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95%22+site%3Anlcpress.com&format=rss",
+      "bytes": 7044,
+      "content_type": "text/xml; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:08+00:00",
+      "sha256": "47c6682f29ca6c69378992dea0ee1327cdc664f944ffb24227a6992aead0473f",
+      "evidence_role": "general_search_unrelated_results_not_evidence"
+    },
+    {
+      "source_id": "CLC-BING-EDITION-RIGHTS",
+      "request_url": "https://www.bing.com/search?q=%22%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95%22+%22%E7%AC%AC%E4%BA%94%E7%89%88%22+%22%E6%8E%88%E6%9D%83%22+site%3Anlc.cn+OR+site%3Anlc.gov.cn+OR+site%3Anlcpress.com&format=rss",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.bing.com/search?q=%22%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95%22+%22%E7%AC%AC%E4%BA%94%E7%89%88%22+%22%E6%8E%88%E6%9D%83%22+site%3Anlc.cn+OR+site%3Anlc.gov.cn+OR+site%3Anlcpress.com&format=rss",
+      "bytes": 4467,
+      "content_type": "text/xml; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:08+00:00",
+      "sha256": "2a5b833a3f7b58336063fa09c93c3b0c923deef90fd53fb73d66fe8719315aaf",
+      "evidence_role": "general_search_no_useful_title_or_license_result"
+    },
+    {
+      "source_id": "CLC-NDL-EXACT-CATALOGUE",
+      "request_url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476",
+      "bytes": 414360,
+      "content_type": "text/html;charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:08+00:00",
+      "sha256": "5edd9369bf78331b628d9adada2e189d29d6604079ea5c71f3367148e8fc0931",
+      "evidence_role": "official_exact_book_catalogue_not_full_schedule"
+    },
+    {
+      "source_id": "CLC-NDL-MACHINE-ISBN",
+      "request_url": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=9787501343935&cnt=5",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=9787501343935&cnt=5",
+      "bytes": 3141,
+      "content_type": "text/xml;charset=UTF-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:09+00:00",
+      "sha256": "ca1f05441b8fb8069ff918ad401ab60e25914fc2a0a3da6e753eef59fea9749a",
+      "evidence_role": "official_machine_catalogue_not_full_schedule"
+    },
+    {
+      "source_id": "CLC-NLC-EXACT-OLD-ORIGIN",
+      "request_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+      "curl_exit_code": 56,
+      "status_code": null,
+      "effective_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+      "bytes": 0,
+      "content_type": "",
+      "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at_utc": null,
+      "sha256": null,
+      "evidence_role": "proxy_connect_denied_before_origin"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-PUBLIC-ISBN",
+      "request_url": "https://www.nlcpress.com/ProductList.aspx?ISBN=9787501343935",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.nlcpress.com/ProductList.aspx?ISBN=9787501343935",
+      "bytes": 132429,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:12+00:00",
+      "sha256": "41525b9cbe89032fb962b80366fc2547b682f4d245e6f35c45e391d54e505f84",
+      "evidence_role": "publisher_general_catalogue_exact_title_not_found"
+    },
+    {
+      "source_id": "CLC-NLC-LIBRARY-SEARCH",
+      "request_url": "https://find.nlc.cn/",
+      "curl_exit_code": 0,
+      "status_code": 503,
+      "effective_url": "https://find.nlc.cn/",
+      "bytes": 91,
+      "content_type": "text/plain",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:14+00:00",
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "evidence_role": "http_503_cannot_determine_origin_availability"
+    },
+    {
+      "source_id": "CLC-TOKYO-EXACT-HOLDING",
+      "request_url": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1400056055",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1400056055",
+      "bytes": 34852,
+      "content_type": "text/html;charset=UTF-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:58+00:00",
+      "sha256": "8e3898c71985344642c55261c14f108eea1d9d63e709f08f9cfd827f3ea94e71",
+      "evidence_role": "new_independent_official_exact_print_holding"
+    },
+    {
+      "source_id": "CLC-NDL-COPY-POLICY",
+      "request_url": "https://www.ndl.go.jp/en/copy/",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.ndl.go.jp/en/copy/",
+      "bytes": 310668,
+      "content_type": "text/html;charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:58+00:00",
+      "sha256": "ee1bd4aaa8b1d42f25b41df9182f75999ac9e7933a4ca62c64d237e7a3e2999b",
+      "evidence_role": "general_public_library_policy_not_item_specific_license"
+    },
+    {
+      "source_id": "CLC-NDL-REMOTE-COPY-POLICY",
+      "request_url": "https://www.ndl.go.jp/en/copy/remote/index.html",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.ndl.go.jp/en/copy/remote",
+      "bytes": 352863,
+      "content_type": "text/html;charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:48:00+00:00",
+      "sha256": "196f8e3d022fdf78b55f524904e1227b1b2aea87405595a6949ef281d819a532",
+      "evidence_role": "general_service_policy_not_access_granted"
+    },
+    {
+      "source_id": "CLC-TOKYO-PUBLIC-USE",
+      "request_url": "https://www.library.metro.tokyo.lg.jp/english/guide/central_library/",
+      "curl_exit_code": 0,
+      "status_code": 404,
+      "effective_url": "https://www.library.metro.tokyo.lg.jp/english/guide/central_library/",
+      "bytes": 18952,
+      "content_type": "text/html; charset=UTF-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:58+00:00",
+      "sha256": "8baacb50cff3e6546c990a64b17f5c7895513ca19bb262338d58c2617af47833",
+      "evidence_role": "public_general_entry_path_not_found"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-HOME",
+      "request_url": "https://www.nlcpress.com/",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.nlcpress.com/",
+      "bytes": 70806,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:59+00:00",
+      "sha256": "a7db6bd7d9ccf5d6e48e01b2c7d70429ed4b6af1f26fb280f34874799b9ebce5",
+      "evidence_role": "publisher_navigation_only"
+    },
+    {
+      "source_id": "ASJC-OFFICIAL-PUBLIC-TABLE",
+      "request_url": "https://www.elsevier.support/scopus/answer/what-is-the-complete-list-of-asjc-subject-areas-in-scopus",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.elsevier.support/scopus/answer/what-is-the-complete-list-of-asjc-subject-areas-in-scopus",
+      "bytes": 548852,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:47:57+00:00",
+      "sha256": "ae7e7161c55149ee91a61b5dd35a21f659fa8d2b9a97808d98866f7bfcba3e6b",
+      "evidence_role": "official_published_public_support_table_content"
+    },
+    {
+      "source_id": "CLC-TOKYO-PHOTOCOPY-POLICY",
+      "request_url": "https://www.library.metro.tokyo.lg.jp/search/photocopy/remote/index.html",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.library.metro.tokyo.lg.jp/search/photocopy/remote/index.html",
+      "bytes": 33221,
+      "content_type": "text/html; charset=UTF-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:48:54+00:00",
+      "sha256": "fec504b07e1345fc722a2e795bb824ac343fc66d266c707fe2b324d7babb85eb",
+      "evidence_role": "general_copy_scope_policy_not_item_specific_reproduction"
+    },
+    {
+      "source_id": "CLC-NDL-COPYRIGHT-POLICY",
+      "request_url": "https://www.ndl.go.jp/en/copy/copyright",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.ndl.go.jp/en/copy/copyright",
+      "bytes": 345146,
+      "content_type": "text/html;charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:48:54+00:00",
+      "sha256": "f20f733b6c08b096b667825b84af99d63542ffb7b3ea6dd1311e7dc26856db88",
+      "evidence_role": "general_copy_policy_with_distinct_work_categories"
+    },
+    {
+      "source_id": "ASJC-PUBLIC-LINKED-WORKBOOK",
+      "request_url": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/SciVal/ASJC1.xlsx",
+      "curl_exit_code": 56,
+      "status_code": null,
+      "effective_url": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/SciVal/ASJC1.xlsx",
+      "bytes": 0,
+      "content_type": "",
+      "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at_utc": null,
+      "sha256": null,
+      "evidence_role": "proxy_connect_denied_before_origin"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-CONTACT",
+      "request_url": "https://www.nlcpress.com/Info.aspx?id=131&FirstId=1",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.nlcpress.com/Info.aspx?id=131&FirstId=1",
+      "bytes": 24971,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:49:06+00:00",
+      "sha256": "aa788167d476f848b14ca37175aed974ee5113cfab7f227f0c48425680780746",
+      "evidence_role": "official_publisher_business_contact_page_not_license_decision"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-TOC-DOWNLOAD-INDEX",
+      "request_url": "https://www.nlcpress.com/DownLoadList.aspx?Rid=2",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.nlcpress.com/DownLoadList.aspx?Rid=2",
+      "bytes": 31039,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:49:06+00:00",
+      "sha256": "d131023b7acba65627d2f654c6426519fdb434fcf5a0a7a17860c647b73d85e1",
+      "evidence_role": "no_exact_title_on_public_index_checked"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-EBOOK-DOWNLOAD-INDEX",
+      "request_url": "https://www.nlcpress.com/DownLoadList.aspx?Rid=3",
+      "curl_exit_code": 0,
+      "status_code": 200,
+      "effective_url": "https://www.nlcpress.com/DownLoadList.aspx?Rid=3",
+      "bytes": 28669,
+      "content_type": "text/html; charset=utf-8",
+      "diagnostic": "",
+      "observed_at_utc": "2026-12-10T20:49:07+00:00",
+      "sha256": "2bf58a449b34098f14d5eea8ec94fcb40b7345b1d94e9fb06103d2452523585f",
+      "evidence_role": "no_exact_title_on_public_index_checked"
+    }
+  ],
+  "anchors": [
+    {
+      "source_id": "CLC-TOKYO-EXACT-HOLDING",
+      "nearby_text": "第5版",
+      "scope": "独立正式图书馆明确第 5 版，不代表已读分类内容。"
+    },
+    {
+      "source_id": "CLC-TOKYO-EXACT-HOLDING",
+      "nearby_text": "DRC/014.4/6001/2010",
+      "scope": "东京馆藏索书号；本馆可利用和馆际协作借出状态从该件行独立记录。"
+    },
+    {
+      "source_id": "CLC-TOKYO-EXACT-HOLDING",
+      "nearby_text": "4001066470",
+      "scope": "独立单件馆藏标识，页面未发布受控详表。"
+    },
+    {
+      "source_id": "CLC-TOKYO-PHOTOCOPY-POLICY",
+      "nearby_text": "公表された著作物の一部分(2分の1を超えない範囲)",
+      "scope": "政策的一般复制上限，不能据此推定本书的具体复制决定或再分发许可。"
+    },
+    {
+      "source_id": "CLC-NDL-COPYRIGHT-POLICY",
+      "nearby_text": "Monographs Main text: half",
+      "scope": "NDL 政策的普通专著项目。页面另区别不同国家或政府标准，未鉴定 CLC 属于其例外。"
+    },
+    {
+      "source_id": "CLC-NDL-COPYRIGHT-POLICY",
+      "nearby_text": "Purpose: Reproduction of library materials is for the user's own investigation or research.",
+      "scope": "研究目的服务政策并非公开再发布授权。"
+    },
+    {
+      "source_id": "CLC-PUBLISHER-CONTACT",
+      "nearby_text": "发行部",
+      "scope": "出版情况及授权的官方联系人页面，仅依据公开信息定位。没有发起联系或办理请求。"
+    },
+    {
+      "source_id": "ASJC-OFFICIAL-PUBLIC-TABLE",
+      "nearby_text": "Last updated on August 15, 2024",
+      "scope": "数字分类表的官方网页更新时间，未认定为生产版本或生效日期。"
+    }
+  ],
+  "clc_machine_catalogue": {
+    "source_id": "CLC-NDL-MACHINE-ISBN",
+    "edition": "5",
+    "isbn": "9787501343935",
+    "publisher": "国家图书馆出版社",
+    "extent": "18, 1019p",
+    "item_url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476",
+    "date_granularity": "year",
+    "date": "2010"
+  },
+  "clc_tokyo_holding": {
+    "source_id": "CLC-TOKYO-EXACT-HOLDING",
+    "edition": "5",
+    "isbn": "9787501343935",
+    "catalogued_publication_month": "2010-09",
+    "extent": "18, 1019p",
+    "item_id": "4001066470",
+    "call_number": "DRC/014.4/6001/2010",
+    "holding_status_at_check": "利用可",
+    "cooperative_lending": "不可"
+  },
+  "license_specific_to_clc": null,
+  "schedule_content_acquired": false,
+  "request_or_purchase_initiated": false
+}

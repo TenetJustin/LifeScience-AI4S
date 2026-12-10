@@ -283,3 +283,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 14.04 部分完成。独立复算候选树 644 条直接父子边与 1,988 对祖先关系，抽核六条非双用途自然生态父子边和 13 个真实发布角色。第 95 条保留条件同范围候选，在水生案例中区分实测浓度、代谢模型、海气交换估算和物理储量。形态关系档案定位到同一发表版本的两个不同组件，版本身份仍以发布记录核对。 [父子包含](11_validation/audit_reports/parent_child_scope_next/README.md) · [第 95 条复核](02_taxonomy/science_review/g2_batch31/README.md) · [发行及组件](11_validation/audit_reports/g2_asset_identity_batch27/README.md)
 
 本轮 Phase 05 第 54、55 批新增 1、1 项范围证据，累计 245/449，余 204，正式准入为零。G2–G5 开放。 [第 54 批](01_research/phase_05/specialist_batch54/README.md) · [第 55 批](01_research/phase_05/specialist_batch55/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch55.json) · [本轮证据索引](07_evidence/governance/autonomous_batch26.json)
+
+## 来源与别名验收复核、编码前置研究
+
+01.09 仍为部分完成。重新核对 14 套分类体系、一组机构案例及 122 份留存材料。东京都立中央图书馆独立馆藏可核实《中图法》第五版纸本身份，正式详表及整表利用资格仍待证。Scopus ASJC 官方公开表的 334 个数字代码、名称及大类重新核验，附件工作簿未取得。 [来源验收复核](11_validation/audit_reports/authority_source_acceptance_next/README.md)
+
+03.08 仍为部分完成。四条已登记旧别名均可定位，两个唯一词形在 A/E 都有记录，相关映射待证。另有 18 个保留标识节点改名，经规范化仍有差异的 30 个旧词形未入当前别名表。06.01 完成三份官方文档和六条固定父边的前置比较，区分主题类号、索书号的文献部分、分类单元标识和显式谱系。正式 Phase 06 依原关卡启动。 [别名验收复核](11_validation/audit_reports/taxonomy_alias_acceptance_next/README.md) · [编码前置研究](11_validation/audit_reports/classification_notation_research_next/README.md)
+
+第 101 条保留条件同范围候选，一般出现、自然化状态、观察关联和生态影响各有证据门槛。发行复核分别保存河流生态过程估计和水质实测的版本、角色及权利。Phase 05 第 56、57 批新增 0、1 项范围补证，累计 246/449，余 203，正式准入为零。G2–G5 开放。 [第 101 条复核](02_taxonomy/science_review/g2_batch32/README.md) · [发行复核](11_validation/audit_reports/g2_asset_identity_batch28/README.md) · [第 56 批](01_research/phase_05/specialist_batch56/README.md) · [第 57 批](01_research/phase_05/specialist_batch57/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch57.json) · [本轮证据索引](07_evidence/governance/autonomous_batch27.json)

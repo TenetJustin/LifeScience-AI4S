@@ -1,0 +1,301 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "research_payload_requests": 0,
+  "site_coordinate_records_retained": 0,
+  "sources": [
+    {
+      "id": "USGS_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5066/F70864KX",
+      "retrieved_utc": "2026-12-10T20:52:17.974620+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "metadata_bytes": 17427,
+      "metadata_sha256": "2c544f0db0bd988d92c7a416e634dfcd8cddc036f5ece0418ff018b9d90b775f",
+      "observed": {
+        "doi": "10.5066/f70864kx",
+        "titles": [
+          {
+            "title": "Metabolism estimates for 356 U.S. rivers (2007-2017)"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2018",
+            "dateType": "Issued"
+          }
+        ],
+        "version": null,
+        "rightsList": [],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1038/sdata.2018.292",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1002/lno.11154",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1002/lol2.10111",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://www.sciencebase.gov/catalog/item/59bff507e4b091459a5e0982",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "USGS_SCIENCEBASE",
+      "method": "GET",
+      "url": "https://www.sciencebase.gov/catalog/item/59bff507e4b091459a5e0982?format=json",
+      "retrieved_utc": "2026-12-10T20:52:17.975319+00:00",
+      "status": 403
+    },
+    {
+      "id": "USGS_DATA_CATALOG",
+      "method": "GET",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS:59bff507e4b091459a5e0982",
+      "retrieved_utc": "2026-12-10T20:52:17.975784+00:00",
+      "status": 403
+    },
+    {
+      "id": "USGS_ARTICLE_CROSSREF",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1038/sdata.2018.292",
+      "retrieved_utc": "2026-12-10T20:52:17.976146+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 27343,
+      "metadata_sha256": "9ea9e7afe0be8eeb5ddc2fae56111225032e6b2247a41aa65321d3da4177ba74",
+      "observed": {
+        "DOI": "10.1038/sdata.2018.292",
+        "title": [
+          "The metabolic regimes of 356 rivers in the United States"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              12,
+              11
+            ]
+          ]
+        },
+        "type": "journal-article",
+        "relation": {
+          "references": [
+            {
+              "id-type": "doi",
+              "id": "10.5066/F70864KX",
+              "asserted-by": "subject"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "USGS_AUTHOR_RECORDS",
+      "method": "GET",
+      "url": "https://www.nature.com/articles/sdata2018292",
+      "retrieved_utc": "2026-12-10T20:52:17.976688+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 415893,
+      "metadata_sha256": "1ed623459310c06ffbbdf774735f564a677215185a2d9ebcf1e4c9eca242031b",
+      "observed": {
+        "section_anchor": "Sec13",
+        "separate_author_dataset_link": true,
+        "author_record_groups": [
+          "3. Timeseries data",
+          "4. Model inputs",
+          "6. Model outputs",
+          "7. Model diagnostics",
+          "8. Metabolism estimates and predictors"
+        ]
+      }
+    },
+    {
+      "id": "NEON_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48443/03mj-t174",
+      "retrieved_utc": "2026-12-10T20:52:17.977761+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "metadata_bytes": 34490,
+      "metadata_sha256": "dba3c3b87c8da3caeca74242206adc06ea23f3cda372e11d7a18ed7bd13c9e02",
+      "observed": {
+        "doi": "10.48443/03mj-t174",
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "Water quality (DP1.20288.001)"
+          },
+          {
+            "lang": "en-US",
+            "title": "RELEASE-2025",
+            "titleType": "Subtitle"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2016-03-01/2024-06-30",
+            "dateType": "Collected",
+            "dateInformation": "Date range covering data collection dates in this release"
+          },
+          {
+            "date": "2025-01-28",
+            "dateType": "Issued",
+            "dateInformation": "Date that this release was published"
+          }
+        ],
+        "version": "RELEASE-2025",
+        "rightsList": [
+          {
+            "lang": "en-US",
+            "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0 1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [],
+        "url": "https://data.neonscience.org/data-products/DP1.20288.001/RELEASE-2025",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "NEON_RELEASE_PAGE",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP1.20288.001/RELEASE-2025",
+      "retrieved_utc": "2026-12-10T20:52:17.978164+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "metadata_bytes": 77134,
+      "metadata_sha256": "dd670239b27ba686b57fc98b71c16114d9df283b35da0bd3d3389cc2e6bb2f60",
+      "observed": {
+        "@type": "Dataset",
+        "identifier": "https://doi.org/10.48443/03mj-t174",
+        "name": "NEON (National Ecological Observatory Network) Water quality (DP1.20288.001), RELEASE-2025",
+        "version": "RELEASE-2025",
+        "license": "https://spdx.org/licenses/CC-BY-4.0",
+        "temporalCoverage": "2016-03/2024-06"
+      }
+    },
+    {
+      "id": "NEON_PRODUCT_API",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.20288.001",
+      "retrieved_utc": "2026-12-10T20:52:18.186751+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 430808,
+      "metadata_sha256": "9c1b641101fd611d6cfc1dccc02d5aa20f38b1c95d5796b953d09641563564c1",
+      "observed": {
+        "productCode": "DP1.20288.001",
+        "productName": "Water quality",
+        "format_label": "AIS Data Product Type",
+        "matched_release": {
+          "release": "RELEASE-2025",
+          "generationDate": "2025-01-29T00:07:30Z",
+          "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+          "productDoi": {
+            "generationDate": "2025-01-29T01:02:59Z",
+            "url": "https://doi.org/10.48443/03mj-t174"
+          }
+        }
+      }
+    },
+    {
+      "id": "NEON_RELEASE_API",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+      "retrieved_utc": "2026-12-10T20:52:18.265557+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 41578,
+      "metadata_sha256": "c1e6d6528bc2c4b004abfc7a4e5b166980d1c8fde62c5cc59e1476b4ebb0335b",
+      "observed": {
+        "release": "RELEASE-2025",
+        "generation_date": "2025-01-29T00:07:30Z",
+        "productCode": "DP1.20288.001",
+        "productDoi": "https://doi.org/10.48443/03mj-t174",
+        "observation_anchors": [
+          "In-situ, sensor-based measurements",
+          "specific conductance",
+          "dissolved oxygen",
+          "pH",
+          "turbidity"
+        ]
+      }
+    },
+    {
+      "id": "NEON_EFFECTIVE_NOTICE",
+      "method": "GET",
+      "url": "https://www.neonscience.org/impact/observatory-blog/logins-required-and-data-licensing-updated",
+      "retrieved_utc": "2026-12-10T20:52:18.296476+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "61792"
+      },
+      "metadata_bytes": 61792,
+      "metadata_sha256": "e136ccbf9fbb8975b0c1e67fdab6856d9281b22cb95e2027affc998ff4e1a16b",
+      "observed": {
+        "anchors": [
+          "June 30, 2026",
+          "sign in or use an API token to download NEON data",
+          "from a CC0 license to a Creative Commons Attribution 4.0 International (CC BY 4.0) license"
+        ]
+      }
+    },
+    {
+      "id": "NEON_PRIOR_COPIES",
+      "method": "GET",
+      "url": "https://www.neonscience.org/impact/observatory-blog/getting-started-what-new-users-should-know-about-neon-data",
+      "retrieved_utc": "2026-12-10T20:52:18.328964+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "74835"
+      },
+      "metadata_bytes": 74835,
+      "metadata_sha256": "503fa94975ea7c854cb913f13c6562c4a34cfb53c16e3c3556435b48da189d17",
+      "observed": {
+        "anchors": [
+          "Data downloaded before this change remain under the previous Creative Commons Zero (CC0) license"
+        ]
+      }
+    }
+  ]
+}

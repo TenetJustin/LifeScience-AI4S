@@ -1,0 +1,165 @@
+{
+  "task": "03.08",
+  "fixed_commit": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "recommendation": "partial",
+  "g2": "open",
+  "snapshots": [
+    {
+      "path": "02_taxonomy/phase_03/review/definitions.json",
+      "sha256": "19a4a0190f6ee8a36d2902fe02799224c90ddeacf45792c2d0cdde8af60c3eb6",
+      "version": "codex-review-1",
+      "nodes_by_track": {
+        "A": 310,
+        "E": 332
+      },
+      "aliases_field_present": 642,
+      "alias_owners": [
+        "A05.02.03",
+        "E01.07.04.03"
+      ],
+      "alias_rows": 4,
+      "alias_field_missing": [],
+      "unique_alias_forms": 2,
+      "cross_track_alias_forms": 2,
+      "alias_forms_also_preferred_by_different_node": 0,
+      "same_track_alias_conflict_ids": [],
+      "canonical_collisions_per_language": {
+        "zh": {
+          "cross_track_forms": 213,
+          "same_track_id_groups": []
+        },
+        "en": {
+          "cross_track_forms": 219,
+          "same_track_id_groups": [
+            [
+              "E01.10.03",
+              "E01.10.03.01"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+      "version": "m1-draft.1",
+      "nodes_by_track": {
+        "A": 312,
+        "E": 334
+      },
+      "aliases_field_present": 642,
+      "alias_owners": [
+        "A05.02.03",
+        "E01.07.04.03"
+      ],
+      "alias_rows": 4,
+      "alias_field_missing": [
+        "A03.02.04",
+        "A03.05",
+        "E01.05.03",
+        "E01.11"
+      ],
+      "unique_alias_forms": 2,
+      "cross_track_alias_forms": 2,
+      "alias_forms_also_preferred_by_different_node": 0,
+      "same_track_alias_conflict_ids": [],
+      "canonical_collisions_per_language": {
+        "zh": {
+          "cross_track_forms": 213,
+          "same_track_id_groups": []
+        },
+        "en": {
+          "cross_track_forms": 218,
+          "same_track_id_groups": [
+            [
+              "E01.10.03",
+              "E01.10.03.01"
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "source_receipts_checked": [
+    {
+      "id": "P03-A-NODES-JSON",
+      "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_a_nodes.json",
+      "locator": "taxonomy_a_nodes.json",
+      "sha256": "0da15a831e1cc675b7b1306feebe100ff097f9eedd10a0d668cf6ee8648a7c73"
+    },
+    {
+      "id": "P03-E-NODES-JSON",
+      "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_e_nodes.json",
+      "locator": "taxonomy_e_nodes.json",
+      "sha256": "26ed70b616de850e4c7c39d2bf459065fb8ff094321e0c229a28f86b9a9b66a5"
+    },
+    {
+      "id": "P03-REVISION-10",
+      "path": "07_evidence/phase_03/gpt_v1.0/boundary_revisions.csv",
+      "locator": "boundary_revisions.csv",
+      "sha256": "8a61080d62b131845c15cc2959be1cbe0e7ef8c00a7532743218a7c95cbf2997"
+    }
+  ],
+  "old_alias_rows_by_source_language": {
+    "en": 2,
+    "zh": 2
+  },
+  "retained_ids_with_candidate_label_changes": 18,
+  "changed_label_occurrences": 31,
+  "changed_label_occurrences_normalization_only": 1,
+  "changed_old_forms_indexed_as_current_aliases": 0,
+  "declared_term_level_accepted_synonym_evidence_in_alias_field": 0,
+  "sample_alias_role_checks": {
+    "preferred_english_homograph": {
+      "form": "Taxonomy and Systematics",
+      "ids": [
+        "A06.01",
+        "E02.01.01"
+      ],
+      "crosswalk_row_present": false,
+      "decision": "track_qualified_discovery_only"
+    },
+    "conditional_scope_example": {
+      "form": "Landscape and spatial ecology",
+      "ids": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ],
+      "recorded_candidate_relation": "equivalent",
+      "independent_mapping_scope": "phase03_conditional_carried",
+      "scope_evidence": "02_taxonomy/science_review/g2_batch21/README.md"
+    },
+    "broader_authority_context": {
+      "form": "Ecology",
+      "authority_endpoint": "ANZSRC-FOR:3103",
+      "relation_recorded": "related",
+      "source_location": "Table 3 row 144 / 3103 / definition in Table 4",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "official_url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+      "external_source_refetched": false
+    },
+    "historical_alias_collision": {
+      "ids": [
+        "A05.02.03",
+        "E01.07.04.03"
+      ],
+      "m1_disposition": "hold",
+      "relation_assigned": false,
+      "scientific_conflict_path": "02_taxonomy/phase_03/review/conflict_register.json",
+      "scientific_conflict_pointer": "/items/3",
+      "issue_id": "S04"
+    }
+  },
+  "explorer_data": {
+    "path": "10_prototype/taxonomy_explorer/index.html",
+    "embedded_rows": 642,
+    "alias_occurrences": 4,
+    "source_preserved": true,
+    "scope": "offline HTML data binding"
+  },
+  "synthetic_checks": {
+    "fullwidth_and_case_normalization": "passed",
+    "same_lexeme_keeps_multiple_owners": "passed",
+    "old_code_not_a_lexical_label": "passed"
+  }
+}

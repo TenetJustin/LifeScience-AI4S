@@ -1,0 +1,50 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "scope": "fixed public publisher article and archive metadata only",
+  "sources": [
+    {
+      "source_id": "PLOS-MUR",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973",
+      "status_code": 200,
+      "effective_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973",
+      "edition": "PLOS ONE DOI 10.1371/journal.pone.0157973, 2016-07-20",
+      "retrieval_completed_file_mtime": "2026-12-11T04:49:13+08:00",
+      "bytes": 418265,
+      "sha256": "15625d45fbb70869af4a6e6467b61ba0c2af05919ed3ecf8cb6495bfd3c92a42",
+      "cache_name": "phase05_b56_murusraptor.html"
+    },
+    {
+      "source_id": "FIGSHARE-KWG",
+      "url": "https://api.figshare.com/v2/articles/28422698/versions/1",
+      "status_code": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/28422698/versions/1",
+      "edition": "Figshare version 1 DOI 10.6084/m9.figshare.28422698.v1",
+      "retrieval_completed_file_mtime": "2026-12-11T04:49:48+08:00",
+      "bytes": 3649,
+      "sha256": "c3b12e6730bbc5792112241e60ba1afc3843ad453986c3a777abb0b527ddc04c",
+      "cache_name": "phase05_b56_seed_metadata.json"
+    },
+    {
+      "source_id": "NATURE-SYN",
+      "url": "https://www.nature.com/articles/s41598-026-53133-y",
+      "status_code": 200,
+      "effective_url": "https://www.nature.com/articles/s41598-026-53133-y",
+      "edition": "Scientific Reports version of record 10.1038/s41598-026-53133-y, 2026-05-15",
+      "response_url_had_transient_cookie_query_omitted": true,
+      "retrieval_completed_file_mtime": "2026-12-11T04:51:22+08:00",
+      "bytes": 593083,
+      "sha256": "69bc4ddc3892adb8a279b77ab4586711760f1e5ae78e055a6b0c0dfd259780d3",
+      "cache_name": "phase05_b56_synapsid_nature.html"
+    }
+  ],
+  "anchors": [
+    {"id": "B56-MUR-ID", "source_id": "PLOS-MUR", "locator": "citation_doi", "nearby_text": "10.1371/journal.pone.0157973", "supports": "确切论文版本，不视为数据发行号。"},
+    {"id": "B56-MUR-TYPE", "source_id": "PLOS-MUR", "locator": "sec009", "nearby_text": "MCF-PVPH-411", "supports": "同一原文的正模编号。"},
+    {"id": "B56-MUR-FORMATION", "source_id": "PLOS-MUR", "locator": "article1.front1.article-meta1.abstract1.p1", "nearby_text": "Sierra Barrosa Formation (Turonian-Coniacian)", "supports": "报告地层及阶范围。"},
+    {"id": "B56-MUR-BOUND", "source_id": "PLOS-MUR", "locator": "Data Availability:", "nearby_text": "All relevant data are within the paper and its Supporting Information files.", "supports": "作者的数据存放声明，未取得附件或独立文件内容。"},
+    {"id": "B56-KWG-ID", "source_id": "FIGSHARE-KWG", "locator": "doi,version,defined_type_name", "nearby_text": "10.6084/m9.figshare.28422698.v1", "supports": "有明确 Dataset 发布 v1。"},
+    {"id": "B56-KWG-DIST", "source_id": "FIGSHARE-KWG", "locator": "files length", "nearby_text": "1", "supports": "元数据列一个分发条目，不能推出图谱中事实关系及同一用途。"},
+    {"id": "B56-SYN-ID", "source_id": "NATURE-SYN", "locator": "citation_doi", "nearby_text": "10.1038/s41598-026-53133-y", "supports": "确切论文版本。"},
+    {"id": "B56-SYN-CONSENSUS", "source_id": "NATURE-SYN", "locator": "Sec7", "nearby_text": "mean patristic distances", "supports": "作者以树样本的平均路径距离形成共识，证据范围为其聚合运用。"}
+  ]
+}

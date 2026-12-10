@@ -1,0 +1,82 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "task": "06.01",
+  "scope": "preparatory_comparison_of_existing_classification_documentation_and_hierarchy_examples",
+  "g2": "open",
+  "published_project_classification_codes": 0,
+  "explicit_phased_design_dependency": {
+    "phase_06": [
+      "03",
+      "05"
+    ],
+    "release_gate": "G2"
+  },
+  "source_documents_checked": 3,
+  "recorded_source_locators": 13,
+  "current_document_same_bytes_as_registered_copy": {
+    "LOC-LCC-Q-OUTLINE": true,
+    "NCBI-TAXDUMP-FORMAT": true
+  },
+  "available_raw_sources_replayed": 3,
+  "fixed_normalized_parent_examples": [
+    {
+      "system": "CLC",
+      "child": "Q1",
+      "parent": "Q",
+      "has_literal_prefix": true,
+      "evidence_id": "CLC-FUDAN",
+      "locator": "第五版类目简表 / Q1"
+    },
+    {
+      "system": "CLC",
+      "child": "Q94",
+      "parent": "Q",
+      "has_literal_prefix": true,
+      "evidence_id": "CLC-FUDAN",
+      "locator": "第五版类目简表 / Q94"
+    },
+    {
+      "system": "LCC",
+      "child": "QH",
+      "parent": "Q",
+      "has_literal_prefix": true,
+      "evidence_id": "LCC-OUTLINE-Q",
+      "locator": "PDF page 1 / Subclass QH"
+    },
+    {
+      "system": "LCC",
+      "child": "QK",
+      "parent": "Q",
+      "has_literal_prefix": true,
+      "evidence_id": "LCC-OUTLINE-Q",
+      "locator": "PDF page 1 / Subclass QK"
+    },
+    {
+      "system": "NCBI-TAXONOMY",
+      "child": "3702",
+      "parent": "3701",
+      "has_literal_prefix": false,
+      "evidence_id": "NCBI-TAXONOMY-LINEAGES",
+      "locator": "reports[].taxonomy.tax_id=3702 / last parents entry=3701"
+    },
+    {
+      "system": "NCBI-TAXONOMY",
+      "child": "9606",
+      "parent": "9605",
+      "has_literal_prefix": false,
+      "evidence_id": "NCBI-TAXONOMY-LINEAGES",
+      "locator": "reports[].taxonomy.tax_id=9606 / last parents entry=9605"
+    }
+  ],
+  "counterexamples": [
+    "cross_namespace_equal_Q_has_different_meaning",
+    "taxonomical_parent_id_not_recoverable_by_string_prefix"
+  ],
+  "input_sha256": {
+    "TASK_TRACKER.json": "3c77d3d694ad019950eb3b46457ab27e8c134cadca6374dcd78c9e70dd9a1200",
+    "04_standards/m1/formal_classification_registry.json": "8a40d227d31cbb63241cfe7d8230677a5ac889f05c178ebe2ddcdd8176756ca0",
+    "07_evidence/evidence_registry.json": "67ed2e6f7da63055b4f7e104d35207d5ada51f2bab03ddb4bb0c77414ce8736d",
+    "01_research/classification_standards/normalized/nodes.jsonl.gz": "383e01a159c91c02343c7b8370f94b8a1ef5c91546f42a6c3ae82e35c66fb6d6",
+    "01_research/classification_standards/normalized/edges.jsonl.gz": "de0222751122e403b431f3ddf953825c41d55d5401e9b9a33bdd544b7c4ab62a"
+  }
+}

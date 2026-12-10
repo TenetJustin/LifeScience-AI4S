@@ -495,7 +495,12 @@
         "07_evidence/evidence_registry.json",
         "12_logs/codex_execution/acquisition",
         "01_research/classification_standards/GB_AMENDMENTS.json",
-        "01_research/classification_standards/PHASE_01_COMPLETENESS.md"
+        "01_research/classification_standards/PHASE_01_COMPLETENESS.md",
+        "11_validation/audit_reports/authority_source_acceptance_next/README.md",
+        "11_validation/audit_reports/authority_source_acceptance_next/scope_matrix.json",
+        "11_validation/audit_reports/authority_source_acceptance_next/source_observations.json",
+        "11_validation/audit_reports/authority_source_acceptance_next/verification.json",
+        "11_validation/audit_reports/authority_source_acceptance_next/verify.py"
       ],
       "evidence_ids": [
         "GB-2009",
@@ -995,7 +1000,11 @@
       "execution_log": "12_logs/codex_execution/phase_03/03.08.md",
       "outputs": [
         "02_taxonomy/phase_03/review/definitions.json",
-        "02_taxonomy/phase_03/review/conflict_register.json"
+        "02_taxonomy/phase_03/review/conflict_register.json",
+        "11_validation/audit_reports/taxonomy_alias_acceptance_next/README.md",
+        "11_validation/audit_reports/taxonomy_alias_acceptance_next/history_name_lineage.json",
+        "11_validation/audit_reports/taxonomy_alias_acceptance_next/verification.json",
+        "11_validation/audit_reports/taxonomy_alias_acceptance_next/verify.py"
       ],
       "evidence_ids": [
         "P03-A-NODES-JSON",
@@ -1584,10 +1593,16 @@
       "title": "研究图书分类号及生物分类编码的设计逻辑",
       "owner": "GPT",
       "phase": "06",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/classification_notation_research_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/classification_notation_research_next/README.md",
+        "11_validation/audit_reports/classification_notation_research_next/source_receipts.json",
+        "11_validation/audit_reports/classification_notation_research_next/source_replay.json",
+        "11_validation/audit_reports/classification_notation_research_next/verification.json",
+        "11_validation/audit_reports/classification_notation_research_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -4238,7 +4253,8 @@
         "02_taxonomy/science_review/g2_batch30/verification.json",
         "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
         "02_taxonomy/science_review/g2_batch31/verification.json",
-        "11_validation/audit_reports/parent_child_scope_next/verification.json"
+        "11_validation/audit_reports/parent_child_scope_next/verification.json",
+        "02_taxonomy/science_review/g2_batch32/verification.json"
       ]
     },
     {
@@ -4280,7 +4296,8 @@
         "02_taxonomy/science_review/g2_batch30/verification.json",
         "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
         "02_taxonomy/science_review/g2_batch31/verification.json",
-        "11_validation/audit_reports/parent_child_scope_next/verification.json"
+        "11_validation/audit_reports/parent_child_scope_next/verification.json",
+        "02_taxonomy/science_review/g2_batch32/verification.json"
       ]
     },
     {
@@ -4311,7 +4328,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch24/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch25/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch26/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch27/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch27/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch28/verification.json"
       ]
     },
     {
@@ -4349,7 +4367,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch51.json",
         "11_validation/audit_reports/g2_scope_coverage_batch53.json",
         "11_validation/audit_reports/g2_scope_coverage_batch55.json",
-        "11_validation/audit_reports/g2_type_observation_overlap_next/verification.json"
+        "11_validation/audit_reports/g2_type_observation_overlap_next/verification.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch57.json"
       ]
     },
     {
@@ -4924,6 +4943,24 @@
       "phase05_remaining_scope_reviews": 204,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch55.json",
       "evidence_index": "07_evidence/governance/autonomous_batch26.json"
+    },
+    "twenty_seventh_goal_continuation": {
+      "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+      "completed_task_ids": [],
+      "partial_task_ids": [
+        "01.09",
+        "03.08",
+        "06.01"
+      ],
+      "authority_source_acceptance_recheck": "11_validation/audit_reports/authority_source_acceptance_next/verification.json",
+      "historical_name_acceptance_recheck": "11_validation/audit_reports/taxonomy_alias_acceptance_next/verification.json",
+      "classification_notation_research": "11_validation/audit_reports/classification_notation_research_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch32/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch28/verification.json",
+      "new_phase05_scope_reviews": 1,
+      "phase05_remaining_scope_reviews": 203,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch57.json",
+      "evidence_index": "07_evidence/governance/autonomous_batch27.json"
     }
   }
 }
