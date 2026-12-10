@@ -1,0 +1,135 @@
+{
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "coverage_topic": "跨人、动物和环境的 One Health",
+  "rule_id": "M1-R02",
+  "rule_status": "retain_and_clarify_candidate",
+  "rule_clarifications": [
+    "先确定直接科学结果和可独立定位的交付范围，再按每轨分配主路径。One Health 只作跨部门候选标签，未凭标签增加一级分类或自动转换主分类。",
+    "附标签时须在所审范围内识别涉及至少两个部门的明确科学或管理问题，并记录可复原的共同分析、分层或关联证据。第二部门可以是具有明确科学作用的生态系统服务或管理目标，两部门不必赢得同等篇幅或具有同种结果。",
+    "单个气象协变量、调查人员参与、同门户并列或仅存在同名字段都不足以证明跨部门问题与科学关联。时间、空间、观测单位和关系的性质应明确。联合问题确有证据而主交付不可判定时保留标签候选和主归待审。"
+  ],
+  "human_health_crosswalk": {
+    "row": 153,
+    "pair": ["A07.09.03", "E03.05.02.01"],
+    "status": "conditional_same_scope",
+    "scope": "直接交付人群环境暴露或治理情景与健康结果的关系。生态或环境源记录另判。对照证据不支持全量等价或自动跨轨转换。"
+  },
+  "verified_manifestations": [
+    {
+      "registration_id": "8318810",
+      "record_doi": "10.5281/zenodo.8318810",
+      "concept_doi": "10.5281/zenodo.8318809",
+      "resource_type_general": "PeerReview",
+      "record_version_field": null,
+      "kind": "accepted_manuscript",
+      "file_extension": "docx",
+      "sources": ["TREE_ZENODO_8318810", "TREE_DATACITE_8318810"]
+    },
+    {
+      "registration_id": "8318901",
+      "record_doi": "10.5281/zenodo.8318901",
+      "concept_doi": "10.5281/zenodo.8318809",
+      "resource_type_general": "PeerReview",
+      "record_version_field": null,
+      "kind": "accepted_manuscript",
+      "file_extension": "pdf",
+      "sources": ["TREE_ZENODO_8318901", "TREE_DATACITE_8318901"]
+    }
+  ],
+  "cases": [
+    {
+      "id": "OH-EU-URBAN-TREES-HEALTH",
+      "kind": "author_reported_question_and_result",
+      "source_ids": ["TREE_COOLING_LSHTM", "TREE_COOLING_CROSSREF", "WHO_OH_JOINT"],
+      "units": "欧洲城市网格及人口聚合结果",
+      "primary_output": "human_exposure_health",
+      "joint_domain_question": true,
+      "traceable_link": true,
+      "result_provenance": "modelled_health_impact_with_green_infrastructure_scenario",
+      "one_health_tag": "eligible_candidate",
+      "primary_paths": ["A07.09.03", "E03.05.02.01"],
+      "disposition": "public_health_candidate",
+      "finding": "论文按城市树冠覆盖变化的绿化情景估计人群热相关死亡，结合的是明确的城市绿色基础设施与公共卫生问题。所判对象是论文所述人群健康结果，树冠及温度输入各保留其来源。模型反事实估计不同于实测新增绿化后的死亡变化。独立科学数据发布物、数据版本和数据许可未确认。"
+    },
+    {
+      "id": "OH-EU-2022-TEMPERATURE-MORTALITY",
+      "kind": "published_primary_research",
+      "source_ids": ["HEAT_MORTALITY_JOURNAL"],
+      "units": "欧洲汇总区域及分层时间序列",
+      "primary_output": "human_exposure_health",
+      "joint_domain_question": false,
+      "traceable_link": true,
+      "result_provenance": "modelled_mortality_attribution_from_ambient_temperature_and_death_records",
+      "one_health_tag": "not_supported_in_reviewed_scope",
+      "primary_paths": ["A07.09.03", "E03.05.02.01"],
+      "disposition": "public_health_candidate",
+      "finding": "原论文估计区域温度与人群死亡的关系。在已检查的主要结果中，环境信息是气象暴露；未见动物、植物或生态系统健康或管理作为明确交叉对象。保留环境卫生范围，单凭链接的气象数据不提 One Health 标签。"
+    },
+    {
+      "id": "OH-NYC-TREE-CENSUS-2015",
+      "kind": "published_dataset_metadata",
+      "source_ids": ["NYC_TREE_META"],
+      "units": "纽约市街道单株树木",
+      "primary_output": "species_spatial_occurrence",
+      "joint_domain_question": false,
+      "traceable_link": false,
+      "result_provenance": "described_tree_inventory_per_observed_location",
+      "one_health_tag": "not_supported_in_reviewed_scope",
+      "primary_paths": ["A06.03.03", "E02.02.01.03"],
+      "disposition": "ecology_occurrence_candidate",
+      "finding": "NYC DPR 专属记录 uvpi-gqnh 的字段字典确认物种、位置和树木状况。树木健康是树木属性，志愿者是采集者。未核到人体健康结果或与其他部门数据的关联。此处审的是历史清查资产所描述的物种空间发生，未下载记录来推断全城分布。"
+    },
+    {
+      "id": "OH-SAME-PORTAL-NO-ANALYSIS",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "units": "人群报表与生态报表各自单位",
+      "primary_output": null,
+      "joint_domain_question": false,
+      "traceable_link": false,
+      "result_provenance": "bundled_catalogue_entries",
+      "one_health_tag": "not_supported_in_reviewed_scope",
+      "primary_paths": [],
+      "disposition": "review_independent_components",
+      "finding": "同门户偶然并列生态观测与人群记录，无共同科学问题或联结，不将门户主页编目为数据集。"
+    },
+    {
+      "id": "OH-GEOCODE-WRONG-TIME",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "units": "共用地理码的不同测量时段和统计粒度",
+      "primary_output": "human_exposure_health",
+      "joint_domain_question": true,
+      "traceable_link": false,
+      "result_provenance": "mismatched_join_proposal",
+      "one_health_tag": "hold_traceable_link",
+      "primary_paths": ["A07.09.03", "E03.05.02.01"],
+      "disposition": "public_health_candidate",
+      "finding": "原主要交付已确认是人群暴露健康分析。另提出跨部门关系但合并粒度和时间缺依据，标签暂缓，保留已确认的健康内容。"
+    },
+    {
+      "id": "OH-INSEPARABLE-BALANCED",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "units": "同时间空间单位可追溯的多个部门结果",
+      "primary_output": null,
+      "joint_domain_question": true,
+      "traceable_link": true,
+      "result_provenance": "linked_indivisible_report_without_dominant_output",
+      "one_health_tag": "eligible_candidate",
+      "primary_paths": [],
+      "disposition": "hold_primary_assignment",
+      "finding": "跨部门证据及标签条件成立，原输出无优先主语且无法拆出独立组件，保留主分类冲突待审。"
+    }
+  ],
+  "unresolved": [
+    "缺独立发表且可固定版本的城市绿化—人群健康科学结果数据，保留论文范围判定。",
+    "缺主交付不可拆分并跨多部门平衡结果的真实数据发布反例。本批该边界仅通过合成复验。",
+    "继续针对跨部门证据、推断与观测字段、数据许可和引用关系作逐资产核验。"
+  ],
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "automatic_conversion": false
+}

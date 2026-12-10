@@ -1,0 +1,176 @@
+{
+  "sources": {
+    "DC47-REL": {
+      "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/relationType/",
+      "effective_url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/relationType/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:01+00:00",
+      "sha256": "45f31790f7939147fa7d3eb2be8f64b9825d535edeeb8d4dcdd423525b01a850",
+      "bytes": 45685,
+      "edition": "DataCite Metadata Schema 4.7 Appendix 1",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "anchors": [
+          {
+            "locator": "#cites",
+            "text": "Indicates that A includes B in a citation"
+          },
+          {
+            "locator": "#iscitedby",
+            "text": "Indicates that B includes A in a citation"
+          },
+          {
+            "locator": "#references",
+            "text": "Indicates B is used as a source of information for A"
+          },
+          {
+            "locator": "#isreferencedby",
+            "text": "Indicates A is used as a source of information by B"
+          },
+          {
+            "locator": "#issupplementto",
+            "text": "Indicates that A is a supplement to B"
+          }
+        ]
+      }
+    },
+    "DCAT3": {
+      "url": "https://www.w3.org/TR/vocab-dcat-3/",
+      "effective_url": "https://www.w3.org/TR/vocab-dcat-3/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:02+00:00",
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+      "bytes": 664822,
+      "edition": "DCAT 3, W3C Recommendation 2024-08-22",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "anchors": [
+          {
+            "locator": "#Property:resource_is_referenced_by",
+            "text": "publications) that cite or point to the dataset"
+          },
+          {
+            "locator": "#Property:resource_qualified_relation",
+            "text": "Link to a description of a relationship with another resource"
+          }
+        ]
+      }
+    },
+    "PROVO": {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "effective_url": "https://www.w3.org/TR/prov-o/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:02+00:00",
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "bytes": 464179,
+      "edition": "PROV-O, W3C Recommendation 2013-04-30",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "anchors": [
+          {
+            "locator": "#wasDerivedFrom",
+            "text": "A derivation is a transformation of one entity into another."
+          }
+        ]
+      }
+    },
+    "ON-1": {
+      "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/dataset_description.json",
+      "effective_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000001/1.0.0/dataset_description.json",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:01+00:00",
+      "sha256": "082f6097dffc2343224238821fae6d6a4e17790b7b4a2bcfddce52852b52c2b5",
+      "bytes": 615,
+      "edition": "OpenNeuro ds000001 fixed Git tag 1.0.0",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "asset_identifier": "10.18112/openneuro.ds000001.v1.0.0",
+        "publication_doi": "10.3389/fnins.2012.00080",
+        "locators": [
+          "/DatasetDOI",
+          "/ReferencesAndLinks/0"
+        ]
+      }
+    },
+    "EBI-1": {
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+      "effective_url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:18:23+00:00",
+      "sha256": "a032a92f4c43204bd4c23b10956e6b4e11882988c5baa8cf38ef08af4343644b",
+      "bytes": 34192,
+      "edition": "Accession E-MTAB-6967, official metadata snapshot",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "asset_identifier": "E-MTAB-6967",
+        "publication_doi": "10.1038/s41586-019-0933-9",
+        "locators": [
+          "/accno",
+          "/section/subsections/5/attributes/2/value"
+        ]
+      }
+    },
+    "CR-ON": {
+      "url": "https://api.crossref.org/works/10.3389/fnins.2012.00080",
+      "effective_url": "https://api.crossref.org/works/10.3389/fnins.2012.00080",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:02+00:00",
+      "sha256": "aed15d47c16d2909884ec8a2f0b11316b40e3c537e1a53b7ff75d3c555ed3902",
+      "bytes": 2165,
+      "edition": "Crossref deposited work, DOI 10.3389/fnins.2012.00080",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "doi": "10.3389/fnins.2012.00080",
+        "type": "journal-article",
+        "title": "Decreasing Ventromedial Prefrontal Cortex Activity During Sequential Risk-Taking: An fMRI Investigation of the Balloon Analog Risk Task",
+        "locators": [
+          "/message/DOI",
+          "/message/type",
+          "/message/title/0"
+        ]
+      }
+    },
+    "CR-EBI": {
+      "url": "https://api.crossref.org/works/10.1038/s41586-019-0933-9",
+      "effective_url": "https://api.crossref.org/works/10.1038/s41586-019-0933-9",
+      "status": 200,
+      "retrieved_at": "2026-12-10T16:19:02+00:00",
+      "sha256": "088fb11487bb0fb3cb09b9bc284e18331bc690685fe1ef20f7cc68152e07e6bb",
+      "bytes": 25685,
+      "edition": "Crossref deposited work, DOI 10.1038/s41586-019-0933-9",
+      "exit_code": 0,
+      "error": null,
+      "observed": {
+        "doi": "10.1038/s41586-019-0933-9",
+        "type": "journal-article",
+        "title": "A single-cell molecular map of mouse gastrulation and early organogenesis",
+        "locators": [
+          "/message/DOI",
+          "/message/type",
+          "/message/title/0"
+        ]
+      }
+    }
+  },
+  "repeat_attempts": [
+    {
+      "source": "EBI-1",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+      "effective_url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967",
+      "status": 0,
+      "retrieved_at": "2026-12-10T16:19:32+00:00",
+      "sha256": null,
+      "bytes": 0,
+      "edition": "Accession E-MTAB-6967, official metadata snapshot",
+      "exit_code": 28,
+      "error": "curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 15003 milliseconds with 0 bytes received",
+      "observation": "第二轮采集两次读取超时；先前相同官方地址成功的回执保留。"
+    }
+  ]
+}

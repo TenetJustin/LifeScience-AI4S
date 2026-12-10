@@ -1,0 +1,264 @@
+{
+  "sources": [
+    {
+      "id": "WHO_OH_JOINT",
+      "requested_url": "https://www.who.int/news/item/01-12-2021-tripartite-and-unep-support-ohhlep-s-definition-of-one-health",
+      "retrieved_utc": "2026-12-10T16:18:26.527905+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.who.int/news/item/01-12-2021-tripartite-and-unep-support-ohhlep-s-definition-of-one-health",
+      "sha256": "097c91e87495d0822d34b797bff41eb2242bf38401ec453f2ec760d85b21898d",
+      "bytes": 202690,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "WHO、FAO、OIE（现 WOAH）、UNEP 联合声明",
+      "version_or_snapshot": "2021-12-01",
+      "locator": "Joint statement，OHHLEP 工作定义及图解",
+      "scope": "说明 One Health 的整合和部门关联。源文未规定 LifeScience-AI4S 逐资产标签测试。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "TREE_COOLING_DOI",
+      "requested_url": "https://doi.org/10.1016/S0140-6736(22)02585-5",
+      "retrieved_utc": "2026-12-10T16:18:26.529615+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "publisher": "Lancet DOI 路由",
+      "version_or_snapshot": null,
+      "locator": "DOI 路由尝试",
+      "scope": "环境隧道返回 403，改用 Crossref 登记和著者存本。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "NYC_TREE_META",
+      "requested_url": "https://data.cityofnewyork.us/api/views/uvpi-gqnh.json",
+      "retrieved_utc": "2026-12-10T16:18:26.530633+00:00",
+      "http_status": 200,
+      "effective_url": "https://data.cityofnewyork.us/api/views/uvpi-gqnh.json",
+      "sha256": "7f182968e0f40bca427a09f0764c583920ec2c79ff5b62ebbb266e711807f27b",
+      "bytes": 70282,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "NYC DPR / NYC Open Data",
+      "version_or_snapshot": "uvpi-gqnh，2015 年名义清查；API 访问快照",
+      "locator": "id、name、description、columns、publicationStage、rowsUpdatedAt",
+      "scope": "元数据确认已发布的单株历史清查，有树木位置、物种和状况，无人体结局。rowsUpdatedAt 是平台更新时间，未据此断言发布版本或许可。",
+      "used_for_adjudication": true,
+      "observed": {
+        "id": "uvpi-gqnh",
+        "asset_type": "dataset",
+        "publication_stage": "published",
+        "rows_updated_at_unix": 1507124486,
+        "license_id": null,
+        "tracked_field_names": [
+          "health",
+          "latitude",
+          "longitude",
+          "spc_latin",
+          "tree_id"
+        ]
+      }
+    },
+    {
+      "id": "HEAT_MORTALITY_JOURNAL",
+      "requested_url": "https://www.nature.com/articles/s41591-023-02419-z",
+      "retrieved_utc": "2026-12-10T16:18:26.543066+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41591-023-02419-z?error=cookies_not_supported&code=32dcc9c7-ca34-42d8-a866-46f1c3680477",
+      "sha256": "85c821135be2b50c984b36ed39e6da894843513c3bbaddea98fb87c1c00a6777",
+      "bytes": 456316,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "Springer Nature",
+      "version_or_snapshot": "10.1038/s41591-023-02419-z",
+      "locator": "Abstract 和 Association between temperature and mortality",
+      "scope": "核对欧洲区域温度与死亡归因，不能用归因模型的气象输入代替跨部门生态目标。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "TREE_COOLING_PUBMED",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/36736300/",
+      "retrieved_utc": "2026-12-10T16:18:49.030803+00:00",
+      "http_status": 203,
+      "effective_url": "https://pubmed.ncbi.nlm.nih.gov/36736300/",
+      "sha256": "5f2f64a0a5cea36d9162be5c988332f283b5b4445c212a910e69c94eaee57081",
+      "bytes": 5590,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": null,
+      "locator": "候选 PMID 36736300 网页",
+      "scope": "网页 HTTP 203，未用于判定。后续 NLM API 表明该 PMID 属另一个题名。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "TREE_COOLING_EUROPEPMC",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2FS0140-6736%2822%2902585-5&format=json&resultType=core&pageSize=2",
+      "retrieved_utc": "2026-12-10T16:18:49.031445+00:00",
+      "error": "The read operation timed out",
+      "publisher": "Europe PMC",
+      "version_or_snapshot": null,
+      "locator": "目标 DOI 检索",
+      "scope": "当次调用超时，已替换为接受稿和 DOI 登记。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "WHO_FACT_SHEET",
+      "requested_url": "https://www.who.int/news-room/fact-sheets/detail/one-health",
+      "retrieved_utc": "2026-12-10T16:18:49.033034+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.who.int/news-room/fact-sheets/detail/one-health",
+      "sha256": "14c4f22da2e5b88ee418ad46c531cec2c3133c0b07f5a8ad6402d6436af82eb2",
+      "bytes": 213615,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "WHO",
+      "version_or_snapshot": "访问快照",
+      "locator": "Overview / One Health 工作定义",
+      "scope": "与旧证据 M1-WHO-OH 对照，验证部门协同语境。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "TREE_COOLING_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36736300&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:19:17.487258+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36736300&retmode=xml",
+      "sha256": "b8186e73c6f9e0bcea3aec4859b8d154249238089bfa3f67d5f547aa1b9ca04e",
+      "bytes": 37193,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM Entrez",
+      "version_or_snapshot": null,
+      "locator": "候选 PMID 36736300 的 ArticleTitle 与 PMID",
+      "scope": "HTTP 200，但题名和 DOI 不符合目标，拒作支持材料。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "TREE_COOLING_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1016/S0140-6736(22)02585-5",
+      "retrieved_utc": "2026-12-10T16:19:17.488340+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1016/S0140-6736(22)02585-5",
+      "sha256": "328fd941d8acf8130bc8e5bda10b09e5cce36f082e2d4aa4f971e7f67ee7338b",
+      "bytes": 28149,
+      "content_type": "application/json",
+      "publisher": "Crossref，出版方登记",
+      "version_or_snapshot": "10.1016/S0140-6736(22)02585-5",
+      "locator": "message.DOI、message.title、message.type",
+      "scope": "期刊论文正式 DOI 题录。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "TREE_COOLING_LSHTM",
+      "requested_url": "https://researchonline.lshtm.ac.uk/id/eprint/4668939/",
+      "retrieved_utc": "2026-12-10T16:19:49.935507+00:00",
+      "http_status": 200,
+      "effective_url": "https://researchonline.lshtm.ac.uk/id/eprint/4668939/",
+      "sha256": "befb044a82a42ab48eab1a8e5c2d889e0b0344c1273cc819edcdf2eddc38bdbf",
+      "bytes": 63450,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "London School of Hygiene & Tropical Medicine 作者存本",
+      "version_or_snapshot": "Eprint 4668939，作者接受稿",
+      "locator": "Abstract / Background, Methods；Accepted Version 文件类型及标注",
+      "scope": "明确树冠变化情景、人群死亡主要结果和分析范围。接受稿文件旁显示 CC BY-NC-ND 4.0，非底层数据许可。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "TREE_ZENODO_8318810",
+      "requested_url": "https://zenodo.org/api/records/8318810",
+      "retrieved_utc": "2026-12-10T16:19:49.936338+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/api/records/8318810",
+      "sha256": "99dac2c38b60ee5c780df6d6ad0304b9745679cc81e76f2e8255ee344c4926f0",
+      "bytes": 4412,
+      "content_type": "application/json",
+      "publisher": "Zenodo",
+      "version_or_snapshot": "10.5281/zenodo.8318810",
+      "locator": "metadata.resource_type、metadata.description、files、概念/记录 DOI",
+      "scope": "注册内容是接受稿，文件清单旁记 CC BY 4.0；未取得许可适用于任何底层数据的证据。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5281/zenodo.8318810",
+        "concept_doi": "10.5281/zenodo.8318809",
+        "resource_type": "publication",
+        "resource_subtype": "peerreview",
+        "version": null,
+        "license_id": "cc-by-4.0",
+        "file_extensions": [
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "TREE_ZENODO_8318901",
+      "requested_url": "https://zenodo.org/api/records/8318901",
+      "retrieved_utc": "2026-12-10T16:19:49.936941+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/api/records/8318901",
+      "sha256": "13f03f25f396f6058ce21a4faa9c143ceb6b36a7cc7a2f3692e12e305626e50b",
+      "bytes": 5787,
+      "content_type": "application/json",
+      "publisher": "Zenodo",
+      "version_or_snapshot": "10.5281/zenodo.8318901",
+      "locator": "metadata.resource_type、metadata.description、files、概念/记录 DOI",
+      "scope": "注册内容是接受稿，文件清单旁记 CC BY 4.0；未取得许可适用于任何底层数据的证据。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5281/zenodo.8318901",
+        "concept_doi": "10.5281/zenodo.8318809",
+        "resource_type": "publication",
+        "resource_subtype": "peerreview",
+        "version": null,
+        "license_id": "cc-by-4.0",
+        "file_extensions": [
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "TREE_DATACITE_8318810",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.8318810",
+      "retrieved_utc": "2026-12-10T16:19:49.937771+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.8318810",
+      "sha256": "4335200b6c6dbdab6175a62b1ffae6f6049d86a9584be9270a8afcb3ad7c53b7",
+      "bytes": 8572,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite",
+      "version_or_snapshot": "10.5281/zenodo.8318810",
+      "locator": "attributes.types、relatedIdentifiers、rightsList、version",
+      "scope": "类型 PeerReview，版本字段缺省，关系指向共用概念 DOI。许可字段仅针对对应存档。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5281/zenodo.8318810",
+        "is_version_of": [
+          "10.5281/zenodo.8318809"
+        ],
+        "resource_type_general": "PeerReview",
+        "version": null,
+        "rights_ids": [
+          "cc-by-4.0"
+        ]
+      }
+    },
+    {
+      "id": "TREE_DATACITE_8318901",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.8318901",
+      "retrieved_utc": "2026-12-10T16:19:49.938494+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.8318901",
+      "sha256": "32439e88147de7d22e16f5ac19892ee68ea985114ad59b9ccf576c3effc4ae71",
+      "bytes": 10255,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite",
+      "version_or_snapshot": "10.5281/zenodo.8318901",
+      "locator": "attributes.types、relatedIdentifiers、rightsList、version",
+      "scope": "类型 PeerReview，版本字段缺省，关系指向共用概念 DOI。许可字段仅针对对应存档。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5281/zenodo.8318901",
+        "is_version_of": [
+          "10.5281/zenodo.8318809"
+        ],
+        "resource_type_general": "PeerReview",
+        "version": null,
+        "rights_ids": [
+          "cc-by-4.0"
+        ]
+      }
+    }
+  ]
+}

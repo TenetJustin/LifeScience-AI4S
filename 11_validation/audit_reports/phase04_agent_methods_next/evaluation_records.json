@@ -1,0 +1,220 @@
+{
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "master_task": "04.13",
+  "review_recommendation": "partial",
+  "scope": "科研数据处理、数学与计算可复现性的方法学评估，含相应通用 LLM 基线。未执行任务程序或取得评测载荷。",
+  "records": [
+    {
+      "id": "P04-EVAL-01",
+      "documented_asset": "ScienceAgentBench",
+      "asset_role": "evaluation_benchmark",
+      "task": "评估语言 Agent 在数据处理、分析和可视化等科研工作流单项程序生成任务的表现。",
+      "input": "自然语言任务、数据及其结构预览，可选专家知识。",
+      "output": "自包含的 Python 文件，按任务输出指定结果。",
+      "model_training_data_status": "not_established_by_benchmark_paper",
+      "evaluation_data": "原作者报告 44 篇论文衍生的 102 项评测任务。参考程序和按任务制定的成功条件用于评估。评测论文区分是否可运行、是否完成任务、代码相似度和成本。",
+      "evaluation_grain": "单项任务与运行尝试",
+      "published_model_connection": "Llama-3.1-Instruct-70B 是候选实验环境中的被评模型。§3 区分直接提示、OpenHands CodeAct、Self-Debug。",
+      "evidence": [
+        "sab:abstract1",
+        "sab:S2.SS1",
+        "sab:S2.SS2",
+        "sab:S2.SS3",
+        "sab:S3",
+        "sab:S4.T3"
+      ]
+    },
+    {
+      "id": "P04-EVAL-02",
+      "documented_asset": "SciCode",
+      "asset_role": "evaluation_benchmark",
+      "task": "评估语言模型将科研问题转换成可测试代码的能力，含主问题与子问题。项目后续举例限数学或静态数据方法。",
+      "input": "主问题或子问题的说明，可切换是否包含科学背景、是否以前一子任务的参考或模型生成解答作为上下文。",
+      "output": "候选程序解答与主问题的整合解答。",
+      "model_training_data_status": "not_established_by_benchmark_paper",
+      "evaluation_data": "原作者报告 80 个主问题及 338 个子问题。数值验证使用输入输出对，另有领域测试与专家参考解答。",
+      "evaluation_grain": "主问题或子问题，按评测设置区分",
+      "published_model_connection": "§3.1 列出语言模型对照。不同评测设置的结果分别保存。",
+      "evidence": [
+        "scicode:abstract1",
+        "scicode:S2.SS2",
+        "scicode:S2.SS3.SSS2",
+        "scicode:S2.SS4",
+        "scicode:S3.SS1"
+      ]
+    },
+    {
+      "id": "P04-EVAL-03",
+      "documented_asset": "CORE-Bench",
+      "asset_role": "evaluation_benchmark",
+      "task": "评估 Agent 复现已发表研究的计算结果并回答指定问题的能力。",
+      "input": "任务问题和不同难度下提供的程序输出或项目资料。",
+      "output": "指定 JSON 报告中的答案。",
+      "model_training_data_status": "not_established_by_benchmark_paper",
+      "evaluation_data": "原作者报告 90 篇来源论文，按论文分成 45 篇训练分区与 45 篇测试分区。270 项难度分层任务对应 181 道问题，任务与问题数量应分别登记。",
+      "evaluation_grain": "来源论文划分，按任务难度与运行评估",
+      "published_model_connection": "CORE-Agent 与 AutoGPT 比较，分别给出开发分区结果及测试集结果。已有开发分区的称呼不足以推出更新了基础模型的权重。",
+      "evidence": [
+        "core:abstract1",
+        "core:S2.SS1",
+        "core:S3",
+        "core:S4.SS1",
+        "core:A3.SS1"
+      ]
+    },
+    {
+      "id": "P04-MODEL-01",
+      "documented_asset": "Meta Llama 3.1 70B Instruct",
+      "asset_role": "evaluated_backbone_model",
+      "task": "通用多语言模型，在 ScienceAgentBench 中作为程序生成基线之一。",
+      "input": "Meta 模型卡列多语言文本。",
+      "output": "Meta 模型卡列多语言文本和代码。",
+      "model_training_data_status": "source_categories_and_family_total_disclosed_full_manifest_not_verified",
+      "training_data": "模型卡按系列披露约 15 万亿预训练 token 来自公开可得来源，预训练数据截止 2023 年 12 月。微调材料包括公开可得指令数据集及合成示例。已读文件未提供可逐项核对的完整语料清单。",
+      "evaluation_data": "Meta 自有的若干基准与同行 ScienceAgentBench 的外部评估分别登记。ScienceAgentBench 的参考程序、数据和任务切分仅在其外部评估语境下得到确认。",
+      "evaluation_grain": "源论文的基线模型与评测框架组合",
+      "evidence": [
+        "llama_card:Model Information",
+        "llama_card:Training Data",
+        "llama_card:Benchmark scores",
+        "llama_article:S3.SS1",
+        "llama_article:S4.SS2",
+        "sab:S3",
+        "sab:S4.T3"
+      ]
+    }
+  ],
+  "sources": {
+    "sab": {
+      "title": "ScienceAgentBench author paper",
+      "version": "arXiv:2410.05080v3",
+      "official_url": "https://arxiv.org/html/2410.05080v3",
+      "received_at": "2026-12-11T00:17:40+08:00",
+      "http_status": 200,
+      "bytes": 1729605,
+      "sha256": "a2eee5b671ade9046e6fc97ba5e302f505f86bf6929ef72e1d821aaf7b1eaa78",
+      "locator_type": "HTML id",
+      "locators": [
+        "abstract1",
+        "S2.SS1",
+        "S2.SS2",
+        "S2.SS3",
+        "S3",
+        "S4.T3"
+      ]
+    },
+    "scicode": {
+      "title": "SciCode author paper",
+      "version": "arXiv:2407.13168v1",
+      "official_url": "https://arxiv.org/html/2407.13168v1",
+      "received_at": "2026-12-11T00:17:40+08:00",
+      "http_status": 200,
+      "bytes": 268365,
+      "sha256": "182da43c3bfea07abf8f0ec4641134e64867b61c57000c12b7ed90a07a579322",
+      "locator_type": "HTML id",
+      "locators": [
+        "abstract1",
+        "S2.SS2",
+        "S2.SS3.SSS2",
+        "S2.SS4",
+        "S3.SS1"
+      ]
+    },
+    "core": {
+      "title": "CORE-Bench author paper",
+      "version": "arXiv:2409.11363v2",
+      "official_url": "https://arxiv.org/html/2409.11363v2",
+      "received_at": "2026-12-11T00:17:40+08:00",
+      "http_status": 200,
+      "bytes": 822816,
+      "sha256": "ef5aca9a42a7de36f04cd5bdd95b996bb062e201b812d4979ec7dc336270b7da",
+      "locator_type": "HTML id",
+      "locators": [
+        "abstract1",
+        "S2.SS1",
+        "S3",
+        "S4.SS1",
+        "A3.SS1"
+      ]
+    },
+    "llama_article": {
+      "title": "The Llama 3 Herd of Models author paper",
+      "version": "arXiv:2407.21783v3",
+      "official_url": "https://arxiv.org/html/2407.21783v3",
+      "received_at": "2026-12-11T00:18:25+08:00",
+      "http_status": 200,
+      "bytes": 1072570,
+      "sha256": "30595a452414eb355aa49cb8d93a7f7c7a9ae644c82f04cf749e29e759f2a584",
+      "locator_type": "HTML id",
+      "locators": [
+        "S3.SS1",
+        "S4.SS2"
+      ]
+    },
+    "llama_card": {
+      "title": "Meta Llama 3.1 family model card",
+      "version": "e2e67cd8b0feca839666b7082dcc1c4fc0ae11e2",
+      "official_url": "https://raw.githubusercontent.com/meta-llama/llama-models/e2e67cd8b0feca839666b7082dcc1c4fc0ae11e2/models/llama3_1/MODEL_CARD.md",
+      "received_at": "2026-12-11T00:18:42+08:00",
+      "http_status": 200,
+      "bytes": 26739,
+      "sha256": "a37da4be5eb00d97ee0017cadf54c55e8aca84c715fa7d0981d3f2bc13b763ef",
+      "locator_type": "markdown heading",
+      "locators": [
+        "Model Information",
+        "Training Data",
+        "Benchmark scores"
+      ]
+    }
+  },
+  "blocked_attempt": {
+    "official_url": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct/raw/1605565b47bb9346c5515c34102e054115b4f98b/README.md",
+    "received_at": "2026-12-11T00:18:17+08:00",
+    "http_status": 401,
+    "affects": "Hugging Face 固定版模型卡正文公开请求",
+    "recovery": "使用 Meta 自有公开代码仓库内同一模型系列的固定提交模型卡，原受限请求记录保留。"
+  },
+  "counterexamples": [
+    {
+      "case": "参考程序与模型训练",
+      "rule": "ScienceAgentBench 参考程序属于评测资产的一部分。把它当作已经证明的被评模型训练语料需另有训练来源证据。",
+      "evidence": [
+        "P04-EVAL-01",
+        "P04-MODEL-01"
+      ]
+    },
+    {
+      "case": "开发分区与模型权重",
+      "rule": "CORE-Bench 的 train 分区名只证明基准分区定义。把它标为基础模型预训练或微调使用需独立来源。",
+      "evidence": [
+        "P04-EVAL-03"
+      ]
+    },
+    {
+      "case": "程序可运行与任务成功",
+      "rule": "ScienceAgentBench 的可运行性和任务成功是两个指标。模型名称相同且执行成功，仍需用同一框架、设置与独立目标评价。",
+      "evidence": [
+        "P04-EVAL-01"
+      ]
+    },
+    {
+      "case": "子问题提示与总任务可比性",
+      "rule": "SciCode 可将前序参考解答作为上下文，这和滚动使用模型生成答案属于不同设置。结果仅同设置下直接比较。",
+      "evidence": [
+        "P04-EVAL-02"
+      ]
+    }
+  ],
+  "open_conditions": [
+    "当前只覆盖科研程序生成与计算复现的一小部分代表条目，主计划其他研究范式仍待逐项提取。",
+    "作者提及的模型语料类别与截止期可引用，实际预训练成员及与评测的交集未核验。",
+    "论文版本与模型卡提交已固定，相关评测载荷发行物、第三方权利与运行环境未在本补证中验收。"
+  ],
+  "verification": {
+    "official_http_200": 5,
+    "source_anchors_confirmed": 21,
+    "records_reviewed": 4,
+    "external_asset_payloads_acquired": 0,
+    "benchmark_runs": 0
+  }
+}

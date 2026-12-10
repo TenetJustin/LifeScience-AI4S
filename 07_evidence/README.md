@@ -52,3 +52,7 @@
 [S16 与映射原证](../02_taxonomy/science_review/g2_batch5/source_receipts.json) · [Phase 04 标准覆盖原证](../11_validation/audit_reports/phase04_acceptance_next/scope_gap_matrix.json)
 
 [Elsevier 官方 ASJC 数字表、Clarivate 与 OpenAlex 复检](../11_validation/audit_reports/indexing_classification_next/verification.json) · [ASJC 采集日志](../12_logs/codex_execution/acquisition/phase01-scopus-table-20261211.json) · [试点替代参照](../11_validation/asset_reference_fallback/README.md)
+
+## 首次自治接续
+
+[科学范围原证](../11_validation/audit_reports/discipline_scope_next/verification.json) · [机构设置原证](../11_validation/audit_reports/institutional_classification_next/verification.json) · [文献关联测试与原证](../11_validation/audit_reports/metadata_relations_next/README.md) · [Agent 评测版本与位置](../11_validation/audit_reports/phase04_agent_methods_next/evaluation_records.json) · [第六批临床原证](../01_research/phase_05/specialist_batch6/evidence_receipts.json) · [One Health 原证与资产身份](../02_taxonomy/science_review/g2_batch6/source_receipts.json)

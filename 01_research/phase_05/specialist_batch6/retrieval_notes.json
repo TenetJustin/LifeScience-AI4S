@@ -1,0 +1,45 @@
+[
+  {
+    "source_id": "CDC-CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/CBC_J.htm",
+    "retrieved_at": "2026-12-10T16:17:53+00:00",
+    "status_code": 200,
+    "effective_url": "https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/CBC_J.htm",
+    "content_type": "text/html",
+    "bytes": 20905,
+    "sha256": "a6b66cdebef567c41fa89c8ee3a601dac20060d81d83738b60efcd680b7ecb93",
+    "extension": "html",
+    "actual_page_title": "Page Not Found | CDC",
+    "result": "http_ok_page_not_found",
+    "substitute_anchor_ids": [
+      "CDC-CBC-COUNT"
+    ]
+  },
+  {
+    "source_id": "ICSH-MORPH",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/ijlh.12327",
+    "retrieved_at": "2026-12-10T16:17:53+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "publisher_http_forbidden",
+    "substitute_anchor_ids": [
+      "ICSH-MORPH-ABSTRACT"
+    ]
+  },
+  {
+    "source_id": "ICSH-PMED",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25728865/",
+    "retrieved_at": "2026-12-10T16:18:27+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/25728865/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "f43a6c3f95f4541a3ea54dbcc54695ba2be8f5a98c8f84941a0c2f7415729082",
+    "extension": "html",
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov",
+    "result": "non_content_challenge_returned_with_http_203",
+    "substitute_anchor_ids": [
+      "ICSH-MORPH-ABSTRACT"
+    ]
+  }
+]

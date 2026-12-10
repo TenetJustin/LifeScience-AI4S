@@ -62,3 +62,4 @@
 | D-026 | 复评记录 · 2026-12-10 | 依据现有科学、工程和风险证据，G2–G5 保持开放。先完成 G2 科学边界、资产身份与类型准入。可并行推进候选定义证据与试点准备。 | [关卡复评](11_validation/audit_reports/governance/gate_checkpoint.json) · [关键路径](08_governance/CRITICAL_PATH.md) |
 | D-027 | 研究候选 · 2026-12-10 | 将 PR #2 已发布 SCI-01/02 审查提案结构化纳入候选修订层。PR #3 的研究设计、来源及合成测试作为可追溯接收件。 | [候选分类提案](02_taxonomy/science_review/) · [复核结论](11_validation/audit_reports/governance/README.md) |
 | D-028 | 研究批次 · 2026-12-10 | 完成 G2 首批 8 项证据裁决，采纳放射生物学候选边界修订与已复核的候选路径。保留跨动物、组织细胞系统动态两项映射未决，以及四腔心脏 v2 身份待核。完成 03.11 并对账既有阶段交付。 | [裁决批次](11_validation/audit_reports/g2_batch1/) |
+| D-029 | 已生效 · 2026-12-11 | 项目负责人确认交付内容并授权免逐轮输入接续。Codex 按原验收标准推进、并行取证和执行，保存阻塞并转向其他已具备条件的工作。 | [运行规程与接续验证](08_governance/AUTONOMOUS_EXECUTION.md) |
