@@ -1,0 +1,197 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "captured_at": "2026-12-11T06:55:25+08:00",
+  "redirects_followed": false,
+  "science_file_or_guide_body_requests": 0,
+  "initial_crossref_success": {
+    "url": "https://api.crossref.org/works/10.1038/nature20584",
+    "method": "GET",
+    "status": 200,
+    "metadata_sha256": "a296f95b55cc84043c769b8d55f42b8625728c63f6b681db3271b271e69e63fb",
+    "metadata_bytes": 26078,
+    "observed": {
+      "DOI": "10.1038/nature20584",
+      "type": "journal-article",
+      "title": [
+        "High-resolution mapping of global surface water and its long-term changes"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            12,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "JRC_RELEASE_CATALOGUE",
+      "method": "GET",
+      "url": "https://global-surface-water.appspot.com/download",
+      "effective_url": "https://global-surface-water.appspot.com/download",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "85949",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "3eb4755a7dd376f93a58868c88ef7ef48aa8e73fc5d54a6e2528614b8c8bfc20",
+      "metadata_bytes": 85949,
+      "observed": {
+        "anchors": {
+          "available_without_usage_restrictions": true,
+          "dataset_and_paper_credit": true,
+          "published_map_credit": true,
+          "old_family_deprecated": true,
+          "web_catalogue_updated": true,
+          "old_yearly_output": true,
+          "reprocessed_yearly_output": true,
+          "new_yearly_output": true,
+          "long_term_occurrence_asset": true,
+          "long_term_coverage": true,
+          "new_monthly_and_yearly_time_series": true,
+          "production_years_recomputed": true,
+          "yearly_history_recomputed": true,
+          "extension_source_separate": true,
+          "still_open_recurrence_issue": true,
+          "historical_paper_validated_version": true,
+          "later_versions_not_subject_to_earlier_validation": true
+        },
+        "published_latest_guide_link": true
+      }
+    },
+    {
+      "id": "GEE_LEGACY_YEARLY_CATALOGUE",
+      "method": "GET",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory",
+      "effective_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "105145",
+        "Last-Modified": "Wed, 02 Dec 2026 19:22:42 GMT",
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "dd296e722c8079225f7c986dc0deaa4303b652dfb745a769455c16ecf5681bb3",
+      "metadata_bytes": 105145,
+      "observed": {
+        "anchors": {
+          "available_without_usage_restrictions": true,
+          "dataset_and_paper_credit": true,
+          "published_map_credit": true,
+          "old_yearly_output": true,
+          "old_source_coverage": true,
+          "data_level": true
+        }
+      }
+    },
+    {
+      "id": "CROSSREF_2016_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1038/nature20584",
+      "effective_url": "https://api.crossref.org/works/10.1038/nature20584",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "a296f95b55cc84043c769b8d55f42b8625728c63f6b681db3271b271e69e63fb",
+      "metadata_bytes": 26078,
+      "observed": {
+        "DOI": "10.1038/nature20584",
+        "type": "journal-article",
+        "title": [
+          "High-resolution mapping of global surface water and its long-term changes"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              12,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "JRC_2021_GUIDE_HEAD",
+      "method": "HEAD",
+      "url": "https://storage.googleapis.com/global-surface-water/downloads_ancillary/DataUsersGuidev2021.pdf",
+      "effective_url": "https://storage.googleapis.com/global-surface-water/downloads_ancillary/DataUsersGuidev2021.pdf",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1367842",
+        "Last-Modified": "Tue, 20 Sep 2022 07:48:55 GMT",
+        "ETag": "\"4a5b087de606c253d415febb7b95a415\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "JRC_2024_GUIDE_HEAD",
+      "method": "HEAD",
+      "url": "https://storage.googleapis.com/water-world/downloads_ancillary/DataUsersGuidev2024_v.5.pdf",
+      "effective_url": "https://storage.googleapis.com/water-world/downloads_ancillary/DataUsersGuidev2024_v.5.pdf",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1142853",
+        "Last-Modified": "Tue, 23 Jun 2026 12:25:15 GMT",
+        "ETag": "\"7893174feca61acb7a124151035a5efe\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "GEE_LEGACY_ASSET_HEAD",
+      "method": "HEAD",
+      "url": "https://earthengine.googleapis.com/v1/projects/earthengine-public/assets/JRC/GSW1_4/YearlyHistory",
+      "effective_url": "https://earthengine.googleapis.com/v1/projects/earthengine-public/assets/JRC/GSW1_4/YearlyHistory",
+      "status": 404,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "1623",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "GEE_REVISED_ASSET_HEAD",
+      "method": "HEAD",
+      "url": "https://earthengine.googleapis.com/v1/projects/global-surface-water/assets/GSW1_5/YearlyHistory_2016_2021",
+      "effective_url": "https://earthengine.googleapis.com/v1/projects/global-surface-water/assets/GSW1_5/YearlyHistory_2016_2021",
+      "status": 404,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "1631",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "GEE_EXTENSION_ASSET_HEAD",
+      "method": "HEAD",
+      "url": "https://earthengine.googleapis.com/v1/projects/global-surface-water/assets/GSW1_5/YearlyHistory_2022_2024",
+      "effective_url": "https://earthengine.googleapis.com/v1/projects/global-surface-water/assets/GSW1_5/YearlyHistory_2022_2024",
+      "status": 404,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "1631",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    }
+  ]
+}

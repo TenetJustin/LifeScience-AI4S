@@ -1,0 +1,256 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "issue": "S17 的森林景观邻项，沿用既有第98条局部候选",
+  "node_snapshots": {
+    "A06.04": {
+      "parent_id": "A06",
+      "candidate_definition": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_inclusion": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "A06.05": {
+      "parent_id": "A06",
+      "candidate_definition": "野外多样性保护、生态恢复、退化和种群入侵风险。",
+      "candidate_inclusion": "野外多样性保护、生态恢复、退化和种群入侵风险。",
+      "candidate_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。"
+    },
+    "A06.04.04": {
+      "parent_id": "A06.04",
+      "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "E02.03": {
+      "parent_id": "E02",
+      "candidate_definition": "生态系统过程、环境响应、自然保护、生态风险及恢复。",
+      "candidate_inclusion": "生态系统过程、环境响应、自然保护、生态风险及恢复。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "E02.03.01": {
+      "parent_id": "E02.03",
+      "candidate_definition": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_inclusion": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "E02.03.01.04": {
+      "parent_id": "E02.03.01",
+      "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "E02.03.02": {
+      "parent_id": "E02.03",
+      "candidate_definition": "按「保护、恢复及生态风险」的主题组织生物多样性保护、生态恢复与退化评估、生物入侵及生态风险。",
+      "candidate_inclusion": "按「保护、恢复及生态风险」的主题组织生物多样性保护、生态恢复与退化评估、生物入侵及生态风险。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    }
+  },
+  "mapping_snapshot": {
+    "row": 98,
+    "a": "A06.04.04",
+    "e": "E02.03.01.04",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "景观/空间配置与生态过程；单独遥感物理图像及单物种分布主结果区别。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+        "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+        "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.04",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+        "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.01",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "new_cases": [
+    {
+      "id": "WORLD_COVER_2020_V100",
+      "doi": "10.5281/zenodo.5571936",
+      "displayed_version": "v100",
+      "reference_year": 2020,
+      "issued": "2021-10-20",
+      "source_ids": [
+        "ESA_WORLDCOVER_RELEASE_GUIDE",
+        "ESA_WORLDCOVER_2020_V100_REGISTRY"
+      ],
+      "primary_role": "classified_land_cover_product",
+      "candidate_landscape_paths": [],
+      "raw_observations_verified": false,
+      "limit": "独立产品交付分类覆盖图。可为景观研究上下文，不能直接推定物种或生态过程。",
+      "life_engineering_performance_verified": false,
+      "establishes_cross_release_ecological_change": false
+    },
+    {
+      "id": "WORLD_COVER_2021_V200",
+      "doi": "10.5281/zenodo.7254221",
+      "displayed_version": "v200",
+      "reference_year": 2021,
+      "issued": "2022-10-28",
+      "source_ids": [
+        "ESA_WORLDCOVER_RELEASE_GUIDE",
+        "ESA_WORLDCOVER_2021_V200_REGISTRY"
+      ],
+      "primary_role": "classified_land_cover_product",
+      "candidate_landscape_paths": [],
+      "raw_observations_verified": false,
+      "limit": "同名图件加异算法跨年输入无法自己确认林地变化、自然时序或任何性能。",
+      "life_engineering_performance_verified": false,
+      "establishes_cross_release_ecological_change": false
+    },
+    {
+      "id": "FOREST_BIRD_ECOLOGICAL_CONFIGURATION_2018",
+      "doi": "10.1038/s41598-018-35276-9",
+      "issued": "2018-11-20",
+      "source_ids": [
+        "FOREST_BIRD_CONFIGURATION_2018_PUBLISHER",
+        "FOREST_BIRD_CONFIGURATION_2018_REGISTRY"
+      ],
+      "primary_role": "landscape_configuration_and_ecological_association",
+      "candidate_landscape_paths": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ],
+      "raw_observations_verified": false,
+      "limit": "作者题录与摘要明确输入包含野鸟点计数，主要交付是森林结构与鸟类群组结果的推断关系。点计数角色源于出版摘要；关系是研究结果、并非现场直接测得的因果或迁移量。",
+      "life_engineering_performance_verified": false,
+      "establishes_cross_release_ecological_change": false
+    },
+    {
+      "id": "FOREST_BIRD_LANDSCAPE_OCCUPANCY_1999",
+      "doi": "10.1046/j.1523-1739.1999.98059.x",
+      "issued": "1999-08",
+      "source_ids": [
+        "FOREST_BIRD_OCCUPANCY_1999_REGISTRY"
+      ],
+      "primary_role": "landscape_configuration_and_ecological_association",
+      "candidate_landscape_paths": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ],
+      "raw_observations_verified": false,
+      "limit": "固定研究对照林地覆盖与空间配置和鸟类占用结果，主交付为景观关系，不以物种分布图为唯一结果。印刷卷期与在线登记日期分别保留。",
+      "life_engineering_performance_verified": false,
+      "establishes_cross_release_ecological_change": false
+    }
+  ],
+  "prior_cases": [
+    {
+      "id": "GLOBAL_FRAG_V1",
+      "batch": 21,
+      "role": "derived_landscape_structure_index",
+      "paths": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ]
+    },
+    {
+      "id": "LANDSAT8_9_C2_L2",
+      "batch": 21,
+      "role": "upstream_remote_sensing_inputs",
+      "paths": []
+    },
+    {
+      "id": "GAP_RANGE_CONUS_2001",
+      "batch": 21,
+      "role": "independent_species_range_product",
+      "paths": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ]
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "CLASSIFICATION_ONLY_FOREST_LAYER",
+      "role": "cover_map",
+      "fixed": true,
+      "expected": "hold_landscape_process_keep_product"
+    },
+    {
+      "id": "CROSS_ALGORITHM_COVER_MAP_DIFFERENCE",
+      "role": "unharmonized_cover_change",
+      "fixed": true,
+      "expected": "hold_change_claim"
+    },
+    {
+      "id": "HARMONIZED_LAYER_WITHOUT_LANDSCAPE_ANALYSIS",
+      "role": "harmonized_input",
+      "fixed": true,
+      "expected": "retain_input_without_process_claim"
+    },
+    {
+      "id": "OBSERVED_OCCURRENCES_ONLY",
+      "role": "field_occurrence",
+      "fixed": true,
+      "expected": "review_row91_without_landscape_link"
+    },
+    {
+      "id": "MEASURED_OUTCOMES_PLUS_LANDSCAPE_MODEL",
+      "role": "landscape_association",
+      "fixed": true,
+      "expected": "row98_observation_and_inference_distinct"
+    },
+    {
+      "id": "DERIVED_FRAGMENTATION_INDEX_AS_MAIN_OUTPUT",
+      "role": "landscape_index",
+      "fixed": true,
+      "expected": "row98_derived_structure_only"
+    },
+    {
+      "id": "CONSERVATION_PRIORITY_AS_PRIMARY_OUTPUT",
+      "role": "protection",
+      "fixed": true,
+      "expected": "separate_protection_branch"
+    },
+    {
+      "id": "SAMPLE_PROCESSOR_BENCHMARK_WITH_REUSE",
+      "role": "benchmark",
+      "fixed": true,
+      "expected": "review_method_boundary"
+    },
+    {
+      "id": "EQUIPMENT_WITHOUT_RESULT_IN_CONTEXT",
+      "role": "unbound_application",
+      "fixed": true,
+      "expected": "hold_primary_no_A09_E05"
+    },
+    {
+      "id": "PRODUCT_TITLE_WITH_UNKNOWN_RELEASE",
+      "role": "cover_map",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "unresolved": [
+    "未核 WorldCover 真实像元、重分类匹配、变动方向、实际覆盖与误差。不能把异算法图差直接归因于生态变化。",
+    "初级数据文件、原始点计数和时空覆盖未知。两篇较早森林生态论文与 WorldCover 两版没有数据输入继承证据。",
+    "仅证局部景观范围在两轨中的共同路径。没有修改第98条或证明父层的完全覆盖。保护和生态恢复的机制与独立资产待分别核实。"
+  ]
+}

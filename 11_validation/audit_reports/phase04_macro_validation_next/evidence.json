@@ -1,0 +1,87 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "task": "04.06",
+  "recommendation": "partial",
+  "scope": "普通宏观器官群体参照和非生物物理台架比较，仅公开论文指标、引用与证据边界。",
+  "prior_artifacts": {
+    "virtual_organs": "11_validation/audit_reports/phase04_virtual_organs_next/evidence.json"
+  },
+  "prior_selectors": {
+    "C1": ["virtual_organs", ["identity", "scientific_asset", "record_doi"], "10.5281/zenodo.3890034"],
+    "C2": ["virtual_organs", ["identity", "scientific_asset", "declared_version"], null],
+    "C3": ["virtual_organs", ["source_documents", "credibility_guidance", "version"], "2023-11"],
+    "C4": ["virtual_organs", ["scope_counts", "computational_runs"], 0]
+  },
+  "new_public_snapshots": {
+    "BENCH-PUBLISHER": {
+      "url": "https://link.springer.com/article/10.1007/s13239-012-0087-5", "status": 200,
+      "format": "html", "retrieved_mtime_beijing": "2026-12-11T06:53:51+08:00",
+      "cache_name": "phase04_macro_nozzle_article.html", "bytes": 373801, "sha256": "7f24e096bb7f2d9799611d72441a95af8496aac3a6ad4af778416d9b98e13086",
+      "raw_markers": ["citation_online_date\" content=\"2012/02/28", "citation_doi\" content=\"10.1007/s13239-012-0087-5"],
+      "text_markers": ["Twenty-eight groups from around the world submitted simulation results", "three laboratories generated experimental validation data", "The simulations showed considerable variation from each other and from experiment"]
+    },
+    "BENCH-CROSSREF": {
+      "url": "https://api.crossref.org/works/10.1007/s13239-012-0087-5", "status": 200,
+      "format": "json", "retrieved_mtime_beijing": "2026-12-11T06:53:34+08:00",
+      "cache_name": "phase04_macro_nozzle_crossref.json", "bytes": 18807, "sha256": "53011d060f58e40e677804a5ee7e4d4f4ab497bf358f1b74c835045ecb47c95c",
+      "fields": [[ ["message", "DOI"], "10.1007/s13239-012-0087-5" ], [ ["message", "published-online", "date-parts", 0], [2012, 2, 28] ], [ ["message", "published-print", "date-parts", 0], [2012, 6] ], [ ["message", "page"], "139-160" ]]
+    },
+    "CMR-PUBLISHER": {
+      "url": "https://link.springer.com/article/10.1186/s12968-020-00683-3", "status": 200,
+      "format": "html", "retrieved_mtime_beijing": "2026-12-11T06:53:51+08:00",
+      "cache_name": "phase04_macro_cmr_article.html", "bytes": 1287617, "sha256": "96128cc7097ebad3a3025a4221d3d8f6d1f3e2b8e89eb01ca973397e2c118899",
+      "raw_markers": ["citation_online_date\" content=\"2020/12/14", "citation_doi\" content=\"10.1186/s12968-020-00683-3"],
+      "text_markers": ["we present updated and expanded reference values", "left ventricular ejection fraction (LVEF)", "Table 39 Normal values of the thoracic aortic luminal diameters"]
+    },
+    "CMR-CROSSREF": {
+      "url": "https://api.crossref.org/works/10.1186/s12968-020-00683-3", "status": 200,
+      "format": "json", "retrieved_mtime_beijing": "2026-12-11T06:53:34+08:00",
+      "cache_name": "phase04_macro_cmr_crossref.json", "bytes": 80973, "sha256": "66d827349cdb1d32b8429fa9f141110c8bc37a9110bcd3c3d5706de4b4cfb61b",
+      "fields": [[ ["message", "DOI"], "10.1186/s12968-020-00683-3" ], [ ["message", "relation", "erratum", 0, "id"], "10.1186/s12968-021-00815-3" ], [ ["message", "published", "date-parts", 0], [2020, 1] ], [ ["message", "article-number"], "87" ]]
+    },
+    "CMR-CORRECTION-PUBLISHER": {
+      "url": "https://link.springer.com/article/10.1186/s12968-021-00815-3", "status": 200,
+      "format": "html", "retrieved_mtime_beijing": "2026-12-11T06:54:07+08:00",
+      "cache_name": "phase04_macro_cmr_erratum_article.html", "bytes": 262736, "sha256": "20a5b58c7d02ec113e189e36724677192e180bbeb70a3e0797187616515cd369",
+      "raw_markers": ["citation_online_date\" content=\"2021/10/18", "citation_doi\" content=\"10.1186/s12968-021-00815-3"],
+      "text_markers": ["authors identified an error in table 39", "mean ± 2*SD instead of mean ± SD", "The original article has been updated"]
+    },
+    "CMR-CORRECTION-CROSSREF": {
+      "url": "https://api.crossref.org/works/10.1186/s12968-021-00815-3", "status": 200,
+      "format": "json", "retrieved_mtime_beijing": "2026-12-11T06:53:49+08:00",
+      "cache_name": "phase04_macro_cmr_erratum.json", "bytes": 6311, "sha256": "bae0e40daff7130e0cbac70ba6aeef2395ecec6824392560d8585ce3615f77f3",
+      "fields": [[ ["message", "DOI"], "10.1186/s12968-021-00815-3" ], [ ["message", "update-to", 0, "DOI"], "10.1186/s12968-020-00683-3" ], [ ["message", "published", "date-parts", 0], [2021, 3] ], [ ["message", "article-number"], "114" ]]
+    }
+  },
+  "cases": [
+    {
+      "id": "MV01", "topic": "FDA 跨实验室理想化物理对照论文",
+      "article_doi": "10.1007/s13239-012-0087-5", "published_online": "2012-02-28", "issue_date": "2012-06",
+      "reported_group_counts": {"simulation_groups": 28, "physical_reference_labs": 3},
+      "claim_scope": "作者报告不同计算组与另行实体物理参考之间存在较大差异。两类数量的分母分别为计算提交组、物理数据实验室，不能组合成患者数或有效评价率。",
+      "internal_fit": "未以各组实际校准记录复判任何一组。",
+      "independent_reference": "论文支持实体参考及计算结果由不同类型的测量或计算产生，外部比较属于该理想化物理例。逐成员是否用过同一参照以及实际参照发行待证。",
+      "generalization": "无其他装置、临床群体或跨情境的结果依据。这是验证方法的例证。",
+      "potential_clinical_use_verified": false,
+      "sources": ["BENCH-PUBLISHER", "BENCH-CROSSREF"]
+    },
+    {
+      "id": "MV02", "topic": "心血管磁共振正常参考范围综述及勘误",
+      "article_doi": "10.1186/s12968-020-00683-3", "correction_doi": "10.1186/s12968-021-00815-3",
+      "publisher_online_dates": {"article": "2020-12-14", "correction": "2021-10-18"},
+      "crossref_published_months": {"article": "2020-01", "correction": "2021-03"},
+      "claim_scope": "综述汇集不同人群及测量方法的心血管 CMR 参考范围。左室射血分数只是其公开功能终点之一。表39关于胸主动脉直径，勘误说明将标准差口径读错导致上下限计算有误，修订后的正文明确连到独立勘误 DOI。",
+      "internal_fit": "综述没有给项目固定四腔几何的真实校准或拟合队列。",
+      "independent_reference": "可作模型结果的群体参照候选。按对应人群、观测方法、亚组和发表版另核具体参照及实际独立性。合理范围重合不提供模型的个体外部误差。",
+      "generalization": "正常范围的引用不改变具体模型的拟议使用场景。是否对另一群体、其他测量时钟或上下文可泛化仍需独立比较。",
+      "potential_clinical_use_verified": false,
+      "sources": ["CMR-PUBLISHER", "CMR-CROSSREF", "CMR-CORRECTION-PUBLISHER", "CMR-CORRECTION-CROSSREF"]
+    }
+  ],
+  "unresolved": [
+    "两项新来源的公开文件均可达，未遇新访问失败。当前未取得任何台架实际文件级记录、原始群体观测、依赖证据、具体模型或实际运行。",
+    "四腔原科研 DOI 的显式版本字段仍为空，本批无证据补写历史 v2 或确认其验证集合。",
+    "CMR 正文与勘误的两个 DOI 在源站在线日期和 Crossref published 字段日期粒度/内容不同，保留两套字段，不填统一日期。"
+  ],
+  "scope_counts": {"public_document_requests": 6, "clinical_records_read": 0, "model_or_scientific_payloads_read": 0, "model_runs_performed": 0, "independent_scientific_claim_confirmations": 0, "formal_admissions": 0}
+}

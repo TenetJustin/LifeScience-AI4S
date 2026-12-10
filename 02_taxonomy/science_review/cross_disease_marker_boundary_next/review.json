@@ -1,0 +1,66 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "candidate_version": "m1-draft.1",
+  "mapping_row": 104,
+  "a_node": "A07.01.03",
+  "e_node": "E03.01.01.03",
+  "status": "conditional_overlap_candidate_only",
+  "scope_conditions": [
+    "主要交付直接比较同一可界定的测量指标与至少两个不同疾病领域的明确科学结果，或直接比较跨病种共同病理的研究模型。",
+    "区分标志物测量、功能计量、患者结局、人群统计与模型效能。多终点、指南标题、通用评分和机构公布的汇总均需回到主要对象复核。",
+    "临床关联证据的外推限于来源明示的研究人群、科学结果和测量语义。共同病理模型需直接证据。"
+  ],
+  "observed_cases": [
+    {
+      "id": "CROSS_DISEASE_MEASUREMENT",
+      "role": "explicit_marker_across_disease_domains",
+      "meaning": "同一明确测量标志物在不同疾病结局下分别估计关联，可用作候选共有范围的研究例证。报告的关联强度或疾病类别不能推出共同病理机制。",
+      "sources": ["CRP-CROSSREF", "CRP-EUROPE-PMC", "FDA-BIOMARKER"],
+      "expected": "eligible_for_shared_scope_review"
+    },
+    {
+      "id": "GRIP_STRENGTH",
+      "role": "cross_disease_functional_measurement",
+      "meaning": "握力作为可观察功能量被用于多个疾病结局的比较，保存原研究测量语义。是否作为特定用途的标志物须依据该交付的科学定义。",
+      "sources": ["BMJ-GRIP-ARTICLE", "BMJ-GRIP-CROSSREF", "FDA-BIOMARKER"],
+      "expected": "hold_marker_interpretation"
+    },
+    {
+      "id": "CARDIOVASCULAR_RISK",
+      "role": "single_disease_domain_with_multiple_endpoints",
+      "meaning": "Framingham 通用心血管风险覆盖一个医学领域的多个事件，应保持心血管专科范围参见。",
+      "sources": ["FRAMINGHAM-ARTICLE", "FRAMINGHAM-CROSSREF"],
+      "expected": "refer_to_disease_specific_scope"
+    },
+    {
+      "id": "NHIS_MULTIMORBIDITY",
+      "role": "aggregate_prevalence_without_shared_marker",
+      "meaning": "多重慢病人群百分比原文给出调查年份、汇总和统计分母，可支持人群发生分布参见。",
+      "sources": ["CDC-MULTIMORBIDITY"],
+      "expected": "refer_to_population_scope"
+    },
+    {
+      "id": "TRIPOD_REPORTING",
+      "role": "reporting_guideline_and_correction",
+      "meaning": "期刊原文和发布方更正的对象是预测模型研究报告规范。方法证据及相应更正独立保留。",
+      "sources": ["TRIPOD-ARTICLE", "TRIPOD-CROSSREF", "TRIPOD-CORRECTION", "TRIPOD-CORRECTION-CROSSREF"],
+      "expected": "refer_to_methodology_scope"
+    }
+  ],
+  "authority_context": {
+    "ANZSRC-FOR:3201": "Cardiovascular medicine and haematology",
+    "ANZSRC-FOR:3202": "Clinical sciences",
+    "ANZSRC-FOR:4202": "Epidemiology"
+  },
+  "required_followup": [
+    "验证具备可独立交付身份的两个轨道近邻资产，以及两端父级纳入和排除范围的可代表性。",
+    "定位模型原始科学结果，独立判断共同病理条件。持续区分出版论文、修订勘误、数据集与一般报告准则。"
+  ],
+  "limits": {
+    "g2": "open",
+    "full_mapping_accepted": false,
+    "automatic_conversion": false,
+    "exact_match_authorized": false,
+    "formal_asset_assignments": 0
+  }
+}

@@ -377,3 +377,11 @@ Phase 05 第 76、77 批新增 3、0 项，累计 280/449，余 169，正式准�
 04.15 已追溯六案 21 项字段的训练、运行、发布用途及独立评测条件。液态水研究数据声明直接引用 Zenodo 原档，后档属同一版本序列，登记文件清单从 19 到 20 项，内容和组件权限待证。 [模型字段](11_validation/audit_reports/phase04_safe_role_crosswalk_next/README.md) · [档案身份核验](11_validation/audit_reports/g2_asset_identity_batch39/README.md)
 
 Phase 05 第 78、79 批新增 3、2 项，累计 285/449，余 164，正式准入为零。G2–G5 开放。 [第 78 批](01_research/phase_05/specialist_batch78/README.md) · [第 79 批](01_research/phase_05/specialist_batch79/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch79.json) · [证据索引](07_evidence/governance/autonomous_batch38.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH38.md)
+
+## 二级范围、同级分类轴与模型验证
+
+第 98 条保留景观生态限定共同范围，拟在 E02.03 明确生态景观结构入口，保护和恢复继续按实际对象分列。第 104 条的跨疾病标志物取得限定实证，共同病理及两端完整范围仍待核。A14.01 和 E04.06.01 的同级专题以主要交付和观察单位复核，营养属性、食品品质和成分定量的相近字段已登记冲突。 [景观复核](02_taxonomy/science_review/g2_batch44/README.md) · [跨疾病复核](02_taxonomy/science_review/cross_disease_marker_boundary_next/README.md) · [食品同级复核](11_validation/audit_reports/sibling_scope_axes_next/README.md)
+
+04.06 追加理想化物理台架和心血管磁共振群体资料，分别核对拟合、参照和勘误。JRC 水体两版时间及组件分区已锚定，2022–2024 组件超出原论文验证范围，匿名组件访问仍待证。 [宏观验证](11_validation/audit_reports/phase04_macro_validation_next/README.md) · [水体档案](11_validation/audit_reports/g2_asset_identity_batch40/README.md)
+
+Phase 05 第 80、81 批共增加 2 项限定重点补证，另有 3 项获得新证据后继续待核。累计 287/449，余 162，正式准入为零。G2–G5 开放。 [第 80 批](01_research/phase_05/specialist_batch80/README.md) · [第 81 批](01_research/phase_05/specialist_batch81/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch81.json) · [本轮索引](07_evidence/governance/autonomous_batch39.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH39.md)

@@ -121,3 +121,6 @@
 | D-085 | 一级边界候选与待审范围 · 2026-12-11 | A01、A09、A11、A12、E05 补充局部边界。A09 和 E05 正向条件保持待证，全部节点继续按既定标准审查。 | [一级候选联合回放](02_taxonomy/science_review/first_level_scope_fourth_review_next/README.md) |
 | D-086 | 传统字段与 AI 用途 · 2026-12-11 | 区分作者声明的输入、相邻候选产品、发布估计和独立评价。训练成员、独立真值与转换权需原证。 | [模型字段对账](11_validation/audit_reports/phase04_safe_role_crosswalk_next/README.md) |
 | D-087 | 论文引用档案及后续版本 · 2026-12-11 | 按论文声明固定 Zenodo 原档 7646486，同概念后档 8152491 分列。登记清单变化与内容核验分别记录。 | [档案版本对账](11_validation/audit_reports/g2_asset_identity_batch39/README.md) |
+| D-088 | 二级映射的共有条件 · 2026-12-11 | 第 98 条保留景观结构与过程的限定联系。第 104 条保留跨疾病标志物的实证入口，共同病理模型及完整等价待证。 | [景观复核](02_taxonomy/science_review/g2_batch44/README.md) · [跨疾病复核](02_taxonomy/science_review/cross_disease_marker_boundary_next/README.md) |
+| D-089 | 食品同级归属依据 · 2026-12-11 | 食品、成分、品质观察与人群摄入按交付单位复核。同名量纲所见交叉纳入独立科学审查。 | [双轨同级范围](11_validation/audit_reports/sibling_scope_axes_next/README.md) |
+| D-090 | 水体历史档案与验证范围 · 2026-12-11 | 以 JRC 发行说明限定历史、重算和延展组件。原论文评价范围固定至 2015 年，后版运行权限及独立评价继续待证。 | [登记与核验](11_validation/audit_reports/g2_asset_identity_batch40/README.md) |

@@ -1,0 +1,138 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "calibration_role_documented": true,
+    "fit_model_bound": true,
+    "reference_own_artifact": true,
+    "known_independence": true,
+    "same_question_endpoint": true,
+    "subgroup_methods_match": true,
+    "actual_comparison_available": true,
+    "used_corrected_version": true,
+    "model_release_bound": true,
+    "new_population_confirmed": true,
+    "new_domain_observations": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "internal_fit",
+      "overrides": {},
+      "expected": "calibration_evidence_only"
+    },
+    {
+      "id": "T02",
+      "claim": "internal_fit",
+      "overrides": {
+        "calibration_role_documented": false
+      },
+      "expected": "pending:calibration_role_documented"
+    },
+    {
+      "id": "T03",
+      "claim": "internal_fit",
+      "overrides": {
+        "fit_model_bound": false
+      },
+      "expected": "pending:fit_model_bound"
+    },
+    {
+      "id": "T04",
+      "claim": "reference_source",
+      "overrides": {},
+      "expected": "reference_candidate"
+    },
+    {
+      "id": "T05",
+      "claim": "reference_source",
+      "overrides": {
+        "reference_own_artifact": false
+      },
+      "expected": "pending:reference_own_artifact"
+    },
+    {
+      "id": "T06",
+      "claim": "reference_source",
+      "overrides": {
+        "used_corrected_version": false
+      },
+      "expected": "pending:used_corrected_version"
+    },
+    {
+      "id": "T07",
+      "claim": "comparison",
+      "overrides": {},
+      "expected": "ready_for_independent_comparison_review"
+    },
+    {
+      "id": "T08",
+      "claim": "comparison",
+      "overrides": {
+        "known_independence": null
+      },
+      "expected": "pending:known_independence"
+    },
+    {
+      "id": "T09",
+      "claim": "comparison",
+      "overrides": {
+        "same_question_endpoint": false
+      },
+      "expected": "pending:same_question_endpoint"
+    },
+    {
+      "id": "T10",
+      "claim": "comparison",
+      "overrides": {
+        "subgroup_methods_match": false
+      },
+      "expected": "pending:subgroup_methods_match"
+    },
+    {
+      "id": "T11",
+      "claim": "comparison",
+      "overrides": {
+        "actual_comparison_available": false
+      },
+      "expected": "pending:actual_comparison_available"
+    },
+    {
+      "id": "T12",
+      "claim": "comparison",
+      "overrides": {
+        "model_release_bound": false
+      },
+      "expected": "pending:model_release_bound"
+    },
+    {
+      "id": "T13",
+      "claim": "generalization",
+      "overrides": {},
+      "expected": "ready_for_target_scope_review"
+    },
+    {
+      "id": "T14",
+      "claim": "generalization",
+      "overrides": {
+        "new_population_confirmed": false
+      },
+      "expected": "pending:new_population_confirmed"
+    },
+    {
+      "id": "T15",
+      "claim": "generalization",
+      "overrides": {
+        "new_domain_observations": false
+      },
+      "expected": "pending:new_domain_observations"
+    },
+    {
+      "id": "T16",
+      "claim": "generalization",
+      "overrides": {
+        "used_corrected_version": false
+      },
+      "expected": "pending:used_corrected_version"
+    }
+  ]
+}

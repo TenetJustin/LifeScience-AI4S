@@ -282,3 +282,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch38.json) · [一级范围回放](../02_taxonomy/science_review/first_level_scope_fourth_review_next/verification.json) · [自然免疫和群落原证](../02_taxonomy/science_review/immunity_and_microecology_boundaries_next/source_receipts.json) · [自然家系](../11_validation/audit_reports/heredity_top_level_boundaries_next/verification.json) · [模型字段](../11_validation/audit_reports/phase04_safe_role_crosswalk_next/verification.json)
 
 [工程排除边界原证](../02_taxonomy/science_review/g2_batch43/source_receipts.json) · [第 39 批档案原证](../11_validation/audit_reports/g2_asset_identity_batch39/source_receipts.json) · [第 78 批范围原证](../01_research/phase_05/specialist_batch78/evidence_receipts.json) · [第 79 批范围原证](../01_research/phase_05/specialist_batch79/evidence_receipts.json)
+
+## 二级映射、同级科学范围及宏观验证
+
+[本轮证据索引](governance/autonomous_batch39.json) · [景观映射原证](../02_taxonomy/science_review/g2_batch44/source_receipts.json) · [跨疾病映射原证](../02_taxonomy/science_review/cross_disease_marker_boundary_next/source_receipts.json) · [食品同级原证](../11_validation/audit_reports/sibling_scope_axes_next/official_source_receipts.json) · [宏观模型回执](../11_validation/audit_reports/phase04_macro_validation_next/verification.json) · [水体版本原证](../11_validation/audit_reports/g2_asset_identity_batch40/source_receipts.json)
+
+[第 80 批范围原证](../01_research/phase_05/specialist_batch80/evidence_receipts.json) · [第 81 批范围原证](../01_research/phase_05/specialist_batch81/evidence_receipts.json) · [全部专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch81.json)

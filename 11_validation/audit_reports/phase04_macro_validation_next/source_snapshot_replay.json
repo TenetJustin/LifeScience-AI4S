@@ -1,0 +1,47 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "task": "04.06",
+  "recommendation": "partial",
+  "comparisons": 2,
+  "prior_fixed_locators": 4,
+  "new_public_document_receipts": 6,
+  "new_source_byte_checks": {
+    "BENCH-PUBLISHER": 5,
+    "BENCH-CROSSREF": 4,
+    "CMR-PUBLISHER": 5,
+    "CMR-CROSSREF": 4,
+    "CMR-CORRECTION-PUBLISHER": 5,
+    "CMR-CORRECTION-CROSSREF": 4
+  },
+  "retained_date_source_differences": {
+    "article": "2020-01",
+    "correction": "2021-03"
+  },
+  "synthetic_cases_passed": 16,
+  "synthetic_results": {
+    "T01": "calibration_evidence_only",
+    "T02": "pending:calibration_role_documented",
+    "T03": "pending:fit_model_bound",
+    "T04": "reference_candidate",
+    "T05": "pending:reference_own_artifact",
+    "T06": "pending:used_corrected_version",
+    "T07": "ready_for_independent_comparison_review",
+    "T08": "pending:known_independence",
+    "T09": "pending:same_question_endpoint",
+    "T10": "pending:subgroup_methods_match",
+    "T11": "pending:actual_comparison_available",
+    "T12": "pending:model_release_bound",
+    "T13": "ready_for_target_scope_review",
+    "T14": "pending:new_population_confirmed",
+    "T15": "pending:new_domain_observations",
+    "T16": "pending:used_corrected_version"
+  },
+  "scope_counts": {
+    "public_document_requests": 6,
+    "clinical_records_read": 0,
+    "model_or_scientific_payloads_read": 0,
+    "model_runs_performed": 0,
+    "independent_scientific_claim_confirmations": 0,
+    "formal_admissions": 0
+  }
+}

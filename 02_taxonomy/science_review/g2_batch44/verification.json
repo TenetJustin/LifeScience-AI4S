@@ -1,0 +1,26 @@
+{
+  "result": "passed_landscape_ecology_and_remote_product_boundary_replay",
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "mapping_row": 98,
+  "relation": "conditional_same_scope",
+  "candidate_second_level_fields": 1,
+  "new_cases": 4,
+  "historical_cases_replayed": 3,
+  "source_receipts": 6,
+  "synthetic_fixtures": {
+    "CLASSIFICATION_ONLY_FOREST_LAYER": "hold_landscape_process_keep_product",
+    "CROSS_ALGORITHM_COVER_MAP_DIFFERENCE": "hold_change_claim",
+    "HARMONIZED_LAYER_WITHOUT_LANDSCAPE_ANALYSIS": "retain_input_without_process_claim",
+    "OBSERVED_OCCURRENCES_ONLY": "review_row91_without_landscape_link",
+    "MEASURED_OUTCOMES_PLUS_LANDSCAPE_MODEL": "row98_observation_and_inference_distinct",
+    "DERIVED_FRAGMENTATION_INDEX_AS_MAIN_OUTPUT": "row98_derived_structure_only",
+    "CONSERVATION_PRIORITY_AS_PRIMARY_OUTPUT": "separate_protection_branch",
+    "SAMPLE_PROCESSOR_BENCHMARK_WITH_REUSE": "review_method_boundary",
+    "EQUIPMENT_WITHOUT_RESULT_IN_CONTEXT": "hold_primary_no_A09_E05",
+    "PRODUCT_TITLE_WITH_UNKNOWN_RELEASE": "hold_release_identity"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}
