@@ -401,3 +401,11 @@ Phase 05 第 82、83 批新增 2 项限定重点补证，另有 3 项记录新�
 04.13 对账 Pangu-Weather 原文和两项外部公开评估，保存数据年份、评测条件和实际独立性范围。Gaia 两个发行的上游 ESA 声明与机构目录许可证存在差异，按确切资产分列，商业使用和馆藏例外待证。 [外部评估](11_validation/audit_reports/phase04_independent_benchmark_validation_next/README.md) · [发行与许可](11_validation/audit_reports/g2_asset_identity_batch42/README.md)
 
 Phase 05 第 84、85 批新增 3 项限定重点补证，另有 2 项记录新增证据或明确缺口。累计 292/449，余 157，正式准入为零。G2–G5 开放。 [第 84 批](01_research/phase_05/specialist_batch84/README.md) · [第 85 批](01_research/phase_05/specialist_batch85/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch85.json) · [本轮索引](07_evidence/governance/autonomous_batch41.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH41.md)
+
+## 构象与生态修复边界、独立验证条件及标准版本
+
+第 29 条补齐天然淀粉聚合物模拟的范围证据，保留模拟时钟与实际观测时间之别。第 203 条以自然恢复、汇总统计和政策反例复跑，历史较窄候选仍待正向及单侧证据。23 条重点映射中可定位 10 条局部复跑，余 13 条待直接定位。园艺同级继续按实际发布角色区分生产统计、商品等级和采后库存。 [重点映射追踪](02_taxonomy/science_review/phase03_issue_trace_followup_next/README.md) · [构象](02_taxonomy/science_review/biopolymer_dynamics_boundary_next/README.md) · [生态修复](02_taxonomy/science_review/g2_batch47/README.md) · [园艺同级](11_validation/audit_reports/horticulture_peer_ranges_next/README.md)
+
+04.14 核实 NWM v1.0 使用独立未同化的评价观测，后续论文的版本与参照不同。IAPWS 普通水黏度的旧版、2003 修订、2008 继任及后续编辑日期分别登记，历史原件与分发许可仍待核。 [独立验证](11_validation/audit_reports/phase04_model_validation_independence_next/README.md) · [标准版本](11_validation/audit_reports/g2_asset_identity_batch43/README.md)
+
+Phase 05 第 86、87 批新增 4 项限定范围补证。累计 296/449，余 153，正式准入为零。G2–G5 开放。 [第 86 批](01_research/phase_05/specialist_batch86/README.md) · [第 87 批](01_research/phase_05/specialist_batch87/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch87.json) · [本轮索引](07_evidence/governance/autonomous_batch42.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH42.md)

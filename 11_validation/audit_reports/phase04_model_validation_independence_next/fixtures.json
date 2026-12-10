@@ -1,0 +1,121 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "declared_reference_role": true,
+    "exact_model_configuration": true,
+    "metric_and_group": true,
+    "observation_withheld": true,
+    "reference_run_overlap_known": true,
+    "same_scope": true,
+    "claimed_time_bound": true,
+    "valid_alternative_baseline": true,
+    "third_party_run_available": true,
+    "public_artifact_identity": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "author_reference",
+      "overrides": {},
+      "expected": "documented_reference_role"
+    },
+    {
+      "id": "T02",
+      "claim": "author_reference",
+      "overrides": {
+        "declared_reference_role": false
+      },
+      "expected": "pending:declared_reference_role"
+    },
+    {
+      "id": "T03",
+      "claim": "author_reference",
+      "overrides": {
+        "exact_model_configuration": false
+      },
+      "expected": "pending:exact_model_configuration"
+    },
+    {
+      "id": "T04",
+      "claim": "heldout_observation",
+      "overrides": {},
+      "expected": "eligible_for_independent_reference_review"
+    },
+    {
+      "id": "T05",
+      "claim": "heldout_observation",
+      "overrides": {
+        "observation_withheld": false
+      },
+      "expected": "pending:observation_withheld"
+    },
+    {
+      "id": "T06",
+      "claim": "heldout_observation",
+      "overrides": {
+        "reference_run_overlap_known": null
+      },
+      "expected": "pending:reference_run_overlap_known"
+    },
+    {
+      "id": "T07",
+      "claim": "heldout_observation",
+      "overrides": {
+        "same_scope": false
+      },
+      "expected": "pending:same_scope"
+    },
+    {
+      "id": "T08",
+      "claim": "reported_failure",
+      "overrides": {},
+      "expected": "specific_failure_documented"
+    },
+    {
+      "id": "T09",
+      "claim": "reported_failure",
+      "overrides": {
+        "metric_and_group": false
+      },
+      "expected": "pending:metric_and_group"
+    },
+    {
+      "id": "T10",
+      "claim": "reported_failure",
+      "overrides": {
+        "valid_alternative_baseline": false
+      },
+      "expected": "pending:valid_alternative_baseline"
+    },
+    {
+      "id": "T11",
+      "claim": "independent_replay",
+      "overrides": {},
+      "expected": "eligible_for_reproduction_review"
+    },
+    {
+      "id": "T12",
+      "claim": "independent_replay",
+      "overrides": {
+        "third_party_run_available": false
+      },
+      "expected": "pending:third_party_run_available"
+    },
+    {
+      "id": "T13",
+      "claim": "independent_replay",
+      "overrides": {
+        "public_artifact_identity": false
+      },
+      "expected": "pending:public_artifact_identity"
+    },
+    {
+      "id": "T14",
+      "claim": "independent_replay",
+      "overrides": {
+        "claimed_time_bound": false
+      },
+      "expected": "pending:claimed_time_bound"
+    }
+  ]
+}

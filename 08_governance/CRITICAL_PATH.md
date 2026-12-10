@@ -5,7 +5,7 @@
 | 优先级 | 当前工作 | 完成条件及依赖 |
 | --- | --- | --- |
 | P0 · G2 | 在候选层落实 M1-SCI-01/02 已提交的节点及映射提案，独立检查有效祖先范围与反例。继续 M1-SCI-03 真实资产身份和归属，推进 SCI-04 正式类型及证据复核。 | 采用同版本数据进行科学验证，记录矛盾、无对应、未决和归属冲突。工程通过、科学通过和实际签核分别登记。 |
-| P0 · Phase 05 | 继承 PR #4 的 698 项逐条稿，继续补齐余下的 157 项重点范围证据并裁决待定边界，完成独立类型判定。 | 承接 DREQ ID，逐项记录专业证据、纳排、语义处置和准入。可与分类科学验证并行。 |
+| P0 · Phase 05 | 继承 PR #4 的 698 项逐条稿，继续补齐余下的 153 项重点范围证据并裁决待定边界，完成独立类型判定。 | 承接 DREQ ID，逐项记录专业证据、纳排、语义处置和准入。可与分类科学验证并行。 |
 | P1 · G3 准备 | WorldCover v200 固定分片已通过公开题录、许可和响应头预检。准备文件内容与独立参照的核验条件。 | 真实 Phase 08 试点在 G2 与 Phase 06–07 交付后执行，按资产和用途核权，保存真实编目、检索、关系和回归证据。 |
 | P1 · 下游准备 | 继续 Phase 11 质量与合规、Phase 12 AI-ready 处理、Phase 14 评价设计。 | 早期可以验证协议和合成夹具。真实结果另用固定数据版、授权及可追溯指标核验。 |
 | 后续 | G3 → Phase 09/10 → Phase 13/14 → G4 → Phase 15/16 → G5 → 项目负责人最终验收。 | 规模化资源研究依 G3。以实际研究、质量和交付结果作各关卡判断。 |
@@ -44,7 +44,9 @@
 
 上一轮固定 41 条原始争议与映射的候选和回执定位。优先补齐专业覆盖缺口及仍待直接证据的独立条目。 [原始争议](../02_taxonomy/science_review/phase03_issue_trace_next/README.md) · [专业覆盖](../11_validation/audit_reports/traditional_emerging_scope_extension_next/README.md)
 
-本轮将重点映射的实际追踪复跑增至 8 条，另 15 条继续定位直接证据。演示档案的许可冲突按上游和机构目录分别取证。 [追加映射](../02_taxonomy/science_review/phase03_issue_trace_extension_next/README.md) · [许可证据](../11_validation/audit_reports/g2_asset_identity_batch42/README.md)
+上一轮将重点映射的实际追踪复跑增至 8 条，另 15 条继续定位直接证据。演示档案的许可冲突按上游和机构目录分别取证。 [追加映射](../02_taxonomy/science_review/phase03_issue_trace_extension_next/README.md) · [许可证据](../11_validation/audit_reports/g2_asset_identity_batch42/README.md)
+
+本轮将重点映射局部复跑增至 10 条。第 203 条原方向待证，后续需直接共同及单侧边界证据。 [追加映射](../02_taxonomy/science_review/phase03_issue_trace_followup_next/README.md) · [同级范围](../11_validation/audit_reports/horticulture_peer_ranges_next/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

@@ -1,0 +1,53 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "mapping_row": 29,
+  "candidate_pair": ["A02.03.03", "E01.04.02"],
+  "scope_condition_before": "共同构象动态；轨迹、构象集合、时间证据区别，方法本身另编。",
+  "scope_condition_after": "候选共同范围限科学主结果直接描述生物分子的构象变化或动态。分别标注固定结构、条件构象集合、具有已知模拟时钟的变化、以及另有独立现实时间依据的观测。混合交付按主要科学结果与可独立分发的组成另审。模型表现、通用物理参照和单一静态结构不据此推入动态主类。",
+  "observed": [
+    {
+      "id": "PREPRINT_SIMULATED_STRUCTURE_CHANGE",
+      "role": "biopolymer_simulation_output",
+      "outcome": "conditional_common_scope_for_simulation",
+      "source_ids": ["AMYLOSE-PREPRINT-REGISTRY", "AMYLOSE-PREPRINT-INDEX"],
+      "reason": "植物淀粉来源的天然聚合物模型是该研究对象，作者预印本范围支持模拟内的构象变化。真实时间独立验证和可运行档案仍待证。"
+    },
+    {
+      "id": "JOURNAL_MULTIROLE_EVIDENCE",
+      "role": "conformational_output_with_method_evaluation",
+      "outcome": "review_primary_scientific_and_methodological_roles",
+      "source_ids": ["AMYLOSE-JOURNAL-REGISTRY", "AMYLOSE-JOURNAL-INDEX", "AMYLOSE-PART-FIRST"],
+      "reason": "作者直接讨论自然聚合物构象和溶剂相关动态，也评价模型配置。登记提供论文与补件关系，尚未核补件内容是否为独立轨迹制品。"
+    },
+    {
+      "id": "CELLULOSE_STATIC_STRUCTURE",
+      "role": "biopolymer_static_structure",
+      "outcome": "refer_to_static_biomolecular_structure",
+      "source_ids": ["CELLULOSE-DIFFRACTION", "CELLULOSE-NATURE", "CELLULOSE-AUTHOR-ABSTRACT"],
+      "reason": "两篇原始论文须保持各自材料形态和发表身份。已确认的原声明是固定结构研究。已有结构登记只可支持静态角色参见。"
+    },
+    {
+      "id": "LIQUID_WATER_AS_REFERENCE",
+      "role": "nonbiological_physical_measurement",
+      "outcome": "external_physical_reference",
+      "source_ids": ["WATER-ARCHIVE"],
+      "reason": "液态水档案可提供非生物物性参照，其题录所指范围无需归入生物分子主分类，且该档案须与普通结构论文区分。"
+    }
+  ],
+  "synthetic": [
+    {"role": "biopolymer_simulation_output", "outcome": "conditional_common_scope_for_simulation"},
+    {"role": "biopolymer_static_structure", "outcome": "refer_to_static_biomolecular_structure"},
+    {"role": "condition_ensemble_without_time_order", "outcome": "hold_time_interpretation"},
+    {"role": "conformational_output_with_method_evaluation", "outcome": "review_primary_scientific_and_methodological_roles"},
+    {"role": "nonbiological_physical_measurement", "outcome": "external_physical_reference"}
+  ],
+  "authority_context": {"ANZSRC-FOR:310112": "Structural biology (incl. macromolecular modelling)"},
+  "limits": {
+    "g2": "open",
+    "formal_acceptance": false,
+    "automatic_conversion": false,
+    "formal_classification_assignments": 0,
+    "registered_archive_payloads_fetched": 0,
+    "biological_time_directly_verified": false
+  }
+}

@@ -300,3 +300,9 @@
 [本轮证据索引](governance/autonomous_batch41.json) · [重点映射追加回执](../02_taxonomy/science_review/phase03_issue_trace_extension_next/verification.json) · [园艺生理原证](../02_taxonomy/science_review/horticulture_physiology_boundary_next/source_receipts.json) · [农业系统原证](../02_taxonomy/science_review/g2_batch46/source_receipts.json) · [食品损失和浪费原证](../11_validation/audit_reports/food_sustainability_scope_next/source_receipts.json) · [外部评估](../11_validation/audit_reports/phase04_independent_benchmark_validation_next/verification.json) · [档案与许可](../11_validation/audit_reports/g2_asset_identity_batch42/source_receipts.json)
 
 [第 84 批范围原证](../01_research/phase_05/specialist_batch84/evidence_receipts.json) · [第 85 批范围原证](../01_research/phase_05/specialist_batch85/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch85.json)
+
+## 构象、生态修复与园艺同级证据
+
+[本轮证据索引](governance/autonomous_batch42.json) · [重点映射追加回执](../02_taxonomy/science_review/phase03_issue_trace_followup_next/verification.json) · [构象来源](../02_taxonomy/science_review/biopolymer_dynamics_boundary_next/source_receipts.json) · [生态修复来源](../02_taxonomy/science_review/g2_batch47/source_receipts.json) · [园艺同级来源](../11_validation/audit_reports/horticulture_peer_ranges_next/source_receipts.json) · [独立验证](../11_validation/audit_reports/phase04_model_validation_independence_next/verification.json) · [物性标准](../11_validation/audit_reports/g2_asset_identity_batch43/source_receipts.json)
+
+[第 86 批范围原证](../01_research/phase_05/specialist_batch86/evidence_receipts.json) · [第 87 批范围原证](../01_research/phase_05/specialist_batch87/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch87.json)

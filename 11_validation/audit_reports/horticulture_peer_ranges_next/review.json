@@ -1,0 +1,105 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "version": "m1-draft.1",
+  "task": "horticulture_peer_ranges",
+  "status": "partial_detached_scope_review",
+  "g2": "open",
+  "classification_change_applied": false,
+  "peer_anchor": {
+    "current_neighbor": {"row":163,"pointer":"/mappings/162","a":"A08.02.03","e":"E04.02.01.04","baseline_status":"phase03_conditional_carried"},
+    "unreopened_comparator": {"row":162,"pointer":"/mappings/161","a":"A08.02.02","e":"E04.02.01.03","baseline_status":"retain_change"},
+    "explanation": "A08.02.03 与 A08.02.02 同在 A08.02。E04.02.01.04 与 E04.02.01.03 同在 E04.02.01。生产、品质和采后是邻级边界审查的三种交付对象，未提出三个新同级节点。"
+  },
+  "authority": {
+    "scope_id":"ANZSRC-FOR:3008",
+    "label":"Horticultural production",
+    "version":"ANZSRC 2020 / 2025-10-24",
+    "source_id":"ABS-HORTICULTURE",
+    "locator":{"title":"Table 3!C91","code":"Table 3!B91","group_definition":"Table 4!D18","bounded_exclusion":"Table 4!E18"},
+    "source_restriction":"食品科学（含食品加工与包装）列入另组 3006。该父组条款不等于项目两个邻级分类范围一致。",
+    "normalized_node_line":81,
+    "normalized_edge_line":80,
+    "existing_related_references":[
+      {"index":824,"node":"A08.02"},
+      {"index":830,"node":"A08.02.03"},
+      {"index":4586,"node":"E04.02.01.04"}
+    ]
+  },
+  "review_axis": "先定位同一发行或可独立组件，再以主要科学交付和可回查的观测层级区分生产、品质和采后。发生阶段、商品名或规范中的等级只是可能语境。",
+  "peer_objects": {
+    "production": {
+      "kind":"production_result",
+      "positive_boundary":"交付明确生产统计或针对园艺生产对象的独立结果。要落到园艺专题，还需证实园艺问题及成分结果以外的实际目标。",
+      "excluded_inference":"由商品名或产量推断器官、生长、质量形成或采后生物变化。",
+      "status":"production_metadata_corroborated"
+    },
+    "quality": {
+      "kind":"quality_scope",
+      "positive_boundary":"实际品质记录需可定位具体被评估材料和测得的质量结果。按既有范围分别判断，单一规范只确认规则。",
+      "excluded_inference":"用商品等级、标签或库存状态代替品质观察。",
+      "status":"standard_only_actual_quality_record_pending"
+    },
+    "postharvest": {
+      "kind":"postharvest_scope",
+      "positive_boundary":"采后变化主结果需能回查同一对象在可比较的时点或状态中的关联和交付内容。只记录统计日期只能说明库存观察的时间点。",
+      "excluded_inference":"用库存量、调查日期或系列目录提到的损耗证明生物变化，或借食品处理用途把园艺范围扩大到食品科学。",
+      "status":"stock_identity_confirmed_trajectory_pending"
+    }
+  },
+  "public_cases": [
+    {
+      "id":"VEG_ANNUAL_2025_02_12",
+      "identity":"USDA NASS Vegetables Annual Summary, 2025-02-12",
+      "publication_date":"2025-02-12",
+      "identity_source":"VEGETABLE-ISSUE",
+      "scope_source":"VEGETABLE-SERIES",
+      "anchors":{"VEGETABLE-ISSUE":["title","issued"],"VEGETABLE-SERIES":["agricultural_totals","cultivation_unit"]},
+      "role":"production_aggregate",
+      "unit_semantics":"作物生产面积、利用、产量及价值等统计交付，元数据未核园艺试验专属范围。",
+      "expected":"production_context",
+      "limitation":"公布目录与发布期次可对照。未取得实际数据表、字段值、抽样样品或园艺专门设计。"
+    },
+    {
+      "id":"POTATO_STOCK_2025_12_17",
+      "identity":"USDA NASS Potato Stocks, 2025-12-17",
+      "publication_date":"2025-12-17",
+      "identity_source":"POTATO-ISSUE",
+      "scope_source":"POTATO-SERIES",
+      "anchors":{"POTATO-ISSUE":["title","issued"],"POTATO-SERIES":["on_hand_amount","series_also_mentions_loss"]},
+      "role":"inventory_aggregate",
+      "unit_semantics":"特定调查时点的库存量属于库存状态，系列资料还提及损耗信息。",
+      "expected":"inventory_context",
+      "limitation":"本次直接核了发行题录和系列范围。未核该期每项表、样品关联、损耗变量或可定位的品质变化记录。"
+    },
+    {
+      "id":"AMS_TOMATO_GRADES",
+      "identity":"USDA AMS Tomato Grades and Standards",
+      "identity_source":"TOMATO-GRADES",
+      "scope_source":"TOMATO-GRADES",
+      "anchors":{"TOMATO-GRADES":["standard_title","grade_label"]},
+      "role":"quality_standard",
+      "unit_semantics":"规则和等级定义。一个品级名称没有提供实际评价对象或记录。",
+      "expected":"reference_only",
+      "limitation":"网页留证，不宣称该页面是固定报告或某一批次的质量结果。"
+    }
+  ],
+  "shadow_cases": [
+    {"id":"H01","role":"production_aggregate","located":true,"expected":"production_context"},
+    {"id":"H02","role":"documented_horticulture_production","located":true,"expected":"bounded_horticultural_result"},
+    {"id":"H03","role":"quality_standard","located":true,"expected":"reference_only"},
+    {"id":"H04","role":"documented_quality_observation","located":true,"expected":"bounded_quality_candidate"},
+    {"id":"H05","role":"inventory_aggregate","located":true,"expected":"inventory_context"},
+    {"id":"H06","role":"postharvest_change","located":true,"linked_object_scope":false,"expected":"relation_pending"},
+    {"id":"H07","role":"postharvest_change","located":true,"linked_object_scope":true,"expected":"bounded_postharvest_candidate"},
+    {"id":"H08","role":"postharvest_change","located":false,"linked_object_scope":true,"expected":"identity_pending"},
+    {"id":"H09","role":"multiple_direct_outcomes","located":true,"expected":"competition_pending"},
+    {"id":"H10","role":"food_packaging","located":true,"expected":"neighbor_food_scope"},
+    {"id":"H11","role":"stock_context_and_grade_descriptions","located":true,"expected":"context_without_outcome"},
+    {"id":"H12","role":"unconfirmed","located":true,"expected":"purpose_pending"}
+  ],
+  "still_pending": [
+    "真实园艺品质样本、纵向采后变化及其独立发行身份尚待原证，不能据这两个汇总报告确认。",
+    "ANZSRC 组级约束及 AMS 商品等级规则仍不能证实项目的实际观测及分界标准。保持第 163 条历史条件，未重启第 162 条。",
+    "本轮不改树、对照、主控、版本或关卡，仅保存元数据与边界拒绝案例。"
+  ]
+}

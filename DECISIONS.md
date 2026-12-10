@@ -130,3 +130,6 @@
 | D-094 | 两项重点农业映射的共同范围 · 2026-12-11 | 162 条保留有生产目标的园艺生理共同范围。178 条保留 A 轨较宽、E 轨优化条件较窄。正式分类仍待证。 | [候选续审](02_taxonomy/science_review/phase03_issue_trace_extension_next/README.md) |
 | D-095 | 食品损失与浪费的发现候选 · 2026-12-11 | 按联合国指标启动双轨候选入口，保留零售前与零售、餐饮、住户的范围，实际汇总发行仍待核。 | [食品覆盖](11_validation/audit_reports/food_sustainability_scope_next/README.md) |
 | D-096 | 数据许可在主体和档案间有差异 · 2026-12-11 | Gaia 的 ESA 与机构目录条款分别登记。两版时间线及论文版权作为独立证据，商业使用及例外需核实。 | [版本与许可](11_validation/audit_reports/g2_asset_identity_batch42/README.md) |
+| D-097 | 构象动态与生态修复证据 · 2026-12-11 | 第 29 条的模拟共同范围需分别标注时间来源。第 203 条仍无充分正向和单侧范围证据，保持历史候选待核。 | [候选续审](02_taxonomy/science_review/phase03_issue_trace_followup_next/README.md) |
+| D-098 | 园艺同级观察对象 · 2026-12-11 | 生产统计、商品等级与时点库存分别按实证交付处理，直接品质观测和采后关联变化仍待核。 | [园艺同级复核](11_validation/audit_reports/horticulture_peer_ranges_next/README.md) |
+| D-099 | 物性参考标准的版本 · 2026-12-11 | IAPWS 原版、继任版、编辑更正及网页和服务器日期分开，历史原件及文件独立再使用条款持续待证。 | [版本追踪](11_validation/audit_reports/g2_asset_identity_batch43/README.md) |
