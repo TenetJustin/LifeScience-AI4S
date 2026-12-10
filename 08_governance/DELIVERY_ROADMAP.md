@@ -1,8 +1,8 @@
 # 从当前研究到正式交付
 
-本路线图以主计划、任务追踪表和逐项验收记录为准。自动执行启动基线为 `8022d4da6bb323c375c28c67998388efd4069b7b`，已验收 31 项。启动后复核通过并登记 01.03、01.04、01.06、01.07 和 07.04，自治接续轮新增验收 01.01、01.08、01.12、01.13 与 07.12，后一轮另验收 04.10 与 04.11，现为 43/256，余 213 项。阶段汇总按这些主计划任务计算。正式关卡、候选成果和执行准备分别查看，最新状态以任务表为准。 [Master Plan](../MASTER_PLAN.md) · [当前状态](../PROJECT_STATUS.md) · [逐项任务表](../TASK_TRACKER.json)
+本路线图以主计划、任务追踪表和逐项验收记录为准。自动执行启动基线为 `8022d4da6bb323c375c28c67998388efd4069b7b`，已验收 31 项。启动后复核通过并登记 01.03、01.04、01.06、01.07 和 07.04，自治接续轮新增验收 01.01、01.08、01.12、01.13 与 07.12，后续验收 04.10、04.11 与 07.07，现为 44/256，余 212 项。阶段汇总按这些主计划任务计算。正式关卡、候选成果和执行准备分别查看，最新状态以任务表为准。 [Master Plan](../MASTER_PLAN.md) · [当前状态](../PROJECT_STATUS.md) · [逐项任务表](../TASK_TRACKER.json)
 
-G1 已通过，A/E 双轨继续作为正式研究对象。当前先解决 G2 的分类科学边界与数据类型准入。已在专项目录完成补证的 64 项，占原 449 项需重点补证需求的 14.3%。剩余 385 项，正式类型准入另行验收。 [第二批核验](../01_research/phase_05/specialist_batch2/verification.json) · [第三批核验](../01_research/phase_05/specialist_batch3/verification.json) · [第四批核验](../01_research/phase_05/specialist_batch4/verification.json) · [第五批核验](../01_research/phase_05/specialist_batch5/verification.json) · [第六批核验](../01_research/phase_05/specialist_batch6/verification.json) · [至第七批去重复核](../11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json)
+G1 已通过，A/E 双轨继续作为正式研究对象。当前先解决 G2 的分类科学边界与数据类型准入。已在专项目录完成补证的 78 项，占原 449 项需重点补证需求的 17.4%。剩余 371 项，正式类型准入另行验收。 [第二批核验](../01_research/phase_05/specialist_batch2/verification.json) · [第三批核验](../01_research/phase_05/specialist_batch3/verification.json) · [第四批核验](../01_research/phase_05/specialist_batch4/verification.json) · [第五批核验](../01_research/phase_05/specialist_batch5/verification.json) · [第六批核验](../01_research/phase_05/specialist_batch6/verification.json) · [至第九批去重复核](../11_validation/audit_reports/g2_scope_coverage_batch9.json)
 
 ## 交付依赖图
 
@@ -131,7 +131,7 @@ flowchart TD
 | 04.07 研究医学与生物多模态模型 | 待执行 | — |
 | 04.08 研究科学世界模型与科学过程仿真 | 待执行 | — |
 | 04.09 研究科研 Agent 与自动化实验室 | 待执行 | — |
-| 04.12 搜集代表性模型的论文、模型卡及训练数据说明 | 待执行 | — |
+| 04.12 搜集代表性模型的论文、模型卡及训练数据说明 | 部分完成 | — |
 | 04.13 提取模型任务、输入输出、训练数据及评测数据 | 部分完成 | — |
 | 04.14 建立 AI 模型—科学问题—数据需求映射表 | 待执行 | — |
 | 04.15 识别传统科学数据体系对 AI 需求的覆盖缺口 | 部分完成 | — |
@@ -175,14 +175,13 @@ flowchart TD
 | 06.13 编写分类前缀检索与聚合程序 | 待执行 | — |
 | 06.14 验证编码唯一性、继承性及扩展性 | 待执行 | — |
 
-### Phase 07 · 数据属性体系与知识关联设计（已验收 8/17）
+### Phase 07 · 数据属性体系与知识关联设计（已验收 9/17）
 
 | 任务 | 当前状态 | 逐项前置 |
 | --- | --- | --- |
 | 07.03 研究不同生命科学数据类型的专业元数据标准 | 待执行 | — |
 | 07.05 为每种数据类型设计专属属性 | 待执行 | — |
 | 07.06 设计 AI 训练适用性属性 | 待执行 | — |
-| 07.07 设计数据质量与可信度属性 | 待执行 | — |
 | 07.09 设计访问权限、许可证及合规属性 | 待执行 | — |
 | 07.11 建立物种、基因、蛋白质、疾病等实体标准化规则 | 待执行 | — |
 | 07.13 设计数据集与科学实体、实验、模型之间的关联规则 | 部分完成 | — |

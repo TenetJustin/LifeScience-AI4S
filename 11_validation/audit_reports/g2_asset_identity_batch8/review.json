@@ -1,0 +1,64 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "397589817c8200f403ae444841b4043424b30d31",
+  "review_scope": "publisher_public_metadata_and_documentation",
+  "cases": {
+    "P03-12": {
+      "ledger_asset": "HEST-1k",
+      "science_asset": {
+        "id": "MahmoodLab/hest",
+        "repository_commit": "7e8d5a0b0aace41d8c8ec0f6ecea80e4ad2a61ec",
+        "maintainer_document_version": "v1.3.0",
+        "listed_version_index": "HEST_v1_3_0.csv",
+        "original_paper_count": 1229,
+        "documented_current_count": 1276,
+        "unit": "可配对的一整张 H&E 组织切片及对应空间转录组样本；不从配对推断纵向动态。",
+        "published_license": "CC-BY-NC-SA-4.0",
+        "runtime_metadata": "public_repository_metadata",
+        "protected_paths": "repository refs and exact commit card returned HTTP 401",
+        "payload_or_actual_item_scope_verified": false
+      },
+      "benchmark_asset": {
+        "id": "MahmoodLab/hest-bench",
+        "repository_commit": "b039b5965ed7092f280d4f336da7972ef9a10e1a",
+        "formal_version_tag": null,
+        "unit": "评测任务中按固定训练和测试切片评价从组织形态预测相对表达的性能",
+        "maintainer_document_license": "CC-BY-NC-SA-4.0",
+        "host_card_license": null,
+        "listed_split_csv_count": 58,
+        "actual_item_scope_verified": false,
+        "evaluation_execution_verified": false
+      },
+      "science_candidate_a": "A03.04.01",
+      "science_candidate_e": "E01.06.02.01",
+      "benchmark_candidate_a": "A10.02.03",
+      "benchmark_candidate_e": "E06.02.01.03",
+      "disposition": "distinct_science_and_benchmark_metadata_anchors_use_not_approved",
+      "evidence": ["HEST-01", "HEST-02", "HEST-03", "HEST-04", "HEST-05", "HEST-06", "HEST-07"]
+    },
+    "P03-17": {
+      "ledger_asset": "TreeOfLife-10M",
+      "id": "imageomics/TreeOfLife-10M",
+      "registered_dataset_doi": "10.57967/hf/7542",
+      "registered_version": "ffa2a31",
+      "cited_repository_commit": "ffa2a318a1396f2f9e456ba171d3b5b5d8b4f051",
+      "observed_default_repository_commit": "91debffb7146c32c89d76feb1eb575b555e2ecc7",
+      "original_bioclip_training_repository_commit": "69ca82e7481dcae0764f7c5452ea32b3a41cf620",
+      "unit": "生物体图像与关联分类标签的汇编；未确认逐图采集、标注或全部来源重发布。",
+      "compilation_waiver": "CC0-1.0",
+      "individual_media_license": "mixed_item_level_rights",
+      "rights_audited_per_item": false,
+      "access_metadata": "public_ungated_repository_metadata",
+      "train_small_role": "overlapping_subset_of_train",
+      "registered_snapshot_to_original_training_equivalence": false,
+      "evaluation_release_verified": false,
+      "science_candidate_a": "A06.01.01",
+      "science_candidate_e": "E02.01.01.01",
+      "disposition": "cited_snapshot_resolved_scope_and_reuse_open",
+      "evidence": ["TOL-01", "TOL-02", "TOL-03", "TOL-04", "TOL-05", "TOL-06"]
+    }
+  },
+  "formal_admission": false,
+  "datasets_downloaded": false,
+  "g2_approved": false
+}

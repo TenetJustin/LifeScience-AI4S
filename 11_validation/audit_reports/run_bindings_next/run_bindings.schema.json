@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/research/run-bindings/0.1.0-draft",
+  "title": "Proposed run input bindings for research review",
+  "type": "object",
+  "required": ["binding_schema_version", "run", "inputs"],
+  "additionalProperties": false,
+  "properties": {
+    "binding_schema_version": {"const": "0.1.0-draft"},
+    "run": {
+      "type": "object",
+      "required": ["activity_id", "run_id", "stage", "occurred_at", "principal_scope", "environment_region", "model"],
+      "additionalProperties": false,
+      "properties": {
+        "activity_id": {"$ref": "#/$defs/id"},
+        "run_id": {"$ref": "#/$defs/id"},
+        "stage": {"enum": ["training", "evaluation", "inference"]},
+        "occurred_at": {"type": "string", "format": "date-time"},
+        "principal_scope": {"$ref": "#/$defs/id"},
+        "environment_region": {"$ref": "#/$defs/id"},
+        "model": {
+          "type": "object",
+          "required": ["model_id", "model_release_id", "participation"],
+          "additionalProperties": false,
+          "properties": {
+            "model_id": {"$ref": "#/$defs/id"},
+            "model_release_id": {"$ref": "#/$defs/id"},
+            "participation": {"enum": ["trained_output", "evaluated_model", "inference_model"]}
+          }
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["binding_id", "asset"],
+        "additionalProperties": false,
+        "properties": {
+          "binding_id": {"$ref": "#/$defs/id"},
+          "asset": {
+            "type": "object",
+            "required": ["asset_id", "release_id", "release_reference", "component_id", "sha256"],
+            "additionalProperties": false,
+            "properties": {
+              "asset_id": {"$ref": "#/$defs/id"},
+              "release_id": {"$ref": "#/$defs/id"},
+              "release_reference": {"type": "string", "format": "uri"},
+              "component_id": {"$ref": "#/$defs/id"},
+              "split_id": {"$ref": "#/$defs/id"},
+              "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          },
+          "role": {"enum": ["features", "targets", "weights", "predictions", "reference", "context"]},
+          "role_evidence_id": {"$ref": "#/$defs/id"},
+          "authorization_id": {"$ref": "#/$defs/id"}
+        }
+      }
+    }
+  },
+  "$defs": {"id": {"type": "string", "minLength": 1}}
+}

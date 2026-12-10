@@ -1257,10 +1257,13 @@
       "title": "搜集代表性模型的论文、模型卡及训练数据说明",
       "owner": "Codex",
       "phase": "04",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_model_cards_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_model_cards_next/README.md",
+        "11_validation/audit_reports/phase04_model_cards_next/model_evidence.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1738,10 +1741,13 @@
       "title": "设计数据质量与可信度属性",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/quality_attribute_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/quality_attribute_design_next/README.md",
+        "11_validation/audit_reports/quality_attribute_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1823,7 +1829,9 @@
         "11_validation/audit_reports/metadata_entity_relations_next/README.md",
         "11_validation/audit_reports/metadata_entity_relations_next/verification.json",
         "11_validation/audit_reports/metadata_entity_relations_next/REVISION.md",
-        "11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json"
+        "11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json",
+        "11_validation/audit_reports/run_bindings_next/README.md",
+        "11_validation/audit_reports/run_bindings_next/verification.json"
       ],
       "evidence_ids": []
     },
@@ -3691,11 +3699,12 @@
     {
       "id": "M1-SCI-01",
       "lead": "Codex",
-      "status": "candidate_patches_imported_pending_science_retest",
+      "status": "partial_candidate_scope_previews_verified_other_scope_pending",
       "depends_on": [],
       "outputs": [
         "02_taxonomy/science_review/proposal_scope.json",
-        "02_taxonomy/science_review/group_reviews.json"
+        "02_taxonomy/science_review/group_reviews.json",
+        "02_taxonomy/science_review/candidate_scope_batch8/verification.json"
       ]
     },
     {
@@ -3704,7 +3713,8 @@
       "status": "proposals_imported_pending_counterexamples",
       "depends_on": [],
       "outputs": [
-        "02_taxonomy/science_review/mapping_proposals.jsonl"
+        "02_taxonomy/science_review/mapping_proposals.jsonl",
+        "02_taxonomy/science_review/g2_batch8/verification.json"
       ]
     },
     {
@@ -3713,7 +3723,8 @@
       "status": "metadata_rechecked_asset_scope_open",
       "depends_on": [],
       "outputs": [
-        "07_evidence/governance/source_rechecks.json"
+        "07_evidence/governance/source_rechecks.json",
+        "11_validation/audit_reports/g2_asset_identity_batch8/verification.json"
       ]
     },
     {
@@ -3724,7 +3735,8 @@
       "outputs": [
         "01_research/phase_05/specialist/registry.jsonl",
         "11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json",
-        "11_validation/audit_reports/g2_type_intake_batch7/review.json"
+        "11_validation/audit_reports/g2_type_intake_batch7/review.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch9.json"
       ]
     },
     {
@@ -3888,6 +3900,18 @@
       "phase05_remaining_scope_reviews": 385,
       "phase01_authority_supplement": "11_validation/audit_reports/authority_coverage_next/verification.json",
       "g2_readiness": "11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json"
+    },
+    "third_goal_continuation": {
+      "baseline": "397589817c8200f403ae444841b4043424b30d31",
+      "completed_task_ids": ["07.07"],
+      "partial_task_ids": ["04.12", "07.13"],
+      "candidate_scope_preview": "02_taxonomy/science_review/candidate_scope_batch8/verification.json",
+      "stage_and_organ_scope_preview": "02_taxonomy/science_review/g2_batch8/verification.json",
+      "asset_identity": "11_validation/audit_reports/g2_asset_identity_batch8/verification.json",
+      "run_binding_design": "11_validation/audit_reports/run_bindings_next/verification.json",
+      "new_phase05_scope_reviews": 14,
+      "phase05_remaining_scope_reviews": 371,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch9.json"
     }
   }
 }

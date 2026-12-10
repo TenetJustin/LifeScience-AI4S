@@ -68,3 +68,9 @@
 [国标两支原图对照](../11_validation/audit_reports/authority_coverage_next/README.md) · [科学知识图谱与推理原证](../11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json) · [实体与活动原证](../11_validation/audit_reports/metadata_entity_relations_next/source_receipts.json)
 
 [五项科学评测版本与定位](../11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json) · [实体与活动修订复验](../11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json)
+
+## 候选范围与质量属性续批
+
+[研究范围补丁](../02_taxonomy/science_review/candidate_scope_batch8/overlay.json) · [HEST 与 TreeOfLife-10M 发布原证](../11_validation/audit_reports/g2_asset_identity_batch8/source_receipts.json) · [质量属性官方来源](../11_validation/audit_reports/quality_attribute_design_next/source_receipts.json) · [运行级绑定来源](../11_validation/audit_reports/run_bindings_next/source_receipts.json) · [临床图文模型原证](../11_validation/audit_reports/phase04_model_cards_next/model_evidence.json)
+
+[S06 生命周期和器官疾病原证](../02_taxonomy/science_review/g2_batch8/source_receipts.json) · [Phase 05 第八批范围原证](../01_research/phase_05/specialist_batch8/evidence_receipts.json) · [第九批范围原证](../01_research/phase_05/specialist_batch9/evidence_receipts.json)

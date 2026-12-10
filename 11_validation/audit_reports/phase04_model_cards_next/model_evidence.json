@@ -1,0 +1,151 @@
+{
+  "baseline": "397589817c8200f403ae444841b4043424b30d31",
+  "master_task": "04.12",
+  "review_recommendation": "partial",
+  "model_profile": {
+    "asset_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "author": "microsoft",
+    "release_commit": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+    "registry_modified": "2025-01-14T18:29:54.000Z",
+    "registered_task": "zero-shot-image-classification",
+    "research_input": "医学或生物医学科研图像及英文文本描述。",
+    "research_output": "可用于图文对照和匹配的表示及下游研究预测。",
+    "research_scope": "图文检索、图像分类、视觉问答的原论文研究。模型卡限定科研或复现用途，指出英语语料背景及部署不在声明用途内。",
+    "card_license": "mit",
+    "card_license_scope": "仅登记模型发布卡的许可声明。训练文献和图片条款、评测素材许可及实际用途仍逐项核验。"
+  },
+  "publication": {
+    "author_manuscript": "arXiv:2303.00915v3",
+    "version_of_record_title": "A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image–Text Pairs",
+    "version_of_record_doi": "10.1056/aioa2400640",
+    "doi_published_date": [
+      2025,
+      1,
+      1
+    ],
+    "doi_publication_volume": "2",
+    "doi_publication_issue": "1",
+    "caution": "作者卡的 BibTeX 与 DOI 登记使用不同的年份口径，引用时保留卡版本和 Crossref 出版日期。出版版正文未取得，未作逐字一致性推断。"
+  },
+  "training_disclosure": {
+    "corpus_name": "PMC-15M",
+    "source_type": "源自 PubMed Central 开放获取来源的科研论文图片与图注配对。",
+    "observation_unit": "图片—图注配对，来源论文标识可作为组键候选。",
+    "author_reported_pairs": 15282336,
+    "denominator": "作者稿描述的语料统计。",
+    "license_and_membership": "本次未取得逐项成员和许可证清单，亦未重跑作者公开的生成流程，无法逐项核验此模型版本的实际成员与训练和评测集交集。",
+    "source_refs": [
+      "AUTHORS-V3",
+      "MODEL-CARD",
+      "CODE-RECORD"
+    ]
+  },
+  "evaluation_disclosure": {
+    "same_source_holdout": "作者报告从 PMC-15M 留出的图文对检索评测，不能外推为独立医院或外部人群评价。",
+    "reported_holdout_pairs": 725739,
+    "additional_task_families": [
+      "图文检索",
+      "医学图像分类",
+      "视觉问答"
+    ],
+    "comparison_guard": "区分同一母资源的留出评估、其他标准科研基准和真实场景验证。不可把语料总量或留出计数直接计为训练成员数。",
+    "source_refs": [
+      "AUTHORS-V3",
+      "MODEL-CARD"
+    ]
+  },
+  "sources": {
+    "AUTHORS-V3": {
+      "kind": "author_manuscript",
+      "version": "arXiv:2303.00915v3",
+      "url": "https://arxiv.org/html/2303.00915v3",
+      "http": 200,
+      "retrieved_at": "2026-12-11T00:42:21+08:00",
+      "bytes": 228819,
+      "sha256": "913b863ecdf2ec4ec4a74980d0451fc880e1579137735970fd1cec9331609de8",
+      "locators": [
+        "id=\"Sx2.SSx1.SSS0.Px1\"",
+        "id=\"Sx2.SSx1.SSS0.Px3\"",
+        "id=\"Sx2.SSx2\"",
+        "id=\"Sx5\""
+      ]
+    },
+    "MODEL-CARD": {
+      "kind": "author_model_card",
+      "version": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "url": "https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/raw/9f341de24bfb00180f1b847274256e9b65a3a32e/README.md",
+      "http": 200,
+      "retrieved_at": "2026-12-11T00:42:21+08:00",
+      "bytes": 10287,
+      "sha256": "4f23faa276bdeef957a0f7c00088f913214bcaad93d79e7768accb9ab5d0f58e",
+      "locators": [
+        "# BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+        "## Training Data",
+        "### Intended Use",
+        "#### Out-of-Scope Use",
+        "## Reference",
+        "## Limitations"
+      ]
+    },
+    "RELEASE-RECORD": {
+      "kind": "publisher_model_registry",
+      "version": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "url": "https://huggingface.co/api/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/revision/9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "http": 200,
+      "retrieved_at": "2026-12-11T00:42:21+08:00",
+      "bytes": 7276,
+      "sha256": "04cbfa2a820fe9a0f44f4c84fc43a63b636d45784273c87714dbe1b3af2420d8",
+      "locators": [
+        "id",
+        "sha",
+        "pipeline_tag",
+        "cardData"
+      ]
+    },
+    "DOI-RECORD": {
+      "kind": "doi_bibliography",
+      "version": "NEJM AI, volume 2, issue 1",
+      "url": "https://api.crossref.org/works/10.1056/AIoa2400640",
+      "http": 200,
+      "retrieved_at": "2026-12-11T00:42:46+08:00",
+      "bytes": 21960,
+      "sha256": "5ce244f2dcd1cb33e3a7ddbf62c724701c394c57eeac86abb3522d93b9d64325",
+      "locators": [
+        "message.DOI",
+        "message.title",
+        "message.published.date-parts"
+      ]
+    },
+    "CODE-RECORD": {
+      "kind": "publisher_code_repository_metadata",
+      "version": "snapshot",
+      "url": "https://api.github.com/repos/microsoft/BiomedCLIP_data_pipeline",
+      "http": 200,
+      "retrieved_at": "2026-12-11T00:42:46+08:00",
+      "bytes": 7744,
+      "sha256": "44ecebffa30e069bd81d5fbd3f47f066a3dadbf877e148a4557a6fda7e240057",
+      "locators": [
+        "full_name",
+        "html_url"
+      ]
+    }
+  },
+  "blocked_attempt": {
+    "uri": "https://ai.nejm.org/doi/full/10.1056/AIoa2400640",
+    "http": 403,
+    "retrieved_at": "2026-12-11T00:42:46+08:00",
+    "impact": "论文出版方页面返回访问阻塞，原作者稿用于训练与评测文本复核，Crossref 仅确认卷期 DOI。"
+  },
+  "review_limits": [
+    "这一个模型族的论文、模型卡和训练数据说明证据已分别建立。",
+    "Phase 04 各研究范式的代表模型清单和正式覆盖审查仍待完成。",
+    "模型参数、评测样本、训练语料和图像载荷均未获取，无独立复现或权利核验结论。"
+  ],
+  "verification": {
+    "http_200_source_receipts": 5,
+    "http_403_blocked_attempts": 1,
+    "verified_locators": 19,
+    "model_families_reviewed": 1,
+    "corpus_assets_acquired": 0
+  }
+}

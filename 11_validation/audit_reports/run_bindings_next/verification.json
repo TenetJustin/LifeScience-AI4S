@@ -1,0 +1,464 @@
+{
+  "baseline": "397589817c8200f403ae444841b4043424b30d31",
+  "schema_version": "0.1.0-draft",
+  "evidence_scope": "synthetic_bindings_and_legacy_metadata_replay",
+  "official_sources": 4,
+  "frozen_reference_example_verified": true,
+  "passed": 19,
+  "total": 19,
+  "legacy_compatibility": {
+    "original_errors": [],
+    "m1_errors": [],
+    "companion_required": false,
+    "passed": true
+  },
+  "cases": [
+    {
+      "case": "training_with_features_targets_and_weights",
+      "expected_states": [
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-1",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-2",
+            "observation": "supported",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": true
+      },
+      "passed": true
+    },
+    {
+      "case": "same_release_may_have_two_evidenced_input_roles",
+      "expected_states": [
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-1",
+            "observation": "supported",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": true
+      },
+      "passed": true
+    },
+    {
+      "case": "evaluation_distinguishes_predictions_and_reference",
+      "expected_states": [
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-1",
+            "observation": "supported",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": true
+      },
+      "passed": true
+    },
+    {
+      "case": "inference_inputs_use_inference_authorization",
+      "expected_states": [
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-1",
+            "observation": "supported",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": true
+      },
+      "passed": true
+    },
+    {
+      "case": "another_edition_cannot_reuse_observation_or_decision",
+      "expected_states": [
+        [
+          "conflict_observation_scope",
+          "conflict_decision_scope"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_observation_scope",
+            "authorization": "conflict_decision_scope"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "concept_url_cannot_replace_known_release_reference",
+      "expected_states": [
+        [
+          "conflict_release_reference_or_digest",
+          "conflict_decision_scope"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_release_reference_or_digest",
+            "authorization": "conflict_decision_scope"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "mismatching_component_hash_cannot_reuse_release_reference",
+      "expected_states": [
+        [
+          "conflict_release_reference_or_digest",
+          "conflict_decision_scope"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_release_reference_or_digest",
+            "authorization": "conflict_decision_scope"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "role_absent_keeps_the_use_unverified",
+      "expected_states": [
+        [
+          "pending_role",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "pending_role",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "use_descriptor_does_not_replace_run_evidence",
+      "expected_states": [
+        [
+          "pending_observation_evidence",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "pending_observation_evidence",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "no_decision_keeps_permission_pending_not_the_observation",
+      "expected_states": [
+        [
+          "supported",
+          "pending_decision"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "pending_decision"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "one_unresolved_input_blocks_aggregate_readiness",
+      "expected_states": [
+        [
+          "supported",
+          "supported"
+        ],
+        [
+          "supported",
+          "pending_decision"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "supported"
+          },
+          {
+            "binding_id": "input-1",
+            "observation": "supported",
+            "authorization": "pending_decision"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "training_decision_does_not_cover_evaluation",
+      "expected_states": [
+        [
+          "supported",
+          "conflict_decision_scope"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "conflict_decision_scope"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "inference_cannot_claim_reference_ground_truth_input",
+      "expected_states": [
+        [
+          "conflict_input_role",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_input_role",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "evidence_cannot_assert_wrong_model_participation",
+      "expected_states": [
+        [
+          "conflict_model_role",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_model_role",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "evidence_cannot_reuse_other_run_identity",
+      "expected_states": [
+        [
+          "conflict_observation_scope",
+          "supported"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "conflict_observation_scope",
+            "authorization": "supported"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "explicit_denial_preserves_the_technical_observation",
+      "expected_states": [
+        [
+          "supported",
+          "denied"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "denied"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "expired_decision_at_execution_time",
+      "expected_states": [
+        [
+          "supported",
+          "pending_decision_time_window"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "pending_decision_time_window"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "unverified_conditions_do_not_grant_authorization",
+      "expected_states": [
+        [
+          "supported",
+          "pending_conditions_or_evidence"
+        ]
+      ],
+      "expected_invalid": null,
+      "observed": {
+        "inputs": [
+          {
+            "binding_id": "input-0",
+            "observation": "supported",
+            "authorization": "pending_conditions_or_evidence"
+          }
+        ],
+        "all_inputs_supported_for_stated_action": false
+      },
+      "passed": true
+    },
+    {
+      "case": "duplicate_binding_id",
+      "expected_states": [],
+      "expected_invalid": [
+        "duplicate_binding_id"
+      ],
+      "observed": {
+        "invalid": [
+          "duplicate_binding_id"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "g2": "open",
+  "g3": "open"
+}

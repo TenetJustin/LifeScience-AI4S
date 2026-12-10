@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 16.8%（43/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 17.2%（44/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -89,3 +89,11 @@ G2 复核林木生产、森林碳通量和生物量密度的主归边界。本�
 Phase 05 第七批解释 9 项临床候选范围，按原始 ID 跨批次复算后，原 449 项待补证中累计 64 项已补，剩余 385 项。05.02 与 05.11 登记为部分完成。 [逐项说明](01_research/phase_05/specialist_batch7/README.md) · [跨批次去重核验](11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json)
 
 04.10 科学知识图谱与推理模型和 04.11 科学模型评测研究通过验收，原证与合成例分别归档。07.13 登记为部分完成。M1 已能检测测定关系中的显式实验冲突及部分已声明的预测模型冲突，训练和评测的运行级输入绑定仍待建模。国标林学、水产学已增补 67 个深层代码与 67 条父子边，中图法正式详表仍待合法获取，01.09–01.11 保持开放。 [知识图谱与推理](11_validation/audit_reports/phase04_knowledge_methods_next/README.md) · [基准评测](11_validation/audit_reports/phase04_benchmark_next/README.md) · [实体和活动关联修订](11_validation/audit_reports/metadata_entity_relations_next/REVISION.md) · [权威分类来源增补](11_validation/audit_reports/authority_coverage_next/README.md)
+
+## 候选范围与质量属性续批
+
+07.07 的数据质量与可信度属性设计通过验收。两版 Schema 的 12 个合成检查通过，实际资产的专业指标和阈值继续核验。07.13 增加区分训练、评测和推断的运行级绑定草案，19 项合成测试通过。共同 Schema 集成和真实运行证据仍待核。04.12 补齐 BiomedCLIP 的版本化资料，剩余范式仍按部分完成追踪。 [质量属性](11_validation/audit_reports/quality_attribute_design_next/README.md) · [运行绑定](11_validation/audit_reports/run_bindings_next/README.md) · [模型资料](11_validation/audit_reports/phase04_model_cards_next/README.md)
+
+据原证复判编制六个 A/E 节点的候选范围补丁，保留更改前字段、原树及三个条件映射。资产侧分别核对 HEST 观察库、独立 HEST-Benchmark 和 TreeOfLife-10M 固定公开记录，实际数据或评分访问及逐项许可仍待证。G2 保持开放。 [节点范围补丁](02_taxonomy/science_review/candidate_scope_batch8/README.md) · [压力案例身份](11_validation/audit_reports/g2_asset_identity_batch8/README.md)
+
+复核年龄资格和主要科学结局的区别后，已可预览 S06 的九项候选改动。四条跨轨映射保持条件关系。Phase 05 第八、九批合计完成 14 项重点范围补证，待补由 385 降至 371。A07 尚余一项直接证据缺口，保留待证。正式类型及资产准入为零。 [S06 前后值与案例](02_taxonomy/science_review/g2_batch8/README.md) · [农业林草渔业补证](01_research/phase_05/specialist_batch8/README.md) · [医学药学补证](01_research/phase_05/specialist_batch9/README.md) · [跨批次覆盖](11_validation/audit_reports/g2_scope_coverage_batch9.json)
