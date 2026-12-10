@@ -5,16 +5,16 @@
 | 范围 | 当前状态 |
 | --- | --- |
 | Phase 00 | 初始化和工具验证完成。 |
-| Phase 01 | 标准研究及工程资产已存，来源版本与权威解释仍有复核项。 |
+| Phase 01 | 国标适用版本与 OECD 分类研究已验收（01.02、01.05）。其他来源、结构化及映射仍有复核项。 [原证审查](11_validation/audit_reports/authority_acceptance_next/README.md) |
 | Phase 02 | 120 项对账、评分和权重复算已存三版，四腔心脏 v2 身份待核。 |
 | Phase 03 | A/E 重建 V1.0 与独立工程核验已存。节点、关系和源语义的科学签核待定。 |
-| Phase 04 | 可取得的研究前缀作为继承证据，完整报告尾部待补。 |
+| Phase 04 | 外置原稿哈希匹配，确认在 §7.3 证据表中断。已补 MLCommons 原始方法证据，历史全文仍待取得。 [来源复核](11_validation/audit_reports/phase04_recovery_next/README.md) |
 | Phase 05 V0.2 / Phase 07-A | PR #1 已合入 main，原始交接及版本独立保留。 [Phase 07-A 交接](01_research/phase_07a/README.md) · [Phase 05 V0.2 来源](01_research/phase_07a/upstream/phase05_v0.2/) |
 | M1 分类 | 18 项冲突和 23 项重点映射完成提案，产出 A/E 候选树、修订历史及资产压力案例。 [分类修订](02_taxonomy/m1/) |
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 11.3%（29/256），上次为 4.7%（12/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 12.1%（31/256），本轮起点为 11.3%（29/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -57,3 +57,9 @@
 ## 并行专项续批结果
 
 本批复核 17 项医学与药学候选，其中 15 项取得可定位的范围证据，2 项继续待补，剩余 414 项待做此级别补证。WorldCover v200 固定分片完成 13 项在线预检和离线重放，另有 7 项单元测试通过。实际文件内容和独立参照仍待验证。主线用 4 项案例复判 2 条组织与细胞动态候选映射，保留原处置状态。A/E 双轨延续，G2、G3 开放。 [批次审计](11_validation/audit_reports/g2_batch3/README.md)
+
+## 交付路线与本轮验收
+
+本轮正式验收 01.02 和 01.05。复核留存原件、两份修改单重建结果及 OECD FORD 表 2.2 的全部 48 个代码，01.09–01.11 仍按既有范围继续。WorldCover 验证报告明确所用参照样本不会公开，固定分片仍缺经核验的独立参照。质量专项补验了派生文件谱系的错版、哈希和循环等 9 项合成用例。 [交付路线及逐项清单](08_governance/DELIVERY_ROADMAP.md) · [权威标准复核](11_validation/audit_reports/authority_acceptance_next/README.md) · [独立参照预检](11_validation/asset_pilot_precheck_next/README.md) · [溯源用例](11_validation/quality_preflight_next/README.md)
+
+Phase 05 第四批为 6 项临床候选补齐范围证据，剩余待做同级别补证的 408 项。DREQ-0303 提议将实测时序和区间统计分别登记。保留原 DREQ ID、旧药学待证项，以及正式准入状态。 [第四批逐项复核](01_research/phase_05/specialist_batch4/README.md)

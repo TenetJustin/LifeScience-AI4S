@@ -1,0 +1,95 @@
+{
+  "baseline": "aae7ddccefa09fd6509d5b6799dbdd9d2fda89bb",
+  "rule": "P11-Q07",
+  "evidence_scope": "synthetic_fixture_only",
+  "passed": 9,
+  "total": 9,
+  "cases": [
+    {
+      "id": "exact_version_hash_in_two_step_dag",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "existing_release_with_other_release_hash",
+      "expected": [
+        "input_hash_mismatch"
+      ],
+      "observed": [
+        "input_hash_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "id": "release_not_in_registry",
+      "expected": [
+        "unregistered_input_release_file"
+      ],
+      "observed": [
+        "unregistered_input_release_file"
+      ],
+      "passed": true
+    },
+    {
+      "id": "input_has_no_frozen_hash",
+      "expected": [
+        "missing_input_hash"
+      ],
+      "observed": [
+        "missing_input_hash"
+      ],
+      "passed": true
+    },
+    {
+      "id": "declared_hash_cannot_stand_in_for_registry",
+      "expected": [
+        "input_hash_mismatch"
+      ],
+      "observed": [
+        "input_hash_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "id": "missing_raw_input_dependency",
+      "expected": [
+        "no_activity_inputs"
+      ],
+      "observed": [
+        "no_activity_inputs"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mutual_dependency_between_outputs",
+      "expected": [
+        "lineage_cycle"
+      ],
+      "observed": [
+        "lineage_cycle"
+      ],
+      "passed": true
+    },
+    {
+      "id": "input_is_unproduced_derived_file",
+      "expected": [
+        "derived_file_without_producer"
+      ],
+      "observed": [
+        "derived_file_without_producer"
+      ],
+      "passed": true
+    },
+    {
+      "id": "ambiguous_producer",
+      "expected": [
+        "multiple_output_producers"
+      ],
+      "observed": [
+        "multiple_output_producers"
+      ],
+      "passed": true
+    }
+  ]
+}

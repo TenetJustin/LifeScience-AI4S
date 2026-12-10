@@ -321,18 +321,22 @@
       "title": "研究我国国家标准《学科分类与代码》及其适用版本",
       "owner": "GPT",
       "phase": "01",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
       "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
       "outputs": [
         "12_logs/gpt_research/phase_01_chat_export.md",
-        "01_research/classification_standards/GPT_REVIEW.md"
+        "01_research/classification_standards/GPT_REVIEW.md",
+        "11_validation/audit_reports/authority_acceptance_next/README.md",
+        "11_validation/audit_reports/authority_acceptance_next/verification.json"
       ],
       "evidence_ids": [
         "GPT-PHASE01",
         "GB-2009",
         "GB-CATALOG",
-        "GB-ONLINE"
+        "GB-ONLINE",
+        "GB-AMENDMENT-1",
+        "GB-AMENDMENT-2"
       ]
     },
     {
@@ -378,12 +382,14 @@
       "title": "研究 OECD 科学技术领域分类体系",
       "owner": "GPT",
       "phase": "01",
-      "status": "gpt_draft_received",
+      "status": "completed",
       "depends_on": [],
       "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
       "outputs": [
         "12_logs/gpt_research/phase_01_chat_export.md",
-        "01_research/classification_standards/GPT_REVIEW.md"
+        "01_research/classification_standards/GPT_REVIEW.md",
+        "11_validation/audit_reports/authority_acceptance_next/README.md",
+        "11_validation/audit_reports/authority_acceptance_next/verification.json"
       ],
       "evidence_ids": [
         "GPT-PHASE01",
@@ -3743,6 +3749,37 @@
     "lead_science_review": "02_taxonomy/science_review/g2_batch3/tissue_dynamics.json",
     "audit": "11_validation/audit_reports/g2_batch3/README.md",
     "review_status": "scoped_evidence_and_asset_precheck_formal_acceptance_open",
+    "gates": {
+      "G2": "open",
+      "G3": "open"
+    }
+  },
+  "parallel_batch4": {
+    "baseline": "aae7ddccefa09fd6509d5b6799dbdd9d2fda89bb",
+    "roadmap": "08_governance/DELIVERY_ROADMAP.md",
+    "authority_acceptance": {
+      "completed_task_ids": ["01.02", "01.05"],
+      "verification": "11_validation/audit_reports/authority_acceptance_next/verification.json"
+    },
+    "phase05": {
+      "reviewed": 6,
+      "supplemental_focused_scope_evidence": 6,
+      "still_requiring_focused_scope_explanation": 408,
+      "formal_admissions": 0,
+      "verification": "01_research/phase_05/specialist_batch4/verification.json"
+    },
+    "asset_reference": {
+      "status": "method_verified_reference_samples_unavailable",
+      "verification": "11_validation/asset_pilot_precheck_next/check_result.json"
+    },
+    "quality_preflight": {
+      "synthetic_checks_passed": 9,
+      "verification": "11_validation/quality_preflight_next/fixture_results.json"
+    },
+    "phase04": {
+      "status": "original_prefix_verified_tail_missing_alternative_method_source",
+      "verification": "11_validation/audit_reports/phase04_recovery_next/evidence.json"
+    },
     "gates": {
       "G2": "open",
       "G3": "open"

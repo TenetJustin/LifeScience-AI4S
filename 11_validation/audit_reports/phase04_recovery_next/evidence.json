@@ -1,0 +1,59 @@
+{
+  "baseline": "aae7ddccefa09fd6509d5b6799dbdd9d2fda89bb",
+  "reviewed_on": "2026-12-10",
+  "historical_prefix": {
+    "evidence_id": "GPT-PHASE04",
+    "source_message_id": "db716a87-29dc-4684-8084-164f430bf56e",
+    "bytes_verified": 39997,
+    "sha256_verified": "e0d13bc557843b679573b8635454eca9733f81c9e1965c985b18a34db819e846",
+    "line_count": 700,
+    "last_complete_row": "Confidence",
+    "partial_final_row": "| Versio",
+    "last_visible_section": "§7.3 科学知识关系与证据",
+    "historical_tail_status": "not_recovered"
+  },
+  "independent_source": {
+    "evidence_id": "P04-CROISSANT-SPEC-1.0",
+    "title": "Croissant Format Specification",
+    "publisher": "MLCommons",
+    "version": "1.0",
+    "publication_date_as_displayed": "2024-03-01",
+    "requested_url": "https://docs.mlcommons.org/croissant/docs/croissant-spec.html",
+    "effective_url": "https://docs.mlcommons.org/croissant/docs/croissant-spec.html",
+    "retrieved_at": "2026-12-10T23:44:49+08:00",
+    "http_status": 200,
+    "source_bytes": 179898,
+    "source_sha256": "17efd81c21a5be46690ac0ad9503d4c5bf18ff79321c5fe15b24ef402546fd60",
+    "role": "public_primary_standard_supporting_metadata_method_only",
+    "locators": [
+      {
+        "anchor": "dataset-versioningcheckpoints",
+        "claim": "数据集版本与文件摘要承担不同作用。对版本化数据中所用文件强烈建议保存 SHA-256，持续变化的文件须单独处理。"
+      },
+      {
+        "anchor": "fileobject",
+        "claim": "FileObject 描述实际文件并允许定位实际内容和容器。"
+      },
+      {
+        "anchor": "recordset",
+        "claim": "RecordSet 描述源数据的记录结构、字段及可声明的唯一键。"
+      },
+      {
+        "anchor": "field",
+        "claim": "Field.source 可以定位字段到其数据源，Field.dataType 记录数据类型。"
+      },
+      {
+        "anchor": "splits",
+        "claim": "可声明训练、验证、测试等拆分，由适用的记录集合引用拆分定义。"
+      }
+    ],
+    "applies_to": ["04.13", "04.14", "04.15", "12.03", "12.10", "12.13"]
+  },
+  "limits": [
+    "补充的元数据方法原证不重构缺失的 GPT 正文。",
+    "来源支持字段和可追溯记录的表达，不能为单个模型或数据集填充缺少证据的训练、验证及测试成员。",
+    "声明拆分不足以证明无泄漏，实际成员、分组和跨组检查需另验。"
+  ],
+  "formal_task_status_changes": 0,
+  "gates_approved": 0
+}

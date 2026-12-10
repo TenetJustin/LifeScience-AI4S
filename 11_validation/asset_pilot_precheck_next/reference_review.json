@@ -1,0 +1,61 @@
+{
+  "baseline": "aae7ddccefa09fd6509d5b6799dbdd9d2fda89bb",
+  "case_id": "P08A-09",
+  "map_release": "v200",
+  "reference_year": 2021,
+  "tile": "N00E006",
+  "candidate": {
+    "name": "CGLS-LC validation dataset, adaptation used for ESA WorldCover 2021 v200",
+    "role": "external_reference",
+    "reference_release_id": null,
+    "method_document": {
+      "document_id": "WorldCover_PVR_v2.0",
+      "document_version": "2.0",
+      "issue_date": "2022-10-25",
+      "evidence_id": "WC-R02",
+      "locator": "封面、印刷页2文档发布表、§2.1.1–2.1.3、§3.1表3、附录1",
+      "access": "public_documentation"
+    },
+    "label_method": "expert_interpretation",
+    "label_provenance": {
+      "source": "Geo-Wiki 上的极高分辨率影像视觉解译，经区域专家复核",
+      "sampling_unit": "100 m × 100 m PSU，每个含 10 × 10 个 10 m × 10 m SSU",
+      "location_support": "Sentinel-2 UTM 参考网格",
+      "land_cover_scheme": "UN LCCS 参照要素；图级判定比较 SSU 主标签与 3 × 3 邻域备选标签",
+      "map_labels_used_as_reference": false,
+      "uses_candidate_map_for_sample_selection": true,
+      "training_disjoint_confirmed": null
+    },
+    "scope": {
+      "documented_geography": "全球与分洲概率抽样；有非洲汇总",
+      "expected_year": 2021,
+      "observation_year": null,
+      "time_qualification": null,
+      "tile_overlap": null,
+      "unit_ids_or_geometry": null,
+      "legend_crosswalk_audited": null,
+      "sample_design_independence_confirmed": null
+    },
+    "distribution": {
+      "access": "not_public_per_publisher",
+      "rights_verified": false,
+      "exact_asset_locator": null
+    },
+    "evidence_locators": [
+      {"receipt": "WC-R01", "locator": "Product Validation Report"},
+      {"receipt": "WC-R02", "locator": "印刷页2发布表；§2.1.1印刷页10–11；§2.1.2印刷页12–13；§2.1.3印刷页14–15；§3.1表3印刷页16；附录1印刷页26起"}
+    ],
+    "decision": "method_evidence_only",
+    "pending": "需取得具有确定版本、访问权和 N00E006 样本定位的独立参照，再复核时间稳定性、标签语义、位置配准和训练／参照交叉。"
+  },
+  "four_chamber_version": {
+    "case_id": "P03-24",
+    "historical_label": "v2",
+    "official_doi": "10.5281/zenodo.3890034",
+    "exact_version_confirmed": false,
+    "evidence_ids": ["CW-R01", "CW-01", "CW-02", "CW-03", "CW-05"],
+    "disposition": "hold_unchanged"
+  },
+  "dataset_payload_fetched": false,
+  "g3_accepted": false
+}
