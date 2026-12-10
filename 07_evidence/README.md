@@ -60,3 +60,11 @@
 [14 套权威体系及机构案例综合比较](../11_validation/audit_reports/classification_comparison_next/comparison.json) · [39 份留存原件核验](../11_validation/audit_reports/classification_comparison_next/verification.json)
 
 [六条设计原则及反例](../11_validation/audit_reports/classification_principles_next/principles.json) · [复跑回执](../11_validation/audit_reports/classification_principles_next/verification.json)
+
+## G2 关键路径续批
+
+[森林经营和生态边界](../02_taxonomy/science_review/g2_batch7/source_receipts.json) · [两项资产身份原证](../11_validation/audit_reports/g2_asset_identity_next/source_receipts.json) · [临床候选发布原证](../11_validation/audit_reports/g2_type_intake_batch7/source_receipts.json) · [第七批临床范围原证](../01_research/phase_05/specialist_batch7/evidence_receipts.json)
+
+[国标两支原图对照](../11_validation/audit_reports/authority_coverage_next/README.md) · [科学知识图谱与推理原证](../11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json) · [实体与活动原证](../11_validation/audit_reports/metadata_entity_relations_next/source_receipts.json)
+
+[五项科学评测版本与定位](../11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json) · [实体与活动修订复验](../11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json)

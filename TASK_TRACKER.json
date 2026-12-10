@@ -1229,10 +1229,13 @@
       "title": "研究科学知识图谱与科学推理模型",
       "owner": "GPT",
       "phase": "04",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_knowledge_methods_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_knowledge_methods_next/README.md",
+        "11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1240,10 +1243,13 @@
       "title": "研究科学模型评测及 Benchmark",
       "owner": "GPT",
       "phase": "04",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_benchmark_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_benchmark_next/README.md",
+        "11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1316,10 +1322,13 @@
       "title": "分析各主题的基础观测数据需求",
       "owner": "GPT + Codex",
       "phase": "05",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "01_research/phase_05/specialist_batch7/README.md",
+      "outputs": [
+        "01_research/phase_05/specialist_batch7/README.md",
+        "01_research/phase_05/specialist_batch7/adjudications.psv"
+      ],
       "evidence_ids": []
     },
     {
@@ -1415,10 +1424,13 @@
       "title": "分析各主题的训练、验证及独立评测数据",
       "owner": "GPT + Codex",
       "phase": "05",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "01_research/phase_05/specialist_batch7/README.md",
+      "outputs": [
+        "01_research/phase_05/specialist_batch7/README.md",
+        "01_research/phase_05/specialist_batch7/adjudications.psv"
+      ],
       "evidence_ids": []
     },
     {
@@ -1804,10 +1816,15 @@
       "title": "设计数据集与科学实体、实验、模型之间的关联规则",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/metadata_entity_relations_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/metadata_entity_relations_next/README.md",
+        "11_validation/audit_reports/metadata_entity_relations_next/verification.json",
+        "11_validation/audit_reports/metadata_entity_relations_next/REVISION.md",
+        "11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3702,10 +3719,12 @@
     {
       "id": "M1-SCI-04",
       "lead": "Codex",
-      "status": "specialist_449_scope_checks_and_type_admission_pending",
+      "status": "specialist_scope_review_and_type_admission_pending",
       "depends_on": [],
       "outputs": [
-        "01_research/phase_05/specialist/registry.jsonl"
+        "01_research/phase_05/specialist/registry.jsonl",
+        "11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json",
+        "11_validation/audit_reports/g2_type_intake_batch7/review.json"
       ]
     },
     {
@@ -3719,7 +3738,8 @@
         "M1-SCI-04"
       ],
       "outputs": [
-        "11_validation/audit_reports/governance/gate_checkpoint.json"
+        "11_validation/audit_reports/governance/gate_checkpoint.json",
+        "11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json"
       ]
     },
     {
@@ -3859,6 +3879,15 @@
         "formal_admissions": 0,
         "verification": "01_research/phase_05/specialist_batch6/verification.json"
       }
+    },
+    "second_goal_continuation": {
+      "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+      "completed_task_ids": ["04.10", "04.11"],
+      "partial_task_ids": ["05.02", "05.11", "07.13"],
+      "new_phase05_scope_reviews": 9,
+      "phase05_remaining_scope_reviews": 385,
+      "phase01_authority_supplement": "11_validation/audit_reports/authority_coverage_next/verification.json",
+      "g2_readiness": "11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json"
     }
   }
 }

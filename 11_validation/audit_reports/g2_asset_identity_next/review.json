@@ -1,0 +1,52 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "scope": "public_metadata_only",
+  "cases": {
+    "P03-24": {
+      "ledger_asset": "四腔心脏疾病虚拟队列",
+      "historical_label": "v2",
+      "publisher_article_doi": "10.1371/journal.pone.0235145",
+      "exact_published_record": {
+        "doi": "10.5281/zenodo.3890034",
+        "concept_doi": "10.5281/zenodo.3890033",
+        "record_revision": 2,
+        "asset_version": null,
+        "issued": "2020-06-11",
+        "license": "CC-BY-4.0",
+        "container_count": 24,
+        "container_structure": "原发表者描述每个编号模型容器含粗、细两种网格；该粒度区分属于同一记录的配套表达。"
+      },
+      "case_disposition": "historical_version_binding_open",
+      "primary_a": null,
+      "primary_e": null,
+      "related_evidence_ids": ["CW-01", "CW-02", "CW-03", "CW-05", "CW-R01"],
+      "new_receipts": ["CARD-01", "CARD-02", "CARD-03", "CARD-04", "CARD-05", "CARD-06", "CARD-07"],
+      "required_before_binding": "原发布者对 v2 明确发版声明、独立标识或提交前后清单，且能与所列模型文件逐项绑定。原论文 2020 版可按固定 DOI 另提同一项目的替换压力案例。"
+    },
+    "P03-21": {
+      "ledger_asset": "综合生命科学开放文献语料",
+      "confirmed_upstream": {
+        "publisher": "NIH/NLM NCBI PubMed Central",
+        "collection": "PMC Article Datasets, including PMC Open Access Subset",
+        "bucket": "pmc-oa-opendata",
+        "inventory_object": "inventory-reports/pmc-oa-opendata/metadata/2026-12-10T01-00Z/manifest.json",
+        "inventory_timestamp_utc": "2026-12-10T01:00:00+00:00",
+        "inventory_schema_version": "2016-11-30",
+        "listed_inventory_components": 11,
+        "scope": "上游文章数据包的日库存元数据索引，不代表已筛选的项目语料。",
+        "reuse": "每篇文章的版本和许可分别核对。"
+      },
+      "project_subset_release": null,
+      "verified_item_level_rights": null,
+      "case_disposition": "upstream_inventory_confirmed_specialized_subset_open",
+      "candidate_a_inherited": "A00.01.02",
+      "candidate_e_inherited": "E00.01.02",
+      "new_receipts": ["PMC-01", "PMC-02", "PMC-03", "PMC-04", "PMC-05"],
+      "required_before_binding": "在已批准条件下先定纳入与排除规则、按文章版本逐项处理许可、记录撤稿更新和去重，保存有时间及文件或清单哈希的子集发行记录。"
+    }
+  },
+  "dataset_payload_fetched": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

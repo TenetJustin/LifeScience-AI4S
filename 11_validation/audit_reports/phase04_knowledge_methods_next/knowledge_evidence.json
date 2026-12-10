@@ -1,0 +1,246 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "master_task": "04.10",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "scope": "科学文献和证据的知识图谱、结构化贡献管理、证据检索与有范围的模型推理。仅抽取非双用途方法与元数据。",
+  "acceptance_basis": [
+    "分别研究代表性文献及科研贡献图结构、检索推理模型和开放语料评估。",
+    "每一段给出可回查的官方原件版本及判定边界。",
+    "向后续知识库和数据类型任务留出分层身份、出处、版本、方向、语境和评审约束。",
+    "以无害构造反例验证数据角色和审查语义。"
+  ],
+  "primary_sources": {
+    "ORKG": {
+      "title": "Open Research Knowledge Graph: Next Generation Infrastructure for Semantic Scholarly Knowledge",
+      "version": "arXiv:1901.10816v3",
+      "official_url": "https://arxiv.org/pdf/1901.10816v3",
+      "received_at": "2026-12-11T00:31:46+08:00",
+      "http_status": 200,
+      "bytes": 1013610,
+      "sha256": "146caea7c024865bd23ba1ca7b81b7c02f4741b31da25c868cb0f0732044fcdd",
+      "locators": {
+        "scope": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 2,
+          "search_term": "PROBLEM STATEMENT"
+        },
+        "versioning": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 3,
+          "search_term": "Versioning and provenance"
+        },
+        "compare": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 3,
+          "search_term": "State-of-the-Art comparison"
+        }
+      }
+    },
+    "SCIFACT": {
+      "title": "Fact or Fiction: Verifying Scientific Claims",
+      "version": "EMNLP 2020 final proceedings",
+      "official_url": "https://aclanthology.org/2020.emnlp-main.609.pdf",
+      "received_at": "2026-12-11T00:31:16+08:00",
+      "http_status": 200,
+      "bytes": 4114861,
+      "sha256": "e51a1fab569f2dcb00f7806fe95094e25a34c027140709725d3d05b7a0af9ac7",
+      "locators": {
+        "retrieve_and_locate": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 5,
+          "search_term": "Rationale selection"
+        },
+        "label": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 6,
+          "search_term": "Label prediction"
+        },
+        "oracle_modes": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 7,
+          "search_term": "Oracle rationale"
+        }
+      }
+    },
+    "SCIFACT-OPEN": {
+      "title": "SciFact-Open: Towards open-domain scientific claim verification",
+      "version": "Findings of EMNLP 2022 final proceedings",
+      "official_url": "https://aclanthology.org/2022.findings-emnlp.347.pdf",
+      "received_at": "2026-12-11T00:31:16+08:00",
+      "http_status": 200,
+      "bytes": 641700,
+      "sha256": "dedc957c7a3696620b2682fe1fa4cc2e3703204ee1f4e4d4ca4475ada0a04a85",
+      "locators": {
+        "task": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 2,
+          "search_term": "Task definition"
+        },
+        "nei": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 2,
+          "search_term": "Not Enough Info"
+        },
+        "pooling": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 3,
+          "search_term": "Pooling for evidence collection"
+        },
+        "performance": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 6,
+          "search_term": "Model performance"
+        },
+        "reliability": {
+          "locator_type": "PDF page, one based",
+          "pdf_page": 7,
+          "search_term": "Dataset reliability"
+        }
+      }
+    },
+    "PROV-O": {
+      "title": "PROV-O: The PROV Ontology",
+      "version": "W3C Recommendation 2013-04-30",
+      "official_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "received_at": "2026-12-11T00:31:01+08:00",
+      "http_status": 200,
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "locators": {
+        "derived": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "id=\"wasDerivedFrom\""
+        },
+        "primary": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "id=\"hadPrimarySource\""
+        },
+        "activity": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "id=\"Activity\""
+        }
+      }
+    },
+    "DATACITE": {
+      "title": "DataCite metadata schema 4.6 relationType vocabulary",
+      "version": "4.6",
+      "official_url": "https://schema.datacite.org/meta/kernel-4.6/include/datacite-relationType-v4.xsd",
+      "received_at": "2026-12-11T00:31:46+08:00",
+      "http_status": 200,
+      "bytes": 2937,
+      "sha256": "d281da6d2bee4347595e1969ffef34839e1ab663e08beb21cee8ac9967114c2c",
+      "locators": {
+        "citations": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "<xs:enumeration value=\"Cites\""
+        },
+        "references": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "<xs:enumeration value=\"References\""
+        }
+      }
+    },
+    "OPENALEX": {
+      "title": "OpenAlex Work attributes",
+      "version": "documentation snapshot",
+      "official_url": "https://help.openalex.org/data/works/attributes/",
+      "received_at": "2026-12-11T00:32:02+08:00",
+      "http_status": 200,
+      "bytes": 78010,
+      "sha256": "d0b88e9242d5d9bd1194ff0583bf8a69c7aa89b3f104d0cba11d7c88ee682898",
+      "locators": {
+        "cited_works": {
+          "locator_type": "HTML or XSD text",
+          "pdf_page": null,
+          "search_term": "href=\"#referenced_works\""
+        }
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "P04-KG-01",
+      "topic": "书目及引用网络",
+      "input": "已标识发布物及其引用清单",
+      "output": "带方向的论文引用和书目关联",
+      "scope": "DataCite 的 Cites 和 References 以及 OpenAlex 的 referenced_works 提供导航与候选召回。单一书目边不能建立特定科学陈述的支持或反驳。",
+      "refs": [
+        "DATACITE:citations",
+        "DATACITE:references",
+        "OPENALEX:cited_works"
+      ]
+    },
+    {
+      "id": "P04-KG-02",
+      "topic": "结构化科研贡献图",
+      "input": "科学贡献描述、术语和粒度对齐的属性",
+      "output": "可比较的陈述、关系和结果表",
+      "scope": "ORKG 将论文所述研究贡献显式建模，支持关系及属性比较，并保留陈述版本和溯源接口。对照科学结论仍需原文位置、适用上下文、方法与单位。",
+      "refs": [
+        "ORKG:scope",
+        "ORKG:versioning",
+        "ORKG:compare"
+      ]
+    },
+    {
+      "id": "P04-KG-03",
+      "topic": "可定位证据的推理流水线",
+      "input": "待核查陈述及可检索的研究摘要语料",
+      "output": "候选摘要、证据跨度和相对于陈述的判断标签",
+      "scope": "原作者 VERISCI 将检索、证据句选择、标签判定分开。已知真值摘要和开放检索属于不同评测条件。标签表示给定语料及来源的相对判断，不能替代独立证据审查。",
+      "refs": [
+        "SCIFACT:retrieve_and_locate",
+        "SCIFACT:label",
+        "SCIFACT:oracle_modes"
+      ]
+    },
+    {
+      "id": "P04-KG-04",
+      "topic": "开放语料推理评测及覆盖偏差",
+      "input": "陈述和比原任务更大的摘要集合",
+      "output": "对候选文献与陈述对的证据判定和开放语料评价",
+      "scope": "SciFact-Open 用约 50 万摘要和候选池标注评估开放式核查，并报告从小语料设置向大语料的泛化障碍。未标注或未检出的文献不能转成反驳，需显式保存候选范围与缺失状态。",
+      "refs": [
+        "SCIFACT-OPEN:task",
+        "SCIFACT-OPEN:nei",
+        "SCIFACT-OPEN:pooling",
+        "SCIFACT-OPEN:performance",
+        "SCIFACT-OPEN:reliability"
+      ]
+    },
+    {
+      "id": "P04-KG-05",
+      "topic": "来源和模型判断分别登记",
+      "input": "版本化发布、抽取后的陈述、模型判断及出处",
+      "output": "方向明确可回查的派生图",
+      "scope": "PROV-O 可表达实体如何经活动派生和追溯到来源，支持检查版本与生成过程。内容的有效性、适用范围、审查状态和置信度另作独立字段。",
+      "refs": [
+        "PROV-O:derived",
+        "PROV-O:primary",
+        "PROV-O:activity"
+      ]
+    }
+  ],
+  "access_attempt_excluded": {
+    "requested_url": "https://www.nature.com/articles/s41597-024-03109-z",
+    "effective_url": "https://www.nature.com/articles/s41597-024-03109-z",
+    "http_status": 404,
+    "received_at": "2026-12-11T00:31:01+08:00",
+    "effect": "页面请求未提供证据，最终报告采用可访问的 OpenAlex 官方属性说明覆盖书目链接语义。"
+  },
+  "implementation_and_later_work": [
+    "未获取评测语料或执行模型。模型训练数据、实际效果和公开资产许可由相应任务核验。",
+    "原 Phase 04 作者报告尾部待补。项目知识库的实现、合规、性能和验收分别留在 Phase 13/14。"
+  ],
+  "verification": {
+    "official_http_200": 6,
+    "primary_locators_confirmed": 17,
+    "documented_findings": 5,
+    "benchmark_runs": 0
+  }
+}

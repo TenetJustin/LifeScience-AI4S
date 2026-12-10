@@ -1,0 +1,91 @@
+[
+  {
+    "source_id": "PDX-MI",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5752117/",
+    "retrieved_at": "2026-12-10T16:31:13+00:00",
+    "status_code": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5752117/",
+    "content_type": "text/html",
+    "bytes": 178316,
+    "sha256": "f1d5d50ea1b38958c5e663324928a207d08acbc4867d8c4ba7d7038e215c27d5",
+    "extension": "html",
+    "actual_page_title": "Dietary Inflammatory Index and Ovarian Cancer Risk in a New Jersey Case-Control Study - PMC",
+    "result": "different_pmc_article",
+    "substitute_anchor_ids": [
+      "PDX-IDENT"
+    ]
+  },
+  {
+    "source_id": "PDX-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1158%2F0008-5472.CAN-17-0582&resultType=core&format=json",
+    "retrieved_at": "2026-12-10T16:31:55+00:00",
+    "error": "The read operation timed out",
+    "result": "read_timeout",
+    "substitute_anchor_ids": [
+      "PDX-IDENT"
+    ]
+  },
+  {
+    "source_id": "PDX-EPMC-RETRY",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22PDX-MI%22&resultType=core&format=json&pageSize=8",
+    "retrieved_at": "2026-12-10T16:33:26+00:00",
+    "error": "The read operation timed out",
+    "result": "read_timeout",
+    "substitute_anchor_ids": [
+      "PDX-IDENT"
+    ]
+  },
+  {
+    "source_id": "WHO-COVER",
+    "url": "https://www.who.int/publications/m/item/vaccination-coverage-cluster-surveys-reference-manual",
+    "retrieved_at": "2026-12-10T16:31:13+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "COVER-ADMIN",
+      "COVER-ESTIMATE"
+    ]
+  },
+  {
+    "source_id": "WHO-COVER-ISBN",
+    "url": "https://www.who.int/publications/i/item/9789241516124",
+    "retrieved_at": "2026-12-10T16:31:55+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "COVER-ADMIN",
+      "COVER-ESTIMATE"
+    ]
+  },
+  {
+    "source_id": "UNICEF-WUENIC",
+    "url": "https://data.unicef.org/topic/child-health/immunization/",
+    "retrieved_at": "2026-12-10T16:31:55+00:00",
+    "status_code": 500,
+    "error": "HTTP Error 500: Internal Server Error",
+    "result": "http_500",
+    "substitute_anchor_ids": [
+      "COVER-ADMIN",
+      "COVER-ESTIMATE"
+    ]
+  },
+  {
+    "source_id": "GHO-COVER",
+    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/245",
+    "retrieved_at": "2026-12-10T16:31:55+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/245",
+    "content_type": "text/html",
+    "bytes": 185513,
+    "sha256": "bf71cc73de97a241a1d577f80179059b0b9cdd59e726d2f111adab4fa894f06e",
+    "extension": "html",
+    "actual_page_title": "Indicator Metadata Registry Details",
+    "result": "generic_metadata_shell_no_target_fields_in_response",
+    "substitute_anchor_ids": [
+      "COVER-ADMIN",
+      "COVER-ESTIMATE"
+    ]
+  }
+]

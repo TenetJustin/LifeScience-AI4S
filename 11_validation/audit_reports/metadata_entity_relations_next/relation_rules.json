@@ -1,0 +1,58 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "task_id": "07.13",
+  "proposed_task_state": "partial",
+  "relations": [
+    {
+      "family": "scientific_entity",
+      "role": "curated_subject",
+      "direction": "dataset -> scientific_entity",
+      "placement": "relationship/about_entity",
+      "required_scope_evidence": ["dataset record and applicable version", "entity identifier or versioned terminology mapping", "source location backing the aboutness statement"],
+      "guard": "Aboutness supports catalog discovery. It does not imply that an individual or specimen was measured.",
+      "sources": ["DWC-EVENT", "GBIF-OCC"],
+      "implementation": "shape_and_endpoint_types_available"
+    },
+    {
+      "family": "scientific_entity",
+      "role": "sample_or_observation",
+      "direction": "dataset -> role-qualified entity; observed entity -> sampling event",
+      "placement": "research_context.objects AND relationship/has_sample or observed_in when supported",
+      "required_scope_evidence": ["native sample or observation identity and role", "matching event reference", "measured or observed status and observation scope"],
+      "guard": "A documented taxon, a collected specimen and an occurrence assertion use independent identifiers and context.",
+      "sources": ["DWC-EVENT", "GBIF-OCC", "ISA-MODEL"],
+      "implementation": "typed_object_roles_and_event_checks_available"
+    },
+    {
+      "family": "experiment",
+      "role": "measurement_or_generation",
+      "direction": "dataset or observation -> experiment context; generated_dataset -> measurement activity; measured entities -> activity input",
+      "placement": "relationship/measured_in and context.experiment_id, or generated_by with a provenance acquisition or measurement record",
+      "required_scope_evidence": ["explicit assay or experiment identifier", "experiment description and observation scope", "input sample and output dataset roles", "source pointer sufficient to bind the dataset to the actual assay or activity"],
+      "guard": "An umbrella investigation, a protocol description, an assay observation and an identified process execution have separate scopes. If a direct measurement relation names an experiment as its endpoint and context, both must refer to that same experiment or a separately evidenced development of the record must explain the two roles.",
+      "sources": ["ISA-MODEL", "W3C-PROVO"],
+      "implementation": "context_kind_and_generation_output_checked; direct_experiment_endpoint_alignment_unchecked"
+    },
+    {
+      "family": "model",
+      "role": "prediction_assertion_or_generation",
+      "direction": "predicted subject -> predicted object with model context; prediction_dataset -> generation activity",
+      "placement": "relationship/predicts with context.model_id; generated_by and provenance inputs for a specific output dataset",
+      "required_scope_evidence": ["model identity and version", "actual run and its input and output boundary", "prediction scope and disclosed role"],
+      "guard": "A model output or an association inferred from a model remains a computational claim. For a claimed prediction dataset, the named model must be evidenced as part of the production activity, and the dataset must be an actual output.",
+      "sources": ["W3C-PROVO", "MLFLOW-INPUT"],
+      "implementation": "prediction_context_and_generation_output_checked; model_run_binding_unchecked"
+    },
+    {
+      "family": "model",
+      "role": "training_or_evaluation_input",
+      "direction": "a specific dataset version -> qualified training or evaluation input of a model activity",
+      "placement": "proposed qualified lineage, pending mainline field and validator design",
+      "required_scope_evidence": ["dataset identity and release", "input component or split", "activity or run ID", "model identity/version", "role and evidence distinguishing actual use from advertised suitability"],
+      "guard": "A training or evaluation label in ai_uses expresses a purpose. A run link must be supported by the corresponding input record. Generic computation and adjacency do not identify the role.",
+      "sources": ["W3C-PROVO", "MLFLOW-INPUT"],
+      "implementation": "structured_role_and_run_reference_not_available_in_current_rule"
+    }
+  ],
+  "gates": {"G2": "open", "G3": "open"}
+}

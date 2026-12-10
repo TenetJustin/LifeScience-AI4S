@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 16.0%（41/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 16.8%（43/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -81,3 +81,11 @@ One Health 边界复判依据三项公开原证和三项合成反例，支持城
 01.12 在八项前置已验收后完成。综合比较覆盖 14 套体系及机构案例，39 份留存原件字节与哈希复核通过。采集、深层标准化、语义映射和正式分类基线按各自任务继续。 [分类体系比较](11_validation/audit_reports/classification_comparison_next/README.md)
 
 01.13 在综合比较验收后完成。六条可借鉴原则逐项绑定权威来源和反例，12 项案例核对通过。Phase 01 仍有 01.09 至 01.11 三项待验收。 [设计原则复核](11_validation/audit_reports/classification_principles_next/README.md)
+
+## G2 关键路径续批
+
+G2 复核林木生产、森林碳通量和生物量密度的主归边界。本轮定位四腔心脏原论文发行和 PMC 日库存，历史 v2 及具体语料子集仍待确认。PTB-XL 1.0.3 支持同记录波形和声明组合，OAI 的实际发行和跨模态对齐仍待核。正式类型及资产准入为零。 [G2 增量检查](11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json)
+
+Phase 05 第七批解释 9 项临床候选范围，按原始 ID 跨批次复算后，原 449 项待补证中累计 64 项已补，剩余 385 项。05.02 与 05.11 登记为部分完成。 [逐项说明](01_research/phase_05/specialist_batch7/README.md) · [跨批次去重核验](11_validation/audit_reports/g2_type_intake_batch7/scope_coverage_batch7.json)
+
+04.10 科学知识图谱与推理模型和 04.11 科学模型评测研究通过验收，原证与合成例分别归档。07.13 登记为部分完成。M1 已能检测测定关系中的显式实验冲突及部分已声明的预测模型冲突，训练和评测的运行级输入绑定仍待建模。国标林学、水产学已增补 67 个深层代码与 67 条父子边，中图法正式详表仍待合法获取，01.09–01.11 保持开放。 [知识图谱与推理](11_validation/audit_reports/phase04_knowledge_methods_next/README.md) · [基准评测](11_validation/audit_reports/phase04_benchmark_next/README.md) · [实体和活动关联修订](11_validation/audit_reports/metadata_entity_relations_next/REVISION.md) · [权威分类来源增补](11_validation/audit_reports/authority_coverage_next/README.md)

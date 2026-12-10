@@ -1,0 +1,232 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "master_task": "04.11",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "scope": "科研程序、成果复现、开放语料证据与观察性图像四类公开评测方法。仅提取无害任务结构、资源角色和评价元数据。",
+  "sources": {
+    "SAB": {
+      "title": "ScienceAgentBench",
+      "version": "arXiv:2410.05080v3",
+      "http_status": 200,
+      "official_url": "https://arxiv.org/html/2410.05080v3",
+      "online_response_redirect_query_omitted": false,
+      "source_bytes": 1729605,
+      "source_sha256": "a2eee5b671ade9046e6fc97ba5e302f505f86bf6929ef72e1d821aaf7b1eaa78",
+      "retrieved_at": "2026-12-11T00:17:40+08:00",
+      "locators": {
+        "contamination": {
+          "pdf_page": null,
+          "needle": "id=\"S2.SS2\""
+        },
+        "metrics": {
+          "pdf_page": null,
+          "needle": "id=\"S2.SS3\""
+        },
+        "comparison": {
+          "pdf_page": null,
+          "needle": "id=\"S3\""
+        }
+      }
+    },
+    "SCICODE": {
+      "title": "SciCode",
+      "version": "arXiv:2407.13168v1",
+      "http_status": 200,
+      "official_url": "https://arxiv.org/html/2407.13168v1",
+      "online_response_redirect_query_omitted": false,
+      "source_bytes": 268365,
+      "source_sha256": "182da43c3bfea07abf8f0ec4641134e64867b61c57000c12b7ed90a07a579322",
+      "retrieved_at": "2026-12-11T00:17:40+08:00",
+      "locators": {
+        "evaluation": {
+          "pdf_page": null,
+          "needle": "id=\"S2.SS3.SSS2\""
+        },
+        "settings": {
+          "pdf_page": null,
+          "needle": "id=\"S2.SS4\""
+        }
+      }
+    },
+    "CORE": {
+      "title": "CORE-Bench",
+      "version": "arXiv:2409.11363v2",
+      "http_status": 200,
+      "official_url": "https://arxiv.org/html/2409.11363v2",
+      "online_response_redirect_query_omitted": false,
+      "source_bytes": 822816,
+      "source_sha256": "ef5aca9a42a7de36f04cd5bdd95b996bb062e201b812d4979ec7dc336270b7da",
+      "retrieved_at": "2026-12-11T00:17:40+08:00",
+      "locators": {
+        "unit": {
+          "pdf_page": null,
+          "needle": "We split the dataset into 45 papers for training and 45 for testing."
+        },
+        "comparison": {
+          "pdf_page": null,
+          "needle": "id=\"S4.SS1\""
+        },
+        "test_ci": {
+          "pdf_page": null,
+          "needle": "id=\"A3.SS2\""
+        }
+      }
+    },
+    "SCIFACT-OPEN": {
+      "title": "SciFact-Open",
+      "version": "Findings of EMNLP 2022",
+      "http_status": 200,
+      "official_url": "https://aclanthology.org/2022.findings-emnlp.347.pdf",
+      "online_response_redirect_query_omitted": false,
+      "source_bytes": 641700,
+      "source_sha256": "dedc957c7a3696620b2682fe1fa4cc2e3703204ee1f4e4d4ca4475ada0a04a85",
+      "retrieved_at": "2026-12-11T00:31:16+08:00",
+      "locators": {
+        "labels": {
+          "pdf_page": 2,
+          "needle": "Not Enough Info"
+        },
+        "pool": {
+          "pdf_page": 3,
+          "needle": "Pooling for evidence collection"
+        },
+        "performance": {
+          "pdf_page": 6,
+          "needle": "Model performance"
+        },
+        "reliability": {
+          "pdf_page": 7,
+          "needle": "Dataset reliability"
+        }
+      }
+    },
+    "MEDMNIST": {
+      "title": "MedMNIST v2",
+      "version": "Scientific Data 10, article 41; DOI 10.1038/s41597-022-01721-8",
+      "http_status": 200,
+      "official_url": "https://www.nature.com/articles/s41597-022-01721-8",
+      "online_response_redirect_query_omitted": true,
+      "source_bytes": 353317,
+      "source_sha256": "0ce41e5a9a44c0c62a2dc4560a8dd6ca7cb5744cac03ffb91b7cc11b1ec2896e",
+      "retrieved_at": "2026-12-11T00:36:19+08:00",
+      "locators": {
+        "splits": {
+          "pdf_page": null,
+          "needle": "at the patient level"
+        },
+        "clinical_scope": {
+          "pdf_page": null,
+          "needle": "NOT intended for clinical use"
+        },
+        "metrics": {
+          "pdf_page": null,
+          "needle": "id=\"Sec26\""
+        },
+        "repeats": {
+          "pdf_page": null,
+          "needle": "id=\"Sec27\""
+        }
+      }
+    }
+  },
+  "benchmarks": [
+    {
+      "asset": "ScienceAgentBench",
+      "evaluated_capability": "把给定科研分析要求转成指定程序产物",
+      "evaluation_unit": "任务 × 独立运行",
+      "endpoints": [
+        "有效执行率",
+        "任务成功率",
+        "代码相似度",
+        "API 成本"
+      ],
+      "scope_check": "以同一模型、Agent 框架、专家知识提供情况和重复运行口径比较，区分是否正常执行和是否达到任务目标。",
+      "independence": "源论文和评测材料的公开不证明底模未见。保持评估判据和可见输入分离，记录检查覆盖。",
+      "refs": [
+        "SAB:contamination",
+        "SAB:metrics",
+        "SAB:comparison"
+      ]
+    },
+    {
+      "asset": "SciCode",
+      "evaluated_capability": "科研问题分解和程序求解的正确性",
+      "evaluation_unit": "主问题、子问题及其依赖组",
+      "endpoints": [
+        "数值输入输出检查",
+        "领域测试条件",
+        "主任务集成通过"
+      ],
+      "scope_check": "区分有无背景以及使用前序参考解答或生成解答。不得合并分母或直接合并不同设置的得分。",
+      "independence": "若在内部重划训练和评测，同一主问题及其衍生子题分配在同一组，另记原有评测条件。",
+      "refs": [
+        "SCICODE:evaluation",
+        "SCICODE:settings"
+      ]
+    },
+    {
+      "asset": "CORE-Bench",
+      "evaluated_capability": "计算复现及对指定问题的回答",
+      "evaluation_unit": "来源论文分组，按难度的任务或问题",
+      "endpoints": [
+        "按难度的 pass@1",
+        "重复运行时的置信区间"
+      ],
+      "scope_check": "三档难度的可见输入不同，成功指标须按同一任务、难度和答题口径比较。作者用 45 篇与 45 篇按论文划分训练与测试。",
+      "independence": "基准训练分区的命名只确定该评测设计。源论文组和衍生任务一起分配，另核工具或预训练暴露。",
+      "refs": [
+        "CORE:unit",
+        "CORE:comparison",
+        "CORE:test_ci"
+      ]
+    },
+    {
+      "asset": "SciFact-Open",
+      "evaluated_capability": "检出与陈述相关文献、定位证据、评估相对关系",
+      "evaluation_unit": "陈述—摘要对及候选池",
+      "endpoints": [
+        "有证据的陈述与文献匹配",
+        "支持或反驳标签",
+        "开放语料设置下的效果和候选覆盖"
+      ],
+      "scope_check": "论文基于开放候选池，不假设全集均有标注。保留支持、反驳与信息不足的源内判断，未检出或未标注另外记载。",
+      "independence": "记录语料版本、池化采样和语料截止点，避免以闭包设置的已知证据结果代表真实检索。",
+      "refs": [
+        "SCIFACT-OPEN:labels",
+        "SCIFACT-OPEN:pool",
+        "SCIFACT-OPEN:performance",
+        "SCIFACT-OPEN:reliability"
+      ]
+    },
+    {
+      "asset": "MedMNIST v2",
+      "evaluated_capability": "固定小尺寸医学图像分类",
+      "evaluation_unit": "指定子集内的分类样本，拆分组依发布说明",
+      "endpoints": [
+        "按子集报告的 AUC",
+        "按子集报告的 ACC",
+        "2D 与 3D 分别汇总"
+      ],
+      "scope_check": "AUC 对连续评分，ACC 对离散分类结果。固定图像尺寸、子集和报告层级。发布者明确限制临床用途。",
+      "independence": "无官方拆分的子集由作者按患者层拆分。既有拆分的来源核验、跨来源患者重复及外部临床验证各需单独证据。",
+      "refs": [
+        "MEDMNIST:splits",
+        "MEDMNIST:clinical_scope",
+        "MEDMNIST:metrics",
+        "MEDMNIST:repeats"
+      ]
+    }
+  ],
+  "measurement_contract": [
+    "冻结基准发布、模型版本、运行环境、评分脚本版本和独立评测协议。",
+    "记录用例单位、组单位、拆分成员、暴露检查结果与各指标的分母。",
+    "分离缺失、不适用、未标注、运行失败和可判真阴性。单独显示子域覆盖与未知。",
+    "只有同一计量口径、同一版本与相容评估条件允许直接比较。原始报告不支持的外延需限定。",
+    "公开基准的评测能力不自动延伸为对临床流程或已实现产品的独立验证。"
+  ],
+  "actual_benchmark_runs": 0,
+  "synthetic_scope_check": {
+    "script": "check_examples.py",
+    "log": "verification.log"
+  }
+}

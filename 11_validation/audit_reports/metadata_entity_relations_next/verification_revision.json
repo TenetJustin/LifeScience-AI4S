@@ -1,0 +1,455 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "scope": "synthetic_metadata_consistency_only",
+  "scores": {
+    "0.1.0": {
+      "verified": 11,
+      "total": 11
+    },
+    "0.2.0-m1": {
+      "verified": 11,
+      "total": 11
+    },
+    "revision_scope": {
+      "verified": 16,
+      "total": 16
+    }
+  },
+  "historical_replay": {
+    "0.1.0": [
+      {
+        "case": "coherent_typed_reference_shapes",
+        "scope": "positive",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "about_entity_reverse_direction",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "endpoint_kind"
+        ],
+        "actual_diagnostics": [
+          "endpoint_kind"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "endpoint_kind"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "sample_role_targets_model",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "assay_context_missing",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "schema"
+        ],
+        "actual_diagnostics": [
+          "schema"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "schema"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "assay_context_targets_model",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "experiment_endpoint_disagrees_with_experiment_context",
+        "scope": "gap_reproduction",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "prediction_disguised_as_measurement",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "schema"
+        ],
+        "actual_diagnostics": [
+          "schema"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "schema"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "prediction_context_targets_sample",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "generation_activity_was_not_an_output",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "generation_link"
+        ],
+        "actual_diagnostics": [
+          "generation_link"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "generation_link"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "model_statement_and_production_inputs_disagree",
+        "scope": "gap_reproduction",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "ai_use_assertion_without_model_run",
+        "scope": "suitability_only",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      }
+    ],
+    "0.2.0-m1": [
+      {
+        "case": "coherent_typed_reference_shapes",
+        "scope": "positive",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "about_entity_reverse_direction",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "endpoint_kind"
+        ],
+        "actual_diagnostics": [
+          "endpoint_kind"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "endpoint_kind"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "sample_role_targets_model",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "assay_context_missing",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "schema"
+        ],
+        "actual_diagnostics": [
+          "schema"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "schema"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "assay_context_targets_model",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "experiment_endpoint_disagrees_with_experiment_context",
+        "scope": "gap_reproduction",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [
+          "experiment_reference_conflict"
+        ],
+        "matches_recorded_behavior": false,
+        "expected_diagnostics_after_revision": [
+          "experiment_reference_conflict"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "prediction_disguised_as_measurement",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "schema"
+        ],
+        "actual_diagnostics": [
+          "schema"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "schema"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "prediction_context_targets_sample",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "reference"
+        ],
+        "actual_diagnostics": [
+          "reference"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "reference"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "generation_activity_was_not_an_output",
+        "scope": "negative_enforced",
+        "expected_current_diagnostics": [
+          "generation_link"
+        ],
+        "actual_diagnostics": [
+          "generation_link"
+        ],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [
+          "generation_link"
+        ],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "model_statement_and_production_inputs_disagree",
+        "scope": "gap_reproduction",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      },
+      {
+        "case": "ai_use_assertion_without_model_run",
+        "scope": "suitability_only",
+        "expected_current_diagnostics": [],
+        "actual_diagnostics": [],
+        "matches_recorded_behavior": true,
+        "expected_diagnostics_after_revision": [],
+        "matches_revision_expectation": true
+      }
+    ]
+  },
+  "revision_cases": [
+    {
+      "case": "explicit_prediction_with_matching_model",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_lists_only_other_model",
+      "expected": [
+        [
+          "/records/relationship/2/context/model_id",
+          "prediction_model_conflict"
+        ]
+      ],
+      "observed": [
+        [
+          "/records/relationship/2/context/model_id",
+          "prediction_model_conflict"
+        ]
+      ],
+      "all_issue_codes": [
+        "prediction_model_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_with_multiple_matching_and_other_inputs",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_with_second_matching_generator",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_with_second_undetermined_generator",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_with_all_generators_listing_other_models",
+      "expected": [
+        [
+          "/records/relationship/2/context/model_id",
+          "prediction_model_conflict"
+        ]
+      ],
+      "observed": [
+        [
+          "/records/relationship/2/context/model_id",
+          "prediction_model_conflict"
+        ]
+      ],
+      "all_issue_codes": [
+        "prediction_model_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "case": "explicit_prediction_without_typed_model_inputs",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "mixed_asset_does_not_assert_only_prediction_output",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "unknown_asset_origin_keeps_model_binding_undetermined",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "no_explicit_generation_edge",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "explicit_generator_must_list_the_dataset_as_output",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [
+        "generation_link"
+      ],
+      "passed": true
+    },
+    {
+      "case": "curation_activity_does_not_prove_prediction_production",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "unresolved_input_keeps_model_binding_undetermined",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [
+        "reference"
+      ],
+      "passed": true
+    },
+    {
+      "case": "matching_experiment_with_separate_valid_sample_context",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "sample_context_without_explicit_experiment",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    },
+    {
+      "case": "causal_claim_can_distinguish_target_and_context",
+      "expected": [],
+      "observed": [],
+      "all_issue_codes": [],
+      "passed": true
+    }
+  ],
+  "unresolved": "qualified actual training and evaluation run inputs",
+  "g2": "open",
+  "g3": "open"
+}

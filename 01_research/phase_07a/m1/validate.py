@@ -2,6 +2,7 @@
 
 import argparse
 import importlib.util
+from collections import defaultdict
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
@@ -64,6 +65,46 @@ class M1Validator(original.BundleValidator):
                     location=f"{path}/classification_candidates",
                     message="Research candidates may only appear in internal asset records.",
                 ))
+        errors.extend(self.relation_consistency_errors(bundle["records"]))
+        return errors
+
+    @staticmethod
+    def relation_consistency_errors(records):
+        datasets = {record["id"]: record for record in records["dataset"]}
+        entity_kinds = {record["id"]: record["entity_kind"] for record in records["scientific_entity"]}
+        prediction_datasets = {
+            key for key, dataset in datasets.items() if dataset.get("content", {}).get("origin_types") == ["ai_prediction"]
+        }
+        generation_models = prediction_generation_models(records, prediction_datasets, entity_kinds)
+        errors = []
+        for index, edge in enumerate(records["relationship"]):
+            subject = edge["subject"]
+            if subject["record_type"] != "dataset" or subject["record_id"] not in datasets:
+                continue
+
+            path = f"/records/relationship/{index}/context"
+            target = edge["object"]
+            context = edge["context"]
+            if edge["predicate"] == "measured_in" and target["record_type"] == "scientific_entity":
+                experiment = context.get("experiment_id")
+                target_id = target["record_id"]
+                if (experiment != target_id
+                        and entity_kinds.get(experiment) == entity_kinds.get(target_id) == "experiment"):
+                    errors.append(dict(
+                        code="experiment_reference_conflict",
+                        location=f"{path}/experiment_id",
+                        message="The direct measurement target and explicit experiment context must agree.",
+                    ))
+            if edge["predicate"] == "predicts":
+                model = context.get("model_id")
+                models_by_activity = generation_models.get(subject["record_id"])
+                if (entity_kinds.get(model) == "model" and models_by_activity
+                        and all(models and model not in models for models in models_by_activity)):
+                    errors.append(dict(
+                        code="prediction_model_conflict",
+                        location=f"{path}/model_id",
+                        message="Declared generators of this prediction dataset list other model inputs only.",
+                    ))
         return errors
 
     def classification_errors(self, dataset, path):
@@ -93,6 +134,35 @@ class M1Validator(original.BundleValidator):
                 elif self.research_nodes[item["taxonomy_version"]].get(item["node_id"]) != item["scheme"]:
                     report("classification_research_path", location, "Candidate node, track and version must match.")
         return errors
+
+
+def prediction_generation_models(records, prediction_datasets, entity_kinds):
+    activities = {activity["id"]: activity for activity in records["provenance"]}
+    input_records = {
+        (collection, record["id"])
+        for collection in ("dataset", "scientific_entity")
+        for record in records[collection]
+    }
+    by_dataset = defaultdict(list)
+    for edge in records["relationship"]:
+        subject, target = edge["subject"], edge["object"]
+        asset_id = subject["record_id"]
+        if (edge["predicate"] != "generated_by" or subject["record_type"] != "dataset"
+                or asset_id not in prediction_datasets):
+            continue
+
+        activity = activities.get(target["record_id"]) if target["record_type"] == "provenance" else None
+        if not activity or activity["activity_kind"] != "computation" or subject not in activity.get("outputs", []):
+            by_dataset[asset_id].append(set())
+            continue
+
+        inputs = {(item["record_type"], item["record_id"]) for item in activity.get("inputs", [])}
+        models = {
+            identifier for kind, identifier in inputs
+            if kind == "scientific_entity" and entity_kinds.get(identifier) == "model"
+        }
+        by_dataset[asset_id].append(models if inputs <= input_records else set())
+    return by_dataset
 
 
 if __name__ == "__main__":
