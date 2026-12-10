@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 34.0%（87/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 35.9%（92/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -197,3 +197,9 @@ Phase 05 第 30、31 批新增 4 项重点范围证据，累计 206 项，剩余
 R01 的事实图谱、科学语料与综合知识判断按直接交付及科学用途区分。在原 89 字段的联合预览上，新增候选合并到 116 个字段，并保留 S13 两条同位限制。原注册表、映射候选及关卡不变。IPBES Nexus 摘要 v5 的精确文件和全文发行关系有可回查来源。尚缺逐判断证据和两轨拆分反例。 [R01 复核](02_taxonomy/science_review/g2_batch20/README.md) · [联合复跑](02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json) · [IPBES 发行](11_validation/audit_reports/g2_asset_identity_batch20/README.md)
 
 Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有 241 项。食品包装与品质已在普通食品的发表研究中找到同组分时范围，保留原始个体记录与保质期限的待证边界。另一项新证支持按同一犬只核对年龄阶段与步态实测，年龄的代理角色保留。正式准入为 0，G2 仍开放。 [第 32 批](01_research/phase_05/specialist_batch32/README.md) · [第 33 批](01_research/phase_05/specialist_batch33/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch33.json)
+
+## 可运行的目录研究原型
+
+13.10–13.14 达到原型工程验收。页面支持 A/E 分轨浏览、示例索书号检索、未分类公开题录发现、组合属性筛选、快照内证据指针、相关题录、历史发行及本地 JSON 导入导出。实际运行使用明确标记的 7 条合成元数据。13.15 登记为部分完成，已保存代表性交互复跑，真实资产、正式索书号、真实权限和科研用户评价等待试点。 [目录原型](10_prototype/dataset_catalog/README.md) · [独立浏览器核验](11_validation/audit_reports/dataset_catalog_prototype_next/README.md)
+
+第 98 条复核区分景观结构和连通性研究、上游遥感覆盖、物种分布模型及保护用途。记录了实际固定发行和近邻反例，正式节点和映射仍待科学实证。Phase 05 第 34、35 批新增 4 项范围证据，累计 212 项，余 237 项。正式数据类型准入为 0，G2 保持开放。 [空间生态边界](02_taxonomy/science_review/g2_batch21/README.md) · [第 34 批](01_research/phase_05/specialist_batch34/README.md) · [第 35 批](01_research/phase_05/specialist_batch35/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch35.json)

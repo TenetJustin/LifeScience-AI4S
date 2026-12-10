@@ -146,3 +146,7 @@
 [统一目录六项规范](../11_validation/audit_reports/unified_data_catalog_next/source_receipts.json) · [资产治理来源](../11_validation/audit_reports/scientific_asset_management_next/source_receipts.json) · [科研 Agent 只读机制规范](../11_validation/audit_reports/scientific_agent_access_next/read_only_access_design.json) · [目录 API 契约原证](../11_validation/audit_reports/catalog_query_contract_next/source_receipts.json)
 
 [R01 历史原证与候选边界](../02_taxonomy/science_review/g2_batch20/evidence_index.json) · [IPBES 精确版本与分发回执](../11_validation/audit_reports/g2_asset_identity_batch20/source_receipts.json) · [第三十二批包装与筛查](../01_research/phase_05/specialist_batch32/evidence_receipts.json) · [第三十三批自然动物与营养观察](../01_research/phase_05/specialist_batch33/evidence_receipts.json)
+
+## 目录原型与景观生态边界
+
+[目录原型的合成快照](../10_prototype/dataset_catalog/catalog.fixture.json) · [独立浏览器功能实测](../11_validation/audit_reports/dataset_catalog_prototype_next/verification.json) · [景观与空间生态学的官方原证](../02_taxonomy/science_review/g2_batch21/source_receipts.json) · [第三十四批误差和队列范围](../01_research/phase_05/specialist_batch34/evidence_receipts.json) · [第三十五批动物营养观察范围](../01_research/phase_05/specialist_batch35/evidence_receipts.json)

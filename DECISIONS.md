@@ -71,3 +71,4 @@
 | D-035 | 研究候选 · 2026-12-11 | 第 225 条继续保留部分重叠候选。按独立发行核验文本内容及各轨覆盖，按主题拆分后的科研用途需有实证。书目索引或独立问答评测不能作为综合科学语料的直接等价证据。 | [映射条件提案和四例原证](02_taxonomy/science_review/g2_batch18/README.md) |
 | D-036 | 研究候选 · 2026-12-11 | 第 224–226 条继续保留分轨候选。事实关系、文本语料与可回查结论分别审查。IPBES Nexus 摘要 v5 支持核验综合主题，逐项支撑与拆分后可恢复性仍待证。 | [三条映射联合复核](02_taxonomy/science_review/auxiliary_mapping_review_next/README.md) |
 | D-037 | 研究候选 · 2026-12-11 | R01 辅助组按实际交付对象及科学用途分开事实图谱、文献语料和可回查的综合结论。保留 S13 对技术载体的限制及两轨各自证据。修订仅在联合预览中复跑。 | [R01 裁决](02_taxonomy/science_review/g2_batch20/README.md) · [联合核验](02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json) |
+| D-038 | 研究候选 · 2026-12-11 | 第 98 条的条件同范围候选按直接交付的景观结构或空间生态过程取证。遥感作为输入、物种适生模型、保护用途分别保留，模型指标不作为实测迁移证据。 | [第 98 条候选及固定原证](02_taxonomy/science_review/g2_batch21/README.md) |
