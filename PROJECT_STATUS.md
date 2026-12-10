@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 15.2%（39/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 15.6%（40/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -77,3 +77,5 @@ G2 专项复核 S09 与映射 197，确认候选树已保留独立工程细胞�
 北京时间 00:16:31，自治目标自动触发新一轮，无需用户再次输入。该轮验收 01.01、01.08 和 07.12。04.13 的科研 Agent 样本完成局部复核，其他研究范式的训练与评测边界继续验收。Phase 05 第六批新增 8 项原证范围说明，余 394 项，正式准入待审。 [接续回执](11_validation/audit_reports/automation_launch/checkpoint.json) · [文献关联回归](11_validation/audit_reports/metadata_relations_next/README.md) · [Agent 评测证据](11_validation/audit_reports/phase04_agent_methods_next/README.md) · [第六批临床证据](01_research/phase_05/specialist_batch6/README.md)
 
 One Health 边界复判依据三项公开原证和三项合成反例，支持城市树冠与人群健康结局资产的公共卫生候选主路径，并保留跨领域标签。两个同名 Zenodo 登记确认为接收稿，底层结果的独立发布和许可仍待核。G2 保持开放。 [One Health 复判](02_taxonomy/science_review/g2_batch6/README.md)
+
+01.12 在八项前置已验收后完成。综合比较覆盖 14 套体系及机构案例，39 份留存原件字节与哈希复核通过。采集、深层标准化、语义映射和正式分类基线按各自任务继续。 [分类体系比较](11_validation/audit_reports/classification_comparison_next/README.md)

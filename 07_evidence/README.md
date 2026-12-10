@@ -56,3 +56,5 @@
 ## 首次自治接续
 
 [科学范围原证](../11_validation/audit_reports/discipline_scope_next/verification.json) · [机构设置原证](../11_validation/audit_reports/institutional_classification_next/verification.json) · [文献关联测试与原证](../11_validation/audit_reports/metadata_relations_next/README.md) · [Agent 评测版本与位置](../11_validation/audit_reports/phase04_agent_methods_next/evaluation_records.json) · [第六批临床原证](../01_research/phase_05/specialist_batch6/evidence_receipts.json) · [One Health 原证与资产身份](../02_taxonomy/science_review/g2_batch6/source_receipts.json)
+
+[14 套权威体系及机构案例综合比较](../11_validation/audit_reports/classification_comparison_next/comparison.json) · [39 份留存原件核验](../11_validation/audit_reports/classification_comparison_next/verification.json)

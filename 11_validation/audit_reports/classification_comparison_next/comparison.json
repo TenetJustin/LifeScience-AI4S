@@ -1,0 +1,115 @@
+{
+  "task": "01.12",
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "status": "candidate_evidence_review",
+  "historical_basis": "GPT-PHASE01 §7.1 的 14 套体系及 §6 的科研组织对照。九类是本次比较分组，每个来源保持独立身份和含义。",
+  "scope_evidence": "11_validation/audit_reports/discipline_scope_next/verification.json",
+  "groups": [
+    {
+      "group": "scientific_discipline_standard",
+      "systems": [
+        {"id":"GB-T-13745","version":"GB/T 13745—2009 + 第1、2号修改单","unit":"学科","evidence":{"GB-CATALOG":"2025-03-27继续有效","GB-ONLINE":"正文§§1、3–6，重点§5.2、§5.8、§6.1","GB-AMENDMENT-1":"印刷页99","GB-AMENDMENT-2":"印刷页100"}}
+      ],
+      "basis": "从学科知识范围划分三级，编码长度 3/5/7 位；跨学科统一赋码及参见。",
+      "strength": "稳定学科路径兼顾交叉检索，并可通过修改单审计新旧版本。",
+      "limit": "学科编码没有载明资产的观察单元、数据类型和用途；基础表部分深层代码仍待目视复核。",
+      "borrowing": "同一体系和版本内维持单一正式主学科路径，参见与历史迁移独立记录。"
+    },
+    {
+      "group": "funding_application",
+      "systems": [
+        {"id":"NSFC","version":"2026 年项目申请代码","unit":"科研项目申报的研究方向及交叉受理类别","evidence":{"NSFC-2026":"当年指南及代码导航","NSFC-C-02":"C03、C06 细分","NSFC-T-01":"T01–T05 与受理说明"}}
+      ],
+      "basis": "按科学部及研究方向选择申请代码，T01–T05 作为独立受理代码。",
+      "strength": "方向细度可辅助扫描作为项目问题的归属，并揭示跨部门入口。",
+      "limit": "申请类别受当年指南及项目类型约束；T 受理与 A–H 申请属于不同角色，不能据此识别数据观测单位。",
+      "borrowing": "允许项目背景参照提供候选路径，分开存储受理和科学主题。"
+    },
+    {
+      "group": "education_and_institution",
+      "systems": [
+        {"id":"MOE-DISCIPLINES","version":"2022 年目录，2023 年实施","unit":"学位门类、一级学科与专业学位类别","evidence":{"MOE-PDF-HUDONG":"目录说明及 0710、0713、0860、0901、0905、0906、0908、1001"}},
+        {"id":"INSTITUTION-CASES","version":"按机构和网页取证时点","unit":"院系、研究所、跨部门主题及机构任务","evidence":{"CAMBRIDGE-THEMES":"六个跨部门主题","NIH-INSTITUTES":"Institutes and Centers 职责"}}
+      ],
+      "basis": "学位目录按培养与授权制度分类；机构按治理、教学、研究协作或服务任务组织。",
+      "strength": "可校验对国内培养术语与国际机构研究布局的可检索覆盖。",
+      "limit": "学位、行政节点、主题与服务平台的身份不同；案例取样不代表全球体系，剑桥主题同页异名仍未证实更名。",
+      "borrowing": "建学位目录条目和机构主题的关联边，保留多对多及原始制度语义。"
+    },
+    {
+      "group": "library_classification",
+      "systems": [
+        {"id":"CLC","version":"第五版（2010；月信息来源有差异）","unit":"馆藏文献及知识资源","evidence":{"CLC-REV5-PDF":"作者述要 §§3.1–3.2","CLC-FUDAN":"第五版简表 Q/R/S","CLC-SSPU":"第五版简表 Q/R/S","CLC-ISBN-NDL":"ISBN 9787501343935"}},
+        {"id":"LCC","version":"Q/R/S/T 官方 PDF 快照 2026-12-05；无独立发行号","unit":"馆藏资料及编目主题","evidence":{"LCC-HOME":"官方分类表说明","LCC-PUBLISHED-Q":"Science，含 QH Natural history (General)","LCC-PUBLISHED-R":"Medicine","LCC-PUBLISHED-S":"Agriculture","LCC-PUBLISHED-T":"Technology"}}
+      ],
+      "basis": "按文献主题组织类标和检索层级，细目依各自类表和编目规则。",
+      "strength": "便于馆藏排序与导航，跨类参见可连接相邻主题。",
+      "limit": "馆藏对象与实验数据对象不同。中图法第五版正式详表仍缺，简表不能支撑深层定义；LCC 快照并非适用于另一体系的同字母类。",
+      "borrowing": "借鉴稳定路径、可浏览类目和跨类参见，不移植类标语义。"
+    },
+    {
+      "group": "international_rd_reporting",
+      "systems": [
+        {"id":"OECD-FORD","version":"Frascati Manual 2015；FOS 2007 单独留档","unit":"R&D 执行单位、资源及活动的知识领域","evidence":{"FORD-2015":"§§2.42–2.45、表2.2","FOS-2007":"首页和附录1–2"}}
+      ],
+      "basis": "以 R&D 内容归集，聚合知识来源、研究对象、方法和应用；报告为两级宏观分类。",
+      "strength": "用于国际 R&D 统计可比性，能核对医学与健康、农业与兽医等高层覆盖。",
+      "limit": "宏观类粒度低，细化与新主题仍需学科证据，相同代码可随版本改变文字范围。",
+      "borrowing": "保留国际统计导出桥接，记录宏观字段与本项目专业字段的关系和版本。"
+    },
+    {
+      "group": "multidimensional_rd_reporting",
+      "systems": [
+        {"id":"ANZSRC-FOR","version":"ANZSRC 2020；FoR/SEO 工作簿 2025-10-24，ToA 和 FoR–FORD 对照表 2020-06-30","unit":"科研活动的知识领域、研究活动类型与社会经济目标","evidence":{"ANZSRC-ABS":"定义、章节和分类维度","ANZSRC-FOR-XLSX":"Table 3 层级；Table 4 定义和排除","ANZSRC-TOA":"Types of Activity","ANZSRC-SEO":"Socio-Economic Objectives","ANZSRC-FORD-XLSX":"FoR 与 OECD FORD 官方对应行"}}
+      ],
+      "basis": "FoR 按知识领域三级组织，ToA 表达研究活动类型，SEO 表达社会经济目标。",
+      "strength": "明确类目定义、排除边界和三轴分离，并有官方跨版对照资料。",
+      "limit": "科研活动与独立可交付数据资产不同。对应表和新工作簿属于不同文件版次；官方对应并不证明语义等价。",
+      "borrowing": "分开科学领域、研究目的与方法/用途，保留定义排除和旧至新路径的证据。"
+    },
+    {
+      "group": "bibliographic_indexing",
+      "systems": [
+        {"id":"WOS","version":"两篇 Clarivate 官方文章快照，无正式体系发行号","unit":"来源出版物类别及跨库主题检索区域","evidence":{"WOS-CATEGORIES":"官方 Subject Categories","WOS-AREAS":"官方 Research Areas"}},
+        {"id":"SCOPUS-ASJC","version":"Elsevier 2024-08-15 更新的官方数字表；生产版本/生效日未知","unit":"收录连续出版物题名","evidence":{"ASJC-PUBLISHER-SCOPUS-TABLE":"334 个四位代码官方在线表","ASJC-SUPPORT":"赋类机制"}},
+        {"id":"OPENALEX","version":"分类结构发布 v2.0.0；分类器和后续迁移分别记录","unit":"作品的预测主题","evidence":{"OPENALEX-V2-RELEASE":"标签发布说明","OPENALEX-TOPICS":"主题层级和赋类方法"}}
+      ],
+      "basis": "WoS 和 ASJC 有来源出版物赋类，WoS 跨库 Research Areas 用于主题聚合；OpenAlex 对作品预测主题。",
+      "strength": "支持文献来源导航、统计和潜在交叉领域发现。",
+      "limit": "出版物继承分类或模型预测会偏离单一数据资产的实际内容，检索字段和模型版本不可混为代码表版本。",
+      "borrowing": "用作检索扩展、来源标签或候选推荐，候选须经资产内容和边界复核。"
+    },
+    {
+      "group": "biomedical_knowledge_organization",
+      "systems": [
+        {"id":"MESH","version":"2026/2027 描述符独立保存","unit":"受控生物医学描述符与树位","evidence":{"MESH-2026":"D003920 树位","MESH-2027":"独立发布年同一描述符","MESH-TREE-DOCS":"多层树与位置"}},
+        {"id":"EDAM","version":"OWL 1.25-20260626T1230Z","unit":"Topic、Operation、Data、Format 概念","evidence":{"EDAM-OWL":"版本 IRI、四类及显式子类"}},
+        {"id":"GO","version":"定位时保存官方说明或具体本体快照","unit":"分子功能、细胞组分、生物过程相关术语与关系","evidence":{"GO-DOCS":"官方结构、关系和版本说明"}}
+      ],
+      "basis": "多路径术语、独立概念轴及带语义的关系图分别服务标引、数据/操作描述或功能注释。",
+      "strength": "同义词、范围注释、多重语义关系和版本化标识具备可计算性。",
+      "limit": "词汇、操作、格式和功能概念不能按同一树层级替代科研学科或项目正式代码。",
+      "borrowing": "保留描述符 ID 和多个树位，分开记录数据语义、格式、操作及具体科学关系。"
+    },
+    {
+      "group": "organism_taxonomy",
+      "systems": [
+        {"id":"NCBI-TAXONOMY","version":"引用当前快照或取证日期并保留 TaxId","unit":"生物分类实体与谱系","evidence":{"NCBI-TAXONOMY":"分类节点、TaxId 和父节点关系"}}
+      ],
+      "basis": "用稳定标识、分类名称与父级谱系表示生物实体。",
+      "strength": "提取物种名称、同义名与层级，可用于物种维度过滤以及谱系回查。",
+      "limit": "分类实体与分类学作为研究学科、文献主题及实验数据类别不同。",
+      "borrowing": "把生物实体做独立维度，数据资产使用原始实体 ID 与版本来源。"
+    }
+  ],
+  "unresolved_evidence": [
+    {"item":"CLC 第五版正式详表","status":"not_acquired","basis":"已证实 ISBN 及第五版高校简表；正式历史入口代理 CONNECT 403，另有历史回放 503，版次未确认的复旦 65 页附件不进入深层推断。"},
+    {"item":"ASJC 生产版","status":"version_not_documented","basis":"一手在线数字表已获，附件与开发者表代理 CONNECT 403，生产版本与生效日期没有直接证据。"},
+    {"item":"GB/T 与 NSFC 深层表","status":"partially_normalized","basis":"已验原件和代码样例；待全量深层核验的 OCR 候选尚未成为正式条目。"},
+    {"item":"ANZSRC–FORD 官方对应边","status":"version_bridging_required","basis":"两个 2020 组标签和 2025 FoR 工作簿不同，一行 N/A；其余官方/部分对应须保留出处与关系粒度。"},
+    {"item":"机构与历史研究覆盖","status":"bounded","basis":"以目的取样，未覆盖所有国家与所有高校类型；原会话导出有字符截断。"}
+  ],
+  "formal_acceptance": "recommend_research_task_only_pending_mainline_acceptance",
+  "crosswalk_semantics_approved": false,
+  "gate_approved": false
+}
