@@ -297,3 +297,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 03.08 已加入 37 条可查的历史记录，覆盖 30 处规范化后仍不同的旧词形及 8 条多目标迁移。公约中的中英文词形、候选树内同名与不同科学范围分别核对，正式同义关系继续待审。05.07 复查六项安全案例的模拟、预测窗、分析日期和派生输出，真实运行绑定和独立参照仍待核。 [历史词形索引](02_taxonomy/science_review/historical_name_index_next/README.md) · [术语原证](11_validation/audit_reports/term_relation_evidence_next/README.md) · [预测数据角色](11_validation/audit_reports/phase05_predicted_role_next/README.md)
 
 第 97 条保留局部条件候选。在声光与鸟类繁殖观测的联合发行中保留与第 96 条的竞争范围，物理背景、实测及生态影响各自判断。SeaFlux 与 NOAA 的物理通量和热储量分发按实际发行分别核验。Phase 05 第 58、59 批新增 1、2 项，累计 249/449，余 200，正式准入为零。G2–G5 开放。 [第 97 条复核](02_taxonomy/science_review/g2_batch33/README.md) · [物理环境发行](11_validation/audit_reports/g2_asset_identity_batch29/README.md) · [第 58 批](01_research/phase_05/specialist_batch58/README.md) · [第 59 批](01_research/phase_05/specialist_batch59/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch59.json) · [本轮证据索引](07_evidence/governance/autonomous_batch28.json)
+
+## 文献与发行关系、观测配对及检索预检
+
+05.06、05.10 部分完成。已复查四项公开资料的观察对象、事件、参考框架和时间窗。五组已有来源共复核 11 条文献、合集、发行与候选范围关系。有记录的归档关系及科学上的记录级对应分别登记，真实配对仍待试点验证。 [多模态配对范围](11_validation/audit_reports/phase05_pairing_scope_next/README.md) · [文献和数据发行关系](11_validation/audit_reports/phase05_evidence_roles_next/README.md)
+
+14.17 部分完成。四组真实出版元数据科研问题核对原证定位。A/E 和历史词形在本地复跑，合成目录复核组合筛选。实际用户、获准数据及真实目录的检索验收继续待证。 [科研检索预检](11_validation/audit_reports/research_search_preflight_next/README.md)
+
+第 62 条分别审核个体运动事件、声音记录、时间汇总和地图格局，明确各类实际交付范围。形态或时空相似的引用共同来源需另核。鸟类观察发行与夜空亮度资料分别保存版次和角色。Phase 05 第 60、61 批新增 1、0 项，累计 250/449，余 199，正式准入为零。G2–G5 开放。 [第 62 条复核](02_taxonomy/science_review/g2_batch34/README.md) · [第 30 批发行](11_validation/audit_reports/g2_asset_identity_batch30/README.md) · [第 60 批](01_research/phase_05/specialist_batch60/README.md) · [第 61 批](01_research/phase_05/specialist_batch61/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch61.json) · [本轮证据索引](07_evidence/governance/autonomous_batch29.json)

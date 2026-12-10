@@ -1,0 +1,213 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "ROE_DATA",
+      "requested_url": "https://api.datacite.org/dois/10.15454/qpn4uq",
+      "retrieved_utc": "2026-12-10T21:12:42.314432+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.15454/qpn4uq",
+      "bytes": 5422,
+      "sha256": "0f80394069b61a477d03cbf78f0d58c98feb18818473e7b94fda5770aff42b42",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 原 DOI 登记及调查主题说明",
+      "observed": {
+        "doi": "10.15454/qpn4uq",
+        "publication_year": 2021,
+        "version": null,
+        "scope": "记录对象涉及野生有蹄类移动。源题录未证个体、同一对象的连续定位或轨迹精度，不能单凭题名把该包解释为可用个体轨迹。"
+      }
+    },
+    {
+      "id": "MIGRATION_VOL5_DATA",
+      "requested_url": "https://api.datacite.org/dois/10.5066/p1yjccqa",
+      "retrieved_utc": "2026-12-10T21:12:42.315128+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/p1yjccqa",
+      "bytes": 37128,
+      "sha256": "e69f9fc9841d1cd951892cebfabe82d78d9a5664468dc3e9edaf85f96f9623f7",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "USGS 数据登记的题名、正式报告关系和作者描述",
+      "observed": {
+        "doi": "10.5066/p1yjccqa",
+        "version": null,
+        "volume_label": "Volume 5",
+        "report_doi": "10.3133/sir20245111",
+        "not_all_input_files_released": true,
+        "scope": "公开发行是迁徙及季节性范围的地图集合。数据分享规则导致部分底层文件未公开。题录不证明地图足以重建个体轨迹或计算种群迁移率。"
+      }
+    },
+    {
+      "id": "MIGRATION_VOL5_REPORT",
+      "requested_url": "https://pubs.usgs.gov/publication/sir20245089",
+      "retrieved_utc": "2026-12-10T21:12:42.315544+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "早期查询与替代途径",
+      "observed": {
+        "scope": "候选报告 URL 返回 403。以数据登记内的准确报告 DOI 反查 Crossref，未确认候选 URL 是实际报告。"
+      }
+    },
+    {
+      "id": "ROE_NATIVE_META",
+      "requested_url": "https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/?persistentId=doi:10.15454/QPN4UQ",
+      "retrieved_utc": "2026-12-10T21:13:21.888428+00:00",
+      "http_status": 200,
+      "effective_url": "https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/?persistentId=doi:10.15454/QPN4UQ",
+      "bytes": 6080,
+      "sha256": "b5da35015b72140bd70fef1cb34cd1c12ccf4c9edf50ccb6421455e8f7429aa0",
+      "content_type": "application/json;charset=UTF-8",
+      "used": true,
+      "locator": "Dataverse 的发布 latestVersion 和时间覆盖字段",
+      "observed": {
+        "doi": "10.15454/qpn4uq",
+        "version": "1.4",
+        "version_state": "RELEASED",
+        "issued": "2026-10-29T13:52:50Z",
+        "coverage": {
+          "start": "2012-01-01",
+          "end": "2025-12-31"
+        },
+        "listed_files": 0,
+        "scope": "可查发行版本但在本次公开响应未列文件。题录年份不作为个体跟踪和地理位置证据。"
+      }
+    },
+    {
+      "id": "USGS_VOL5_ACTUAL_REPORT",
+      "requested_url": "https://api.crossref.org/works/10.3133/sir20245111",
+      "retrieved_utc": "2026-12-10T21:13:21.888992+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.3133/sir20245111",
+      "bytes": 42633,
+      "sha256": "96228c9f78981acb114376a7b9fd25daf425d05ce8473b5da84691bc1b8351d9",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 已定位的 USGS 同卷报告登记",
+      "observed": {
+        "doi": "10.3133/sir20245111",
+        "volume_label": "Volume 5",
+        "scope": "作为独立正式报告提供地图研究背景，报告 DOI 不替代数据 DOI。"
+      }
+    },
+    {
+      "id": "INDIVIDUAL_DEER_TRACKS_SEARCH",
+      "requested_url": "https://api.datacite.org/dois?query=titles.title%3Adeer+AND+titles.title%3A%22GPS+tracking%22+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=6",
+      "retrieved_utc": "2026-12-10T21:13:21.889829+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "used": false,
+      "locator": "早期查询与替代途径",
+      "observed": {
+        "scope": "备选索引查询读取超时。固定法国档案查询成功，但仍缺个体轨迹层级与原始记录证明。"
+      }
+    },
+    {
+      "id": "GOOSE_FLIGHT_V6",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.17691992",
+      "retrieved_utc": "2026-12-10T21:15:24.196404+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.17691992",
+      "bytes": 5532,
+      "sha256": "7c3072224a5200720928f671d5f3e1c1025d8b49b9678b8dfa776411756f095b",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 版次 DOI、数据题名和作者附注",
+      "observed": {
+        "doi": "10.5281/zenodo.17691992",
+        "version": "6",
+        "scope": "具体归档以自然群体起飞时序及起飞行为为题。作者研究题名提及群体起飞与呼叫，未固定逐个体轨迹或对应预印本的数据文件版本。"
+      }
+    },
+    {
+      "id": "GOOSE_FLIGHT_V6_NATIVE",
+      "requested_url": "https://zenodo.org/records/17691992",
+      "retrieved_utc": "2026-12-10T21:15:24.197004+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/17691992",
+      "bytes": 103605,
+      "sha256": "8157e5cb8227176b54c880b4ab532089f5a1d3c28f2c848ff0fa73f7cc6230e5",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "具体 Zenodo 版次展示及发布日",
+      "observed": {
+        "doi": "10.5281/zenodo.17691992",
+        "version": "6",
+        "issued": "2025-11-23",
+        "scope": "确认固定版本对象。元数据只支持该研究主题及独立发布身份。"
+      }
+    },
+    {
+      "id": "GOOSE_CALLS_V2",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.34014629.v2",
+      "retrieved_utc": "2026-12-10T21:15:24.197513+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.34014629.v2",
+      "bytes": 9024,
+      "sha256": "fbe0c2c51b23035bd173bf203f6271b680ffb55d9bcd8cb3a73a5aaaeb5b67c3",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 叫声补充数据的版本、用途及独立论文关系",
+      "observed": {
+        "doi": "10.6084/m9.figshare.34014629.v2",
+        "version": "2",
+        "paper_doi": "10.1080/09524622.2026.2731373",
+        "scope": "主交付为起飞语境的叫声及其个体通信研究，记录主题不是个体位置或连续空间移动。"
+      }
+    },
+    {
+      "id": "GOOSE_FLIGHT_ARTICLE_LOOKUP",
+      "requested_url": "https://api.crossref.org/works?query.title=The%20number%20and%20identities%20of%20callers%20underlie%20group%20flight%20initiation%20in%20Greylag%20geese&rows=3",
+      "retrieved_utc": "2026-12-10T21:15:54.880674+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works?query.title=The%20number%20and%20identities%20of%20callers%20underlie%20group%20flight%20initiation%20in%20Greylag%20geese&rows=3",
+      "bytes": 35785,
+      "sha256": "0eae7c637ddcc873784415950bc0c24c4427aa04272edd1cafbba086a920e975",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 可查的同主题作者预印本摘要与发版类别",
+      "observed": {
+        "doi": "10.64898/2026.10.26.761644",
+        "publication_type": "posted-content",
+        "role": "naturally_occurring_group_flight_attempts",
+        "scope": "作者摘要明示自由生活群体的自然起飞尝试。此预印本支持研究对象语义，未证明它与2025年归档逐文件配对。"
+      }
+    },
+    {
+      "id": "GOOSE_CALLS_ARTICLE",
+      "requested_url": "https://api.crossref.org/works/10.1080/09524622.2026.2731373",
+      "retrieved_utc": "2026-12-10T21:15:54.881347+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1080/09524622.2026.2731373",
+      "bytes": 13727,
+      "sha256": "18bf476b6316c39161898ed33b7e4ef4638ce65716305ea6ee659548e9c6703f",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 同题期刊文献 DOI、对象与标题",
+      "observed": {
+        "doi": "10.1080/09524622.2026.2731373",
+        "scope": "该论文以发声身份和信息为主，论文 DOI 与备份数据 DOI 各自记录。"
+      }
+    },
+    {
+      "id": "GOOSE_CALLS_NATIVE_V2",
+      "requested_url": "https://api.figshare.com/v2/articles/34014629/versions/2",
+      "retrieved_utc": "2026-12-10T21:15:54.881750+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/34014629/versions/2",
+      "bytes": 5828,
+      "sha256": "f1b3716a7006a338c18647482130241c395e06b1886cea104ff74187fe1ecac6",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Figshare 原发布 API 的 DOI 与版本",
+      "observed": {
+        "doi": "10.6084/m9.figshare.34014629.v2",
+        "version": 2,
+        "scope": "正式核到单独的第2版声音研究归档。"
+      }
+    }
+  ]
+}

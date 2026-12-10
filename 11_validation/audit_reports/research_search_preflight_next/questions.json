@@ -1,0 +1,51 @@
+{
+  "fixed_commit": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "scope": "四组可复查的科研题录问题，使用既有发布元数据和科学审查证据。",
+  "questions": [
+    {
+      "id": "IR-Q01-FIXED-COMMUNITY-RELEASE",
+      "intent": "定位群落组成时序的 BioTIME 2.0 仓储 v4。需要区分数据版、概念 DOI、论文和 DoPI 的互作资料。",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+      "source_receipts_path": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+      "source_ids": ["BIOTIME_ARCHIVE", "BIOTIME_DOI", "DOPI1_DOI"],
+      "expected_pointers": {"/biotime/archive_doi": "10.5281/zenodo.15222193", "/biotime/issued": "2025-04-15", "/biotime/product_edition": "2.0", "/biotime/archive_public_version": "v4", "/biotime/archive_structured_version": null, "/biotime/concept_doi": "10.5281/zenodo.10932823", "/biotime/article_doi": "10.1111/geb.70003", "/dopi/historical_release_doi": "10.5281/zenodo.15224385", "/biotime/species_interaction_inferred_from_cooccurrence": false},
+      "distinct_object_groups": [["/biotime/archive_doi", "/biotime/concept_doi", "/biotime/article_doi", "/dopi/historical_release_doi"]],
+      "candidate_paths_for_discovery": ["A06.03.02", "E02.02.01.02"],
+      "evidence_boundary": "题录与作者说明支持交付角色。共现、推断互作及观察互作各需适用证据，实际数据内容和再用权未在本轮审查。"
+    },
+    {
+      "id": "IR-Q02-POLLEN-CONSOLIDATION",
+      "intent": "定位用于过去气候与生物研究的 PANGAEA 古花粉计数。分别识别计数、百分比、定年、合集及论文，给出发行字段的未知状态。",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch26/review.json",
+      "source_receipts_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_ids": ["PANGAEA_COLLECTION", "COUNTS_DOI", "PERCENTAGES_DOI", "DATING_DOI"],
+      "expected_pointers": {"/pangaea/collection_doi": "10.1594/pangaea.898616", "/pangaea/dataset_registry_numeric_version": null, "/pangaea/dataset_members/0/doi": "10.1594/pangaea.898389", "/pangaea/dataset_members/1/doi": "10.1594/pangaea.898397", "/pangaea/dataset_members/2/doi": "10.1594/pangaea.909360", "/pangaea/numeric_age_support_is_second_fossil_occurrence_data": false, "/pangaea/membership_proves_matching_sample_records": false},
+      "distinct_object_groups": [["/pangaea/collection_doi", "/pangaea/article_doi", "/pangaea/dataset_members/0/doi", "/pangaea/dataset_members/1/doi", "/pangaea/dataset_members/2/doi"]],
+      "candidate_paths_for_discovery": ["A06.02.01", "E02.01.02.01"],
+      "evidence_boundary": "版本数字缺失继续留空，正式 DOI 可以定位具体交付。古记录覆盖、采集时间和登记年份分别保留。"
+    },
+    {
+      "id": "IR-Q03-EVALUATION-VS-OBSERVATION",
+      "intent": "研究者需要可定位的生态出现记录，同名 GeoLifeCLEF 2024 可查到竞赛任务时，能否以评测交付替代独立生态观测？",
+      "review_path": "02_taxonomy/m1/stress_review.json",
+      "review_row": {"collection": "cases", "key": "case_id", "value": "P03-18"},
+      "source_receipts_path": "07_evidence/m1/source_observations.json",
+      "source_ids": ["M1-GEO"],
+      "expected_pointers": {"/m1/primary_a": "A10.04.02", "/m1/primary_e": "E06.03.01.02", "/m1/m1_disposition": "targeted_source_confirmed"},
+      "distinct_object_groups": [],
+      "candidate_paths_for_discovery": ["A06.03.03", "E02.02.01.03"],
+      "evidence_boundary": "竞赛页面支持能力评测角色。独立地理出现记录仍须有自己的可定位发行、观察范围和权利；仅有竞赛页面不能回答所求数据。"
+    },
+    {
+      "id": "IR-Q04-SAME-VERSION-EXACT-DOI",
+      "intent": "论文给出 SeaFlux 2021.04.03，仓储有同日同标签两次发行。找回作者实际引用的版本，并区分净交换输出与海表状态输入。",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch29/review.json",
+      "source_receipts_path": "11_validation/audit_reports/g2_asset_identity_batch29/source_receipts.json",
+      "source_ids": ["SEA_AUTHOR_RECORD", "SEA_RELEASE_DOI", "SEA_HISTORY"],
+      "expected_pointers": {"/seaflux/dataset_doi": "10.5281/zenodo.5482547", "/seaflux/release_version": "2021.04.03", "/seaflux/other_record_same_version_and_issued/version": "2021.04.03", "/seaflux/other_record_same_version_and_issued/doi": "10.5281/zenodo.5148795", "/seaflux/article_exact_data_availability_link_verified": true, "/seaflux/source_state_table_is_flux_measurement": false, "/seaflux/physical_output_contains_inferred_biological_contribution_by_itself": false},
+      "distinct_object_groups": [["/seaflux/dataset_doi", "/seaflux/other_record_same_version_and_issued/doi", "/seaflux/concept_doi", "/seaflux/author_article_doi"]],
+      "candidate_paths_for_discovery": [],
+      "evidence_boundary": "作者链接可定位精确发行。仅为估算的物理净交换，不由海表状态资料推断生物驱动或获准用途。"
+    }
+  ]
+}

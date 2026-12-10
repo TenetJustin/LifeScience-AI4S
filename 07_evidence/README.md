@@ -222,3 +222,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch28.json) · [历史词形索引](../02_taxonomy/science_review/historical_name_index_next/verification.json) · [术语证据复核](../11_validation/audit_reports/term_relation_evidence_next/README.md) · [模拟与预测输出](../11_validation/audit_reports/phase05_predicted_role_next/verification.json)
 
 [第 97 条声光观测原证](../02_taxonomy/science_review/g2_batch33/source_receipts.json) · [第 29 批物理环境发行](../11_validation/audit_reports/g2_asset_identity_batch29/source_receipts.json) · [第 58 批范围原证](../01_research/phase_05/specialist_batch58/evidence_receipts.json) · [第 59 批范围原证](../01_research/phase_05/specialist_batch59/evidence_receipts.json)
+
+## 文献与数据发行关系、配对和检索预检
+
+[本轮证据索引及回执哈希](governance/autonomous_batch29.json) · [文献和发行关系复核](../11_validation/audit_reports/phase05_evidence_roles_next/verification.json) · [配对数据范围](../11_validation/audit_reports/phase05_pairing_scope_next/README.md) · [科研检索预检](../11_validation/audit_reports/research_search_preflight_next/README.md)
+
+[第 62 条个体运动原证](../02_taxonomy/science_review/g2_batch34/source_receipts.json) · [第 30 批发行与权利原证](../11_validation/audit_reports/g2_asset_identity_batch30/source_receipts.json) · [第 60 批范围原证](../01_research/phase_05/specialist_batch60/evidence_receipts.json) · [第 61 批范围原证](../01_research/phase_05/specialist_batch61/evidence_receipts.json)

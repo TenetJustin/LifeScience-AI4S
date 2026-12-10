@@ -1,0 +1,290 @@
+{
+  "task": "14.17",
+  "fixed_commit": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "recommendation": "partial",
+  "gates_at_reference": {
+    "G3": "open",
+    "G4": "open"
+  },
+  "research_questions": [
+    {
+      "id": "IR-Q01-FIXED-COMMUNITY-RELEASE",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+      "review_record_pointer": "",
+      "review_sha256": "b70f87175e3ef7f17197854ac2bff0c234c6115ef9996d86285cb09d6ce77d60",
+      "field_results": {
+        "/biotime/archive_doi": "10.5281/zenodo.15222193",
+        "/biotime/issued": "2025-04-15",
+        "/biotime/product_edition": "2.0",
+        "/biotime/archive_public_version": "v4",
+        "/biotime/archive_structured_version": null,
+        "/biotime/concept_doi": "10.5281/zenodo.10932823",
+        "/biotime/article_doi": "10.1111/geb.70003",
+        "/dopi/historical_release_doi": "10.5281/zenodo.15224385",
+        "/biotime/species_interaction_inferred_from_cooccurrence": false
+      },
+      "sources": [
+        {
+          "id": "BIOTIME_ARCHIVE",
+          "official_url": "https://zenodo.org/api/records/15222193",
+          "prior_response_sha256": "024af8c26c8042e1ab994c244a1da44245718039b2c41b4ed1a668bddf00576b"
+        },
+        {
+          "id": "BIOTIME_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+          "prior_response_sha256": "32c6fd1fea1e868e6989a19a661be9d28466ef652db786956de5cdd0650715f4"
+        },
+        {
+          "id": "DOPI1_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+          "prior_response_sha256": "17ab2cb29ac5ed1daf274ee660994bd853c5942261d5bc335b2f9155ced621a1"
+        }
+      ],
+      "source_receipts": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+      "source_receipts_sha256": "20278ae2aa1c39faca3d4f543aa9832dd284e2389395ecc0464b461a21c207e5",
+      "asserted_taxonomy_paths_for_discovery_only": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "bound_to_new_real_catalogue": false,
+      "lookup_mode": "offline archival reuse"
+    },
+    {
+      "id": "IR-Q02-POLLEN-CONSOLIDATION",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch26/review.json",
+      "review_record_pointer": "",
+      "review_sha256": "998935ad99bd1b76e5503f8b1f16c294d2d4499b18c1700c2dba880f85068011",
+      "field_results": {
+        "/pangaea/collection_doi": "10.1594/pangaea.898616",
+        "/pangaea/dataset_registry_numeric_version": null,
+        "/pangaea/dataset_members/0/doi": "10.1594/pangaea.898389",
+        "/pangaea/dataset_members/1/doi": "10.1594/pangaea.898397",
+        "/pangaea/dataset_members/2/doi": "10.1594/pangaea.909360",
+        "/pangaea/numeric_age_support_is_second_fossil_occurrence_data": false,
+        "/pangaea/membership_proves_matching_sample_records": false
+      },
+      "sources": [
+        {
+          "id": "PANGAEA_COLLECTION",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.898616",
+          "prior_response_sha256": "42bb8c705d069732fcb0fe18a4cac1e10ee6eaf157c0e90e8070274035983632"
+        },
+        {
+          "id": "COUNTS_DOI",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.898389",
+          "prior_response_sha256": "712f0e2b6a2ddf8be746859df6bbf79038b858856feb5f31d139ecbc71afc372"
+        },
+        {
+          "id": "PERCENTAGES_DOI",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.898397",
+          "prior_response_sha256": "af80f6e6dd3aadf557149cfde0d94a70b7adf6d1441a146acd759049380bbca0"
+        },
+        {
+          "id": "DATING_DOI",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.909360",
+          "prior_response_sha256": "cb0d6f422268f70266a2776d6d7cf578e7335959b2f77acb25f9603231590359"
+        }
+      ],
+      "source_receipts": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_receipts_sha256": "d480dc986f5809624a8460fb41f69a8d1d47acfe90e185edcc0a4d49cc573a30",
+      "asserted_taxonomy_paths_for_discovery_only": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "bound_to_new_real_catalogue": false,
+      "lookup_mode": "offline archival reuse"
+    },
+    {
+      "id": "IR-Q03-EVALUATION-VS-OBSERVATION",
+      "review_path": "02_taxonomy/m1/stress_review.json",
+      "review_record_pointer": "/cases/17",
+      "review_sha256": "9c404c49ac57a20cdc8df0d2e528be79b8cfc2fda22ca798b8dc39e9423393af",
+      "field_results": {
+        "/m1/primary_a": "A10.04.02",
+        "/m1/primary_e": "E06.03.01.02",
+        "/m1/m1_disposition": "targeted_source_confirmed"
+      },
+      "sources": [
+        {
+          "id": "M1-GEO",
+          "official_url": "https://www.imageclef.org/node/317",
+          "prior_response_sha256": "e3df4dd5434bc922bf6d7cfb71618317c2afb89f2d2c7aa529c4d6bfb3df16f3"
+        }
+      ],
+      "source_receipts": "07_evidence/m1/source_observations.json",
+      "source_receipts_sha256": "31c6a017de449a95b8e760aa3be3c4cf7d96961d413da7f4b99f0724a1d52b1b",
+      "asserted_taxonomy_paths_for_discovery_only": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "bound_to_new_real_catalogue": false,
+      "lookup_mode": "offline archival reuse"
+    },
+    {
+      "id": "IR-Q04-SAME-VERSION-EXACT-DOI",
+      "review_path": "11_validation/audit_reports/g2_asset_identity_batch29/review.json",
+      "review_record_pointer": "",
+      "review_sha256": "f59c64d1bc11587fedd6350023bf2b6c460ff25f6acf3857fcba736e14a0f150",
+      "field_results": {
+        "/seaflux/dataset_doi": "10.5281/zenodo.5482547",
+        "/seaflux/release_version": "2021.04.03",
+        "/seaflux/other_record_same_version_and_issued/version": "2021.04.03",
+        "/seaflux/other_record_same_version_and_issued/doi": "10.5281/zenodo.5148795",
+        "/seaflux/article_exact_data_availability_link_verified": true,
+        "/seaflux/source_state_table_is_flux_measurement": false,
+        "/seaflux/physical_output_contains_inferred_biological_contribution_by_itself": false
+      },
+      "sources": [
+        {
+          "id": "SEA_AUTHOR_RECORD",
+          "official_url": "https://essd.copernicus.org/articles/13/4693/2021/",
+          "prior_response_sha256": "ea2b370a3960e2573815c1f6b725c0160e9bc6efb375013f44820498c1414173"
+        },
+        {
+          "id": "SEA_RELEASE_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+          "prior_response_sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59"
+        },
+        {
+          "id": "SEA_HISTORY",
+          "official_url": "https://zenodo.org/api/records/5482547/versions",
+          "prior_response_sha256": "73f3725ace130db3056d60713dfd35d060382fcda8a6d5bc2d1909c4f684d669"
+        }
+      ],
+      "source_receipts": "11_validation/audit_reports/g2_asset_identity_batch29/source_receipts.json",
+      "source_receipts_sha256": "be686b6208160f9efa77b0725cc031cbd0d5ac4d2c97ad42a0b36d3c63b5b0cc",
+      "asserted_taxonomy_paths_for_discovery_only": [],
+      "bound_to_new_real_catalogue": false,
+      "lookup_mode": "offline archival reuse"
+    }
+  ],
+  "questions_sha256": "0432fa52cd62bee4a72375ce4098d475c1db2d25f7a70d41f1acef0b2a1d4053",
+  "pinned_surface_sha256": {
+    "10_prototype/taxonomy_explorer/index.html": "fe7b7af11f5314e5d1686b504c30812be902c5f15065bba44bca2029d410f201",
+    "02_taxonomy/science_review/historical_name_index_next/index.json": "7b879bd70b62a06b0a409977d50444c713f42a4da383d459362d2e65a940777d",
+    "02_taxonomy/science_review/historical_name_index_next/lookup.py": "ad25febe42dc92490507097321335a3f87e025db13a6dd0b50b300f03739af6e",
+    "10_prototype/dataset_catalog/index.html": "dda44336fa5b77d503d45f2db1715b4c29fc5ff50124108c7d26e8b60e219a3e",
+    "10_prototype/dataset_catalog/catalog.fixture.json": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c",
+    "10_prototype/dataset_catalog/catalog.css": "6113bb03d30b7b05b2601ae50853645df76b7b5e1c5ab499ad76e04583c76858",
+    "10_prototype/dataset_catalog/catalog.mjs": "43dc9bc19e64ae713f32ca075f471b94e670a1a84bda7693ab39ce73ad4ae981",
+    "10_prototype/dataset_catalog/catalog-core.mjs": "62a231229a136f6903ac3d29dfb827533efe02daa608c1e2b1ce263a912bd4d1"
+  },
+  "source_receipt_replays": [
+    {
+      "path": "11_validation/audit_reports/g2_asset_identity_batch22/verify.py",
+      "sha256": "03b1fbd3f96129cd104d5fc81235abc6c9ab8a7c682ae612a2204c6d2f5e730d",
+      "historical_reference_reproduced": true
+    },
+    {
+      "path": "11_validation/audit_reports/g2_asset_identity_batch26/verify.py",
+      "sha256": "71c5942e937f8afcb3bbe3f76efb39c0b22a851c187e13573992eb3b83a88e5d",
+      "historical_reference_reproduced": true
+    },
+    {
+      "path": "11_validation/audit_reports/g2_asset_identity_batch29/verify.py",
+      "sha256": "3be4a4c13b27ccdff575720d7e5a72da44af6f0960b41610e55b3f63281563de",
+      "historical_reference_reproduced": true
+    }
+  ],
+  "historical_name_lookup": {
+    "build_and_previous_verification_match_bytes": true,
+    "recorded_historical_occurrences": 37,
+    "probes": [
+      {
+        "query": "Taxonomy and Systematics",
+        "track": null,
+        "matched_preferred_ids": [
+          "A06.01",
+          "E02.01.01"
+        ]
+      },
+      {
+        "query": "Taxonomy and Systematics",
+        "track": "A",
+        "matched_preferred_ids": [
+          "A06.01"
+        ]
+      },
+      {
+        "query": "Taxonomy and Systematics",
+        "track": "E",
+        "matched_preferred_ids": [
+          "E02.01.01"
+        ]
+      },
+      {
+        "query": "Landscape and spatial ecology",
+        "track": null,
+        "matched_preferred_ids": [
+          "A06.04.04",
+          "E02.03.01.04"
+        ]
+      },
+      {
+        "query": "Landscape and spatial ecology",
+        "track": "A",
+        "matched_preferred_ids": [
+          "A06.04.04"
+        ]
+      },
+      {
+        "query": "Landscape and spatial ecology",
+        "track": "E",
+        "matched_preferred_ids": [
+          "E02.03.01.04"
+        ]
+      }
+    ],
+    "real_asset_identifier_gives_no_name_match": true,
+    "historical_conflict_fixture": {
+      "opaque_query_hash": "b827cd4597fb1bc51d55da33a5c337e68b8702f195bf53d528f16f743a5c3ef9",
+      "historical_node_id": "A03.02.03",
+      "candidate_targets": [
+        "A03.02.03",
+        "A03.02.04",
+        "A03.05"
+      ],
+      "auto_assignment": false
+    }
+  },
+  "loopback_search_engineering": {
+    "mode": "Chromium headless loopback",
+    "chromium": "156.0.8078.79",
+    "tree": {
+      "theme_queries": {
+        "群落结构、物种互作及食物网": {
+          "A": "A06.03.02",
+          "E": "E02.02.01.02"
+        },
+        "生命起源与古生物学": {
+          "A": "A06.02.01",
+          "E": "E02.01.02.01"
+        },
+        "生物地理与物种分布": {
+          "A": "A06.03.03",
+          "E": "E02.02.01.03"
+        }
+      },
+      "real_doi_absent_as_node": true,
+      "tree_scope": "Phase 03 V1.0"
+    },
+    "catalogue": {
+      "public_real_doi_matches_by_view": {
+        "A 轨": 0,
+        "E 轨": 0,
+        "全部题录": 0
+      },
+      "synthetic_combined_filter_result": "DEMO-WETLAND-2024",
+      "prior_synthetic_release_evidence": {
+        "pointer": "/records/1/release",
+        "value": "2023-demo.1"
+      }
+    },
+    "external_requests": 0
+  },
+  "actual_user_sessions": 0,
+  "real_asset_payloads_retrieved": 0,
+  "permission_grants": 0,
+  "real_rankings_computed": 0,
+  "formal_metric_status": "not_measured_no_frozen_real_catalogue_confirmatory_set_or_blinded_users"
+}

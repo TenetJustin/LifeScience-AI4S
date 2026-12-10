@@ -1,0 +1,55 @@
+[
+  {
+    "source_id": "ENERGY-FUEL-DOI",
+    "url": "https://doi.org/10.1016/j.metabol.2009.02.025",
+    "retrieved_at": "2026-12-10T21:13:55+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "期刊入口的网络隧道返回 HTTP 403。通过原论文正式摘要核对正常睡眠过程及时间窗口。",
+    "substitute_anchor_ids": [
+      "ENERGY-SLEEP-WINDOW"
+    ]
+  },
+  {
+    "source_id": "ENERGY-SLEEP-EXACT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.3945/ajcn.113.067884",
+    "retrieved_at": "2026-12-10T21:13:30+00:00",
+    "error": "The read operation timed out",
+    "result": "另一篇睡眠代谢原论文索引读取超时。采用实际取得的两处原证界定时间和派生耗能。",
+    "substitute_anchor_ids": [
+      "ENERGY-SLEEP-WINDOW",
+      "ENERGY-ESTIMATE"
+    ]
+  },
+  {
+    "source_id": "GLAUCOMA-PUB",
+    "url": "https://doi.org/10.1001/archopht.1982.01030030137016",
+    "retrieved_at": "2026-12-10T21:14:42+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原论文出版商入口 HTTP 403，由同 DOI 公开正式摘要核对实际功能和组织读数。",
+    "substitute_anchor_ids": [
+      "GLAUCOMA-AXONS",
+      "GLAUCOMA-FIELD"
+    ]
+  },
+  {
+    "source_id": "WBC-CYCLE-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&resultType=core&query=TITLE_ABS%3A%22menstrual%20cycle%22%20AND%20TITLE_ABS%3A%22leukocyte%20count%22%20AND%20TITLE_ABS%3Ahealthy",
+    "retrieved_at": "2026-12-10T21:12:54+00:00",
+    "error": "The read operation timed out",
+    "result": "初次同人自然阶段索引读取超时。改用可核原摘要核实实际两个观察阶段。",
+    "substitute_anchor_ids": [
+      "WBC-CYCLE-TWO"
+    ]
+  },
+  {
+    "source_id": "RECOVERY-RUN-LEUKO",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&resultType=core&query=TITLE_ABS%3Aleukocytosis%20AND%20TITLE_ABS%3Amarathon",
+    "retrieved_at": "2026-12-10T21:14:42+00:00",
+    "error": "The read operation timed out",
+    "result": "另一次恢复时序索引读取超时。已核计数证据仅支持两次阶段观察，恢复要求继续保留。",
+    "substitute_anchor_ids": [
+      "WBC-CYCLE-ANALYSIS"
+    ]
+  }
+]
