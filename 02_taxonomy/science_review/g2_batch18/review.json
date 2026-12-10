@@ -1,0 +1,223 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "baseline_mapping": {
+    "row": 225,
+    "a": "A00.01.02",
+    "e": "E00.01.02",
+    "base_relation": "equivalent",
+    "candidate_kind": "PO",
+    "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+    "source_comment": 7588315569,
+    "supplemental_comment": 7588419648,
+    "proposed_relation": "overlap_candidate",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+        "candidate_inclusion": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+        "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A00.01",
+        "A00",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+        "candidate_inclusion": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+        "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E00.01",
+        "E00",
+        "E-ROOT"
+      ]
+    }
+  },
+  "patch": "proposed_edits.json",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "cases": [
+    {
+      "id": "PMC_OA",
+      "role": "rights_selected_article_text_collection",
+      "identity": "PMC Open Access Subset",
+      "version": null,
+      "asset_doi": null,
+      "evidence_doi": null,
+      "sources": [
+        "PMC_OA",
+        "PMC_CORPUS"
+      ],
+      "disposition": "hold_track_specific_scope_and_release",
+      "limit": "可复用文章和预印本确有文本角色。当前已核发布说明不能固定具体语料发行及内容边界，也未证明共同科学用途的不可拆分性。"
+    },
+    {
+      "id": "PUBMED_BASELINE",
+      "role": "citation_abstract_snapshot_family",
+      "identity": "PubMed annual baseline",
+      "version": null,
+      "asset_doi": null,
+      "evidence_doi": null,
+      "sources": [
+        "PUBMED_DOWNLOAD"
+      ],
+      "disposition": "catalogue_scope_distinct_derived_corpus_unverified",
+      "limit": "索引快照自带摘要，并非仅包含书目。但有摘要这一事实不能自动将原目录申报为有共同科学用途组织的定版语料。另立摘要语料需要明确发布。"
+    },
+    {
+      "id": "S2ORC_20200705",
+      "role": "cross_disciplinary_research_text_release",
+      "identity": "Semantic Scholar Open Research Corpus (S2ORC)",
+      "version": "2020-07-05",
+      "coverage_date": "2020-04-14",
+      "asset_doi": null,
+      "evidence_doi": "10.18653/v1/2020.acl-main.447",
+      "sources": [
+        "S2ORC_PRIMARY",
+        "S2ORC_OFFICIAL_VERSION"
+      ],
+      "disposition": "general_corpus_life_science_subset_unverified",
+      "limit": "核实具体历史发布日期、研究语料身份和文章覆盖截止日。不限生命科学。未核此版内有独立发布且按两轨可验证的子语料。文章 DOI 不传给数据发行。"
+    },
+    {
+      "id": "BIOASQ_13B",
+      "role": "benchmark_training_component",
+      "identity": "BioASQ13 2025 Training 13b",
+      "version": "13b/2025",
+      "version_authority": "release_edition_label",
+      "asset_doi": null,
+      "evidence_doi": null,
+      "sources": [
+        "BIOASQ_PRIMARY",
+        "BIOASQ_DATA"
+      ],
+      "disposition": "separate_benchmark_role",
+      "limit": "确有版本化任务届次，未核更细修订号。问题、参考答案及关联文献属于评测训练资产的组织方式，文献组件如另有可定位交付再按内容审。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "A_TWO_DOMAINS_E_ONE",
+      "roots": {
+        "A": [
+          "A08",
+          "A14"
+        ],
+        "E": [
+          "E04"
+        ]
+      },
+      "identified_release": true,
+      "corpus_role": true,
+      "scientific_shared_scope": true,
+      "division_restorable": false,
+      "expected": {
+        "A": true,
+        "E": false
+      },
+      "reason": "假设已独立交付的一套农业资源与食品性质文献，跨两主题形成不可拆分的共同编制用途。"
+    },
+    {
+      "id": "DUAL_DOMAIN_COHERENT_CORPUS",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identified_release": true,
+      "corpus_role": true,
+      "scientific_shared_scope": true,
+      "division_restorable": false,
+      "expected": {
+        "A": true,
+        "E": true
+      },
+      "reason": "假设给定的自然生态和非感染性人体健康语料在两轨均有共同编制用途及不可恢复的拆分损失。"
+    },
+    {
+      "id": "RESTORABLE_DIVISION",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identified_release": true,
+      "corpus_role": true,
+      "scientific_shared_scope": true,
+      "division_restorable": true,
+      "expected": {
+        "A": false,
+        "E": false
+      },
+      "reason": "拆分后能凭发布的记录和标注恢复共同用途。"
+    },
+    {
+      "id": "QUESTION_ANSWER_REFERENCE_COLLECTION",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identified_release": true,
+      "corpus_role": false,
+      "scientific_shared_scope": true,
+      "division_restorable": false,
+      "expected": {
+        "A": false,
+        "E": false
+      },
+      "reason": "两轨覆盖且不可拆的对象是评测问答和参考资料，未独立发布文献语料。"
+    },
+    {
+      "id": "UNVERIFIED_DOWNSTREAM_SLICE",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identified_release": false,
+      "corpus_role": true,
+      "scientific_shared_scope": true,
+      "division_restorable": false,
+      "expected": {
+        "A": false,
+        "E": false
+      },
+      "reason": "假设可从通用语料筛出科学主题子集，但实际交付及其版本身份未知。"
+    }
+  ],
+  "unknowns": [
+    "缺发布者或责任方确认的同一生命科学语料版本，在两轨均跨一级且经可复核拆分对照。",
+    "缺已发布的实证对照说明在同一编制用途下只有 A 或 E 符合。合成用例只验证分轨规则。",
+    "E 旧排除项有明确主问题可能误排有共同跨领域目的的语料，邻近图谱有同类措辞，两个语料叶仍须独立核原值。"
+  ]
+}

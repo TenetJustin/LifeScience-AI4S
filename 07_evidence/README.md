@@ -128,3 +128,9 @@
 [代表领域数据要求原证](../11_validation/audit_reports/domain_ai_ready_requirements_next/source_receipts.json) · [时间、仿真及阶段转移证据](../11_validation/audit_reports/dynamic_data_research_next/source_receipts.json) · [模型需求匹配的官方元数据与原证](../11_validation/audit_reports/ai_task_resource_matching_next/matching_cases.json) · [第 224 条真实边界案例](../02_taxonomy/science_review/g2_batch17/source_receipts.json) · [HRS-HCAP 早期版本与更正](../11_validation/audit_reports/g2_asset_identity_batch17/source_receipts.json)
 
 [第二十六批科研方法原证](../01_research/phase_05/specialist_batch26/evidence_receipts.json) · [第二十七批自然观察和统计](../01_research/phase_05/specialist_batch27/evidence_receipts.json)
+
+## 基础语料、生成数据与独立资产边界
+
+[基础模型语料组织原证](../11_validation/audit_reports/foundation_corpus_organization_next/source_receipts.json) · [天气生成、情景与引证评估原证](../11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json) · [科研 Agent 只读记录原证](../11_validation/audit_reports/scientific_agent_data_next/source_receipts.json) · [既有案例的证据缺口](../11_validation/audit_reports/ai_ready_gap_register_next/registered_gaps.json)
+
+[第 225 条文献语料边界](../02_taxonomy/science_review/g2_batch18/source_receipts.json) · [OpenBiodiv 与 KnowWhereGraph 发行证据](../11_validation/audit_reports/g2_asset_identity_batch18/source_receipts.json) · [第二十八批科研方法](../01_research/phase_05/specialist_batch28/evidence_receipts.json) · [第二十九批专业范围](../01_research/phase_05/specialist_batch29/evidence_receipts.json)

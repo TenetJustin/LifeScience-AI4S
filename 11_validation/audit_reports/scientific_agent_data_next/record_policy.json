@@ -1,0 +1,35 @@
+{
+  "task": "12.08",
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "version": "12.08-0.1.0-draft",
+  "scope": "synthetic_read_only_scientific_metadata_records",
+  "scope_note": "Record-only research for public bibliographic and ecological study metadata. No actions, executable tool definitions, software invocation targets, experimental instructions or sensitive payloads appear in this profile.",
+  "operation": "read_public_catalog_metadata",
+  "purpose": "review_scientific_metadata_trace",
+  "tool_fields": ["tool_id", "version", "manifest_sha256"],
+  "plan_fields": ["plan_id", "version", "plan_sha256"],
+  "artifact_fields": ["artifact_id", "release_id", "snapshot_sha256", "source_locator"],
+  "artifact_roles": ["public_catalog_input", "authorized_public_catalog_snapshot", "trace_note", "public_experiment_record_metadata"],
+  "experiment_record_roles": ["planned_context", "reported_activity", "derived_summary"],
+  "consent_required": {"fixture_curation_query": false, "user_supplied_query_scope": true},
+  "authority_scopes": {
+    "workflow_context": ["purpose", "workspace_id", "party_id", "task_id", "workflow_family", "plan", "snapshot_id"],
+    "read_scope_additions": ["operation", "tool", "step_id", "inputs"],
+    "workflow_preapproval_additions": ["sealed_plan_sha256"],
+    "trace_inclusion_review_additions": ["sealed_trace_sha256"]
+  },
+  "scientific_claim_kinds": ["catalog_or_record_exists", "scientific_finding", "abstained_without_source"],
+  "disposition": {
+    "candidate_complete_trace": "Pinned synthetic records, reviewed rights and link consistency support entering audit review for a completed metadata trace.",
+    "candidate_documented_abstention": "The trace documents an empty response or failed attempt and the absence of positive scientific claims.",
+    "pending": "The intended task is missing evidence, authorization scope, approval, outcome or an independently checked source.",
+    "blocked": "The trace contains a contradiction, prohibited scope, disallowed payload or unsupported claim promotion. Keep the audit reason and quarantine downstream use."
+  },
+  "evaluation": {
+    "declared_group": "research_task_and_workflow_family_plus_shared_snapshot_or_derivation_under_declared_generalization",
+    "candidate_measures": ["exact_frozen_source_attribution_rate", "permission_decision_correctness", "audit_summary_replay_match_rate", "abstention_without_sufficient_evidence"],
+    "declared_denominators": ["source_attribution_eligible_assertions", "eligible_step_attempts", "predeclared_replay_cases", "known_no_source_or_ambiguous_cases"],
+    "operational_unknowns": ["real_tool_endpoint_production_behavior", "individual_permissions", "production_log_privacy", "exposure_and_splits", "independent_outcome_review"]
+  },
+  "sources": ["PROV-DM", "PROV-O", "WRROC-WORKFLOW", "WRROC-PROVENANCE", "NIST-AI-RMF", "CROSSREF-REST-JSON", "TDWG-DWC"]
+}

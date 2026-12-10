@@ -68,3 +68,4 @@
 | D-032 | 研究候选 · 2026-12-11 | S10 与 S14 在三个器官发育字段的提案分别保留。联合预览记录合并证据和新候选值，包括整胚中的器官标注、直接研究局部器官形成及整株物候的区分。正式注册表和 G2 状态依各自验收。 | [同位字段裁决](02_taxonomy/science_review/combined_scoped_preview/reconciliation_through14.json) · [独立复跑](02_taxonomy/science_review/combined_scoped_preview/verification_through14.json) |
 | D-033 | 研究候选 · 2026-12-11 | DREQ-0666 的样本级组成实测子范围进入独立类型评审；DREQ-0671 留在证据关系候选；DREQ-0682 保留实际前后测量配对缺口。 | [食品科学逐项复判及依据](11_validation/audit_reports/g2_type_intake_next/README.md) |
 | D-034 | 证据裁定 · 2026-12-11 | HRS 官方更正材料确认 2022 年患病率论文使用 2016 波次早期版。早期精确发行、文件和授权仍待证，后发版按独立发行及其更正保存。 | [更正、版本与证据范围](11_validation/audit_reports/g2_asset_identity_batch17/README.md) |
+| D-035 | 研究候选 · 2026-12-11 | 第 225 条继续保留部分重叠候选。按独立发行核验文本内容及各轨覆盖，按主题拆分后的科研用途需有实证。书目索引或独立问答评测不能作为综合科学语料的直接等价证据。 | [映射条件提案和四例原证](02_taxonomy/science_review/g2_batch18/README.md) |

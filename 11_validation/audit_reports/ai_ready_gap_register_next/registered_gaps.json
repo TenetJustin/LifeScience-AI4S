@@ -1,0 +1,48 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "scope": "registered_cases_only",
+  "broader_supply_inference": "not_assessed",
+  "pending_snapshot": "11_validation/audit_reports/g2_scope_coverage_batch27.json",
+  "cases": [
+    {
+      "id": "registered-life-history-function",
+      "dreqs": ["DREQ-0209"],
+      "actual_missing_evidence": "同一个体或同一明确采样单元的生活史状态和功能测量能按时间关联的原始证据",
+      "science_use": "验证生活史阶段与实际功能输出之间的关系",
+      "required_future_check": "在有权访问的精确记录中核对共同标识、时间对应关系和结果字段",
+      "evidence": ["01_research/phase_05/specialist_batch25/README.md", "01_research/phase_05/specialist_batch25/adjudications.psv"]
+    },
+    {
+      "id": "registered-interface-comparison",
+      "dreqs": ["DREQ-0538"],
+      "actual_missing_evidence": "同一固定输入资产经不同接口处理后与独立参考结果比较误差的原始记录",
+      "science_use": "把接口之间的一致性与对共同参考的实际偏差分别估计",
+      "required_future_check": "固定输入身份、接口版本、参考结果和可复验误差定义",
+      "evidence": ["01_research/phase_05/specialist_batch24/README.md", "01_research/phase_05/specialist_batch24/adjudications.psv"]
+    },
+    {
+      "id": "registered-food-time-linked-quality",
+      "dreqs": ["DREQ-0688", "DREQ-0689"],
+      "actual_missing_evidence": "具有同一明确批次关联、时间或储藏条件记录和随同品质观测的实际记录",
+      "science_use": "分开估计跨批差异和同批品质随时间的变化",
+      "required_future_check": "对照记录字典及可访问样本，确认批次键、时间和品质检测字段实际存在",
+      "evidence": ["01_research/phase_05/specialist_batch23/README.md", "01_research/phase_05/specialist_batch23/adjudications.psv"]
+    },
+    {
+      "id": "registered-plant-light-physiology",
+      "dreqs": ["DREQ-0188"],
+      "actual_missing_evidence": "同株或同样方的实测光条件与生理输出可以在观测窗口内配对",
+      "science_use": "区分生长环境代理指标和可直接比较的实测生理反应",
+      "required_future_check": "检查可访问记录中的共同空间单元、时间窗口、单位和测量字段",
+      "evidence": ["01_research/phase_05/specialist_batch27/README.md", "01_research/phase_05/specialist_batch27/adjudications.psv"]
+    },
+    {
+      "id": "registered-worldcover-tile-reference",
+      "dreqs": [],
+      "actual_missing_evidence": "WorldCover 固定 2021 瓦片 N00E006 缺可独立取得且时空兼容的实测参照",
+      "science_use": "把生产商报告的验证结果与同版本同瓦片的独立复核分开",
+      "required_future_check": "经合法渠道确认参照数据的实际获取、与生产链的独立性和共同地理时间范围",
+      "evidence": ["11_validation/asset_pilot_precheck_next/reference_review.json", "11_validation/asset_pilot_precheck_next/README.md"]
+    }
+  ]
+}

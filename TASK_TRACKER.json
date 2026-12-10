@@ -2733,10 +2733,15 @@
       "title": "研究科学基础模型预训练数据组织方式",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/foundation_corpus_organization_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/foundation_corpus_organization_next/README.md",
+        "11_validation/audit_reports/foundation_corpus_organization_next/source_receipts.json",
+        "11_validation/audit_reports/foundation_corpus_organization_next/verify.py",
+        "11_validation/audit_reports/foundation_corpus_organization_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2760,10 +2765,15 @@
       "title": "研究生成式科学模型数据要求",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/generative_science_data_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/generative_science_data_next/README.md",
+        "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+        "11_validation/audit_reports/generative_science_data_next/check_examples.py",
+        "11_validation/audit_reports/generative_science_data_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -2817,10 +2827,16 @@
       "title": "研究科研 Agent 的工具、工作流与实验过程数据",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/scientific_agent_data_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/scientific_agent_data_next/README.md",
+        "11_validation/audit_reports/scientific_agent_data_next/record_policy.json",
+        "11_validation/audit_reports/scientific_agent_data_next/source_receipts.json",
+        "11_validation/audit_reports/scientific_agent_data_next/verify.py",
+        "11_validation/audit_reports/scientific_agent_data_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2929,10 +2945,15 @@
       "title": "总结高价值但供给不足的 AI 科研数据",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/ai_ready_gap_register_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/ai_ready_gap_register_next/README.md",
+        "11_validation/audit_reports/ai_ready_gap_register_next/registered_gaps.json",
+        "11_validation/audit_reports/ai_ready_gap_register_next/verify.py",
+        "11_validation/audit_reports/ai_ready_gap_register_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3882,7 +3903,8 @@
         "02_taxonomy/science_review/combined_scoped_preview/verification_through15.json",
         "02_taxonomy/science_review/g2_batch16/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification_through16.json",
-        "02_taxonomy/science_review/g2_batch17/verification.json"
+        "02_taxonomy/science_review/g2_batch17/verification.json",
+        "02_taxonomy/science_review/g2_batch18/verification.json"
       ]
     },
     {
@@ -3901,7 +3923,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch14/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch15/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch16/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch17/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch17/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch18/verification.json"
       ]
     },
     {
@@ -3924,7 +3947,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch23.json",
         "11_validation/audit_reports/g2_type_overlap_next/verification.json",
         "11_validation/audit_reports/g2_scope_coverage_batch25.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch27.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch27.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch29.json"
       ]
     },
     {
@@ -4223,6 +4247,19 @@
       "new_phase05_scope_reviews": 13,
       "phase05_remaining_scope_reviews": 252,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch27.json"
+    },
+    "thirteenth_goal_continuation": {
+      "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+      "completed_task_ids": ["12.02", "12.04", "12.08"],
+      "foundation_corpus_organization": "11_validation/audit_reports/foundation_corpus_organization_next/verification.json",
+      "generative_science_data": "11_validation/audit_reports/generative_science_data_next/verification.log",
+      "scientific_agent_trace": "11_validation/audit_reports/scientific_agent_data_next/verification.json",
+      "partial_ai_ready_data_gaps": "11_validation/audit_reports/ai_ready_gap_register_next/registered_gaps.json",
+      "g2_mapping_review": "02_taxonomy/science_review/g2_batch18/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch18/verification.json",
+      "new_phase05_scope_reviews": 5,
+      "phase05_remaining_scope_reviews": 247,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch29.json"
     }
   }
 }

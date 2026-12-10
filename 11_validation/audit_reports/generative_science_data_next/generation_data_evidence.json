@@ -1,0 +1,184 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "master_task": "12.04",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "primary_sources": {
+    "GENCAST": {
+      "version": "Nature version of record 10.1038/s41586-024-08252-9",
+      "official_url": "https://www.nature.com/articles/s41586-024-08252-9",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T02:23:13+08:00",
+      "bytes": 505783,
+      "sha256": "2600c34bcc57466728f4b2acd41bf2372a2f8cf22141ae1729e4ec0d1e602608",
+      "locators": {
+        "generation": "id=\"Sec2\"",
+        "baselines": "id=\"Sec3\"",
+        "distribution_skill": "id=\"Sec6\"",
+        "calibration": "id=\"Sec7\"",
+        "joint": "id=\"Sec9\"",
+        "condition": "id=\"Sec15\"",
+        "data": "id=\"Sec22\"",
+        "lookahead": "id=\"Sec32\""
+      }
+    },
+    "ERA5": {
+      "version": "Copernicus Climate Data Store ERA5 hourly data on single levels",
+      "official_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T02:23:13+08:00",
+      "bytes": 433522,
+      "sha256": "c906cf75dfd2bd0bc142d2210151eebcce9700be6fa5a059f97193607a1f5707",
+      "locators": {
+        "assimilation": "called data assimilation",
+        "preliminary": "called ERA5T"
+      }
+    },
+    "SCENARIOMIP": {
+      "version": "GMD ScenarioMIP original design 10.5194/gmd-9-3461-2016",
+      "official_url": "https://gmd.copernicus.org/articles/9/3461/2016/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T02:23:13+08:00",
+      "bytes": 172534,
+      "sha256": "6a1dbd6423a47d9910d95d6f6379cc43396ece1a4511a11e359e131fd994d963",
+      "locators": {
+        "design": "alternative scenarios of future emissions and land use changes",
+        "identity": "10.5194/gmd-9-3461-2016"
+      }
+    },
+    "TREC": {
+      "version": "NIST TREC 2024 RAG Track official index",
+      "official_url": "https://trec.nist.gov/data/rag2024.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T02:23:13+08:00",
+      "bytes": 3675,
+      "sha256": "f01a0ab0d203caf8ca9ce95784350db95b4cc25a812772d16abfbcb930504c99",
+      "locators": {
+        "retrieval": "Relevance judgments for document retrieval",
+        "passage": "UMBRELA passage relevance judgments",
+        "answer": "Final nugget assessments"
+      }
+    }
+  },
+  "requirements_by_task": [
+    {
+      "id": "GEN-CLIMATE-01",
+      "research_type": "条件集合预测",
+      "representative": "GenCast (Nature version of record)",
+      "target": "未来多个时空步的天气状态联合分布。集合轨迹为模型生成样本，校准与单次轨迹真实性分开。",
+      "input_conditions": [
+        "当前和前一状态的分析估计",
+        "同化窗与信息实际可得时点",
+        "变量/层/栅格与目标时间"
+      ],
+      "training_data_boundary": "作者披露 ERA5 再分析。1979–2017 是开发训练、2018 是开发验证，冻结选择后用 1979–2018 重训，2019 测试。集成登记全部切分角色与来源；未下载或验证实际训练记录。",
+      "validation_reference": "论文区分 ML 的 ERA5 参照和对照系统的 HRES-fc0 分析参考，另报告同化前看窗差异。二者均应保留分析产品身份，同源参考需报告依赖。",
+      "constraints": [
+        "冻结输入和目标的时空范围、单位、区域及采样口径",
+        "保留可用时点及已知前看窗口",
+        "分别检查边际校准、联合结构和质量约束"
+      ],
+      "required_outputs": [
+        "已声明的模型版本与运行清单",
+        "集合成员 ID 及源条件",
+        "评测参照身份、区域与不确定性",
+        "失败或缺测的分母"
+      ],
+      "refs": [
+        "GENCAST:generation",
+        "GENCAST:baselines",
+        "GENCAST:distribution_skill",
+        "GENCAST:calibration",
+        "GENCAST:joint",
+        "GENCAST:condition",
+        "GENCAST:data",
+        "GENCAST:lookahead",
+        "ERA5:assimilation",
+        "ERA5:preliminary"
+      ]
+    },
+    {
+      "id": "GEN-SIM-02",
+      "research_type": "环境情景与过程比较",
+      "representative": "ScenarioMIP scientific design",
+      "target": "对外部假设下的模型响应、适用范围和对照变化进行比较，保留为带条件的模拟或情景参考资料。",
+      "input_conditions": [
+        "基准和替代假设",
+        "选择的外生条件与其适用窗口",
+        "模型、成员、版本、地理尺度、单位与观测参照范围"
+      ],
+      "training_data_boundary": "模拟结果可以按经授权的实际用途作为模型训练或对照候选，必须保留模拟成因、模型家族和情景分组。论文的实验设计不代证特定数据资产的实际生成成员。",
+      "validation_reference": "历史验证、独立观测、与另一个模型结果对比和未来场景验证的证据角色分别登记。",
+      "constraints": [
+        "联合报告基准与可变条件",
+        "区分趋势检查和实证效应与回测",
+        "保留模型家族、时段及跨情景异质性"
+      ],
+      "required_outputs": [
+        "情景定义、运行版、成员和不确定性",
+        "与定域实证参考允许的联系",
+        "无证情景差异的待证状态"
+      ],
+      "refs": [
+        "SCENARIOMIP:design",
+        "SCENARIOMIP:identity",
+        "ERA5:assimilation"
+      ]
+    },
+    {
+      "id": "GEN-CITE-03",
+      "research_type": "证据约束的科学回答生成",
+      "representative": "NIST TREC 2024 RAG Track role design",
+      "target": "给定获准证据文本回答问题，保留逐主张引用、事实条件及有证限制。",
+      "input_conditions": [
+        "冻结任务、语境和截止时间",
+        "可检索片段与发行版本",
+        "检索、转引、发布各自的许可"
+      ],
+      "training_data_boundary": "证据片段、生成目标和封存评价内容各有独立角色。确认集答案或评分标签不能自动转为训练目标。",
+      "validation_reference": "NIST目录分别列出文献检索判断、段落判断和答案要点评估。科学问题还需逐句核验源片段和可接受的支持或反向证据。",
+      "constraints": [
+        "使用有来源的片段",
+        "时间截止、撤回和来源权利按实际判定",
+        "有冲突则明确条件，无充分依据时保留拒答"
+      ],
+      "required_outputs": [
+        "生成类型及模型版本",
+        "每条实质主张的可回查证据",
+        "独立参考及其缺口",
+        "泄漏交集及未决"
+      ],
+      "refs": [
+        "TREC:retrieval",
+        "TREC:passage",
+        "TREC:answer"
+      ]
+    }
+  ],
+  "proposed_role_terms": [
+    "direct_observation",
+    "assimilated_reference",
+    "simulated_scenario",
+    "probabilistic_model_generated_member",
+    "author_statement_with_locator",
+    "model_generated_answer",
+    "heldout_independent_reference"
+  ],
+  "dependences": [
+    "../phase04_scientific_simulation_next/simulation_evidence.json",
+    "../multimodal_alignment_next/alignment_evidence.json",
+    "../scientific_retrieval_organization_next/retrieval_organization.json",
+    "../ai_task_resource_matching_next/matching_cases.json"
+  ],
+  "limitations": [
+    "三类公开非双用途任务的研究证据。未获取科研数据载荷、训练模型或执行真实评估。",
+    "具体物理容差、可用参照、授权和生成效果仍需按变量、区域、研究问题及获准试点确认。"
+  ],
+  "verification": {
+    "source_retrievals_200": 4,
+    "locators_confirmed": 15,
+    "task_profiles": 3,
+    "data_payload_downloads": 0,
+    "model_training_runs": 0,
+    "science_task_runs": 0
+  }
+}

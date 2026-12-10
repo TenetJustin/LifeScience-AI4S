@@ -1,0 +1,662 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "scope": "synthetic_read_only_scientific_metadata_records",
+  "verified_official_sources": 7,
+  "passed": 40,
+  "total": 40,
+  "cases": [
+    {
+      "case": "observed_catalog_trace_and_ecology_event_metadata",
+      "result": {
+        "status": "candidate_complete_trace",
+        "reasons": [],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "curation_query_origin_review_does_not_require_user_consent",
+      "result": {
+        "status": "candidate_complete_trace",
+        "reasons": [],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "external_plan_is_catalogued_with_its_original_role",
+      "result": {
+        "status": "candidate_complete_trace",
+        "reasons": [],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "external_derived_summary_keeps_link_to_source_event",
+      "result": {
+        "status": "candidate_complete_trace",
+        "reasons": [],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "known_empty_response_is_reviewable_abstention",
+      "result": {
+        "status": "candidate_documented_abstention",
+        "reasons": [],
+        "observed_outcomes": [
+          "empty",
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "known_read_error_is_reviewable_abstention",
+      "result": {
+        "status": "candidate_documented_abstention",
+        "reasons": [],
+        "observed_outcomes": [
+          "error",
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "registered_plan_step_without_trace_record_stays_unknown",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_plan_step_without_record"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "missing_frozen_plan_reference",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_trace_bound_to_different_plan"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "tool_manifest_changed_from_approved_plan",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_tool_manifest_mismatch",
+          "pending_access_scope_or_evidence",
+          "pending_user_consent_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "tool_digest_missing",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_access_scope_or_evidence",
+          "pending_tool_version_or_digest",
+          "pending_user_consent_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "read_evidence_never_accepts_other_operations",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_operation_outside_read_scope",
+          "pending_access_scope_or_evidence",
+          "pending_user_consent_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "access_explicitly_denied",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_access_denied"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "access_scope_changed_party",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_access_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "access_scope_changed_task",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_access_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "expired_access_scope",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_current_access"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "later_access_receipt_cannot_be_pre_record_permission",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_current_access"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "missing_user_consent_for_owned_query_scope",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_user_consent_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "user_origin_mislabeled_as_fixture_search",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_consent_origin_conflict"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "different_person_consent",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_consent_from_wrong_person"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "missing_human_preapproval",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_human_preapproval_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "later_signature_cannot_be_preapproval",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_current_human_preapproval",
+          "pending_pre_trace_approval_time"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "inclusion_review_does_not_cover_different_output",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_inclusion_review_scope_or_evidence"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "included_step_cannot_self_review",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_invalid_inclusion_reviewer_role"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "reviewed_before_trace_ended",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_post_trace_review_time"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "same_bytes_with_different_source_edition",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_access_scope_or_evidence",
+          "pending_consent_applicability",
+          "pending_frozen_artifact_match"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "metadata_declares_a_non_summary_field",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_payload_scope",
+          "pending_consent_applicability"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "output_field_inventory_unknown",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_consent_applicability",
+          "pending_summary_field_inventory"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "study_snapshot_does_not_match_independent_manifest",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_independent_snapshot_match"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "source_after_observed_start",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_future_input"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "returned_record_has_different_producer",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_claim_not_bound_to_returned_catalog_source",
+          "block_different_or_duplicate_output_producer",
+          "block_unavailable_trace_producer"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "bare_tool_success_is_not_a_summary",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_success_without_output"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "reported_action_needs_distinct_run_receipt",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_observed_action_receipt"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "error_cannot_supply_success_output",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_failed_or_empty_response_as_output",
+          "pending_explicit_diagnostic_abstention"
+        ],
+        "observed_outcomes": [
+          "error",
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "planned_experiment_cannot_be_reported_as_agent_action",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_promoted_experiment_metadata",
+          "pending_experiment_event_or_role_match"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "external_derived_experiment_needs_source_event",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_derived_experiment_source",
+          "pending_experiment_event_or_role_match"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "different_experiment_event_same_metadata_digest_remains_unverified",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_experiment_event_or_role_match"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "reported_experimental_context_is_not_a_result",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_promoted_experiment_metadata"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "catalog_entry_not_scientific_result",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_metadata_promoted_to_scientific_finding"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "catalog_claim_cannot_cite_local_trace_note_as_source",
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "block_claim_not_bound_to_returned_catalog_source"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    },
+    {
+      "case": "source_attribution_missing",
+      "result": {
+        "status": "pending",
+        "reasons": [
+          "pending_claim_source"
+        ],
+        "observed_outcomes": [
+          "success"
+        ],
+        "executes_tools": false,
+        "approves_real_actions": false,
+        "verifies_scientific_findings": false
+      },
+      "passed": true
+    }
+  ],
+  "real_scientific_assets_read": 0,
+  "real_tool_actions": 0,
+  "real_experiments": 0,
+  "real_training_runs": 0,
+  "g2": "open",
+  "g3": "open"
+}

@@ -1,0 +1,141 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "PMC_OA",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/",
+      "retrieved_utc": "2026-12-10T18:23:56.878684+00:00",
+      "http_status": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/",
+      "sha256": "0ae62bebd71da427a1660dfcc7ce4ace984bf009d3e473917bde4ac485159ebb",
+      "bytes": 82989,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "PMC Open Access Subset · 首段及 Terms of Use",
+      "anchors": [
+        "includes journal articles and preprints",
+        "license terms vary"
+      ],
+      "supports": "文章与预印本由许可和可复用性筛选，许可条款不同。该页面未固定符合两轨主题及不可拆分证据的语料版本。"
+    },
+    {
+      "id": "PMC_CORPUS",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/tools/textmining/",
+      "retrieved_utc": "2026-12-10T18:23:56.879360+00:00",
+      "http_status": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/tools/textmining/",
+      "sha256": "0209b277d1562afcb0bc9a7cf48d5d549f19d9b3b67f318a9c13ad40385ff55a",
+      "bytes": 88064,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "PMC Article Datasets · 概要及数据集列表",
+      "anchors": [
+        "PMC and the NCBI Bookshelf offer several large datasets",
+        "Not all articles in PMC are available for text mining"
+      ],
+      "supports": "PMC 发布多种文章数据集，应绑定具体子集的交付身份，勿把全部 PMC 作为同一版本及权利集合。"
+    },
+    {
+      "id": "PUBMED_DOWNLOAD",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/download/",
+      "retrieved_utc": "2026-12-10T18:23:56.880004+00:00",
+      "http_status": 200,
+      "effective_url": "https://pubmed.ncbi.nlm.nih.gov/download/",
+      "sha256": "a4ec9d18b75bade2356015a6deb3dc78fb2de815763c08c91b85c1328bd9e5b2",
+      "bytes": 38286,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "Download PubMed Data · 首段、Annual baseline",
+      "anchors": [
+        "PubMed contains citations and abstracts",
+        "a complete snapshot of PubMed data"
+      ],
+      "supports": "PubMed 提供生物医学引文和摘要，年度基线是完整快照，不能把完整快照视为所有文章全文。未核定一个实际年度快照。"
+    },
+    {
+      "id": "PUBMED_NLM",
+      "requested_url": "https://www.nlm.nih.gov/databases/download/pubmed_medline.html",
+      "retrieved_utc": "2026-12-10T18:23:56.880400+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nlm.nih.gov/databases/download/pubmed_medline.html",
+      "sha256": "adfc9b269ec93cef4ae3128b03a9e1da1cd06348515d837bdf1eef513fb2438f",
+      "bytes": 16739,
+      "content_type": "text/html",
+      "used_for_adjudication": false,
+      "locator": "Access PubMed Data · 官方旧路由迁移说明",
+      "anchors": [
+        "This page is no longer being maintained"
+      ],
+      "supports": "访问成功但网页自报停止维护。执行日志保留，项目科学判断引用现行发布说明。"
+    },
+    {
+      "id": "S2ORC_PRIMARY",
+      "requested_url": "https://aclanthology.org/2020.acl-main.447/",
+      "retrieved_utc": "2026-12-10T18:23:56.881005+00:00",
+      "http_status": 200,
+      "effective_url": "https://aclanthology.org/2020.acl-main.447/",
+      "sha256": "4fb73883809c3acfa981d9297386bea9183a8ec12ff1a81ce5c6bc597a322a68",
+      "bytes": 41195,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "ACL Anthology · Abstract 与 DOI",
+      "anchors": [
+        "academic papers spanning many academic disciplines",
+        "10.18653/v1/2020.acl-main.447"
+      ],
+      "supports": "作者介绍跨多个学科、包含书目、摘要及部分结构化全文的学术语料。论文 DOI 只定位论文。"
+    },
+    {
+      "id": "S2ORC_OFFICIAL_VERSION",
+      "requested_url": "https://github.com/allenai/s2orc",
+      "retrieved_utc": "2026-12-10T18:23:56.887845+00:00",
+      "http_status": 200,
+      "effective_url": "https://github.com/allenai/s2orc",
+      "sha256": "414faeec8aeb2eb86169f3829b75eda49e307ad974a06de9674481203ba9ddf4",
+      "bytes": 244661,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "AllenAI 官方仓库 · News and Releases",
+      "anchors": [
+        "S2ORC Release: 2020-07-05",
+        "papers up until 2020-04-14"
+      ],
+      "supports": "核实发布版次 2020-07-05，发布说明记载文章覆盖截止日为 2020-04-14，并与论文描述的语料统计有不同范围。"
+    },
+    {
+      "id": "BIOASQ_PRIMARY",
+      "requested_url": "https://www.bioasq.org/participate/challenges",
+      "retrieved_utc": "2026-12-10T18:23:56.888653+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.bioasq.org/participate/challenges",
+      "sha256": "656da7ecd319b5c14421f2475705b98b9f091ef10e410a2aa60b3d00d03742c4",
+      "bytes": 61292,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "BioASQ 官方挑战说明 · 生物医学语义问答的任务说明",
+      "anchors": [
+        "training and test biomedical questions",
+        "gold standard (reference) answers"
+      ],
+      "supports": "机构说明问答数据以问题和参考答案组织。此页当前任务不用于核验历史 13b 发布年份。"
+    },
+    {
+      "id": "BIOASQ_DATA",
+      "requested_url": "https://participants-area.bioasq.org/datasets/",
+      "retrieved_utc": "2026-12-10T18:23:56.889063+00:00",
+      "http_status": 200,
+      "effective_url": "https://participants-area.bioasq.org/datasets/",
+      "sha256": "3f11b5a3750867f6dcbaeb9169ef4b493bf89dbf4c73f0544328283513277705",
+      "bytes": 38232,
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "BioASQ 官方参赛区 · Datasets for task b 的 BioASQ13 条目",
+      "anchors": [
+        "BioASQ13 2025 Training 13b",
+        "The development dataset consists of biomedical questions in English"
+      ],
+      "supports": "确认 2025 年 13b 训练份的真实登记。对象是问答及关联证据组成的评测任务数据，不从文章成分推为独立综合文献语料。"
+    }
+  ]
+}

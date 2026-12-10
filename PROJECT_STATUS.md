@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 29.3%（75/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 30.5%（78/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -169,3 +169,11 @@ Phase 05 第 24、25 批新增 12 项重点范围证据，累计 184 项，剩�
 HRS 官方说明确认 2022 年患病率论文使用 2016 波次早期发行。2024 年发行调整了编码、填补和抽样权重，其发布时间与正式元数据另存。早期数据的具体发行号、实际文件及授权仍缺直接证据，本轮未独立重算患病率。 [HRS 更正材料](11_validation/audit_reports/g2_asset_identity_batch17/README.md)
 
 第 224 条核对的五项真实边界案例支持区分本体、专题事实图谱、初始仓储及书目索引。其两轨的跨一级、领域间事实关系和按领域拆分的实证未齐，保持部分重叠候选。Phase 05 两批新增 13 项范围证据，累计 197 项，剩余 252 项。两条自然植物观察仍缺实测配对或时空阶段可定位的图谱。正式类型准入为 0，G2 保持开放。 [第 224 条待证条件](02_taxonomy/science_review/g2_batch17/README.md) · [第 26 批](01_research/phase_05/specialist_batch26/README.md) · [第 27 批](01_research/phase_05/specialist_batch27/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch27.json)
+
+## 基础语料、生成科学数据及科研 Agent 记录
+
+12.02、12.04 与 12.08 通过研究和设计验收。基础模型清单按固定发行、来源族、摘要以及用途权利检验分区隔离。科学生成输出、再分析参照和独立观测分开登记，联合物理分布的验证须有不同于单变量边际的证据。科研 Agent 的只读记录区分工作流依据、工具和数据版本、调用记录与引用所支持的科学结论。真实模型、生产工作流及数据准入仍未执行。12.16 将 5 类已知缺证记录为部分完成。 [基础模型语料](11_validation/audit_reports/foundation_corpus_organization_next/README.md) · [生成科学数据](11_validation/audit_reports/generative_science_data_next/README.md) · [科研 Agent 记录](11_validation/audit_reports/scientific_agent_data_next/README.md) · [已登记缺口](11_validation/audit_reports/ai_ready_gap_register_next/README.md)
+
+第 225 条区分书目摘要、开放全文、跨学科语料和独立问答评测，仍为部分重叠候选。四个原始发行支持上述边界差异，尚缺两轨各自覆盖及拆分可恢复性的实证。第 224 条补齐 OpenBiodiv 正式图谱 v0.0.3 及 KnowWhereGraph 种子图 v1 的发行身份。图事实内容及生产图库对应情况仍待证。 [第 225 条](02_taxonomy/science_review/g2_batch18/README.md) · [第 224 条资产发行](11_validation/audit_reports/g2_asset_identity_batch18/README.md)
+
+Phase 05 第 28、29 批共新增 5 项重点范围证据，累计 202 项，余 247 项。新增项涉及文献筛查的回顾对照、自然动植物个体和兽医非感染性测量。历史反馈仍缺单运行事件，生活史与功能及动物实际摄入仍缺对应记录。范围证据、待证案例及基线再核分别保留，正式类型准入为 0。G2 保持开放。 [第 28 批](01_research/phase_05/specialist_batch28/README.md) · [第 29 批](01_research/phase_05/specialist_batch29/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch29.json)
