@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 17.2%（44/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 18.4%（47/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -97,3 +97,7 @@ Phase 05 第七批解释 9 项临床候选范围，按原始 ID 跨批次复算�
 据原证复判编制六个 A/E 节点的候选范围补丁，保留更改前字段、原树及三个条件映射。资产侧分别核对 HEST 观察库、独立 HEST-Benchmark 和 TreeOfLife-10M 固定公开记录，实际数据或评分访问及逐项许可仍待证。G2 保持开放。 [节点范围补丁](02_taxonomy/science_review/candidate_scope_batch8/README.md) · [压力案例身份](11_validation/audit_reports/g2_asset_identity_batch8/README.md)
 
 复核年龄资格和主要科学结局的区别后，已可预览 S06 的九项候选改动。四条跨轨映射保持条件关系。Phase 05 第八、九批合计完成 14 项重点范围补证，待补由 385 降至 371。A07 尚余一项直接证据缺口，保留待证。正式类型及资产准入为零。 [S06 前后值与案例](02_taxonomy/science_review/g2_batch8/README.md) · [农业林草渔业补证](01_research/phase_05/specialist_batch8/README.md) · [医学药学补证](01_research/phase_05/specialist_batch9/README.md) · [跨批次覆盖](11_validation/audit_reports/g2_scope_coverage_batch9.json)
+
+## AI 适用性、访问权和仿真研究
+
+04.08 完成科学世界模型与过程仿真研究。07.06 与 07.09 的共同训练适用性、访问权限及合规属性设计验收，26 项新合成检查通过。真实资产训练许可、数据获取、实际模型运行和 G2、G3 继续依各自标准判定。 [科学过程仿真](11_validation/audit_reports/phase04_scientific_simulation_next/README.md) · [训练适用性](11_validation/audit_reports/ai_training_attribute_design_next/README.md) · [权限及合规属性](11_validation/audit_reports/access_policy_design_next/README.md)

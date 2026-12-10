@@ -74,3 +74,7 @@
 [研究范围补丁](../02_taxonomy/science_review/candidate_scope_batch8/overlay.json) · [HEST 与 TreeOfLife-10M 发布原证](../11_validation/audit_reports/g2_asset_identity_batch8/source_receipts.json) · [质量属性官方来源](../11_validation/audit_reports/quality_attribute_design_next/source_receipts.json) · [运行级绑定来源](../11_validation/audit_reports/run_bindings_next/source_receipts.json) · [临床图文模型原证](../11_validation/audit_reports/phase04_model_cards_next/model_evidence.json)
 
 [S06 生命周期和器官疾病原证](../02_taxonomy/science_review/g2_batch8/source_receipts.json) · [Phase 05 第八批范围原证](../01_research/phase_05/specialist_batch8/evidence_receipts.json) · [第九批范围原证](../01_research/phase_05/specialist_batch9/evidence_receipts.json)
+
+## 科学仿真与数据适用性属性
+
+[科学过程仿真原证](../11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json) · [训练适用性标准和原证](../11_validation/audit_reports/ai_training_attribute_design_next/source_receipts.json) · [访问与许可属性原证](../11_validation/audit_reports/access_policy_design_next/source_receipts.json)

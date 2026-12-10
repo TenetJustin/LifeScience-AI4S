@@ -1207,10 +1207,13 @@
       "title": "研究科学世界模型与科学过程仿真",
       "owner": "GPT",
       "phase": "04",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_scientific_simulation_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_scientific_simulation_next/README.md",
+        "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1730,10 +1733,13 @@
       "title": "设计 AI 训练适用性属性",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/ai_training_attribute_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/ai_training_attribute_design_next/README.md",
+        "11_validation/audit_reports/ai_training_attribute_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -1770,10 +1776,13 @@
       "title": "设计访问权限、许可证及合规属性",
       "owner": "GPT",
       "phase": "07",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/access_policy_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/access_policy_design_next/README.md",
+        "11_validation/audit_reports/access_policy_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3912,6 +3921,13 @@
       "new_phase05_scope_reviews": 14,
       "phase05_remaining_scope_reviews": 371,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch9.json"
+    },
+    "fourth_goal_continuation": {
+      "baseline": "631d8306ee64780125f63ae0546843b194df472c",
+      "completed_task_ids": ["04.08", "07.06", "07.09"],
+      "simulation_evidence": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+      "training_attributes_verified": "11_validation/audit_reports/ai_training_attribute_design_next/verification.json",
+      "access_attributes_verified": "11_validation/audit_reports/access_policy_design_next/verification.json"
     }
   }
 }
