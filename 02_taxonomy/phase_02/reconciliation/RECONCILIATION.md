@@ -1,6 +1,6 @@
 # Phase 02 GPT × Codex 逐项对账
 
-2026-12-10（北京时间）。从用户交接的 Numbers 原件读取 24×5 归类、5×8 评分及四组权重。原始符号 † 为竞争、§ 为特殊。附件没有逐项竞争列表或理由文本，表中的原因依据原始资产证据和 Codex 规则解释双方输出差异，原 GPT 的未提供理由保持未知。 [Numbers 原件](../../../07_evidence/phase_03/codex-sync.numbers) · [GPT 原表导入](gpt-original.json)
+2026-12-10（北京时间）。从用户交接的 Numbers 原件读取 24×5 归类、5×8 评分及四组权重。原始符号 † 为竞争、§ 为特殊。附件没有逐项竞争列表或理由文本，表中的原因依据原始资产证据和 Codex 规则解释双方输出差异，原 GPT 的未提供理由保持未知。Numbers 原件按 `P03-PHASE02-WORKBOOK` 外置登记。 [外置原件登记](../../../07_evidence/storage_manifest.json) · [GPT 原表导入](gpt-original.json)
 
 ## 三个版本与 120 行对照
 

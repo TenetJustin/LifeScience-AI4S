@@ -1,0 +1,94 @@
+[
+  {
+    "source_id": "RETINA-CELL-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22photoreceptor%20density%22%20AND%20TITLE_ABS%3Amicroperimetry%20AND%20TITLE_ABS%3A%28macular%20OR%20retina%29%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:59:37+00:00",
+    "error": "The read operation timed out",
+    "result": "视网膜结构与功能索引读取超时，采用可核原文核对同区。",
+    "substitute_anchor_ids": [
+      "DM-FUNCTION",
+      "AMD-LOCAL-THRESHOLD"
+    ]
+  },
+  {
+    "source_id": "RETINA-CELL-PAIR",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22adaptive%20optics%22%20AND%20TITLE_ABS%3A%22retinal%20sensitivity%22%20AND%20TITLE_ABS%3A%22photoreceptor%22%20AND%20TITLE_ABS%3Amicroperimetry%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:59:37+00:00",
+    "error": "The read operation timed out",
+    "result": "补充文献索引读取超时，改由实际正文的眼内对照定义核对。",
+    "substitute_anchor_ids": [
+      "AMD-SAME-EYE"
+    ]
+  },
+  {
+    "source_id": "RETINA-DM-DOI",
+    "url": "https://doi.org/10.1167/iovs.62.13.1",
+    "retrieved_at": "2026-12-10T20:00:05+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原 DOI 入口返回 HTTP 403，从 PMC 取得同 DOI 正式文章。",
+    "substitute_anchor_ids": [
+      "DM-STRUCTURE",
+      "DM-FUNCTION"
+    ]
+  },
+  {
+    "source_id": "FETAL-OUTPUT-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1016/0002-9149%2887%2990238-4",
+    "retrieved_at": "2026-12-10T19:59:37+00:00",
+    "error": "The read operation timed out",
+    "result": "首次胎儿心脏 DOI 索引读取超时，以 PMID 等值检索正式摘要成功。",
+    "substitute_anchor_ids": [
+      "FETAL-VELOCITY",
+      "FETAL-ORIFICE"
+    ]
+  },
+  {
+    "source_id": "FETAL-FLOW-RV",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3Afetal%20AND%20TITLE_ABS%3A%22cardiac%20output%22%20AND%20TITLE_ABS%3A%22phase%20contrast%22%20AND%20TITLE_ABS%3Anormal%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:58:53+00:00",
+    "error": "The read operation timed out",
+    "result": "胎心流动研究索引读取超时，采用实际发表原论文摘要，不用候选元数据替代。",
+    "substitute_anchor_ids": [
+      "FETAL-VELOCITY"
+    ]
+  },
+  {
+    "source_id": "FETAL-FLOW-ECHO",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22fetal%20cardiac%22%20AND%20TITLE_ABS%3A%22Doppler%22%20AND%20TITLE_ABS%3A%22diameter%22%20AND%20TITLE_ABS%3Anormal%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:58:53+00:00",
+    "error": "The read operation timed out",
+    "result": "胎心多普勒索引读取超时，采用同一胎儿原始观察文件的正式摘要。",
+    "substitute_anchor_ids": [
+      "FETAL-SERIAL",
+      "FETAL-ORIFICE"
+    ]
+  },
+  {
+    "source_id": "FETAL-OUTPUT-DOI",
+    "url": "https://doi.org/10.1016/0002-9149(87)90238-4",
+    "retrieved_at": "2026-12-10T20:00:05+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "出版商原入口的网络隧道返回 HTTP 403。依法保留索引收录的正式摘要范围。",
+    "substitute_anchor_ids": [
+      "FETAL-VELOCITY",
+      "FETAL-ORIFICE"
+    ]
+  },
+  {
+    "source_id": "FETAL-OUTPUT-PMID",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3618493/",
+    "retrieved_at": "2026-12-10T20:00:48+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/3618493/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "2c35e8e5c1f4b4556b9ad7008a525d48b8a65a5e3f4f68d43e50e58713622d5c",
+    "extension": "html",
+    "result": "PubMed 原网页返回 HTTP 203 的访问验证页面。Europe PMC 依同 PMID 获得正式摘要。",
+    "substitute_anchor_ids": [
+      "FETAL-SERIAL"
+    ],
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov"
+  }
+]

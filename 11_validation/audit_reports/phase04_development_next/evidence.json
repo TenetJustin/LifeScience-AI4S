@@ -1,0 +1,151 @@
+{
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "master_task": "04.01",
+  "recommendation": "partial",
+  "scope": "公开的自然生态与地表观测应用、普通医疗影像研究评价、科学文献证据和科研图文基准的代表性里程碑。",
+  "current_acquisition": {
+    "id": "ZECH-2018-PLoS",
+    "method": "GET",
+    "requested_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683",
+    "effective_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683",
+    "http_status": 200,
+    "retrieval_completed_file_mtime": "2026-12-11T03:59:27+08:00",
+    "source_bytes": 210234,
+    "source_sha256": "1042d4452781a3ca99cfe45eb7e7045fe31f22cb1ae7fdb7c358816344762a3a",
+    "article_doi": "10.1371/journal.pmed.1002683",
+    "publisher_date": "2018-11-06",
+    "locators": [
+      ["artPubDate", "Published: November 6, 2018"],
+      ["article1.front1.article-meta1.abstract1.sec2.p1", "A total of 158,323 chest radiographs"],
+      ["article1.front1.article-meta1.abstract1.sec2.p1", "AUC 0.931"],
+      ["article1.front1.article-meta1.abstract1.sec2.p1", "AUC 0.815"],
+      ["article1.front1.article-meta1.abstract1.sec3.p1", "3 out of 5 natural comparisons"]
+    ],
+    "artifact_scope": "publisher_article_html_only"
+  },
+  "prior_source_receipts": [
+    {
+      "id": "SCIFACT-2020",
+      "path": "11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json",
+      "pointer": ["primary_sources", "SCIFACT"],
+      "fields": {"http_status": 200, "version": "EMNLP 2020 final proceedings", "official_url": "https://aclanthology.org/2020.emnlp-main.609.pdf"}
+    },
+    {
+      "id": "SCIFACT-OPEN-2022",
+      "path": "11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json",
+      "pointer": ["primary_sources", "SCIFACT-OPEN"],
+      "fields": {"http_status": 200, "version": "Findings of EMNLP 2022 final proceedings", "official_url": "https://aclanthology.org/2022.findings-emnlp.347.pdf"}
+    },
+    {
+      "id": "WORLDCOVER-V100",
+      "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+      "pointer": ["sources", 15],
+      "fields": {"status": 200, "id": "WC_V100_DOI", "url": "https://api.datacite.org/dois/10.5281/zenodo.5571936"}
+    },
+    {
+      "id": "WORLDCOVER-V200",
+      "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+      "pointer": ["sources", 16],
+      "fields": {"status": 200, "id": "WC_V200_DOI", "url": "https://api.datacite.org/dois/10.5281/zenodo.7254221"}
+    },
+    {
+      "id": "TREESAT-2023",
+      "path": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+      "pointer": ["sources", "TREES-PAPER"],
+      "fields": {"http_status": 200, "version": "10.5194/essd-15-681-2023", "url": "https://essd.copernicus.org/articles/15/681/2023/"}
+    },
+    {
+      "id": "TREESAT-RELEASE",
+      "path": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+      "pointer": ["sources", "TREES-VERSION"],
+      "fields": {"http_status": 200, "version": "1.0.1", "url": "https://api.datacite.org/dois/10.5281/zenodo.6780578"}
+    },
+    {
+      "id": "GEOLIFECLEF-2024",
+      "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+      "pointer": ["GLC-01"],
+      "fields": {"status": 200, "response_url": "https://www.imageclef.org/node/317"}
+    },
+    {
+      "id": "BIOMEDCLIP-MANUSCRIPT",
+      "path": "11_validation/audit_reports/phase04_model_cards_next/model_evidence.json",
+      "pointer": ["sources", "AUTHORS-V3"],
+      "fields": {"http": 200, "url": "https://arxiv.org/html/2303.00915v3"}
+    },
+    {
+      "id": "BIOMEDCLIP-PUBLICATION",
+      "path": "11_validation/audit_reports/phase04_model_cards_next/model_evidence.json",
+      "pointer": ["sources", "DOI-RECORD"],
+      "fields": {"http": 200, "url": "https://api.crossref.org/works/10.1056/AIoa2400640"}
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M01",
+      "years": [2018],
+      "domain": "ordinary_clinical_imaging",
+      "validation_role": "author_cross_sectional_test",
+      "research_need": "判定同类医学图像模型是否可在不同医疗机构使用。",
+      "result": "作者公开报告由三机构共 158,323 张影像组成的横断面研究。同一训练模型在联合内部评测 AUC 0.931，在外部 IU 队列为 0.815。",
+      "limit": "作者的模拟筛查任务与分布检验，未验证真实临床部署或患者结局。不同机构的标签、样本分布和采集背景应分别记录。",
+      "sources": ["ZECH-2018-PLoS"]
+    },
+    {
+      "id": "M02",
+      "years": [2020, 2022],
+      "domain": "scientific_literature_evidence",
+      "validation_role": "author_corpus_benchmark",
+      "research_need": "将文献检索与有出处的科学判断分开，并衡量开放语料下的范围变化。",
+      "result": "SciFact 已发表的流程分别评估摘要选择、证据句定位和支持或反驳标签，SciFact-Open 把候选池扩到约 50 万摘要，专门检验开放集合适用性。",
+      "limit": "未纳入池的证据和未标注条目保留未知。作者语料上的分类结果不能自行确立原断言的科学有效性。",
+      "sources": ["SCIFACT-2020", "SCIFACT-OPEN-2022"]
+    },
+    {
+      "id": "M03",
+      "years": [2021, 2022],
+      "domain": "earth_observation_and_ecology",
+      "validation_role": "product_release_and_author_validation_report",
+      "research_need": "将遥感资料转成可分析的地表覆盖参考图层，支持宏观生态空间解读。",
+      "result": "WorldCover v100 与 v200 的参考年为 2020 和 2021，实际存档日为 2021-10-20 与 2022-10-28。预测地图和输入质量分别登记，官方报告描述区域统计验证。",
+      "limit": "实际年份之间算法不同，分类图差异包含算法影响。N00E006 仍无可复验独立真值，未重评图幅精度。",
+      "sources": ["WORLDCOVER-V100", "WORLDCOVER-V200"]
+    },
+    {
+      "id": "M04",
+      "years": [2023],
+      "domain": "forest_observation",
+      "validation_role": "released_benchmark_and_alignment_design",
+      "research_need": "比较同区域、相关时段的多源环境感知资料。",
+      "result": "TreeSatAI 原论文按林分空间组织光学、雷达和航空影像，保留林业资料的标签年份，已核到 v1.0.1 的具体发布记录。",
+      "limit": "同一林分和时段规则只支持定义的配对范围，逐对象、精确同步和不同来源标签的统计独立各需实证。",
+      "sources": ["TREESAT-2023", "TREESAT-RELEASE"]
+    },
+    {
+      "id": "M05",
+      "years": [2024],
+      "domain": "plant_distribution",
+      "validation_role": "organizer_competition_scope_only",
+      "research_need": "比较给定位置和时间的植物类群分布预测能力。",
+      "result": "GeoLifeCLEF 主办方区别机会式出现记录及用于校准和评测的样方调查；实际公开目录可见训练和测试元数据的不同文件边界。",
+      "limit": "比赛文件接口匿名返回 401，标签与评分材料未独立取得，不据此报告排名、准确率或生态因果结论。",
+      "sources": ["GEOLIFECLEF-2024"]
+    },
+    {
+      "id": "M06",
+      "years": [2025],
+      "domain": "biomedical_scientific_figures",
+      "validation_role": "author_research_benchmark_and_publication_metadata",
+      "research_need": "评估科研图像与图注能否支持跨模态检索及比较。",
+      "result": "BiomedCLIP 正式出版记录为 2025 年 1 月 1 日。固定开放作者稿披露 725,739 对留出图文用于检索评估。",
+      "limit": "作者留出说明与原图文许可、训练成员重叠、跨机构临床效果分开。正式出版正文访问受阻，正文内容引用固定作者稿。",
+      "sources": ["BIOMEDCLIP-MANUSCRIPT", "BIOMEDCLIP-PUBLICATION"]
+    }
+  ],
+  "assurance_layers": {
+    "current_primary_article_reads": 1,
+    "corpus_or_asset_payloads_acquired": 0,
+    "live_model_or_benchmark_runs": 0,
+    "gates_approved": 0,
+    "status_basis": "已形成代表性纵向综述。临床真实运行证据及安全范围内更广领域的可比较原证尚缺，样本无全行业应用与成熟度代表性。"
+  }
+}

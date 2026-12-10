@@ -1,0 +1,366 @@
+{
+  "audit_task": "16.13",
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "coverage": "selected current internal report claims; local immutable sources",
+  "overall_verdict": "partial",
+  "phase02": {
+    "version_rows_GPT_Codex_revision": [
+      120,
+      150,
+      120
+    ],
+    "E_common24_status_GPT_Codex_revision": [
+      {
+        "competing": 8,
+        "direct": 15,
+        "special": 1
+      },
+      {
+        "competing": 15,
+        "direct": 8,
+        "special": 1
+      },
+      {
+        "competing": 14,
+        "direct": 8,
+        "special": 1,
+        "unknown": 1
+      }
+    ],
+    "E_codex_new_competing": 8,
+    "E_gpt_only_competing": 1,
+    "allocation_diffs": 31,
+    "additional_identity_only": 3,
+    "score_cells": 40,
+    "presets": {
+      "Default": {
+        "gpt_A_E_codex_A_E": [
+          "79",
+          "83",
+          "76",
+          "81"
+        ],
+        "published_location": {
+          "path": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+          "line": 31,
+          "sha256": "ebef69b9c1960c94bede7bc7e1a162df42bb0eb9f4cdbdb3fcb7e9889c252853"
+        }
+      },
+      "Equal": {
+        "gpt_A_E_codex_A_E": [
+          "80",
+          "80",
+          "77.5",
+          "80"
+        ],
+        "published_location": {
+          "path": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+          "line": 32,
+          "sha256": "ebef69b9c1960c94bede7bc7e1a162df42bb0eb9f4cdbdb3fcb7e9889c252853"
+        }
+      },
+      "RetrievalPriority": {
+        "gpt_A_E_codex_A_E": [
+          "86",
+          "82",
+          "84",
+          "81"
+        ],
+        "published_location": {
+          "path": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+          "line": 33,
+          "sha256": "ebef69b9c1960c94bede7bc7e1a162df42bb0eb9f4cdbdb3fcb7e9889c252853"
+        }
+      },
+      "GovernancePriority": {
+        "gpt_A_E_codex_A_E": [
+          "74",
+          "82",
+          "69",
+          "76"
+        ],
+        "published_location": {
+          "path": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+          "line": 34,
+          "sha256": "ebef69b9c1960c94bede7bc7e1a162df42bb0eb9f4cdbdb3fcb7e9889c252853"
+        }
+      }
+    },
+    "design_index_locators": [
+      {
+        "path": "13_deliverables/report/design_decisions/README.md",
+        "line": 7,
+        "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d"
+      },
+      {
+        "path": "13_deliverables/report/design_decisions/README.md",
+        "line": 8,
+        "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d"
+      }
+    ]
+  },
+  "phase03": {
+    "GPT_V1": {
+      "A": {
+        "nodes": 310,
+        "leaves": 222,
+        "levels": {
+          "0": 1,
+          "1": 15,
+          "2": 72,
+          "3": 222
+        }
+      },
+      "E": {
+        "nodes": 332,
+        "leaves": 221,
+        "levels": {
+          "0": 1,
+          "1": 7,
+          "2": 33,
+          "3": 83,
+          "4": 208
+        }
+      }
+    },
+    "GPT_V1_directional_pair_count": 226,
+    "GPT_V1_relations_A_to_E": {
+      "equivalent": 211,
+      "broader_than": 6,
+      "narrower_than": 9
+    },
+    "prior_independent_mapping_status_counts": {
+      "conditional": 18,
+      "conditional_shared_scope": 185,
+      "hold": 1,
+      "revise": 12,
+      "shared_scope_evidence_needed": 10
+    },
+    "M1": {
+      "A": {
+        "nodes": 312,
+        "leaves": 224
+      },
+      "E": {
+        "nodes": 334,
+        "leaves": 223
+      }
+    },
+    "m1_old_paths": 642,
+    "m1_candidate_pair_count": 227,
+    "m1_new_pairs": 1,
+    "m1_relation_not_assigned_by_direction": {
+      "a_to_e": 1,
+      "e_to_a": 1
+    },
+    "m1_review_counts": {
+      "conflict_items": 18,
+      "mapping_decisions": 23,
+      "stress_cases": 29,
+      "historic_boundary_reviews": 10
+    },
+    "design_index_locator": {
+      "path": "13_deliverables/report/design_decisions/README.md",
+      "line": 9,
+      "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d"
+    },
+    "historical_report_locator": {
+      "path": "07_evidence/phase_03/gpt_v1.0/phase03_v1_report_reconstructed.md",
+      "line": 716,
+      "sha256": "3fc2d84c3c223ea1f4f8e78e4951d205b8c1b5c24e9ea97b9170e3e319c71db2"
+    }
+  },
+  "prototype_receipts": {
+    "synthetic_release_rows_by_view": {
+      "A": 5,
+      "E": 6,
+      "metadata": 7
+    },
+    "distinct_synthetic_asset_identities": 6,
+    "historical_interactive_cases": 11,
+    "checked_file_digests": 5,
+    "historical_entry_cases": 3,
+    "real_use_counters": {
+      "actual_assets_accessed": 0,
+      "granted_permissions": 0,
+      "real_user_acceptance_sessions": 0
+    },
+    "report_locators": [
+      {
+        "path": "13_deliverables/report/design_decisions/README.md",
+        "line": 17,
+        "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d"
+      },
+      {
+        "path": "13_deliverables/report/requirements_traceability/README.md",
+        "line": 9,
+        "sha256": "10bc8ac3af9911f2b0f04685e58d500f0f70fa8bfe197a85a8415c1737a4e118"
+      }
+    ]
+  },
+  "evidence_and_links": {
+    "central_evidence_ids": 238,
+    "phase03_subset_ids": 29,
+    "external_storage_subset_ids": 220,
+    "compared_index_fields": [
+      "path",
+      "version",
+      "stored_sha256",
+      "stored_bytes",
+      "source_sha256"
+    ],
+    "source_originals_opened": 0,
+    "q_source_ids": [
+      "PROJECT-BRIEF",
+      "PROJECT-USER-REQUIREMENTS",
+      "PROJECT-PLAN"
+    ],
+    "traceability_question_rows": {
+      "Q1": 1,
+      "Q2": 2,
+      "Q3": 1
+    },
+    "links_in_markdown_scanned": [
+      "13_deliverables/report/REPORT_OUTLINE.md",
+      "13_deliverables/report/requirements_traceability/README.md",
+      "13_deliverables/report/design_decisions/README.md",
+      "13_deliverables/interactive/README.md",
+      "01_research/phase_00_protocol.md",
+      "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+      "02_taxonomy/m1/README.md"
+    ],
+    "link_counts": {
+      "missing_relative_target_external_evidence_indexed": 3,
+      "tracked_relative_target": 87
+    },
+    "link_exceptions": [
+      {
+        "source": "01_research/phase_00_protocol.md",
+        "line": 11,
+        "target": "07_evidence/project_inputs/recruiting-brief.txt",
+        "outcome": "missing_relative_target_external_evidence_indexed",
+        "storage_evidence_id": "PROJECT-BRIEF"
+      },
+      {
+        "source": "01_research/phase_00_protocol.md",
+        "line": 11,
+        "target": "07_evidence/project_inputs/user-research-requirements.txt",
+        "outcome": "missing_relative_target_external_evidence_indexed",
+        "storage_evidence_id": "PROJECT-USER-REQUIREMENTS"
+      },
+      {
+        "source": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+        "line": 3,
+        "target": "07_evidence/phase_03/codex-sync.numbers",
+        "outcome": "missing_relative_target_external_evidence_indexed",
+        "storage_evidence_id": "P03-PHASE02-WORKBOOK"
+      }
+    ]
+  },
+  "release_and_findings": {
+    "tracker_snapshot": {
+      "13.15": "partial",
+      "16.02": "planned",
+      "16.05": "planned",
+      "16.06": "planned",
+      "16.11": "planned",
+      "16.12": "partial",
+      "16.13": "planned",
+      "16.14": "completed",
+      "16.15": "completed"
+    },
+    "gates": {
+      "G1": "passed_dual_track",
+      "G2": "open",
+      "G3": "open",
+      "G4": "open",
+      "G5": "open"
+    },
+    "formal_publications": 0,
+    "formal_type_admissions_in_named_intake": 0,
+    "candidate_dreq_ids": 698,
+    "design_index_source_commit": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+    "design_index_entries": 12,
+    "formal_pdf_workbook_image_files_in_deliverables": [],
+    "findings": [
+      {
+        "id": "RC-01",
+        "status": "confirmed_navigation_gap",
+        "locators": [
+          {
+            "path": "01_research/phase_00_protocol.md",
+            "line": 11,
+            "sha256": "95e5a2dc98992a0af9d65ed05dd70f1ec88aa039d28441fa8108c55fb9260b3a"
+          },
+          {
+            "path": "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+            "line": 3,
+            "sha256": "ebef69b9c1960c94bede7bc7e1a162df42bb0eb9f4cdbdb3fcb7e9889c252853"
+          }
+        ],
+        "change": "In public-facing references, link to the evidence registry or stable evidence IDs and mark the original restricted."
+      },
+      {
+        "id": "RC-02",
+        "status": "confirmed_stale_authority_in_linked_historical_text",
+        "locators": [
+          {
+            "path": "01_research/phase_00_protocol.md",
+            "line": 22,
+            "sha256": "95e5a2dc98992a0af9d65ed05dd70f1ec88aa039d28441fa8108c55fb9260b3a"
+          },
+          {
+            "path": "02_taxonomy/m1/README.md",
+            "line": 3,
+            "sha256": "84d031d3c9c2bef741c6bac1ecb112bd011495a4eb70023e1a0c1e5b7e287c4d"
+          },
+          {
+            "path": "DECISIONS.md",
+            "line": 61,
+            "sha256": "48ea5cfb6cdeb027d8296d0d355bdf417be4f95eef2c1d00547294d4292dfab0"
+          }
+        ],
+        "change": "Give precedence to D-025 in report prose and cite archived governance wording only with the historical context."
+      },
+      {
+        "id": "RC-03",
+        "status": "confirmed_scope_attribution_ambiguous",
+        "locators": [
+          {
+            "path": "13_deliverables/report/REPORT_OUTLINE.md",
+            "line": 23,
+            "sha256": "1e8c00b5bad7a2a56636142a60bb8b343aa9bdbee5bcc782bef4c1e352792275"
+          },
+          {
+            "path": "MASTER_PLAN.md",
+            "line": 543,
+            "sha256": "6e64510c77c3411deb43616fbc36ed9e8f01ad4183f2efa1bf3c570f33066fcd"
+          },
+          {
+            "path": "MASTER_PLAN.md",
+            "line": 551,
+            "sha256": "6e64510c77c3411deb43616fbc36ed9e8f01ad4183f2efa1bf3c570f33066fcd"
+          }
+        ],
+        "change": "Distinguish the formal workbook under 16.06 from the requirements index under 16.14."
+      },
+      {
+        "id": "RC-04",
+        "status": "pending_deliverables",
+        "locators": [
+          {
+            "path": "13_deliverables/report/design_decisions/README.md",
+            "line": 18,
+            "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d"
+          },
+          {
+            "path": "13_deliverables/report/REPORT_OUTLINE.md",
+            "line": 26,
+            "sha256": "1e8c00b5bad7a2a56636142a60bb8b343aa9bdbee5bcc782bef4c1e352792275"
+          }
+        ],
+        "change": "Reconcile final PDF claims, tables and figures against source data and complete workbook when frozen outputs exist."
+      }
+    ]
+  }
+}

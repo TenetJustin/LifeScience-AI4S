@@ -1,0 +1,85 @@
+{
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "task": "M1-SCI-03",
+  "selected_cases": 2,
+  "mapping_indices_reviewed": [96, 100],
+  "salish": {
+    "archive_doi": "10.5281/zenodo.14537845",
+    "concept_doi": "10.5281/zenodo.14537844",
+    "native_release_label": "v1",
+    "structured_version_field": null,
+    "issued": "2024-12-20",
+    "article_doi": "10.1371/journal.pone.0336574",
+    "article_online": "2025-12-02",
+    "article_declares_exact_archive": true,
+    "dataset_license": "cc-by-4.0",
+    "underlying_source_terms_verified": false,
+    "files": [
+      {"name": "kelp_data.zip", "role": "natural kelp canopy and bed-area observational series", "bytes": 134443, "repository_md5": "md5:76c12d35e51174378858f58790009198", "head": "SAL_KELP_HEAD"},
+      {"name": "temperature_data.zip", "role": "physical temperature and temperature-metric inputs documented as derived from NOAA CoralTemp v3.1", "bytes": 8104360, "repository_md5": "md5:aa2e81c2590d3b295c1c33a1cdc631cf", "head": "SAL_TEMP_HEAD"},
+      {"name": "README.md", "role": "archive documentation indexed by file manifest", "bytes": 3621, "repository_md5": "md5:b2cdfda18a1c33c2091f655c989b558a", "head": null}
+    ],
+    "described_observation_periods": {
+      "coast_and_strait_of_juan_de_fuca": "1989–2021 except 1993",
+      "dnr_aquatic_reserves": "2011–2021"
+    },
+    "code_locator_history": {
+      "archive_label": "daniclaar/Claar_etal_2025_EstuariesCoasts",
+      "paper_label": "daniclaar/Claar_etal_2025_PLOS_One",
+      "github_repository_numeric_id": 906377117,
+      "canonical_repository": "daniclaar/Claar_etal_2025_PLOS_One",
+      "code_license_from_repository_metadata": null,
+      "exact_code_commit_run_by_article_verified": false,
+      "inherits_archive_license_automatically": false
+    },
+    "temperature_input": "NOAA CoralTemp v3.1",
+    "oisst_used_by_study_verified": false,
+    "scientific_role": "Kelp canopy change and recovery observations with contemporaneous environmental associations. Preserve competition between environment-response and natural recovery for the full bundled study. Temperature archive alone is a physical input.",
+    "mapping_96_competes_with_100": true,
+    "paired_values_or_causal_recovery_verified": false
+  },
+  "noaa_oisst": {
+    "owner": "NOAA National Centers for Environmental Information",
+    "registered_doi": "10.25921/re9p-pt57",
+    "registered_record_id": "gov.noaa.ncdc:C01606",
+    "product_release": "2.1",
+    "predecessor": "2.0",
+    "owner_replacement_date": "2020-04-01",
+    "owner_v2_production_end_date": "2020-04-26",
+    "registered_structured_version": null,
+    "registered_license": null,
+    "owner_citation_requires_used_subset": true,
+    "owner_liability_statement_observed": true,
+    "format_and_source": "AVHRR-Only NetCDF product stream, global 0.25-degree gap-filled daily SST estimate",
+    "method_article_doi": "10.1175/JCLI-D-20-0166.1",
+    "daily_file": {
+      "name": "oisst-avhrr-v02r01.20210101.nc",
+      "encoded_date": "2021-01-01",
+      "filename_release_token": "v02r01",
+      "official_listing": "SST_JAN_INDEX",
+      "head_receipt": "SST_DAY_HEAD",
+      "anonymous_head_status": 200,
+      "header_bytes": 1690322,
+      "header_etag": "\"19cad2-5b91865fd3540\"",
+      "header_last_modified": "Sun, 17 Jan 2021 13:15:25 GMT",
+      "verified_payload_digest": null
+    },
+    "scientific_role": "Gridded physical environmental estimate; a possible input for independent response studies. No evidence of actual use as Salish study input or a standalone biological response dataset.",
+    "archive_bitwise_immutability_verified": false,
+    "data_license_inferred_from_metadata_visibility": false
+  },
+  "selection_diagnostics": {
+    "alternative_candidate_not_selected": "Yellowstone postfire stand trajectory Dryad 10.5061/dryad.1pr7k",
+    "dryad_fixed_record_http": 504,
+    "dryad_public_api_http": 504,
+    "noaa_iso_alternative_timeout": true,
+    "scope_note": "Diagnostics were preliminary and are not included in final fixed-run request counts. NOAA Geoportal record succeeded."
+  },
+  "limits": {
+    "mapping_conditions_changed": false,
+    "g2": "open",
+    "research_payload_requests": 0,
+    "underlying_observations_examined": false,
+    "formal_asset_admission": false
+  }
+}

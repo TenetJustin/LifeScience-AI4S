@@ -180,3 +180,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch21.json) · [第 100 条生态恢复原证](../02_taxonomy/science_review/g2_batch26/source_receipts.json) · [第四十四批自然观察与化石范围](../01_research/phase_05/specialist_batch44/evidence_receipts.json) · [第四十五批自然成熟与组织状态](../01_research/phase_05/specialist_batch45/evidence_receipts.json)
 
 [交互入口浏览器实测](../13_deliverables/interactive/verification.json) · [交付文件打开性](../11_validation/audit_reports/release_openability_next/verification.json) · [七项离线命令执行](../13_deliverables/machine_readable/acquisition_guidance/offline_execution.json) · [同输入质量对照](../12_logs/process_review/impact_and_summary/replay_receipt.json) · [面试追问原证](../13_deliverables/interview/verification.json)
+
+## 种群趋势、资料索引与引用修订
+
+[本轮证据索引及回执哈希](governance/autonomous_batch22.json) · [第 89 条种群动态原证](../02_taxonomy/science_review/g2_batch27/source_receipts.json) · [Salish 与 OISST 独立发行原证](../11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json) · [第 46 批范围原证](../01_research/phase_05/specialist_batch46/evidence_receipts.json) · [第 47 批范围原证](../01_research/phase_05/specialist_batch47/evidence_receipts.json)
+
+[参考资料、原件和日志索引](../13_deliverables/report/evidence_and_logs/index.json) · [内部报告一致性基线](../11_validation/audit_reports/report_consistency_next/verification.json) · [三类引用修订复核](../11_validation/audit_reports/report_consistency_next/correction_recheck.json) · [AI 科研发展原证与范围](../11_validation/audit_reports/phase04_development_next/evidence.json)

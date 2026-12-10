@@ -1,0 +1,253 @@
+{
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "UKBMS_DATA_RELEASE",
+      "requested_url": "https://ukbms.org/data",
+      "retrieved_utc": "2026-12-10T19:58:21.913582+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "候选路径及实际回执",
+      "observed": {
+        "scope": "原猜测 UKBMS /data 入口返回 404，以官方数据请求说明及 EIDC 三个具体 DOI 登记替代。"
+      }
+    },
+    {
+      "id": "LPI_OFFICIAL_DATA",
+      "requested_url": "https://livingplanetindex.org/data_portal",
+      "retrieved_utc": "2026-12-10T19:58:21.914490+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "used": false,
+      "locator": "候选路径及实际回执",
+      "observed": {
+        "scope": "项目数据入口读取超时，使用澳洲机构发布和比利时具体 Zenodo 登记。没有核定任何 LPI 全球指数的完整发布。"
+      }
+    },
+    {
+      "id": "UKBMS_DATA_REQUEST",
+      "requested_url": "https://ukbms.org/request-data",
+      "retrieved_utc": "2026-12-10T19:58:58.035979+00:00",
+      "http_status": 200,
+      "effective_url": "https://ukbms.org/request-data",
+      "bytes": 35620,
+      "sha256": "920113a06c8dc8cc0a6018d36a175663c48ab98a625d81978445bdd82ab71dbd",
+      "content_type": "text/html; charset=UTF-8",
+      "used": true,
+      "locator": "UKBMS 请求数据原说明",
+      "observed": {
+        "scope": "发布者提供原始记录及其他数据的独立请求流程，本批只访问说明，未提交或将指数包当成原始计数。"
+      }
+    },
+    {
+      "id": "LPI_SPECIES_DATA_V20",
+      "requested_url": "https://api.datacite.org/dois/10.25959/7gbq-yk88",
+      "retrieved_utc": "2026-12-10T19:58:58.038910+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.25959/7gbq-yk88",
+      "bytes": 8518,
+      "sha256": "2df24e49d3b5a6db25e71f21b8f6940560b9546c814efd08cd543edcbaf95604",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "澳洲数据 DOI 的题名、版本字段及描述",
+      "observed": {
+        "doi": "10.25959/7gbq-yk88",
+        "version": null,
+        "label": "v.20",
+        "publication_year": 2026,
+        "scope": "聚合监测覆盖元数据，例如存在多少条时间序列及其平均跨度，不交付种群时间序列中的观测数量。"
+      }
+    },
+    {
+      "id": "UKBMS_SITE_2024_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5285/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+      "retrieved_utc": "2026-12-10T19:59:23.993595+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5285/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+      "bytes": 22098,
+      "sha256": "c281bc51255c05a1b78e7497224e9b2cb93360661fae91a5d340691c2f2348a8",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 发布 DOI、题名和版本字段",
+      "observed": {
+        "doi": "10.5285/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+        "label_year": 2024,
+        "publication_year": 2025,
+        "version": null,
+        "submitted": "2025-12-18",
+        "scope": "按站点及物种组织的相对丰度指数。源登记没有独立版次字段。"
+      }
+    },
+    {
+      "id": "UKBMS_COLL_2024_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "retrieved_utc": "2026-12-10T19:59:23.994286+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "bytes": 21481,
+      "sha256": "21a9f59369c7d1d3c65b55a36a2f5759df2f8146960e6f466b018e393195e3f0",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 发布 DOI、题名和版本字段",
+      "observed": {
+        "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+        "label_year": 2024,
+        "publication_year": 2025,
+        "version": null,
+        "submitted": "2025-12-18",
+        "scope": "按物种组织的跨站点、国家或地区的年度相对丰度指数，不是跨物种复合生态指标。"
+      }
+    },
+    {
+      "id": "UKBMS_SITE_2024_OWNER",
+      "requested_url": "https://catalogue.ceh.ac.uk/id/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+      "retrieved_utc": "2026-12-10T19:59:23.994729+00:00",
+      "http_status": 200,
+      "effective_url": "https://catalogue.ceh.ac.uk/documents/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+      "bytes": 43318,
+      "sha256": "b84c568a682e4b0247f363c26556eb7507e688a0edbb95a5f042e8838db7e2e8",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "EIDC 原发布说明与 temporal coverage",
+      "observed": {
+        "doi": "10.5285/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+        "edition_label": "site indices 2024",
+        "catalogue_interval": "2024-01-01/2024-12-31",
+        "scope": "作者明确为相对量，按站点和物种界定，不应视作绝对种群数量。"
+      }
+    },
+    {
+      "id": "UKBMS_COLL_2024_OWNER",
+      "requested_url": "https://catalogue.ceh.ac.uk/id/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "retrieved_utc": "2026-12-10T19:59:23.995191+00:00",
+      "http_status": 200,
+      "effective_url": "https://catalogue.ceh.ac.uk/documents/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "bytes": 43347,
+      "sha256": "800bf64ccc2ff2edcb970d1c0fbca156e4a51eebaeddbd751b626ca097f9f7fb",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "EIDC 原发布说明与 temporal coverage",
+      "observed": {
+        "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+        "edition_label": "collated indices 2024",
+        "catalogue_interval": "2024-01-01/2024-12-31",
+        "scope": "合并多个站点的信息，仍按每一个物种分别出指数。地区及各物种覆盖时窗根据实际数据而异。"
+      }
+    },
+    {
+      "id": "UKBMS_GOV_INDICATOR",
+      "requested_url": "https://www.gov.uk/government/statistics/biodiversity-indicators-for-the-uk/butterflies-in-the-wider-countryside",
+      "retrieved_utc": "2026-12-10T19:59:23.996077+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "候选路径及实际回执",
+      "observed": {
+        "scope": "候选 gov.uk 指标路径返回 404。未据此假设覆盖多物种的总体指数产品。"
+      }
+    },
+    {
+      "id": "UKBMS_JNCC_INDICATOR",
+      "requested_url": "https://jncc.gov.uk/our-work/ukbi-butterflies-in-the-wider-countryside/",
+      "retrieved_utc": "2026-12-10T19:59:23.997129+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "候选路径及实际回执",
+      "observed": {
+        "scope": "候选 JNCC 指标路径返回 404。未用国别单物种综合指数替代总体指数。"
+      }
+    },
+    {
+      "id": "UKBMS_TRENDS_2024_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "retrieved_utc": "2026-12-10T19:59:56.994233+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "bytes": 23228,
+      "sha256": "cc99444712bfea0124466687d292f38e56a868d29d97747fa4e954318c01437b",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 发布 DOI、题名和描述",
+      "observed": {
+        "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+        "label_year": 2024,
+        "publication_year": 2025,
+        "version": null,
+        "submitted": "2025-12-17",
+        "basis": "annual_collated_indices",
+        "scope": "单物种趋势估计作为独立发布，以发布者描述的年度综合指数为依据，比较不同时间窗。趋势估计不自动提供绝对数量或过程参数。"
+      }
+    },
+    {
+      "id": "UKBMS_TRENDS_2024_OWNER",
+      "requested_url": "https://catalogue.ceh.ac.uk/id/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "retrieved_utc": "2026-12-10T19:59:56.994801+00:00",
+      "http_status": 200,
+      "effective_url": "https://catalogue.ceh.ac.uk/documents/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "bytes": 40413,
+      "sha256": "55468d91d93f1f40207c5df46fc52221f8efe5a397fada19baca86182d1c1728",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "EIDC 原发布说明与 temporal coverage",
+      "observed": {
+        "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+        "edition_label": "species trends 2024",
+        "catalogue_interval": "2024-01-01/2024-12-31",
+        "scope": "题录窗口用于 2024 标签，作者叙述使用历史年度指数估计长期和近期趋势。未据此固定每个物种的历史覆盖或可比性。"
+      }
+    },
+    {
+      "id": "LPI_SPECIES_DATA_OWNER",
+      "requested_url": "https://data.utas.edu.au/metadata/3a035ddf-2277-4db3-8624-2cd5715333a6",
+      "retrieved_utc": "2026-12-10T19:59:56.995567+00:00",
+      "http_status": 200,
+      "effective_url": "https://rdp.utas.edu.au/metadata/3a035ddf-2277-4db3-8624-2cd5715333a6",
+      "bytes": 85307,
+      "sha256": "724db19f40674dba239dce697033e6b90b5ef3a2e02a37a2028c721febec85f6",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "University of Tasmania 发布包的主要数据对象说明",
+      "observed": {
+        "doi": "10.25959/7gbq-yk88",
+        "scope": "官方档案把交付明确为跨种监测活动和物种覆盖元数据。引用原始数据的来源索引不能替代直接科学量测。"
+      }
+    },
+    {
+      "id": "BELGIUM_LPI_RELEASE_V1",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.4004609",
+      "retrieved_utc": "2026-12-10T19:59:56.996234+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.4004609",
+      "bytes": 11134,
+      "sha256": "87e67dd7bef852eadbb55ee26239079e4aaec9cba4d5330adb0414836a1da32e",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 具体版本的类型、发布日期和摘要",
+      "observed": {
+        "doi": "10.5281/zenodo.4004609",
+        "version": "v1.0",
+        "issued": "2020-08-27",
+        "scope": "该版是输入占域模型前的观察数据处理交付，不代表占域预测、更不代表最终多物种指数的单独发布。"
+      }
+    },
+    {
+      "id": "BELGIUM_LPI_RELEASE_NATIVE",
+      "requested_url": "https://zenodo.org/records/4004609",
+      "retrieved_utc": "2026-12-10T19:59:56.996750+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/4004609",
+      "bytes": 133595,
+      "sha256": "461d19880483150169c84edb9a11725cc7eb0708840abe36790ecd2cb6937549",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 具体归档版本及产品说明",
+      "observed": {
+        "doi": "10.5281/zenodo.4004609",
+        "scope": "发布摘要标识了经过预处理的模型输入角色。"
+      }
+    }
+  ]
+}

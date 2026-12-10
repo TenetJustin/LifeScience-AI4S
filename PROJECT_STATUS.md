@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 42.2%（108/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 42.6%（109/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -243,3 +243,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 15.10、15.11 部分完成。固定合成用例的预期诊断由 0/22 到 22/22，人工与 AI 辅助工时缺同条件对照。内部复盘草稿分开列出已核事实和待证范围，G4 后落实最终材料。 [质量对照](12_logs/process_review/impact_and_summary/15.10_impact.md) · [内部草稿](12_logs/process_review/impact_and_summary/15.11_internal_summary.md)
 
 第 100 条保留条件同范围候选。已定位的同址重复调查可支持自然变化轨迹。是否回到参照状态、是否存在管理归因各需对应证据。Salish 同一发行同时支持环境关联与恢复叙事，继续保留竞争归属。Phase 05 第 44 批证实一项自然观测候选的范围，第 45 批补齐 2 项。累计 229/449 项范围补证，余 220，正式准入为零。G2–G5 继续开放。 [第 100 条复核](02_taxonomy/science_review/g2_batch26/README.md) · [第 44 批](01_research/phase_05/specialist_batch44/README.md) · [第 45 批](01_research/phase_05/specialist_batch45/README.md) · [去重对账](11_validation/audit_reports/g2_scope_coverage_batch45.json) · [本轮证据索引](07_evidence/governance/autonomous_batch21.json)
+
+## 编目索引、报告复核和分类进展
+
+16.11 验收完成。固定公开基线中的 238 条原证与获取日志建立逐项关系，重核 18 条 Git 内原件，核对 220 条外置存储记录。索引绑定 318 份执行与复跑记录和 196 个增补来源链接。16.13 已复算内部研究数字，并修订三类问题，涉及外置原件链接、历史审批说明和交付任务归属。正式报告、图表和完整工作簿仍待相互核对。 [引用和日志索引](13_deliverables/report/evidence_and_logs/README.md) · [报告一致性](11_validation/audit_reports/report_consistency_next/README.md)
+
+04.01 部分完成。采用代表性公开论文和固定发行复查非双用途应用、成果类型、评测范围与外部效度。尚缺更多领域中的同条件比较和可回查的前瞻使用结果。 [AI 科研发展研究](11_validation/audit_reports/phase04_development_next/README.md)
+
+第 89 条保持局部条件候选，分开站点相对丰度、分物种综合指数、派生趋势和监测覆盖元数据。Salish 的冠层与温度归档按实际发行文件分别定位，原文绑定 CoralTemp 的版本，OISST 独立保存。Phase 05 第 46、47 批分别补齐 2、2 项范围证据，累计 233/449，待补 216，正式准入为零。G2–G5 保持开放。 [第 89 条复核](02_taxonomy/science_review/g2_batch27/README.md) · [发行与使用边界](11_validation/audit_reports/g2_asset_identity_batch23/README.md) · [第 46 批](01_research/phase_05/specialist_batch46/README.md) · [第 47 批](01_research/phase_05/specialist_batch47/README.md) · [跨批核验](11_validation/audit_reports/g2_scope_coverage_batch47.json) · [本轮证据索引](07_evidence/governance/autonomous_batch22.json)
