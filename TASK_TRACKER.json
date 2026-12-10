@@ -3718,5 +3718,34 @@
       "G2": "open",
       "G3": "open"
     }
+  },
+  "parallel_batch3": {
+    "baseline": "caaa3510aca294a5894c30458e582e1252cbe34b",
+    "lead": "Codex",
+    "phase05": {
+      "branch": "codex/phase05-evidence-batch3",
+      "reviewed": 17,
+      "supplemental_focused_scope_evidence": 15,
+      "still_requiring_focused_scope_explanation": 414,
+      "formal_admissions": 0,
+      "verification": "01_research/phase_05/specialist_batch3/verification.json"
+    },
+    "assets": {
+      "branch": "codex/asset-pilot-precheck",
+      "asset": "ESA WorldCover 10 m 2021 v200 N00E006 Map",
+      "live_metadata_and_header_checks_passed": 13,
+      "offline_replay_checks_passed": 13,
+      "unit_tests_passed": 7,
+      "asset_payloads_acquired": 0,
+      "g3_admissions": 0,
+      "verification": "11_validation/asset_pilot_precheck/live_verification.json"
+    },
+    "lead_science_review": "02_taxonomy/science_review/g2_batch3/tissue_dynamics.json",
+    "audit": "11_validation/audit_reports/g2_batch3/README.md",
+    "review_status": "scoped_evidence_and_asset_precheck_formal_acceptance_open",
+    "gates": {
+      "G2": "open",
+      "G3": "open"
+    }
   }
 }

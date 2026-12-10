@@ -34,3 +34,7 @@
 ## 并行专项首批
 
 [医学药学回执](../01_research/phase_05/specialist_batch2/evidence_receipts.json) · [资产和试点回执](../11_validation/asset_review_batch2/source_receipts.json) · [人用与兽用范围的 FDA 回执](g2_batch2/pharmacology_sources.json)
+
+## 并行专项续批
+
+[医学药学原证和段落定位](../01_research/phase_05/specialist_batch3/evidence_receipts.json) · [WorldCover 官方元数据与响应头](../11_validation/asset_pilot_precheck/live_receipts.json) · [组织与细胞动态原证](g2_batch3/tissue_sources.json)
