@@ -1,0 +1,24 @@
+{
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "upstream_comparison_replay": {
+    "command": "python -B 11_validation/audit_reports/classification_comparison_next/verify.py",
+    "checks_passed": 9,
+    "retained_hashes_checked": 39
+  },
+  "classification_fixture_replay": {
+    "command": "python -B 01_research/phase_07a/m1/test_classification.py",
+    "original_passed": 35,
+    "migrated_passed": 35,
+    "classification_passed": 17
+  },
+  "g2_boundary_replays": [
+    {
+      "command": "python -B 02_taxonomy/science_review/g2_batch4/verify.py | cmp - 02_taxonomy/science_review/g2_batch4/verification.json",
+      "matches_recorded_output": true
+    },
+    {
+      "command": "python -B 02_taxonomy/science_review/g2_batch5/verify.py | cmp - 02_taxonomy/science_review/g2_batch5/verification.json",
+      "matches_recorded_output": true
+    }
+  ]
+}
