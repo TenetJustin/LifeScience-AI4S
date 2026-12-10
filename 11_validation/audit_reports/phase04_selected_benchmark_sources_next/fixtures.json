@@ -1,0 +1,128 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "pinned_publisher_registry": true,
+    "publication_linked": true,
+    "same_checkpoint_bound": true,
+    "same_training_stage": true,
+    "window_in_source": true,
+    "reference_kind_bound": true,
+    "target_denominator_defined": true,
+    "initial_conditions_comparable": true,
+    "physical_observation_identified": true,
+    "overlap_independence_evidenced": true,
+    "third_party_scoring_actual": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "family_card",
+      "overrides": {},
+      "expected": "publisher_family_card"
+    },
+    {
+      "id": "T02",
+      "claim": "family_card",
+      "overrides": {
+        "publication_linked": false
+      },
+      "expected": "pending:publication_linked"
+    },
+    {
+      "id": "T03",
+      "claim": "paper_checkpoint",
+      "overrides": {},
+      "expected": "same_model_build_ready_for_review"
+    },
+    {
+      "id": "T04",
+      "claim": "paper_checkpoint",
+      "overrides": {
+        "same_checkpoint_bound": false
+      },
+      "expected": "pending:same_checkpoint_bound"
+    },
+    {
+      "id": "T05",
+      "claim": "split",
+      "overrides": {},
+      "expected": "author_reported_data_split"
+    },
+    {
+      "id": "T06",
+      "claim": "split",
+      "overrides": {
+        "same_training_stage": false
+      },
+      "expected": "pending:same_training_stage"
+    },
+    {
+      "id": "T07",
+      "claim": "split",
+      "overrides": {
+        "window_in_source": false
+      },
+      "expected": "pending:window_in_source"
+    },
+    {
+      "id": "T08",
+      "claim": "reported_score",
+      "overrides": {},
+      "expected": "author_score_ready_for_attribution"
+    },
+    {
+      "id": "T09",
+      "claim": "reported_score",
+      "overrides": {
+        "reference_kind_bound": false
+      },
+      "expected": "pending:reference_kind_bound"
+    },
+    {
+      "id": "T10",
+      "claim": "reported_score",
+      "overrides": {
+        "target_denominator_defined": false
+      },
+      "expected": "pending:target_denominator_defined"
+    },
+    {
+      "id": "T11",
+      "claim": "external_station",
+      "overrides": {},
+      "expected": "observation_based_validation_candidate"
+    },
+    {
+      "id": "T12",
+      "claim": "external_station",
+      "overrides": {
+        "initial_conditions_comparable": false
+      },
+      "expected": "pending:initial_conditions_comparable"
+    },
+    {
+      "id": "T13",
+      "claim": "external_station",
+      "overrides": {
+        "overlap_independence_evidenced": null
+      },
+      "expected": "pending:overlap_independence_evidenced"
+    },
+    {
+      "id": "T14",
+      "claim": "independent_reproduction",
+      "overrides": {
+        "third_party_scoring_actual": false
+      },
+      "expected": "pending:third_party_scoring_actual"
+    },
+    {
+      "id": "T15",
+      "claim": "independent_reproduction",
+      "overrides": {
+        "physical_observation_identified": false
+      },
+      "expected": "pending:physical_observation_identified"
+    }
+  ]
+}

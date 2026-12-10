@@ -409,3 +409,11 @@ Phase 05 第 84、85 批新增 3 项限定重点补证，另有 2 项记录新�
 04.14 核实 NWM v1.0 使用独立未同化的评价观测，后续论文的版本与参照不同。IAPWS 普通水黏度的旧版、2003 修订、2008 继任及后续编辑日期分别登记，历史原件与分发许可仍待核。 [独立验证](11_validation/audit_reports/phase04_model_validation_independence_next/README.md) · [标准版本](11_validation/audit_reports/g2_asset_identity_batch43/README.md)
 
 Phase 05 第 86、87 批新增 4 项限定范围补证。累计 296/449，余 153，正式准入为零。G2–G5 开放。 [第 86 批](01_research/phase_05/specialist_batch86/README.md) · [第 87 批](01_research/phase_05/specialist_batch87/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch87.json) · [本轮索引](07_evidence/governance/autonomous_batch42.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH42.md)
+
+## 二级学科群、权威原表与动物临床范围
+
+03.02 的 M1 双轨 107 个二级节点完成全量结构复跑，原始 105 个节点保留。两轨各有 10 个开放边界，两处新增短分支的内联范围和权威字段待齐，任务登记部分完成。LCC 植物学原纲要及详表哈希复验一致，补录 34 个详表类号、3 个参见条目和 8 条跨标准相关关系。 [二级独立复核](11_validation/audit_reports/phase03_level_two_acceptance_next/README.md) · [LCC 原表](01_research/classification_standards/lcc_qk_source_alignment_next/README.md)
+
+第 175 条复跑动物临床结局与发生率、人类结局的区分。23 条重点映射有 11 条明确定位局部复跑，真实人兽比较仍待证。Aurora 的固定发布卡、原论文和评测区分已对账。英国农业年鉴 2024 与 2025 作物章的附件地址当前指向同一分发，历史附件和作物表修订尚待核。 [追踪](02_taxonomy/science_review/phase03_issue_trace_animal_boundary_next/README.md) · [模型资料](11_validation/audit_reports/phase04_selected_benchmark_sources_next/README.md) · [年鉴档案](11_validation/audit_reports/g2_asset_identity_batch44/README.md)
+
+Phase 05 第 88、89 批新增 3 项限定范围补证，另有 1 项记录明确缺口。累计 299/449，余 150，正式准入为零。G2–G5 开放。 [第 88 批](01_research/phase_05/specialist_batch88/README.md) · [第 89 批](01_research/phase_05/specialist_batch89/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch89.json) · [证据索引](07_evidence/governance/autonomous_batch43.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH43.md)

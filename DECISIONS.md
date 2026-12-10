@@ -133,3 +133,6 @@
 | D-097 | 构象动态与生态修复证据 · 2026-12-11 | 第 29 条的模拟共同范围需分别标注时间来源。第 203 条仍无充分正向和单侧范围证据，保持历史候选待核。 | [候选续审](02_taxonomy/science_review/phase03_issue_trace_followup_next/README.md) |
 | D-098 | 园艺同级观察对象 · 2026-12-11 | 生产统计、商品等级与时点库存分别按实证交付处理，直接品质观测和采后关联变化仍待核。 | [园艺同级复核](11_validation/audit_reports/horticulture_peer_ranges_next/README.md) |
 | D-099 | 物性参考标准的版本 · 2026-12-11 | IAPWS 原版、继任版、编辑更正及网页和服务器日期分开，历史原件及文件独立再使用条款持续待证。 | [版本追踪](11_validation/audit_reports/g2_asset_identity_batch43/README.md) |
+| D-100 | 双轨二级群结构复跑与科学边界 · 2026-12-11 | 03.02 从已收草案转部分完成。105 个原二级节点均保留，107 个候选完成结构复核，各轨十个开放科学边界继续待审。 | [二级复核](11_validation/audit_reports/phase03_level_two_acceptance_next/README.md) |
+| D-101 | LCC 植物学详表与跨标准相关 · 2026-12-11 | 固定 QK 详表与纲要，分列使用类号、转引和编排范围。八条相关关系仅作发现参照。 | [原表核验](01_research/classification_standards/lcc_qk_source_alignment_next/README.md) |
+| D-102 | 英国农业年鉴附件的历史版本 · 2026-12-11 | 2024 与 2025 作物章附件现指向同一分发。保留两章身份、缺失的历史文件及家禽章更正范围。 | [档案复核](11_validation/audit_reports/g2_asset_identity_batch44/README.md) |

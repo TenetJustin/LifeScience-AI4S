@@ -1,0 +1,279 @@
+{
+  "baseline": "8c36807a0e40f68a2c81b5d6d4cbb816a151fbec",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "mapping_row": 175,
+  "original_mapping": {
+    "row": 175,
+    "a": "A08.06.03",
+    "e": "E04.04.02",
+    "base_relation": "overlaps",
+    "candidate_kind": "CE",
+    "scope_condition": "均以动物健康为主，比较医学以人类为主要结果者另编。",
+    "source_comment": 7588314363,
+    "supplemental_comment": 7588419648,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "以动物健康为主的诊疗、预防和兽医比较医学。",
+        "candidate_inclusion": "以动物健康为主的诊疗、预防和兽医比较医学。",
+        "candidate_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A08.06",
+        "A08",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "聚焦动物诊疗、预防及比较医学；本轨适用限已核对的直接科学结果。跨轨原定义为「以动物健康为主的诊疗、预防和兽医比较医学。」，其范围差异另审。",
+        "candidate_inclusion": "聚焦动物诊疗、预防及比较医学；本轨适用限已核对的直接科学结果。跨轨原定义为「以动物健康为主的诊疗、预防和兽医比较医学。」，其范围差异另审。",
+        "candidate_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。"
+      },
+      "proposal": {
+        "candidate_definition": "以动物健康为目标的诊疗、疾病预防及具有兽医主问题的比较医学。",
+        "candidate_inclusion": "动物诊断治疗、预防效果、比较医学中的动物健康结局。",
+        "candidate_exclusion": "以人类疾病机制或治疗为主要交付、一般动物生理、生产性能。"
+      },
+      "ancestors": [
+        "E04.04",
+        "E04",
+        "E-ROOT"
+      ]
+    }
+  },
+  "original_neighbor_174": {
+    "row": 174,
+    "a": "A08.06.02",
+    "e": "E04.04.01.02",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "非感染性动物病理与健康结局；一般生产和生理另编。",
+    "source_comment": 7588314363,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "非传染病性动物病理、症状和健康结局。",
+        "candidate_inclusion": "非传染病性动物病理、症状和健康结局。",
+        "candidate_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A08.06",
+        "A08",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "非传染病性动物病理、症状和健康结局。",
+        "candidate_inclusion": "非传染病性动物病理、症状和健康结局。",
+        "candidate_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E04.04.01",
+        "E04.04",
+        "E04",
+        "E-ROOT"
+      ]
+    }
+  },
+  "fixed_nodes": {
+    "A08.06.03": {
+      "parent_id": "A08.06",
+      "candidate_definition": "以动物健康为主的诊疗、预防和兽医比较医学。",
+      "candidate_inclusion": "以动物健康为主的诊疗、预防和兽医比较医学。",
+      "candidate_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。"
+    },
+    "E04.04.02": {
+      "parent_id": "E04.04",
+      "candidate_definition": "聚焦动物诊疗、预防及比较医学；本轨适用限已核对的直接科学结果。跨轨原定义为「以动物健康为主的诊疗、预防和兽医比较医学。」，其范围差异另审。",
+      "candidate_inclusion": "聚焦动物诊疗、预防及比较医学；本轨适用限已核对的直接科学结果。跨轨原定义为「以动物健康为主的诊疗、预防和兽医比较医学。」，其范围差异另审。",
+      "candidate_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。"
+    },
+    "A08.06": {
+      "parent_id": "A08",
+      "candidate_definition": "非人动物病理、动物传播监测、防疫及临床管理。",
+      "candidate_inclusion": "非人动物病理、动物传播监测、防疫及临床管理。",
+      "candidate_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。"
+    },
+    "E04.04": {
+      "parent_id": "E04",
+      "candidate_definition": "非人动物病理、诊断、防疫与直接疾病结局。",
+      "candidate_inclusion": "非人动物病理、诊断、防疫与直接疾病结局。",
+      "candidate_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。"
+    },
+    "A08.06.02": {
+      "parent_id": "A08.06",
+      "candidate_definition": "非传染病性动物病理、症状和健康结局。",
+      "candidate_inclusion": "非传染病性动物病理、症状和健康结局。",
+      "candidate_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。"
+    },
+    "E04.04.01.02": {
+      "parent_id": "E04.04.01",
+      "candidate_definition": "非传染病性动物病理、症状和健康结局。",
+      "candidate_inclusion": "非传染病性动物病理、症状和健康结局。",
+      "candidate_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。"
+    }
+  },
+  "current_cases": [
+    {
+      "id": "FELINE_TRAUMA_CLINICAL_COMPONENT",
+      "edition": "Journal of Small Animal Practice 60(3)",
+      "doi": "10.1111/jsap.12941",
+      "online": "2018-11",
+      "printed": "2019-03",
+      "sources": [
+        "FELINE_TRAUMA_2018_REGISTRY"
+      ],
+      "role": "animal_clinical_outcome_and_incidence_in_same_article",
+      "published_components": [
+        {
+          "object": "animal survival to clinical discharge",
+          "candidate_paths": [
+            "A08.06.03",
+            "E04.04.02"
+          ]
+        },
+        {
+          "object": "non-infectious injury incidence",
+          "candidate_paths": [
+            "A08.06.02",
+            "E04.04.01.02"
+          ]
+        }
+      ],
+      "primary_path_for_whole_asset": null,
+      "component_release_identity_confirmed": false,
+      "limit": "同篇回顾文章分别谈发生与出院生存。直接动物临床结局为第175条提供局部内容证据。独立分发的临床结果、主要组合交付及数据集版本仍待证，未借出院结局判断任何措施有效。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "CANINE_PATELLA_EPIDEMIOLOGIC_COMPONENT",
+      "edition": "Canine Genetics and Epidemiology 3, article 4",
+      "doi": "10.1186/s40575-016-0034-0",
+      "online": "2016-06-08",
+      "sources": [
+        "CANINE_PATELLAR_EPIDE_2016_PUBLISHER"
+      ],
+      "role": "veterinary_epidemiology_from_routine_records",
+      "published_components": [
+        {
+          "object": "noninfectious disorder frequency and risk factors",
+          "candidate_paths": [
+            "A08.06.02",
+            "E04.04.01.02"
+          ]
+        }
+      ],
+      "primary_path_for_whole_asset": null,
+      "component_release_identity_confirmed": false,
+      "limit": "本次证到的是以临床确诊为输入的疾病频率与关联。病例入库地点不能决定175等价。这篇文章其他组件的独立发行不作推定。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "HUMAN_FRACTURE_OUTCOME_DOG_CONTEXT",
+      "edition": "JAMA Surgery 154(5)",
+      "doi": "10.1001/jamasurg.2019.0061",
+      "printed": "2019-05-01",
+      "sources": [
+        "HUMAN_FRACTURES_2019_REGISTRY",
+        "HUMAN_FRACTURES_2019_AUTHOR_RECORD",
+        "HUMAN_FRACTURES_2019_ARCHIVE"
+      ],
+      "role": "clinical_human_endpoint_in_animal_context",
+      "published_components": [
+        {
+          "object": "human emergency fracture estimate",
+          "candidate_paths": [
+            "A07",
+            "E03"
+          ]
+        }
+      ],
+      "primary_path_for_whole_asset": [
+        "A07",
+        "E03"
+      ],
+      "component_release_identity_confirmed": false,
+      "limit": "人类急诊骨折是交付结局，犬是相关情境。本例足以检验动物应景标签，未证明正式跨物种、同任务比较的循证队列。",
+      "asset_payload_verified": false
+    }
+  ],
+  "prior_natural_case": {
+    "path": "02_taxonomy/science_review/g2_batch40/review.json",
+    "id": "NATURAL_BEAR_HIBERNATION_PHYSIOLOGY_2023",
+    "candidate_paths": [
+      "A04",
+      "E01"
+    ],
+    "role": "natural_whole_animal_physiology",
+    "limit": "自然整体动物生理与健康结局分类分别看直接结果。自然对象是动物不等于兽医病例。"
+  },
+  "synthetic_fixtures": [
+    {
+      "id": "ANIMAL_DISCHARGE_OUTCOME_AS_INDEPENDENT_RESULT",
+      "role": "animal_clinical_outcome",
+      "fixed": true,
+      "expected": "row175_local_animal_clinical_scope"
+    },
+    {
+      "id": "ANIMAL_INJURY_INCIDENCE_IN_CLINICAL_RECORDS",
+      "role": "animal_noninfectious_frequency",
+      "fixed": true,
+      "expected": "row174_separate_noninfectious_scope"
+    },
+    {
+      "id": "SAME_PAPER_BOTH_WITHOUT_COMPONENT_ID",
+      "role": "mixed_clinical_and_epidemiology",
+      "fixed": true,
+      "expected": "hold_main_keep_two_roles"
+    },
+    {
+      "id": "NATURAL_MEASUREMENTS_IN_ORDINARY_UNAFFECTED_ANIMALS",
+      "role": "natural_physiology",
+      "fixed": true,
+      "expected": "A04_E01_natural_measurement"
+    },
+    {
+      "id": "HUMAN_FRACTURE_WITH_ANIMAL_CONTEXT",
+      "role": "human_primary_outcome",
+      "fixed": true,
+      "expected": "A07_E03_human_endpoint"
+    },
+    {
+      "id": "WELFARE_LABEL_WITHOUT_DIRECT_HEALTH_ASSESSMENT",
+      "role": "unbound_welfare",
+      "fixed": true,
+      "expected": "hold_animal_health_link"
+    },
+    {
+      "id": "ANIMAL_HUMAN_EQUAL_ENDPOINTS_UNSPLIT",
+      "role": "cross_species_mixed",
+      "fixed": true,
+      "expected": "hold_cross_species_primary"
+    },
+    {
+      "id": "VETERINARY_TITLE_BUT_NO_FIXED_ARTIFACT",
+      "role": "animal_clinical_outcome",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "unresolved": [
+    "本批正例仅为正式论文直接陈述的临床结局组件。猫病例和犬患病率资产的具体文件、组件切分及数据版本未知。",
+    "有人的临床结局外部对照，尚缺可明确对齐的真实人兽比较资产和同一发行独立版本，不能推出两轨比较医学全集覆盖。",
+    "福利主题须另证实际结果及主要科学问题。非感染病理、自然生理和临床交付有竞争时，按直接结果及可定位组件审查。"
+  ]
+}

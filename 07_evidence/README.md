@@ -306,3 +306,9 @@
 [本轮证据索引](governance/autonomous_batch42.json) · [重点映射追加回执](../02_taxonomy/science_review/phase03_issue_trace_followup_next/verification.json) · [构象来源](../02_taxonomy/science_review/biopolymer_dynamics_boundary_next/source_receipts.json) · [生态修复来源](../02_taxonomy/science_review/g2_batch47/source_receipts.json) · [园艺同级来源](../11_validation/audit_reports/horticulture_peer_ranges_next/source_receipts.json) · [独立验证](../11_validation/audit_reports/phase04_model_validation_independence_next/verification.json) · [物性标准](../11_validation/audit_reports/g2_asset_identity_batch43/source_receipts.json)
 
 [第 86 批范围原证](../01_research/phase_05/specialist_batch86/evidence_receipts.json) · [第 87 批范围原证](../01_research/phase_05/specialist_batch87/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch87.json)
+
+## 二级群、LCC 原表、动物临床范围和年鉴版本
+
+[本轮证据索引](governance/autonomous_batch43.json) · [二级节点复跑](../11_validation/audit_reports/phase03_level_two_acceptance_next/verification.json) · [LCC 原表回执](../01_research/classification_standards/lcc_qk_source_alignment_next/source_receipts.json) · [动物临床来源](../02_taxonomy/science_review/g2_batch48/source_receipts.json) · [模型资料回执](../11_validation/audit_reports/phase04_selected_benchmark_sources_next/verification.json) · [年鉴版本](../11_validation/audit_reports/g2_asset_identity_batch44/source_receipts.json)
+
+[第 88 批原证](../01_research/phase_05/specialist_batch88/evidence_receipts.json) · [第 89 批原证](../01_research/phase_05/specialist_batch89/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch89.json)

@@ -1,0 +1,174 @@
+{
+  "baseline": "8c36807a0e40f68a2c81b5d6d4cbb816a151fbec",
+  "capture_scope": "Published ordinary field carbon accounting and aggregate fruit-quality references only.",
+  "sources": [
+    {
+      "source_id": "PEAT-GCB-PMC-PRIMARY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11979567/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11979567/",
+      "retrieved_at": "2026-12-10T23:30:20+00:00",
+      "status_code": 200,
+      "bytes": 315394,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "82e8f2d1490d10814982000dc56e43c8dd7fd59de6ced45cc5fa6868161bb53e",
+      "extension": "html",
+      "edition": "Global Change Biology 31, e70169 (2025), research article full text archived at PMC11979567",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "PEAT-GCB-AUTHOR-REGISTERED",
+      "url": "https://api.crossref.org/works/10.1111/gcb.70169",
+      "effective_url": "https://api.crossref.org/works/10.1111/gcb.70169",
+      "retrieved_at": "2026-12-10T23:29:47+00:00",
+      "status_code": 200,
+      "bytes": 21418,
+      "content_type": "application/json",
+      "sha256": "82a40889490a13653cf5f64a0e8af9f8ad30311d1adfe44a8310ce5f084ecfc0",
+      "extension": "json",
+      "edition": "Publisher registration and author abstract for DOI 10.1111/gcb.70169 (2025)",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "PEAT-DRYAD-FIXED-VERSION",
+      "url": "https://datadryad.org/api/v2/versions/357227",
+      "effective_url": "https://datadryad.org/api/v2/versions/357227",
+      "retrieved_at": "2026-12-10T23:30:52+00:00",
+      "status_code": 200,
+      "bytes": 6683,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "9a59421bba19999845e6ec83e8628cefc1bd09e965124c45766a9cdc998dd80c",
+      "extension": "json",
+      "edition": "Dryad version 3, immutable metadata endpoint ID 357227, 2025-04-07",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "PEAT-DRYAD-EXACT-DOI-METADATA",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.9kd51c5v9",
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.9kd51c5v9",
+      "retrieved_at": "2026-12-10T23:29:21+00:00",
+      "status_code": 200,
+      "bytes": 35364,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "10d392fbf6957a3a624571500192a43744a912f4b0479d96f80afa3e8dec9f91",
+      "extension": "json",
+      "edition": "DataCite for 10.5061/dryad.9kd51c5v9, displayed version 3 and published 2025",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "FOOD-CHERRY-PLAIN-CITATION-XML",
+      "url": "https://californiaagriculture.org/article/109956.xml",
+      "effective_url": "https://californiaagriculture.org/article/109956.xml",
+      "retrieved_at": "2026-12-10T23:32:18+00:00",
+      "status_code": 200,
+      "bytes": 4121,
+      "content_type": "application/xml",
+      "sha256": "fd981a294c67541f1dc4a2b400c473b0a95eb7b4e6b9abe37a750f2d5eb855a1",
+      "extension": "xml",
+      "edition": "California Agriculture publisher article citation XML, article ID 109956, DOI 10.3733/ca.v051n02p31",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "FOOD-CHERRY-OFFICIAL-ARTICLE-PDF",
+      "url": "https://californiaagriculture.org/article/109956.pdf",
+      "effective_url": "https://californiaagriculture.org/article/109956.pdf",
+      "retrieved_at": "2026-12-10T23:32:17+00:00",
+      "status_code": 200,
+      "bytes": 767558,
+      "content_type": "application/pdf",
+      "sha256": "d6bee5c0546c8850509098e0d7712dfb7db1595c6b05cfc18f4808f11d0fdd44",
+      "extension": "pdf",
+      "edition": "California Agriculture 51(2), 31–35 (1997), publisher archival PDF for DOI 10.3733/ca.v051n02p31",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B88-PEAT-STUDY",
+      "source_id": "PEAT-GCB-AUTHOR-REGISTERED",
+      "locator": "message.{DOI,title,published,abstract}",
+      "nearby_text": "同一研究有恢复湿地与两个天然参照的实际通量测量，年度净生态系统碳收支为分别计算的环境量。"
+    },
+    {
+      "id": "B88-PEAT-ACCOUNTING",
+      "source_id": "PEAT-GCB-PMC-PRIMARY",
+      "locator": "§2.4 Net Ecosystem Carbon Balance and Total GHG Emissions",
+      "nearby_text": "NECB 由净生态系统 CO₂ 交换、CH₄ 碳通量和水体碳输出相加。作者约定输入为负、输出为正。量纲为 g C m⁻² yr⁻¹。另算的温室气体 CO₂e 指标分开。"
+    },
+    {
+      "id": "B88-PEAT-BOUNDARY",
+      "source_id": "PEAT-GCB-PMC-PRIMARY",
+      "locator": "§2.4 / omitted pathway discussion; Results / annual components",
+      "nearby_text": "降水输入、周边侧向碳输入和颗粒有机碳输出等未纳入，结果受核算边界约束。通量与估计净余额可回查。"
+    },
+    {
+      "id": "B88-PEAT-VERSION",
+      "source_id": "PEAT-DRYAD-FIXED-VERSION",
+      "locator": "versionNumber, publicationDate, versionStatus, curationStatus, visibility, relatedWorks",
+      "nearby_text": "版本编号与论文关系可核，三个不同状态字段原样分开。资料存在与科学批准无等号。"
+    },
+    {
+      "id": "B88-PEAT-ROLES",
+      "source_id": "PEAT-DRYAD-EXACT-DOI-METADATA",
+      "locator": "data.attributes.{version,relatedIdentifiers,descriptions}; TechnicalInfo",
+      "nearby_text": "同一发布的元数据明确通量字段区分原始观测与填补值，部分水体碳分量有独立的观测或估算来源。"
+    },
+    {
+      "id": "B88-FOOD-IDENTITY",
+      "source_id": "FOOD-CHERRY-PLAIN-CITATION-XML",
+      "locator": "article-id[pub-id-type=doi]; journal and volume/issue",
+      "nearby_text": "同一原始期刊记录及研究版本，区别媒体简介和作者原件。"
+    },
+    {
+      "id": "B88-FOOD-COHORT",
+      "source_id": "FOOD-CHERRY-OFFICIAL-ARTICLE-PDF",
+      "locator": "printed pp. 31–33 / sampling reported for normal operation",
+      "nearby_text": "原作者根据同一批队列的内部追踪对齐包装前后抽样，并说明此举减少批间原始果况差异。不是对同一颗果逐个追踪。"
+    },
+    {
+      "id": "B88-FOOD-DAMAGE-METRIC",
+      "source_id": "FOOD-CHERRY-OFFICIAL-ARTICLE-PDF",
+      "locator": "printed p. 32 / definition of Damage during packing",
+      "nearby_text": "原文用包装后与包装前的凹痕或压伤比例差值，以包装前未损比例归一。统一 p 为份额时为 (p_after−p_before)/(1−p_before)，乘 100 表示百分比。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0504",
+      "publication_doi": "10.1111/gcb.70169",
+      "fixed_archive_doi": "10.5061/dryad.9kd51c5v9",
+      "archive_internal_version_id": 357227,
+      "archive_version": 3,
+      "version_status": "submitted",
+      "curation_status": "Published",
+      "visibility": "public",
+      "measured_flux_roles": [
+        "ecosystem CO2 exchange",
+        "ecosystem CH4 emission"
+      ],
+      "net_formula_roles": [
+        "NEE",
+        "methane C flux",
+        "aquatic C export"
+      ],
+      "net_units": "g C m⁻² yr⁻¹",
+      "net_positive_direction": "ecosystem C output",
+      "net_estimate_is_direct_measurement": false,
+      "biochemical_mechanism_or_causal_restoration_effect_verified": false
+    },
+    {
+      "demand_id": "DREQ-0683",
+      "publication_doi": "10.3733/ca.v051n02p31",
+      "publication_year": 1997,
+      "observed_quality": "sweet cherry surface pitting and bruising in aggregate samples",
+      "comparison": "same commercial packing cohort, samples before and after",
+      "group_trace_documented": true,
+      "per_fruit_longitudinal_pair_verified": false,
+      "fraction_result": "(p_after - p_before) / (1 - p_before)",
+      "fraction_denominator": "undamaged before packing",
+      "physical_quality_aggregate_verified": true,
+      "operational_settings_or_rows_retrieved": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

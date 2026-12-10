@@ -1,0 +1,25 @@
+{
+  "result": "passed_175_animal_clinical_and_human_endpoint_boundary_replay",
+  "baseline": "8c36807a0e40f68a2c81b5d6d4cbb816a151fbec",
+  "mapping_row": 175,
+  "relation": "conditional_same_scope",
+  "candidate_fields": 1,
+  "published_cases": 3,
+  "retained_natural_observation": 1,
+  "source_receipts": 5,
+  "recorded_access_failures": 1,
+  "tests": {
+    "ANIMAL_DISCHARGE_OUTCOME_AS_INDEPENDENT_RESULT": "row175_local_animal_clinical_scope",
+    "ANIMAL_INJURY_INCIDENCE_IN_CLINICAL_RECORDS": "row174_separate_noninfectious_scope",
+    "SAME_PAPER_BOTH_WITHOUT_COMPONENT_ID": "hold_main_keep_two_roles",
+    "NATURAL_MEASUREMENTS_IN_ORDINARY_UNAFFECTED_ANIMALS": "A04_E01_natural_measurement",
+    "HUMAN_FRACTURE_WITH_ANIMAL_CONTEXT": "A07_E03_human_endpoint",
+    "WELFARE_LABEL_WITHOUT_DIRECT_HEALTH_ASSESSMENT": "hold_animal_health_link",
+    "ANIMAL_HUMAN_EQUAL_ENDPOINTS_UNSPLIT": "hold_cross_species_primary",
+    "VETERINARY_TITLE_BUT_NO_FIXED_ARTIFACT": "hold_release"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}
