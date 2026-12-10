@@ -1,0 +1,119 @@
+{
+  "baseline": "db01baf63706ad4f15d064243b1edd306586d7ed",
+  "sources": [
+    {
+      "source_id": "CLIN-PET-ORGANS",
+      "url": "https://www.nature.com/articles/s41598-018-20529-4",
+      "retrieved_at": "2026-12-11T07:14:12+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.nature.com/articles/s41598-018-20529-4?error=cookies_not_supported&code=a29ccb0d-f30d-4055-a5c8-e7d9b2cfff7e",
+      "content_type": "text/html",
+      "bytes": 335657,
+      "sha256": "e7f56f39c4f21b111596aeed111e902791f7bb19ef8d39b7b17f115a2ba9bfdf",
+      "extension": "html",
+      "publisher": "Scientific Reports / Nature",
+      "edition": "DOI 10.1038/s41598-018-20529-4 / PMC5794870",
+      "publication_date": "2018-02-01"
+    },
+    {
+      "source_id": "CLIN-PET-NORMAL",
+      "url": "https://link.springer.com/article/10.1186/2191-219x-3-50",
+      "retrieved_at": "2026-12-11T07:14:12+08:00",
+      "status_code": 200,
+      "effective_url": "https://link.springer.com/article/10.1186/2191-219x-3-50?error=cookies_not_supported&code=7eb12b4f-9eed-4347-a13f-7772bb30b2ac",
+      "content_type": "text/html",
+      "bytes": 328265,
+      "sha256": "86fdafc56d1d1a05755e53b1eaccc8766ddc0488e886cedfa5b457b63247ee9e",
+      "extension": "html",
+      "publisher": "EJNMMI Research / Springer Nature",
+      "edition": "DOI 10.1186/2191-219x-3-50 / PMC3717131",
+      "publication_date": "2013-07-06"
+    },
+    {
+      "source_id": "MONARCH-DECISION-PAPER",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767791/",
+      "retrieved_at": "2026-12-11T07:12:38+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767791/",
+      "content_type": "text/html",
+      "bytes": 243776,
+      "sha256": "3cc4b5952a6e653503c7de999925f2651897dc0b66cd4741438af54c910955a1",
+      "extension": "html",
+      "publisher": "Nucleic Acids Research / PMC",
+      "edition": "DOI 10.1093/nar/gkad1082 / PMC10767791",
+      "publication_date": "2023-11-24（在线，2024 卷期）"
+    },
+    {
+      "source_id": "MONARCH-2023-MANIFEST",
+      "url": "https://data.monarchinitiative.org/monarch-kg/2023-12-16/index.html",
+      "retrieved_at": "2026-12-11T07:14:12+08:00",
+      "status_code": 200,
+      "effective_url": "https://data.monarchinitiative.org/monarch-kg/2023-12-16/index.html",
+      "content_type": "text/html",
+      "bytes": 2510,
+      "sha256": "4b4eeb969db57108b0128519a04e42cbcf322f563e2b89d18c24906c21906c73",
+      "extension": "html",
+      "publisher": "Monarch Initiative 归档目录",
+      "edition": "monarch-kg / 2023-12-16",
+      "publication_date": "2023-12-16（目录版次）"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B85-PET-COHORT",
+      "source_id": "CLIN-PET-ORGANS",
+      "locator": "Abstract / retrospective examinations in people",
+      "nearby_text": "We retrospectively identified",
+      "interpretation": "研究回顾既有临床检查，源于同一受观察者临床影像及血糖记录。未使用实验性操作方案或人员记录。"
+    },
+    {
+      "id": "B85-PET-GLUCOSE",
+      "source_id": "CLIN-PET-ORGANS",
+      "locator": "Methods / Glycemia measurement",
+      "nearby_text": "Blood glucose levels were measured",
+      "interpretation": "独立临床血糖读数实测，用于与临床检查窗的摄取指标相联，不当作影像信号或治疗处理。"
+    },
+    {
+      "id": "B85-PET-INDEX",
+      "source_id": "CLIN-PET-ORGANS",
+      "locator": "Methods / PET data evaluation and standardization",
+      "nearby_text": "based on body weight (SUVmax)",
+      "interpretation": "器官最大标准化摄取指标按作者声明报告，其定义与另行取得的血糖值分开。该半定量代理不是完整葡萄糖代谢通量。"
+    },
+    {
+      "id": "B85-PET-ORGANSCOPE",
+      "source_id": "CLIN-PET-ORGANS",
+      "locator": "Abstract / organ-specific association endpoints",
+      "nearby_text": "organ-specific standardized uptake values (SUVs)",
+      "interpretation": "器官别摄取是区域性代谢相关指标，和血糖按研究窗口连接。正常组织端点只在该回顾性队列的适用条件下解释。"
+    },
+    {
+      "id": "B85-PET-REPROLE",
+      "source_id": "CLIN-PET-NORMAL",
+      "locator": "Abstract / Methods and result types",
+      "nearby_text": "the mean standardized uptake value of the liver, spleen, lungs",
+      "interpretation": "独立常规临床来源报告区域均值，与另一原研究的最大值形成不同指标。两者不得为合并填补而混同。"
+    },
+    {
+      "id": "B85-GRAPH-USE",
+      "source_id": "MONARCH-DECISION-PAPER",
+      "locator": "Figure 1 / Example User Interface page, recorded clinical phenotype associations",
+      "nearby_text": "Example User Interface page",
+      "interpretation": "原文实际例证是一项可查看的疾病表型关联用途。审核其来源角色，摘要示例没有证明与其他一级科学主题的联合研究结果必需把各源文件不可拆分地存为单体。"
+    },
+    {
+      "id": "B85-GRAPH-LAYERS",
+      "source_id": "MONARCH-DECISION-PAPER",
+      "locator": "The Monarch Knowledge Graph / internal representation and linkage",
+      "nearby_text": "describes diseases, phenotypes, anatomical and chemical entities, and their relationships",
+      "interpretation": "有异质主题和统一关系语义；实体类别多并不是独立的科学测量类型，也不证跨主题的推断必须依赖这个具体归档粒度。"
+    },
+    {
+      "id": "B85-GRAPH-VERSION",
+      "source_id": "MONARCH-2023-MANIFEST",
+      "locator": "2023-12-16 / file listing",
+      "nearby_text": "merged_graph_stats.yaml",
+      "interpretation": "官方日期目录可锚定一套有版本交付和独立清单。未下载后端图或统计文件，论文示例未指认在该特定版重新复现。"
+    }
+  ]
+}

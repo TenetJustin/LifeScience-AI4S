@@ -127,3 +127,6 @@
 | D-091 | 原始争议与专项回执逐项追踪 · 2026-12-11 | 18 项冲突和 23 条优先映射均保留历史、候选、复跑与待核条件。局部证据和正式科学验收分别记录。 | [争议追踪](02_taxonomy/science_review/phase03_issue_trace_next/README.md) |
 | D-092 | 评测、文献与专业科学交付 · 2026-12-11 | 按实际发行单位保留文献检索、论文内问答、独立评测和科学制品的出处与归属边界。 | [科研评测](02_taxonomy/science_review/g2_batch45/README.md) · [文献评估](11_validation/audit_reports/phase04_literature_agent_validation_next/README.md) |
 | D-093 | USDA 食品成分发行版本 · 2026-12-11 | SR28 主包、维护补丁及 SR Legacy 按发布清单分别记录，标题、权限和镜像身份按证据范围复核。 | [发行核验](11_validation/audit_reports/g2_asset_identity_batch41/README.md) |
+| D-094 | 两项重点农业映射的共同范围 · 2026-12-11 | 162 条保留有生产目标的园艺生理共同范围。178 条保留 A 轨较宽、E 轨优化条件较窄。正式分类仍待证。 | [候选续审](02_taxonomy/science_review/phase03_issue_trace_extension_next/README.md) |
+| D-095 | 食品损失与浪费的发现候选 · 2026-12-11 | 按联合国指标启动双轨候选入口，保留零售前与零售、餐饮、住户的范围，实际汇总发行仍待核。 | [食品覆盖](11_validation/audit_reports/food_sustainability_scope_next/README.md) |
+| D-096 | 数据许可在主体和档案间有差异 · 2026-12-11 | Gaia 的 ESA 与机构目录条款分别登记。两版时间线及论文版权作为独立证据，商业使用及例外需核实。 | [版本与许可](11_validation/audit_reports/g2_asset_identity_batch42/README.md) |

@@ -393,3 +393,11 @@ Phase 03 的原始 18 项冲突、12 项映射改判及 11 项待论证已逐条
 S07 追加真实科研评测与原始科学制品的编目对照。04.09 分别核对文献检索和指定论文内问答的首发评估，两者的同版第三方复跑和生命科学适用性待证。USDA SR28 与 SR Legacy 的发行、补丁、引文及权利边界分列。 [评测编目](02_taxonomy/science_review/g2_batch45/README.md) · [文献评估](11_validation/audit_reports/phase04_literature_agent_validation_next/README.md) · [档案身份](11_validation/audit_reports/g2_asset_identity_batch41/README.md)
 
 Phase 05 第 82、83 批新增 2 项限定重点补证，另有 3 项记录新增证据或明确缺口。累计 289/449，余 160，正式准入为零。G2–G5 开放。 [第 82 批](01_research/phase_05/specialist_batch82/README.md) · [第 83 批](01_research/phase_05/specialist_batch83/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch83.json) · [本轮索引](07_evidence/governance/autonomous_batch40.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH40.md)
+
+## 园艺与农业系统映射、评测外部对照及许可差异
+
+第 162 条补齐以园艺生产为目的的直接生理观察证据，第 178 条补齐管理评价、采用情况和常规监测的反例。两条均保留各自条件关系。原始重点映射中有直接局部复跑的条目由 6 个增至 8 个。食品损失与浪费依据联合国两个统计口径形成双轨发现候选。 [重点映射追踪](02_taxonomy/science_review/phase03_issue_trace_extension_next/README.md) · [园艺](02_taxonomy/science_review/horticulture_physiology_boundary_next/README.md) · [农业系统](02_taxonomy/science_review/g2_batch46/README.md) · [食品可持续](11_validation/audit_reports/food_sustainability_scope_next/README.md)
+
+04.13 对账 Pangu-Weather 原文和两项外部公开评估，保存数据年份、评测条件和实际独立性范围。Gaia 两个发行的上游 ESA 声明与机构目录许可证存在差异，按确切资产分列，商业使用和馆藏例外待证。 [外部评估](11_validation/audit_reports/phase04_independent_benchmark_validation_next/README.md) · [发行与许可](11_validation/audit_reports/g2_asset_identity_batch42/README.md)
+
+Phase 05 第 84、85 批新增 3 项限定重点补证，另有 2 项记录新增证据或明确缺口。累计 292/449，余 157，正式准入为零。G2–G5 开放。 [第 84 批](01_research/phase_05/specialist_batch84/README.md) · [第 85 批](01_research/phase_05/specialist_batch85/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch85.json) · [本轮索引](07_evidence/governance/autonomous_batch41.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH41.md)

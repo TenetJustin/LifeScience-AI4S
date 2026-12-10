@@ -294,3 +294,9 @@
 [本轮证据索引](governance/autonomous_batch40.json) · [争议追踪表](../02_taxonomy/science_review/phase03_issue_trace_next/ledger.json) · [新增专业入口](../11_validation/audit_reports/traditional_emerging_scope_extension_next/authority_receipt.json) · [评测编目原证](../02_taxonomy/science_review/g2_batch45/source_receipts.json) · [文献评估](../11_validation/audit_reports/phase04_literature_agent_validation_next/verification.json) · [食品成分发行](../11_validation/audit_reports/g2_asset_identity_batch41/source_receipts.json)
 
 [第 82 批范围原证](../01_research/phase_05/specialist_batch82/evidence_receipts.json) · [第 83 批范围原证](../01_research/phase_05/specialist_batch83/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch83.json)
+
+## 农业映射、食品可持续性及外部评估
+
+[本轮证据索引](governance/autonomous_batch41.json) · [重点映射追加回执](../02_taxonomy/science_review/phase03_issue_trace_extension_next/verification.json) · [园艺生理原证](../02_taxonomy/science_review/horticulture_physiology_boundary_next/source_receipts.json) · [农业系统原证](../02_taxonomy/science_review/g2_batch46/source_receipts.json) · [食品损失和浪费原证](../11_validation/audit_reports/food_sustainability_scope_next/source_receipts.json) · [外部评估](../11_validation/audit_reports/phase04_independent_benchmark_validation_next/verification.json) · [档案与许可](../11_validation/audit_reports/g2_asset_identity_batch42/source_receipts.json)
+
+[第 84 批范围原证](../01_research/phase_05/specialist_batch84/evidence_receipts.json) · [第 85 批范围原证](../01_research/phase_05/specialist_batch85/evidence_receipts.json) · [专业范围复算](../11_validation/audit_reports/g2_scope_coverage_batch85.json)
