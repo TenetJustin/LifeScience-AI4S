@@ -42,3 +42,5 @@
 ## 交付路线复核
 
 [国家标准与 OECD 原证复核](../11_validation/audit_reports/authority_acceptance_next/verification.json) · [WorldCover 官方参照与四腔心脏版本回执](../11_validation/asset_pilot_precheck_next/source_receipts.json) · [Phase 05 第四批原证](../01_research/phase_05/specialist_batch4/evidence_receipts.json) · [Phase 04 继承范围和补充方法来源](../11_validation/audit_reports/phase04_recovery_next/evidence.json)
+
+[S09 与映射 197 原证](../02_taxonomy/science_review/g2_batch4/source_receipts.json)保存组织评价与患者结局的来源及定位。

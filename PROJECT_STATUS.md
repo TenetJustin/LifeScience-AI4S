@@ -63,3 +63,5 @@
 本轮正式验收 01.02 和 01.05。复核留存原件、两份修改单重建结果及 OECD FORD 表 2.2 的全部 48 个代码，01.09–01.11 仍按既有范围继续。WorldCover 验证报告明确所用参照样本不会公开，固定分片仍缺经核验的独立参照。质量专项补验了派生文件谱系的错版、哈希和循环等 9 项合成用例。 [交付路线及逐项清单](08_governance/DELIVERY_ROADMAP.md) · [权威标准复核](11_validation/audit_reports/authority_acceptance_next/README.md) · [独立参照预检](11_validation/asset_pilot_precheck_next/README.md) · [溯源用例](11_validation/quality_preflight_next/README.md)
 
 Phase 05 第四批为 6 项临床候选补齐范围证据，剩余待做同级别补证的 408 项。DREQ-0303 提议将实测时序和区间统计分别登记。保留原 DREQ ID、旧药学待证项，以及正式准入状态。 [第四批逐项复核](01_research/phase_05/specialist_batch4/README.md)
+
+G2 专项复核 S09 与映射 197，确认候选树已保留独立工程细胞路径的迁移记录。五项案例支持区分组织整体、单独发布的功能结果与患者结局，映射仍需绑定实际独立数据发布。 [边界复判](02_taxonomy/science_review/g2_batch4/README.md)
