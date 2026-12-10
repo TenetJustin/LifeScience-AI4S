@@ -29,3 +29,8 @@
 ## G2 首批科学裁决
 
 [首批公开证据](g2_batch1/) 保存逐项裁决直接复查的题录、摘要、官网和规范回执。
+
+
+## 并行专项首批
+
+[医学药学回执](../01_research/phase_05/specialist_batch2/evidence_receipts.json) · [资产和试点回执](../11_validation/asset_review_batch2/source_receipts.json) · [人用与兽用范围的 FDA 回执](g2_batch2/pharmacology_sources.json)
