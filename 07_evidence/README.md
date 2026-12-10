@@ -80,3 +80,9 @@
 [科学过程仿真原证](../11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json) · [训练适用性标准和原证](../11_validation/audit_reports/ai_training_attribute_design_next/source_receipts.json) · [访问与许可属性原证](../11_validation/audit_reports/access_policy_design_next/source_receipts.json)
 
 [综合病历与组件来源](../02_taxonomy/science_review/g2_batch9/source_receipts.json) · [GEDI 与 SPRINT 发布证据](../11_validation/audit_reports/g2_asset_identity_batch9/source_receipts.json) · [第十批生态候选原证](../01_research/phase_05/specialist_batch10/evidence_receipts.json) · [第十一批临床候选原证](../01_research/phase_05/specialist_batch11/evidence_receipts.json) · [运行级数据绑定集成复验](../11_validation/audit_reports/run_bindings_integration_next/verification.json)
+
+## 实体标识与文件质量
+
+[临床与生态多模态原证](../11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json) · [权威科学实体标识](../11_validation/audit_reports/scientific_identity_design_next/identity_sources.json) · [机器字典与 Schema 复验](../11_validation/audit_reports/machine_dictionary_release_next/verification.json) · [文件完整性原始规范](../11_validation/audit_reports/file_integrity_design_next/source_receipts.json)
+
+[S05 诊断与队列原证](../02_taxonomy/science_review/g2_batch10/source_receipts.json) · [RAM 与 TRY 发布证据](../11_validation/audit_reports/g2_asset_identity_batch10/source_receipts.json) · [第十二批农业候选原证](../01_research/phase_05/specialist_batch12/evidence_receipts.json) · [第十三批临床候选原证](../01_research/phase_05/specialist_batch13/evidence_receipts.json)

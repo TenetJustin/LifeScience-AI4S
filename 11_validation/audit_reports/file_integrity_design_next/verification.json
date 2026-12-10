@@ -1,0 +1,14 @@
+{
+  "cases": {
+    "pinned_bytes_and_sha256": "verified_byte_match",
+    "same_size_different_bytes": "byte_or_digest_mismatch",
+    "declared_size_off_by_one": "byte_or_digest_mismatch",
+    "manifest_without_sha256": "pending_expected_digest_or_length",
+    "manifest_without_fixed_release": "pending_release_file_identity",
+    "invalid_digest_format": "invalid_expected_digest_or_length",
+    "unreadable_object": "local_file_unreadable",
+    "missing_local_object": "local_file_missing"
+  },
+  "synthetic_checks": 8,
+  "real_asset_files_read": 0
+}

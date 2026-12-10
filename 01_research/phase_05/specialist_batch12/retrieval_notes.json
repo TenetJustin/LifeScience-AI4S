@@ -1,0 +1,182 @@
+[
+  {
+    "source_id": "PHENO-BBCH",
+    "request_url": "https://www.openagrar.de/receive/openagrar_mods_00042351",
+    "http_status": 200,
+    "effective_url": "https://www.openagrar.de/pow-challenge?redirect_url=%2Freceive%2Fopenagrar_mods_00042351",
+    "bytes": 10856,
+    "diagnostic": "",
+    "result": "HTTP 200，页面标题 Security Check，未取得正式内容。",
+    "substitute_anchor_ids": [
+      "UPOV-APPLE-HARVEST"
+    ]
+  },
+  {
+    "source_id": "PHENO-USANPN",
+    "request_url": "https://www.usanpn.org/nn/guidelines",
+    "http_status": 404,
+    "effective_url": "https://www.usanpn.org/nn/guidelines",
+    "bytes": 18146,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "NASS-PHENO"
+    ]
+  },
+  {
+    "source_id": "FLUX-CROP-USA",
+    "request_url": "https://ameriflux.lbl.gov/sites/siteinfo/US-Ne1",
+    "http_status": 403,
+    "effective_url": "https://ameriflux.lbl.gov/sites/siteinfo/US-Ne1",
+    "bytes": 77786,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围证据。",
+    "substitute_anchor_ids": [
+      "FLUX-AGR-USNE1"
+    ]
+  },
+  {
+    "source_id": "EFSA-WELFARE",
+    "request_url": "https://www.efsa.europa.eu/en/efsajournal/pub/7993",
+    "http_status": 403,
+    "effective_url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7993",
+    "bytes": 5912,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围证据。",
+    "substitute_anchor_ids": [
+      "EFSA-WELFARE-ABM"
+    ]
+  },
+  {
+    "source_id": "WOAH-WELFARE",
+    "request_url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_aw_beef_catthe.pdf",
+    "http_status": 403,
+    "effective_url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_aw_beef_catthe.pdf",
+    "bytes": 146,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围证据。",
+    "substitute_anchor_ids": [
+      "EFSA-WELFARE-ABM"
+    ]
+  },
+  {
+    "source_id": "GRASS-NRI",
+    "request_url": "https://www.nrcs.usda.gov/resources/data-and-reports/national-resources-inventory",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/resources/data-and-reports/national-resources-inventory",
+    "bytes": 225612,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  },
+  {
+    "source_id": "EFSA-EUROPEPMC",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.2903%2Fj.efsa.2023.7993&format=json",
+    "http_status": null,
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.2903%2Fj.efsa.2023.7993&format=json",
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "请求超时，未获得源站 HTTP 状态或数据。已找到 NCBI 原文。",
+    "substitute_anchor_ids": [
+      "EFSA-WELFARE-ABM"
+    ]
+  },
+  {
+    "source_id": "GRASS-NRI-RESOURCES",
+    "request_url": "https://www.nrcs.usda.gov/resources/data-and-reports/national-resources-inventory-nri",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/resources/data-and-reports/national-resources-inventory-nri",
+    "bytes": 225612,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  },
+  {
+    "source_id": "GRASS-NRI-ONSITE",
+    "request_url": "https://www.nrcs.usda.gov/resources/data-and-reports/nri-grazing-land-on-site-data",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/resources/data-and-reports/nri-grazing-land-on-site-data",
+    "bytes": 225612,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  },
+  {
+    "source_id": "EFSA-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.2903/j.efsa.2023.7993",
+    "http_status": 200,
+    "effective_url": "https://api.crossref.org/works/10.2903/j.efsa.2023.7993",
+    "bytes": 154422,
+    "diagnostic": "",
+    "result": "HTTP 200。保留导航或书目验证用途，范围依据来自列出的直接原文。",
+    "substitute_anchor_ids": [
+      "EFSA-WELFARE-ABM"
+    ]
+  },
+  {
+    "source_id": "EFSA-PMC-ID",
+    "request_url": "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/?ids=10.2903%2Fj.efsa.2023.7993&format=json",
+    "http_status": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=10.2903%2Fj.efsa.2023.7993&format=json",
+    "bytes": 422,
+    "diagnostic": "",
+    "result": "HTTP 200。保留导航或书目验证用途，范围依据来自列出的直接原文。",
+    "substitute_anchor_ids": [
+      "EFSA-WELFARE-ABM"
+    ]
+  },
+  {
+    "source_id": "NPN-PHASE",
+    "request_url": "https://www.usanpn.org/nn/phenophases",
+    "http_status": 404,
+    "effective_url": "https://www.usanpn.org/nn/phenophases",
+    "bytes": 18146,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "NASS-PHENO"
+    ]
+  },
+  {
+    "source_id": "USDA-GRASS-IMPORTANCE",
+    "request_url": "https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/land/grazing-lands",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/land/grazing-lands",
+    "bytes": 225632,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  },
+  {
+    "source_id": "GRASS-LTAR",
+    "request_url": "https://ltar.ars.usda.gov/research/",
+    "http_status": 200,
+    "effective_url": "https://ltar.ars.usda.gov/research/",
+    "bytes": 153996,
+    "diagnostic": "",
+    "result": "HTTP 200。保留导航或书目验证用途，范围依据来自列出的直接原文。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  },
+  {
+    "source_id": "GRASS-LTAR-COMMON",
+    "request_url": "https://ltar.ars.usda.gov/research/commonexperiment/",
+    "http_status": 200,
+    "effective_url": "https://ltar.ars.usda.gov/research/commonexperiment/",
+    "bytes": 150394,
+    "diagnostic": "",
+    "result": "HTTP 200。保留导航或书目验证用途，范围依据来自列出的直接原文。",
+    "substitute_anchor_ids": [
+      "LTAR-CPER-UNIT"
+    ]
+  }
+]

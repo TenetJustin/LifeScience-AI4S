@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 18.8%（48/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 20.3%（52/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -105,3 +105,11 @@ Phase 05 第七批解释 9 项临床候选范围，按原始 ID 跨批次复算�
 07.13 的科学实体、实验与模型关联规则已通过设计范围验收。运行绑定现可从 M1 候选入口选用，原 19 项草案测试及新增 23 项集成测试通过。正式标准发布、真实运行、来源验证和动作授权继续依各自任务审查。 [可选运行绑定及验收说明](11_validation/audit_reports/run_bindings_integration_next/README.md)
 
 S18 复查综合病历母包、ICU 组件和独立急诊发行，形成六项候选预览。另核清 GEDI 2/2.1 的发布身份，以及 SPRINT 高龄分析与 BioLINCC 母包的关系，具体载荷和使用权保持待证。Phase 05 第十、十一批新增 17 项范围证据，待补由 371 降至 354，正式类型准入另行判定。 [S18 复判](02_taxonomy/science_review/g2_batch9/README.md) · [压力案例资产身份](11_validation/audit_reports/g2_asset_identity_batch9/README.md) · [逐项补证去重复核](11_validation/audit_reports/g2_scope_coverage_batch11.json)
+
+## 实体基础、字典与文件完整性
+
+04.07 多模态模型研究、07.11 科学实体标识、07.15 通用机器字典与 Schema、11.10 文件完整性机制共四项通过各自范围的验收。实体标识覆盖四类真实来源与十项规则检查。M1 从现有字典及同版增量可生成 419 条有效字段路径，跨文件引用均已核验。完整性机制在相同字节数错文件、缺摘要和错发行等合成场景分别给出结果。专业约束、正式发布与真实试点的验证继续按各自任务执行。 [多模态研究](11_validation/audit_reports/phase04_multimodal_next/README.md) · [实体标识](11_validation/audit_reports/scientific_identity_design_next/README.md) · [机器字典](11_validation/audit_reports/machine_dictionary_release_next/README.md) · [文件完整性](11_validation/audit_reports/file_integrity_design_next/README.md)
+
+S05 复判区分有病理证据的退行性病例、病因未定的遗忘型轻度认知障碍及已明确诊断的非退行病例。NACC 量表版本已定位，病例级发布身份仍待查。资产案例 RAM 已定位精确版本和公开文件元数据，TRY 已确认第 7 版发布，相关文件身份和使用权继续待证。 [S05 复判](02_taxonomy/science_review/g2_batch10/README.md) · [压力案例资产身份](11_validation/audit_reports/g2_asset_identity_batch10/README.md)
+
+Phase 05 第十二和十三批新增 14 项范围补证，剩余 340 项。农业案例区分实测小区产量与统计推定产量，临床案例中仍有两项直接证据不足。原 DREQ ID 和候选状态均保留，正式准入另行验收。 [农业补证](01_research/phase_05/specialist_batch12/README.md) · [临床补证](01_research/phase_05/specialist_batch13/README.md) · [去重复核](11_validation/audit_reports/g2_scope_coverage_batch13.json)

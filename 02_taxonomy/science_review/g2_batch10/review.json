@@ -1,0 +1,99 @@
+{
+  "baseline": "a94b822d59341980d6df68a0920a4e8435254f30",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S05",
+  "recommended_resolution": "resolve_diagnosis_and_etiology_boundary_on_candidate_patch_application",
+  "patch": "proposed_edits.json",
+  "conditions": [
+    "神经专科诊断已可靠建立时，再区分有非退行性疾病依据、临床综合征病因未定、符合神经退行性病种定义等情况。未定不是证实非退行性。",
+    "阶段或疾病定义须在实际研究范围中可定位。经过验证的临床诊断、病理和生物标志物证据保留本来等级。病种特有标准仅用于其明确范围。",
+    "已发表的病因子组不得覆盖上游多病因合集。设计中存在共病因素不自动更改主路径，取决于入组疾病定义和直接主要结果。",
+    "只交付人群患病率、量表分数或未经疾病判定的认知主诉时，按覆盖范围和研究主语分别编目。"
+  ],
+  "authority_sources": ["ALZ_CRITERIA_PMC_BIOC", "ALZ_ORG_CRITERIA", "NIA_MCI", "ICHD_MIGRAINE"],
+  "candidate_mappings": [
+    {"row": 118, "pair": ["A07.05.01", "E03.02.02.01"], "status": "conditional_same_scope"},
+    {"row": 120, "pair": ["A07.05.03", "E03.02.02.03"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S05-AD-PATH-CONFIRMED-TRAJECTORY",
+      "kind": "published_scope",
+      "sources": ["ADTRAJ_NLM_35444054", "ADTRAJ_ESEARCH", "NACC_NP_DIRECT"],
+      "scientific_scope": "disease_defined_neurology",
+      "etiology_evidence": "documented_degenerative",
+      "primary_paths": ["A07.05.03", "E03.02.02.03"],
+      "disposition": "neurodegenerative_candidate",
+      "finding": "原文限定病理支持的 AD 捐献者，分析认知和功能轨迹；脑血管疾病是明确的共病分组。该范围支持 A/E 的退行疾病候选，未覆盖全部 NACC 人群或未证实病因的认知轨迹。"
+    },
+    {
+      "id": "S05-CLINICAL-AMCI-PATHOLOGY",
+      "kind": "published_scope",
+      "sources": ["ADPATH_NLM", "ADPATH_DOI_ESEARCH", "NIA_MCI"],
+      "scientific_scope": "disease_defined_neurology",
+      "etiology_evidence": "clinical_syndrome_etiology_unresolved",
+      "primary_paths": ["A07.05.01", "E03.02.02.01"],
+      "disposition": "unresolved_etiology_candidate",
+      "finding": "论文独立识别已临床界定的遗忘型 MCI 研究组，并报告多种病理及多数 MCI 组不满足当时 AD 病理标准。主判对象为该 MCI 科学问题，不把合并病理或对照组的 AD 诊断扩展至全部病例。"
+    },
+    {
+      "id": "S05-ARMR-MIGRAINE-CLINICAL",
+      "kind": "published_scope",
+      "sources": ["ARMR_CROSSREF", "ICHD_MIGRAINE"],
+      "scientific_scope": "disease_defined_neurology",
+      "etiology_evidence": "documented_nondegenerative",
+      "primary_paths": ["A07.05.01", "E03.02.02.01"],
+      "disposition": "nondegenerative_candidate",
+      "finding": "ARMR 论文中按专科医生记录的 ICHD 偏头痛诊断界定的头痛问题，属于明确的非退行性临床神经范围。原文亦涉及其他头痛和资料类型，本次不把该病例结果当作独立发行数据。"
+    },
+    {
+      "id": "S05-HCAP-ALL-CAUSE-COGNITIVE-PREVALENCE",
+      "kind": "published_scope",
+      "sources": ["HCAP_NLM", "NIA_MCI"],
+      "scientific_scope": "weighted_population_prevalence",
+      "etiology_evidence": "clinical_syndrome_etiology_unresolved",
+      "primary_paths": ["A07.09.01", "E03.05.01.01"],
+      "disposition": "population_prevalence_candidate",
+      "finding": "2016 HRS-HCAP 论文的主要结论是加权的美国人群 MCI 与痴呆患病率。按人群发生分布归类，不能将综合分类推定为 AD 或已确诊的非退行性神经疾病。"
+    },
+    {
+      "id": "S05-NACC-NP-PROGRAM",
+      "kind": "repository_documentation",
+      "sources": ["NACC_NP_DIRECT", "NACC_NP_V11_DOC"],
+      "scientific_scope": "mixed_or_unbound_repository_scope",
+      "etiology_evidence": "mixed_or_unbound",
+      "primary_paths": [],
+      "disposition": "hold_asset_scope",
+      "finding": "NACC NP 公开说明证实为 UDS、MDS 等参与者的标准化神经病理资料，具体可申请。公开 NP 表单 v11 文档无法固定整个历史数据快照、单一病因或源于哪一具体分组。"
+    },
+    {
+      "id": "S05-SCORE-WITHOUT-DIAGNOSIS",
+      "kind": "synthetic_boundary_fixture",
+      "sources": [],
+      "scientific_scope": "symptom_only",
+      "etiology_evidence": "not_assessed",
+      "primary_paths": [],
+      "disposition": "hold_no_clinical_definition",
+      "finding": "只有匿名认知任务得分和抱怨，缺少可定位的临床病种或综合征判定。两条临床叶保持未定。"
+    },
+    {
+      "id": "S05-BIOMARKER-FIELD-NO-ATTRIBUTION",
+      "kind": "synthetic_boundary_fixture",
+      "sources": [],
+      "scientific_scope": "symptom_only",
+      "etiology_evidence": "not_assessed",
+      "primary_paths": [],
+      "disposition": "hold_no_clinical_definition",
+      "finding": "记录存在一个生物标志物字段但没有界定适用疾病、分组关系与解释标准。字段存在不能替代病因证据。"
+    }
+  ],
+  "unresolved": [
+    "NACC 个案数据版本、权限和相应的原病因组提取仍需明确授权与具体发布。NP 表单 v11 不当作版本化病人数据。",
+    "原文摘要限定证据范围，未从真实人群案例推断数据病例个体、样本许可或临床诊断。",
+    "拟议前后值等待主线核查应用。神经科其他病种、精神和神经退行交叉仍须定向验证。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

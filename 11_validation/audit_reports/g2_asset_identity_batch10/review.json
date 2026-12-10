@@ -1,0 +1,52 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "a94b822d59341980d6df68a0920a4e8435254f30",
+  "scope": "public_metadata_and_distribution_headers_only",
+  "cases": {
+    "P03-26": {
+      "asset": "RAM Legacy Stock Assessment Database v4.66",
+      "maintainer_label": "4.66-assessment-only",
+      "release_date": "2024-11-06",
+      "version": "v4.66",
+      "doi": "10.5281/zenodo.14043031",
+      "concept_doi": "10.5281/zenodo.14043030",
+      "record_revision": 4,
+      "published_license": "CC-BY-4.0",
+      "scientific_unit": "受商业开发海洋种群的资源评估记录。维持种群、评估及时间序列的来源关系。",
+      "indicative_fields": ["SSB", "F", "survB", "TAC"],
+      "limitations": "官方术语表支持语义，未核实选定 ZIP 的内表、指标覆盖、文件实际散列与具体使用适用性。",
+      "archive": {
+        "file": "RAMLDB v4.66.zip",
+        "registered_bytes": 111883889,
+        "registered_checksum": "md5:ed6d7cd3f7da1fdcbc60015c3d65014b",
+        "anonymous_head_status": 200,
+        "checksum_actually_calculated": false
+      },
+      "candidate_a": "A08.07.03",
+      "candidate_e": "E04.03.02.02",
+      "disposition": "exact_release_and_distribution_header_confirmed_no_admission"
+    },
+    "P03-27": {
+      "asset": "TRY Plant Trait Database Version 7",
+      "maintainer_release": "7",
+      "release_date": "2026-09-04",
+      "maintainer_reported_trait_records": 22860407,
+      "maintainer_reported_taxa": 306701,
+      "maintainer_v7_taxonomic_backbone": "GBIF",
+      "legacy_database_page_version": "6",
+      "legacy_database_page_taxonomic_backbone": "World Flora Online",
+      "scientific_unit": "来自供稿数据集的植物性状记录，可按性状、种或原数据集组合申请。研究设计、测量条件和原始/计算值关系仍需读取目标交付来核验。",
+      "rights_model": "IPG 指明公开记录默认 CC BY 4.0，受限或禁运记录须按保管者条件使用。公共登记和来源引证的许可不能自动覆盖具体申请记录。",
+      "access_model": "数据探索页面用于预备，按范围提取需注册申请。File Archive 是独立的互补发布渠道。",
+      "specific_v7_download_record": null,
+      "specific_v7_dataset_doi": null,
+      "selected_record_level_rights": null,
+      "candidate_a": "A06.01.03",
+      "candidate_e": "E02.01.01.03",
+      "disposition": "v7_release_confirmed_scope_and_record_rights_open"
+    }
+  },
+  "data_payload_downloaded": false,
+  "formal_admission": false,
+  "g2_approved": false
+}
