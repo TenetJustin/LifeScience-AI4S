@@ -1,0 +1,102 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "task": "04.14",
+  "recommendation": "partial",
+  "witnesses_replayed": 23,
+  "role_table": {
+    "cases": 6,
+    "inherited_map_ids_by_case": {
+      "R03": "P04-MAP-04",
+      "R05": "P04-MAP-02",
+      "R06": "P04-MAP-07"
+    },
+    "filled_fields_by_role": {
+      "direct_observation_role": 3,
+      "training_family": 3,
+      "exact_training_release": 0,
+      "verified_training_membership": 0,
+      "test_window": 1,
+      "evaluation_reference": 5,
+      "train_test_source_relation": 2,
+      "independent_reference_verified": 0,
+      "inference_product": 4
+    },
+    "explicit_null_fields_by_role": {
+      "direct_observation_role": 3,
+      "training_family": 3,
+      "exact_training_release": 6,
+      "verified_training_membership": 6,
+      "test_window": 5,
+      "evaluation_reference": 1,
+      "train_test_source_relation": 4,
+      "independent_reference_verified": 6,
+      "inference_product": 2
+    },
+    "null_role_names_by_case": {
+      "R01": [
+        "direct_observation_role",
+        "exact_training_release",
+        "independent_reference_verified",
+        "verified_training_membership"
+      ],
+      "R02": [
+        "direct_observation_role",
+        "exact_training_release",
+        "independent_reference_verified",
+        "test_window",
+        "train_test_source_relation",
+        "training_family",
+        "verified_training_membership"
+      ],
+      "R03": [
+        "exact_training_release",
+        "independent_reference_verified",
+        "inference_product",
+        "test_window",
+        "train_test_source_relation",
+        "training_family",
+        "verified_training_membership"
+      ],
+      "R04": [
+        "exact_training_release",
+        "independent_reference_verified",
+        "inference_product",
+        "test_window",
+        "verified_training_membership"
+      ],
+      "R05": [
+        "evaluation_reference",
+        "exact_training_release",
+        "independent_reference_verified",
+        "test_window",
+        "train_test_source_relation",
+        "verified_training_membership"
+      ],
+      "R06": [
+        "direct_observation_role",
+        "exact_training_release",
+        "independent_reference_verified",
+        "test_window",
+        "train_test_source_relation",
+        "training_family",
+        "verified_training_membership"
+      ]
+    }
+  },
+  "evidence_boundary_checks": {
+    "author_reported_gencast_test_year": 2019,
+    "worldcover_reference_year_excluded_from_test_window": 2021,
+    "worldcover_fixed_tile_reference_verified": false,
+    "clinical_study_publication_year_excluded_from_test_window": 2018,
+    "known_mimic_catalogue_version_not_bound_to_run": "2.1.0",
+    "known_treesatai_archive_version_not_bound_to_run": "1.0.1",
+    "new_synthetic_or_empirical_examples": 0
+  },
+  "scope_counts": {
+    "new_network_requests": 0,
+    "new_empirical_examples": 0,
+    "payloads_read": 0,
+    "model_runs": 0,
+    "admissions": 0
+  }
+}

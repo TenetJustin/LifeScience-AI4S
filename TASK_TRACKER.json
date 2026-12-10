@@ -1032,7 +1032,10 @@
       "outputs": [
         "02_taxonomy/phase_03/review/stress_cases.json",
         "02_taxonomy/phase_03/review/conflict_register.json",
-        "02_taxonomy/phase_03/review/crosswalk.json"
+        "02_taxonomy/phase_03/review/crosswalk.json",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/README.md",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verify.py"
       ],
       "evidence_ids": [
         "P03-STRESS-29",
@@ -1320,7 +1323,12 @@
         "11_validation/audit_reports/phase04_mapping_next/README.md",
         "11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json",
         "11_validation/audit_reports/phase04_mapping_next/verification.json",
-        "11_validation/audit_reports/phase04_mapping_next/negative_verification.json"
+        "11_validation/audit_reports/phase04_mapping_next/negative_verification.json",
+        "11_validation/audit_reports/phase04_model_data_role_next/EXECUTION.md",
+        "11_validation/audit_reports/phase04_model_data_role_next/README.md",
+        "11_validation/audit_reports/phase04_model_data_role_next/matrix.json",
+        "11_validation/audit_reports/phase04_model_data_role_next/replay.py",
+        "11_validation/audit_reports/phase04_model_data_role_next/replay_receipt.json"
       ],
       "evidence_ids": []
     },
@@ -3287,10 +3295,16 @@
       "title": "检查同级分类依据是否一致",
       "owner": "GPT",
       "phase": "14",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/sibling_criteria_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/sibling_criteria_next/README.md",
+        "11_validation/audit_reports/sibling_criteria_next/cases.json",
+        "11_validation/audit_reports/sibling_criteria_next/families.json",
+        "11_validation/audit_reports/sibling_criteria_next/verification.json",
+        "11_validation/audit_reports/sibling_criteria_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -3298,10 +3312,14 @@
       "title": "检查不同分支之间的交叉与重复",
       "owner": "GPT + Codex",
       "phase": "14",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "02_taxonomy/science_review/ecology_release_boundaries_next/README.md",
+      "outputs": [
+        "02_taxonomy/science_review/ecology_release_boundaries_next/README.md",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verify.py"
+      ],
       "evidence_ids": []
     },
     {
@@ -4195,7 +4213,9 @@
         "02_taxonomy/science_review/g2_batch26/verification.json",
         "02_taxonomy/science_review/g2_batch27/verification.json",
         "02_taxonomy/science_review/g2_batch28/verification.json",
-        "02_taxonomy/science_review/g2_batch29/verification.json"
+        "02_taxonomy/science_review/g2_batch29/verification.json",
+        "02_taxonomy/science_review/g2_batch30/verification.json",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json"
       ]
     },
     {
@@ -4233,7 +4253,9 @@
         "02_taxonomy/science_review/g2_batch26/verification.json",
         "02_taxonomy/science_review/g2_batch27/verification.json",
         "02_taxonomy/science_review/g2_batch28/verification.json",
-        "02_taxonomy/science_review/g2_batch29/verification.json"
+        "02_taxonomy/science_review/g2_batch29/verification.json",
+        "02_taxonomy/science_review/g2_batch30/verification.json",
+        "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json"
       ]
     },
     {
@@ -4262,7 +4284,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch22/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch23/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch24/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch25/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch25/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch26/verification.json"
       ]
     },
     {
@@ -4297,7 +4320,8 @@
         "11_validation/audit_reports/g2_scope_coverage_batch45.json",
         "11_validation/audit_reports/g2_scope_coverage_batch47.json",
         "11_validation/audit_reports/g2_scope_coverage_batch49.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch51.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch51.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch53.json"
       ]
     },
     {
@@ -4834,6 +4858,25 @@
       "phase05_remaining_scope_reviews": 209,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch51.json",
       "evidence_index": "07_evidence/governance/autonomous_batch24.json"
+    },
+    "twenty_fifth_goal_continuation": {
+      "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+      "completed_task_ids": [],
+      "partial_task_ids": [
+        "03.10",
+        "04.14",
+        "14.05",
+        "14.06"
+      ],
+      "ecology_release_boundary_review": "02_taxonomy/science_review/ecology_release_boundaries_next/verification.json",
+      "sibling_criteria_review": "11_validation/audit_reports/sibling_criteria_next/verification.json",
+      "model_data_role_review": "11_validation/audit_reports/phase04_model_data_role_next/replay_receipt.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch30/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch26/verification.json",
+      "new_phase05_scope_reviews": 3,
+      "phase05_remaining_scope_reviews": 206,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch53.json",
+      "evidence_index": "07_evidence/governance/autonomous_batch25.json"
     }
   }
 }

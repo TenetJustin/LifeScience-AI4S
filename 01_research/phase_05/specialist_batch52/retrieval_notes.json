@@ -1,0 +1,206 @@
+[
+  {
+    "source_id": "NATURAL-EMBRYO-FOSSIL-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=embryo+fossils+developmental+cell+lineage+cleavage+exact+cells+division+fossil+early+red+algae+Doushantuo+Megasphaera+fossil+eukaryotic+cells&rows=5&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=embryo+fossils+developmental+cell+lineage+cleavage+exact+cells+division+fossil+early+red+algae+Doushantuo+Megasphaera+fossil+eukaryotic+cells&rows=5&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 682,
+    "diagnostic": "",
+    "result": "限定题录的最初结果不符合自然化石局部推断，以原出版正文为准。",
+    "substitute_anchor_ids": [
+      "B52-FILAMENT-OBS"
+    ]
+  },
+  {
+    "source_id": "NEXUS-ASSESSMENT-OFFICIAL",
+    "request_url": "https://www.ipbes.net/nexus-assessment",
+    "effective_url": "https://www.ipbes.net/nexus-assessment",
+    "http_status": 403,
+    "bytes": 4830,
+    "diagnostic": "",
+    "result": "出版网站 403，未读取候选综合图谱研究。",
+    "substitute_anchor_ids": [
+      "B52-FILAMENT-VOUCHER"
+    ]
+  },
+  {
+    "source_id": "NEXUS-ASSESSMENT-DATACITE",
+    "request_url": "https://api.datacite.org/dois?query=titles.title:%22nexus%20assessment%22&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title:%22nexus%20assessment%22&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 23716,
+    "diagnostic": "",
+    "result": "限定检索未命中拟追踪的同一科学图谱发布，未增加其他候选。",
+    "substitute_anchor_ids": [
+      "B52-FILAMENT-VOUCHER"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-EMBRYO-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1126%2Fscience.1209537%22%5Bdoi%5D+OR+%2210.1126%2Fscience.1212278%22%5Bdoi%5D+OR+%2210.1126%2Fscience.1133129%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1126%2Fscience.1209537%22%5Bdoi%5D+OR+%2210.1126%2Fscience.1212278%22%5Bdoi%5D+OR+%2210.1126%2Fscience.1133129%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 438,
+    "diagnostic": "",
+    "result": "初始 DOI 组全文索引无匹配，改查明确研究题名。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-CLEAVAGE-FULLTEXT-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28Doushantuo+OR+Megasphaera%29+AND+%28TITLE_ABS%3Acleavage+OR+TITLE_ABS%3A%22cell+division%22%29&format=json&pageSize=7",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28Doushantuo+OR+Megasphaera%29+AND+%28TITLE_ABS%3Acleavage+OR+TITLE_ABS%3A%22cell+division%22%29&format=json&pageSize=7",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "题录超时，通过可定位作者摘要与独立 DOI 复跑。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "NEXUS-WEB-ZENODO-SEARCH-ID",
+    "request_url": "https://zenodo.org/api/records?q=title%3A%22Nexus%20Assessment%22%20AND%20metadata.creators.person_or_org.name%3AIPBES&size=5",
+    "effective_url": "https://zenodo.org/api/records?q=title%3A%22Nexus%20Assessment%22%20AND%20metadata.creators.person_or_org.name%3AIPBES&size=5",
+    "http_status": 200,
+    "bytes": 5537,
+    "diagnostic": "",
+    "result": "结果是专项术语表，缺本批待核科学图谱资产证据。",
+    "substitute_anchor_ids": [
+      "B52-FILAMENT-VOUCHER"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-EXACT-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=The+developmental+biology+of+Caveasphaera+a+fossil+from+the+Ediacaran&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=The+developmental+biology+of+Caveasphaera+a+fossil+from+the+Ediacaran&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 600,
+    "diagnostic": "",
+    "result": "书目结果未给目标原件，继续以作者摘要身份核查。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "MEGASPHAERA-PRIMARY-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.title=Cellular+differentiation+and+germ-soma+separation+in+Ediacaran+animal+embryo-like+fossils+Megasphaera&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Cellular+differentiation+and+germ-soma+separation+in+Ediacaran+animal+embryo-like+fossils+Megasphaera&rows=3&select=DOI%2Ctitle",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "关键词检索被限流，改用近邻准确 DOI 的原作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-MEGACLONOPHYCUS-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-PMC-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ACaveasphaera&format=json&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ACaveasphaera&format=json&pageSize=5",
+    "http_status": 200,
+    "bytes": 972,
+    "diagnostic": "",
+    "result": "精确题录定位 PMID 31786065，正式引用实际已读作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-CROSSREF-EXACT",
+    "request_url": "https://api.crossref.org/works/10.1016/j.cub.2019.10.057",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.cub.2019.10.057",
+    "http_status": 200,
+    "bytes": 22278,
+    "diagnostic": "",
+    "result": "注册书目确认论文 DOI，未提供作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-OPEN-PUBLISHER",
+    "request_url": "https://www.cell.com/current-biology/fulltext/S0960-9822(19)31343-5",
+    "effective_url": "https://www.cell.com/current-biology/fulltext/S0960-9822(19)31343-5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "出版入口在连接隧道层被拒绝，未读取全文。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "MEGACLONOPHYCUS-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1098%2Frsbl.2025.0592%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1098%2Frsbl.2025.0592%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 351,
+    "diagnostic": "",
+    "result": "PMC 精确 DOI 全文索引零匹配。",
+    "substitute_anchor_ids": [
+      "B52-MEGACLONOPHYCUS-STAGES"
+    ]
+  },
+  {
+    "source_id": "MEGACLONOPHYCUS-PUBLISHER",
+    "request_url": "https://royalsocietypublishing.org/doi/10.1098/rsbl.2025.0592",
+    "effective_url": "https://royalsocietypublishing.org/doi/10.1098/rsbl.2025.0592",
+    "http_status": 403,
+    "bytes": 5888,
+    "diagnostic": "",
+    "result": "正式出版入口返回 403，以下引用作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-MEGACLONOPHYCUS-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-PUBMED-AUTHOR-ABSTRACT",
+    "request_url": "https://pubmed.ncbi.nlm.nih.gov/31786065/",
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/31786065/",
+    "http_status": 203,
+    "bytes": 5590,
+    "diagnostic": "",
+    "result": "公开页面返回 203，未作为有效原证，后来用 NCBI XML 实际阅读同作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-BRISTOL-REPOSITORY",
+    "request_url": "https://research-information.bris.ac.uk/en/publications/the-early-ediacaran-caveasphaera-foreshadows-the-evolutionary-orig",
+    "effective_url": "https://research-information.bris.ac.uk/en/publications/the-early-ediacaran-caveasphaera-foreshadows-the-evolutionary-orig",
+    "http_status": 403,
+    "bytes": 6155,
+    "diagnostic": "",
+    "result": "院校备选入口返回 403，无全文。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-DOI-REDIRECT",
+    "request_url": "https://doi.org/10.1016/j.cub.2019.10.057",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0960982219314290",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "DOI 跳转在连接隧道层被拒绝，无全文。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  },
+  {
+    "source_id": "CAVEASPHAERA-AUTHOR-CORE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31786065+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31786065+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "Europe PMC 备用检索超时，NCBI XML 已取得同 DOI 原作者摘要。",
+    "substitute_anchor_ids": [
+      "B52-CAVEASPHAERA-STAGES"
+    ]
+  }
+]

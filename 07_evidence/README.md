@@ -198,3 +198,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch24.json) · [G2 及后续关卡复评](../11_validation/audit_reports/governance/g2_readiness_next/verification.json) · [第 85 条古生物范围原证](../02_taxonomy/science_review/g2_batch29/source_receipts.json) · [WCVP 与 GWDD 精确发行](../11_validation/audit_reports/g2_asset_identity_batch25/source_receipts.json)
 
 [第 50 批范围原证](../01_research/phase_05/specialist_batch50/evidence_receipts.json) · [第 51 批范围原证](../01_research/phase_05/specialist_batch51/evidence_receipts.json) · [科研文献证据核审](../11_validation/audit_reports/phase04_agent_evidence_next/evidence.json) · [机器可读成果预检](../13_deliverables/machine_readable/research_package_preflight/verification.json)
+
+## 相邻生态范围、独立发行与同级标准
+
+[本轮证据索引及回执哈希](governance/autonomous_batch25.json) · [第 82、83 条边界原证](../02_taxonomy/science_review/g2_batch30/source_receipts.json) · [生态交付联合复核](../02_taxonomy/science_review/ecology_release_boundaries_next/verification.json) · [古生态组件与合集](../11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json)
+
+[第 52 批范围原证](../01_research/phase_05/specialist_batch52/evidence_receipts.json) · [第 53 批范围原证](../01_research/phase_05/specialist_batch53/evidence_receipts.json) · [同级依据复查](../11_validation/audit_reports/sibling_criteria_next/verification.json) · [模型数据角色复查](../11_validation/audit_reports/phase04_model_data_role_next/replay_receipt.json)

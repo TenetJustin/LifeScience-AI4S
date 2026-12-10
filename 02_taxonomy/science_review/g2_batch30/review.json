@@ -1,0 +1,220 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "mapping_rows": [
+    82,
+    83
+  ],
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mappings": {
+    "82": {
+      "row": 82,
+      "a": "A06.01.01",
+      "e": "E02.01.01.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "鉴定与分类单元及证据；系统发育推断和识别模型评测另编。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "采用可追溯的观察特征鉴定生物、组织名称和分类单元。",
+          "candidate_inclusion": "采用可追溯的观察特征鉴定生物、组织名称和分类单元。",
+          "candidate_exclusion": "以分布过程、环境驱动、自然选择或生产性能为主要结果。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A06.01",
+          "A06",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "采用可追溯的观察特征鉴定生物、组织名称和分类单元。",
+          "candidate_inclusion": "采用可追溯的观察特征鉴定生物、组织名称和分类单元。",
+          "candidate_exclusion": "以人工育种或药物研究为主、图像识别方法的独立成绩。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E02.01.01",
+          "E02.01",
+          "E02",
+          "E-ROOT"
+        ]
+      }
+    },
+    "83": {
+      "row": 83,
+      "a": "A06.01.02",
+      "e": "E02.01.01.02",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "系统树及亲缘关系；以检验演化机制为主的派生资产另编。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "生物演化谱系、世系分化和亲缘关系的辨识。",
+          "candidate_inclusion": "生物演化谱系、世系分化和亲缘关系的辨识。",
+          "candidate_exclusion": "以分布过程、环境驱动、自然选择或生产性能为主要结果。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A06.01",
+          "A06",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "生物演化谱系、世系分化和亲缘关系的辨识。",
+          "candidate_inclusion": "生物演化谱系、世系分化和亲缘关系的辨识。",
+          "candidate_exclusion": "以人工育种或药物研究为主、图像识别方法的独立成绩。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E02.01.01",
+          "E02.01",
+          "E02",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "FELID_REDETERMINATION_V1",
+      "purpose": "documented_morphological_reidentification",
+      "doi": "10.6084/m9.figshare.32946590.v1",
+      "version": 1,
+      "paths": [
+        "A06.01.01",
+        "E02.01.01.01"
+      ],
+      "source_ids": [
+        "FELID_REIDENT_FIGSHARE",
+        "FELID_REIDENT_DOI"
+      ],
+      "role_limit": "研究补充发布聚焦标本形态复核和身份。未逐件裁定；古生物历史角色允许参见，不由年代本身改变主交付。"
+    },
+    {
+      "id": "MORPHOBANK_MATRIX_X30433",
+      "purpose": "character_matrix_input",
+      "doi": "10.7934/x30433",
+      "version": null,
+      "project_doi": "10.7934/p5663",
+      "paths": [],
+      "source_ids": [
+        "MORPHOBANK_X30433",
+        "MORPHOBANK_PROJECT5663"
+      ],
+      "role_limit": "项目和矩阵各有记录；矩阵本身不直接交付拓扑。没有从题名恢复推断树或标本认定。"
+    },
+    {
+      "id": "DINO_REFERENCE_TREE_V1",
+      "purpose": "reference_tree_for_mapping",
+      "doi": "10.6084/m9.figshare.9852974.v1",
+      "version": 1,
+      "paths": [
+        "A06.01.02",
+        "E02.01.01.02"
+      ],
+      "source_ids": [
+        "DINO_TREE_FIGSHARE",
+        "DINO_TREE_DOI"
+      ],
+      "role_limit": "独立交付的参考树可以作为第83条局部候选。题录支持引用树角色，未证明该页面所述项目重新生成关系。"
+    },
+    {
+      "id": "DINO_TOPOLOGY_HYPOTHESES_V5",
+      "purpose": "organismal_relationship_comparison",
+      "doi": "10.5281/zenodo.7979718",
+      "version": "v5",
+      "paths": [
+        "A06.01.02",
+        "E02.01.01.02"
+      ],
+      "source_ids": [
+        "DINO_SUPPORT_DOI",
+        "DINO_SUPPORT_NATIVE"
+      ],
+      "role_limit": "直接检验自然类群备选关系，区别于一般识别精度评分。作者承认存在冲突，不能把比较研究当作确证唯一树。"
+    },
+    {
+      "id": "ICZN_ARTICLE72_NOMENCLATURE",
+      "purpose": "nomenclatural_standard",
+      "doi": null,
+      "version": "Article 72",
+      "paths": [],
+      "source_ids": [
+        "ICZN_TYPE"
+      ],
+      "role_limit": "命名法规用于核查名称承载关系。在没有具体认定记录时，该法规是依据条款而不是标本分类数据。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "SUPPORTED_SPECIMEN_REDETERMINATION",
+      "role": "specimen_diagnosis",
+      "fixed": true,
+      "expected": "row82_candidate"
+    },
+    {
+      "id": "TREE_DIRECTLY_RELEASED_AS_REFERENCE",
+      "role": "reference_tree",
+      "fixed": true,
+      "expected": "row83_candidate_reference_only"
+    },
+    {
+      "id": "INFERRED_ALTERNATIVES_REPORTED",
+      "role": "relationship_comparison",
+      "fixed": true,
+      "expected": "row83_candidate_with_uncertainty"
+    },
+    {
+      "id": "MATRIX_WITH_PHYLOGENY_IN_TITLE",
+      "role": "matrix_only",
+      "fixed": true,
+      "expected": "input_matrix_only"
+    },
+    {
+      "id": "METHOD_TAXON_ID_SCORE",
+      "role": "recognition_benchmark",
+      "fixed": true,
+      "expected": "separate_method_evaluation"
+    },
+    {
+      "id": "NAME_BEARING_TYPE_RULE",
+      "role": "nomenclatural_standard",
+      "fixed": true,
+      "expected": "separate_standard"
+    },
+    {
+      "id": "ARCHIVE_RELATES_DIAGNOSIS_AND_TREE",
+      "role": "multiple_core_roles",
+      "fixed": true,
+      "expected": "hold_or_split_at_deliverable"
+    },
+    {
+      "id": "NO_INDEPENDENT_TREE_RELEASE",
+      "role": "reference_tree",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "open": [
+    "没有核标本、性状变量、拓扑文件或数值；各科学角色由独立登记和作者发行说明支持。",
+    "现有材料无法确认某条特定树枝、演化机制、网站所述的全部分类修订或自动识别结果。",
+    "证据只覆盖固定版本的非分子形态案例，其他技术和数据类型未核。"
+  ]
+}

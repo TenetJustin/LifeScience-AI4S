@@ -267,3 +267,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 04.09 与 16.09 部分完成。已核科研文献检索、引用定位、来源支持和人工复核边界，12 个合成用例用于验证判据。机器可读预检对照 31 份既有研究文件的路径、版本、摘要与可读性，并复跑拓扑和元数据字典验证。正式发布与科学关卡依原标准判定。 [文献证据核审](11_validation/audit_reports/phase04_agent_evidence_next/README.md) · [机器预检](13_deliverables/machine_readable/research_package_preflight/README.md)
 
 第 85 条保持条件同范围候选，复核化石出现、古花粉计数、相对组成和年代参照各自发行。WCVP 固定历史导入与当前来源地址的摘要有差异，GWDD v2.2 的物种汇总附件已独立定位。Phase 05 第 50、51 批新增 1、2 项重点范围证据，累计 240/449，余 209，正式准入为零。 [第 85 条复核](02_taxonomy/science_review/g2_batch29/README.md) · [发行复核](11_validation/audit_reports/g2_asset_identity_batch25/README.md) · [第 50 批](01_research/phase_05/specialist_batch50/README.md) · [第 51 批](01_research/phase_05/specialist_batch51/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch51.json) · [本轮证据索引](07_evidence/governance/autonomous_batch24.json)
+
+## 相邻科学边界和实际数据角色
+
+14.05、14.06 部分完成。全量 A/E 候选树按直接父节点重算 196 个可比较组、962 个兄弟节点对，区分字符串指标与科学原则混杂。生态交付联合复核回查 16 条记录、15 个 DOI。Salish v1 作为一个发行保留两个竞争范围，古花粉计数、相对组成和定年参照分别保存。03.10 同步加入上述实际交付边界。 [同级依据](11_validation/audit_reports/sibling_criteria_next/README.md) · [生态范围联合复核](02_taxonomy/science_review/ecology_release_boundaries_next/README.md)
+
+第 82、83 条按形态鉴定、分类订正、矩阵输入与推断关系的交付角色分别取证。Neogene 1.0 公开清单将化石出现与年龄出处分开，PANGAEA 三件发行各自定位数据文件，并核对与合集的登记关系。04.14 补充六项模型与科学问题的数据角色，分开直接观测、训练发行、测试窗口和独立参照。 [第 82、83 条复核](02_taxonomy/science_review/g2_batch30/README.md) · [发行核验](11_validation/audit_reports/g2_asset_identity_batch26/README.md) · [模型数据角色](11_validation/audit_reports/phase04_model_data_role_next/README.md)
+
+本轮 Phase 05 第 52、53 批新增 1、2 项范围证据，跨批累计 243/449，余 206。正式准入为零，G2–G5 开放。 [第 52 批](01_research/phase_05/specialist_batch52/README.md) · [第 53 批](01_research/phase_05/specialist_batch53/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch53.json) · [本轮证据索引](07_evidence/governance/autonomous_batch25.json)

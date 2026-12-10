@@ -1,0 +1,48 @@
+[
+  {
+    "source_id": "CYCLE-LEIOMYOMA-DOI",
+    "url": "https://doi.org/10.1016/s0002-9378(89)80046-8",
+    "retrieved_at": "2026-12-10T20:27:26+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "出版方原链接在网络隧道返回 HTTP 403。使用同 DOI 原论文正式摘要，核实视野分母和临床分组。",
+    "substitute_anchor_ids": [
+      "MITOSIS-UNIT",
+      "MITOSIS-PHASE"
+    ]
+  },
+  {
+    "source_id": "CYCLE-ENDOMETRIUM-TITLE",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=TITLE%3A%22Proliferation%20kinetics%20of%20human%20endometrium%20during%20the%20normal%20menstrual%20cycle%22",
+    "retrieved_at": "2026-12-10T20:27:58+00:00",
+    "error": "The read operation timed out",
+    "result": "备选题录索引读取超时。对应替代原证直接给形态计数，无需用增殖标记代替。",
+    "substitute_anchor_ids": [
+      "MITOSIS-TISSUE",
+      "MITOSIS-UNIT"
+    ]
+  },
+  {
+    "source_id": "EMBRYO-ZF-PUBLISHER",
+    "url": "https://doi.org/10.1002/aja.1002030302",
+    "retrieved_at": "2026-12-10T20:27:58+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原发表期刊入口 HTTP 403。采用正式摘要及作者授权的图注和标准时间段落，核实版本。",
+    "substitute_anchor_ids": [
+      "ZF-STAGES",
+      "ZF-YEAR-CHECK",
+      "ZF-FIGURE"
+    ]
+  },
+  {
+    "source_id": "EMBRYO-HERRING-DOI",
+    "url": "https://doi.org/10.5657/kfas.2015.0362",
+    "retrieved_at": "2026-12-10T20:27:26+00:00",
+    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>",
+    "result": "另一自然发育论文的网络隧道返回 HTTP 502。已核原证范围限普通斑马鱼早期阶段。",
+    "substitute_anchor_ids": [
+      "ZF-TIME-REFERENCE",
+      "ZF-FIGURE"
+    ]
+  }
+]

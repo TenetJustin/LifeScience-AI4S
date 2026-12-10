@@ -1,0 +1,82 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "capture_scope": "Public natural-fossil documentary evidence only; one open original and two deposited author abstracts.",
+  "sources": [
+    {
+      "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000735",
+      "effective_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000735",
+      "retrieved_at": "2026-12-10T20:27:11+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "status_code": 200,
+      "bytes": 417373,
+      "sha256": "ac831d4cb9521c65ee88c80c046a87d47c8588a939a0627331047a758a7df91e",
+      "extension": "html",
+      "edition": "PLOS Biology 15:e2000735 (2017), DOI 10.1371/journal.pbio.2000735, publisher version of record",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CAVEASPHAERA-NCBI-AUTHOR-XML",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31786065&retmode=xml",
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31786065&retmode=xml",
+      "retrieved_at": "2026-12-10T20:29:38+00:00",
+      "content_type": "text/xml; charset=UTF-8",
+      "status_code": 200,
+      "bytes": 8451,
+      "sha256": "aaf0316b9eb461d9f227a32c483a6f78bcea59670cfe7ed08c5157f1dfc235b6",
+      "extension": "xml",
+      "edition": "Current Biology 29 (2019), DOI 10.1016/j.cub.2019.10.057, PMID 31786065, deposited author abstract only",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "MEGACLONOPHYCUS-EUROPE-PMC-CORE",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098%2Frsbl.2025.0592&format=json&resultType=core&pageSize=1",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098%2Frsbl.2025.0592&format=json&resultType=core&pageSize=1",
+      "retrieved_at": "2026-12-10T20:29:38+00:00",
+      "content_type": "application/json;charset=UTF-8",
+      "status_code": 200,
+      "bytes": 6411,
+      "sha256": "cf184c7e973931c9f8bbe5fb392155b27c2880ffdf30c8eea5a024d852f900a2",
+      "extension": "json",
+      "edition": "Biology Letters (2026), DOI 10.1098/rsbl.2025.0592, PMID 41818797, indexed author abstract only",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B52-FILAMENT-OBS",
+      "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL",
+      "locator": "Fig. 10 caption, panels U and V",
+      "nearby_text": "dark lines suggesting incipient septation",
+      "verified_scope": "独立馆藏化石面板有局部实见的暗线；形成分隔的解释仍有推断属性。图件内容未取得。"
+    },
+    {
+      "id": "B52-FILAMENT-INFERENCE",
+      "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL",
+      "locator": "Results, adjoining Denaricion interpretation",
+      "nearby_text": "formed by duplication through coordinated septation",
+      "verified_scope": "作者由化石形态和分布推断局部单位倍增。这是谱系来源推断的一例，未追踪单体或证明最终命运及分类。"
+    },
+    {
+      "id": "B52-FILAMENT-VOUCHER",
+      "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL",
+      "locator": "Data Availability and Fig. 10 specimen caption",
+      "nearby_text": "deposited in the collections of the Swedish Museum of Natural History",
+      "verified_scope": "原著明确自然化石馆藏及图版证据出处，核到正文和图注，没有访问标本内容、图像或条件。"
+    },
+    {
+      "id": "B52-CAVEASPHAERA-STAGES",
+      "source_id": "CAVEASPHAERA-NCBI-AUTHOR-XML",
+      "locator": "PubMed EFetch / AbstractText, same DOI",
+      "nearby_text": "a range of developmental stages",
+      "verified_scope": "作者摘要报告从胚胎样化石重建发育阶段；未证同一个体的实际观测时钟或明确母子轨迹。"
+    },
+    {
+      "id": "B52-MEGACLONOPHYCUS-STAGES",
+      "source_id": "MEGACLONOPHYCUS-EUROPE-PMC-CORE",
+      "locator": "Europe PMC exact-DOI record / abstractText",
+      "nearby_text": "developmental sequence of early to later stages of the same organism",
+      "verified_scope": "原作者用多件化石的形态、大小与埋藏证据推断阶段关系。正面的阶段解释仍不能补上同体数据和观测时钟。"
+    }
+  ]
+}

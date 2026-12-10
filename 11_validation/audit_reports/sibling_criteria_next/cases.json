@@ -1,0 +1,32 @@
+{
+  "sample_scope": "仅核定四个自然生态家族中的指定主题，源文件中的其他节点只参与 ID 和规范化文本计数。",
+  "families": {
+    "natural_population_community": {"A": "A06.03", "E": "E02.02.01"},
+    "natural_ecosystem_process": {"A": "A06.04", "E": "E02.03.01"}
+  },
+  "scientific_roles": {
+    "population_trend": {"family": "natural_population_community", "A": "A06.03.01", "E": "E02.02.01.01"},
+    "community_composition": {"family": "natural_population_community", "A": "A06.03.02", "E": "E02.02.01.02"},
+    "species_range_or_distribution": {"family": "natural_population_community", "A": "A06.03.03", "E": "E02.02.01.03"},
+    "ecological_response_to_environment": {"family": "natural_ecosystem_process", "A": "A06.04.02", "E": "E02.03.01.02"},
+    "landscape_spatial_structure": {"family": "natural_ecosystem_process", "A": "A06.04.04", "E": "E02.03.01.04"},
+    "ecological_recovery": {"A": "A06.05.02", "E": "E02.03.02.02"}
+  },
+  "publication_cases": [
+    {"batch": 23, "collection": "metadata_cases", "id": "BBS_2025_RAW", "published_role": "fixed_historical_count_release", "primary_roles": [], "verdict": "insufficient_for_sampled_primary_role", "limit": "已定位历史点计数，并无既有主归。单凭发行元数据不可推断本应出现的目标种未检出，也不可当成独立分析发行。"},
+    {"batch": 23, "collection": "metadata_cases", "id": "BBS_2025_ANALYSIS", "published_role": "independent_population_analysis", "primary_roles": ["population_trend"], "verdict": "one_role_supported", "limit": "独立发行的趋势和丰度估计。来源登记支持结局角色，未校验估计数值。"},
+    {"batch": 24, "collection": "published_cases", "id": "BIOTIME_PINNED_ASSEMBLAGE", "published_role": "assembled_community_time_series", "primary_roles": ["community_composition"], "verdict": "one_role_supported", "limit": "有时间维度仍按已交付的多物种群落组织判断。未证群落样区长期可比性和实际互作边。"},
+    {"batch": 21, "collection": "cases", "id": "GAP_HABITAT_CONUS_2001", "published_role": "species_suitable_conditions_model", "primary_roles": ["species_range_or_distribution"], "verdict": "one_role_supported", "limit": "仅按适生性模型输出的分布候选处理。模型范围不可作实际出现或缺失，亦无已核景观生态结构交付。"},
+    {"batch": 21, "collection": "cases", "id": "GLOBAL_FRAG_V1", "published_role": "landscape_configuration_metric", "primary_roles": ["landscape_spatial_structure"], "verdict": "one_role_supported", "limit": "固定发行直接交付破碎化结构指数。未证具体种群迁移或环境量和生物反应的联合分析。"},
+    {"batch": 25, "collection": "metadata_cases", "id": "SAN_NICOLAS_LINKED_RESEARCH_PACKAGE", "published_role": "longitudinal_environment_community_link_research", "primary_roles": ["ecological_response_to_environment"], "verdict": "one_role_supported", "limit": "数据登记与论文共同支持长期样区底质与群落状态的分析。未直接校验观测配对或因果，也未证独立景观配置结局。"},
+    {"batch": 25, "collection": "metadata_cases", "id": "SALISH_V1_STUDY_AND_RECOVERY", "published_role": "paired_environment_and_natural_recovery_package", "primary_roles": ["ecological_response_to_environment", "ecological_recovery"], "verdict": "cross_family_competition", "limit": "同一发行有温度关联与自然恢复两个问题，涉及不同父节点。此案例为跨家族竞争对照，因果和独立模块仍待证。"},
+    {"batch": 25, "collection": "metadata_cases", "id": "SBC_SUBSTRATE_PACKAGE_138_7", "published_role": "physical_substrate_primary", "primary_roles": [], "verdict": "insufficient_for_sampled_primary_role", "limit": "单独底质与深度包没有联结生物反应。与其他包共属项目不能补足响应。"}
+  ],
+  "synthetic_cases": [
+    {"id": "SHARED_ECO_SCOPE", "primary_roles": ["community_composition"], "auxiliary_roles": ["population_trend"], "verdict": "one_role_supported", "description": "主要结局是多物种样点群落组成，单物种的变化仅为附带摘要。"},
+    {"id": "SAME_FAMILY_ENV_AND_LANDSCAPE", "primary_roles": ["ecological_response_to_environment", "landscape_spatial_structure"], "auxiliary_roles": [], "verdict": "same_family_axis_conflict", "description": "同一假想固定发行同时交付景观破碎化与连通性图，以及明确连接这些空间变量与独立生态观测结局的研究输出。两类结果同为主交付，尚无优先顺序。"},
+    {"id": "SAME_FAMILY_POPULATION_AND_RANGE", "primary_roles": ["population_trend", "species_range_or_distribution"], "auxiliary_roles": [], "verdict": "same_family_axis_conflict", "description": "同一假想固定发行把制图覆盖随时间的变化与同一对象的独立丰度趋势作为并重结局。两种结果均可检索，尚不能据此唯一主归。"},
+    {"id": "CROSS_FAMILY_ENV_AND_RECOVERY", "primary_roles": ["ecological_response_to_environment", "ecological_recovery"], "auxiliary_roles": [], "verdict": "cross_family_competition", "description": "生物—环境观测关联与自然恢复过程均为独立主要结局，候选叶分属不同父节点。"},
+    {"id": "MISSING_PRIMARY_OUTCOME", "primary_roles": [], "auxiliary_roles": ["landscape_spatial_structure"], "verdict": "insufficient_for_sampled_primary_role", "description": "只有站点或示意图出现在摘要，缺主要生态结局的可定位证据。"}
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "scope": "published_metadata_boundary_audit_for_selected_non_dual_use_ecology_cases",
+  "g2": "open",
+  "formal_map_changes": 0,
+  "candidate_rows": [
+    84,
+    85,
+    89,
+    91,
+    96,
+    100
+  ],
+  "checked_case_observations": 16,
+  "distinct_recorded_dois": 15,
+  "multiple_reviews_same_doi": {
+    "10.5281/zenodo.14537845": [
+      "SALISH_V1_STUDY_AND_RECOVERY",
+      "SALISH_V1_OVERLAP"
+    ]
+  },
+  "disposition_counts": {
+    "competing_primary_scopes": 2,
+    "no_primary_in_reviewed_rows": 4,
+    "single_reviewed_scope_candidate": 9,
+    "trait_component_candidate_package_scope_pending": 1
+  },
+  "synthetic_fixtures_passed": [
+    "unbound_source_cannot_claim_candidate",
+    "chronology_only_stays_separate",
+    "modern_occurrence_used_by_fossil_model",
+    "population_coverage_is_support",
+    "trait_component_in_mixed_release",
+    "trait_component_individually_identified",
+    "paired_purpose_remains_competitive"
+  ],
+  "inputs_sha256": {
+    "02_taxonomy/science_review/mapping_proposals.jsonl": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5",
+    "02_taxonomy/science_review/g2_batch23/review.json": "83867d0610b83fe713629d4acb017d50a7a3369d689a56c2fb9de4106ba81d18",
+    "02_taxonomy/science_review/g2_batch23/source_receipts.json": "c5fa9379b2e7548e9b30bd2a941c098399eaee6e1785bf94c0b5bb68e20fa76e",
+    "02_taxonomy/science_review/g2_batch25/review.json": "620f08ea61422c5435a5ee90d80e734545b1982544a4356d5a51c78860c42656",
+    "02_taxonomy/science_review/g2_batch25/source_receipts.json": "d1b04b73c838cb41176531a85e37851c96e615f43132aa766e81367e9e8b6ec7",
+    "02_taxonomy/science_review/g2_batch26/review.json": "9fd89b5abf3728b850a4f4fa4f9eef0e80d89107e9aa17da357c21d32f59e502",
+    "02_taxonomy/science_review/g2_batch26/source_receipts.json": "460094c1d00c4e248729d2af96ca5cb5447417feef340d2dcf972cb4aa940022",
+    "02_taxonomy/science_review/g2_batch27/review.json": "4468e810663a473ac88845d7b4964801879fd7860562773673e3f04adae18d84",
+    "02_taxonomy/science_review/g2_batch27/source_receipts.json": "b5669bd55badd3c6824e61fc2a7fc38765659f35d80bbd3baeff6bf84779c5b3",
+    "02_taxonomy/science_review/g2_batch28/review.json": "1929551b90bf8955a9f807435625eb250a98ca90c4a7fa2e94cd879fd10c8475",
+    "02_taxonomy/science_review/g2_batch28/source_receipts.json": "8444e6a01a53a065f7c1058196c318b571eada77731e3e7655bf1312f653838c",
+    "02_taxonomy/science_review/g2_batch29/review.json": "d1c988fd2d700f914189556e007145aa4d0ce91ff813762ed3d8f63387100c4b",
+    "02_taxonomy/science_review/g2_batch29/source_receipts.json": "7d430ed05769760a416a96b8305c685be2d7ec8d960123475db265fbffdd9e14",
+    "TASK_TRACKER.json": "75b4d91ebe8916586aaca48237f73481403de94f42a2ac3b250f313fa80e8f36"
+  },
+  "case_results": [
+    {
+      "case": "NEON_COUNTS_RELEASE_2025",
+      "review_batch": 23,
+      "source_ids": [
+        "NEON_BIRDS_2025",
+        "NEON_BIRDS_API"
+      ],
+      "doi": "10.48443/3nka-yg96",
+      "version": "RELEASE-2025",
+      "repository_import_id": null,
+      "role": "fixed_observed_survey_release",
+      "scope_rows": [
+        91
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "SALISH_V1_STUDY_AND_RECOVERY",
+      "review_batch": 25,
+      "source_ids": [
+        "SALISH_RECOVERY_DOI",
+        "SALISH_RECOVERY_ZENODO",
+        "SALISH_PAPER_QUERY"
+      ],
+      "doi": "10.5281/zenodo.14537845",
+      "version": "v1",
+      "repository_import_id": null,
+      "role": "paired_environment_and_natural_recovery_package",
+      "scope_rows": [
+        96,
+        100
+      ],
+      "disposition": "competing_primary_scopes"
+    },
+    {
+      "case": "SALISH_V1_OVERLAP",
+      "review_batch": 26,
+      "source_ids": [
+        "SALISH_SPECIFIC_RECHECK"
+      ],
+      "doi": "10.5281/zenodo.14537845",
+      "version": "v1",
+      "repository_import_id": null,
+      "role": "natural_recovery_and_environment_association",
+      "scope_rows": [
+        96,
+        100
+      ],
+      "disposition": "competing_primary_scopes"
+    },
+    {
+      "case": "UKBMS_COLL_INDEX_2024",
+      "review_batch": 27,
+      "source_ids": [
+        "UKBMS_COLL_2024_DOI",
+        "UKBMS_COLL_2024_OWNER"
+      ],
+      "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "version": null,
+      "repository_import_id": null,
+      "role": "relative_population_index",
+      "scope_rows": [
+        89
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "UKBMS_SPECIES_TRENDS_2024",
+      "review_batch": 27,
+      "source_ids": [
+        "UKBMS_TRENDS_2024_DOI",
+        "UKBMS_TRENDS_2024_OWNER"
+      ],
+      "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "version": null,
+      "repository_import_id": null,
+      "role": "derived_population_trend",
+      "scope_rows": [
+        89
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "AUSTRALIA_LPI_COVERAGE_V20",
+      "review_batch": 27,
+      "source_ids": [
+        "LPI_SPECIES_DATA_V20",
+        "LPI_SPECIES_DATA_OWNER"
+      ],
+      "doi": "10.25959/7gbq-yk88",
+      "version": null,
+      "repository_import_id": null,
+      "role": "monitoring_coverage_register",
+      "scope_rows": [],
+      "disposition": "no_primary_in_reviewed_rows"
+    },
+    {
+      "case": "WCVP_FROZEN_CHECKLIST",
+      "review_batch": 28,
+      "source_ids": [
+        "WCVP_CHECKLIST_FROZEN",
+        "WCVP_CHECKLIST_FULL",
+        "WCVP_NATIVE_REGISTRY",
+        "WCVP_PAPER",
+        "WCVP_PUBLISHER_EDIT10"
+      ],
+      "doi": "10.48580/d4dz.v246",
+      "version": "2026-12-02",
+      "repository_import_id": "246",
+      "role": "taxonomic_inventory_reference",
+      "scope_rows": [
+        84
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "GWDD_V22_REFERENCE_AND_MEASUREMENTS",
+      "review_batch": 28,
+      "source_ids": [
+        "GWDD_VERSION_22",
+        "GWDD_VERSION_NATIVE"
+      ],
+      "doi": "10.5281/zenodo.20815517",
+      "version": "v2.2 (with metadata)",
+      "repository_import_id": null,
+      "role": "species_trait_reference_and_individual_observations",
+      "scope_rows": [
+        84
+      ],
+      "disposition": "trait_component_candidate_package_scope_pending"
+    },
+    {
+      "case": "WCVP_STANDARDISED_GEOGRAPHIC_OCCURRENCE",
+      "review_batch": 28,
+      "source_ids": [
+        "WCVP_OCCURRENCES_RELEASE",
+        "WCVP_OCCURRENCES_NATIVE",
+        "WCVP_OCCURRENCES_GBIF"
+      ],
+      "doi": "10.5281/zenodo.24733222",
+      "version": "1.0.0",
+      "repository_import_id": null,
+      "role": "species_occurrence_archive",
+      "scope_rows": [
+        91
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "RICHNESS_RASTER_IN_MIXED_V2_ARCHIVE",
+      "review_batch": 28,
+      "source_ids": [
+        "RICHNESS_ARCHIVE_DOI"
+      ],
+      "doi": "10.5061/dryad.cjsxksn28",
+      "version": "2",
+      "repository_import_id": null,
+      "role": "aggregated_richness_model_component",
+      "scope_rows": [],
+      "disposition": "no_primary_in_reviewed_rows"
+    },
+    {
+      "case": "NEOGENE_FOSSIL_OCCURRENCES_V1",
+      "review_batch": 29,
+      "source_ids": [
+        "FOSSIL_ARCHIVE_DOI",
+        "FOSSIL_ARCHIVE_NATIVE"
+      ],
+      "doi": "10.5281/zenodo.24168231",
+      "version": "1.0",
+      "repository_import_id": null,
+      "role": "age_referenced_fossil_occurrences",
+      "scope_rows": [
+        85
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "PANGAEA_FOSSIL_POLLEN_COUNTS",
+      "review_batch": 29,
+      "source_ids": [
+        "POLLEN_COUNTS_DOI"
+      ],
+      "doi": "10.1594/pangaea.898389",
+      "version": null,
+      "repository_import_id": null,
+      "role": "harmonized_fossil_taxon_counts",
+      "scope_rows": [
+        85
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "PANGAEA_FOSSIL_POLLEN_PERCENTAGES",
+      "review_batch": 29,
+      "source_ids": [
+        "POLLEN_PERCENTAGES_DOI"
+      ],
+      "doi": "10.1594/pangaea.898397",
+      "version": null,
+      "repository_import_id": null,
+      "role": "derived_fossil_relative_composition",
+      "scope_rows": [
+        85
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    },
+    {
+      "case": "PANGAEA_POLLEN_DATING",
+      "review_batch": 29,
+      "source_ids": [
+        "POLLEN_DATING_DOI"
+      ],
+      "doi": "10.1594/pangaea.909360",
+      "version": null,
+      "repository_import_id": null,
+      "role": "chronology_only_companion",
+      "scope_rows": [],
+      "disposition": "no_primary_in_reviewed_rows"
+    },
+    {
+      "case": "NOAA_TEMPERATURE_12K_ARCHIVE",
+      "review_batch": 29,
+      "source_ids": [
+        "PALEOTEMP_DATA_CANDIDATE",
+        "PALEOTEMP_PAPER"
+      ],
+      "doi": "10.25921/4ry2-g808",
+      "version": null,
+      "repository_import_id": null,
+      "role": "paleoclimate_proxy_research_output",
+      "scope_rows": [],
+      "disposition": "no_primary_in_reviewed_rows"
+    },
+    {
+      "case": "EXTANT_RELATIVES_OCCURRENCE_INPUT",
+      "review_batch": 29,
+      "source_ids": [
+        "MODERN_RELATIVES_DOI"
+      ],
+      "doi": "10.15468/dd.6c5fkx",
+      "version": null,
+      "repository_import_id": null,
+      "role": "modern_occurrence_proxy_for_paleo_models",
+      "scope_rows": [
+        91
+      ],
+      "disposition": "single_reviewed_scope_candidate"
+    }
+  ]
+}

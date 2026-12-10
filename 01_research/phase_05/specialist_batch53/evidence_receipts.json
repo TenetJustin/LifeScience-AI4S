@@ -1,0 +1,140 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "sources": [
+    {
+      "source_id": "CYCLE-LEIOMYOMA-TITLE",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=TITLE%3A%22Mitotic%20activity%20in%20uterine%20leiomyomas%20during%20the%20menstrual%20cycle%22",
+      "retrieved_at": "2026-12-10T20:27:58+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=TITLE%3A%22Mitotic%20activity%20in%20uterine%20leiomyomas%20during%20the%20menstrual%20cycle%22",
+      "content_type": "application/json",
+      "bytes": 4470,
+      "sha256": "7f2d60d1abe863e0280c18991888c22ea0740f6f2687c4fa2c81e2d2aa14d4e6",
+      "extension": "html",
+      "publisher": "Elsevier",
+      "edition": "American Journal of Obstetrics & Gynecology 160(3), 1989-03-01, doi:10.1016/S0002-9378(89)80046-8",
+      "access_scope": "Europe PMC 实际取得的正式发表摘要。发表方全文未取得。"
+    },
+    {
+      "source_id": "EMBRYO-ZF-EXACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&resultType=core&query=DOI%3A10.1002/aja.1002030302",
+      "retrieved_at": "2026-12-10T20:27:26+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&resultType=core&query=DOI%3A10.1002/aja.1002030302",
+      "content_type": "application/json",
+      "bytes": 5307,
+      "sha256": "fa93733c3526bce64e2b460fcd02572adfc67e9c2d9e693d3a7d5d60367239ab",
+      "extension": "html",
+      "publisher": "Wiley-Liss",
+      "edition": "Developmental Dynamics 203(3):253–310, 1995-07, doi:10.1002/aja.1002030302",
+      "access_scope": "Europe PMC 实际取得的正式发表摘要。"
+    },
+    {
+      "source_id": "EMBRYO-ZFIN",
+      "url": "https://zfin.org/zf_info/zfbook/stages/stages.html",
+      "retrieved_at": "2026-12-10T20:26:50+00:00",
+      "status_code": 200,
+      "effective_url": "https://zfin.org/zf_info/zfbook/stages/stages.html",
+      "content_type": "text/html",
+      "bytes": 10413,
+      "sha256": "68e0e5275c532b2a1f7f3f9f4194bfaaff95aed5936fb68c5921fc281d6077e7",
+      "extension": "html",
+      "publisher": "ZFIN",
+      "edition": "ZFIN 授权收录的 The Zebrafish Book 第4版主索引，底稿为 1995 年文章，doi:10.1002/aja.1002030302",
+      "access_scope": "实际取得授权索引页面核对期刊、年份及分期页面关系。未获取任何数据文件。"
+    },
+    {
+      "source_id": "EMBRYO-ZFIN-FIG",
+      "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig4.html",
+      "retrieved_at": "2026-12-10T20:28:55+00:00",
+      "status_code": 200,
+      "effective_url": "https://zfin.org/zf_info/zfbook/stages/figs/fig4.html",
+      "content_type": "text/html",
+      "bytes": 4105,
+      "sha256": "0593a8b76ab93b2a7b94ecda0888e7f76f30bdabeb4e0c43e8bcfd13e461dfe0",
+      "extension": "html",
+      "publisher": "ZFIN",
+      "edition": "授权图 4 的正文页，底稿为 1995 年文章 doi:10.1002/aja.1002030302，图版署名页中的 1955 有版本冲突",
+      "access_scope": "实际取得图注页面。未下载图版图片。"
+    },
+    {
+      "source_id": "EMBRYO-ZFIN-TIME",
+      "url": "https://zfin.org/zf_info/zfbook/stages/temp.html",
+      "retrieved_at": "2026-12-10T20:28:55+00:00",
+      "status_code": 200,
+      "effective_url": "https://zfin.org/zf_info/zfbook/stages/temp.html",
+      "content_type": "text/html",
+      "bytes": 4999,
+      "sha256": "a98b2f853667bf46498779497b65cfeb6ff4118f61b868ff0b98109e7f5ca05e",
+      "extension": "html",
+      "publisher": "ZFIN",
+      "edition": "授权的标准发育时间段落，底稿为 1995 年文章 doi:10.1002/aja.1002030302",
+      "access_scope": "实际取得页面，仅核对时钟起点和归一化定义。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "MITOSIS-UNIT",
+      "source_id": "CYCLE-LEIOMYOMA-TITLE",
+      "locator": "Publisher abstract, histological count denominator",
+      "nearby_text": "mitotic count per 100 high-power fields",
+      "interpretation": "直接判读有丝分裂形态并报告视野计数分母。该指标不是单个细胞的周期时长。"
+    },
+    {
+      "id": "MITOSIS-TISSUE",
+      "source_id": "CYCLE-LEIOMYOMA-TITLE",
+      "locator": "Publisher abstract, clinical archived specimen observation",
+      "nearby_text": "examined in tissue sections of leiomyomas",
+      "interpretation": "计数的观察对象为临床良性平滑肌瘤切片。保留组织而非个体级的证据限度。"
+    },
+    {
+      "id": "MITOSIS-PHASE",
+      "source_id": "CYCLE-LEIOMYOMA-TITLE",
+      "locator": "Publisher abstract, time context of direct counts",
+      "nearby_text": "mitotic count in the secretory phase",
+      "interpretation": "临床生理阶段给予横截面样本时序上下文。不能等同细胞的生物时钟。"
+    },
+    {
+      "id": "ZF-STAGES",
+      "source_id": "EMBRYO-ZF-EXACT",
+      "locator": "Publisher abstract, normal early developmental periods",
+      "nearby_text": "the zygote, cleavage, blastula, gastrula",
+      "interpretation": "早期阶段有正常形态依据。阶段名称或数值代码在本批沿用原出版版本。"
+    },
+    {
+      "id": "ZF-MORPH",
+      "source_id": "EMBRYO-ZF-EXACT",
+      "locator": "Publisher abstract, link to actual morphology",
+      "nearby_text": "based on morphological features",
+      "interpretation": "实际观察的形态是来源分期判据。不能只按参考小时替实际观测确认阶段。"
+    },
+    {
+      "id": "ZF-TIME-REFERENCE",
+      "source_id": "EMBRYO-ZFIN-TIME",
+      "locator": "Standard developmental time, time origin definition",
+      "nearby_text": "after fertilization",
+      "interpretation": "受精后时间是标准参考时钟的起点。保留参考时钟的归一化属性而非个体实况。"
+    },
+    {
+      "id": "ZF-FIGURE",
+      "source_id": "EMBRYO-ZFIN-FIG",
+      "locator": "Figure 4 / page caption, actual cleavage-phase material",
+      "nearby_text": "Embryos during the cleavage period",
+      "interpretation": "图注标注卵裂不同阶段及视角，可定位真实胚胎形态记录。"
+    },
+    {
+      "id": "ZF-SCALE",
+      "source_id": "EMBRYO-ZFIN-FIG",
+      "locator": "Figure 4 / page caption, scale reference",
+      "nearby_text": "Scale bar",
+      "interpretation": "原图注明物理尺度为微米，图注不代表本批实际获取原始图像。"
+    },
+    {
+      "id": "ZF-YEAR-CHECK",
+      "source_id": "EMBRYO-ZFIN",
+      "locator": "Authorised original article staging index / bibliographic line",
+      "nearby_text": "Developmental Dynamics 203:253-310 (1995)",
+      "interpretation": "索引及独立发表题录均确认 1995 年。图 4 镜像署名行写作 1955，证据据两处可核来源修正，不改原页面。"
+    }
+  ]
+}
