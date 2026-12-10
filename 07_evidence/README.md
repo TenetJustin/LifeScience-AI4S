@@ -204,3 +204,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch25.json) · [第 82、83 条边界原证](../02_taxonomy/science_review/g2_batch30/source_receipts.json) · [生态交付联合复核](../02_taxonomy/science_review/ecology_release_boundaries_next/verification.json) · [古生态组件与合集](../11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json)
 
 [第 52 批范围原证](../01_research/phase_05/specialist_batch52/evidence_receipts.json) · [第 53 批范围原证](../01_research/phase_05/specialist_batch53/evidence_receipts.json) · [同级依据复查](../11_validation/audit_reports/sibling_criteria_next/verification.json) · [模型数据角色复查](../11_validation/audit_reports/phase04_model_data_role_next/replay_receipt.json)
+
+## 观测单位、证据缺口和祖先范围
+
+[本轮证据索引及回执哈希](governance/autonomous_batch26.json) · [第 95 条水生生态原证](../02_taxonomy/science_review/g2_batch31/source_receipts.json) · [第 27 批形态档案发行证据](../11_validation/audit_reports/g2_asset_identity_batch27/source_receipts.json) · [第 54 批范围原证](../01_research/phase_05/specialist_batch54/evidence_receipts.json) · [第 55 批范围原证](../01_research/phase_05/specialist_batch55/evidence_receipts.json)
+
+[候选类型重叠复核](../11_validation/audit_reports/g2_type_observation_overlap_next/verification.json) · [负结果和推断边界](../11_validation/audit_reports/phase05_negative_evidence_next/README.md) · [父子包含关系复核](../11_validation/audit_reports/parent_child_scope_next/README.md)

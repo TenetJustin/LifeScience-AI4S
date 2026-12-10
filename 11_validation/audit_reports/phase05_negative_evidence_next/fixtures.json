@@ -1,0 +1,99 @@
+{
+  "scope": "wholly_synthetic_generic_data_semantics_no_real_records",
+  "cases": [
+    {
+      "id": "N01", "activity": "complete",
+      "observation": {"state": "explicit_non_detection", "unit_id": "SYN-01", "scope": "one stated window and target", "effort_ref": "FIX-A", "status_ref": "FIX-ND", "fully_reported": true, "target_confirmed": true},
+      "expected": ["scoped_non_detection", "none"], "expected_normalized_value": null
+    },
+    {
+      "id": "N02", "activity": "complete",
+      "observation": {"state": "explicit_non_detection", "unit_id": "SYN-01", "scope": "one stated window and target", "effort_ref": "FIX-A", "fully_reported": false, "target_confirmed": true},
+      "expected": ["non_detection_pending", "none"]
+    },
+    {
+      "id": "N03", "activity": "complete",
+      "observation": {"state": "explicit_non_detection", "unit_id": "SYN-01", "scope": "one stated window and target", "fully_reported": true, "target_confirmed": false},
+      "expected": ["non_detection_pending", "none"]
+    },
+    {
+      "id": "N04", "activity": "not_recorded",
+      "observation": {"state": "absent_record", "collection_scope": "presence_only"},
+      "expected": ["not_recorded", "none"]
+    },
+    {
+      "id": "N05", "activity": "missed_visit",
+      "observation": {"state": "absent_record"},
+      "expected": ["missed_visit", "none"]
+    },
+    {
+      "id": "N06", "activity": "complete",
+      "observation": {"state": "absent_record"},
+      "expected": ["not_recorded", "none"]
+    },
+    {
+      "id": "N07", "activity": "acquisition_failed",
+      "observation": {"state": "absent_record"},
+      "derived": {"kind": "model_uncertainty", "source_ref": "FIX-M", "unit_scope": "one forecast time", "identity": "SYN-model-1", "definition": "declared ensemble spread"},
+      "expected": ["acquisition_failed", "model_uncertainty"]
+    },
+    {
+      "id": "N08", "activity": "acquisition_failed",
+      "observation": {"state": "explicit_non_detection", "scope": "one synthetic window"},
+      "expected": ["conflicting_record", "none"]
+    },
+    {
+      "id": "N09", "activity": "complete",
+      "observation": {"state": "below_limit", "raw_value": 0, "unit": "arbitrary_unit", "threshold": {"kind": "LOQ", "exact_bound": 2, "relation": "<", "unit": "arbitrary_unit", "source_ref": "FIX-L"}},
+      "expected": ["left_censored", "none"], "expected_normalized_value": null, "expected_bound": 2
+    },
+    {
+      "id": "N10", "activity": "complete",
+      "observation": {"state": "below_limit", "raw_value": 0, "unit": "arbitrary_unit", "threshold": {"kind": "LOQ", "exact_bound": 2, "relation": "<", "unit": "other_unit", "source_ref": "FIX-L"}},
+      "expected": ["threshold_pending", "none"], "expected_normalized_value": null
+    },
+    {
+      "id": "N11", "activity": "complete",
+      "observation": {"state": "quantified", "raw_value": 0, "unit": "arbitrary_unit", "numeric_role_ref": "FIX-OBS"},
+      "expected": ["quantified_zero", "none"], "expected_normalized_value": 0
+    },
+    {
+      "id": "N12", "activity": "complete",
+      "observation": {"state": "quantified", "raw_value": 0, "unit": "arbitrary_unit"},
+      "expected": ["quantity_pending", "none"], "expected_normalized_value": null
+    },
+    {
+      "id": "N13", "activity": "unknown",
+      "observation": {"state": "undetermined"},
+      "derived": {"kind": "published_proxy", "source_ref": "FIX-P", "unit_scope": "hypothetical square", "identity": "SYN-index", "definition": "proxy for pressure", "target_outcome": "direct ecological response"},
+      "expected": ["observation_pending", "published_proxy"]
+    },
+    {
+      "id": "N14", "activity": "not_recorded",
+      "observation": {"state": "absent_record"},
+      "derived": {"kind": "model_uncertainty", "source_ref": "FIX-M", "unit_scope": "hypothetical grid", "definition": "unspecified for a version"},
+      "expected": ["not_recorded", "pending"]
+    },
+    {
+      "id": "N15", "activity": "unknown",
+      "observation": {"state": "undetermined"},
+      "derived": {"kind": "weighted_aggregate", "source_ref": "FIX-S", "unit_scope": "synthetic target population", "identity": "SYN-report", "definition": "weighted estimate", "weight_ref": "FIX-W", "person_denominator": null},
+      "expected": ["observation_pending", "weighted_aggregate"]
+    },
+    {
+      "id": "N16", "activity": "complete",
+      "observation": {"state": "below_limit", "raw_value": null, "unit": "arbitrary_unit", "threshold": {"kind": "LOD", "exact_bound": 1, "relation": "<", "unit": "arbitrary_unit", "source_ref": "FIX-D"}},
+      "expected": ["left_censored", "none"], "expected_normalized_value": null, "expected_bound": 1
+    },
+    {
+      "id": "N17", "activity": "complete",
+      "observation": {"state": "inferred_non_detection", "unit_id": "SYN-02", "scope": "one stated window and target", "effort_ref": "FIX-A", "inference_ref": "FIX-COMPLETE", "fully_reported": true, "target_confirmed": true},
+      "expected": ["scoped_non_detection", "none"], "expected_normalized_value": null
+    },
+    {
+      "id": "N18", "activity": "complete",
+      "observation": {"state": "inferred_non_detection", "unit_id": "SYN-02", "scope": "one stated window and target", "effort_ref": "FIX-A", "fully_reported": true, "target_confirmed": true},
+      "expected": ["non_detection_pending", "none"]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "source_id": "EMBRYO-ATLAS-DIRECT",
+    "url": "https://doi.org/10.1126/science.aag0053",
+    "retrieved_at": "2026-12-10T20:36:52+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "另一个并行胚胎图谱期刊入口 HTTP 403。依据实际取得的采样级原文核可定位细胞群状态。",
+    "substitute_anchor_ids": [
+      "EMB-EP-STAGE",
+      "EMB-TR-STATE"
+    ]
+  },
+  {
+    "source_id": "CAT-AGE2-DOI",
+    "url": "https://doi.org/10.1016/j.prevetmed.2017.05.010",
+    "retrieved_at": "2026-12-10T20:38:50+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "期刊入口在网络隧道返回 HTTP 403。通过 Europe PMC 核对同 DOI 的正式摘要及其自报范围。",
+    "substitute_anchor_ids": [
+      "CAT-FEED-SURVEY",
+      "CAT-LATER-SCORE"
+    ]
+  },
+  {
+    "source_id": "CAT-AGE2-BRISTOL",
+    "url": "https://research-information.bris.ac.uk/en/publications/early-life-risk-factors-identified-for-owner-reported-feline-overwe",
+    "retrieved_at": "2026-12-10T20:39:56+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "作者所在机构的记录页面 HTTP 403。使用发表摘要，明确后续结局的报告角色。",
+    "substitute_anchor_ids": [
+      "CAT-LATER-SCORE"
+    ]
+  },
+  {
+    "source_id": "CAT-RENAL-NATURAL",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22retrospective%22%20AND%20TITLE_ABS%3A%22survival%22%20AND%20TITLE_ABS%3A%22cats%22%20AND%20TITLE_ABS%3A%22commercial%20diets%22",
+    "retrieved_at": "2026-12-10T20:38:50+00:00",
+    "error": "The read operation timed out",
+    "result": "首轮肾病饮食索引读取超时。下一次定点得到正式摘要。",
+    "substitute_anchor_ids": [
+      "CAT-CKD-RETRO"
+    ]
+  },
+  {
+    "source_id": "CAT-RENAL-ELLIOTT-TITLE",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=TITLE%3A%22Survival%20of%20cats%20with%20naturally%20occurring%20chronic%20renal%20failure%22",
+    "retrieved_at": "2026-12-10T20:39:56+00:00",
+    "error": "The read operation timed out",
+    "result": "按题名索引读取超时，随后用 DOI 定点核实正式摘要。",
+    "substitute_anchor_ids": [
+      "CAT-CKD-PROSPECTIVE",
+      "CAT-CKD-ACCEPT"
+    ]
+  },
+  {
+    "source_id": "CAT-RENAL-ELLIOTT-DOI",
+    "url": "https://doi.org/10.1111/j.1748-5827.2000.tb03932.x",
+    "retrieved_at": "2026-12-10T20:41:14+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "正文 DOI 入口 HTTP 403。只核到正式摘要，不把其中接受类别扩充为摄食实际时窗。",
+    "substitute_anchor_ids": [
+      "CAT-CKD-ACCEPT",
+      "CAT-CKD-LATER"
+    ]
+  }
+]

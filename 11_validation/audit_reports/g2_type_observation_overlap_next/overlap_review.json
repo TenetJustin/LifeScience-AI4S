@@ -1,0 +1,63 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "review_scope": "observation_units_and_delivered_roles_in_five_existing_specialist_candidate_pairs",
+  "formal_types_merged": 0,
+  "g2": "open",
+  "pairs": [
+    {
+      "left": {"demand_id": "DREQ-0101", "batch": 49, "anchors": ["CONE-TARGET", "CONE-DISTANCES", "CONE-UNCERTAINTY"]},
+      "right": {"demand_id": "DREQ-0148", "batch": 51, "anchors": ["HLTH-CONE-DENSITY", "FOV-LAYER-OBS", "FOV-WEAK-REL"]},
+      "relation": "related",
+      "same_primary_goal": false,
+      "same_observation_unit": false,
+      "same_inclusion_and_exclusion": false,
+      "same_output_role": false,
+      "automatic_merge": false,
+      "observation_boundary": "同一锥感光细胞光学特征的轴向位置，与同眼同区域细胞群密度和组织层厚度的关系，分别使用细胞内特征及区域比较作为单位。后者的弱关联无法用于推回单个细胞内坐标或通用转换。"
+    },
+    {
+      "left": {"demand_id": "DREQ-0110", "batch": 47, "anchors": ["AMD-STRUCTURE", "AMD-LOCAL-THRESHOLD", "AMD-SAME-EYE"]},
+      "right": {"demand_id": "DREQ-0148", "batch": 51, "anchors": ["FOV-CONE-OBS", "FOV-LAYER-OBS", "FOV-WEAK-REL"]},
+      "relation": "partially_overlapping",
+      "same_primary_goal": false,
+      "same_observation_unit": null,
+      "same_inclusion_and_exclusion": false,
+      "same_output_role": false,
+      "automatic_merge": false,
+      "observation_boundary": "两项都可使用同一眼内可定位的细胞群形态角色。0110 必须另有独立功能观测，0148 的证据实际比较细胞群密度和组织层厚度。眼内分区相近不证明样本配对、同批材料或单细胞功能。"
+    },
+    {
+      "left": {"demand_id": "DREQ-0125", "batch": 52, "anchors": ["B52-FILAMENT-OBS", "B52-FILAMENT-INFERENCE", "B52-FILAMENT-VOUCHER"]},
+      "right": {"demand_id": "DREQ-0130", "batch": 52, "anchors": ["B52-CAVEASPHAERA-STAGES", "B52-MEGACLONOPHYCUS-STAGES"]},
+      "relation": "partially_overlapping",
+      "same_primary_goal": null,
+      "same_observation_unit": null,
+      "same_inclusion_and_exclusion": false,
+      "same_output_role": false,
+      "automatic_merge": false,
+      "observation_boundary": "共同范围限于可指回实际古生物观察的解释。0125 只有形态与作者推断的限定范围，0130 仍缺明确同一对象的实际时钟或可核的母子关系。把不同标本按解释阶段排列无法补证个体时序或谱系。"
+    },
+    {
+      "left": {"demand_id": "DREQ-0131", "batch": 45, "anchors": ["HADDOCK-FIELD", "HADDOCK-CELL-STAGES", "CATFISH-STAGES"]},
+      "right": {"demand_id": "DREQ-0133", "batch": 53, "anchors": ["ZF-STAGES", "ZF-FIGURE", "ZF-YEAR-CHECK"]},
+      "relation": "related",
+      "same_primary_goal": false,
+      "same_observation_unit": false,
+      "same_inclusion_and_exclusion": false,
+      "same_output_role": false,
+      "automatic_merge": false,
+      "observation_boundary": "0131 的证据支持样本级成熟状态，0133 的证据支持正常发育形态及其参考时钟。两份记录的对象、阶段含义与配对条件不同，按发表材料分别定位，保留 0133 图注镜像归档年份差异。"
+    },
+    {
+      "left": {"demand_id": "DREQ-0408", "batch": 46, "anchors": ["B46-WEED-PHOTO", "B46-WEED-LABEL", "B46-WEED-LABEL-BLOB"]},
+      "right": {"demand_id": "DREQ-0409", "batch": 48, "anchors": ["B48-WEED-PAIR", "B48-WEED-OBSERVED", "B48-WEED-ARCHIVE"]},
+      "relation": "related",
+      "same_primary_goal": false,
+      "same_observation_unit": false,
+      "same_inclusion_and_exclusion": false,
+      "same_output_role": false,
+      "automatic_merge": false,
+      "observation_boundary": "图像及图级专家标签服务识别，田块与调查季配对用于对照田间发生和已报告产量。二者只有固定田块、时间和采样对应能进一步建立组件关系。现有观察未证损失归因。"
+    }
+  ]
+}

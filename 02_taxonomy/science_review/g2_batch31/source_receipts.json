@@ -1,0 +1,193 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "STREAM_METABOLISM_NATIVE_PAPER",
+      "requested_url": "https://www.nature.com/articles/sdata2018292",
+      "retrieved_utc": "2026-12-10T20:36:23.576343+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/sdata2018292?error=cookies_not_supported&code=4aae14dc-d881-475d-a5d6-63e84886becf",
+      "bytes": 415887,
+      "sha256": "61ec1da8caad79bde1445cdfc63c5649fb58b56806774d17ceeddecefe5632b6",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Nature Scientific Data 的概要、Data Records 和 Data Citation",
+      "observed": {
+        "doi": "10.1038/sdata.2018.292",
+        "related_data_doi": "10.5066/f70864kx",
+        "observational_context": "dissolved_oxygen_concentration",
+        "scope": "文章独立交付自然河流代谢科学对象。溶解氧浓度解释其中的观测依据，不作直接通量。关联文章 DOI 与数据 DOI 分开。"
+      }
+    },
+    {
+      "id": "SEAFLUX_NATIVE_PAPER",
+      "requested_url": "https://essd.copernicus.org/articles/13/4693/2021/",
+      "retrieved_utc": "2026-12-10T20:36:23.577511+00:00",
+      "http_status": 200,
+      "effective_url": "https://essd.copernicus.org/articles/13/4693/2021/",
+      "bytes": 328034,
+      "sha256": "ea2b370a3960e2573815c1f6b725c0160e9bc6efb375013f44820498c1414173",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "Copernicus 作者文章的 Data availability 与出版记录",
+      "observed": {
+        "data_doi": "10.5281/zenodo.5482547",
+        "scope": "论文将具体 DOI 绑定到统一估计通量的资料。净量既不是库内碳储量，也没有凭题录分解直接生物过程。"
+      }
+    },
+    {
+      "id": "SEAFLUX_VERSION_CANDIDATE",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "retrieved_utc": "2026-12-10T20:36:23.577936+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "bytes": 16752,
+      "sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 指定版 DOI 和 DataCite 版本",
+      "observed": {
+        "doi": "10.5281/zenodo.5482547",
+        "version": "2021.04.03",
+        "issued": "2021-07-07",
+        "quantity_role": "net_sea_air_exchange_estimate",
+        "scope": "主交付为统一估计的海气二氧化碳净交换。登记有明确来源输入差异，未据净量拆生物分量。"
+      }
+    },
+    {
+      "id": "STREAM_METABOLISM_OFFICIAL_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/F70864KX",
+      "retrieved_utc": "2026-12-10T20:37:04.033576+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/F70864KX",
+      "bytes": 17427,
+      "sha256": "2c544f0db0bd988d92c7a416e634dfcd8cddc036f5ece0418ff018b9d90b775f",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "USGS 数据 DOI 题名、发布日字段和说明",
+      "observed": {
+        "doi": "10.5066/f70864kx",
+        "version": null,
+        "issued": "2018",
+        "coverage_label": "2007–2017",
+        "core_output": [
+          "gross_primary_productivity_estimate",
+          "ecosystem_respiration_estimate"
+        ],
+        "scope": "主交付是河流生态代谢模型估计。登记同时指认模型输入附带发布；不能把所有文件标为代谢，也不能把估计视作过程率的直接实测。"
+      }
+    },
+    {
+      "id": "NOAA_OCEAN_HEAT_PRODUCT",
+      "requested_url": "https://www.ncei.noaa.gov/access/ocean-heat-content/",
+      "retrieved_utc": "2026-12-10T20:37:04.034662+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际访问及替代途径",
+      "observed": {
+        "scope": "候选产品 URL 返回 404，改用 NCEI 已登记的数据 DOI。"
+      }
+    },
+    {
+      "id": "SEAFLUX_V2021_NATIVE",
+      "requested_url": "https://zenodo.org/records/5482547",
+      "retrieved_utc": "2026-12-10T20:37:04.043132+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/5482547",
+      "bytes": 163092,
+      "sha256": "1840a92453440ad748410bcbfb03420180e9b78d785d01c04e068b06e8b58f74",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 具体发行页头部",
+      "observed": {
+        "doi": "10.5281/zenodo.5482547",
+        "version": "2021.04.03",
+        "issued": "2021-07-07",
+        "scope": "发布者的具体版本可回查，概念链接或文章不能代替。"
+      }
+    },
+    {
+      "id": "NOAA_OCEAN_HEAT_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.7289/V53F4MVP",
+      "retrieved_utc": "2026-12-10T20:37:32.904327+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.7289/V53F4MVP",
+      "bytes": 13053,
+      "sha256": "0d88945e2a4546d45c84a5ae83419e0157be6215ebae4d49c649a429e7393ce7",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "NOAA NCEI 数据注册题名、访问号及摘要",
+      "observed": {
+        "doi": "10.7289/v53f4mvp",
+        "version": null,
+        "accession": "0164586",
+        "quantity_role": "physical_ocean_heat_content_and_change",
+        "scope": "主要产物包括物理海洋热含量及其变化，由水下剖面观测计算。能量含量和含量变化也不能不经核证解释为某个边界上的通量或直接生物循环。"
+      }
+    },
+    {
+      "id": "NOAA_OCEAN_HEAT_ACCESSION",
+      "requested_url": "https://www.ncei.noaa.gov/archive/accession/0164586",
+      "retrieved_utc": "2026-12-10T20:37:32.905177+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "used": false,
+      "locator": "实际访问及替代途径",
+      "observed": {
+        "scope": "NCEI 访问号落地页读取超时，改用出版者 DOI 元数据，未核订具体文件版本。"
+      }
+    },
+    {
+      "id": "STREAM_SCIENCEBASE_METADATA",
+      "requested_url": "https://www.sciencebase.gov/catalog/item/59bff507e4b091459a5e0982?format=json",
+      "retrieved_utc": "2026-12-10T20:37:32.905727+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "实际访问及替代途径",
+      "observed": {
+        "scope": "ScienceBase 项目元数据入口返回 403，作者文章明确的数据 DOI 和 DataCite 登记可用。"
+      }
+    },
+    {
+      "id": "NEON_WATER_QUALITY_2025",
+      "requested_url": "https://api.datacite.org/dois/10.48443/03mj-t174",
+      "retrieved_utc": "2026-12-10T20:38:24.917000+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.48443/03mj-t174",
+      "bytes": 34490,
+      "sha256": "dba3c3b87c8da3caeca74242206adc06ea23f3cda372e11d7a18ed7bd13c9e02",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "NEON DataCite 版次、采集窗与摘要",
+      "observed": {
+        "doi": "10.48443/03mj-t174",
+        "version": "RELEASE-2025",
+        "issued": "2025-01-28",
+        "collected": "2016-03-01/2024-06-30",
+        "quantity_role": "observed_water_quality_concentration",
+        "scope": "被动自然观测的水质产品，包括溶解氧浓度。产品没有直接交付代谢、跨系统通量或带生物结局的环境响应。"
+      }
+    },
+    {
+      "id": "NEON_WATER_QUALITY_OWNER",
+      "requested_url": "https://data.neonscience.org/api/v0/products/DP1.20288.001",
+      "retrieved_utc": "2026-12-10T20:38:24.917845+00:00",
+      "http_status": 200,
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP1.20288.001",
+      "bytes": 430808,
+      "sha256": "9c1b641101fd611d6cfc1dccc02d5aa20f38b1c95d5796b953d09641563564c1",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "NEON 产品 API 注册的具体版次",
+      "observed": {
+        "product_id": "DP1.20288.001",
+        "version": "RELEASE-2025",
+        "doi_url": "https://doi.org/10.48443/03mj-t174",
+        "scope": "官方产品 API 列出 RELEASE-2025 对应 DOI，未读取观测数据。"
+      }
+    }
+  ]
+}

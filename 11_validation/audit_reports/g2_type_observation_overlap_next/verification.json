@@ -1,0 +1,321 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "task": "05.13",
+  "g2": "open",
+  "candidate_pairs_reviewed": 5,
+  "distinct_candidate_ids": 9,
+  "relations": {
+    "partially_overlapping": 2,
+    "related": 3
+  },
+  "checked_anchor_references": 29,
+  "limited_evidence_retained": [
+    "DREQ-0130"
+  ],
+  "synthetic_controls_passed": [
+    "same_labels_or_scope_goals_only",
+    "unknown_observation_unit",
+    "shared_observations_with_different_roles",
+    "engineering_only_with_no_scientific_approval",
+    "hypothetical_all_checks_and_approval"
+  ],
+  "formal_types_merged": 0,
+  "source_inputs_sha256": {
+    "01_research/phase_05/specialist/registry.jsonl": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+    "11_validation/audit_reports/g2_type_overlap_next/overlap_review.json": "d3de178e71d6498225a6981d4dd7deb426451cce0c750731e704a6538d709b7d",
+    "TASK_TRACKER.json": "9a4ff11a489d7307a353ef839c7ed4698671f280fa95a670b79a98f84fe55bd0",
+    "01_research/phase_05/specialist_batch45/adjudications.psv": "835750e3c4ed0a1c04dcabde4c57442de918eecc7924ed10f435c55ad8106f97",
+    "01_research/phase_05/specialist_batch45/evidence_receipts.json": "554d3bfc69a0bb92f79a2254eb9bf30f9b5d68b109ce4d2069643b2662c828f0",
+    "01_research/phase_05/specialist_batch46/adjudications.psv": "0afec95482a4cdd9cee88c8bd0c80814c8a2dbdf6c43bb5748ccdb264edee6bb",
+    "01_research/phase_05/specialist_batch46/evidence_receipts.json": "be1d5776b6f8f9754d1a51dab9b39e8908d0368fd236a8a8cf57d22524be4162",
+    "01_research/phase_05/specialist_batch47/adjudications.psv": "2fc888789d98d2a26eee8c6a71d55e5ff264c5e972da94341b16a211f8533514",
+    "01_research/phase_05/specialist_batch47/evidence_receipts.json": "412531c9bf4643e8423ce3a9d1e9f3fac8be0724140a6eaf2ca9145733c641ae",
+    "01_research/phase_05/specialist_batch48/adjudications.psv": "9085353c33ff10ab331cb997e613a504356dbc71f561818da3f86b54039091c3",
+    "01_research/phase_05/specialist_batch48/evidence_receipts.json": "7b6f203aa6f56b910a9f93245dea35cff761c60b6c484cc57b02f8882c497089",
+    "01_research/phase_05/specialist_batch49/adjudications.psv": "f7da8650d7c5733591665415c55b44f29d7d10ca6d003b2d6c025b4a1097cf06",
+    "01_research/phase_05/specialist_batch49/evidence_receipts.json": "a5c8368fa6e2569d0b064c9938f5ecd7c899a18dfb248d79775cf51ca72460a4",
+    "01_research/phase_05/specialist_batch51/adjudications.psv": "59512a52f6c19c53c145ab520e5ccb872b7ff588f231359eb2b329f8443be6a4",
+    "01_research/phase_05/specialist_batch51/evidence_receipts.json": "5ceeabbb28b14c644499ea11256d4ff01f870aebbbaa912d8635065c42e72b80",
+    "01_research/phase_05/specialist_batch52/adjudications.psv": "5056c7d2deee12b9366e485fc01b20f25894fb1077963232889c083fc33323e2",
+    "01_research/phase_05/specialist_batch52/evidence_receipts.json": "67a13dae71fe3c0840a0a9f7f5fe43b6e0fc62165f7f2c5bf786210d5de75e25",
+    "01_research/phase_05/specialist_batch53/adjudications.psv": "845288b425ea81869285e4ff97fec00797b4da280db5ed04630dafc86b235cea",
+    "01_research/phase_05/specialist_batch53/evidence_receipts.json": "ad702e82804177c35e5c64f192803b25729f8647892112bd2617331d0bc354e7"
+  },
+  "results": [
+    {
+      "left": {
+        "demand_id": "DREQ-0101",
+        "batch": 49,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "independent_data_type_candidate",
+        "checked_anchors": [
+          {
+            "anchor": "CONE-TARGET",
+            "locator": "Abstract / Purpose, measurement resolution",
+            "source_id": "CONE-SUBCELL-PMC"
+          },
+          {
+            "anchor": "CONE-DISTANCES",
+            "locator": "Abstract / Methods, measured distances between the bands",
+            "source_id": "CONE-SUBCELL-PMC"
+          },
+          {
+            "anchor": "CONE-UNCERTAINTY",
+            "locator": "Discussion / Interpretation of Band 2 Thickness",
+            "source_id": "CONE-SUBCELL-PMC"
+          }
+        ]
+      },
+      "right": {
+        "demand_id": "DREQ-0148",
+        "batch": 51,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "semantic_or_evidence_relation",
+        "checked_anchors": [
+          {
+            "anchor": "HLTH-CONE-DENSITY",
+            "locator": "Abstract / Methods / cone scale",
+            "source_id": "CROSS-HEALTHY-PMC"
+          },
+          {
+            "anchor": "FOV-LAYER-OBS",
+            "locator": "Abstract / Methods, foveal tissue measurement",
+            "source_id": "CROSS-FOVEAL-PMC"
+          },
+          {
+            "anchor": "FOV-WEAK-REL",
+            "locator": "Abstract / Results and Conclusion, observed cross-scale relation",
+            "source_id": "CROSS-FOVEAL-PMC"
+          }
+        ]
+      },
+      "relation": "related",
+      "formal_merge": false,
+      "known_non_equivalence_or_unknowns": {
+        "same_primary_goal": false,
+        "same_observation_unit": false,
+        "same_inclusion_and_exclusion": false,
+        "same_output_role": false
+      }
+    },
+    {
+      "left": {
+        "demand_id": "DREQ-0110",
+        "batch": 47,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "linked_composite_if_independently_delivered",
+        "checked_anchors": [
+          {
+            "anchor": "AMD-STRUCTURE",
+            "locator": "Abstract / Methods, structural photoreceptor examination",
+            "source_id": "RETINA-AMD-PMC"
+          },
+          {
+            "anchor": "AMD-LOCAL-THRESHOLD",
+            "locator": "Methods / Assessing the Local Retinal Light Sensitivity",
+            "source_id": "RETINA-AMD-PMC"
+          },
+          {
+            "anchor": "AMD-SAME-EYE",
+            "locator": "Abstract / Methods, within-eye matching",
+            "source_id": "RETINA-AMD-PMC"
+          }
+        ]
+      },
+      "right": {
+        "demand_id": "DREQ-0148",
+        "batch": 51,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "semantic_or_evidence_relation",
+        "checked_anchors": [
+          {
+            "anchor": "FOV-CONE-OBS",
+            "locator": "Abstract / Methods, cone mosaic and peak density source",
+            "source_id": "CROSS-FOVEAL-PMC"
+          },
+          {
+            "anchor": "FOV-LAYER-OBS",
+            "locator": "Abstract / Methods, foveal tissue measurement",
+            "source_id": "CROSS-FOVEAL-PMC"
+          },
+          {
+            "anchor": "FOV-WEAK-REL",
+            "locator": "Abstract / Results and Conclusion, observed cross-scale relation",
+            "source_id": "CROSS-FOVEAL-PMC"
+          }
+        ]
+      },
+      "relation": "partially_overlapping",
+      "formal_merge": false,
+      "known_non_equivalence_or_unknowns": {
+        "same_primary_goal": false,
+        "same_observation_unit": null,
+        "same_inclusion_and_exclusion": false,
+        "same_output_role": false
+      }
+    },
+    {
+      "left": {
+        "demand_id": "DREQ-0125",
+        "batch": 52,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "independent_data_type_candidate",
+        "checked_anchors": [
+          {
+            "anchor": "B52-FILAMENT-OBS",
+            "locator": "Fig. 10 caption, panels U and V",
+            "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL"
+          },
+          {
+            "anchor": "B52-FILAMENT-INFERENCE",
+            "locator": "Results, adjoining Denaricion interpretation",
+            "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL"
+          },
+          {
+            "anchor": "B52-FILAMENT-VOUCHER",
+            "locator": "Data Availability and Fig. 10 specimen caption",
+            "source_id": "FOSSIL-RED-ALGAE-PLoS-ORIGINAL"
+          }
+        ]
+      },
+      "right": {
+        "demand_id": "DREQ-0130",
+        "batch": 52,
+        "evidence_state": "limited_evidence_pending",
+        "type_disposition": "split_by_observation_unit_or_evidence",
+        "checked_anchors": [
+          {
+            "anchor": "B52-CAVEASPHAERA-STAGES",
+            "locator": "PubMed EFetch / AbstractText, same DOI",
+            "source_id": "CAVEASPHAERA-NCBI-AUTHOR-XML"
+          },
+          {
+            "anchor": "B52-MEGACLONOPHYCUS-STAGES",
+            "locator": "Europe PMC exact-DOI record / abstractText",
+            "source_id": "MEGACLONOPHYCUS-EUROPE-PMC-CORE"
+          }
+        ]
+      },
+      "relation": "partially_overlapping",
+      "formal_merge": false,
+      "known_non_equivalence_or_unknowns": {
+        "same_primary_goal": null,
+        "same_observation_unit": null,
+        "same_inclusion_and_exclusion": false,
+        "same_output_role": false
+      }
+    },
+    {
+      "left": {
+        "demand_id": "DREQ-0131",
+        "batch": 45,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "independent_data_type_candidate",
+        "checked_anchors": [
+          {
+            "anchor": "HADDOCK-FIELD",
+            "locator": "2.1 Biological sampling and biometric indices, sample origin",
+            "source_id": "FISH-HADDOCK-PMC"
+          },
+          {
+            "anchor": "HADDOCK-CELL-STAGES",
+            "locator": "Figure 2 caption, examples of measured cell class phases",
+            "source_id": "FISH-HADDOCK-PMC"
+          },
+          {
+            "anchor": "CATFISH-STAGES",
+            "locator": "Discussion, maturity staging and preceding figures 4–5",
+            "source_id": "FISH-CATFISH-PMC"
+          }
+        ]
+      },
+      "right": {
+        "demand_id": "DREQ-0133",
+        "batch": 53,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "independent_data_type_candidate",
+        "checked_anchors": [
+          {
+            "anchor": "ZF-STAGES",
+            "locator": "Publisher abstract, normal early developmental periods",
+            "source_id": "EMBRYO-ZF-EXACT"
+          },
+          {
+            "anchor": "ZF-FIGURE",
+            "locator": "Figure 4 / page caption, actual cleavage-phase material",
+            "source_id": "EMBRYO-ZFIN-FIG"
+          },
+          {
+            "anchor": "ZF-YEAR-CHECK",
+            "locator": "Authorised original article staging index / bibliographic line",
+            "source_id": "EMBRYO-ZFIN"
+          }
+        ]
+      },
+      "relation": "related",
+      "formal_merge": false,
+      "known_non_equivalence_or_unknowns": {
+        "same_primary_goal": false,
+        "same_observation_unit": false,
+        "same_inclusion_and_exclusion": false,
+        "same_output_role": false
+      }
+    },
+    {
+      "left": {
+        "demand_id": "DREQ-0408",
+        "batch": 46,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "independent_data_type_candidate",
+        "checked_anchors": [
+          {
+            "anchor": "B46-WEED-PHOTO",
+            "locator": "Abstract and dataset acquisition description",
+            "source_id": "DEEPWEEDS-PAPER-SAME-DOI"
+          },
+          {
+            "anchor": "B46-WEED-LABEL",
+            "locator": "Dataset labelling section",
+            "source_id": "DEEPWEEDS-PAPER-SAME-DOI"
+          },
+          {
+            "anchor": "B46-WEED-LABEL-BLOB",
+            "locator": "Pinned directory listing, entry path labels/labels.csv, sha and size",
+            "source_id": "DEEPWEEDS-LABELS-PINNED"
+          }
+        ]
+      },
+      "right": {
+        "demand_id": "DREQ-0409",
+        "batch": 48,
+        "evidence_state": "focused_scope_candidate",
+        "type_disposition": "linked_composite_if_independently_delivered",
+        "checked_anchors": [
+          {
+            "anchor": "B48-WEED-PAIR",
+            "locator": "Table 1 note and Materials and methods / Data analysis",
+            "source_id": "SNAP-BEAN-OBSERVED-DIRECT-PMC"
+          },
+          {
+            "anchor": "B48-WEED-OBSERVED",
+            "locator": "Materials and methods / Data analysis and study missing data statement",
+            "source_id": "SNAP-BEAN-PLOS-VOR"
+          },
+          {
+            "anchor": "B48-WEED-ARCHIVE",
+            "locator": "Figshare item 30191052 version 1, description and files metadata",
+            "source_id": "SNAP-BEAN-S1-VERSION-ONE"
+          }
+        ]
+      },
+      "relation": "related",
+      "formal_merge": false,
+      "known_non_equivalence_or_unknowns": {
+        "same_primary_goal": false,
+        "same_observation_unit": false,
+        "same_inclusion_and_exclusion": false,
+        "same_output_role": false
+      }
+    }
+  ]
+}

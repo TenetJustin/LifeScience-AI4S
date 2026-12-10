@@ -275,3 +275,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 第 82、83 条按形态鉴定、分类订正、矩阵输入与推断关系的交付角色分别取证。Neogene 1.0 公开清单将化石出现与年龄出处分开，PANGAEA 三件发行各自定位数据文件，并核对与合集的登记关系。04.14 补充六项模型与科学问题的数据角色，分开直接观测、训练发行、测试窗口和独立参照。 [第 82、83 条复核](02_taxonomy/science_review/g2_batch30/README.md) · [发行核验](11_validation/audit_reports/g2_asset_identity_batch26/README.md) · [模型数据角色](11_validation/audit_reports/phase04_model_data_role_next/README.md)
 
 本轮 Phase 05 第 52、53 批新增 1、2 项范围证据，跨批累计 243/449，余 206。正式准入为零，G2–G5 开放。 [第 52 批](01_research/phase_05/specialist_batch52/README.md) · [第 53 批](01_research/phase_05/specialist_batch53/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch53.json) · [本轮证据索引](07_evidence/governance/autonomous_batch25.json)
+
+## 数据类型边界、负证据和祖先关系
+
+05.13、05.15 在九个 DREQ 上补充五组近邻复核，分别记录观测单位、纳排和交付角色。提出两组部分重叠与三组相关关系，正式合并为零。05.09 部分完成，区分缺访、未检出、阈下、量化零、代理证据及模型不确定性。 [类型对照](11_validation/audit_reports/g2_type_observation_overlap_next/README.md) · [负证据](11_validation/audit_reports/phase05_negative_evidence_next/README.md)
+
+14.04 部分完成。独立复算候选树 644 条直接父子边与 1,988 对祖先关系，抽核六条非双用途自然生态父子边和 13 个真实发布角色。第 95 条保留条件同范围候选，在水生案例中区分实测浓度、代谢模型、海气交换估算和物理储量。形态关系档案定位到同一发表版本的两个不同组件，版本身份仍以发布记录核对。 [父子包含](11_validation/audit_reports/parent_child_scope_next/README.md) · [第 95 条复核](02_taxonomy/science_review/g2_batch31/README.md) · [发行及组件](11_validation/audit_reports/g2_asset_identity_batch27/README.md)
+
+本轮 Phase 05 第 54、55 批新增 1、1 项范围证据，累计 245/449，余 204，正式准入为零。G2–G5 开放。 [第 54 批](01_research/phase_05/specialist_batch54/README.md) · [第 55 批](01_research/phase_05/specialist_batch55/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch55.json) · [本轮证据索引](07_evidence/governance/autonomous_batch26.json)

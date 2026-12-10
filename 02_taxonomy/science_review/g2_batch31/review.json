@@ -1,0 +1,177 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "mapping": 95,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 95,
+    "a": "A06.04.01",
+    "e": "E02.03.01.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "生态系统能量和物质循环；储量、通量与模拟来源分字段。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.04",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.01",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "USGS_STREAM_METABOLISM_2007_2017",
+      "doi": "10.5066/f70864kx",
+      "version": null,
+      "quantity_roles": [
+        "ecosystem_production_rate_estimate",
+        "ecosystem_respiration_rate_estimate"
+      ],
+      "evidence_role": "modeled_biological_ecosystem_process",
+      "paths": [
+        "A06.04.01",
+        "E02.03.01.01"
+      ],
+      "source_ids": [
+        "STREAM_METABOLISM_OFFICIAL_DOI",
+        "STREAM_METABOLISM_NATIVE_PAPER"
+      ],
+      "limit": "主交付的生态过程率支持95局部候选。模型和附带输入仍须保持文件层身份。未查过程率、模型原值或96的具体环境响应主结论。"
+    },
+    {
+      "id": "NEON_WATER_QUALITY_RELEASE_2025",
+      "doi": "10.48443/03mj-t174",
+      "version": "RELEASE-2025",
+      "quantity_roles": [
+        "concentration_and_other_point_water_quality_measures"
+      ],
+      "evidence_role": "observed_environmental_input",
+      "paths": [],
+      "source_ids": [
+        "NEON_WATER_QUALITY_2025",
+        "NEON_WATER_QUALITY_OWNER"
+      ],
+      "limit": "水质浓度及其他观测作为底层输入角色的独立反例，与 USGS 不主张同序列或依赖。无生物过程、通量或成对归因。"
+    },
+    {
+      "id": "SEAFLUX_2021_04_03",
+      "doi": "10.5281/zenodo.5482547",
+      "version": "2021.04.03",
+      "quantity_roles": [
+        "net_sea_air_flux_estimate"
+      ],
+      "evidence_role": "harmonized_exchange_estimate",
+      "paths": [],
+      "source_ids": [
+        "SEAFLUX_VERSION_CANDIDATE",
+        "SEAFLUX_V2021_NATIVE",
+        "SEAFLUX_NATIVE_PAPER"
+      ],
+      "limit": "核心为跨边界净交换，已经定位具体版次。96 或 95 的生物响应／循环要额外直接证据；净交换不等于生态系统呼吸、净初级生产或碳库储量。"
+    },
+    {
+      "id": "NOAA_OCEAN_HEAT_ACCESSION",
+      "doi": "10.7289/v53f4mvp",
+      "version": null,
+      "quantity_roles": [
+        "physical_heat_content",
+        "physical_heat_content_change"
+      ],
+      "evidence_role": "aggregated_ocean_physical_estimates",
+      "paths": [],
+      "source_ids": [
+        "NOAA_OCEAN_HEAT_DOI"
+      ],
+      "limit": "访问号用于产品登记。变化量与指定界面通量、生态系统生物能量循环分开。未核某个历史切片发行。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "MODELED_BIOLOGICAL_RATE",
+      "role": "modeled_ecological_process",
+      "fixed": true,
+      "expected": "row95_estimate_not_direct_measurement"
+    },
+    {
+      "id": "DIRECT_BIOLOGICAL_RATE_IF_EVIDENCED",
+      "role": "observed_ecological_process",
+      "fixed": true,
+      "expected": "row95_direct_measurement_only_when_documented"
+    },
+    {
+      "id": "POINT_CONCENTRATION_OBSERVATION",
+      "role": "concentration",
+      "fixed": true,
+      "expected": "environmental_input_only"
+    },
+    {
+      "id": "INTEGRATED_HEAT_CONTENT",
+      "role": "physical_stock",
+      "fixed": true,
+      "expected": "stock_without_flux_claim"
+    },
+    {
+      "id": "STOCK_CHANGE_NO_SURFACE_FLOW",
+      "role": "stock_change",
+      "fixed": true,
+      "expected": "change_without_flux_claim"
+    },
+    {
+      "id": "NET_EXCHANGE_WITHOUT_BIOLOGICAL_PARTITION",
+      "role": "unpartitioned_physical_flux",
+      "fixed": true,
+      "expected": "flux_without_biological_process_claim"
+    },
+    {
+      "id": "EXPLICIT_BIOTIC_RESPONSE_TO_ENVIRONMENT",
+      "role": "biotic_environment_response",
+      "fixed": true,
+      "expected": "row96_separate_candidate"
+    },
+    {
+      "id": "ATTACHED_COVARIATES_WITH_PROCESS_RATES",
+      "role": "parallel_covariates_and_process",
+      "fixed": true,
+      "expected": "row95_covar_does_not_validate_96"
+    },
+    {
+      "id": "RATE_TABLE_WITH_NO_RELEASE",
+      "role": "modeled_ecological_process",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "open": [
+    "未获取原科学载荷，不能证明观测值、质量标记、最终模型的输入依赖或不确定性。",
+    "没有把生态代谢估计冒充过程率的直接实测。水生生物过程的独立直接通量实证未在此批取得。",
+    "海气二氧化碳交换的生物组成、物理贡献及向整域95的科学归属待另证。森林通量与生物量角色沿用此前候选。"
+  ]
+}

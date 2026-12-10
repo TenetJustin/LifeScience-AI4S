@@ -1,0 +1,26 @@
+{
+  "result": "passed_aquatic_process_and_quantity_boundary_replay",
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "mapping_row": 95,
+  "relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_boundary_cases": 4,
+  "direct_aquatic_biological_flux_values_verified": 0,
+  "synthetic_fixtures": {
+    "MODELED_BIOLOGICAL_RATE": "row95_estimate_not_direct_measurement",
+    "DIRECT_BIOLOGICAL_RATE_IF_EVIDENCED": "row95_direct_measurement_only_when_documented",
+    "POINT_CONCENTRATION_OBSERVATION": "environmental_input_only",
+    "INTEGRATED_HEAT_CONTENT": "stock_without_flux_claim",
+    "STOCK_CHANGE_NO_SURFACE_FLOW": "change_without_flux_claim",
+    "NET_EXCHANGE_WITHOUT_BIOLOGICAL_PARTITION": "flux_without_biological_process_claim",
+    "EXPLICIT_BIOTIC_RESPONSE_TO_ENVIRONMENT": "row96_separate_candidate",
+    "ATTACHED_COVARIATES_WITH_PROCESS_RATES": "row95_covar_does_not_validate_96",
+    "RATE_TABLE_WITH_NO_RELEASE": "hold_release_identity"
+  },
+  "source_receipts": 11,
+  "used_source_receipts": 8,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}
