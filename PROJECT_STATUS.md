@@ -259,3 +259,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 04.06 部分完成。核对四腔心脏队列发行与独立软件派生声明，保留原队列历史 v2 待核。校准、独立外部验证、几何资产与模型计算输出各有适用证据，固定队列的对照数据和更多宏观器官案例仍待核。 [虚拟器官研究](11_validation/audit_reports/phase04_virtual_organs_next/README.md)
 
 第 84 条保持方向性候选。物种清查、可回指到物种的性状记录、地理出现记录和汇总丰富度分别按实际交付判断。UKBMS 2024 周期的分物种综合指数和趋势是两个实际发行，文件定位各自核验，固定文件级输入关系仍待证。Phase 05 第 48、49 批分别补证 2、2 项，累计 237/449，余 212，正式准入为零。A/E 双轨及当前开放的 G2–G5 继续按原验收证据推进。 [第 84 条复核](02_taxonomy/science_review/g2_batch28/README.md) · [UKBMS 发行](11_validation/audit_reports/g2_asset_identity_batch24/README.md) · [第 48 批](01_research/phase_05/specialist_batch48/README.md) · [第 49 批](01_research/phase_05/specialist_batch49/README.md) · [跨批核验](11_validation/audit_reports/g2_scope_coverage_batch49.json) · [本轮证据索引](07_evidence/governance/autonomous_batch23.json)
+
+## 科学关卡复评与机器可读预检
+
+按 D-048 复评 G2 四个工作项。固定登记有 105 个节点范围提案和 228 条映射提案，自动转换授权为零。正式类型准入、独立科学判据和实际资产范围仍待证。G3 仍处文档级试点核对，G4 的目录证据覆盖既有合成测试，G5 正式文件和完整一致性核验待产出。工程通过与关卡批准分开登记。 [关卡证据清单](11_validation/audit_reports/governance/g2_readiness_next/README.md)
+
+04.09 与 16.09 部分完成。已核科研文献检索、引用定位、来源支持和人工复核边界，12 个合成用例用于验证判据。机器可读预检对照 31 份既有研究文件的路径、版本、摘要与可读性，并复跑拓扑和元数据字典验证。正式发布与科学关卡依原标准判定。 [文献证据核审](11_validation/audit_reports/phase04_agent_evidence_next/README.md) · [机器预检](13_deliverables/machine_readable/research_package_preflight/README.md)
+
+第 85 条保持条件同范围候选，复核化石出现、古花粉计数、相对组成和年代参照各自发行。WCVP 固定历史导入与当前来源地址的摘要有差异，GWDD v2.2 的物种汇总附件已独立定位。Phase 05 第 50、51 批新增 1、2 项重点范围证据，累计 240/449，余 209，正式准入为零。 [第 85 条复核](02_taxonomy/science_review/g2_batch29/README.md) · [发行复核](11_validation/audit_reports/g2_asset_identity_batch25/README.md) · [第 50 批](01_research/phase_05/specialist_batch50/README.md) · [第 51 批](01_research/phase_05/specialist_batch51/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch51.json) · [本轮证据索引](07_evidence/governance/autonomous_batch24.json)

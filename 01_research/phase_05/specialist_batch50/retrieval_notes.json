@@ -1,0 +1,74 @@
+[
+  {
+    "source_id": "FRUITING-FIELD-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1073%2Fpnas.0709037105%22%5Bdoi%5D+OR+%2210.1073%2Fpnas.1200789109%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1073%2Fpnas.0709037105%22%5Bdoi%5D+OR+%2210.1073%2Fpnas.1200789109%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 314,
+    "diagnostic": "",
+    "result": "索引定位两个公开原著编号，记录单位以已读原文核对。",
+    "substitute_anchor_ids": [
+      "B50-FUNGAL-RECORDS"
+    ]
+  },
+  {
+    "source_id": "FRUITING-FIELD-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.1073/pnas.1200789109",
+    "effective_url": "https://api.crossref.org/works/10.1073/pnas.1200789109",
+    "http_status": 200,
+    "bytes": 10356,
+    "diagnostic": "",
+    "result": "注册方书目核对题名及 DOI，未作为实测证据。",
+    "substitute_anchor_ids": [
+      "B50-FUNGAL-RECORDS"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PAIR-PMC-QUERY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22patristic+distances%22%5BTitle%2FAbstract%5D+OR+%22phylogenetic+distance+matrix%22%5BTitle%2FAbstract%5D%29+AND+%28dinosaur%5BTitle%2FAbstract%5D+OR+trilobite%5BTitle%2FAbstract%5D+OR+%22fossil+morphology%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=6",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22patristic+distances%22%5BTitle%2FAbstract%5D+OR+%22phylogenetic+distance+matrix%22%5BTitle%2FAbstract%5D%29+AND+%28dinosaur%5BTitle%2FAbstract%5D+OR+trilobite%5BTitle%2FAbstract%5D+OR+%22fossil+morphology%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=6",
+    "http_status": 200,
+    "bytes": 460,
+    "diagnostic": "",
+    "result": "限定题目或摘要查询为零结果，改用只查同主题的全文索引。",
+    "substitute_anchor_ids": [
+      "B50-PATH-CALIBRATION"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PALEO-DISTANCE-TABLE-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=dinosaur+dinosauria+fossil+morphology+%22patristic+distances%22+pairwise+evolutionary+branch+lengths+dataset+morphological+characters+palaeontology&rows=5&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=dinosaur+dinosauria+fossil+morphology+%22patristic+distances%22+pairwise+evolutionary+branch+lengths+dataset+morphological+characters+palaeontology&rows=5&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 832,
+    "diagnostic": "",
+    "result": "限定书目没有可独立核查的双端同尺度距离结果。",
+    "substitute_anchor_ids": [
+      "B50-PATH-UNITS"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PATH-FULLTEXT-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22patristic+distance%22+AND+%28dinosaur+OR+trilobite+OR+%22fossil+mammals%22%29+AND+morphological&format=json&pageSize=8",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22patristic+distance%22+AND+%28dinosaur+OR+trilobite+OR+%22fossil+mammals%22%29+AND+morphological&format=json&pageSize=8",
+    "http_status": 200,
+    "bytes": 1877,
+    "diagnostic": "",
+    "result": "范围检索找到两个直接相关原著，仅题录无法区分拓扑计数和地质校准距离。",
+    "substitute_anchor_ids": [
+      "B50-PATH-COUNT"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PATH-SLOTH-RECORD",
+    "request_url": "https://api.crossref.org/works/10.1111/pala.12639",
+    "effective_url": "https://api.crossref.org/works/10.1111/pala.12639",
+    "http_status": 200,
+    "bytes": 22488,
+    "diagnostic": "",
+    "result": "树上变化速率的书目候选未证同树明确端点的距离，不另行取得载荷。",
+    "substitute_anchor_ids": [
+      "B50-PATH-UNITS"
+    ]
+  }
+]

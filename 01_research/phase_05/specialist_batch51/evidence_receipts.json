@@ -1,0 +1,147 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "sources": [
+    {
+      "source_id": "ORG-OBESITY-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769731/",
+      "retrieved_at": "2026-12-10T20:19:12+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769731/",
+      "content_type": "text/html",
+      "bytes": 222096,
+      "sha256": "f6edd5a6751af3b41e7a150c42ca7c40f47cdbf00fa3e09b4c06cbdbcbe51f22",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Metabologia 2(1):24, 2026-11-14, doi:10.1007/s44357-026-00031-5",
+      "access_scope": "通过 PMC 实际取得正式原文 HTML。只核对公开科学口径、结果摘要和量值角色。"
+    },
+    {
+      "source_id": "CROSS-HEALTHY-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3406883/",
+      "retrieved_at": "2026-12-10T20:20:39+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3406883/",
+      "content_type": "text/html",
+      "bytes": 183474,
+      "sha256": "bdd5fab5fc333a6df8dd4d788c205d4b868c61b9d09a1cce845217d9fabfd322",
+      "extension": "html",
+      "publisher": "ARVO",
+      "edition": "Investigative Ophthalmology & Visual Science 53(7), 2012-06-14, doi:10.1167/iovs.11-8694",
+      "access_scope": "通过 PMC 实际取得正式原文 HTML。只核对公开科学口径、结果摘要和量值角色。"
+    },
+    {
+      "source_id": "CROSS-FOVEAL-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12548097/",
+      "retrieved_at": "2026-12-10T20:20:39+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12548097/",
+      "content_type": "text/html",
+      "bytes": 216060,
+      "sha256": "322f7d026bb6a7f90a3a650ddac1ae591c1eea22801626bf61b86ed4f651c14c",
+      "extension": "html",
+      "publisher": "Elsevier",
+      "edition": "Ophthalmology Science 6(1):100916, online 2025-08-18, doi:10.1016/j.xops.2025.100916",
+      "access_scope": "通过 PMC 实际取得正式原文 HTML。只核对公开科学口径、结果摘要和量值角色。"
+    },
+    {
+      "source_id": "EYE-AMPS-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730890/",
+      "retrieved_at": "2026-12-10T20:20:39+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730890/",
+      "content_type": "text/html",
+      "bytes": 164050,
+      "sha256": "5e08ca2b697fcf93892a5d56e24737e1fcc6ba1e01e4afe2c36dfa622b1afdb0",
+      "extension": "html",
+      "publisher": "ARVO",
+      "edition": "Investigative Ophthalmology & Visual Science 49(7), online 2008-03-07, doi:10.1167/iovs.07-1492",
+      "access_scope": "通过 PMC 实际取得正式原文 HTML。只核对公开科学口径、结果摘要和量值角色。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "ORG-COHORT",
+      "source_id": "ORG-OBESITY-PMC",
+      "locator": "Abstract / Methods / study design",
+      "nearby_text": "In this cross-sectional study",
+      "interpretation": "研究实际比较普通肥胖和同来源的比较人群。设计为临床观察，未在本批登记任何干预。"
+    },
+    {
+      "id": "ORG-RESP-UNIT",
+      "source_id": "ORG-OBESITY-PMC",
+      "locator": "Results / Mitochondrial respiration in muscle fibres and blood monocytes",
+      "nearby_text": "Oxygen consumption rates",
+      "interpretation": "物理耗氧率是单独采集的功能端点。肌组织和血中细胞的分母及来源各自保留。"
+    },
+    {
+      "id": "ORG-CONTENT",
+      "source_id": "ORG-OBESITY-PMC",
+      "locator": "Results / mitochondrial protein content figure and section",
+      "nearby_text": "mitochondrial protein content",
+      "interpretation": "该公开原文的组分读数同耗氧率是独立角色。只保留指标来源及组分层级。"
+    },
+    {
+      "id": "ORG-PROXY",
+      "source_id": "ORG-OBESITY-PMC",
+      "locator": "Abstract / Results / content marker interpretation",
+      "nearby_text": "mitochondrial content markers",
+      "interpretation": "组分指标不能直接外推为细胞器绝对计数，来自组织或细胞群的角色明确标注。"
+    },
+    {
+      "id": "HLTH-CONE-DENSITY",
+      "source_id": "CROSS-HEALTHY-PMC",
+      "locator": "Abstract / Methods / cone scale",
+      "nearby_text": "Cone packing density was obtained",
+      "interpretation": "细胞群密度直接取自独立的观察。复核时保留量测区域及其眼内偏心。"
+    },
+    {
+      "id": "HLTH-LAYER-BOUNDARY",
+      "source_id": "CROSS-HEALTHY-PMC",
+      "locator": "Abstract / Methods / tissue-scale boundary",
+      "nearby_text": "The ONL thickness measurements included the ONL and the Henle fiber layer",
+      "interpretation": "这个研究的组织厚度包含两层。后续比较先对齐组织边界。"
+    },
+    {
+      "id": "HLTH-PROXY-LIMIT",
+      "source_id": "CROSS-HEALTHY-PMC",
+      "locator": "Abstract / Conclusions, tissue thickness and cone density relationship",
+      "nearby_text": "thickness increasing with aging is inconsistent",
+      "interpretation": "组织尺度随年龄变化可与细胞群密度趋势不同，不支持普遍单值换算。"
+    },
+    {
+      "id": "FOV-LAYER-OBS",
+      "source_id": "CROSS-FOVEAL-PMC",
+      "locator": "Abstract / Methods, foveal tissue measurement",
+      "nearby_text": "Directional OCT images were used to derive ONL thickness measurements",
+      "interpretation": "同研究以组织影像独立测量黄斑外核层厚度，层界与其他文献并不自动一致。"
+    },
+    {
+      "id": "FOV-CONE-OBS",
+      "source_id": "CROSS-FOVEAL-PMC",
+      "locator": "Abstract / Methods, cone mosaic and peak density source",
+      "nearby_text": "Images of the foveal cone mosaic",
+      "interpretation": "公开正文记录锥细胞群图像及独立密度估计，和组织数据按眼与黄斑区域解释。"
+    },
+    {
+      "id": "FOV-WEAK-REL",
+      "source_id": "CROSS-FOVEAL-PMC",
+      "locator": "Abstract / Results and Conclusion, observed cross-scale relation",
+      "nearby_text": "weak positive correlation between maximum ONL thickness and PCD",
+      "interpretation": "比较结果为条件性弱关联。未验证普适的组织到细胞数量转换。"
+    },
+    {
+      "id": "EYE-OBSERVED",
+      "source_id": "EYE-AMPS-PMC",
+      "locator": "Abstract / Methods, ocular response",
+      "nearby_text": "Accommodative responses were measured",
+      "interpretation": "客观眼调节有直接测量并以年龄分组，支持可定位的专科子范围。"
+    },
+    {
+      "id": "EYE-OBJECTIVE",
+      "source_id": "EYE-AMPS-PMC",
+      "locator": "Results / tables and figures, objectively measured accommodation",
+      "nearby_text": "as measured objectively",
+      "interpretation": "客观调节的原文报告方法和端点可定位，不能从单一专科子例推导跨器官残余类型。"
+    }
+  ]
+}

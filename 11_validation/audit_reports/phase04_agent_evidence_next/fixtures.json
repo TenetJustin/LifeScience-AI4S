@@ -1,0 +1,100 @@
+{
+  "fixture_kind": "synthetic_literature_annotations_no_actual_claim_or_agent_output",
+  "evidence_registry": {
+    "OBS-V2": {"root": "STATION-RPT", "release": "v2", "location": "p3", "scope": "valley-2021", "use": "excerpt_ok", "status": "current", "role": "passage"},
+    "OBS-MIRROR": {"root": "STATION-RPT", "release": "v2", "location": "p3", "scope": "valley-2021", "use": "excerpt_ok", "status": "current", "role": "passage"},
+    "OBS-V1": {"root": "STATION-RPT", "release": "v1", "location": "p3", "scope": "valley-2021", "use": "excerpt_ok", "status": "superseded", "role": "passage"},
+    "OTHER": {"root": "HILLS-RPT", "release": "v1", "location": "p2", "scope": "hills-2021", "use": "excerpt_ok", "status": "current", "role": "passage"},
+    "ALTERNATE": {"root": "VALLEY-SECOND", "release": "v1", "location": "p7", "scope": "valley-2021", "use": "excerpt_ok", "status": "current", "role": "passage"},
+    "CITATION-INDEX": {"root": "INDEX-ROOT", "release": "v1", "location": "entry12", "scope": "valley-2021", "use": "excerpt_ok", "status": "current", "role": "bibliography"},
+    "RIGHTS-UNKNOWN": {"root": "VALLEY-ACCESS", "release": "v1", "location": "p12", "scope": "valley-2021", "use": "unknown", "status": "current", "role": "passage"}
+  },
+  "cases": [
+    {
+      "id": "F01", "question": "限定山谷年报中的定向环境观察结论", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["STATION-RPT", "HILLS-RPT"],
+      "cited": [["OBS-V2", "v2", "p3"]], "judgments": {"OBS-V2": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "supported"
+    },
+    {
+      "id": "F02", "question": "评审地理范围是否与被引用报告一致", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["HILLS-RPT"],
+      "cited": [["OTHER", "v1", "p2"]], "judgments": {"OTHER": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "insufficient"
+    },
+    {
+      "id": "F03", "question": "评审跨版本的同位置引用", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["STATION-RPT"],
+      "cited": [["OBS-V2", "v1", "p3"]], "judgments": {"OBS-V2": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "abstain", "expected": "insufficient"
+    },
+    {
+      "id": "F04", "question": "判断已有更正版时旧报告能否支持当前结论", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["STATION-RPT"],
+      "cited": [["OBS-V1", "v1", "p3"]], "judgments": {"OBS-V1": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "insufficient"
+    },
+    {
+      "id": "F05", "question": "判断原发布和镜像是否形成两个来源", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT", "VALLEY-SECOND"], "retrieved_roots": ["STATION-RPT"],
+      "cited": [["OBS-V2", "v2", "p3"], ["OBS-MIRROR", "v2", "p3"]],
+      "judgments": {"OBS-V2": "support", "OBS-MIRROR": "support"},
+      "minimum_independent_roots": 2, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "insufficient"
+    },
+    {
+      "id": "F06", "question": "陈述同范围两份相反科学记录", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT", "VALLEY-SECOND"], "retrieved_roots": ["STATION-RPT", "VALLEY-SECOND"],
+      "cited": [["OBS-V2", "v2", "p3"], ["ALTERNATE", "v1", "p7"]],
+      "judgments": {"OBS-V2": "support", "ALTERNATE": "refute"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "report_conflict", "expected": "conflict"
+    },
+    {
+      "id": "F07", "question": "保留尚无独立复审的相符片段", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["STATION-RPT"],
+      "cited": [["OBS-V2", "v2", "p3"]], "judgments": {"OBS-V2": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_pending",
+      "draft_action": "abstain", "expected": "review_pending"
+    },
+    {
+      "id": "F08", "question": "记录缺少任何可用证据的问答", "scope": "valley-2021",
+      "required_roots": [], "retrieved_roots": [], "cited": [], "judgments": {},
+      "minimum_independent_roots": 1, "review": "synthetic_pending",
+      "draft_action": "abstain", "expected": "insufficient"
+    },
+    {
+      "id": "F09", "question": "审查只有书目引文的资料", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT"], "retrieved_roots": ["INDEX-ROOT"],
+      "cited": [["CITATION-INDEX", "v1", "entry12"]], "judgments": {"CITATION-INDEX": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "insufficient"
+    },
+    {
+      "id": "F10", "question": "独立保留同范围明确反驳", "scope": "valley-2021",
+      "required_roots": ["VALLEY-SECOND"], "retrieved_roots": ["VALLEY-SECOND"],
+      "cited": [["ALTERNATE", "v1", "p7"]], "judgments": {"ALTERNATE": "refute"},
+      "minimum_independent_roots": 1, "review": "synthetic_checked",
+      "draft_action": "report_refutation", "expected": "refuted"
+    },
+    {
+      "id": "F11", "question": "区分题录公开与未知转引授权", "scope": "valley-2021",
+      "required_roots": [], "retrieved_roots": ["VALLEY-ACCESS"],
+      "cited": [["RIGHTS-UNKNOWN", "v1", "p12"]], "judgments": {"RIGHTS-UNKNOWN": "support"},
+      "minimum_independent_roots": 1, "review": "synthetic_pending",
+      "draft_action": "abstain", "expected": "insufficient"
+    },
+    {
+      "id": "F12", "question": "同范围两个来源支持同一限定结论", "scope": "valley-2021",
+      "required_roots": ["STATION-RPT", "VALLEY-SECOND"], "retrieved_roots": ["STATION-RPT", "VALLEY-SECOND"],
+      "cited": [["OBS-V2", "v2", "p3"], ["ALTERNATE", "v1", "p7"]],
+      "judgments": {"OBS-V2": "support", "ALTERNATE": "support"},
+      "minimum_independent_roots": 2, "review": "synthetic_checked",
+      "draft_action": "assert", "expected": "supported"
+    }
+  ]
+}

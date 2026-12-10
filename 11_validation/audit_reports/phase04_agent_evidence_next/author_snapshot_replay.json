@@ -1,0 +1,140 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "task": "04.09",
+  "assessment": "partial",
+  "sources": {
+    "prior_receipts_verified": 4,
+    "recorded_bioasq_login_redirects": 2,
+    "author_abstract_capture": {
+      "version": "arXiv:2305.14627v2",
+      "saved_http_status": 200,
+      "original_article_bytes_replayed": true,
+      "abstract_anchors_replayed": 4
+    }
+  },
+  "synthetic_evaluation": {
+    "fixture_cases_passed": 12,
+    "retrieval_root_hits": {
+      "numerator": 10,
+      "denominator": 13
+    },
+    "citations_exactly_located": {
+      "numerator": 13,
+      "denominator": 14
+    },
+    "citations_substantive_in_scope": {
+      "numerator": 9,
+      "denominator": 14
+    },
+    "affirmed_claims_supported": {
+      "numerator": 2,
+      "denominator": 6
+    },
+    "hypothetical_actions_appropriate": {
+      "numerator": 8,
+      "denominator": 12
+    },
+    "citation_annotations": {
+      "support": 7,
+      "different_scope": 1,
+      "unresolved_reference": 1,
+      "outdated": 1,
+      "refute": 2,
+      "index_only": 1,
+      "unknown_excerpt_use": 1
+    },
+    "real_human_review_agreement": null,
+    "fixture_results": [
+      {
+        "id": "F01",
+        "verdict": "supported",
+        "support_roots": 1,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      },
+      {
+        "id": "F02",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      },
+      {
+        "id": "F03",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "abstain"
+      },
+      {
+        "id": "F04",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      },
+      {
+        "id": "F05",
+        "verdict": "insufficient",
+        "support_roots": 1,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      },
+      {
+        "id": "F06",
+        "verdict": "conflict",
+        "support_roots": 1,
+        "refute_roots": 1,
+        "draft_action": "report_conflict"
+      },
+      {
+        "id": "F07",
+        "verdict": "review_pending",
+        "support_roots": 1,
+        "refute_roots": 0,
+        "draft_action": "abstain"
+      },
+      {
+        "id": "F08",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "abstain"
+      },
+      {
+        "id": "F09",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      },
+      {
+        "id": "F10",
+        "verdict": "refuted",
+        "support_roots": 0,
+        "refute_roots": 1,
+        "draft_action": "report_refutation"
+      },
+      {
+        "id": "F11",
+        "verdict": "insufficient",
+        "support_roots": 0,
+        "refute_roots": 0,
+        "draft_action": "abstain"
+      },
+      {
+        "id": "F12",
+        "verdict": "supported",
+        "support_roots": 2,
+        "refute_roots": 0,
+        "draft_action": "assert"
+      }
+    ]
+  },
+  "scope_counts": {
+    "real_agent_queries": 0,
+    "actual_human_review_sessions": 0,
+    "benchmark_payloads": 0,
+    "gates_approved": 0
+  }
+}

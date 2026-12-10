@@ -1,0 +1,68 @@
+[
+  {
+    "source_id": "ORG-MEASURE-EXACT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1111/apha.13772",
+    "retrieved_at": "2026-12-10T20:19:12+00:00",
+    "error": "The read operation timed out",
+    "result": "肌肉细胞器研究索引读取超时。改核普通临床横截面原文中的两个独立观察角色。",
+    "substitute_anchor_ids": [
+      "ORG-RESP-UNIT",
+      "ORG-CONTENT"
+    ]
+  },
+  {
+    "source_id": "ORG-MEASURE-DOI",
+    "url": "https://doi.org/10.1111/apha.13772",
+    "retrieved_at": "2026-12-10T20:19:51+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "目标发表方入口 HTTP 403，没有取得该全文。现有公开原文对证据角色已提供直接说明。",
+    "substitute_anchor_ids": [
+      "ORG-COHORT",
+      "ORG-PROXY"
+    ]
+  },
+  {
+    "source_id": "CROSS-NUCLEAR-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22outer%20nuclear%20layer%22%20AND%20TITLE_ABS%3A%22cone%20density%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T20:19:26+00:00",
+    "error": "The read operation timed out",
+    "result": "黄斑分层影像的索引读取超时，采用同眼区域口径明确的两篇独立原文。",
+    "substitute_anchor_ids": [
+      "HLTH-LAYER-BOUNDARY",
+      "FOV-LAYER-OBS"
+    ]
+  },
+  {
+    "source_id": "CROSS-LAYERS-EXACT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1177/11206721221144477",
+    "retrieved_at": "2026-12-10T20:19:12+00:00",
+    "error": "The read operation timed out",
+    "result": "备选年龄研究的索引读取超时。核查正式原文中不同组织分层及细胞群读数的范围。",
+    "substitute_anchor_ids": [
+      "HLTH-CONE-DENSITY",
+      "FOV-CONE-OBS"
+    ]
+  },
+  {
+    "source_id": "EYE-AMPS-EXACT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22objectively%20measured%20accommodative%20amplitudes%22",
+    "retrieved_at": "2026-12-10T20:19:12+00:00",
+    "error": "The read operation timed out",
+    "result": "客观调节的索引读取超时，已由可取得的 PMC 文献核查。",
+    "substitute_anchor_ids": [
+      "EYE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "EYE-AMPS-DOI",
+    "url": "https://doi.org/10.1167/iovs.07-1492",
+    "retrieved_at": "2026-12-10T20:19:51+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "同 DOI 的发表方入口 HTTP 403。同行评议原文可从 PMC 获取。",
+    "substitute_anchor_ids": [
+      "EYE-OBJECTIVE"
+    ]
+  }
+]

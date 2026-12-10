@@ -1,0 +1,178 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "PALEOTEMP_PAPER",
+      "requested_url": "https://api.crossref.org/works/10.1038/s41597-020-0445-3",
+      "retrieved_utc": "2026-12-10T20:18:32.647148+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1038/s41597-020-0445-3",
+      "bytes": 233889,
+      "sha256": "501daf13b6be2b2ce422df8c2ce0a2881693ddda5448dc73beb4501b2d9a8746",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 作者原文章的 DOI 及题名",
+      "observed": {
+        "doi": "10.1038/s41597-020-0445-3",
+        "title": "A global database of Holocene paleotemperature records",
+        "scope": "关联科学论文独立于气候发布 DOI，论文标题确认目标为古温度记录。"
+      }
+    },
+    {
+      "id": "PALEOTEMP_DATA_CANDIDATE",
+      "requested_url": "https://api.datacite.org/dois/10.25921/4ry2-g808",
+      "retrieved_utc": "2026-12-10T20:18:32.647515+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.25921/4ry2-g808",
+      "bytes": 9528,
+      "sha256": "007cb0867507ae7918f61f390ee173aa69d169e3c60b32620068f734fdd12861",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "NOAA/WDS 的 DataCite 元数据、项目名和主要代用量",
+      "observed": {
+        "doi": "10.25921/4ry2-g808",
+        "version": null,
+        "publication_year": 2020,
+        "value_role": "temperature_sensitive_paleoclimate_proxy_archive",
+        "scope": "主交付为全新世的气候温度代用记录汇编，数据可被生物科学引用；仅凭共用沉积样本、代用物或时期不能改判为古生物观测。"
+      }
+    },
+    {
+      "id": "NEOTOMA_INFO",
+      "requested_url": "https://www.neotomadb.org/",
+      "retrieved_utc": "2026-12-10T20:18:32.647818+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "used": false,
+      "locator": "实际访问与替代",
+      "observed": {
+        "scope": "Neotoma 公开入口返回 403；以 PANGAEA 独立发布作该科学范围证据，不假定与 Neotoma 的发布对象一样。"
+      }
+    },
+    {
+      "id": "POLLEN_COUNTS_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.1594/pangaea.898389",
+      "retrieved_utc": "2026-12-10T20:19:02.396415+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.898389",
+      "bytes": 45548,
+      "sha256": "712f0e2b6a2ddf8be746859df6bbf79038b858856feb5f31d139ecbc71afc372",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "PANGAEA 的计数表 DOI、出版年份和简要说明",
+      "observed": {
+        "doi": "10.1594/pangaea.898389",
+        "version": null,
+        "publication_year": 2019,
+        "collected_calendar_years": [
+          "1959",
+          "2011"
+        ],
+        "study_age_label": "last 40 ka",
+        "value_role": "taxonomically_harmonized_fossil_pollen_counts",
+        "scope": "在统一分类整理和样本年代口径下发布化石花粉计数。现代采集日期不代替标本沉积时期，核证为整理后的计数交付。"
+      }
+    },
+    {
+      "id": "POLLEN_PERCENTAGES_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.1594/pangaea.898397",
+      "retrieved_utc": "2026-12-10T20:19:02.397027+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.898397",
+      "bytes": 45528,
+      "sha256": "af80f6e6dd3aadf557149cfde0d94a70b7adf6d1441a146acd759049380bbca0",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "PANGAEA 百分比表的独立 DOI 和题名",
+      "observed": {
+        "doi": "10.1594/pangaea.898397",
+        "version": null,
+        "publication_year": 2019,
+        "collected_calendar_years": [
+          "1959",
+          "2011"
+        ],
+        "study_age_label": "last 40 ka",
+        "value_role": "relative_fossil_pollen_percentages",
+        "scope": "同一个古花粉研究的相对组成另有 DOI；分类汇合和相对值是既有科学处理，不能还原成直接计数。"
+      }
+    },
+    {
+      "id": "POLLEN_DATING_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.1594/pangaea.909360",
+      "retrieved_utc": "2026-12-10T20:19:02.397434+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.909360",
+      "bytes": 27253,
+      "sha256": "cb0d6f422268f70266a2776d6d7cf578e7335959b2f77acb25f9603231590359",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "PANGAEA 年代支持产品 DOI 与原题名",
+      "observed": {
+        "doi": "10.1594/pangaea.909360",
+        "version": null,
+        "publication_year": 2019,
+        "value_role": "sample_dating_support",
+        "scope": "按题名交付样本年代支持，独立于古花粉计数及相对组成。版本号未填，不能将年代输入认定为另一次化石生物观测。"
+      }
+    },
+    {
+      "id": "FOSSIL_ARCHIVE_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.24168231",
+      "retrieved_utc": "2026-12-10T20:19:02.397767+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.24168231",
+      "bytes": 12191,
+      "sha256": "f19358e372ac3b82dfcfc47e60d6bde03249e702b9f6bb7d511bdd2646c689e7",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 指定数据 DOI 的发行版次与作者摘要",
+      "observed": {
+        "doi": "10.5281/zenodo.24168231",
+        "version": "1.0",
+        "issued": "2026-11-12",
+        "geological_scope": "Neogene",
+        "age_description": "estimated_minimum_and_maximum",
+        "organization": "taxonomic_fossil_occurrence_records",
+        "scope": "作者版研究补充表的主要交付是新近纪海洋脊椎动物的化石出现，包含有来源的地质年龄估计范围。没有复核地点明细、完整性或演化速率。"
+      }
+    },
+    {
+      "id": "FOSSIL_ARCHIVE_NATIVE",
+      "requested_url": "https://zenodo.org/records/24168231",
+      "retrieved_utc": "2026-12-10T20:19:02.398384+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/24168231",
+      "bytes": 95009,
+      "sha256": "c2f9b5b927b28da27d15b47dec1d0d8f68318d316d3c46e211fb7a473747d0a3",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 指定发布标题、版次和日期",
+      "observed": {
+        "doi": "10.5281/zenodo.24168231",
+        "version": "1.0",
+        "issued": "2026-11-12",
+        "scope": "区分确定的补充表发行和原数据库持续更新。"
+      }
+    },
+    {
+      "id": "MODERN_RELATIVES_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.15468/dd.6c5fkx",
+      "retrieved_utc": "2026-12-10T20:19:02.398838+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.15468/dd.6c5fkx",
+      "bytes": 284234,
+      "sha256": "9711852850023912a1c9f85dd1675a2253ebef613622bd6a0ef299792de620c2",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "GBIF 派生数据 DOI 的登记题名和简要数据类型",
+      "observed": {
+        "doi": "10.15468/dd.6c5fkx",
+        "version": null,
+        "value_role": "extant_relative_occurrences",
+        "scope": "主交付为现代近缘植物出现记录，被用于古生态解释或模型验证。未继承化石年代或生物学身份、未记录具体位置信息。"
+      }
+    }
+  ]
+}

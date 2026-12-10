@@ -192,3 +192,9 @@
 [本轮证据索引及回执哈希](governance/autonomous_batch23.json) · [第 84 条清查与性状参考原证](../02_taxonomy/science_review/g2_batch28/source_receipts.json) · [UKBMS 分发与版本原证](../11_validation/audit_reports/g2_asset_identity_batch24/source_receipts.json) · [第 48 批范围原证](../01_research/phase_05/specialist_batch48/evidence_receipts.json) · [第 49 批范围原证](../01_research/phase_05/specialist_batch49/evidence_receipts.json)
 
 [虚拟器官模型研究原证](../11_validation/audit_reports/phase04_virtual_organs_next/evidence.json) · [模拟质询独立意见](../13_deliverables/interview/mock_panel/reviewer.json) · [模拟质询复验](../13_deliverables/interview/mock_panel/verification.json)
+
+## 科学关卡复评、古生态发行和机器交付预检
+
+[本轮证据索引及回执哈希](governance/autonomous_batch24.json) · [G2 及后续关卡复评](../11_validation/audit_reports/governance/g2_readiness_next/verification.json) · [第 85 条古生物范围原证](../02_taxonomy/science_review/g2_batch29/source_receipts.json) · [WCVP 与 GWDD 精确发行](../11_validation/audit_reports/g2_asset_identity_batch25/source_receipts.json)
+
+[第 50 批范围原证](../01_research/phase_05/specialist_batch50/evidence_receipts.json) · [第 51 批范围原证](../01_research/phase_05/specialist_batch51/evidence_receipts.json) · [科研文献证据核审](../11_validation/audit_reports/phase04_agent_evidence_next/evidence.json) · [机器可读成果预检](../13_deliverables/machine_readable/research_package_preflight/verification.json)

@@ -1,0 +1,102 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "capture_scope": "Limited published natural observation and morphology-derived estimates; no asset payload.",
+  "sources": [
+    {
+      "source_id": "FRUITING-PNAS-2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437857/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437857/",
+      "retrieved_at": "2026-12-10T20:18:52+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 163657,
+      "sha256": "e3686ac9be25c9bb9660bfbedfb3435f1fe3ac5875dfdc7917a5360f7ae5f9bc",
+      "extension": "html",
+      "edition": "Proceedings of the National Academy of Sciences 109:14488–14493 (2012), DOI 10.1073/pnas.1200789109, PMC3437857 full text",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "FRUITING-PNAS-2008",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2268836/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2268836/",
+      "retrieved_at": "2026-12-10T20:18:52+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 143303,
+      "sha256": "223ce0a5d34e997794d799e28a9f5a5efcdb489a1fbfa591fddb919fa18b1193",
+      "extension": "html",
+      "edition": "Proceedings of the National Academy of Sciences 105:3811–3814 (2008), DOI 10.1073/pnas.0709037105, PMC2268836 full text",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CERATOPSIAN-FRILL-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7381594/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7381594/",
+      "retrieved_at": "2026-12-10T20:19:35+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 352103,
+      "sha256": "167b447b20c6eb83893c50c71ad77710111a35de0fd6092f0a4ec6174a7d85ec",
+      "extension": "html",
+      "edition": "Ecology and Evolution 10:6288–6309 (2020), DOI 10.1002/ece3.6361, PMC7381594 full text",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "THERAPSIDS-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3911975/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3911975/",
+      "retrieved_at": "2026-12-10T20:19:35+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 243563,
+      "sha256": "d81c8b1ee7d710dfa03f8fc650375fe7c1aa300110965b8e9527b51d2463d71e",
+      "extension": "html",
+      "edition": "PLOS ONE 9:e87553 (2014), DOI 10.1371/journal.pone.0087553, PMC3911975 full text",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B50-FUNGAL-RECORDS",
+      "source_id": "FRUITING-PNAS-2012",
+      "locator": "Methods / Data, geographic and record sources",
+      "nearby_text": "digitized fungal herbarium data and field records",
+      "verified_scope": "实体数据来自标本及自然观察记录；附原著没有为本次检出提供独立个体跟踪证据。"
+    },
+    {
+      "id": "B50-FUNGAL-SPACE",
+      "source_id": "FRUITING-PNAS-2012",
+      "locator": "Methods / Data, location granularity",
+      "nearby_text": "the geographic midpoints of municipalities and vice-counties",
+      "verified_scope": "原著明确部分数据的地理引用粒度，地理聚合点不能当标本原始精确地点。"
+    },
+    {
+      "id": "B50-FUNGAL-STAGE",
+      "source_id": "FRUITING-PNAS-2008",
+      "locator": "Opening paragraphs and Methods, dated herbarium treatment of fruit bodies",
+      "nearby_text": "dated herbarium records",
+      "verified_scope": "作者明确日期标本和大型伞菌状子实体出现语境，野外实际存在标本与群体物候统计是不同证据层。"
+    },
+    {
+      "id": "B50-PATH-COUNT",
+      "source_id": "THERAPSIDS-ORIGINAL",
+      "locator": "Methods / Phylogenetic Patterns Reference Cladogram, Clade Ranks and Patristic Distances",
+      "nearby_text": "the number of nodes passed through from the hypothetical ancestor",
+      "verified_scope": "术语称枝距，实际度量为经过节点计数。不能据此把拓扑计数写入度量枝长。"
+    },
+    {
+      "id": "B50-PATH-CALIBRATION",
+      "source_id": "CERATOPSIAN-FRILL-ORIGINAL",
+      "locator": "Methods / Phylogenetic analysis, first and last appearances",
+      "nearby_text": "calibrated using the first and last appearance datum",
+      "verified_scope": "自然化石形态树采用地层时标；只保留校准用途与来源角色，不复制作法。"
+    },
+    {
+      "id": "B50-PATH-UNITS",
+      "source_id": "CERATOPSIAN-FRILL-ORIGINAL",
+      "locator": "Discussion / Long terminal branches and geological-age uncertainty",
+      "nearby_text": "deep branches subtending each species",
+      "verified_scope": "发表正文按地质年量纲讨论角龙类终端分支估计，未提供足以独立核对的两端路径记录及精度。"
+    }
+  ]
+}
