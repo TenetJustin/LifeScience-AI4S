@@ -1,0 +1,72 @@
+{
+  "baseline": "1d87e1c3a84fa445e55499f7152a46edf616451e",
+  "registry_version": "11.02-0.1.0-draft",
+  "task_id": "11.02",
+  "scope": "non_sensitive_metadata_and_synthetic_fixtures",
+  "metrics": {
+    "ct_pixel_spacing": {
+      "quality_checks": ["P11-Q02"],
+      "data_scope": "Classic single-frame, multi-row and multi-column DICOM CT Image IOD, normalized header metadata only",
+      "observation_unit": "expected CT image instance",
+      "denominator": "expected instances in the pinned header manifest within this profile",
+      "numerator": "instances with the required finite positive pair in DICOM row-column order and normalized mm units",
+      "result_unit": "validated instance count and proportion",
+      "measurement_unit": "mm per adjacent pixel center spacing along each axis",
+      "known_exclusion": "explicitly documented single-row or single-column geometry outside the profile",
+      "threshold": {"kind": "deterministic_profile_contract", "required_fraction": 1},
+      "sources": ["DICOM-CT-ANATOMY", "DICOM-IMAGE-PLANE", "DICOM-PIXEL-ORDER"],
+      "measurement_state": "synthetic_only_actual_accuracy_not_measured"
+    },
+    "worldcover_class_codes": {
+      "quality_checks": ["P11-Q02", "P11-Q05"],
+      "data_scope": "ESA WorldCover 2021 v200 Map band, fixed tile grid and declared valid-data mask",
+      "observation_unit": "planned Map grid cell",
+      "denominator": "planned Map grid cells less explicitly masked NoData cells",
+      "numerator": "evaluable cells whose encoded integer value is one of Table 3's eleven class codes",
+      "result_unit": "pixel count and proportion",
+      "allowed_codes": [10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 100],
+      "known_exclusion": "NoData verified from the pinned grid mask, never inferred from an unrecognized code",
+      "threshold": {"kind": "deterministic_profile_contract", "required_fraction": 1},
+      "sources": ["ESA-WC-PUM2"],
+      "measurement_state": "synthetic_only_actual_tile_values_not_measured"
+    },
+    "worldcover_reference_agreement": {
+      "quality_checks": ["P11-Q05", "P11-Q06"],
+      "data_scope": "Pinned Map-to-reference cell comparisons in a selected area, edition and reference year",
+      "observation_unit": "planned map-reference pair",
+      "denominator": "verified eligible pairs with authorized independent labels and matched place, time and legend",
+      "numerator": "eligible pairs with matching class codes",
+      "result_unit": "pair count and observed agreement proportion",
+      "coverage": "report planned, eligible, unresolved, ineligible and stratum counts separately",
+      "exclusions": "model-derived, reused training, unmatched geography or time and unresolved legend pairs are ineligible or pending",
+      "threshold": {"kind": "task_dependent_unset", "required_fraction": null},
+      "sources": ["ESA-WC-PUM2", "ESA-WC-PVR2"],
+      "measurement_state": "synthetic_only_no_confirmed_tile_reference_dataset"
+    },
+    "ghcnd_tmax_daily_adequacy": {
+      "quality_checks": ["P11-Q02", "P11-Q05", "P11-Q06"],
+      "data_scope": "Pinned NOAA GHCN-Daily station TMAX series for a declared date window",
+      "observation_unit": "expected station-variable-source calendar day",
+      "denominator": "planned calendar days in the declared fixed series and station window, after independently documented outage exceptions",
+      "numerator": "days with one numeric non-sentinel TMAX and a present source QFLAG that did not fail a source QA check",
+      "result_unit": "station-day count and observed measurement proportion",
+      "measurement_unit": "stored tenths of degrees Celsius for TMAX",
+      "missing_code": -9999,
+      "threshold": {"kind": "task_dependent_unset", "required_fraction": null},
+      "sources": ["NOAA-GHCND"],
+      "measurement_state": "synthetic_only_no_station_payload"
+    },
+    "literature_claim_traceability": {
+      "quality_checks": ["P11-Q02", "P11-Q05"],
+      "data_scope": "Selected positive scientific claims with a fixed primary publication DOI and evidence locator",
+      "observation_unit": "planned claim-to-primary-publication evidence assertion",
+      "denominator": "all planned positive evidence assertions for the declared topic and source version",
+      "numerator": "assertions with verified article identity, usable localized evidence, verified scope, and authoritative status observation at the fixed cutoff",
+      "result_unit": "assertion count and proportion",
+      "known_separate_roles": "retracted papers may provide historical retraction evidence but do not count as positive scientific support in this metric",
+      "threshold": {"kind": "deterministic_profile_contract", "required_fraction": 1},
+      "sources": ["CR-REGISTER", "CR-CROSSMARK"],
+      "measurement_state": "synthetic_only_no_real_claim_reviews"
+    }
+  }
+}

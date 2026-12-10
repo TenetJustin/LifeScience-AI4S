@@ -1,0 +1,100 @@
+{
+  "baseline": "1d87e1c3a84fa445e55499f7152a46edf616451e",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S14",
+  "recommended_resolution": "clarify_whole_plant_phenophase_and_plant_organ_scope_on_candidate_patch_application",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "同时登记实际记录的可见结构、观测单元、时间表达和主要科学问题。观测器官表现可以是整株物候的征象，也可以有单独组织、形态或器官形成的结果。",
+    "A 植物专业候选可直接包括植物特有的个体发育及其特有局部发育问题。通用器官发育候选须另核主要科学问题。E 的相应入口按全株或器官尺度选择。",
+    "表示观测网络可检索或下载的标识不固定任意查询出的样本集合。地面观测与像元推断各自按实际交付识别。",
+    "第 52 条的较宽候选仅由已审范围支持。第 41 条保留经证实的共同器官科学范围，不将其转为忽略 A 植物专业边界的全量等价。"
+  ],
+  "candidate_mappings": [
+    {"row": 41, "pair": ["A03.03.04", "E01.06.01.04"], "status": "conditional_same_scope"},
+    {"row": 52, "pair": ["A05.01.02", "E01.07.03.02"], "status": "broader_than_candidate"}
+  ],
+  "cases": [
+    {
+      "id": "S14-HF003-WOODY-PHENOLOGY-37",
+      "kind": "registered_dataset",
+      "source_ids": ["HF003_HARVARD", "HF003_DATACITE"],
+      "identity": "10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "publisher_version": "37",
+      "type_scope": "whole_plant_phenophase",
+      "sampling_unit": "带标记的木本植物个体",
+      "primary_paths": ["A05.01.02", "E01.07.03.02"],
+      "disposition": "plant_phenophase_candidate",
+      "finding": "v.37 发布明确是自然环境中木本植株的长期季节物候。芽开放、叶展开和相关计数用于确定同一株的季节状态，非特定芽或叶器官的结构形成交付。作者固定发行引用与 DataCite 已对账，DataCite 的版本字段空，载荷与条款未逐件复验。"
+    },
+    {
+      "id": "S14-SMYTH-FLOWER-DEVELOPMENT",
+      "kind": "published_scope",
+      "source_ids": ["SMYTH_CROSSREF", "SMYTH_DOI_QUERY", "SMYTH_NLM"],
+      "identity": null,
+      "publisher_version": null,
+      "type_scope": "plant_specific_organ_morphogenesis",
+      "sampling_unit": "花及各花部结构",
+      "primary_paths": ["A05.01.02", "E01.06.01.04"],
+      "disposition": "plant_organ_different_track_scope",
+      "finding": "原文章主要交付花部形态形成序列和发育结构，而非植株在某日是否开花。传统 A 候选按明确植物特有发育，E 候选按器官发生。DOI 10.1105/tpc.2.8.755 是论文标识，未认定形成固定数据发行。"
+    },
+    {
+      "id": "S14-USANPN-DYNAMIC-OBSERVATIONS",
+      "kind": "dynamic_service_registration",
+      "source_ids": ["USA_NPN_F78S4N1V_DATACITE", "NPN_DECLARED_ACCESS"],
+      "identity": "10.5066/f78s4n1v",
+      "publisher_version": null,
+      "type_scope": "dynamic_multi_scope_service",
+      "sampling_unit": "按查询限定的各类自然物候观察",
+      "primary_paths": [],
+      "disposition": "hold_dynamic_snapshot",
+      "finding": "DataCite 标为 Dataset，摘要明示 DOI 指向支持定制与动态下载的观察数据工具，来源范围包括植物和动物。需实际查询参数、保留范围、日期及快照校验才可复核指定植物子集，未生成输出或判整个平台入植物主题。"
+    },
+    {
+      "id": "S14-MODIS-LAND-SURFACE-PHENOLOGY",
+      "kind": "registered_dataset",
+      "source_ids": ["MODIS_MCD12Q2_DATACITE", "MODIS_MCD12Q2_CMR"],
+      "identity": "10.5067/modis/mcd12q2.061",
+      "publisher_version": "061",
+      "type_scope": "pixel_surface_phenology",
+      "sampling_unit": "500 米栅格与年度植被周期指标",
+      "primary_paths": [],
+      "disposition": "hold_landscape_scope",
+      "finding": "NASA CMR 确认数据版本 061，产品是按年提供的地表物候像元推断。与植株或器官直接观测的生物单元不同。可作空间生态专题研究输入，具体主归仍待实际落地科学用途与发布范围复核。"
+    },
+    {
+      "id": "S14-WHOLE-PLANT-FLOWER-PRESENCE-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "publisher_version": null,
+      "type_scope": "whole_plant_phenophase",
+      "sampling_unit": "明确按植株判定的花期",
+      "primary_paths": ["A05.01.02", "E01.07.03.02"],
+      "disposition": "plant_phenophase_candidate",
+      "finding": "观察表有花结构名，但数据只表达该株是否或何时开始开花。器官字样不使结果成为组织形成专题。"
+    },
+    {
+      "id": "S14-UNBOUND-BRANCH-EVENT-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "publisher_version": null,
+      "type_scope": "unbound_scale_proxy",
+      "sampling_unit": "发育目的不明的孤立枝段",
+      "primary_paths": [],
+      "disposition": "hold_observation_scale",
+      "finding": "记录单枝外观变化，但没有声明如何代表植株物候，也没有记录局部结构形成结果。不能补出整体或局部主路径。"
+    }
+  ],
+  "unresolved": [
+    "USA-NPN 的植物查询子集尚未产生固定版本或内容摘要，未把该服务认定为一个植物数据发行。",
+    "MODIS 数据载荷和专题主路径待研究，不从栅格估计推断逐株生物阶段。",
+    "拟议宽窄关系只适用于已审核范围，不能自动双向转换；G2 仍开放。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

@@ -104,3 +104,9 @@
 [批次及系统偏差研究原证](../11_validation/audit_reports/batch_bias_research_next/source_receipts.json) · [训练和再分发法律原典](../11_validation/audit_reports/training_rights_research_next/rights_evidence.json) · [开放与受控访问官方来源](../11_validation/audit_reports/access_governance_design_next/source_receipts.json) · [合规检查表原证](../11_validation/audit_reports/compliance_checklist_next/source_receipts.json)
 
 [S10 整胚与器官图谱来源](../02_taxonomy/science_review/g2_batch13/source_receipts.json) · [四腔心脏原数据和软件 DOI 回执](../11_validation/audit_reports/g2_asset_identity_batch13/source_receipts.json) · [第十八批科研方法候选](../01_research/phase_05/specialist_batch18/evidence_receipts.json) · [第十九批辅助类研判](../01_research/phase_05/specialist_batch19/evidence_receipts.json)
+
+## 专业质量、法律原典及物候边界
+
+[质量评价方法原证](../11_validation/audit_reports/quality_methods_research_next/source_receipts.json) · [专业指标规范与产品原证](../11_validation/audit_reports/specialty_quality_metrics_next/source_receipts.json) · [临床隐私法规原典及版本](../11_validation/audit_reports/clinical_privacy_law_next/law_evidence.json) · [泄漏与污染原证](../11_validation/audit_reports/ai_leakage_research_next/source_receipts.json)
+
+[物候与器官发育来源](../02_taxonomy/science_review/g2_batch14/source_receipts.json) · [GBIF 与 Retraction Watch 发布证据](../11_validation/audit_reports/g2_asset_identity_batch14/source_receipts.json) · [第二十批科研方法候选](../01_research/phase_05/specialist_batch20/evidence_receipts.json) · [第二十一批食品领域研判](../01_research/phase_05/specialist_batch21/evidence_receipts.json)

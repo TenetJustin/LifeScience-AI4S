@@ -1,0 +1,91 @@
+{
+  "synthetic_checks": 12,
+  "cases": {
+    "known_disjoint_scoped_example": {
+      "flags": [],
+      "interpretation": "no_fixture_flag_for_audited_scope",
+      "claims_full_independence": false
+    },
+    "patient_repeats_across_partitions": {
+      "flags": [
+        "same_observation_group_across_splits"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "duplicate_file_with_new_identity": {
+      "flags": [
+        "identical_observation_content_across_splits"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "feature_after_prediction": {
+      "flags": [
+        "feature_known_only_after_prediction"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "close_unknown_time": {
+      "flags": [
+        "temporal_availability_unresolved"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "fitting_transform_on_all_splits": {
+      "flags": [
+        "fitted_transform_used_non_training_records"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "test_reuse": {
+      "flags": [
+        "test_reuse_for_selection"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "external_model_inventory_unavailable": {
+      "flags": [
+        "prior_exposure_coverage_unresolved"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "confirmed_scoped_inventory_with_near_duplicate": {
+      "flags": [
+        "near_duplicate_requires_adjudication"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "missing_group_and_scope": {
+      "flags": [
+        "observation_digest_unavailable",
+        "observation_group_unresolved"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "invalid_split": {
+      "flags": [
+        "required_partition_scope_unrepresented",
+        "split_unresolved"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    },
+    "no_records_in_scope": {
+      "flags": [
+        "required_partition_scope_unrepresented"
+      ],
+      "interpretation": "requires_scoped_review",
+      "claims_full_independence": false
+    }
+  },
+  "model_training_runs": 0,
+  "real_evaluation_splits_examined": 0
+}

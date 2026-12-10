@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 24.2%（62/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 25.8%（66/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -137,3 +137,11 @@ Phase 05 第十六、十七批新增 6 项重点范围证据，余 317 项。此
 四腔心脏原数据发行与两项软件发行的派生关系已定位。历史 v2 仍缺正式发行证据。S10 复判区分整胚图谱内的器官标注与独立器官图谱，九项边界修订进入可复跑 A/E 预览，G2 继续开放。 [四腔队列原始发行和派生关系](11_validation/audit_reports/g2_asset_identity_batch13/README.md) · [S10 分类复判](02_taxonomy/science_review/g2_batch13/README.md) · [双轨预览](02_taxonomy/science_review/combined_scoped_preview/verification_through13.json)
 
 Phase 05 第十八、十九批新增 15 项重点范围证据，涉及统计、计量、元数据审计和辅助综合资料。DREQ-0690 的跨域知识图谱仍缺能证明其独立科学边界的实际交付。累计补齐 147 项，余 302 项，正式类型准入为 0。 [科研方法逐项复核](01_research/phase_05/specialist_batch18/README.md) · [辅助类逐项复核](01_research/phase_05/specialist_batch19/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch19.json)
+
+## 专业质量指标、隐私法源与数据泄漏
+
+11.01、11.02、11.07、12.09 通过研究或设计范围验收。Phase 11 的 14 个编号事项均已登记，生产阈值及真实试点继续独立核验。四种数据类型的五项质量指标有明确计量对象与分母，WorldCover 固定分片缺可用的独立参照。临床和人遗法源按不同责任条件复核，新细则的确切网站公布日保留待核。Phase 12 数据泄漏研究复跑训练、评估、来源曝光和时间证据的反例。 [质量评价方法](11_validation/audit_reports/quality_methods_research_next/README.md) · [专业质量指标](11_validation/audit_reports/specialty_quality_metrics_next/README.md) · [隐私及临床法源](11_validation/audit_reports/clinical_privacy_law_next/README.md) · [泄漏与污染研究](11_validation/audit_reports/ai_leakage_research_next/README.md)
+
+S14 用个体整株物候和器官形成的实际研究对照 A/E 边界，三个与 S10 同位的字段保留双方建议与独立合并预览。GBIF Backbone Taxonomy 固定到日期归档，Retraction Watch 的具体提交可查且 CSV 专用许可待核。G2 继续开放。 [S14 裁决](02_taxonomy/science_review/g2_batch14/README.md) · [候选字段对账](02_taxonomy/science_review/combined_scoped_preview/reconciliation_through14.json) · [资产身份](11_validation/audit_reports/g2_asset_identity_batch14/README.md)
+
+Phase 05 第 20、21 批新增 14 项范围证据，包括计量、软件与评测，以及食品组成、感官和科学主张。食品储藏相关两项仍缺同批配对。累计补齐 161 项，余 288 项，正式类型准入为 0。 [科研方法复核](01_research/phase_05/specialist_batch20/README.md) · [食品领域复核](01_research/phase_05/specialist_batch21/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch21.json)

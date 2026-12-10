@@ -15,3 +15,5 @@
 S04、S05、S06、S18 与 6 个专业案例通过联合预览，逐条回放固定层字段并报告受影响祖先范围。正式路径条件继续按 G2 科学验收。 [候选边界预览](combined_scoped_preview/README.md)
 
 S13 续批加入联合预览，复核 RDF 表示下的受控术语、目录互操作、科学事实和治理评测四类内容。映射第 224 条仍候选部分重叠，实际同范围待证。 [S13 复判与原证](g2_batch12/README.md) · [合并复跑](combined_scoped_preview/verification_through12.json)
+
+S14 加入自然物候与局部器官形成的独立证据。与 S10 重叠的三个候选字段已登记各原值及联合修订，保留关卡待审。 [S14 复判](g2_batch14/README.md) · [对账](combined_scoped_preview/reconciliation_through14.json)

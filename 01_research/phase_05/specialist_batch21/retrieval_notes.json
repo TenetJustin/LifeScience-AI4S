@@ -1,0 +1,94 @@
+[
+  {
+    "source_id": "FAO-INFOODS",
+    "url": "https://www.fao.org/infoods/infoods/standards-guidelines/en/",
+    "retrieved_at": "2026-12-10T17:43:34+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_old_navigation",
+    "substitute_anchor_ids": [
+      "FAO-MATCH-ROLE"
+    ]
+  },
+  {
+    "source_id": "FAO-INFOODS-CANON",
+    "url": "https://www.fao.org/infoods/infoods/standards-and-guidelines/en/",
+    "retrieved_at": "2026-12-10T17:46:23+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_alternate_navigation",
+    "substitute_anchor_ids": [
+      "FAO-MATCH-ROLE"
+    ]
+  },
+  {
+    "source_id": "USDA-FOUNDATION",
+    "url": "https://fdc.nal.usda.gov/foundation-foods-documentation",
+    "retrieved_at": "2026-12-10T17:43:34+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_documentation_path",
+    "substitute_anchor_ids": [
+      "FDC-SAMPLEVAR"
+    ]
+  },
+  {
+    "source_id": "FDA-HEALTH",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-evidence-based-review-system-scientific-evaluation-health-claims",
+    "retrieved_at": "2026-12-10T17:43:34+00:00",
+    "error": "The read operation timed out",
+    "result": "read_timeout",
+    "substitute_anchor_ids": [
+      "EFSA-HIERARCHY"
+    ]
+  },
+  {
+    "source_id": "EFSA-HEALTH",
+    "url": "https://www.efsa.europa.eu/en/efsajournal/pub/6554",
+    "retrieved_at": "2026-12-10T17:43:34+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_abstract_retrieved_from_registrar",
+    "substitute_anchor_ids": [
+      "EFSA-HIERARCHY"
+    ]
+  },
+  {
+    "source_id": "GUIDE-HEALTH-PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8101968/",
+    "retrieved_at": "2026-12-10T17:46:23+00:00",
+    "status_code": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8101968/",
+    "content_type": "text/html",
+    "bytes": 443175,
+    "sha256": "c82c3f223ca41adca3bf985efdba5fda19a0dd76889abf85df6bd5b9c5a964fd",
+    "extension": "html",
+    "error": "HTTP 200 的返回题名与目标 EFSA 营养健康主张指南不符，已剔除。",
+    "result": "http_ok_wrong_paper_title",
+    "substitute_anchor_ids": [
+      "EFSA-HIERARCHY"
+    ]
+  },
+  {
+    "source_id": "USDA-DATING",
+    "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+    "retrieved_at": "2026-12-10T17:43:35+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403",
+    "substitute_anchor_ids": [
+      "EU-DATE-QUALITY"
+    ]
+  },
+  {
+    "source_id": "FDA-DATES",
+    "url": "https://www.fda.gov/consumers/consumer-updates/confused-date-labels-packaged-foods",
+    "retrieved_at": "2026-12-10T17:44:23+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "EU-DATE-QUALITY"
+    ]
+  }
+]

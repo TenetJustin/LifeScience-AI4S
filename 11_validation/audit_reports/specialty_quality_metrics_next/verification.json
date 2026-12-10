@@ -1,0 +1,811 @@
+{
+  "baseline": "1d87e1c3a84fa445e55499f7152a46edf616451e",
+  "metric_count": 5,
+  "official_sources_verified": 8,
+  "scope": "non_sensitive_metadata_and_synthetic_fixtures",
+  "passed": 28,
+  "total": 28,
+  "cases": [
+    {
+      "case": "ct_non_square_spacing_in_header_order",
+      "metric": "ct_pixel_spacing",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "matches_profile_contract",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "spacing_profile_verified"
+          }
+        ]
+      },
+      "expected": [
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "ct_missing_spacing_not_inferred",
+      "metric": "ct_pixel_spacing",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "spacing_header_or_interpretation_missing"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "ct_zero_spacing_in_multi_axis_image",
+      "metric": "ct_pixel_spacing",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "spacing_not_finite_and_positive"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "ct_pair_order_reversed",
+      "metric": "ct_pixel_spacing",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "spacing_unit_or_order_mismatch"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "ct_known_single_row_exclusion_does_not_create_denominator",
+      "metric": "ct_pixel_spacing",
+      "summary": {
+        "planned": 1,
+        "excluded": 1,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "excluded",
+            "reason": "documented_single_row_or_column"
+          }
+        ]
+      },
+      "expected": [
+        "excluded"
+      ],
+      "passed": true
+    },
+    {
+      "case": "map_all_declared_codes",
+      "metric": "worldcover_class_codes",
+      "summary": {
+        "planned": 11,
+        "excluded": 0,
+        "eligible_evaluated": 11,
+        "successes": 11,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "matches_profile_contract",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          }
+        ]
+      },
+      "expected": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "map_undeclared_zero_is_not_assumed_nodata",
+      "metric": "worldcover_class_codes",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "map_class_code_outside_table_3"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "map_explicit_mask_excludes_only_known_nodata",
+      "metric": "worldcover_class_codes",
+      "summary": {
+        "planned": 2,
+        "excluded": 1,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "matches_profile_contract",
+        "outcomes": [
+          {
+            "state": "excluded",
+            "reason": "documented_nodata_mask"
+          },
+          {
+            "state": "pass",
+            "reason": "map_class_code_valid"
+          }
+        ]
+      },
+      "expected": [
+        "excluded",
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "input_quality_band_is_not_a_map",
+      "metric": "worldcover_class_codes",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "not_worldcover_map_band"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "map_missing_mask_retained_unknown",
+      "metric": "worldcover_class_codes",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "tile_mask_unverified"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "independent_pair_agreement_does_not_set_research_cutoff",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "eligible_pair_agreement"
+          }
+        ]
+      },
+      "expected": [
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "self_derived_reference_not_in_denominator",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 1,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "ineligible",
+            "reason": "reference_not_independent_of_model"
+          }
+        ]
+      },
+      "expected": [
+        "ineligible"
+      ],
+      "passed": true
+    },
+    {
+      "case": "training_overlap_excluded",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 1,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "ineligible",
+            "reason": "reference_not_independent_of_model"
+          }
+        ]
+      },
+      "expected": [
+        "ineligible"
+      ],
+      "passed": true
+    },
+    {
+      "case": "reference_date_mismatch_excluded",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 1,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "ineligible",
+            "reason": "reference_support_or_legend_mismatch"
+          }
+        ]
+      },
+      "expected": [
+        "ineligible"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unknown_label_rights_is_not_an_agreement_pair",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "reference_independence_rights_or_alignment_unverified"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "eligible_disagreement_is_observed_and_not_silently_removed",
+      "metric": "worldcover_reference_agreement",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "eligible_pair_disagreement"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "valid_zero_tmax_and_leap_day",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "complete_daily_tmax"
+          }
+        ]
+      },
+      "expected": [
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "noaa_missing_code_counted_in_expected_day_window",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "missing_value_or_quality_flag"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "noaa_qa_flag_kept_in_clean_profile",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "noaa_qa_flag_in_clean_series_profile"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "two_station_day_records_do_not_inflate_coverage",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "ambiguous_duplicate_station_day"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_station_day_not_dropped",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 2,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "task_threshold_unset",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "complete_daily_tmax"
+          },
+          {
+            "state": "unknown",
+            "reason": "expected_station_day_not_observed"
+          }
+        ]
+      },
+      "expected": [
+        "pass",
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "wrong_source_series_is_not_the_expected_station_day",
+      "metric": "ghcnd_tmax_daily_adequacy",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "expected_station_day_not_observed"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "traceable_claim_in_localized_primary_material",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 1,
+        "failures": 0,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 1.0,
+        "threshold_status": "matches_profile_contract",
+        "outcomes": [
+          {
+            "state": "pass",
+            "reason": "localized_positive_source_evidence"
+          }
+        ]
+      },
+      "expected": [
+        "pass"
+      ],
+      "passed": true
+    },
+    {
+      "case": "different_doi_cannot_be_primary_evidence",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "publication_doi_mismatch"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "retracted_paper_does_not_count_as_positive_evidence",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 1,
+        "successes": 0,
+        "failures": 1,
+        "unknown": 0,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": 0.0,
+        "threshold_status": "fails_profile_contract",
+        "outcomes": [
+          {
+            "state": "fail",
+            "reason": "retracted_claim_is_not_positive_support"
+          }
+        ]
+      },
+      "expected": [
+        "fail"
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty_crossmark_response_does_not_establish_status",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "editorial_status_unverified"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stale_retraction_notice_check_cannot_establish_status",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "editorial_status_unverified"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "case": "catalog_metadata_without_primary_locator_is_insufficient",
+      "metric": "literature_claim_traceability",
+      "summary": {
+        "planned": 1,
+        "excluded": 0,
+        "eligible_evaluated": 0,
+        "successes": 0,
+        "failures": 0,
+        "unknown": 1,
+        "ineligible": 0,
+        "observed_proportion_in_evaluated_scope": null,
+        "threshold_status": "insufficient_evidence",
+        "outcomes": [
+          {
+            "state": "unknown",
+            "reason": "claim_scope_or_source_locator_unverified"
+          }
+        ]
+      },
+      "expected": [
+        "unknown"
+      ],
+      "passed": true
+    }
+  ],
+  "stratified_reference_fixture": {
+    "stratum-with-eligible-reference": {
+      "planned": 1,
+      "excluded": 0,
+      "eligible_evaluated": 1,
+      "successes": 1,
+      "failures": 0,
+      "unknown": 0,
+      "ineligible": 0,
+      "observed_proportion_in_evaluated_scope": 1.0,
+      "threshold_status": "task_threshold_unset",
+      "outcomes": [
+        {
+          "state": "pass",
+          "reason": "eligible_pair_agreement"
+        }
+      ]
+    },
+    "stratum-awaiting-reference": {
+      "planned": 1,
+      "excluded": 0,
+      "eligible_evaluated": 0,
+      "successes": 0,
+      "failures": 0,
+      "unknown": 1,
+      "ineligible": 0,
+      "observed_proportion_in_evaluated_scope": null,
+      "threshold_status": "insufficient_evidence",
+      "outcomes": [
+        {
+          "state": "unknown",
+          "reason": "missing_reference_pair"
+        }
+      ]
+    }
+  },
+  "stratum_scope_checked": true,
+  "real_asset_payloads_read": 0,
+  "empirical_domain_thresholds_frozen": 0,
+  "g2": "open",
+  "g3": "open"
+}

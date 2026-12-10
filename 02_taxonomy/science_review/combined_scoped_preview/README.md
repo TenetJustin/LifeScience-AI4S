@@ -20,3 +20,9 @@ python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through
 ```sh
 python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 13 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through13.json
 ```
+
+第十四批将 S14 整株物候与植物器官发育纳入联合预览。与 S10 重叠的三个字段保留两份原建议、来源与同基线的候选合并值。合并文案分别判断整胚组件、直接的器官形成结果和整株物候，并保留 A 轨植物学候选的核验条件。任一输入变化或缺少共同复核会阻止合并回放。共回放 74 个字段和 42 个节点。 [S14 复判](../g2_batch14/README.md) · [三项建议对账](reconciliation_through14.json) · [复跑结果](verification_through14.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --through 14 | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification_through14.json
+```
