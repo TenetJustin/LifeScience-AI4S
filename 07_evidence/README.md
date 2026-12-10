@@ -17,3 +17,7 @@
 ## M1 补充证据
 
 本轮原始来源定位、实际响应、哈希与失败回执见 [M1 补充注册表](m1/source_observations.json)。Phase 05 V0.2 继承来源见 [证据锚点](../01_research/phase_07a/upstream/phase05_v0.2/phase05_batch02/evidence_anchors_v0.2.csv)。
+
+## Phase 05 专业研究
+
+新的原始资料定位、访问回执及证据支持边界见 [Phase 05 专业证据](phase_05_specialist/)。
