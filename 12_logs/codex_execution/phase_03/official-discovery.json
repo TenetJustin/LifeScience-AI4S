@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ram_dc",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": [
+      [
+        "10.17616/r34d2x",
+        "RAM Legacy Stock Assessment Database",
+        null,
+        "https://www.re3data.org/repository/r3d100012095"
+      ],
+      [
+        "10.25504/fairsharing.d62e34",
+        "FAIRsharing record for: RAM Legacy Stock Assessment Database",
+        null,
+        "https://fairsharing.org/10.25504/FAIRsharing.d62e34"
+      ],
+      [
+        "10.5281/zenodo.7814645",
+        "Extended RAM Legacy Stock Assessment Database version 4.61",
+        "v4.61",
+        "https://zenodo.org/record/7814645"
+      ],
+      [
+        "10.5281/zenodo.14043038",
+        "Extended RAM Legacy Stock Assessment Database version 4.66",
+        "v4.66",
+        "https://zenodo.org/doi/10.5281/zenodo.14043038"
+      ],
+      [
+        "10.5281/zenodo.14043037",
+        "Extended RAM Legacy Stock Assessment Database version 4.66",
+        "v4.66",
+        "https://zenodo.org/doi/10.5281/zenodo.14043037"
+      ],
+      [
+        "10.5281/zenodo.14043030",
+        "RAM Legacy Stock Assessment Database v4.66",
+        "v4.66",
+        "https://zenodo.org/doi/10.5281/zenodo.14043030"
+      ],
+      [
+        "10.5281/zenodo.14043031",
+        "RAM Legacy Stock Assessment Database v4.66",
+        "v4.66",
+        "https://zenodo.org/doi/10.5281/zenodo.14043031"
+      ],
+      [
+        "10.5281/zenodo.2542919",
+        "RAM Legacy Stock Assessment Database v4.44",
+        "v4.4",
+        "https://zenodo.org/record/2542919"
+      ],
+      [
+        "10.5281/zenodo.11995054",
+        "RAM Legacy Stock Assessment Database v4.65",
+        "v4.65",
+        "https://zenodo.org/doi/10.5281/zenodo.11995054"
+      ],
+      [
+        "10.5281/zenodo.11995053",
+        "RAM Legacy Stock Assessment Database v4.65",
+        "v4.65",
+        "https://zenodo.org/doi/10.5281/zenodo.11995053"
+      ],
+      [
+        "10.5281/zenodo.10499086",
+        "RAM Legacy Stock Assessment Database v4.64",
+        "v4.64",
+        "https://zenodo.org/doi/10.5281/zenodo.10499086"
+      ],
+      [
+        "10.5281/zenodo.10499085",
+        "RAM Legacy Stock Assessment Database v4.64",
+        "v4.64",
+        "https://zenodo.org/doi/10.5281/zenodo.10499085"
+      ]
+    ],
+    "args": [
+      "-G",
+      "https://api.datacite.org/dois",
+      "--data-urlencode",
+      "query=titles.title:(RAM AND Legacy AND Stock AND Assessment)",
+      "--data",
+      "page[size]=12"
+    ]
+  },
+  {
+    "id": "ram_home",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": null,
+      "found": {
+        "6967": false,
+        "4.66": true,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": true
+      },
+      "preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title></title>\n<link rel=\"profile\" href=\"https://gmpg.org/"
+    },
+    "args": [
+      "https://www.ramlegacy.org/"
+    ]
+  },
+  {
+    "id": "try",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": null,
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<link href=\"style.css\" type=\"text/css\" rel=\"stylesheet\" />\n<LINK REL=\"SHORTCUT ICON\" HREF=\"favicon.ico\">\n<table width=\"1000\" cellpadding=\"0\" cellspacing=\"0\"><tr>\n\n<td valign=\"top\"><a href=\"http://www."
+    },
+    "args": [
+      "https://www.try-db.org/TryWeb/Data.php"
+    ]
+  },
+  {
+    "id": "try_docs",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "TRY Plant Trait Database",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": true,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\">\n<html>\n<head>\n<title>TRY Plant Trait Database</title>\n<LINK REL=\"SHORTCUT ICON\" HREF=\"favicon.ico\">\n<link href=\"../TryWeb/style.css\" type"
+    },
+    "args": [
+      "https://www.try-db.org/TryWeb/Home.php"
+    ]
+  },
+  {
+    "id": "heart_version_inventory",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": "{'hits': {'hits': [{'created': '2020-06-11T16:58:01.554424+00:00', 'modified': '2020-06-11T22:18:21.522707+00:00', 'id': 3890034, 'conceptrecid': '3890033', 'doi': '10.5281/zenodo.3890034', 'conceptdoi': '10.5281/zenodo.3890033', 'doi_url': 'https://doi.org/10.5281/zenodo.3890034', 'metadata': {'title': 'A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations', 'doi': '10.5281/zenodo.3890034', 'p",
+    "args": [
+      "https://zenodo.org/api/records/3890034/versions"
+    ]
+  },
+  {
+    "id": "heart_queries",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": [
+      [
+        "10.5281/zenodo.14639849",
+        "Reaction-eikonal model of electrophysiology simulated on a virtual cohort of nineteen adult healthy four-chamber heart meshes from CT images",
+        null,
+        "https://zenodo.org/doi/10.5281/zenodo.14639849"
+      ],
+      [
+        "10.5281/zenodo.14639850",
+        "Reaction-eikonal model of electrophysiology simulated on a virtual cohort of nineteen adult healthy four-chamber heart meshes from CT images",
+        null,
+        "https://zenodo.org/doi/10.5281/zenodo.14639850"
+      ],
+      [
+        "10.5281/zenodo.4593738",
+        "Virtual cohort of extreme and average four-chamber heart meshes from statistical shape model",
+        "1.0.0",
+        "https://zenodo.org/record/4593738"
+      ],
+      [
+        "10.5281/zenodo.4593739",
+        "Virtual cohort of extreme and average four-chamber heart meshes from statistical shape model",
+        "1.0.0",
+        "https://zenodo.org/record/4593739"
+      ],
+      [
+        "10.5281/zenodo.4590293",
+        "Virtual cohort of adult healthy four-chamber heart meshes from CT images",
+        "1.0.0",
+        "https://zenodo.org/record/4590293"
+      ],
+      [
+        "10.5281/zenodo.4590294",
+        "Virtual cohort of adult healthy four-chamber heart meshes from CT images",
+        "1.0.0",
+        "https://zenodo.org/record/4590294"
+      ],
+      [
+        "10.5281/zenodo.3890033",
+        "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations",
+        null,
+        "https://zenodo.org/record/3890033"
+      ],
+      [
+        "10.5281/zenodo.3890034",
+        "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations",
+        null,
+        "https://zenodo.org/record/3890034"
+      ]
+    ],
+    "args": [
+      "-G",
+      "https://api.datacite.org/dois",
+      "--data-urlencode",
+      "query=titles.title:(four-chamber AND heart AND cohort)",
+      "--data",
+      "page[size]=12"
+    ]
+  },
+  {
+    "id": "heart_queries_v2",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": [
+      [
+        "10.5005/jp/books/12686_8",
+        [
+          "Four-Chamber Heart"
+        ],
+        {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        }
+      ],
+      [
+        "10.5005/jp/books/11199_7",
+        [
+          "Four Chamber Heart"
+        ],
+        {
+          "date-parts": [
+            [
+              2011
+            ]
+          ]
+        }
+      ],
+      [
+        "10.1371/journal.pone.0235145",
+        [
+          "A publicly available virtual cohort of four-chamber heart meshes for cardiac electro-mechanics simulations"
+        ],
+        {
+          "date-parts": [
+            [
+              2020,
+              6,
+              26
+            ]
+          ]
+        }
+      ],
+      [
+        "10.5334/ijic.3404",
+        [
+          "Heart Failure Virtual Consult"
+        ],
+        {
+          "date-parts": [
+            [
+              2017,
+              10,
+              17
+            ]
+          ]
+        }
+      ],
+      [
+        "10.1016/s0301-5629(03)00214-x",
+        [
+          "Four-chamber views of the heart"
+        ],
+        {
+          "date-parts": [
+            [
+              2003,
+              5
+            ]
+          ]
+        }
+      ],
+      [
+        "10.1109/tbme.2022.3163428",
+        [
+          "Global Sensitivity Analysis of Four Chamber Heart Hemodynamics Using Surrogate Models"
+        ],
+        {
+          "date-parts": [
+            [
+              2022,
+              10
+            ]
+          ]
+        }
+      ]
+    ],
+    "args": [
+      "-G",
+      "https://api.crossref.org/works",
+      "--data-urlencode",
+      "query.title=four chamber heart virtual cohort heart failure anatomical models dataset V2",
+      "--data",
+      "rows=7",
+      "--data",
+      "select=DOI,title,published"
+    ]
+  },
+  {
+    "id": "embryo",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "BioStudies &lt; The European Bioinformatics Institute &lt; EMBL-EBI",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": true
+      },
+      "preview": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<!doctype html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <title>BioStudies &lt; The European Bioinformatics Institute &lt; EMBL-EBI</title>\n    <meta property=\"og"
+    },
+    "args": [
+      "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6967"
+    ]
+  },
+  {
+    "id": "embryo_api",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": "{'accno': 'E-MTAB-6967', 'attributes': [{'name': 'Title', 'value': 'Timecourse single-cell RNAseq of whole mouse embryos harvested between days 6.5 and 8.5 of development.'}, {'name': 'ReleaseDate', 'value': '2018-12-05'}, {'name': 'RootPath', 'value': 'E-MTAB-6967'}, {'name': 'AttachTo', 'value': 'ArrayExpress'}], 'section': {'accno': 's-E-MTAB-6967', 'type': 'Study', 'attributes': [{'name': 'Title', 'value': 'Timecourse single-cell RNAseq of wh",
+    "args": [
+      "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6967"
+    ]
+  },
+  {
+    "id": "wahis",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "WAHIS",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n\n<head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <style>@font-face{font-family:'Material Icons';font-style:normal;"
+    },
+    "args": [
+      "https://wahis.woah.org/"
+    ]
+  },
+  {
+    "id": "wahis_org",
+    "http": "403",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "403 Forbidden",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<html>\n<head><title>403 Forbidden</title></head>\n<body>\n<center><h1>403 Forbidden</h1></center>\n<hr><center>nginx</center>\n</body>\n</html>\n"
+    },
+    "args": [
+      "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/world-animal-health-information-system/"
+    ]
+  },
+  {
+    "id": "genometrakr",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "GenomeTrakr Network | FDA",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": true,
+        "GenomeTrakr": true,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-273DTKB5QW\"></script>"
+    },
+    "args": [
+      "https://www.fda.gov/food/whole-genome-sequencing-wgs-program/genometrakr-network"
+    ]
+  },
+  {
+    "id": "lab_revision",
+    "http": "200",
+    "curl": 0,
+    "error": "",
+    "summary": {
+      "title": "arXiv Query: search_query=&amp;id_list=2407.10362&amp;start=0&amp;max_results=10",
+      "found": {
+        "6967": false,
+        "4.66": false,
+        "version 7": false,
+        "Animal Health": false,
+        "GenomeTrakr": false,
+        "mouse": false,
+        "v2": false
+      },
+      "preview": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxi"
+    },
+    "args": [
+      "https://export.arxiv.org/api/query?id_list=2407.10362"
+    ]
+  }
+]

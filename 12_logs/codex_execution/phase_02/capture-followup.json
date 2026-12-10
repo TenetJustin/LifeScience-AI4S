@@ -1,0 +1,342 @@
+{
+  "attempts": [
+    {
+      "id": "P02-SRC-02C",
+      "request_url": "https://api.datacite.org/dois/10.5281/zenodo.6602280",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.6602280",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "rice"
+      ],
+      "matched_markers": [
+        "rice"
+      ],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "saved",
+      "bytes_received": 6675,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-02C.json.gz",
+      "format": "json",
+      "sha256": "04ab87b9ec8d42aba8a1354fd8efb1abafe168407bd7d4db6350a85c194946ac",
+      "stored_bytes": 3096,
+      "stored_sha256": "9595a43f80ab46938c94fda1824ab086a34e49f34963edf039c770b98358e468",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-07D",
+      "request_url": "https://snapshots.pdbj.org/20240101/",
+      "effective_url": "https://snapshots.pdbj.org/20240101/",
+      "http_status": 200,
+      "content_type": "text/html;charset=ISO-8859-1",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "20240101"
+      ],
+      "matched_markers": [
+        "20240101"
+      ],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "saved",
+      "bytes_received": 921,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-07D.html.gz",
+      "format": "html",
+      "sha256": "077c921e9217f2fef19b36edff296e0284aff12757fb2daf7d0ae172a770e398",
+      "stored_bytes": 421,
+      "stored_sha256": "1f9dff3f98bb80f905ab2e6ddc9a5cf7730f2a4be9bf050bb55ded0b6eb7c3a3",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-07E",
+      "request_url": "https://s3snapshots.rcsb.org/?list-type=2&prefix=20240101%2F&max-keys=2",
+      "effective_url": "https://pdbsnapshots.s3.us-west-2.amazonaws.com/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "20240101"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 31608,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-08D",
+      "request_url": "https://alphafold.ebi.ac.uk/download?utm_source=ebi",
+      "effective_url": "https://alphafold.ebi.ac.uk/download?utm_source=ebi",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "UP000005640",
+        "AlphaFold"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "not_verified",
+      "bytes_received": 92246,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-08E",
+      "request_url": "https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold-v4/o?prefix=proteomes%2FUP000005640&maxResults=2",
+      "effective_url": "https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold-v4/o?prefix=proteomes%2FUP000005640&maxResults=2",
+      "http_status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "UP000005640"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:42+08:00",
+      "status": "not_verified",
+      "bytes_received": 32,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-08F",
+      "request_url": "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/how-to-access-predictions/alphafold-database/",
+      "effective_url": "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/how-to-access-predictions/alphafold-database/",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "AlphaFold",
+        "proteome"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:51:45+08:00",
+      "status": "not_verified",
+      "bytes_received": 115111,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-09E",
+      "request_url": "https://www.nature.com/articles/s41586-023-06415-8",
+      "effective_url": "https://www.nature.com/articles/s41586-023-06415-8?error=cookies_not_supported&code=7a08a18b-58ed-43e5-a9d2-7bbb7cc1575b",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "RFdiffusion",
+        "experimental"
+      ],
+      "matched_markers": [
+        "RFdiffusion",
+        "experimental"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "saved",
+      "bytes_received": 463,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-09E.json.gz",
+      "format": "json",
+      "sha256": "68db7190bf528a31b162c3afada9adef65f4718b952120538eccd4cb189d8ed0",
+      "stored_bytes": 243,
+      "stored_sha256": "578a4d642e3a44b964bb8e28f96d21f8cda14ae32e716a9f5ef51c41927897f9",
+      "storage_encoding": "gzip",
+      "response_sha256": "0c8986fddae8cbad01d516ebff1af7c450c499ae7a85136ee3ceb880bb311898",
+      "response_bytes_received": 584755,
+      "capture_scope": "citation_fields_and_marker_presence"
+    },
+    {
+      "id": "P02-SRC-18E",
+      "request_url": "https://www.imageclef.org/node/317",
+      "effective_url": "https://www.imageclef.org/node/317",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "GeoLifeCLEF 2024",
+        "plant"
+      ],
+      "matched_markers": [
+        "GeoLifeCLEF 2024",
+        "plant"
+      ],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "saved",
+      "bytes_received": 20220,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-18E.html.gz",
+      "format": "html",
+      "sha256": "57f4aeca77b02fa058c7f50ac051691f1511661ad97ef1ea1472db4f0b9f61b0",
+      "stored_bytes": 6526,
+      "stored_sha256": "f7ff322f4d993fc24cebd532d6c175fd035135e7f61c5a5c45ee622665a0cbd5",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-19C",
+      "request_url": "https://www.nature.com/articles/s41564-023-01376-0",
+      "effective_url": "https://www.nature.com/articles/s41564-023-01376-0?error=cookies_not_supported&code=b8a9710b-8bf9-45b1-a6f2-aa4a6756eae0",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "BacterAI",
+        "growth"
+      ],
+      "matched_markers": [
+        "BacterAI",
+        "growth"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "saved",
+      "bytes_received": 466,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-19C.json.gz",
+      "format": "json",
+      "sha256": "eba8bde69bead05d1caa8844197210c6de969194121de0141c63b529fdcdcf2b",
+      "stored_bytes": 249,
+      "stored_sha256": "b333b81940f4e0c2a3ebb296b3203678dcc3d4ba107e60f42b6596f338647912",
+      "storage_encoding": "gzip",
+      "response_sha256": "2e3e513908db0907aee110fb5f161431591b43617d4a1669ec208e39602733a7",
+      "response_bytes_received": 303627,
+      "capture_scope": "citation_fields_and_marker_presence"
+    },
+    {
+      "id": "P02-SRC-26D",
+      "request_url": "https://www.aphis.usda.gov/livestock-poultry-disease/nahms",
+      "effective_url": "https://www.aphis.usda.gov/livestock-poultry-disease/nahms",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "National Animal Health Monitoring System",
+        "Dairy"
+      ],
+      "matched_markers": [
+        "National Animal Health Monitoring System",
+        "Dairy"
+      ],
+      "finished_at": "2026-12-10T13:51:42+08:00",
+      "status": "saved",
+      "bytes_received": 103624,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-26D.html.gz",
+      "format": "html",
+      "sha256": "9824457c141bc6629a6aaa4bc9856208be8b2cf98c9346ab49a5643a16391eef",
+      "stored_bytes": 19838,
+      "stored_sha256": "f425f21e76aff8eeebe1ce2d00e1f88e1d2b0ee042993be57c095f5e8c93e362",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-26E",
+      "request_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_partiii.pdf",
+      "effective_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_partiii.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 2904518,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-26F",
+      "request_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_parti_1.pdf",
+      "effective_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_parti_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "curl_exit": 63,
+      "error": "curl: (63) Maximum file size exceeded",
+      "required_markers": [
+        "Dairy"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 0,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-26G",
+      "request_url": "https://www.aphis.usda.gov/nahms/usa-dairy",
+      "effective_url": "https://www.aphis.usda.gov/nahms/usa-dairy",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy 2014",
+        "health"
+      ],
+      "matched_markers": [
+        "health"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "not_verified",
+      "bytes_received": 61143,
+      "path": null
+    },
+    {
+      "id": "P02-SRC-28E",
+      "request_url": "https://www.fao.org/forest-resources-assessment/past-assessments/fra-2025/en",
+      "effective_url": "https://www.fao.org/forest-resources-assessment/past-assessments/fra-2025/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "matched_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "saved",
+      "bytes_received": 73657,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-28E.html.gz",
+      "format": "html",
+      "sha256": "e093a93e32f488a7f5c543311fe3ae2c49becae360c23a2b52a6b2733754455c",
+      "stored_bytes": 15434,
+      "stored_sha256": "e2d6c28cca9b01f9db3431f268f2bdd9a3e81f42b2cd113166927c1df0846f45",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-28F",
+      "request_url": "https://www.fao.org/forest-resources-assessment/fra-2025-country-reports/en",
+      "effective_url": "https://www.fao.org/forest-resources-assessment/fra-2025-country-reports/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "matched_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "saved",
+      "bytes_received": 84133,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-28F.html.gz",
+      "format": "html",
+      "sha256": "02ee42b6c2c468fcd41406d5f3139eb6fe871273bd152ff03a3dbc806e4d4fdb",
+      "stored_bytes": 17255,
+      "stored_sha256": "91ed298389e34af847f482bda7a40f88c4adf6a56986ca96cd2efc23ba52faaf",
+      "storage_encoding": "gzip"
+    }
+  ]
+}

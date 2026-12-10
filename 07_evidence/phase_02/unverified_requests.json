@@ -1,0 +1,643 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "P02-SRC-27F",
+      "request_url": "https://openknowledge.fao.org/server/api/pid/find?id=10.4060/ce1217en",
+      "effective_url": "https://openknowledge.fao.org/server/api/pid/find?id=10.4060/ce1217en",
+      "http_status": 404,
+      "content_type": "",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Fishery and Aquaculture Statistics",
+        "Yearbook 2024"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T14:02:12+08:00",
+      "status": "not_verified",
+      "bytes_received": 0,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-aquaculture.json"
+    },
+    {
+      "id": "P02-SRC-27G",
+      "request_url": "https://www.fao.org/fishery/static/Statistics/GAPP/metadata/AquacultureProduction_E.pdf",
+      "effective_url": "https://www.fao.org/fishery/static/Statistics/GAPP/metadata/AquacultureProduction_E.pdf",
+      "http_status": 404,
+      "content_type": "text/html; charset=iso-8859-1",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "%PDF"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T14:02:12+08:00",
+      "status": "not_verified",
+      "bytes_received": 313,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-aquaculture.json"
+    },
+    {
+      "id": "P02-SRC-27K",
+      "request_url": "https://openknowledge.fao.org/server/api/core/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/content",
+      "effective_url": "https://openknowledge.fao.org/server/api/core/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "curl_exit": 63,
+      "error": "curl: (63) Exceeded the maximum allowed file size (18000000) with 18000000 bytes",
+      "required_markers": [
+        "%PDF"
+      ],
+      "matched_markers": [
+        "%PDF"
+      ],
+      "finished_at": "2026-12-10T14:05:00+08:00",
+      "status": "not_verified",
+      "bytes_received": 18000000,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-fao-bitstreams.json"
+    },
+    {
+      "id": "P02-SRC-27I",
+      "request_url": "https://openknowledge.fao.org/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/download",
+      "effective_url": "https://openknowledge.fao.org/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/download",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "%PDF"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T14:03:46+08:00",
+      "status": "not_verified",
+      "bytes_received": 369851,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-fao-report-pdf.json"
+    },
+    {
+      "id": "P02-SRC-27H",
+      "request_url": "https://openknowledge.fao.org/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/download",
+      "effective_url": "https://openknowledge.fao.org/server/api/core/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "curl_exit": 63,
+      "error": "curl: (63) Exceeded the maximum allowed file size (3000000) with 3000000 bytes",
+      "required_markers": [
+        "%PDF"
+      ],
+      "matched_markers": [
+        "%PDF"
+      ],
+      "finished_at": "2026-12-10T14:02:45+08:00",
+      "status": "not_verified",
+      "bytes_received": 3000000,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-fao-yearbook.json"
+    },
+    {
+      "id": "P02-SRC-07E",
+      "request_url": "https://s3snapshots.rcsb.org/?list-type=2&prefix=20240101%2F&max-keys=2",
+      "effective_url": "https://pdbsnapshots.s3.us-west-2.amazonaws.com/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "20240101"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 31608,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-08D",
+      "request_url": "https://alphafold.ebi.ac.uk/download?utm_source=ebi",
+      "effective_url": "https://alphafold.ebi.ac.uk/download?utm_source=ebi",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "UP000005640",
+        "AlphaFold"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "not_verified",
+      "bytes_received": 92246,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-08E",
+      "request_url": "https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold-v4/o?prefix=proteomes%2FUP000005640&maxResults=2",
+      "effective_url": "https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold-v4/o?prefix=proteomes%2FUP000005640&maxResults=2",
+      "http_status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "UP000005640"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:42+08:00",
+      "status": "not_verified",
+      "bytes_received": 32,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-08F",
+      "request_url": "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/how-to-access-predictions/alphafold-database/",
+      "effective_url": "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/how-to-access-predictions/alphafold-database/",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "AlphaFold",
+        "proteome"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:51:45+08:00",
+      "status": "not_verified",
+      "bytes_received": 115111,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-26E",
+      "request_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_partiii.pdf",
+      "effective_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_partiii.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 2904518,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-26F",
+      "request_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_parti_1.pdf",
+      "effective_url": "https://www.aphis.usda.gov/sites/default/files/dairy14_dr_parti_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "curl_exit": 63,
+      "error": "curl: (63) Maximum file size exceeded",
+      "required_markers": [
+        "Dairy"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:51:43+08:00",
+      "status": "not_verified",
+      "bytes_received": 0,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-26G",
+      "request_url": "https://www.aphis.usda.gov/nahms/usa-dairy",
+      "effective_url": "https://www.aphis.usda.gov/nahms/usa-dairy",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy 2014",
+        "health"
+      ],
+      "matched_markers": [
+        "health"
+      ],
+      "finished_at": "2026-12-10T13:51:44+08:00",
+      "status": "not_verified",
+      "bytes_received": 61143,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-followup.json"
+    },
+    {
+      "id": "P02-SRC-03",
+      "request_url": "https://api.crossref.org/works/10.1126/science.1261359",
+      "effective_url": "https://api.crossref.org/works/10.1126/science.1261359",
+      "http_status": 200,
+      "content_type": "application/json",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "10.1126/science.1261359",
+        "structure and function of the global ocean microbiome"
+      ],
+      "matched_markers": [
+        "structure and function of the global ocean microbiome"
+      ],
+      "finished_at": "2026-12-10T13:47:24+08:00",
+      "status": "not_verified",
+      "bytes_received": 31724,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-04",
+      "request_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465",
+      "effective_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "GSE132465",
+        "colorectal cancer"
+      ],
+      "matched_markers": [
+        "GSE132465"
+      ],
+      "finished_at": "2026-12-10T13:47:23+08:00",
+      "status": "not_verified",
+      "bytes_received": 21424,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-07B",
+      "request_url": "https://snapshots.wwpdb.org/20240101/",
+      "effective_url": "https://snapshots.wwpdb.org/20240101/",
+      "http_status": 0,
+      "content_type": "",
+      "curl_exit": 56,
+      "error": "curl: (56) CONNECT tunnel failed, response 403",
+      "required_markers": [
+        "20240101",
+        "pub"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:47:23+08:00",
+      "status": "not_verified",
+      "bytes_received": 0,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-08",
+      "request_url": "https://alphafold.ebi.ac.uk/download",
+      "effective_url": "https://alphafold.ebi.ac.uk/download",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "UP000005640",
+        "AlphaFold"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:47:24+08:00",
+      "status": "not_verified",
+      "bytes_received": 92246,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-09",
+      "request_url": "https://api.crossref.org/works/10.1038/s41586-023-06415-8",
+      "effective_url": "https://api.crossref.org/works/10.1038/s41586-023-06415-8",
+      "http_status": 200,
+      "content_type": "application/json",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "10.1038/s41586-023-06415-8",
+        "RFdiffusion"
+      ],
+      "matched_markers": [
+        "RFdiffusion"
+      ],
+      "finished_at": "2026-12-10T13:47:23+08:00",
+      "status": "not_verified",
+      "bytes_received": 27800,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-14",
+      "request_url": "https://proteingym.org/",
+      "effective_url": "https://proteingym.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "ProteinGym",
+        "DMS"
+      ],
+      "matched_markers": [
+        "ProteinGym"
+      ],
+      "finished_at": "2026-12-10T13:47:24+08:00",
+      "status": "not_verified",
+      "bytes_received": 468,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-15B",
+      "request_url": "https://api.crossref.org/works/10.1038/s41597-023-01960-3",
+      "effective_url": "https://api.crossref.org/works/10.1038/s41597-023-01960-3",
+      "http_status": 200,
+      "content_type": "application/json",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "10.1038/s41597-023-01960-3",
+        "precision medicine"
+      ],
+      "matched_markers": [
+        "precision medicine"
+      ],
+      "finished_at": "2026-12-10T13:47:24+08:00",
+      "status": "not_verified",
+      "bytes_received": 44405,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-18",
+      "request_url": "https://www.imageclef.org/GeoLifeCLEF2024",
+      "effective_url": "https://www.imageclef.org/GeoLifeCLEF2024",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "GeoLifeCLEF",
+        "2024"
+      ],
+      "matched_markers": [
+        "GeoLifeCLEF",
+        "2024"
+      ],
+      "finished_at": "2026-12-10T13:47:25+08:00",
+      "status": "not_verified",
+      "bytes_received": 6500,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-26",
+      "request_url": "https://www.aphis.usda.gov/livestock-poultry-disease/nahms/dairy",
+      "effective_url": "https://www.aphis.usda.gov/livestock-poultry-disease/nahms/dairy",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy 2014",
+        "health"
+      ],
+      "matched_markers": [
+        "health"
+      ],
+      "finished_at": "2026-12-10T13:47:25+08:00",
+      "status": "not_verified",
+      "bytes_received": 61163,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-27",
+      "request_url": "https://www.fao.org/fishery/en/collection/aquaculture",
+      "effective_url": "https://www.fao.org/fishery/collection/aquaculture/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Aquaculture",
+        "Production"
+      ],
+      "matched_markers": [
+        "Aquaculture"
+      ],
+      "finished_at": "2026-12-10T13:47:26+08:00",
+      "status": "not_verified",
+      "bytes_received": 81297,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-28",
+      "request_url": "https://www.fao.org/forest-resources-assessment/2025/en",
+      "effective_url": "https://www.fao.org/forest-resources-assessment/2025/en",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:47:25+08:00",
+      "status": "not_verified",
+      "bytes_received": 58218,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-initial.json"
+    },
+    {
+      "id": "P02-SRC-07C",
+      "request_url": "https://www.rcsb.org/docs/programmatic-access/file-download-services",
+      "effective_url": "https://www.rcsb.org/docs/programmatic-access/file-download-services",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "snapshots.wwpdb.org"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:49:51+08:00",
+      "status": "not_verified",
+      "bytes_received": 107431,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-08B",
+      "request_url": "https://alphafold.ebi.ac.uk/faq",
+      "effective_url": "https://alphafold.ebi.ac.uk/faq",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "AlphaFold",
+        "2025"
+      ],
+      "matched_markers": [
+        "AlphaFold"
+      ],
+      "finished_at": "2026-12-10T13:49:51+08:00",
+      "status": "not_verified",
+      "bytes_received": 79827,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-09D",
+      "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06415-8&format=json&resultType=core",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06415-8&format=json&resultType=core",
+      "http_status": 0,
+      "content_type": "",
+      "curl_exit": 28,
+      "error": "curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received",
+      "required_markers": [
+        "RFdiffusion",
+        "experimental"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:50:10+08:00",
+      "status": "not_verified",
+      "bytes_received": 0,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-18C",
+      "request_url": "https://arxiv.org/abs/2406.03555",
+      "effective_url": "https://arxiv.org/abs/2406.03555",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "GeoLifeCLEF",
+        "2024"
+      ],
+      "matched_markers": [
+        "2024"
+      ],
+      "finished_at": "2026-12-10T13:49:51+08:00",
+      "status": "not_verified",
+      "bytes_received": 43728,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-19B",
+      "request_url": "https://pubmed.ncbi.nlm.nih.gov/37142775/",
+      "effective_url": "https://pubmed.ncbi.nlm.nih.gov/37142775/",
+      "http_status": 203,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "BacterAI",
+        "growth"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:49:51+08:00",
+      "status": "not_verified",
+      "bytes_received": 5590,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-26B",
+      "request_url": "https://www.aphis.usda.gov/nahms/dairy",
+      "effective_url": "https://www.aphis.usda.gov/nahms/dairy",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy 2014",
+        "health"
+      ],
+      "matched_markers": [
+        "health"
+      ],
+      "finished_at": "2026-12-10T13:49:53+08:00",
+      "status": "not_verified",
+      "bytes_received": 61143,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-26C",
+      "request_url": "https://www.aphis.usda.gov/animal_health/nahms/dairy/index.shtml",
+      "effective_url": "https://www.aphis.usda.gov/animal_health/nahms/dairy/index.shtml",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Dairy 2014",
+        "health"
+      ],
+      "matched_markers": [
+        "health"
+      ],
+      "finished_at": "2026-12-10T13:49:52+08:00",
+      "status": "not_verified",
+      "bytes_received": 61151,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-28B",
+      "request_url": "https://fra-data.fao.org/assessments/fra/2025",
+      "effective_url": "https://fra-data.fao.org/assessments/fra/2025/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "fra",
+        "2025"
+      ],
+      "matched_markers": [
+        "fra"
+      ],
+      "finished_at": "2026-12-10T13:49:53+08:00",
+      "status": "not_verified",
+      "bytes_received": 47662,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    },
+    {
+      "id": "P02-SRC-28D",
+      "request_url": "https://openknowledge.fao.org/items/246c3c1d-4789-4ef2-a2a5-3089d226232f",
+      "effective_url": "https://openknowledge.fao.org/items/246c3c1d-4789-4ef2-a2a5-3089d226232f",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "Global Forest Resources Assessment",
+        "2025"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T13:49:54+08:00",
+      "status": "not_verified",
+      "bytes_received": 356370,
+      "path": null,
+      "run_log": "12_logs/codex_execution/phase_02/capture-targeted.json"
+    }
+  ]
+}

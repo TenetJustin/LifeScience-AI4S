@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "id": "ISSUE-001",
+      "task_ids": [
+        "00.03"
+      ],
+      "status": "open",
+      "summary": "会话文本中的两处嵌入内容待补档",
+      "observed": "Master Plan 会话导出的最终验收检查表及 7.1 对外成果未包含明细。Phase 00 验收使用原文任务清单、用户要求和项目启动规范。",
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-BRIEF"
+      ]
+    },
+    {
+      "id": "ISSUE-002",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "open",
+      "summary": "中图法第五版已核对书目，正式详表尚未取得",
+      "observed": "日本国立国会图书馆确认第五版纸本 ISBN 9787501343935，1019 页正文及 18 页前置部分；著录出版月 2010.9。国家图书馆馆藏接口返回 503；出版方 ISBN URL 只返回通用目录。复旦 65 页详表已归档，但无版次声明、PDF 元数据为 2005-06-30，未列为第五版原文。 中国图书馆学报引文给出官方 Web 版地址。现站请求 CONNECT 403，Wayback 索引确认 2013-07-21 捕获，三种回放路径均 HTTP 503。",
+      "evidence_ids": [
+        "CLC-REV5-PDF",
+        "CLC-FUDAN",
+        "CLC-SSPU",
+        "CLC-FUDAN-DETAILED-COPY",
+        "CLC-ISBN-NDL",
+        "CLC-NDL-BOOK-RECORD",
+        "CLC-ISBN-NLC-PUBLISHER",
+        "CLC-CLSS-PDF",
+        "CLC-NLC-WAYBACK-INDEX"
+      ]
+    },
+    {
+      "id": "ISSUE-003",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "historical_table_verified_current_pending",
+      "summary": "Scopus ASJC 数字表历史官方快照已取得，现行工作簿待核验",
+      "observed": "Wayback 的 Elsevier 15181 网页快照返回 200，末次更新 2020-05-27，存档 2021-03-01，含 334 个唯一四位数字编码。Elsevier 当前附属工作簿、旧直链及 API 遭 CONNECT 403；重新编写路径返回 404。当前说明页与历史数字表分别保存。",
+      "evidence_ids": [
+        "ASJC-WAYBACK-15181",
+        "ASJC-PUBLISHER-OVERVIEW",
+        "SCOPUS-SUBJAREA"
+      ]
+    },
+    {
+      "id": "ISSUE-004",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "partial",
+      "summary": "国标两份修改单已取得，基础表深层代码仍在核验",
+      "observed": "国家标准全文公开系统原预览 viewer ID 103、104 是两份修改单全文，已重建逐页 PNG，核对日期、15 与 7 条代码动作。基础版目次的 62 个一级代码与部分深层节点已目视复核，84 页表 1 已运行双遍 OCR。独立 PDF 的下载入口仍要求验证码。",
+      "evidence_ids": [
+        "GB-CATALOG",
+        "GB-ONLINE",
+        "GB-PREVIEW-26",
+        "GB-AMENDMENT-1",
+        "GB-AMENDMENT-2",
+        "GB-DOWNLOAD"
+      ]
+    },
+    {
+      "id": "ISSUE-005",
+      "task_ids": [
+        "01.10"
+      ],
+      "status": "partial",
+      "summary": "基金委 C/H 一级及 T 受理代码已核验，完整子代码仍在复核",
+      "observed": "9 个科学部 27 张官方表图均完成双遍 OCR。已目视核对 C01–C22、H01–H35、T01–T05 及部分 C/H 下级代码。候选数据保留双遍一致情况和原图位置，等待核验的识别结果独立存放。",
+      "evidence_ids": [
+        "NSFC-2026",
+        "NSFC-C-01",
+        "NSFC-C-04",
+        "NSFC-H-01",
+        "NSFC-H-07",
+        "NSFC-T-01"
+      ]
+    },
+    {
+      "id": "ISSUE-006",
+      "task_ids": [
+        "01.10",
+        "01.11"
+      ],
+      "status": "preserved_for_review",
+      "summary": "MeSH 2026 三个树号各关联两个描述符",
+      "observed": "D047991 与 D048013 在 2026 原始 XML 中共享三个树号。位置行复用原始树号，两个 position_of 关系均保存；2027 输入未检测到树号共用。",
+      "evidence_ids": [
+        "MESH-2026",
+        "MESH-2027"
+      ]
+    },
+    {
+      "id": "ISSUE-007",
+      "task_ids": [
+        "01.08",
+        "01.11"
+      ],
+      "status": "preserved_for_review",
+      "summary": "机构网页自述与列项统计差异",
+      "observed": "EMBL Research Units 正文写九个，版块直接列出十个链接。结构化保留十个列项，两个同名 Structural Biology 条目保留独立页面 URL。",
+      "evidence_ids": [
+        "EMBL-RESEARCH"
+      ]
+    },
+    {
+      "id": "ISSUE-008",
+      "task_ids": [
+        "01.11",
+        "01.12"
+      ],
+      "status": "open",
+      "summary": "GPT 对比研究的会话导出长度限制",
+      "observed": "可读取 20,000 字符，包含研究主体和第十三节状态，在第十四节第一条截断。部分互动组件的表格行无法从会话正文读取。",
+      "evidence_ids": [
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "ISSUE-009",
+      "task_ids": [
+        "01.11"
+      ],
+      "status": "preserved_for_review",
+      "summary": "ABS 2020 官方映射与 2025 FoR 工作簿存在版本差异",
+      "observed": "ABS 对照表的 283 条 FoR 组到 FORD 对应通过端点核验。第 39 行 5106、第 180 行 3009 的旧标签与 2025 工作簿不一致；第 271 行原值 N/A，三行均留在审计报告。",
+      "evidence_ids": [
+        "ANZSRC-FORD-XLSX",
+        "ANZSRC-FOR-XLSX",
+        "FORD-2015"
+      ]
+    },
+    {
+      "id": "ISSUE-010",
+      "task_ids": [
+        "02.04",
+        "02.08",
+        "02.09"
+      ],
+      "status": "resolved_by_handoff",
+      "summary": "原会话交互组件的归类、评分与权重待补档",
+      "observed": "Phase 02 与 Phase 04 正文前缀已存。Phase 02 原始 120 判定、5×8 分值和检索/治理预设未出现在导出；浏览器界面提示 Not Found / Log in。固定汇总和可见五项 E 主归属已核。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GPT-PHASE04",
+        "P03-PHASE02-WORKBOOK"
+      ],
+      "resolution": "Numbers 原表已导入，Phase 02 的120行、5×8原始值及四组预设可逐行对账。Phase 04 全文原会话尾部仍未取得，分别记在底稿日志。"
+    },
+    {
+      "id": "ISSUE-011",
+      "task_ids": [
+        "02.08"
+      ],
+      "status": "open",
+      "summary": "四腔心脏试验组 v2 精确版本待定位",
+      "observed": "Zenodo 3890034 的科学范围吻合，版本历史仅一条，metadata.version 为空；revision=2 不能验证 v2。五项照录试判，首选保留空值。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-24C",
+        "P02-SRC-24D",
+        "P03-SRC-24"
+      ],
+      "follow_up": "Phase 03 再查版本接口和权威题录，候选 DOI 有一条记录，metadata.version 为空；历史 v2 字样未能绑定。"
+    },
+    {
+      "id": "ISSUE-012",
+      "task_ids": [
+        "02.05",
+        "02.07",
+        "02.08",
+        "02.10"
+      ],
+      "status": "open",
+      "summary": "E 对方法、工程和应用的竞争归属仍需盲复核",
+      "observed": "独立基准有 15 项 E 竞争，相对原固定汇总为 +7。源矩阵待补；已保存同资产的直接被评价对象及边界修订。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-09E",
+        "P02-SRC-13",
+        "P02-SRC-14C",
+        "P02-SRC-18E",
+        "P03-PHASE02-WORKBOOK"
+      ],
+      "follow_up": "已逐行确认 8 项 E 新增竞争和 1 项退减，Phase 03 部分用发布边界和学科分支解决，另有多项仍待盲复判。"
+    },
+    {
+      "id": "ISSUE-013",
+      "task_ids": [
+        "03.06",
+        "03.07",
+        "03.14"
+      ],
+      "status": "open",
+      "summary": "节点级权威定义与科学互斥性仍待审",
+      "observed": "导入642节点；原表606占位，独立审查提供节点定义草案、官方上位与主题锚点。进一步核对12无独立锚点所处根/辅助层，以及其余节点的细粒度范围，不推定源标准等价。",
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-AUTHORITY-19"
+      ]
+    },
+    {
+      "id": "ISSUE-014",
+      "task_ids": [
+        "03.10",
+        "03.14"
+      ],
+      "status": "open",
+      "summary": "交接双向映射的外延需复核",
+      "observed": "双向为同组226对。已逐行出具审查，12条建议改判、11条保持待证。对带条件的相同主题关系复核两轨上位约束。",
+      "evidence_ids": [
+        "P03-CROSSWALK-A",
+        "P03-CROSSWALK-E",
+        "P03-HANDOFF-VALIDATION"
+      ]
+    },
+    {
+      "id": "ISSUE-015",
+      "task_ids": [
+        "03.10",
+        "03.14"
+      ],
+      "status": "open",
+      "summary": "WAHIS 和 GenomeTrakr 切片待冻结",
+      "observed": "WOAH 报告和 FDA 官方网络说明已定位，当前历史案例未提供确切导出、时段与许可；资产仅保留试判。",
+      "evidence_ids": [
+        "P03-STRESS-29",
+        "P03-SRC-28G",
+        "P03-SRC-29"
+      ]
+    },
+    {
+      "id": "ISSUE-016",
+      "task_ids": [
+        "03.09",
+        "03.10",
+        "03.14"
+      ],
+      "status": "open",
+      "summary": "放射生物学与 One Health 覆盖判据需要补充",
+      "observed": "18 项覆盖探针发现放射生物学缺可直接检索的专业入口，跨人/动物/环境的科学主语尚无足够明确的判据。保留 A/E 各轨修改建议。",
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "GPT-PHASE01"
+      ]
+    }
+  ]
+}

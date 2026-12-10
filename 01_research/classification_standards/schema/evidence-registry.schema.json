@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "system",
+          "publisher",
+          "role",
+          "version",
+          "version_basis",
+          "source_url",
+          "effective_url",
+          "retrieved_at",
+          "path",
+          "http_status",
+          "source_bytes",
+          "source_sha256",
+          "stored_bytes",
+          "stored_sha256",
+          "storage_encoding",
+          "format",
+          "run_log"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "system": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "minLength": 1
+          },
+          "version_basis": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "minLength": 1
+          },
+          "source_url": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "minLength": 1
+          },
+          "effective_url": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "minLength": 1
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "http_status": {
+            "type": [
+              "null",
+              "integer"
+            ]
+          },
+          "source_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "stored_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "stored_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "storage_encoding": {
+            "enum": [
+              null,
+              "gzip"
+            ]
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1
+          },
+          "run_log": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "published_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "archive_snapshot_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "approved_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "effective_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "original_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "derived_from": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "updated_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

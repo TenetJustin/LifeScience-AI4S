@@ -1,0 +1,3228 @@
+{
+  "schema_version": 1,
+  "baseline_including_trial": {
+    "A": {
+      "direct": 5,
+      "competing": 18,
+      "special": 1,
+      "n": 24,
+      "direct_percent": 20.8,
+      "pending_identity_trials": 1
+    },
+    "B": {
+      "direct": 11,
+      "competing": 7,
+      "special": 6,
+      "n": 24,
+      "direct_percent": 45.8,
+      "pending_identity_trials": 1
+    },
+    "C": {
+      "direct": 12,
+      "competing": 0,
+      "special": 12,
+      "n": 24,
+      "direct_percent": 50.0,
+      "pending_identity_trials": 1
+    },
+    "D": {
+      "direct": 4,
+      "competing": 19,
+      "special": 1,
+      "n": 24,
+      "direct_percent": 16.7,
+      "pending_identity_trials": 1
+    },
+    "E": {
+      "direct": 8,
+      "competing": 15,
+      "special": 1,
+      "n": 24,
+      "direct_percent": 33.3,
+      "pending_identity_trials": 1
+    }
+  },
+  "baseline_excluding_unresolved_identity": {
+    "A": {
+      "direct": 5,
+      "competing": 17,
+      "special": 1,
+      "n": 23,
+      "direct_percent": 21.7,
+      "pending_identity_trials": 0
+    },
+    "B": {
+      "direct": 10,
+      "competing": 7,
+      "special": 6,
+      "n": 23,
+      "direct_percent": 43.5,
+      "pending_identity_trials": 0
+    },
+    "C": {
+      "direct": 11,
+      "competing": 0,
+      "special": 12,
+      "n": 23,
+      "direct_percent": 47.8,
+      "pending_identity_trials": 0
+    },
+    "D": {
+      "direct": 4,
+      "competing": 18,
+      "special": 1,
+      "n": 23,
+      "direct_percent": 17.4,
+      "pending_identity_trials": 0
+    },
+    "E": {
+      "direct": 8,
+      "competing": 14,
+      "special": 1,
+      "n": 23,
+      "direct_percent": 34.8,
+      "pending_identity_trials": 0
+    }
+  },
+  "supplement": {
+    "A": {
+      "direct": 3,
+      "competing": 3,
+      "special": 0,
+      "n": 6,
+      "direct_percent": 50.0,
+      "pending_identity_trials": 0
+    },
+    "B": {
+      "direct": 0,
+      "competing": 5,
+      "special": 1,
+      "n": 6,
+      "direct_percent": 0.0,
+      "pending_identity_trials": 0
+    },
+    "C": {
+      "direct": 2,
+      "competing": 1,
+      "special": 3,
+      "n": 6,
+      "direct_percent": 33.3,
+      "pending_identity_trials": 0
+    },
+    "D": {
+      "direct": 5,
+      "competing": 1,
+      "special": 0,
+      "n": 6,
+      "direct_percent": 83.3,
+      "pending_identity_trials": 0
+    },
+    "E": {
+      "direct": 3,
+      "competing": 3,
+      "special": 0,
+      "n": 6,
+      "direct_percent": 50.0,
+      "pending_identity_trials": 0
+    }
+  },
+  "gpt_reported_aggregate": {
+    "A": {
+      "direct": 8,
+      "competing": 15,
+      "special": 1,
+      "rate_pct": 33.3,
+      "score": 79
+    },
+    "B": {
+      "direct": 11,
+      "competing": 7,
+      "special": 6,
+      "rate_pct": 45.8,
+      "score": 72
+    },
+    "C": {
+      "direct": 12,
+      "competing": 0,
+      "special": 12,
+      "rate_pct": 50.0,
+      "score": 58
+    },
+    "D": {
+      "direct": 13,
+      "competing": 8,
+      "special": 3,
+      "rate_pct": 54.2,
+      "score": 67
+    },
+    "E": {
+      "direct": 15,
+      "competing": 8,
+      "special": 1,
+      "rate_pct": 62.5,
+      "score": 83
+    }
+  },
+  "baseline_minus_gpt": {
+    "A": {
+      "direct": -3,
+      "competing": 3,
+      "special": 0
+    },
+    "B": {
+      "direct": 0,
+      "competing": 0,
+      "special": 0
+    },
+    "C": {
+      "direct": 0,
+      "competing": 0,
+      "special": 0
+    },
+    "D": {
+      "direct": -9,
+      "competing": 11,
+      "special": -2
+    },
+    "E": {
+      "direct": -7,
+      "competing": 7,
+      "special": 0
+    }
+  },
+  "gpt_reported_sensitivity": {
+    "base": {
+      "A": 79,
+      "E": 83
+    },
+    "equal": {
+      "A": 80,
+      "E": 80
+    },
+    "search_standards": {
+      "A": 86,
+      "E": 82,
+      "weights": null
+    },
+    "E_hierarchy_4_to_3": {
+      "A": 79,
+      "E": 79
+    }
+  },
+  "gpt_reconciliation": {
+    "row_level_grid": "unavailable",
+    "raw_scores": "unavailable",
+    "search_preset_weights": null,
+    "aggregate_arithmetic": "verified",
+    "hierarchy_delta_reproduced": 4.0,
+    "compatible_integer_score_vectors_A_E": {
+      "A": 520,
+      "E": 132
+    },
+    "integer_vector_assumption": "逐项整数1–5，报告分数为精确值，E 层级原分为4；只使用公开的默认/等权约束。"
+  },
+  "independent_scores": {
+    "A": {
+      "coverage": [
+        5,
+        "学科主题覆盖补样六领域；通用方法存在独立类"
+      ],
+      "hierarchy": [
+        3,
+        "疾病、物种、方法与传统学科多重判据在同一级并用"
+      ],
+      "ai_data": [
+        4,
+        "可表达实验、预测、设计等事实，需附加模态/用途"
+      ],
+      "professional_search": [
+        5,
+        "专业术语和现行学科组织接近"
+      ],
+      "longevity": [
+        4,
+        "长期学科锚点稳定，跨学科新类有调整成本"
+      ],
+      "standards": [
+        5,
+        "四个源体系均有可复核主题投影，传统粒度更接近"
+      ],
+      "maintenance": [
+        3,
+        "大量竞争案例要求应用优先级"
+      ],
+      "unique_assignment": [
+        2,
+        "已确认资产的直接归属比例 5/23 按预置阈值折算。"
+      ]
+    },
+    "B": {
+      "coverage": [
+        3,
+        "生命系统层级覆盖实验研究，方法及食品合集靠辅助类"
+      ],
+      "hierarchy": [
+        4,
+        "尺度轴清晰，尺度组成与资产包含并不同构"
+      ],
+      "ai_data": [
+        4,
+        "多尺度直接可检索；工程及评测用途靠字段"
+      ],
+      "professional_search": [
+        3,
+        "可按尺度查，按专业目录检索需要额外投影"
+      ],
+      "longevity": [
+        4,
+        "尺度稳定，联合语义落跨尺度节点"
+      ],
+      "standards": [
+        2,
+        "学科源只能提供跨轴关联"
+      ],
+      "maintenance": [
+        3,
+        "单尺度直接归档简洁，多尺度优先级维护较重"
+      ],
+      "unique_assignment": [
+        3,
+        "已确认资产的直接归属比例 10/23 按预置阈值折算。"
+      ]
+    },
+    "C": {
+      "coverage": [
+        2,
+        "多领域科学问题成批折入跨类群或无物种范围"
+      ],
+      "hierarchy": [
+        3,
+        "单一对象轴清楚，但人类例外与各类群的重复主题增加层级负担"
+      ],
+      "ai_data": [
+        3,
+        "单物种训练资源可定位，跨物种、非生物任务另挂"
+      ],
+      "professional_search": [
+        3,
+        "按物种可理解，按研究问题查询须加筛选"
+      ],
+      "longevity": [
+        3,
+        "对象分类可版本化，合成和跨类群资产持续增长"
+      ],
+      "standards": [
+        2,
+        "学科映射跨轴；物种本体另行维护"
+      ],
+      "maintenance": [
+        2,
+        "同一学科主题跨多个分支重复维护"
+      ],
+      "unique_assignment": [
+        3,
+        "已确认资产的直接归属比例 11/23 按预置阈值折算。"
+      ]
+    },
+    "D": {
+      "coverage": [
+        3,
+        "科研过程可描述核心任务，学科覆盖依赖字段"
+      ],
+      "hierarchy": [
+        3,
+        "各目标语义清楚，发布目的多个时需人工排序"
+      ],
+      "ai_data": [
+        5,
+        "直接区分描述、机制、预测、干预、设计、评测"
+      ],
+      "professional_search": [
+        3,
+        "适合按任务搜索；传统学科要另建入口"
+      ],
+      "longevity": [
+        2,
+        "重用和再发布常伴随科学目的变化"
+      ],
+      "standards": [
+        2,
+        "问题轴只能与学科分类做横向关联"
+      ],
+      "maintenance": [
+        2,
+        "原始目的、新版本变化和衍生界线需要审核"
+      ],
+      "unique_assignment": [
+        1,
+        "已确认资产的直接归属比例 4/23 按预置阈值折算。"
+      ]
+    },
+    "E": {
+      "coverage": [
+        5,
+        "领域和方法范围覆盖补样六领域，林草与生态有重叠"
+      ],
+      "hierarchy": [
+        4,
+        "主要科学内容统一口径；工程、应用、方法优先级需落实"
+      ],
+      "ai_data": [
+        5,
+        "允许来源、尺度及用途独立查询，并能区分评测与实际科学对象"
+      ],
+      "professional_search": [
+        4,
+        "六大领域覆盖常见查询，专业词需要下钻或桥接"
+      ],
+      "longevity": [
+        4,
+        "科学问题比模型类型稳定，特殊类需治理"
+      ],
+      "standards": [
+        4,
+        "四个体系有主题桥接，方法和工程边界仍待专家复审"
+      ],
+      "maintenance": [
+        4,
+        "主归属+参见关系减少双重挂接；版本及用途验证仍需人工"
+      ],
+      "unique_assignment": [
+        2,
+        "已确认资产的直接归属比例 8/23 按预置阈值折算。"
+      ]
+    }
+  },
+  "independent_scenarios": {
+    "base": {
+      "weights_pct": [
+        20.0,
+        20.0,
+        15.0,
+        15.0,
+        10.0,
+        10.0,
+        5.0,
+        5.0
+      ],
+      "scores": {
+        "A": 76.0,
+        "B": 68.0,
+        "C": 54.0,
+        "D": 56.0,
+        "E": 81.0
+      },
+      "A_minus_E": -5.0,
+      "highest": [
+        "E"
+      ]
+    },
+    "equal": {
+      "weights_pct": [
+        12.5,
+        12.5,
+        12.5,
+        12.5,
+        12.5,
+        12.5,
+        12.5,
+        12.5
+      ],
+      "scores": {
+        "A": 77.5,
+        "B": 65.0,
+        "C": 52.5,
+        "D": 52.5,
+        "E": 80.0
+      },
+      "A_minus_E": -2.5,
+      "highest": [
+        "E"
+      ]
+    },
+    "search_standards_codex": {
+      "weights_pct": [
+        14.0,
+        10.0,
+        8.0,
+        5.0,
+        31.0,
+        6.0,
+        20.0,
+        6.0
+      ],
+      "scores": {
+        "A": 86.6,
+        "B": 60.2,
+        "C": 52.0,
+        "D": 52.4,
+        "E": 80.6
+      },
+      "A_minus_E": 6.0,
+      "highest": [
+        "A"
+      ]
+    },
+    "governance_codex": {
+      "weights_pct": [
+        12.0,
+        25.0,
+        23.0,
+        8.0,
+        5.0,
+        12.0,
+        5.0,
+        10.0
+      ],
+      "scores": {
+        "A": 68.2,
+        "B": 68.0,
+        "C": 54.6,
+        "D": 48.6,
+        "E": 74.8
+      },
+      "A_minus_E": -6.6,
+      "highest": [
+        "E"
+      ]
+    },
+    "E_hierarchy_minus_one": {
+      "weights_pct": [
+        20.0,
+        20.0,
+        15.0,
+        15.0,
+        10.0,
+        10.0,
+        5.0,
+        5.0
+      ],
+      "scores": {
+        "A": 76.0,
+        "B": 68.0,
+        "C": 54.0,
+        "D": 56.0,
+        "E": 77.0
+      },
+      "A_minus_E": -1.0,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_coverage": {
+      "weights_pct": [
+        0.0,
+        25.0,
+        18.75,
+        18.75,
+        12.5,
+        12.5,
+        6.25,
+        6.25
+      ],
+      "scores": {
+        "A": 70.0,
+        "B": 70.0,
+        "C": 57.5,
+        "D": 55.0,
+        "E": 76.25
+      },
+      "A_minus_E": -6.25,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_hierarchy": {
+      "weights_pct": [
+        25.0,
+        0.0,
+        18.75,
+        18.75,
+        12.5,
+        12.5,
+        6.25,
+        6.25
+      ],
+      "scores": {
+        "A": 80.0,
+        "B": 65.0,
+        "C": 52.5,
+        "D": 55.0,
+        "E": 81.25
+      },
+      "A_minus_E": -1.25,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_unique_assignment": {
+      "weights_pct": [
+        23.5294,
+        23.5294,
+        0.0,
+        17.6471,
+        11.7647,
+        11.7647,
+        5.8824,
+        5.8824
+      ],
+      "scores": {
+        "A": 82.3529,
+        "B": 69.4118,
+        "C": 52.9412,
+        "D": 62.3529,
+        "E": 88.2353
+      },
+      "A_minus_E": -5.8824,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_ai_data": {
+      "weights_pct": [
+        23.5294,
+        23.5294,
+        17.6471,
+        0.0,
+        11.7647,
+        11.7647,
+        5.8824,
+        5.8824
+      ],
+      "scores": {
+        "A": 75.2941,
+        "B": 65.8824,
+        "C": 52.9412,
+        "D": 48.2353,
+        "E": 77.6471
+      },
+      "A_minus_E": -2.3529,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_professional_search": {
+      "weights_pct": [
+        22.2222,
+        22.2222,
+        16.6667,
+        16.6667,
+        0.0,
+        11.1111,
+        5.5556,
+        5.5556
+      ],
+      "scores": {
+        "A": 73.3333,
+        "B": 68.8889,
+        "C": 53.3333,
+        "D": 55.5556,
+        "E": 81.1111
+      },
+      "A_minus_E": -7.7778,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_longevity": {
+      "weights_pct": [
+        22.2222,
+        22.2222,
+        16.6667,
+        16.6667,
+        11.1111,
+        0.0,
+        5.5556,
+        5.5556
+      ],
+      "scores": {
+        "A": 75.5556,
+        "B": 66.6667,
+        "C": 53.3333,
+        "D": 57.7778,
+        "E": 81.1111
+      },
+      "A_minus_E": -5.5556,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_standards": {
+      "weights_pct": [
+        21.0526,
+        21.0526,
+        15.7895,
+        15.7895,
+        10.5263,
+        10.5263,
+        0.0,
+        5.2632
+      ],
+      "scores": {
+        "A": 74.7368,
+        "B": 69.4737,
+        "C": 54.7368,
+        "D": 56.8421,
+        "E": 81.0526
+      },
+      "A_minus_E": -6.3158,
+      "highest": [
+        "E"
+      ]
+    },
+    "omit_maintenance": {
+      "weights_pct": [
+        21.0526,
+        21.0526,
+        15.7895,
+        15.7895,
+        10.5263,
+        10.5263,
+        5.2632,
+        0.0
+      ],
+      "scores": {
+        "A": 76.8421,
+        "B": 68.4211,
+        "C": 54.7368,
+        "D": 56.8421,
+        "E": 81.0526
+      },
+      "A_minus_E": -4.2105,
+      "highest": [
+        "E"
+      ]
+    }
+  },
+  "independent_weight_sweep": [
+    {
+      "percent_of_search_weights": 0,
+      "weights_pct": [
+        20.0,
+        20.0,
+        15.0,
+        15.0,
+        10.0,
+        10.0,
+        5.0,
+        5.0
+      ],
+      "scores": {
+        "A": 76.0,
+        "B": 68.0,
+        "C": 54.0,
+        "D": 56.0,
+        "E": 81.0
+      },
+      "A_minus_E": -5.0,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 1,
+      "weights_pct": [
+        19.94,
+        19.9,
+        14.93,
+        14.9,
+        10.21,
+        9.96,
+        5.15,
+        5.01
+      ],
+      "scores": {
+        "A": 76.106,
+        "B": 67.922,
+        "C": 53.98,
+        "D": 55.964,
+        "E": 80.996
+      },
+      "A_minus_E": -4.89,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 2,
+      "weights_pct": [
+        19.88,
+        19.8,
+        14.86,
+        14.8,
+        10.42,
+        9.92,
+        5.3,
+        5.02
+      ],
+      "scores": {
+        "A": 76.212,
+        "B": 67.844,
+        "C": 53.96,
+        "D": 55.928,
+        "E": 80.992
+      },
+      "A_minus_E": -4.78,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 3,
+      "weights_pct": [
+        19.82,
+        19.7,
+        14.79,
+        14.7,
+        10.63,
+        9.88,
+        5.45,
+        5.03
+      ],
+      "scores": {
+        "A": 76.318,
+        "B": 67.766,
+        "C": 53.94,
+        "D": 55.892,
+        "E": 80.988
+      },
+      "A_minus_E": -4.67,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 4,
+      "weights_pct": [
+        19.76,
+        19.6,
+        14.72,
+        14.6,
+        10.84,
+        9.84,
+        5.6,
+        5.04
+      ],
+      "scores": {
+        "A": 76.424,
+        "B": 67.688,
+        "C": 53.92,
+        "D": 55.856,
+        "E": 80.984
+      },
+      "A_minus_E": -4.56,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 5,
+      "weights_pct": [
+        19.7,
+        19.5,
+        14.65,
+        14.5,
+        11.05,
+        9.8,
+        5.75,
+        5.05
+      ],
+      "scores": {
+        "A": 76.53,
+        "B": 67.61,
+        "C": 53.9,
+        "D": 55.82,
+        "E": 80.98
+      },
+      "A_minus_E": -4.45,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 6,
+      "weights_pct": [
+        19.64,
+        19.4,
+        14.58,
+        14.4,
+        11.26,
+        9.76,
+        5.9,
+        5.06
+      ],
+      "scores": {
+        "A": 76.636,
+        "B": 67.532,
+        "C": 53.88,
+        "D": 55.784,
+        "E": 80.976
+      },
+      "A_minus_E": -4.34,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 7,
+      "weights_pct": [
+        19.58,
+        19.3,
+        14.51,
+        14.3,
+        11.47,
+        9.72,
+        6.05,
+        5.07
+      ],
+      "scores": {
+        "A": 76.742,
+        "B": 67.454,
+        "C": 53.86,
+        "D": 55.748,
+        "E": 80.972
+      },
+      "A_minus_E": -4.23,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 8,
+      "weights_pct": [
+        19.52,
+        19.2,
+        14.44,
+        14.2,
+        11.68,
+        9.68,
+        6.2,
+        5.08
+      ],
+      "scores": {
+        "A": 76.848,
+        "B": 67.376,
+        "C": 53.84,
+        "D": 55.712,
+        "E": 80.968
+      },
+      "A_minus_E": -4.12,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 9,
+      "weights_pct": [
+        19.46,
+        19.1,
+        14.37,
+        14.1,
+        11.89,
+        9.64,
+        6.35,
+        5.09
+      ],
+      "scores": {
+        "A": 76.954,
+        "B": 67.298,
+        "C": 53.82,
+        "D": 55.676,
+        "E": 80.964
+      },
+      "A_minus_E": -4.01,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 10,
+      "weights_pct": [
+        19.4,
+        19.0,
+        14.3,
+        14.0,
+        12.1,
+        9.6,
+        6.5,
+        5.1
+      ],
+      "scores": {
+        "A": 77.06,
+        "B": 67.22,
+        "C": 53.8,
+        "D": 55.64,
+        "E": 80.96
+      },
+      "A_minus_E": -3.9,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 11,
+      "weights_pct": [
+        19.34,
+        18.9,
+        14.23,
+        13.9,
+        12.31,
+        9.56,
+        6.65,
+        5.11
+      ],
+      "scores": {
+        "A": 77.166,
+        "B": 67.142,
+        "C": 53.78,
+        "D": 55.604,
+        "E": 80.956
+      },
+      "A_minus_E": -3.79,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 12,
+      "weights_pct": [
+        19.28,
+        18.8,
+        14.16,
+        13.8,
+        12.52,
+        9.52,
+        6.8,
+        5.12
+      ],
+      "scores": {
+        "A": 77.272,
+        "B": 67.064,
+        "C": 53.76,
+        "D": 55.568,
+        "E": 80.952
+      },
+      "A_minus_E": -3.68,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 13,
+      "weights_pct": [
+        19.22,
+        18.7,
+        14.09,
+        13.7,
+        12.73,
+        9.48,
+        6.95,
+        5.13
+      ],
+      "scores": {
+        "A": 77.378,
+        "B": 66.986,
+        "C": 53.74,
+        "D": 55.532,
+        "E": 80.948
+      },
+      "A_minus_E": -3.57,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 14,
+      "weights_pct": [
+        19.16,
+        18.6,
+        14.02,
+        13.6,
+        12.94,
+        9.44,
+        7.1,
+        5.14
+      ],
+      "scores": {
+        "A": 77.484,
+        "B": 66.908,
+        "C": 53.72,
+        "D": 55.496,
+        "E": 80.944
+      },
+      "A_minus_E": -3.46,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 15,
+      "weights_pct": [
+        19.1,
+        18.5,
+        13.95,
+        13.5,
+        13.15,
+        9.4,
+        7.25,
+        5.15
+      ],
+      "scores": {
+        "A": 77.59,
+        "B": 66.83,
+        "C": 53.7,
+        "D": 55.46,
+        "E": 80.94
+      },
+      "A_minus_E": -3.35,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 16,
+      "weights_pct": [
+        19.04,
+        18.4,
+        13.88,
+        13.4,
+        13.36,
+        9.36,
+        7.4,
+        5.16
+      ],
+      "scores": {
+        "A": 77.696,
+        "B": 66.752,
+        "C": 53.68,
+        "D": 55.424,
+        "E": 80.936
+      },
+      "A_minus_E": -3.24,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 17,
+      "weights_pct": [
+        18.98,
+        18.3,
+        13.81,
+        13.3,
+        13.57,
+        9.32,
+        7.55,
+        5.17
+      ],
+      "scores": {
+        "A": 77.802,
+        "B": 66.674,
+        "C": 53.66,
+        "D": 55.388,
+        "E": 80.932
+      },
+      "A_minus_E": -3.13,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 18,
+      "weights_pct": [
+        18.92,
+        18.2,
+        13.74,
+        13.2,
+        13.78,
+        9.28,
+        7.7,
+        5.18
+      ],
+      "scores": {
+        "A": 77.908,
+        "B": 66.596,
+        "C": 53.64,
+        "D": 55.352,
+        "E": 80.928
+      },
+      "A_minus_E": -3.02,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 19,
+      "weights_pct": [
+        18.86,
+        18.1,
+        13.67,
+        13.1,
+        13.99,
+        9.24,
+        7.85,
+        5.19
+      ],
+      "scores": {
+        "A": 78.014,
+        "B": 66.518,
+        "C": 53.62,
+        "D": 55.316,
+        "E": 80.924
+      },
+      "A_minus_E": -2.91,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 20,
+      "weights_pct": [
+        18.8,
+        18.0,
+        13.6,
+        13.0,
+        14.2,
+        9.2,
+        8.0,
+        5.2
+      ],
+      "scores": {
+        "A": 78.12,
+        "B": 66.44,
+        "C": 53.6,
+        "D": 55.28,
+        "E": 80.92
+      },
+      "A_minus_E": -2.8,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 21,
+      "weights_pct": [
+        18.74,
+        17.9,
+        13.53,
+        12.9,
+        14.41,
+        9.16,
+        8.15,
+        5.21
+      ],
+      "scores": {
+        "A": 78.226,
+        "B": 66.362,
+        "C": 53.58,
+        "D": 55.244,
+        "E": 80.916
+      },
+      "A_minus_E": -2.69,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 22,
+      "weights_pct": [
+        18.68,
+        17.8,
+        13.46,
+        12.8,
+        14.62,
+        9.12,
+        8.3,
+        5.22
+      ],
+      "scores": {
+        "A": 78.332,
+        "B": 66.284,
+        "C": 53.56,
+        "D": 55.208,
+        "E": 80.912
+      },
+      "A_minus_E": -2.58,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 23,
+      "weights_pct": [
+        18.62,
+        17.7,
+        13.39,
+        12.7,
+        14.83,
+        9.08,
+        8.45,
+        5.23
+      ],
+      "scores": {
+        "A": 78.438,
+        "B": 66.206,
+        "C": 53.54,
+        "D": 55.172,
+        "E": 80.908
+      },
+      "A_minus_E": -2.47,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 24,
+      "weights_pct": [
+        18.56,
+        17.6,
+        13.32,
+        12.6,
+        15.04,
+        9.04,
+        8.6,
+        5.24
+      ],
+      "scores": {
+        "A": 78.544,
+        "B": 66.128,
+        "C": 53.52,
+        "D": 55.136,
+        "E": 80.904
+      },
+      "A_minus_E": -2.36,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 25,
+      "weights_pct": [
+        18.5,
+        17.5,
+        13.25,
+        12.5,
+        15.25,
+        9.0,
+        8.75,
+        5.25
+      ],
+      "scores": {
+        "A": 78.65,
+        "B": 66.05,
+        "C": 53.5,
+        "D": 55.1,
+        "E": 80.9
+      },
+      "A_minus_E": -2.25,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 26,
+      "weights_pct": [
+        18.44,
+        17.4,
+        13.18,
+        12.4,
+        15.46,
+        8.96,
+        8.9,
+        5.26
+      ],
+      "scores": {
+        "A": 78.756,
+        "B": 65.972,
+        "C": 53.48,
+        "D": 55.064,
+        "E": 80.896
+      },
+      "A_minus_E": -2.14,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 27,
+      "weights_pct": [
+        18.38,
+        17.3,
+        13.11,
+        12.3,
+        15.67,
+        8.92,
+        9.05,
+        5.27
+      ],
+      "scores": {
+        "A": 78.862,
+        "B": 65.894,
+        "C": 53.46,
+        "D": 55.028,
+        "E": 80.892
+      },
+      "A_minus_E": -2.03,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 28,
+      "weights_pct": [
+        18.32,
+        17.2,
+        13.04,
+        12.2,
+        15.88,
+        8.88,
+        9.2,
+        5.28
+      ],
+      "scores": {
+        "A": 78.968,
+        "B": 65.816,
+        "C": 53.44,
+        "D": 54.992,
+        "E": 80.888
+      },
+      "A_minus_E": -1.92,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 29,
+      "weights_pct": [
+        18.26,
+        17.1,
+        12.97,
+        12.1,
+        16.09,
+        8.84,
+        9.35,
+        5.29
+      ],
+      "scores": {
+        "A": 79.074,
+        "B": 65.738,
+        "C": 53.42,
+        "D": 54.956,
+        "E": 80.884
+      },
+      "A_minus_E": -1.81,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 30,
+      "weights_pct": [
+        18.2,
+        17.0,
+        12.9,
+        12.0,
+        16.3,
+        8.8,
+        9.5,
+        5.3
+      ],
+      "scores": {
+        "A": 79.18,
+        "B": 65.66,
+        "C": 53.4,
+        "D": 54.92,
+        "E": 80.88
+      },
+      "A_minus_E": -1.7,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 31,
+      "weights_pct": [
+        18.14,
+        16.9,
+        12.83,
+        11.9,
+        16.51,
+        8.76,
+        9.65,
+        5.31
+      ],
+      "scores": {
+        "A": 79.286,
+        "B": 65.582,
+        "C": 53.38,
+        "D": 54.884,
+        "E": 80.876
+      },
+      "A_minus_E": -1.59,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 32,
+      "weights_pct": [
+        18.08,
+        16.8,
+        12.76,
+        11.8,
+        16.72,
+        8.72,
+        9.8,
+        5.32
+      ],
+      "scores": {
+        "A": 79.392,
+        "B": 65.504,
+        "C": 53.36,
+        "D": 54.848,
+        "E": 80.872
+      },
+      "A_minus_E": -1.48,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 33,
+      "weights_pct": [
+        18.02,
+        16.7,
+        12.69,
+        11.7,
+        16.93,
+        8.68,
+        9.95,
+        5.33
+      ],
+      "scores": {
+        "A": 79.498,
+        "B": 65.426,
+        "C": 53.34,
+        "D": 54.812,
+        "E": 80.868
+      },
+      "A_minus_E": -1.37,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 34,
+      "weights_pct": [
+        17.96,
+        16.6,
+        12.62,
+        11.6,
+        17.14,
+        8.64,
+        10.1,
+        5.34
+      ],
+      "scores": {
+        "A": 79.604,
+        "B": 65.348,
+        "C": 53.32,
+        "D": 54.776,
+        "E": 80.864
+      },
+      "A_minus_E": -1.26,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 35,
+      "weights_pct": [
+        17.9,
+        16.5,
+        12.55,
+        11.5,
+        17.35,
+        8.6,
+        10.25,
+        5.35
+      ],
+      "scores": {
+        "A": 79.71,
+        "B": 65.27,
+        "C": 53.3,
+        "D": 54.74,
+        "E": 80.86
+      },
+      "A_minus_E": -1.15,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 36,
+      "weights_pct": [
+        17.84,
+        16.4,
+        12.48,
+        11.4,
+        17.56,
+        8.56,
+        10.4,
+        5.36
+      ],
+      "scores": {
+        "A": 79.816,
+        "B": 65.192,
+        "C": 53.28,
+        "D": 54.704,
+        "E": 80.856
+      },
+      "A_minus_E": -1.04,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 37,
+      "weights_pct": [
+        17.78,
+        16.3,
+        12.41,
+        11.3,
+        17.77,
+        8.52,
+        10.55,
+        5.37
+      ],
+      "scores": {
+        "A": 79.922,
+        "B": 65.114,
+        "C": 53.26,
+        "D": 54.668,
+        "E": 80.852
+      },
+      "A_minus_E": -0.93,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 38,
+      "weights_pct": [
+        17.72,
+        16.2,
+        12.34,
+        11.2,
+        17.98,
+        8.48,
+        10.7,
+        5.38
+      ],
+      "scores": {
+        "A": 80.028,
+        "B": 65.036,
+        "C": 53.24,
+        "D": 54.632,
+        "E": 80.848
+      },
+      "A_minus_E": -0.82,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 39,
+      "weights_pct": [
+        17.66,
+        16.1,
+        12.27,
+        11.1,
+        18.19,
+        8.44,
+        10.85,
+        5.39
+      ],
+      "scores": {
+        "A": 80.134,
+        "B": 64.958,
+        "C": 53.22,
+        "D": 54.596,
+        "E": 80.844
+      },
+      "A_minus_E": -0.71,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 40,
+      "weights_pct": [
+        17.6,
+        16.0,
+        12.2,
+        11.0,
+        18.4,
+        8.4,
+        11.0,
+        5.4
+      ],
+      "scores": {
+        "A": 80.24,
+        "B": 64.88,
+        "C": 53.2,
+        "D": 54.56,
+        "E": 80.84
+      },
+      "A_minus_E": -0.6,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 41,
+      "weights_pct": [
+        17.54,
+        15.9,
+        12.13,
+        10.9,
+        18.61,
+        8.36,
+        11.15,
+        5.41
+      ],
+      "scores": {
+        "A": 80.346,
+        "B": 64.802,
+        "C": 53.18,
+        "D": 54.524,
+        "E": 80.836
+      },
+      "A_minus_E": -0.49,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 42,
+      "weights_pct": [
+        17.48,
+        15.8,
+        12.06,
+        10.8,
+        18.82,
+        8.32,
+        11.3,
+        5.42
+      ],
+      "scores": {
+        "A": 80.452,
+        "B": 64.724,
+        "C": 53.16,
+        "D": 54.488,
+        "E": 80.832
+      },
+      "A_minus_E": -0.38,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 43,
+      "weights_pct": [
+        17.42,
+        15.7,
+        11.99,
+        10.7,
+        19.03,
+        8.28,
+        11.45,
+        5.43
+      ],
+      "scores": {
+        "A": 80.558,
+        "B": 64.646,
+        "C": 53.14,
+        "D": 54.452,
+        "E": 80.828
+      },
+      "A_minus_E": -0.27,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 44,
+      "weights_pct": [
+        17.36,
+        15.6,
+        11.92,
+        10.6,
+        19.24,
+        8.24,
+        11.6,
+        5.44
+      ],
+      "scores": {
+        "A": 80.664,
+        "B": 64.568,
+        "C": 53.12,
+        "D": 54.416,
+        "E": 80.824
+      },
+      "A_minus_E": -0.16,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 45,
+      "weights_pct": [
+        17.3,
+        15.5,
+        11.85,
+        10.5,
+        19.45,
+        8.2,
+        11.75,
+        5.45
+      ],
+      "scores": {
+        "A": 80.77,
+        "B": 64.49,
+        "C": 53.1,
+        "D": 54.38,
+        "E": 80.82
+      },
+      "A_minus_E": -0.05,
+      "highest": [
+        "E"
+      ]
+    },
+    {
+      "percent_of_search_weights": 46,
+      "weights_pct": [
+        17.24,
+        15.4,
+        11.78,
+        10.4,
+        19.66,
+        8.16,
+        11.9,
+        5.46
+      ],
+      "scores": {
+        "A": 80.876,
+        "B": 64.412,
+        "C": 53.08,
+        "D": 54.344,
+        "E": 80.816
+      },
+      "A_minus_E": 0.06,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 47,
+      "weights_pct": [
+        17.18,
+        15.3,
+        11.71,
+        10.3,
+        19.87,
+        8.12,
+        12.05,
+        5.47
+      ],
+      "scores": {
+        "A": 80.982,
+        "B": 64.334,
+        "C": 53.06,
+        "D": 54.308,
+        "E": 80.812
+      },
+      "A_minus_E": 0.17,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 48,
+      "weights_pct": [
+        17.12,
+        15.2,
+        11.64,
+        10.2,
+        20.08,
+        8.08,
+        12.2,
+        5.48
+      ],
+      "scores": {
+        "A": 81.088,
+        "B": 64.256,
+        "C": 53.04,
+        "D": 54.272,
+        "E": 80.808
+      },
+      "A_minus_E": 0.28,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 49,
+      "weights_pct": [
+        17.06,
+        15.1,
+        11.57,
+        10.1,
+        20.29,
+        8.04,
+        12.35,
+        5.49
+      ],
+      "scores": {
+        "A": 81.194,
+        "B": 64.178,
+        "C": 53.02,
+        "D": 54.236,
+        "E": 80.804
+      },
+      "A_minus_E": 0.39,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 50,
+      "weights_pct": [
+        17.0,
+        15.0,
+        11.5,
+        10.0,
+        20.5,
+        8.0,
+        12.5,
+        5.5
+      ],
+      "scores": {
+        "A": 81.3,
+        "B": 64.1,
+        "C": 53.0,
+        "D": 54.2,
+        "E": 80.8
+      },
+      "A_minus_E": 0.5,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 51,
+      "weights_pct": [
+        16.94,
+        14.9,
+        11.43,
+        9.9,
+        20.71,
+        7.96,
+        12.65,
+        5.51
+      ],
+      "scores": {
+        "A": 81.406,
+        "B": 64.022,
+        "C": 52.98,
+        "D": 54.164,
+        "E": 80.796
+      },
+      "A_minus_E": 0.61,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 52,
+      "weights_pct": [
+        16.88,
+        14.8,
+        11.36,
+        9.8,
+        20.92,
+        7.92,
+        12.8,
+        5.52
+      ],
+      "scores": {
+        "A": 81.512,
+        "B": 63.944,
+        "C": 52.96,
+        "D": 54.128,
+        "E": 80.792
+      },
+      "A_minus_E": 0.72,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 53,
+      "weights_pct": [
+        16.82,
+        14.7,
+        11.29,
+        9.7,
+        21.13,
+        7.88,
+        12.95,
+        5.53
+      ],
+      "scores": {
+        "A": 81.618,
+        "B": 63.866,
+        "C": 52.94,
+        "D": 54.092,
+        "E": 80.788
+      },
+      "A_minus_E": 0.83,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 54,
+      "weights_pct": [
+        16.76,
+        14.6,
+        11.22,
+        9.6,
+        21.34,
+        7.84,
+        13.1,
+        5.54
+      ],
+      "scores": {
+        "A": 81.724,
+        "B": 63.788,
+        "C": 52.92,
+        "D": 54.056,
+        "E": 80.784
+      },
+      "A_minus_E": 0.94,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 55,
+      "weights_pct": [
+        16.7,
+        14.5,
+        11.15,
+        9.5,
+        21.55,
+        7.8,
+        13.25,
+        5.55
+      ],
+      "scores": {
+        "A": 81.83,
+        "B": 63.71,
+        "C": 52.9,
+        "D": 54.02,
+        "E": 80.78
+      },
+      "A_minus_E": 1.05,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 56,
+      "weights_pct": [
+        16.64,
+        14.4,
+        11.08,
+        9.4,
+        21.76,
+        7.76,
+        13.4,
+        5.56
+      ],
+      "scores": {
+        "A": 81.936,
+        "B": 63.632,
+        "C": 52.88,
+        "D": 53.984,
+        "E": 80.776
+      },
+      "A_minus_E": 1.16,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 57,
+      "weights_pct": [
+        16.58,
+        14.3,
+        11.01,
+        9.3,
+        21.97,
+        7.72,
+        13.55,
+        5.57
+      ],
+      "scores": {
+        "A": 82.042,
+        "B": 63.554,
+        "C": 52.86,
+        "D": 53.948,
+        "E": 80.772
+      },
+      "A_minus_E": 1.27,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 58,
+      "weights_pct": [
+        16.52,
+        14.2,
+        10.94,
+        9.2,
+        22.18,
+        7.68,
+        13.7,
+        5.58
+      ],
+      "scores": {
+        "A": 82.148,
+        "B": 63.476,
+        "C": 52.84,
+        "D": 53.912,
+        "E": 80.768
+      },
+      "A_minus_E": 1.38,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 59,
+      "weights_pct": [
+        16.46,
+        14.1,
+        10.87,
+        9.1,
+        22.39,
+        7.64,
+        13.85,
+        5.59
+      ],
+      "scores": {
+        "A": 82.254,
+        "B": 63.398,
+        "C": 52.82,
+        "D": 53.876,
+        "E": 80.764
+      },
+      "A_minus_E": 1.49,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 60,
+      "weights_pct": [
+        16.4,
+        14.0,
+        10.8,
+        9.0,
+        22.6,
+        7.6,
+        14.0,
+        5.6
+      ],
+      "scores": {
+        "A": 82.36,
+        "B": 63.32,
+        "C": 52.8,
+        "D": 53.84,
+        "E": 80.76
+      },
+      "A_minus_E": 1.6,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 61,
+      "weights_pct": [
+        16.34,
+        13.9,
+        10.73,
+        8.9,
+        22.81,
+        7.56,
+        14.15,
+        5.61
+      ],
+      "scores": {
+        "A": 82.466,
+        "B": 63.242,
+        "C": 52.78,
+        "D": 53.804,
+        "E": 80.756
+      },
+      "A_minus_E": 1.71,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 62,
+      "weights_pct": [
+        16.28,
+        13.8,
+        10.66,
+        8.8,
+        23.02,
+        7.52,
+        14.3,
+        5.62
+      ],
+      "scores": {
+        "A": 82.572,
+        "B": 63.164,
+        "C": 52.76,
+        "D": 53.768,
+        "E": 80.752
+      },
+      "A_minus_E": 1.82,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 63,
+      "weights_pct": [
+        16.22,
+        13.7,
+        10.59,
+        8.7,
+        23.23,
+        7.48,
+        14.45,
+        5.63
+      ],
+      "scores": {
+        "A": 82.678,
+        "B": 63.086,
+        "C": 52.74,
+        "D": 53.732,
+        "E": 80.748
+      },
+      "A_minus_E": 1.93,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 64,
+      "weights_pct": [
+        16.16,
+        13.6,
+        10.52,
+        8.6,
+        23.44,
+        7.44,
+        14.6,
+        5.64
+      ],
+      "scores": {
+        "A": 82.784,
+        "B": 63.008,
+        "C": 52.72,
+        "D": 53.696,
+        "E": 80.744
+      },
+      "A_minus_E": 2.04,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 65,
+      "weights_pct": [
+        16.1,
+        13.5,
+        10.45,
+        8.5,
+        23.65,
+        7.4,
+        14.75,
+        5.65
+      ],
+      "scores": {
+        "A": 82.89,
+        "B": 62.93,
+        "C": 52.7,
+        "D": 53.66,
+        "E": 80.74
+      },
+      "A_minus_E": 2.15,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 66,
+      "weights_pct": [
+        16.04,
+        13.4,
+        10.38,
+        8.4,
+        23.86,
+        7.36,
+        14.9,
+        5.66
+      ],
+      "scores": {
+        "A": 82.996,
+        "B": 62.852,
+        "C": 52.68,
+        "D": 53.624,
+        "E": 80.736
+      },
+      "A_minus_E": 2.26,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 67,
+      "weights_pct": [
+        15.98,
+        13.3,
+        10.31,
+        8.3,
+        24.07,
+        7.32,
+        15.05,
+        5.67
+      ],
+      "scores": {
+        "A": 83.102,
+        "B": 62.774,
+        "C": 52.66,
+        "D": 53.588,
+        "E": 80.732
+      },
+      "A_minus_E": 2.37,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 68,
+      "weights_pct": [
+        15.92,
+        13.2,
+        10.24,
+        8.2,
+        24.28,
+        7.28,
+        15.2,
+        5.68
+      ],
+      "scores": {
+        "A": 83.208,
+        "B": 62.696,
+        "C": 52.64,
+        "D": 53.552,
+        "E": 80.728
+      },
+      "A_minus_E": 2.48,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 69,
+      "weights_pct": [
+        15.86,
+        13.1,
+        10.17,
+        8.1,
+        24.49,
+        7.24,
+        15.35,
+        5.69
+      ],
+      "scores": {
+        "A": 83.314,
+        "B": 62.618,
+        "C": 52.62,
+        "D": 53.516,
+        "E": 80.724
+      },
+      "A_minus_E": 2.59,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 70,
+      "weights_pct": [
+        15.8,
+        13.0,
+        10.1,
+        8.0,
+        24.7,
+        7.2,
+        15.5,
+        5.7
+      ],
+      "scores": {
+        "A": 83.42,
+        "B": 62.54,
+        "C": 52.6,
+        "D": 53.48,
+        "E": 80.72
+      },
+      "A_minus_E": 2.7,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 71,
+      "weights_pct": [
+        15.74,
+        12.9,
+        10.03,
+        7.9,
+        24.91,
+        7.16,
+        15.65,
+        5.71
+      ],
+      "scores": {
+        "A": 83.526,
+        "B": 62.462,
+        "C": 52.58,
+        "D": 53.444,
+        "E": 80.716
+      },
+      "A_minus_E": 2.81,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 72,
+      "weights_pct": [
+        15.68,
+        12.8,
+        9.96,
+        7.8,
+        25.12,
+        7.12,
+        15.8,
+        5.72
+      ],
+      "scores": {
+        "A": 83.632,
+        "B": 62.384,
+        "C": 52.56,
+        "D": 53.408,
+        "E": 80.712
+      },
+      "A_minus_E": 2.92,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 73,
+      "weights_pct": [
+        15.62,
+        12.7,
+        9.89,
+        7.7,
+        25.33,
+        7.08,
+        15.95,
+        5.73
+      ],
+      "scores": {
+        "A": 83.738,
+        "B": 62.306,
+        "C": 52.54,
+        "D": 53.372,
+        "E": 80.708
+      },
+      "A_minus_E": 3.03,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 74,
+      "weights_pct": [
+        15.56,
+        12.6,
+        9.82,
+        7.6,
+        25.54,
+        7.04,
+        16.1,
+        5.74
+      ],
+      "scores": {
+        "A": 83.844,
+        "B": 62.228,
+        "C": 52.52,
+        "D": 53.336,
+        "E": 80.704
+      },
+      "A_minus_E": 3.14,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 75,
+      "weights_pct": [
+        15.5,
+        12.5,
+        9.75,
+        7.5,
+        25.75,
+        7.0,
+        16.25,
+        5.75
+      ],
+      "scores": {
+        "A": 83.95,
+        "B": 62.15,
+        "C": 52.5,
+        "D": 53.3,
+        "E": 80.7
+      },
+      "A_minus_E": 3.25,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 76,
+      "weights_pct": [
+        15.44,
+        12.4,
+        9.68,
+        7.4,
+        25.96,
+        6.96,
+        16.4,
+        5.76
+      ],
+      "scores": {
+        "A": 84.056,
+        "B": 62.072,
+        "C": 52.48,
+        "D": 53.264,
+        "E": 80.696
+      },
+      "A_minus_E": 3.36,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 77,
+      "weights_pct": [
+        15.38,
+        12.3,
+        9.61,
+        7.3,
+        26.17,
+        6.92,
+        16.55,
+        5.77
+      ],
+      "scores": {
+        "A": 84.162,
+        "B": 61.994,
+        "C": 52.46,
+        "D": 53.228,
+        "E": 80.692
+      },
+      "A_minus_E": 3.47,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 78,
+      "weights_pct": [
+        15.32,
+        12.2,
+        9.54,
+        7.2,
+        26.38,
+        6.88,
+        16.7,
+        5.78
+      ],
+      "scores": {
+        "A": 84.268,
+        "B": 61.916,
+        "C": 52.44,
+        "D": 53.192,
+        "E": 80.688
+      },
+      "A_minus_E": 3.58,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 79,
+      "weights_pct": [
+        15.26,
+        12.1,
+        9.47,
+        7.1,
+        26.59,
+        6.84,
+        16.85,
+        5.79
+      ],
+      "scores": {
+        "A": 84.374,
+        "B": 61.838,
+        "C": 52.42,
+        "D": 53.156,
+        "E": 80.684
+      },
+      "A_minus_E": 3.69,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 80,
+      "weights_pct": [
+        15.2,
+        12.0,
+        9.4,
+        7.0,
+        26.8,
+        6.8,
+        17.0,
+        5.8
+      ],
+      "scores": {
+        "A": 84.48,
+        "B": 61.76,
+        "C": 52.4,
+        "D": 53.12,
+        "E": 80.68
+      },
+      "A_minus_E": 3.8,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 81,
+      "weights_pct": [
+        15.14,
+        11.9,
+        9.33,
+        6.9,
+        27.01,
+        6.76,
+        17.15,
+        5.81
+      ],
+      "scores": {
+        "A": 84.586,
+        "B": 61.682,
+        "C": 52.38,
+        "D": 53.084,
+        "E": 80.676
+      },
+      "A_minus_E": 3.91,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 82,
+      "weights_pct": [
+        15.08,
+        11.8,
+        9.26,
+        6.8,
+        27.22,
+        6.72,
+        17.3,
+        5.82
+      ],
+      "scores": {
+        "A": 84.692,
+        "B": 61.604,
+        "C": 52.36,
+        "D": 53.048,
+        "E": 80.672
+      },
+      "A_minus_E": 4.02,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 83,
+      "weights_pct": [
+        15.02,
+        11.7,
+        9.19,
+        6.7,
+        27.43,
+        6.68,
+        17.45,
+        5.83
+      ],
+      "scores": {
+        "A": 84.798,
+        "B": 61.526,
+        "C": 52.34,
+        "D": 53.012,
+        "E": 80.668
+      },
+      "A_minus_E": 4.13,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 84,
+      "weights_pct": [
+        14.96,
+        11.6,
+        9.12,
+        6.6,
+        27.64,
+        6.64,
+        17.6,
+        5.84
+      ],
+      "scores": {
+        "A": 84.904,
+        "B": 61.448,
+        "C": 52.32,
+        "D": 52.976,
+        "E": 80.664
+      },
+      "A_minus_E": 4.24,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 85,
+      "weights_pct": [
+        14.9,
+        11.5,
+        9.05,
+        6.5,
+        27.85,
+        6.6,
+        17.75,
+        5.85
+      ],
+      "scores": {
+        "A": 85.01,
+        "B": 61.37,
+        "C": 52.3,
+        "D": 52.94,
+        "E": 80.66
+      },
+      "A_minus_E": 4.35,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 86,
+      "weights_pct": [
+        14.84,
+        11.4,
+        8.98,
+        6.4,
+        28.06,
+        6.56,
+        17.9,
+        5.86
+      ],
+      "scores": {
+        "A": 85.116,
+        "B": 61.292,
+        "C": 52.28,
+        "D": 52.904,
+        "E": 80.656
+      },
+      "A_minus_E": 4.46,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 87,
+      "weights_pct": [
+        14.78,
+        11.3,
+        8.91,
+        6.3,
+        28.27,
+        6.52,
+        18.05,
+        5.87
+      ],
+      "scores": {
+        "A": 85.222,
+        "B": 61.214,
+        "C": 52.26,
+        "D": 52.868,
+        "E": 80.652
+      },
+      "A_minus_E": 4.57,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 88,
+      "weights_pct": [
+        14.72,
+        11.2,
+        8.84,
+        6.2,
+        28.48,
+        6.48,
+        18.2,
+        5.88
+      ],
+      "scores": {
+        "A": 85.328,
+        "B": 61.136,
+        "C": 52.24,
+        "D": 52.832,
+        "E": 80.648
+      },
+      "A_minus_E": 4.68,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 89,
+      "weights_pct": [
+        14.66,
+        11.1,
+        8.77,
+        6.1,
+        28.69,
+        6.44,
+        18.35,
+        5.89
+      ],
+      "scores": {
+        "A": 85.434,
+        "B": 61.058,
+        "C": 52.22,
+        "D": 52.796,
+        "E": 80.644
+      },
+      "A_minus_E": 4.79,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 90,
+      "weights_pct": [
+        14.6,
+        11.0,
+        8.7,
+        6.0,
+        28.9,
+        6.4,
+        18.5,
+        5.9
+      ],
+      "scores": {
+        "A": 85.54,
+        "B": 60.98,
+        "C": 52.2,
+        "D": 52.76,
+        "E": 80.64
+      },
+      "A_minus_E": 4.9,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 91,
+      "weights_pct": [
+        14.54,
+        10.9,
+        8.63,
+        5.9,
+        29.11,
+        6.36,
+        18.65,
+        5.91
+      ],
+      "scores": {
+        "A": 85.646,
+        "B": 60.902,
+        "C": 52.18,
+        "D": 52.724,
+        "E": 80.636
+      },
+      "A_minus_E": 5.01,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 92,
+      "weights_pct": [
+        14.48,
+        10.8,
+        8.56,
+        5.8,
+        29.32,
+        6.32,
+        18.8,
+        5.92
+      ],
+      "scores": {
+        "A": 85.752,
+        "B": 60.824,
+        "C": 52.16,
+        "D": 52.688,
+        "E": 80.632
+      },
+      "A_minus_E": 5.12,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 93,
+      "weights_pct": [
+        14.42,
+        10.7,
+        8.49,
+        5.7,
+        29.53,
+        6.28,
+        18.95,
+        5.93
+      ],
+      "scores": {
+        "A": 85.858,
+        "B": 60.746,
+        "C": 52.14,
+        "D": 52.652,
+        "E": 80.628
+      },
+      "A_minus_E": 5.23,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 94,
+      "weights_pct": [
+        14.36,
+        10.6,
+        8.42,
+        5.6,
+        29.74,
+        6.24,
+        19.1,
+        5.94
+      ],
+      "scores": {
+        "A": 85.964,
+        "B": 60.668,
+        "C": 52.12,
+        "D": 52.616,
+        "E": 80.624
+      },
+      "A_minus_E": 5.34,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 95,
+      "weights_pct": [
+        14.3,
+        10.5,
+        8.35,
+        5.5,
+        29.95,
+        6.2,
+        19.25,
+        5.95
+      ],
+      "scores": {
+        "A": 86.07,
+        "B": 60.59,
+        "C": 52.1,
+        "D": 52.58,
+        "E": 80.62
+      },
+      "A_minus_E": 5.45,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 96,
+      "weights_pct": [
+        14.24,
+        10.4,
+        8.28,
+        5.4,
+        30.16,
+        6.16,
+        19.4,
+        5.96
+      ],
+      "scores": {
+        "A": 86.176,
+        "B": 60.512,
+        "C": 52.08,
+        "D": 52.544,
+        "E": 80.616
+      },
+      "A_minus_E": 5.56,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 97,
+      "weights_pct": [
+        14.18,
+        10.3,
+        8.21,
+        5.3,
+        30.37,
+        6.12,
+        19.55,
+        5.97
+      ],
+      "scores": {
+        "A": 86.282,
+        "B": 60.434,
+        "C": 52.06,
+        "D": 52.508,
+        "E": 80.612
+      },
+      "A_minus_E": 5.67,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 98,
+      "weights_pct": [
+        14.12,
+        10.2,
+        8.14,
+        5.2,
+        30.58,
+        6.08,
+        19.7,
+        5.98
+      ],
+      "scores": {
+        "A": 86.388,
+        "B": 60.356,
+        "C": 52.04,
+        "D": 52.472,
+        "E": 80.608
+      },
+      "A_minus_E": 5.78,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 99,
+      "weights_pct": [
+        14.06,
+        10.1,
+        8.07,
+        5.1,
+        30.79,
+        6.04,
+        19.85,
+        5.99
+      ],
+      "scores": {
+        "A": 86.494,
+        "B": 60.278,
+        "C": 52.02,
+        "D": 52.436,
+        "E": 80.604
+      },
+      "A_minus_E": 5.89,
+      "highest": [
+        "A"
+      ]
+    },
+    {
+      "percent_of_search_weights": 100,
+      "weights_pct": [
+        14.0,
+        10.0,
+        8.0,
+        5.0,
+        31.0,
+        6.0,
+        20.0,
+        6.0
+      ],
+      "scores": {
+        "A": 86.6,
+        "B": 60.2,
+        "C": 52.0,
+        "D": 52.4,
+        "E": 80.6
+      },
+      "A_minus_E": 6.0,
+      "highest": [
+        "A"
+      ]
+    }
+  ],
+  "goals": {
+    "A": [
+      [
+        5,
+        "专业学科入口清楚"
+      ],
+      [
+        4,
+        "任务与模态字段提供训练检索"
+      ],
+      [
+        3,
+        "同级混合判据增加治理"
+      ],
+      [
+        4,
+        "专业主题适合从学科接关系"
+      ]
+    ],
+    "B": [
+      [
+        3,
+        "主要入口按观测层级"
+      ],
+      [
+        4,
+        "多尺度系统有直接入口"
+      ],
+      [
+        3,
+        "跨尺度资产依赖 B07"
+      ],
+      [
+        3,
+        "尺度关系优于语义领域关系"
+      ]
+    ],
+    "C": [
+      [
+        3,
+        "主要入口按对象"
+      ],
+      [
+        3,
+        "多物种训练资源常需特殊类"
+      ],
+      [
+        2,
+        "跨对象会重复主题"
+      ],
+      [
+        3,
+        "适合生物对象索引"
+      ]
+    ],
+    "D": [
+      [
+        3,
+        "主要入口按科学任务"
+      ],
+      [
+        5,
+        "预测、设计和验证直接表达"
+      ],
+      [
+        2,
+        "发布目的与长期编目关系需重审"
+      ],
+      [
+        4,
+        "适合科学任务关系和 Agent 查询"
+      ]
+    ],
+    "E": [
+      [
+        4,
+        "专业方向需下钻"
+      ],
+      [
+        5,
+        "主题和数据形成方式正交查询"
+      ],
+      [
+        4,
+        "有候选主链和参见规则"
+      ],
+      [
+        5,
+        "科学主题连数据、方法、证据和应用"
+      ]
+    ]
+  },
+  "goal_order": [
+    "科研专业检索",
+    "生命科学 AI 研发与训练",
+    "统一基础设施",
+    "知识库与 Agent"
+  ],
+  "score_meaning": "1–5 定性序数，20×归一化加权总分；独立评分的解释不是专家一致性或分类准确率。",
+  "unique_score_cutoffs": [
+    0.2,
+    0.35,
+    0.5,
+    0.65
+  ]
+}

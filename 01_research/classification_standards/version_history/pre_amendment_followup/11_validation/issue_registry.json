@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "id": "ISSUE-001",
+      "task_ids": [
+        "00.03"
+      ],
+      "status": "open",
+      "summary": "会话文本中的两处嵌入内容待补档",
+      "observed": "Master Plan 会话导出的最终验收检查表及 7.1 对外成果未包含明细。Phase 00 验收使用原文任务清单、用户要求和项目启动规范。",
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-BRIEF"
+      ]
+    },
+    {
+      "id": "ISSUE-002",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "open",
+      "summary": "中图法第五版正式类表待取得",
+      "observed": "已归档国家图书馆作者的第五版述要以及复旦大学、上海第二工业大学图书馆的第五版简表。国图馆藏接口返回 503，正式全表与最新版本状态待核验。",
+      "evidence_ids": [
+        "CLC-PUBLISHER",
+        "CLC-REV5",
+        "CLC-REV5-PDF",
+        "CLC-FUDAN",
+        "CLC-SSPU"
+      ]
+    },
+    {
+      "id": "ISSUE-003",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "open",
+      "summary": "Scopus ASJC 官方数字代码与版本待核验",
+      "observed": "官方 ASJC 开发文档、API 和产品资料的请求遭 CONNECT 403。Elsevier 支持页已用于提取四字母 SUBJAREA 检索字段。",
+      "evidence_ids": [
+        "SCOPUS-SUBJAREA",
+        "ASJC-SUPPORT"
+      ]
+    },
+    {
+      "id": "ISSUE-004",
+      "task_ids": [
+        "01.09",
+        "01.10"
+      ],
+      "status": "partial",
+      "summary": "国标正式 PDF 和全表转录待处理",
+      "observed": "标准在线预览全部 105 页所需的 HTML 和 26 个图块已归档。正式 PDF 链接进入验证码流程。标准化文件仅包括目视核对节选。国家标准登记页列出两份修改单；修改单正文与合并后节点尚未核验。GPT 指出的中科院 PDF 链接本次返回 404。",
+      "evidence_ids": [
+        "GB-2009",
+        "GB-ONLINE",
+        "GB-DOWNLOAD",
+        "GB-CATALOG"
+      ]
+    },
+    {
+      "id": "ISSUE-005",
+      "task_ids": [
+        "01.10"
+      ],
+      "status": "partial",
+      "summary": "基金委代码表图像转录覆盖范围",
+      "observed": "9 个科学部的 27 张官方发布原图已归档。结构化当前覆盖全部部门索引及经目视核对的 C、H、T 节选。T 系列使用受理代码类型。",
+      "evidence_ids": [
+        "NSFC-2026",
+        "NSFC-C-01",
+        "NSFC-H-01",
+        "NSFC-T-01"
+      ]
+    },
+    {
+      "id": "ISSUE-006",
+      "task_ids": [
+        "01.10",
+        "01.11"
+      ],
+      "status": "preserved_for_review",
+      "summary": "MeSH 2026 三个树号各关联两个描述符",
+      "observed": "D047991 与 D048013 在 2026 原始 XML 中共享三个树号。位置行复用原始树号，两个 position_of 关系均保存；2027 输入未检测到树号共用。",
+      "evidence_ids": [
+        "MESH-2026",
+        "MESH-2027"
+      ]
+    },
+    {
+      "id": "ISSUE-007",
+      "task_ids": [
+        "01.08",
+        "01.11"
+      ],
+      "status": "preserved_for_review",
+      "summary": "机构网页自述与列项统计差异",
+      "observed": "EMBL Research Units 正文写九个，版块直接列出十个链接。结构化保留十个列项，两个同名 Structural Biology 条目保留独立页面 URL。",
+      "evidence_ids": [
+        "EMBL-RESEARCH"
+      ]
+    },
+    {
+      "id": "ISSUE-008",
+      "task_ids": [
+        "01.11",
+        "01.12"
+      ],
+      "status": "open",
+      "summary": "GPT 对比研究的会话导出长度限制",
+      "observed": "可读取 20,000 字符，包含研究主体和第十三节状态，在第十四节第一条截断。部分互动组件的表格行无法从会话正文读取。",
+      "evidence_ids": [
+        "GPT-PHASE01"
+      ]
+    }
+  ]
+}

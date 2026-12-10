@@ -1,0 +1,398 @@
+{
+  "systems": {
+    "GB-T-13745": {
+      "title": "学科分类与代码",
+      "publisher": "国家市场监督管理总局 / 国家标准化管理委员会",
+      "version": "GB/T 13745-2009",
+      "version_basis": "GB-2009 标准登记页及 GB-ONLINE 封面",
+      "scope": "已归档国家标准委 105 页官方预览，含页 99、100 的两份修改单。目视核对 62 个一级代码和生物学等节选。两份修改单 22 条动作独立核验，基础表未做全量合并。",
+      "coverage": "partial_normalization",
+      "publication_date": "2009-05-06",
+      "effective_date": "2009-11-01",
+      "last_review_date": "2025-03-27",
+      "last_review_conclusion": "继续有效",
+      "amendments_listed": [
+        "第1号修改单",
+        "第2号修改单"
+      ],
+      "amendment_dates": [
+        {
+          "evidence_id": "GB-AMENDMENT-1",
+          "approved_on": "2011-12-29",
+          "effective_on": "2012-03-01"
+        },
+        {
+          "evidence_id": "GB-AMENDMENT-2",
+          "approved_on": "2016-07-25",
+          "effective_on": "2016-07-30"
+        }
+      ],
+      "classification_type": "discipline_standard"
+    },
+    "NSFC": {
+      "title": "国家自然科学基金申请代码",
+      "publisher": "国家自然科学基金委员会",
+      "version": "2026",
+      "version_basis": "NSFC-GUIDE-2026 年度指南与官方代码索引",
+      "scope": "9 个科学部 27 张官方原图全部归档并做双遍 OCR；目视核验 C01–C22、H01–H35、T01–T05 和部分子代码。",
+      "coverage": "partial_normalization",
+      "classification_type": "funder_project_classification"
+    },
+    "CLC": {
+      "title": "中国图书馆分类法",
+      "publisher": "国家图书馆出版社",
+      "version": "第五版（2010）",
+      "version_basis": "CLC-REV5-PDF §3.1 与参考文献 [1]。当前最新版状态待核验。",
+      "scope": "已归档出版机构作者述要、大学馆第五版简表和日本国立国会图书馆 ISBN 书目。复旦详表 PDF 元数据为 2005 年，版次未明。第五版原版正式详表尚缺。 经期刊引文找到国家图书馆历史电子版精确地址，现站不通，Wayback 有索引但三次回放返回 503。",
+      "coverage": "partial_normalization",
+      "isbn": "9787501343935",
+      "publication_date_basis": "原作者述要写 2010 年 8 月，日本国立国会图书馆书目写 2010.9，保留来源口径。",
+      "classification_type": "library_classification"
+    },
+    "OECD-FORD": {
+      "title": "Frascati Manual 2015 — Fields of R&D classification",
+      "publisher": "OECD",
+      "version": "Frascati Manual 2015",
+      "version_basis": "FORD-2015 PDF 封面与 Table 2.2",
+      "scope": "表 2.2 全部两级分类。",
+      "coverage": "normalized",
+      "doi": "10.1787/9789264239012-en",
+      "classification_type": "research_statistics_classification"
+    },
+    "OECD-FOS": {
+      "title": "Revised Field of Science and Technology Classification",
+      "publisher": "OECD",
+      "version": "DSTI/EAS/STP/NESTI(2006)19/FINAL",
+      "version_basis": "FOS-2007 PDF 首页文号与日期",
+      "scope": "Annex 1 两级代码与名称。细项说明保留在 PDF 中。",
+      "coverage": "normalized",
+      "document_date": "2007-02-26",
+      "classification_type": "research_statistics_classification"
+    },
+    "WOS-CATEGORIES": {
+      "title": "Web of Science Core Collection Subject Categories",
+      "publisher": "Clarivate",
+      "version": null,
+      "version_basis": "官方文章 27505726032017 的 updated_at 属于页面修订时间",
+      "scope": "官方文章内全部表格分类名。",
+      "coverage": "normalized",
+      "source_updated_at": "2026-08-27T17:09:42Z",
+      "classification_type": "bibliographic_classification"
+    },
+    "WOS-AREAS": {
+      "title": "Web of Science Research Areas",
+      "publisher": "Clarivate",
+      "version": null,
+      "version_basis": "官方文章 38543541713169 的 updated_at 属于页面修订时间",
+      "scope": "官方页面五个领域与表格条目，按表列保留父子结构。",
+      "coverage": "normalized",
+      "source_updated_at": "2026-08-27T16:13:39Z",
+      "classification_type": "bibliographic_classification"
+    },
+    "SCOPUS-ASJC": {
+      "title": "All Science Journal Classification",
+      "publisher": "Elsevier",
+      "version": null,
+      "version_basis": "出版社网页更新日期与 Wayback 快照时间可核验。现行数字代码表版本未核验。",
+      "scope": "已取得 Elsevier 15181 数字表的 Wayback 官方网页快照，结构化完整网页表。出版社当前工作簿与数字表直连受阻。",
+      "coverage": "historical_publisher_table_normalized",
+      "classification_type": "bibliographic_classification"
+    },
+    "SCOPUS-SUBJAREA": {
+      "title": "Scopus subject area search fields",
+      "publisher": "Elsevier",
+      "version": null,
+      "version_basis": "官方支持文档网页快照",
+      "scope": "官方支持页中 SUBJAREA 四字母检索字段。",
+      "coverage": "normalized",
+      "classification_type": "bibliographic_search_field"
+    },
+    "MESH": {
+      "title": "Medical Subject Headings",
+      "publisher": "U.S. National Library of Medicine",
+      "version": null,
+      "version_basis": "NLM 年度 XML 文件、DTD 和官方下载目录",
+      "scope": "2026、2027 Descriptor XML 中的描述符和 TreeNumber。",
+      "coverage": "normalized",
+      "classification_type": "controlled_vocabulary"
+    },
+    "EDAM": {
+      "title": "EDAM ontology",
+      "publisher": "EDAM ontology project / EMBL-EBI OLS",
+      "version": "1.25-20260626T1230Z",
+      "version_basis": "EDAM-OWL 的 owl:versionIRI 和 owl:versionInfo；EDAM-RELEASE 的 tag_name",
+      "scope": "具名 OWL 类及库内显式 rdfs:subClassOf。",
+      "coverage": "normalized",
+      "release_tag": "1.25.20260626T1230Z",
+      "classification_type": "ontology"
+    },
+    "PKU-LIFE": {
+      "title": "北京大学生命科学学院学科设置",
+      "publisher": "北京大学生命科学学院",
+      "version": null,
+      "version_basis": "机构官网网页快照",
+      "scope": "学院介绍中自述的重点学科和博士学科条目。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case"
+    },
+    "CAS-IBP": {
+      "title": "中国科学院生物物理研究所研究单元",
+      "publisher": "中国科学院生物物理研究所",
+      "version": null,
+      "version_basis": "研究所官网网页快照",
+      "scope": "官网首页重点实验室版块。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case"
+    },
+    "MIT-BIOLOGY": {
+      "title": "Areas of Research",
+      "publisher": "MIT Department of Biology",
+      "version": null,
+      "version_basis": "院系官网网页快照",
+      "scope": "研究方向页的研究主题卡片。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case"
+    },
+    "EMBL": {
+      "title": "EMBL Research Units",
+      "publisher": "European Molecular Biology Laboratory",
+      "version": null,
+      "version_basis": "机构官网网页快照",
+      "scope": "Research Units 版块的研究单元链接。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case"
+    },
+    "MOE-DISCIPLINES": {
+      "title": "研究生教育学科专业目录",
+      "publisher": "国务院学位委员会 / 教育部",
+      "version": "2022",
+      "version_basis": "MOE-2022 PDF 标题",
+      "scope": "教育部官方镜像入口的 2022 全文，保留门类、一级学科与专业学位代码及标签。",
+      "coverage": "normalized",
+      "classification_type": "education_discipline_directory"
+    },
+    "ANZSRC-FOR": {
+      "title": "Australian and New Zealand Standard Research Classification",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020",
+      "version_basis": "ABS ANZSRC 2020 发布页；FoR 工作簿封面标注 2025-10-24 发布。",
+      "scope": "官方 FoR 全三级代码及组和门类定义已结构化。保留不同发布日期的 ToA、SEO 和 FORD 对照表。",
+      "coverage": "normalized",
+      "classification_type": "research_statistics_classification"
+    },
+    "LCC": {
+      "title": "Library of Congress Classification",
+      "publisher": "Library of Congress",
+      "version": null,
+      "version_basis": "版本依具体分类表与官网记录",
+      "scope": "官方 Q/R/S/T 大纲及 Library of Congress FreeLCC 链接的四份正式分册全文已归档。规范化保留大纲类与子类。",
+      "coverage": "outline_normalized_with_full_schedules_archived",
+      "classification_type": "library_classification"
+    },
+    "OPENALEX": {
+      "title": "OpenAlex Topics",
+      "publisher": "OpenAlex",
+      "version": "v2.0.0",
+      "version_basis": "OurResearch 官方 GitHub release 和同一 tag 下四份 CSV",
+      "scope": "从官方发布的主题变更 CSV提取原始分类 ID、标签和层级。",
+      "coverage": "normalized",
+      "publication_date": "2026-10-06",
+      "classification_type": "bibliographic_topic_classification"
+    },
+    "GO": {
+      "title": "Gene Ontology",
+      "publisher": "Gene Ontology Consortium",
+      "version": "releases/2026-07-26",
+      "version_basis": "官方 OBO 头部 data-version",
+      "scope": "按原文保存 go-basic.obo，规范化所有 Term、定义及 is_a 关系，其他关系保留在原件。",
+      "coverage": "normalized",
+      "classification_type": "ontology"
+    },
+    "NCBI-TAXONOMY": {
+      "title": "NCBI Taxonomy",
+      "publisher": "NCBI",
+      "version": null,
+      "version_basis": "官方文档访问快照",
+      "scope": "官方 Taxonomy 出版说明、taxdump 格式说明与官方 API 返回的 51 条选定 TaxID 的完整祖先链。",
+      "coverage": "bounded_official_lineage_sample",
+      "classification_type": "organism_taxonomy"
+    },
+    "CAMBRIDGE": {
+      "title": "School of Biological Sciences Research Themes",
+      "publisher": "University of Cambridge",
+      "version": null,
+      "version_basis": "机构官网访问快照",
+      "scope": "六组跨学科主题的机构案例。",
+      "coverage": "review_snapshot",
+      "classification_type": "institution_case"
+    },
+    "NIH": {
+      "title": "Institutes and Centers",
+      "publisher": "U.S. National Institutes of Health",
+      "version": null,
+      "version_basis": "机构官网访问快照",
+      "scope": "机构设置的案例。",
+      "coverage": "review_snapshot",
+      "classification_type": "institution_case"
+    },
+    "ANZSRC-TOA": {
+      "title": "ANZSRC Type of Activity",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020 / 2020-06-30",
+      "version_basis": "ToA 工作簿 Contents / A2、A4",
+      "scope": "四种研究活动及官方定义。",
+      "coverage": "normalized",
+      "publication_date": "2020-06-30",
+      "classification_type": "research_activity_classification"
+    },
+    "ANZSRC-SEO": {
+      "title": "ANZSRC Socio-Economic Objectives",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "version_basis": "SEO 工作簿 Contents / A2、A4",
+      "scope": "三层社会经济目标以及门类与组定义。",
+      "coverage": "normalized",
+      "publication_date": "2025-10-24",
+      "classification_type": "research_objective_classification"
+    }
+  },
+  "evidence_overrides": {
+    "GB-1992": {
+      "version": "GB/T 13745-1992",
+      "version_basis": "GB-1992 登记页"
+    },
+    "MESH-2026": {
+      "version": "2026",
+      "version_basis": "官方年度 XML 文件名和内部 DTD"
+    },
+    "MESH-2027": {
+      "version": "2027",
+      "version_basis": "官方年度 XML 文件名和内部 DTD"
+    },
+    "MESH-2027-DTD": {
+      "version": "2027",
+      "version_basis": "NLM 2027 年度 DTD"
+    },
+    "EDAM-RELEASE": {
+      "version": "1.25.20260626T1230Z",
+      "version_basis": "官方 GitHub release tag_name"
+    },
+    "CLC-REV4": {
+      "version": "第四版",
+      "version_basis": "期刊文章标题"
+    },
+    "CLC-PUBLISHER": {
+      "version": null,
+      "version_basis": "出版社网页入口"
+    },
+    "ANZSRC-FOR-XLSX": {
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "version_basis": "FoR 工作簿 Contents / A2、A4"
+    },
+    "ANZSRC-FORD-XLSX": {
+      "version": "2020-06-30",
+      "version_basis": "Correspondence Table 1 / A3"
+    },
+    "ANZSRC-TOA": {
+      "version": "ANZSRC 2020 / 2020-06-30",
+      "version_basis": "ToA 工作簿 Contents / A2、A4"
+    },
+    "ANZSRC-SEO": {
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "version_basis": "SEO 工作簿 Contents / A2、A4"
+    },
+    "ASJC-WAYBACK-15181": {
+      "version": "Elsevier answer 15181 / 2020-05-27",
+      "version_basis": "页面最后更新日期，独立于现行版",
+      "archive_snapshot_on": "2021-03-01",
+      "original_url": "https://service.elsevier.com/app/answers/detail/a_id/15181/supporthub/scopus/",
+      "updated_on": "2020-05-27"
+    },
+    "ASJC-HISTORICAL-COPY": {
+      "version": "Elsevier answer 15181 / 2020-05-27",
+      "version_basis": "同一历史页的第三方副本，独立 Wayback 已归档"
+    },
+    "ASJC-PUBLISHER-OVERVIEW": {
+      "version": null,
+      "version_basis": "官方说明最后更新于 2024-08-15",
+      "updated_on": "2024-08-15"
+    },
+    "CLC-FUDAN-DETAILED-COPY": {
+      "version": null,
+      "version_basis": "PDF 未声明版次，元数据 CreationDate 和 ModDate 为 2005-06-30",
+      "publisher": "复旦大学图书馆（提供方；原编者未核实）"
+    },
+    "CLC-ISBN-NDL": {
+      "version": "第五版（2010）",
+      "version_basis": "NDL ISBN 条目 edition / issued",
+      "publisher": "日本国立国会图书馆（书目提供方）"
+    },
+    "CLC-ISBN-LOC": {
+      "version": null,
+      "version_basis": "所请求 ISBN 字段只用于检索",
+      "publisher": "Library of Congress（检索入口）"
+    },
+    "CLC-ISBN-OPENLIBRARY": {
+      "version": null,
+      "version_basis": "书目日期与正式出版证据不一致",
+      "publisher": "Open Library（书目线索）"
+    },
+    "CLC-ISBN-NLC-PUBLISHER": {
+      "version": null,
+      "version_basis": "ISBN 检索请求回到通用目录，没有核验到详情"
+    },
+    "GO-DOCS": {
+      "version": null,
+      "version_basis": "项目官方滚动说明页"
+    },
+    "OPENALEX-TOPICS": {
+      "version": null,
+      "version_basis": "项目官方滚动说明页"
+    },
+    "NSFC-GUIDE-2026": {
+      "version": "2026",
+      "version_basis": "基金委年度指南标题"
+    },
+    "LCC-PUBLISHED-Q": {
+      "version": "2026-12-05 PDF snapshot",
+      "version_basis": "PDF CreationDate 和 ModDate 均指向 2026-12-05，页数 711。官网未给独立版本号。"
+    },
+    "LCC-PUBLISHED-R": {
+      "version": "2026-12-05 PDF snapshot",
+      "version_basis": "PDF CreationDate 和 ModDate 均指向 2026-12-05，页数 448。官网未给独立版本号。"
+    },
+    "LCC-PUBLISHED-S": {
+      "version": "2026-12-05 PDF snapshot",
+      "version_basis": "PDF CreationDate 和 ModDate 均指向 2026-12-05，页数 390。官网未给独立版本号。"
+    },
+    "LCC-PUBLISHED-T": {
+      "version": "2026-12-05 PDF snapshot",
+      "version_basis": "PDF CreationDate 和 ModDate 均指向 2026-12-05，页数 680。官网未给独立版本号。"
+    },
+    "CLC-NDL-BOOK-RECORD": {
+      "version": "第五版（2010）",
+      "version_basis": "NDL 纸本馆藏编目",
+      "publisher": "日本国立国会图书馆（书目提供方）"
+    },
+    "CLC-CLSS-PUBLICATION": {
+      "version": null,
+      "version_basis": "中文知识组织系统方法研究文献，不含原书正式详表",
+      "publisher": "中国图书馆学报（出版方）"
+    },
+    "OPENALEX-V2-RELEASE": {
+      "version": "v2.0.0",
+      "version_basis": "GitHub release tag and published_at",
+      "published_on": "2026-10-06"
+    },
+    "CLC-CLSS-PDF": {
+      "version": null,
+      "version_basis": "2015 年期刊原文 §1.2 与参考文献 [12] 标识第五版历史 Web 入口，实验使用第四版",
+      "publisher": "中国图书馆学报（出版方）"
+    },
+    "CLC-NLC-WAYBACK-INDEX": {
+      "version": null,
+      "version_basis": "Wayback 可用性索引公开返回 2013-07-21 捕获指针，回放请求另有日志",
+      "publisher": "Internet Archive（存档索引）"
+    }
+  }
+}

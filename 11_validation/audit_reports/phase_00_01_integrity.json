@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-09T23:51:53+08:00",
+  "result": "pass",
+  "evidence": 120,
+  "acquisition_attempts": 134,
+  "task_ids": 256,
+  "nodes": 199770,
+  "edges": 267568,
+  "crosswalk_rows": 10,
+  "checks": [
+    "registry JSON Schema",
+    "normalized row JSON Schemas",
+    "negative schema inputs",
+    "captured bytes and SHA-256, including decoded originals",
+    "capture provenance",
+    "source gaps",
+    "unique IDs and relations",
+    "edge references and same-system/version",
+    "acyclic hierarchy",
+    "row counts",
+    "crosswalk endpoint versions and evidence",
+    "plan/tracker parity",
+    "task artifacts and evidence refs",
+    "decision gates"
+  ]
+}

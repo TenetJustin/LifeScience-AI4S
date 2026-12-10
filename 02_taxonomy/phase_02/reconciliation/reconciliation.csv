@@ -1,0 +1,121 @@
+﻿asset_id,asset,scheme,gpt_cell,gpt_situation,codex_trial,codex_primary,codex_situation,codex_competing,disagreement,cause,rule,reasoning,audited_primary,audited_situation,evidence_ids
+01,T2T-CHM13v2.0,A,A01,direct,A01,A01,direct,,,,,人类参考组装为遗传结构资源,A01,direct,P02-SRC-01
+01,T2T-CHM13v2.0,B,B01,direct,B01,B01,direct,,,,,组装描述 DNA 序列,B01,direct,P02-SRC-01
+01,T2T-CHM13v2.0,C,C01,direct,C01,C01,direct,,,,,人类参考材料,C01,direct,P02-SRC-01
+01,T2T-CHM13v2.0,D,D01,direct,D01,D01,direct,,,,,构建参考组装,D01,direct,P02-SRC-01
+01,T2T-CHM13v2.0,E,E01,direct,E01,E01,direct,,,,,参考序列说明自然生命组成，医学用途属于关联,E01,direct,P02-SRC-01
+02,Rice Super Pangenome,A,A01†,competing,A01,A01,competing,A08|A06,,,,资产保持参考基因组及图谱边界，育种和演化是合理邻类,A01,competing,P02-SRC-02|P02-SRC-02B|P02-SRC-02C
+02,Rice Super Pangenome,B,B05†,competing,B05,B05,competing,B01,,,,主要对比种质群体变异，序列是组成层,B05,competing,P02-SRC-02|P02-SRC-02B|P02-SRC-02C
+02,Rice Super Pangenome,C,C03,direct,C03,C03,direct,,,,,水稻种质是研究对象,C03,direct,P02-SRC-02|P02-SRC-02B|P02-SRC-02C
+02,Rice Super Pangenome,D,D01†,competing,D01,D01,competing,D02,,,,发布参考群体图谱，演化解释来自分析,D01,competing,P02-SRC-02|P02-SRC-02B|P02-SRC-02C
+02,Rice Super Pangenome,E,E01†,competing,E01,E01,competing,E04|E02,,,,限于基因组与变异图谱；生产性状或驯化分析独立评估,E01,competing,P02-SRC-02|P02-SRC-02B|P02-SRC-02C
+03,Tara Oceans OM-RGC,A,A06†,competing,A06,A06,competing,A01|A05,,,,丰度和环境关联赋予群落生态主题，基因及微生物学是邻类,A06,competing,P02-SRC-03B
+03,Tara Oceans OM-RGC,B,B06†,competing,B06,B06,competing,B07,,,,站点群落与组成联读，目录单独使用时尺度不同,B06,competing,P02-SRC-03B
+03,Tara Oceans OM-RGC,C,C09§,special,C09,C09,special,,,,,海洋多类群是样本意义的一部分,C09,special,P02-SRC-03B
+03,Tara Oceans OM-RGC,D,D01,direct,D01,D01,competing,D02,situation,rule,R04,目录和丰度是描述性交付，但生态功能关联也构成原始说明的分析目标。保留机制次选，记录资产发布用途。,D01,competing,P02-SRC-03B
+03,Tara Oceans OM-RGC,E,E02†,competing,E02,E02,competing,E01,,,,组合资产以海洋微生物群落为重；单独基因目录可能 E01,E02,competing,P02-SRC-03B
+04,GSE132465,A,A07†,competing,A07,A07,competing,A03,,,,发布研究以结直肠癌中的细胞群为对象,A07,competing,P02-SRC-04B|P02-SRC-04C
+04,GSE132465,B,B02†,competing,B02,B02,competing,B03,,,,主要数据单位是细胞，肿瘤组织为采样及解释语境,B02,competing,P02-SRC-04B|P02-SRC-04C
+04,GSE132465,C,C01,direct,C01,C01,direct,,,,,患者样本是主体,C01,direct,P02-SRC-04B|P02-SRC-04C
+04,GSE132465,D,D02†,competing,D01,D01,competing,D02,candidate,boundary,R01,固定 GEO Series 而不是论文；发布的表达记录支撑描述，肿瘤免疫机制是关联分析。,D01,competing,P02-SRC-04B|P02-SRC-04C
+04,GSE132465,E,E03,direct,E03,E03,competing,E01,situation,rule,R02,病例采集及肿瘤问题支持 E03。细胞状态可以科研复用；若阶段规则只计同发布目的的真竞争，复核后可降为参见。,E03,competing,P02-SRC-04B|P02-SRC-04C
+05,OpenGenome2,A,A01,direct,A01,A01,competing,A10,situation,boundary,R01,仓库包含参考序列事实和训练语料组织；输入序列按 A01，独立方法资源另设边界。,A01,competing,P02-SRC-05
+05,OpenGenome2,B,B01,direct,B01,B01,direct,,,,,组织单位为核酸序列，物种标签用作来源,B01,direct,P02-SRC-05
+05,OpenGenome2,C,C09§,special,C09,C09,special,,,,,输入单元覆盖多个生物类群,C09,special,P02-SRC-05
+05,OpenGenome2,D,D00§,special,D01,D01,competing,D06,candidate|situation,rule,R07,跨生物类群属于物种覆盖；按原始建设目标仍能识别汇编和模型方法两种解释。,D01,competing,P02-SRC-05
+05,OpenGenome2,E,E01,direct,E01,E01,competing,E06,situation,boundary,R04,序列内容支持 E01。只有单独可标识的训练策划或性能资源，才适用方法轴规则。,E01,competing,P02-SRC-05
+06,AlphaGenome training resources,A,A01†,competing,A01,A01,competing,A10,,,,测量表征功能基因组，训练集合组装用于建模,A01,competing,P02-SRC-06|P02-SRC-06B
+06,AlphaGenome training resources,B,B07§,special,B07,B07,special,,,,,DNA、调控和多类读出共同形成资产语义,B07,special,P02-SRC-06|P02-SRC-06B
+06,AlphaGenome training resources,C,C09§,special,C09,C09,special,,,,,作者明确同时使用人类和小鼠,C09,special,P02-SRC-06|P02-SRC-06B
+06,AlphaGenome training resources,D,D03,direct,D03,D03,competing,D06|D01,situation,rule,R01,论文任务是预测，集合内功能组学观察与方法评测用途需保留区别。,D03,competing,P02-SRC-06|P02-SRC-06B
+06,AlphaGenome training resources,E,E01,direct,E01,E01,competing,E06,situation,boundary,R01,事实输入与模型基准都在研究版本周边。没有全量组件清单时保留基因组主题及方法竞争。,E01,competing,P02-SRC-06|P02-SRC-06B
+07,PDB 20240101,A,A02,direct,A02,A02,direct,,,,,结构以及分子复合物是统一学科内容,A02,direct,P02-SRC-07|P02-SRC-07D
+07,PDB 20240101,B,B01,direct,B01,B01,direct,,,,,原子模型与分子复合体为主要对象,B01,direct,P02-SRC-07|P02-SRC-07D
+07,PDB 20240101,C,C09§,special,C09,C09,special,,,,,档案涵盖多个生物类群,C09,special,P02-SRC-07|P02-SRC-07D
+07,PDB 20240101,D,D01,direct,D01,D01,direct,,,,,结构档案的主建设目的为科学记录,D01,direct,P02-SRC-07|P02-SRC-07D
+07,PDB 20240101,E,E01,direct,E01,E01,direct,,,,,结构同属自然组成主题；实验测定证据通过属性记录,E01,direct,P02-SRC-07|P02-SRC-07D
+08,AlphaFold human proteome,A,A02,direct,A02,A02,direct,,,,,人类蛋白质预测结构为结构生物学,A02,direct,P02-SRC-08G|P02-SRC-08C
+08,AlphaFold human proteome,B,B01,direct,B01,B01,direct,,,,,对象是蛋白质结构,B01,direct,P02-SRC-08G|P02-SRC-08C
+08,AlphaFold human proteome,C,C01,direct,C01,C01,direct,,,,,冻结对象范围为人类参考蛋白质组,C01,direct,P02-SRC-08G|P02-SRC-08C
+08,AlphaFold human proteome,D,D01,direct,D03,D03,competing,D01,candidate|situation,rule,R04,固定参考图谱的交付主体是结构目录，其内容是模型预测。按建设目标以 D01 为首选，预测性质保留竞争及证据属性。,D01,competing,P02-SRC-08G|P02-SRC-08C
+08,AlphaFold human proteome,E,E01,direct,E01,E01,direct,,,,,结构对象主归属与证据方式可独立变化,E01,direct,P02-SRC-08G|P02-SRC-08C
+09,RFdiffusion validation,A,A09†,competing,A09,A09,competing,A02|A10,,,,限定人工设计验证资产，邻接结构实验与算法验证,A09,competing,P02-SRC-09E|P02-SRC-09C
+09,RFdiffusion validation,B,B01,direct,B01,B01,direct,,,,,直接测定对象为分子设计品及其性质,B01,direct,P02-SRC-09E|P02-SRC-09C
+09,RFdiffusion validation,C,C00§,special,C00,C00,special,,,,,设计构件集合没有单一稳定物种主题,C00,special,P02-SRC-09E|P02-SRC-09C
+09,RFdiffusion validation,D,D05†,competing,D05,D05,competing,D06,,,,性能验证支撑人工设计；论文对生成方法的基准另行归类,D05,competing,P02-SRC-09E|P02-SRC-09C
+09,RFdiffusion validation,E,E05†,competing,E05,E05,competing,E06,,,,人工构件是否达标是验证子集的问题；方法比较应另分,E05,competing,P02-SRC-09E|P02-SRC-09C
+10,ATLAS,A,A02†,competing,A02,A02,competing,A10,,,,蛋白动态内容为主，计算方法是竞争解释,A02,competing,P02-SRC-10
+10,ATLAS,B,B01,direct,B01,B01,direct,,,,,轨迹表示蛋白质分子,B01,direct,P02-SRC-10
+10,ATLAS,C,C09§,special,C09,C09,special,,,,,蛋白条目来源跨类群,C09,special,P02-SRC-10
+10,ATLAS,D,D01,direct,D01,D01,competing,D03,situation,rule,R04,发布的是模拟轨迹描述；模拟形成机制可能构成预测解释，单列为竞争。,D01,competing,P02-SRC-10
+10,ATLAS,E,E01,direct,E01,E01,direct,,,,,模拟刻画蛋白质动力学；基准用途作辅助关系,E01,direct,P02-SRC-10
+11,Tahoe-100M,A,A03†,competing,A03,A03,competing,A07|A10,,,,细胞响应图谱为主要资产，药物学和计算可形成竞争,A03,competing,P02-SRC-11|P02-SRC-11B
+11,Tahoe-100M,B,B02,direct,B02,B02,direct,,,,,测量解释单元为癌细胞系中单细胞,B02,direct,P02-SRC-11|P02-SRC-11B
+11,Tahoe-100M,C,C01,direct,C01,C01,direct,,,,,细胞系为人源,C01,direct,P02-SRC-11|P02-SRC-11B
+11,Tahoe-100M,D,D04,direct,D04,D04,competing,D01,situation,rule,R02,扰动响应居首，图谱描述是公开发布语义中的次选。,D04,competing,P02-SRC-11|P02-SRC-11B
+11,Tahoe-100M,E,E01†,competing,E01,E01,competing,E03|E06,,,,公开字面支持分子响应图谱与药理竞争；具体患者疾病结局和独立方法成绩单应另编,E01,competing,P02-SRC-11|P02-SRC-11B
+12,HEST-1k,A,A03†,competing,A03,A03,competing,A10|A07,,,,配对图谱有组织学研究价值，又处于交付明确强调基准及癌症数据的边界,A03,competing,P02-SRC-12|P02-SRC-12C
+12,HEST-1k,B,B03†,competing,B03,B03,competing,B02,,,,组织切片空间配准是成对资产核心,B03,competing,P02-SRC-12|P02-SRC-12C
+12,HEST-1k,C,C09§,special,C09,C09,special,,,,,按原发布保留人类和小鼠样本,C09,special,P02-SRC-12|P02-SRC-12C
+12,HEST-1k,D,D01,direct,D06,D06,competing,D01,candidate|situation,boundary,R01,当前定义为 HEST-1k 配对图谱，优先描述。任务和成绩留 D06；原发布同时附方法基准。,D01,competing,P02-SRC-12|P02-SRC-12C
+12,HEST-1k,E,E01†,competing,E01,E01,competing,E06|E03,,,,组合图谱先按组织空间内容；单列基准切分包时复判 E06,E01,competing,P02-SRC-12|P02-SRC-12C
+13,10x PBMC Multiome,A,A10†,competing,A10,A10,competing,A03,,,,固定的厂商资料以 Multiome 测序示范发布，生物读出仍支持细胞研究,A10,competing,P02-SRC-13
+13,10x PBMC Multiome,B,B02,direct,B02,B02,direct,,,,,同细胞核的联合读出,B02,direct,P02-SRC-13
+13,10x PBMC Multiome,C,C01,direct,C01,C01,direct,,,,,健康人供体血细胞,C01,direct,P02-SRC-13
+13,10x PBMC Multiome,D,D06†,competing,D06,D06,competing,D01,,,,发布说明承担技术演示，配对数据也可独立描述细胞,D06,competing,P02-SRC-13
+13,10x PBMC Multiome,E,E06†,competing,E06,E06,competing,E01,,,,以技术示范为该厂商发布单元主目的；同记录的研究复用保留细胞关联,E06,competing,P02-SRC-13
+14,ProteinGym DMS,A,A02†,competing,A02,A02,competing,A10,,,,对象是测得的蛋白变异效应；原始子集处于汇编基准边界,A02,competing,P02-SRC-14B|P02-SRC-14C
+14,ProteinGym DMS,B,B01,direct,B01,B01,direct,,,,,测量功能或适应度的对象为蛋白变异,B01,direct,P02-SRC-14B|P02-SRC-14C
+14,ProteinGym DMS,C,C09§,special,C09,C09,special,,,,,命名子集覆盖多来源蛋白,C09,special,P02-SRC-14B|P02-SRC-14C
+14,ProteinGym DMS,D,D06,direct,D06,D06,competing,D04,situation,boundary,R01,明确为汇编的测量子集。测量原理和基准协议一起影响发布目标；保留竞争及版次待细化。,D06,competing,P02-SRC-14B|P02-SRC-14C
+14,ProteinGym DMS,E,E01,direct,E01,E01,competing,E06,situation,boundary,R01,测得的变异效应优先 E01，方法排行榜及固定评估任务分开的依据必须写入资产边界。,E01,competing,P02-SRC-14B|P02-SRC-14C
+15,PrimeKG,A,A07†,competing,A07,A07,competing,A10,,,,图谱组织精准医学事实；图数据方法是候选关联,A07,competing,P02-SRC-15
+15,PrimeKG,B,B07§,special,B07,B07,special,,,,,疾病、药物、分子及解剖结点联合路径承担知识意义,B07,special,P02-SRC-15
+15,PrimeKG,C,C01,direct,C01,C01,direct,,,,,精准医学图谱以人类疾病为组织轴,C01,direct,P02-SRC-15
+15,PrimeKG,D,D01†,competing,D01,D01,competing,D03,,,,汇编关系事实，支持下游预测但用途竞争需注明,D01,competing,P02-SRC-15
+15,PrimeKG,E,E03,direct,E03,E03,direct,,,,,人类疾病中心图谱；图的数据结构作为属性,E03,direct,P02-SRC-15
+16,G2F 2018,A,A08,direct,A08,A08,competing,A01|A06,situation,rule,R05,2018 玉米田间发布以农艺环境和生产性状组织；遗传与生态是联合解释，不能因优先级抹除科学侧面。,A08,competing,P02-SRC-16|P02-SRC-16B
+16,G2F 2018,B,B07§,special,B07,B07,special,,,,,基因型、环境和田间表型联合是资产核心,B07,special,P02-SRC-16|P02-SRC-16B
+16,G2F 2018,C,C03,direct,C03,C03,direct,,,,,玉米田间种质为主体,C03,direct,P02-SRC-16|P02-SRC-16B
+16,G2F 2018,D,D02†,competing,D01,D01,competing,D02|D03,candidate,boundary,R01,该 DOI 固定的田间观测集与机制假设、性状预测模型有区别。,D01,competing,P02-SRC-16|P02-SRC-16B
+16,G2F 2018,E,E04,direct,E04,E04,competing,E01|E02,situation,rule,R05,育种及田间性状领先；多尺度数据配对保全，引用一般遗传和生态，二者作为可以复审的竞争解释。,E04,competing,P02-SRC-16|P02-SRC-16B
+17,TreeOfLife-10M,A,A05†,competing,A05,A05,competing,A06|A10,,,,生物图像与分类标签是一种生物体参考，同时服务多样性与机器学习,A05,competing,P02-SRC-17|P02-SRC-17B
+17,TreeOfLife-10M,B,B05†,competing,B05,B05,competing,B04,,,,标签按物种组织，观察载体为个体图像,B05,competing,P02-SRC-17|P02-SRC-17B
+17,TreeOfLife-10M,C,C09§,special,C09,C09,special,,,,,发布资源涵盖多个类群,C09,special,P02-SRC-17|P02-SRC-17B
+17,TreeOfLife-10M,D,D00§,special,D01,D01,competing,D06,candidate|situation,rule,R07,主要交付为带分类标签的图像；BioCLIP 研究用途形成评测解释，避免因多物种进入通用类。,D01,competing,P02-SRC-17|P02-SRC-17B
+17,TreeOfLife-10M,E,E02,direct,E02,E02,competing,E06,situation,boundary,R01,固定图像库优先 E02；若评估单位限定到官方划分或方法成绩，改 E06。,E02,competing,P02-SRC-17|P02-SRC-17B
+18,GeoLifeCLEF 2024,A,A06,direct,A10,A10,competing,A06,candidate|situation,boundary,R01,主办方明确把赛事定义为物种分布模型比较。只抽取出现记录时 A06，当前交付边界是比赛打包。,A10,competing,P02-SRC-18E|P02-SRC-18B
+18,GeoLifeCLEF 2024,B,B06†,competing,B05,B05,competing,B06,candidate,rule,R02,预测的结果字段是物种分布；环境和地表信息是辅助观测。,B05,competing,P02-SRC-18E|P02-SRC-18B
+18,GeoLifeCLEF 2024,C,C03,direct,C03,C03,direct,,,,,官方目标是植物物种,C03,direct,P02-SRC-18E|P02-SRC-18B
+18,GeoLifeCLEF 2024,D,D06,direct,D06,D06,competing,D03,situation,rule,R02,赛事建设目的为比较方法，所比较的任务是预测物种分布。,D06,competing,P02-SRC-18E|P02-SRC-18B
+18,GeoLifeCLEF 2024,E,E02,direct,E06,E06,competing,E02,candidate|situation,boundary,R01,赛事主语是参赛模型和评分任务；单独植物出现数据可进 E02，两个资产需分开。,E06,competing,P02-SRC-18E|P02-SRC-18B
+19,BacterAI,A,A02†,competing,A04,A04,competing,A10|A05,candidate,rule,R02,Phase 02 旧 A 下，生长表型比特定化学读出更居中；其他学科竞争保留。Phase 03 有独立微生物门类可检验。,A04,competing,P02-SRC-19|P02-SRC-19C
+19,BacterAI,B,B05†,competing,B02,B02,competing,B05,candidate,rule,R02,观测为生长状态或群体平均读出、按菌种组织；尺度判据不同可竞争。,B02,competing,P02-SRC-19|P02-SRC-19C
+19,BacterAI,C,C05,direct,C05,C05,direct,,,,,研究对象是细菌,C05,direct,P02-SRC-19|P02-SRC-19C
+19,BacterAI,D,D04†,competing,D01,D01,competing,D06|D04,candidate,boundary,R01,当前为已测表型子集；实验干预和自动平台性能各自应对单独发布单元。,D01,competing,P02-SRC-19|P02-SRC-19C
+19,BacterAI,E,E01,direct,E01,E01,competing,E06,situation,boundary,R01,测量组 E01，平台验证 E06，保存作者论文描述和子集缺少独立编号的限制。,E01,competing,P02-SRC-19|P02-SRC-19C
+20,LAB-Bench,A,A10,direct,A10,A10,direct,,,,,科学研究方法及能力评价,A10,direct,P02-SRC-20
+20,LAB-Bench,B,B00§,special,B00,B00,special,,,,,跨题型的评估单位为科研能力,B00,special,P02-SRC-20
+20,LAB-Bench,C,C00§,special,C00,C00,special,,,,,任务整体无指定物种,C00,special,P02-SRC-20
+20,LAB-Bench,D,D06,direct,D06,D06,direct,,,,,基准主建设目的为能力测评,D06,direct,P02-SRC-20
+20,LAB-Bench,E,E06,direct,E06,E06,direct,,,,,评测报告以工具及科研能力指标为中心,E06,direct,P02-SRC-20
+21,PMC OA Subset,A,A00§,special,A00,A00,special,,,,,依公开子集的跨学科发布边界复核，实际馆藏需预先定义领域,A00,special,P02-SRC-21
+21,PMC OA Subset,B,B00§,special,B00,B00,special,,,,,文献汇编不采用生命尺度统领,B00,special,P02-SRC-21
+21,PMC OA Subset,C,C00§,special,C00,C00,special,,,,,许可文献集合没有统一生物主体,C00,special,P02-SRC-21
+21,PMC OA Subset,D,D00§,special,D00,D00,special,,,,,按开放使用条件汇编的多目标资源,D00,special,P02-SRC-21
+21,PMC OA Subset,E,E00§,special,E00,E00,special,,,,,原发布是允许条件限定的跨领域集合；入库前需按文章筛选并保留许可证,E00,special,P02-SRC-21
+22,MIMIC-IV v3.1,A,A07,direct,A07,A07,direct,,,,,人体临床记录,A07,direct,P02-SRC-22
+22,MIMIC-IV v3.1,B,B04,direct,B04,B04,direct,,,,,患者及住院就诊是临床记录基本解释单位,B04,direct,P02-SRC-22
+22,MIMIC-IV v3.1,C,C01,direct,C01,C01,direct,,,,,人体临床资料,C01,direct,P02-SRC-22
+22,MIMIC-IV v3.1,D,D01,direct,D01,D01,competing,D04,situation,rule,R02,临床记录目的为观察汇编，包含常规干预记录，保留该类邻接。,D01,competing,P02-SRC-22
+22,MIMIC-IV v3.1,E,E03,direct,E03,E03,direct,,,,,临床诊疗和重症监护为直接内容,E03,direct,P02-SRC-22
+23,USDA SR Legacy,A,A08†,competing,A08,A08,competing,A07,,,,食品营养成分为主，营养健康应用为合理关联,A08,competing,P02-SRC-23
+23,USDA SR Legacy,B,B00§,special,B00,B00,special,,,,,目录以食品为单位，分子成分只作测量字段,B00,special,P02-SRC-23
+23,USDA SR Legacy,C,C00§,special,C00,C00,special,,,,,产品目录含植物、动物与复合食品，无稳定物种轴,C00,special,P02-SRC-23
+23,USDA SR Legacy,D,D01,direct,D01,D01,direct,,,,,描述食品成分,D01,direct,P02-SRC-23
+23,USDA SR Legacy,E,E04†,competing,E04,E04,direct,,situation,rule,R04,官方 SR Legacy 的固定资产是食品成分目录，健康结局只是下游研究关联，当前没有明确的竞争资产边界。,E04,direct,P02-SRC-23
+24,Four-chamber heart virtual cohort,A,A07†,competing,A04,,competing,A07|A10,candidate|identity,source_fact_unresolved,R08,候选 DOI 的 version 字段为空；历史 v2 对象待确认，A04 和 A07 仅候选。,,,P02-SRC-24|P02-SRC-24B|P02-SRC-24C|P02-SRC-24D
+24,Four-chamber heart virtual cohort,B,B03,direct,B03,,direct,,identity,source_fact_unresolved,R08,器官尺度试判与候选材料相符，v2 身份待确认。,,,P02-SRC-24|P02-SRC-24B|P02-SRC-24C|P02-SRC-24D
+24,Four-chamber heart virtual cohort,C,C01,direct,C01,,direct,,identity,source_fact_unresolved,R08,人体试判与候选材料相符，v2 身份待确认。,,,P02-SRC-24|P02-SRC-24B|P02-SRC-24C|P02-SRC-24D
+24,Four-chamber heart virtual cohort,D,D02†,competing,D03,,competing,D06,candidate|identity,source_fact_unresolved,R08,机械模拟、机制和方法取决于所指发布单元。v2 身份待确认。,,,P02-SRC-24|P02-SRC-24B|P02-SRC-24C|P02-SRC-24D
+24,Four-chamber heart virtual cohort,E,E03†,competing,E03,,competing,E01|E06,identity,source_fact_unresolved,R08,心衰背景支持对候选发布 E03 试判；源资产 v2 暂无确证。,,,P02-SRC-24|P02-SRC-24B|P02-SRC-24C|P02-SRC-24D

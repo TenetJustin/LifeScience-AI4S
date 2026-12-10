@@ -1,0 +1,91 @@
+{
+  "attempts": [
+    {
+      "id": "P03-SRC-20B",
+      "request_url": "https://export.arxiv.org/api/query?id_list=2407.10362",
+      "effective_url": "https://export.arxiv.org/api/query?id_list=2407.10362",
+      "http_status": 200,
+      "content_type": "application/atom+xml; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "LAB-Bench",
+        "Biology",
+        "research"
+      ],
+      "matched_markers": [
+        "LAB-Bench",
+        "Biology",
+        "research"
+      ],
+      "finished_at": "2026-12-10T18:09:19+08:00",
+      "status": "saved",
+      "bytes_received": 3721,
+      "path": "07_evidence/phase_03/snapshots/P03-SRC-20B.html.gz",
+      "format": "html",
+      "sha256": "e00bf904ecc3a01d43b6ee83dacefc74e4fdacf0a1e8aaeb7f50646df3c3ec94",
+      "stored_bytes": 1625,
+      "stored_sha256": "07d1d9c60a03fdb54f4d06920e933cd11bc581b9fcdea63cf611aacb583e0f0f",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P03-SRC-28D",
+      "request_url": "https://rr-asia.woah.org/en/projects/wahis/",
+      "effective_url": "https://rr-asia.woah.org/app/uploads/2021/09/wahis.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "WAHIS",
+        "animal health"
+      ],
+      "matched_markers": [
+        "WAHIS"
+      ],
+      "finished_at": "2026-12-10T18:09:22+08:00",
+      "status": "not_verified",
+      "bytes_received": 1363263,
+      "path": null
+    },
+    {
+      "id": "P03-SRC-28E",
+      "request_url": "https://rr-europe.woah.org/en/our-mission/wahis/",
+      "effective_url": "https://rr-europe.woah.org/en/our-mission/wahis/",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "WAHIS",
+        "animal health"
+      ],
+      "matched_markers": [
+        "WAHIS",
+        "animal health"
+      ],
+      "finished_at": "2026-12-10T18:09:21+08:00",
+      "status": "not_verified",
+      "bytes_received": 56338,
+      "path": null
+    },
+    {
+      "id": "P03-SRC-28F",
+      "request_url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/",
+      "effective_url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/",
+      "http_status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "WAHIS",
+        "information system"
+      ],
+      "matched_markers": [],
+      "finished_at": "2026-12-10T18:09:20+08:00",
+      "status": "not_verified",
+      "bytes_received": 146,
+      "path": null
+    }
+  ]
+}

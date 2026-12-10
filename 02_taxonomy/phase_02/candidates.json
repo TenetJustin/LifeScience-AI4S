@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "status": "candidate_only",
+  "schemes": {
+    "A": {
+      "scheme": "A",
+      "name": "传统知识领域导向",
+      "basis": "数据资产所属的传统学科及相对成熟的专业知识体系。",
+      "research_evidence_id": "GPT-PHASE02",
+      "categories": [
+        {
+          "candidate_id": "A01",
+          "label": "遗传学与基因组学",
+          "definition": "遗传物质、基因组、遗传变异、遗传调控",
+          "includes": "遗传物质、基因组、遗传变异、遗传调控",
+          "excludes": "临床疗效、作物品种选育或群落演替为发布主问题的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A02",
+          "label": "分子生物学、生物化学与结构生物学",
+          "definition": "生物分子组成、结构、功能及相互作用",
+          "includes": "生物分子组成、结构、功能及相互作用",
+          "excludes": "以人工设计性能为主的蛋白验证集、测量方法评测集",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A03",
+          "label": "细胞、发育与组织生物学",
+          "definition": "细胞状态、分化、发育、组织形成",
+          "includes": "细胞状态、分化、发育、组织形成",
+          "excludes": "以患者结局为主的临床组织研究、通用细胞测量技术基准",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A04",
+          "label": "生理学、神经科学与免疫学",
+          "definition": "生理系统、神经活动、免疫及行为机制",
+          "includes": "生理系统、神经活动、免疫及行为机制",
+          "excludes": "以临床诊疗为主的人体资料、生态群落功能研究",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A05",
+          "label": "生物体科学与分类学",
+          "definition": "动物、植物、微生物等生物体及其分类",
+          "includes": "动物、植物、微生物等生物体及其分类",
+          "excludes": "以生物与环境关系为主的生态资产、以生产为主的作物和家畜资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A06",
+          "label": "进化、生态与环境生物学",
+          "definition": "演化、种群、群落、环境关系及生态系统",
+          "includes": "演化、种群、群落、环境关系及生态系统",
+          "excludes": "以选育、临床结局或通用生物制造为主的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A07",
+          "label": "医学、药学与健康科学",
+          "definition": "疾病、诊断、治疗、药理、健康及人群研究",
+          "includes": "疾病、诊断、治疗、药理、健康及人群研究",
+          "excludes": "仅有人源材料的基础图谱、非人类动物健康资料",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A08",
+          "label": "农业、林业、畜牧、兽医、水产与食品科学",
+          "definition": "生物资源生产、育种、动物健康及食品研究",
+          "includes": "生物资源生产、育种、动物健康及食品研究",
+          "excludes": "仅用作物或家畜作材料的一般生命机制、通用工业生物制造",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A09",
+          "label": "生物技术与生物工程",
+          "definition": "合成生物学、人工生物系统、生物制造",
+          "includes": "合成生物学、人工生物系统、生物制造",
+          "excludes": "自然生物结构图谱、临床或育种干预为主的专项资料",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A10",
+          "label": "生命科学实验与计算方法",
+          "definition": "实验技术、生物信息学、科学建模及方法评价",
+          "includes": "实验技术、生物信息学、科学建模及方法评价",
+          "excludes": "常规科学事实、仅采用计算或实验技术形成的观察数据",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        },
+        {
+          "candidate_id": "A00",
+          "label": "跨学科综合资源",
+          "definition": "无法按单一学科合理拆分的综合数据资产",
+          "includes": "无法按单一学科合理拆分的综合数据资产",
+          "excludes": "学科方向可举证确定或可独立拆分的资源、边界待确认资源",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 A 候选表"
+        }
+      ]
+    },
+    "B": {
+      "scheme": "B",
+      "name": "生命系统尺度导向",
+      "basis": "数据所主要描述的生命系统组织层级。",
+      "research_evidence_id": "GPT-PHASE02",
+      "categories": [
+        {
+          "candidate_id": "B01",
+          "label": "分子与分子系统",
+          "definition": "核酸、蛋白质、小分子、分子复合物及分子相互作用",
+          "includes": "核酸、蛋白质、小分子、分子复合物及分子相互作用",
+          "excludes": "以细胞状态、完整生物个体或群落整体为释义单位的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B02",
+          "label": "亚细胞与细胞系统",
+          "definition": "细胞器、细胞状态、细胞结构及细胞内过程",
+          "includes": "细胞器、细胞状态、细胞结构及细胞内过程",
+          "excludes": "以组织空间结构或个体结局为释义单位的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B03",
+          "label": "组织、器官与器官系统",
+          "definition": "组织空间结构、器官功能及器官间协作",
+          "includes": "组织空间结构、器官功能及器官间协作",
+          "excludes": "以独立细胞特征或患者整体诊疗过程为主的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B04",
+          "label": "生物个体",
+          "definition": "完整生物体的生理、行为、生长、疾病及个体表型",
+          "includes": "完整生物体的生理、行为、生长、疾病及个体表型",
+          "excludes": "以种群分布、跨个体遗传结构或单个器官为主要释义单位的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B05",
+          "label": "种群与物种",
+          "definition": "遗传多样性、种群变化、物种特征及物种分布",
+          "includes": "遗传多样性、种群变化、物种特征及物种分布",
+          "excludes": "单个代表性参考分子、数个共存类群的环境交互",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B06",
+          "label": "群落、生态系统与生物圈",
+          "definition": "多物种交互、生态环境及整体生态过程",
+          "includes": "多物种交互、生态环境及整体生态过程",
+          "excludes": "单物种的孤立分布记录、独立的单分子功能记录",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B07",
+          "label": "跨尺度生命系统",
+          "definition": "科学意义依赖多个生命尺度联合描述的资源",
+          "includes": "科学意义依赖多个生命尺度联合描述的资源",
+          "excludes": "可固定一个主尺度且其余尺度只承担注解的资产",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        },
+        {
+          "candidate_id": "B00",
+          "label": "尺度无关的综合与方法资源",
+          "definition": "不具有明确生命系统尺度的研究方法、通用语料及工具评测资源",
+          "includes": "不具有明确生命系统尺度的研究方法、通用语料及工具评测资源",
+          "excludes": "可定位至一个生命尺度或一组具有科学关联的尺度的资产",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 B 候选表"
+        }
+      ]
+    },
+    "C": {
+      "scheme": "C",
+      "name": "生物研究对象导向",
+      "basis": "数据所主要研究的生物体或生物类群。",
+      "research_evidence_id": "GPT-PHASE02",
+      "categories": [
+        {
+          "candidate_id": "C01",
+          "label": "人类",
+          "definition": "人体、人体来源样本、人类遗传及临床数据",
+          "includes": "人体、人体来源样本、人类遗传及临床数据",
+          "excludes": "同时以多类群为主体的资产、与物种无关的基准",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C02",
+          "label": "非人类动物",
+          "definition": "其他动物及其相关研究",
+          "includes": "其他动物及其相关研究",
+          "excludes": "人类主体数据、与动物宿主关联仅属背景的数据",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C03",
+          "label": "植物",
+          "definition": "植物及植物相关生物学研究",
+          "includes": "植物及植物相关生物学研究",
+          "excludes": "并列覆盖植物及其他一级类群的组合资产、非植物食品配方的通用记录",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C04",
+          "label": "真菌",
+          "definition": "真菌相关研究",
+          "includes": "真菌相关研究",
+          "excludes": "主要描述宿主的真菌附注、实质跨类群的发布集合",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C05",
+          "label": "细菌",
+          "definition": "细菌相关研究",
+          "includes": "细菌相关研究",
+          "excludes": "主要描述宿主的细菌附注、同时以古菌为主体的资源",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C06",
+          "label": "古菌",
+          "definition": "古菌相关研究",
+          "includes": "古菌相关研究",
+          "excludes": "主要描述宿主的古菌附注、同时以细菌为主体的资源",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C07",
+          "label": "其他真核生物",
+          "definition": "未归入动物、植物、真菌的真核生物",
+          "includes": "未归入动物、植物、真菌的真核生物",
+          "excludes": "人类、非人类动物、植物、真菌、细菌、古菌及非细胞实体",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C08",
+          "label": "病毒及其他非细胞生物实体",
+          "definition": "病毒等非细胞生物研究对象",
+          "includes": "病毒等非细胞生物研究对象",
+          "excludes": "宿主响应为主的研究、纯人造构件且无指定生物类群的资料",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C09",
+          "label": "跨上述生物类群的资源",
+          "definition": "主要内容涉及多个一级生物类群且不可合理拆分的资源",
+          "includes": "主要内容涉及多个一级生物类群且不可合理拆分的资源",
+          "excludes": "一个类群为中心而其他类群仅作注解的资源、无稳定类群轴的资源",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        },
+        {
+          "candidate_id": "C00",
+          "label": "物种无关的资源",
+          "definition": "通用化合物、方法、模型评测、跨领域知识资源等",
+          "includes": "通用化合物、方法、模型评测、跨领域知识资源等",
+          "excludes": "其科学解释有明确单一类群或具有可证实的跨类群结构的资产",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 C 候选表"
+        }
+      ]
+    },
+    "D": {
+      "scheme": "D",
+      "name": "核心科学问题导向",
+      "basis": "数据资产被建设时主要希望解决的问题或实现的科学目标。",
+      "research_evidence_id": "GPT-PHASE02",
+      "categories": [
+        {
+          "candidate_id": "D01",
+          "label": "科学发现与描述",
+          "definition": "科学对象鉴定、测量、图谱构建及参考资源",
+          "includes": "科学对象鉴定、测量、图谱构建及参考资源",
+          "excludes": "发布目标是机制解释、预测、干预、设计或方法评价的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D02",
+          "label": "机制解释",
+          "definition": "科学机制、因果关系及规律解释",
+          "includes": "科学机制、因果关系及规律解释",
+          "excludes": "只有观察或参考标注的资料、只比较技术性能的资料",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D03",
+          "label": "科学预测",
+          "definition": "生命现象预测、状态推断及结果预测",
+          "includes": "生命现象预测、状态推断及结果预测",
+          "excludes": "当前数据只因将来可训练预测模型而涉及预测的情形",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D04",
+          "label": "干预与效果研究",
+          "definition": "外部干预、响应测量、治疗或实验效果评价",
+          "includes": "外部干预、响应测量、治疗或实验效果评价",
+          "excludes": "以工程构件设计或方法性能比较为主的验证",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D05",
+          "label": "科学设计与工程优化",
+          "definition": "分子、细胞及生物系统设计与性能优化",
+          "includes": "分子、细胞及生物系统设计与性能优化",
+          "excludes": "以自然对象描述或评价通用科研方法为首要目的的资产",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D06",
+          "label": "科研方法与能力验证",
+          "definition": "实验方法、算法方法、科学模型及 Agent 评测",
+          "includes": "实验方法、算法方法、科学模型及 Agent 评测",
+          "excludes": "只借助方法产生事实记录的观察、以构件性能为目标的工程验收",
+          "special_cataloguing": false,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        },
+        {
+          "candidate_id": "D00",
+          "label": "通用与多目标科研资源",
+          "definition": "没有明确单一科学目标的综合数据资产",
+          "includes": "没有明确单一科学目标的综合数据资产",
+          "excludes": "主要建设目的可明确为 D01–D06 的资产、证据缺失待审案件",
+          "special_cataloguing": true,
+          "boundary_source": "GPT 研究收录范围 / Codex 分界补充",
+          "source_locator": "方案 D 候选表"
+        }
+      ]
+    },
+    "E": {
+      "scheme": "E",
+      "name": "分层综合导向",
+      "basis": "数据资产直接表达的主要科学知识领域，即它所承载的科学内容和专业知识责任范围。",
+      "research_evidence_id": "GPT-PHASE02",
+      "categories": [
+        {
+          "candidate_id": "E01",
+          "label": "生命组成、机制与功能科学",
+          "definition": "生命系统由什么组成、如何运行、具有哪些自然功能？",
+          "includes": "自然生命系统的组成、结构、遗传、发育、生理及功能机制",
+          "excludes": "疾病专用研究、群落生态、工程化性能研究",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E02",
+          "label": "演化、生态与生物多样性科学",
+          "definition": "生命如何演化、分布，并与其他生物及环境相互作用？",
+          "includes": "生命起源、演化、分类、生物多样性、种群、生态及环境交互",
+          "excludes": "以农业生产、医学治疗或工业制造为直接对象的研究",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E03",
+          "label": "医学、药学与人类健康科学",
+          "definition": "人类疾病及健康状态如何形成、预测、诊断和干预？",
+          "includes": "人类疾病、药物科学、临床诊疗、健康及公共卫生",
+          "excludes": "不以疾病或健康问题为核心的通用基础生命科学",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E04",
+          "label": "农业、动物健康与食品生命科学",
+          "definition": "如何研究和改善农业生物资源、动物健康、食品生产与利用？",
+          "includes": "育种、农林牧渔、兽医、动物健康、食品成分与食品生物学",
+          "excludes": "一般生物学研究及通用工业生物制造",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E05",
+          "label": "生物设计、工程与制造科学",
+          "definition": "如何人工设计、构建、改造和工程化利用生物系统？",
+          "includes": "人工生物系统、合成生物学、蛋白质工程、生物制造及工程性能",
+          "excludes": "明确以人类治疗、农业育种为直接目的的专项数据",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E06",
+          "label": "生命科学研究方法与计算科学",
+          "definition": "如何更可靠地测量、分析、模拟和开展生命科学研究？",
+          "includes": "实验测量方法、计算方法、科研 AI、工具及方法学评测",
+          "excludes": "仅使用某种技术产生的普通科学事实数据",
+          "special_cataloguing": false,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        },
+        {
+          "candidate_id": "E00",
+          "label": "跨领域综合资源（辅助编目类）",
+          "definition": "如何管理确实横跨多个主要知识领域的不可拆分资源？",
+          "includes": "无法合理拆分且真正跨多个主要知识领域的综合资产",
+          "excludes": "单一领域内的多模态、多物种和跨尺度数据",
+          "special_cataloguing": true,
+          "boundary_source": "GPT-PHASE02",
+          "source_locator": "方案 E 候选表 / §10.2"
+        }
+      ]
+    }
+  }
+}

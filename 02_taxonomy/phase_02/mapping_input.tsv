@@ -1,0 +1,80 @@
+candidate	external_id	relation	scope
+A01	ANZSRC-FOR:3105	contains	限遗传学主题。A01 另含基因组资源，不能按该组完整回推。
+A02	GB-T-13745:18037	overlaps	分子机制交集明显，A02 另覆盖结构和生化，GB 项内实验方向可能横跨模型和分析方法。
+A03	NSFC:C07	contains	以细胞生物学学科主题为共同范围，A03 另含发育及组织。
+A04	NSFC:C11	contains	生理学内容可投影；神经科学及免疫学需要另外对应。
+A05	NSFC:C04	overlaps	通用动物学相符；动物演化、生态主题在 A06 也归类。
+A06	NSFC:C03	contains	以生态学主题为范围，A06 同时含演化与环境生物。
+A07	OECD-FORD:3.2	contains	仅临床医学知识主题；A07 另外有药学及健康科学范围。
+A08	ANZSRC-FOR:30	contains	仅农林牧渔、兽医和食品研究，遵守 A08 通用制造排除规则。
+A08	GB-T-13745:230	contains	畜牧与兽医主题位于 A08，A08 还覆盖林、渔、食等。
+A08	GB-T-13745:550	contains	按食品科学知识责任解释；用途较广的下位资产须判断人工构建是否为主。
+A09	OECD-FORD:2.9	contains	工业生物技术是 A09 场景之一，专项医学或农业需资产级判断。
+A10	ANZSRC-FOR:3102	overlaps	方法和计算研究有交集；以真实生物内容为中心的计算资产可回到实体范围。
+A10	GB-T-13745:1803750	overlaps	共同支持生物信息方法，具体计算数据可能以科学事实为中心。
+B01	NSFC:C05	related	分子尺度常见于生物物理及生物化学，尺度和学科的成员判据不同。
+B02	NSFC:C07	related	可作细胞主题的尺度检索入口，不作学科编码转换。
+B03	GB-T-13745:320	related	临床科目常分析器官，也覆盖患者及群体。
+B04	NSFC:C04	related	部分动物学资产可记录个体尺度，物种与生态数据也存在。
+B05	ANZSRC-FOR:3105	related	群体遗传研究用该尺度；遗传学还包含分子研究。
+B06	ANZSRC-FOR:3103	related	群落尺度是生态学常用视图，生态学也覆盖多个尺度。
+B07	OECD-FORD:1.6	related	多尺度基础研究文献可参照生物学科域，具体尺度由资产事实决定。
+C01	OECD-FORD:3	related	人类主体覆盖基础基因组和临床，医药活动也可用非人类模型。
+C02	NSFC:C04	related	非人类动物是常见学科研究对象，C02 同样含动物医学及生产。
+C03	NSFC:C02	related	植物对象跨植物学、农学、生态等专业。
+C04	NSFC:C01	related	真菌研究在微生物学有交集，C04 的分界判据为生物对象。
+C05	NSFC:C01	related	细菌被微生物学纳入，C05 只按对象界定。
+C06	NSFC:C01	related	古菌的对象索引可辅助微生物学检索。
+C07	NSFC:C01	related	部分原生生物研究可参考微生物学，其余需匹配具体对象。
+C08	NSFC:C01	related	病毒学可与微生物学关联，非细胞对象并不等于该申请学科。
+C09	OECD-FORD:1.6	related	跨类群资产可覆盖基础生物学；也可能属于生态或医药。
+D01	GB-T-13745:180	related	生物学条目包含描述及参考目标，目标轴横跨各学科。
+D02	OECD-FORD:1.6	related	机制研究贯穿生物学，科学问题类别独立于 FoRD。
+D03	ANZSRC-FOR:3102	related	预测常用计算生物学方法，预测目标也在医学及农业。
+D04	NSFC:H35	related	药理研究常涉及干预测量，D04 跨医药之外领域。
+D05	OECD-FORD:2.9	related	工业生物技术存在设计与优化目标。
+D06	ANZSRC-FOR:3102	related	计算生物学包含方法验证，D06 也覆盖实验和 Agent 评测。
+E01	GB-T-13745:180	overlaps	共享基础生命组成和机制，GB 生物学还含生态及计算，E01 对应其他学科的部分自然问题。
+E01	NSFC:C06	overlaps	遗传自然机制进入 E01，生物信息方法研究与 E06 邻接。
+E01	NSFC:C07	contains	通用细胞生物学的科学知识主体在 E01；疾病专用数据仍需按资产判定。
+E01	OECD-FORD:1.6	overlaps	对应自然机制部分；演化、生态和若干方法条目需按主题分流。
+E01	ANZSRC-FOR:31	overlaps	生物科学下位同时含生态、演化与计算生物学。
+E01	ANZSRC-FOR:3105	contains	遗传主题归自然遗传领域；专项育种或临床资产需要另判。
+E02	GB-T-13745:18044	contains	生态学是 E02 子范围，E02 还覆盖演化、分类及生物多样性。
+E02	NSFC:C03	contains	按生态知识主题理解，E02 另有宏观演化及分类。
+E02	OECD-FORD:1.5	overlaps	共有生物环境相互作用，纯地学超出 E02，演化和分类不由地学体系覆盖。
+E02	ANZSRC-FOR:3103	contains	生态主题是 E02 一部分，E02 还有演化与生物分类。
+E02	ANZSRC-FOR:41	overlaps	生物环境关系共有，纯物理环境研究或偏生产管理的资产另判。
+E03	GB-T-13745:310	overlaps	医学基础问题共享，与人体自然机制交界，不自动投影整个代码。
+E03	GB-T-13745:320	contains	临床医学专题落在健康领域，E03 还包括药学、公共卫生等。
+E03	NSFC:H02	contains	循环系统临床与病理主题与 E03 相容，范围宽于该资助领域。
+E03	OECD-FORD:3	overlaps	含医学健康范围；双方在基础医学和医学生物技术的划分依据有区别。
+E03	ANZSRC-FOR:32	overlaps	生物医学与临床交集显著，E03 还有独立的公共卫生范围。
+E04	GB-T-13745:230	contains	覆盖畜牧及动物健康，E04 同时有其余农林渔食内容。
+E04	GB-T-13745:240	overlaps	水产养殖研究重合，水生生物自然及生态研究依实际主题分流。
+E04	GB-T-13745:550	overlaps	食品成分、食品科学重合；通用生物制造性能和人群营养结局可能另归。
+E04	NSFC:C17	contains	家畜生产研究主题。
+E04	NSFC:C18	contains	动物健康及兽医主题。
+E04	NSFC:C19	overlaps	养殖和水产生产重合，水域自然生态不直接归入 E04。
+E04	NSFC:C20	contains	以食品科学专业知识主题作为子范围。
+E04	NSFC:C22	overlaps	覆盖牧草生产及草业，草地群落生态需 E02 对照。
+E04	OECD-FORD:4.2	contains	畜牧和乳制研究属于农业范围，E04 同时包含其他生产主题。
+E04	OECD-FORD:4.3	contains	兽医主题明确纳入 E04。
+E04	OECD-FORD:4	overlaps	农业兽医有交集，食品边界和专项生物工程优先级仍不同。
+E04	ANZSRC-FOR:30	overlaps	专业题域接近；正式 FoR 还将农业生物技术置于该分部，E04 需按应用主题及工程试验资产边界区分。
+E04	ANZSRC-FOR:3003	contains	畜牧生产对应农业应用主题。
+E04	ANZSRC-FOR:3005	overlaps	渔业生产部分共同，资源生态或环境监测需看发布指标。
+E04	ANZSRC-FOR:3006	contains	以食品科学主题为子集；人群结局另议。
+E04	ANZSRC-FOR:3007	overlaps	林业经营及林业科学交集，森林生态和碳评估可落 E02。
+E04	ANZSRC-FOR:3009	contains	兽医相符，E04 通用范围更广。
+E05	NSFC:C10	overlaps	通用组织构件和工程性能相交，成像方法及专项医疗的资产另行判断。
+E05	NSFC:C21	overlaps	生物技术与工程有交集，该资助类也含自然分子研究。
+E05	OECD-FORD:2.9	contains	面向通用制造的工业生物技术投影进入 E05，E05 另含分子与系统设计。
+E05	OECD-FORD:2.8	overlaps	工程构建或性能可相交，环境状态调查无需归工程。
+E06	GB-T-13745:1803930	overlaps	共同含计算方法，生物科学事实和生命科学实验工具在两边分界不同。
+E06	NSFC:T03	related	交叉资助领域可支持生命科研方法；用途和学科范围由申请体系界定。
+E06	OECD-FORD:1.2	overlaps	有计算方法重合，通用计算机研究在 E06 之外，实验方法在 1.2 之外。
+E06	ANZSRC-FOR:3102	overlaps	共同含生信和计算方法，E06 另含实验测量与工具评测。
+E06	ANZSRC-FOR:46	overlaps	只在生命科学方法的计算子范围重合；通用计算及生物实验方法分别超出彼此。
+E05	ANZSRC-FOR:3106	contains	以工业生物技术知识主题投影进入，E05 还涵盖通用人工系统设计；专项食品或健康资产仍按研究对象判断。
+E05	ANZSRC-FOR:4003	overlaps	通用生物医学器件、材料或仿生工程与 E05 交叉；以临床结局为主的验证候选 E03。

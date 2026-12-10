@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "conflicts": [
+    {
+      "id": "P02-C01",
+      "asset_ids": [
+        "02",
+        "16"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "自然遗传 / 农业生产 / 演化",
+      "finding": "两套资产含植物遗传信息，水稻图谱独立发布单元侧重结构和变异，G2F 明确以田间性状与环境组织。图谱论文的育种和驯化结果有独立归属的可能。",
+      "revision": "规则要求记录具体资产及其主要因变量或交付物；作物物种属性仅作证据之一。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-02",
+        "P02-SRC-02B",
+        "P02-SRC-02C",
+        "P02-SRC-16",
+        "P02-SRC-16B"
+      ]
+    },
+    {
+      "id": "P02-C02",
+      "asset_ids": [
+        "04",
+        "11",
+        "22"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "基础细胞 / 医药应用",
+      "finding": "结直肠癌病例研究和 MIMIC 的健康问题有明确来源。Tahoe 是药物诱发的癌细胞系分子表型图谱，原始发布强化药理邻类，但主条目以细胞状态读出为依据。",
+      "revision": "E03 判据区分病例、直接健康/疗效主题与人源模型中的通用细胞读出；有独立药效标签和目标边界时重审。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-04B",
+        "P02-SRC-04C",
+        "P02-SRC-11",
+        "P02-SRC-11B",
+        "P02-SRC-22"
+      ]
+    },
+    {
+      "id": "P02-C03",
+      "asset_ids": [
+        "09",
+        "14",
+        "20"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "工程构件验收 / 方法基准 / 基础测量",
+      "finding": "RFdiffusion 的验证单元和整篇论文的方法比较可给不同答案；ProteinGym 含测量值和方法验证；LAB-Bench 的主要测量对象是科研系统能力。",
+      "revision": "在 E05/E06 决策前填写 evaluation_target，至少区分生物现象、人工构件、测量/推断方法；按同一边界再判而不复制条目。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-09E",
+        "P02-SRC-09C",
+        "P02-SRC-14B",
+        "P02-SRC-14C",
+        "P02-SRC-20"
+      ]
+    },
+    {
+      "id": "P02-C04",
+      "asset_ids": [
+        "06",
+        "12",
+        "13",
+        "17",
+        "18"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "研究事实 / 技术示范 / 模型评测",
+      "finding": "10x 的固定厂商发布以技术展示为中心；HEST 配对图谱保留组织科学意义。GeoLifeCLEF 官方的任务说明提供评测级证据，TreeOfLife 需区分生物图像馆和派生测试包。",
+      "revision": "用任务说明、评分对象及发布文件名核验是否为方法级条目。对外发布图谱、配对数据、训练子集及成绩表可采用衍生关系。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-06",
+        "P02-SRC-06B",
+        "P02-SRC-12",
+        "P02-SRC-12C",
+        "P02-SRC-13",
+        "P02-SRC-17",
+        "P02-SRC-17B",
+        "P02-SRC-18E",
+        "P02-SRC-18B"
+      ]
+    },
+    {
+      "id": "P02-C05",
+      "asset_ids": [
+        "07",
+        "08",
+        "10"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "同主题 / 异证据形态",
+      "finding": "三个发布均描述蛋白质结构或动态，证据分别来自实验、预测和模拟。PDBj 目录 20240101 与 PDBe 公告的 as of Jan 2 需分别保存。",
+      "revision": "将 evidence_mode、release_identifier、snapshot_as_of、publisher_notice 精确区分并保留 provenance，避免将预测和模拟作为实测使用。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-07",
+        "P02-SRC-07D",
+        "P02-SRC-08G",
+        "P02-SRC-08C",
+        "P02-SRC-10"
+      ]
+    },
+    {
+      "id": "P02-C06",
+      "asset_ids": [
+        "15",
+        "21"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "跨尺度 / 多专业支持 / E00",
+      "finding": "PrimeKG 在多类对象中仍以精准医学为轴，PMC OA 的发布规则跨领域且以许可为边界。仅固定一个生命科学切片时应针对新边界重评是否进入 E00。",
+      "revision": "E00 要求列出两个不可约的领域、拆分会丢失的功能，以及发布管理单位；证据缺失独立进入待审核。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-15",
+        "P02-SRC-21"
+      ]
+    },
+    {
+      "id": "P02-C07",
+      "asset_ids": [
+        "24"
+      ],
+      "status": "source_identity_pending",
+      "boundary": "虚拟队列 v2 / 器官仿真 / 医学",
+      "finding": "找到与心衰和四腔模型匹配的 Zenodo DOI。版本接口仅有一条发布且 version 为空，revision=2 只是记录修订号，原报告引用无法回解析到 DOI。",
+      "revision": "核对原 GPT 指向的 DOI 和版本；目前 A–E 五项保留试判且主归属为空，临床背景、网格、仿真状态独列。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-24",
+        "P02-SRC-24B",
+        "P02-SRC-24C",
+        "P02-SRC-24D"
+      ]
+    },
+    {
+      "id": "P02-C08",
+      "asset_ids": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "status": "open_for_scientific_review",
+      "boundary": "畜牧 / 兽医 / 水产 / 林草 / 食品",
+      "finding": "E04 覆盖样本，但森林资源及草地利用与 E02 竞争，食品组成和人体摄入结局容易在不同资产层级混淆。现场、食物及动植物的主题需要显式标注。",
+      "revision": "下一轮让异领域评审独立复判；至少记录非人动物健康、人畜交叉终点、养殖 vs 野生种群、森林/草地管理 vs 群落、成分 vs 人群结局。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-25",
+        "P02-SRC-26H",
+        "P02-SRC-27D",
+        "P02-SRC-27J",
+        "P02-SRC-28E",
+        "P02-SRC-28F",
+        "P02-SRC-29",
+        "P02-SRC-23",
+        "P02-SRC-30"
+      ]
+    },
+    {
+      "id": "P02-C09",
+      "asset_ids": [
+        "11",
+        "14",
+        "18",
+        "21"
+      ],
+      "status": "source_matrix_pending",
+      "boundary": "独立分类统计 / GPT 交互矩阵",
+      "finding": "可访问的 GPT 正文支持部分逐例结果和汇总。交互组件缺失逐行表，无法指出两套矩阵的准确逐项分歧。",
+      "revision": "取得原始矩阵后按资产身份、方案、首选类别、竞争列表和情况进行外连接逐项比对，再复算汇总。",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-11",
+        "P02-SRC-11B",
+        "P02-SRC-14B",
+        "P02-SRC-14C",
+        "P02-SRC-18E",
+        "P02-SRC-18B",
+        "P02-SRC-21"
+      ]
+    }
+  ]
+}

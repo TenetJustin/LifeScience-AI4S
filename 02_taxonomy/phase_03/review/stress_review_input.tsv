@@ -1,0 +1,30 @@
+case_id	a_primary	e_primary	other_a	other_e	status	change_type	judgment
+P03-01	A01.01.01	E01.01.01.01			supported_public_metadata	same	RefSeq GCF_009914755.1 命名和版本已验证；其主要交付是参考组装。人类样本不决定临床归属。
+P03-02	A01.01.02	E01.01.01.02	A08.01.01	E04.01.01.01	scope_confirmed	boundary	报告把范围收窄为参考组装和图谱，解决主归属；育种性状和驯化分析作为独立资产，不能继承相同归类。
+P03-03	A12.04.02	E02.02.02.02	A01.01	E01.01.01	scope_confirmed	boundary	固定群落功能及丰度关联，不把微生物目录单独当群落。A12 独立后 A 侧提高专业直达，E 仍需记录生态与基因组边界。
+P03-04	A07.02.02	E03.01.02.02	A03.01.02	E01.05.01.02	primary_with_reference	rule	发布围绕结直肠癌患者的微环境，病种优先。细胞类型解析是可追溯的参见，脱离病种且独立发布才触发新归类。
+P03-05	A01.01	E01.01.01	A10.04.01	E06.03.01.01	competition_remaining	boundary	页面支持参考序列语料；父级合理，因为完整仓库未限制为单一参考种类。若交付固定为训练或模型基准，需登记区别，分类规则未消除 P02 竞争。
+P03-06	A01.04	E01.02.01	A10.04.02	E06.03.01.02	conditional_subset	boundary	Phase 03 从训练资源集合改为调控专题。作者说明证明调控主题存在，独立专题的准确清单和发布号仍待核，原 P02 竞争保持。
+P03-07	A02.03	E01.04.01			supported_public_metadata	version	固定 PDBj 20240101；发布含单体等不同结构条目。目录码与 PDBe 公告日期分开。父级比单一叶子更可复核。
+P03-08	A02.03.01	E01.04.01.01	A02.03.02	E01.04.01.02	supported_public_metadata	version	EMBL-EBI 目录中 UP000005640 v6 以人类蛋白为单位；仅核对指定人类参考蛋白组预测单元，不能推至复合体库。
+P03-09	A09.02.03	E05.01.01	A10.04.02	E06.03.01.02	conditional_subset	boundary	对研究所述构件实证数据，项目可记录工程性能主归；生成算法的模型评测不同。未发现此研究子集合的统一数据号。
+P03-10	A02.03.03	E01.04.02	A10.03.01	E06.02.02.01	supported_public_metadata	same	INSERM ATLAS 描述蛋白质轨迹，构象动态为科学主题。建模方法只有成为工作评价对象时另归。
+P03-11	A03.02.03	E01.05.02.04	A13.02.03	E03.04.02.03	competition_remaining	rule	药物引发的人源细胞分子响应支持非遗传扰动；发布有关药理响应。病例疗效另设资产阈值，不能只靠 L4 深度消除竞争。
+P03-12	A03.04.01	E01.06.02.01	A10.02.03	E06.02.01.03	competition_remaining	boundary	固定空间表达与切片的配对图谱支持组织科学；其方法基准和评分文件需单独定位。合并发布的双用途仍需标识。
+P03-13	A10.01.01	E06.01.01.01	A03.01.02	E01.05.01.02	scope_confirmed	boundary	10x 固定厂商发布是 Multiome 技术示范，细胞状态是次级用途。ARC 2.0.0 仅为分析软件版本。
+P03-14	A02.02.01	E01.03.01.01	A10.04.02	E06.03.01.02	conditional_subset	boundary	DMS 观察子样支持蛋白功能，项目还发布评测协议和模型成绩；确切发版及 indel/substitution 切片待记录。
+P03-15	A07	E03	A10.06.01	E06.04.01.01	supported_public_metadata	rule	PrimeKG 发布立足精准医学，数据形式是图谱。范围横跨疾病、药物及表型。允许医学领域分支节点的经说明首选。
+P03-16	A08.01.03	E04.02.01.02	A01.03.02|A06.03.01	E01.01.03.02|E02.03.01.02	primary_with_reference	rule	固定 CyVerse 2018 年玉米试验是田间性状；科学配对要求保留遗传和环境参见，但主归属可依生产场景落定。
+P03-17	A06.01.01	E02.01.01.01	A10.04.02	E06.03.01.02	competition_remaining	boundary	带物种分类标签的发布库支持分类鉴定；BioCLIP 训练/划分或独立方法成绩以另一个发布单元复验。
+P03-18	A10.04.02	E06.03.01.02	A06.03.03	E02.02.01.03	revision_proposed	boundary	官方 GeoLifeCLEF 2024 是物种分布预测竞赛，给定主办方任务和评估对象，应走方法。若指定独立出现数据，保留 GPT 的生态路径。
+P03-19	A12.01.02	E01.10.01.02	A10.05.02	E06.03.02.02	conditional_subset	boundary	独立微生物领域解决基本读出归属；作者论文报道生长测量与自动化能力。限定实验读出时留基础路径，平台能力另编。
+P03-20	A10.05.01	E06.03.02.01	A10.04.02	E06.03.01.02	revision_proposed	rule	基准评价模型在科研工作任务中的推断与作答能力。主归科研 Agent/研究推理；一般模型能力另作参见。题录可证明基准目标，不能推定每道题都运行外部工具。
+P03-21	A00.01.02	E00.01.02			conditional_subset	boundary	Phase 02 的 PMC OA 为滚动跨学科许可汇编，Phase 03 改成综合生命科学语料。须有生命科学过滤、边界及不可拆理由，逐篇许可另验。
+P03-22	A07.08.03	E03.03.02.03	A07.07.02	E03.03.01.02	supported_public_metadata	same	PhysioNet v3.1 整体跨住院发病、临床和 ICU。仅 ICU 子单元才以重症主题为主，受控数据未打开。
+P03-23	A14.01.01	E04.06.01.01	A07.09	E03.05	supported_public_metadata	rule	USDA SR Legacy 终版发布食品成分，人体营养健康是用途关系；A14 独立后专业范围更清晰。
+P03-24			A07.04.01|A04.01	E03.02.01.01|E01.07.01	pending_identity	version	Zenodo 3890034 与心衰四腔网格匹配。版本历史仅一条，版本字段为空；期刊与题名检索未把原称 v2 绑定到该 DOI。保留候选及参见。
+P03-25	A03.03.02	E01.06.01.02	A03.03.04	E01.06.01.04	supported_public_metadata	same	EMBL-EBI E-MTAB-6967 描述小鼠全胚时间序列。按全胚发育。独立器官发生只在可定位器官子资产时优先。
+P03-26	A08.07.03	E04.03.02.02	A06.03.01	E02.02.01.01	supported_public_metadata	version	具体存档 10.5281/zenodo.14043031 为 2024-11-06 的 4.66 assessment-only。以渔业资源评估作主轴，天然种群动态仍有参见价值。
+P03-27	A06.01.03	E02.01.01.03	A05.01	E01.07.03	supported_public_metadata	version	发布方将 TRY 版本 7 定义为植物性状集合，跨植物的功能性状和多样性可挂参考主题。具体生理机制和生态因果需要另给资产范围。
+P03-28	A08.06.01	E04.04.01.01	A07.03	E03.01.03	portal_scope_only	boundary	官方 WAHIS 是动物健康信息入口，指定专题没有固定导出、地区/时间口径和记录号。动物疫情目录候选可保留，实例首选待冻结。
+P03-29	A14.02.01	E04.06.02.01	A12.01	E01.10.01	program_scope_only	boundary	FDA 描述 GenomeTrakr 食源监测网络。只有来源明确限定为食品且有固定查询结果的子集才套用路径，不能以整个网络代替该资产。

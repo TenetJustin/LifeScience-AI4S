@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifeScience-AI4S · 双轨分类树</title>
+<style>
+:root { color-scheme: light; --ink:#142b25; --muted:#536760; --line:#d6e0d9; --paper:#fff; --canvas:#f3f7f2; --accent:#16705d; --soft:#e4f1e8; --warn:#79501a; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--canvas); font:15px/1.55 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif; }
+button,input { font:inherit; }
+button { cursor:pointer; }
+header { padding:2.2rem max(5vw,1rem) 1.4rem; background:#103c31; color:#fff; }
+.brand { font:600 .8rem/1.4 system-ui,sans-serif; letter-spacing:.12em; color:#b5e2cb; }
+h1 { font-size:clamp(1.6rem,4vw,2.4rem); font-weight:660; line-height:1.18; margin:.3rem 0 .65rem; }
+header p { margin:0; color:#ddf0e6; }
+main { max-width:1440px; margin:auto; padding:1.3rem clamp(1rem,3vw,2rem) 2rem; }
+.controls { display:flex; gap:.8rem 1.25rem; flex-wrap:wrap; align-items:end; margin:0 0 1rem; }
+.track { border:1px solid #bccdc2; background:#fff; border-radius:.55rem; display:inline-flex; overflow:hidden; }
+.track button { font-weight:650; border:0; padding:.52rem .72rem; background:#fff; color:var(--ink); }
+.track button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+.search { display:grid; gap:.22rem; flex:1 1 18rem; }
+.search input { border:1px solid #bccdc2; background:#fff; color:var(--ink); border-radius:.55rem; padding:.5rem .75rem; min-width:10rem; }
+.actions { display:flex; gap:.45rem; }
+.actions button, .jump { border:1px solid #a9c5b8; background:#fff; color:#13594a; border-radius:.48rem; padding:.42rem .64rem; }
+button:focus-visible,input:focus-visible { outline:3px solid #ba703b; outline-offset:2px; }
+.layout { display:grid; grid-template-columns:minmax(19rem,1fr) minmax(22rem,1.22fr); gap:1rem; align-items:start; }
+.panel { background:var(--paper); border:1px solid var(--line); border-radius:.75rem; }
+nav h2 { margin:.95rem 1.1rem .2rem; font-size:1.05rem; }
+#summary { margin:0 1.1rem; color:var(--muted); min-height:1.5em; }
+#explorer { padding:.55rem .6rem 1.05rem; max-height:67vh; overflow:auto; }
+ul.tree { margin:0; padding-left:.85rem; list-style:none; }
+li > .row { display:flex; align-items:start; gap:.2rem; }
+.row .expander { color:var(--accent); background:transparent; border:0; flex:0 0 1.6rem; min-height:2rem; border-radius:.35rem; grid-row:1; padding:.1rem; }
+.row .expander:disabled { color:#7e9189; cursor:default; }
+.row .node { color:var(--ink); border:0; background:transparent; text-align:left; width:100%; padding:.27rem .42rem; border-radius:.35rem; overflow-wrap:anywhere; }
+.row .node:hover,.row .expander:hover:not(:disabled) { background:#f2f7f3; }
+.row .node[aria-current="true"] { background:var(--soft); color:#0c5746; font-weight:680; }
+.code { font:600 .74rem/1.5 ui-monospace,monospace; color:var(--muted); margin-right:.35rem; }
+.detail { padding:1.05rem 1.22rem; overflow-wrap:anywhere; }
+#path { color:var(--muted); font-size:.82rem; margin:.25rem 0; }
+.detail h2 { font-size:1.35rem; margin:.1rem 0; }
+.subtitle { color:var(--muted); margin:0 0 .8rem; }
+.detail h3 { font-size:.9rem; margin:1rem 0 .2rem; }
+.detail p { margin:.18rem 0 .6rem; }
+.state { color:var(--warn); border-left:3px solid #cfa76d; background:#fcf6eb; padding:.48rem .66rem; }
+#maps { display:grid; gap:.5rem; margin:.45rem 0 0; padding:0; list-style:none; }
+#maps li { border:1px solid var(--line); border-radius:.45rem; padding:.5rem; }
+#maps li p { margin:.25rem 0 0; font-size:.85rem; }
+footer { color:var(--muted); padding-top:1rem; font-size:.83rem; }
+@media(max-width:850px) { .layout { grid-template-columns:1fr; } #explorer { max-height:48vh; } }
+@media(max-width:480px) { .track { width:100%; } .track button { flex:1; } ul.tree { padding-left:.5rem; } }
+</style>
+</head>
+<body>
+<header>
+<div class="brand">LIFESCIENCE–AI4S</div>
+<h1>生命科学双轨分类树</h1>
+<p>Phase 03 V1.0 研究基线 · Codex 独立复核 · 科学签核待定</p>
+</header>
+<main>
+<div class="controls">
+<div class="track" aria-label="分类体系">
+<button type="button" data-track="A" aria-pressed="true">A · 传统学科</button>
+<button type="button" data-track="E" aria-pressed="false">E · 分层领域</button>
+</div>
+<label class="search">检索节点<input id="search" type="search" placeholder="输入中文、英文、别名或编号"></label>
+<div class="actions"><button id="expand" type="button">展开全部</button><button id="collapse" type="button">收起全部</button></div>
+</div>
+<div class="layout">
+<nav class="panel" aria-label="分类树">
+<h2 id="treeTitle">方案 A</h2><p id="summary" aria-live="polite"></p><div id="explorer"></div>
+</nav>
+<section class="panel detail" aria-labelledby="title">
+<p id="path"></p><h2 id="title">生命科学</h2><p class="subtitle" id="english"></p>
+<p class="state" id="status"></p>
+<h3>GPT 基线定义</h3><p id="definition"></p>
+<h3>Codex 审查范围</h3><p id="includes"></p><p id="excludes"></p>
+<h3>权威来源锚点</h3><p id="authorities"></p>
+<h3>跨轨映射</h3><ul id="maps"></ul>
+</section>
+</div>
+<footer>研究编号用于资料定位。带条件的语义映射须结合两轨适用范围复核。</footer>
+</main>
+<script id="data" type="application/json">__EXPLORER_DATA__</script>
+<script>
+'use strict';
+const data = JSON.parse(document.getElementById('data').textContent);
+const byId = data.nodes;
+const children = data.children;
+const refs = data.mappingIndex;
+const state = { track:'A', selected:'A-ROOT', query:'', opened:{ A:new Set(['A-ROOT']), E:new Set(['E-ROOT']) } };
+const $ = id => document.getElementById(id);
+const relations = { equivalent:'有条件同范围', broader_than:'当前节点较宽', narrower_than:'当前节点较窄', overlaps:'部分重叠', related:'相关' };
+const statuses = {
+ independently_drafted_node_definition:'已起草独立定义，等待科学签核',
+ research_source_definition_pending_scientific_signoff:'源报告定义，等待科学签核',
+ combined_scope_draft_pending_review:'汇组定义草案，合并范围待签核',
+ cross_track_scope_draft_pending_review:'跨轨范围草案，节点级权威定义待复核',
+};
+function element(tag, className, label) {
+ const el = document.createElement(tag);
+ if (className) el.className = className;
+ if (label) el.textContent = label;
+ return el;
+}
+function track(id, selected) {
+ state.track = id;
+ state.selected = selected || id + '-ROOT';
+ state.query = '';
+ $('search').value = '';
+ for (let p = byId[state.selected].parent; p; p = byId[p].parent) state.opened[id].add(p);
+ refresh();
+}
+function detail() {
+ const n = byId[state.selected];
+ $('path').textContent = n.path;
+ $('title').textContent = n.id + '  ' + n.zh;
+ $('english').textContent = n.en;
+ $('status').textContent = (statuses[n.status] || n.status) + (n.issues.length ? ' · 冲突 ' + n.issues.join('、') : '');
+ $('definition').textContent = n.definition;
+ $('includes').textContent = n.include ? '收录 ' + n.include : '收录范围见原研究节点。';
+ $('excludes').textContent = n.exclude ? '排除 ' + n.exclude : '排除范围见原研究节点。';
+ $('authorities').textContent = n.authority.length ? n.authority.join(' · ') : '本节点暂无独立权威锚点。';
+ const links = (refs[n.id] || []).map(m => {
+   const row = element('li');
+   const b = element('button','jump',m.other + '  ' + byId[m.other].zh);
+   b.type='button';
+   b.addEventListener('click', () => track(byId[m.other].track,m.other));
+   row.append(b,element('p','', (relations[m.relation] || '范围待确认') + ' · ' + m.reason));
+   return row;
+ });
+ $('maps').replaceChildren(...(links.length ? links : [element('li','','本节点暂无末端映射记录。')]));
+}
+function refresh() {
+ const q = state.query;
+ const matches = new Set(), visible = new Set();
+ for (const n of Object.values(byId)) {
+   if (n.track !== state.track || !q) continue;
+   if (![n.id,n.zh,n.en,...n.aliases].join(' ').toLowerCase().includes(q)) continue;
+   matches.add(n.id);
+   for (let k=n.id; k; k=byId[k].parent) visible.add(k);
+ }
+ const opened = state.opened[state.track];
+ const root = state.track + '-ROOT';
+ const previousFocus = document.activeElement?.dataset.focusKey;
+ function branch(id) {
+   const n=byId[id], li=element('li'), row=element('div','row');
+   const nested=(children[id] || []).filter(child => !q || visible.has(child));
+   const expanded=q ? nested.length>0 : opened.has(id) && nested.length>0;
+   const exp=element('button','expander',nested.length ? (expanded?'▾':'▸'):'·');
+   exp.type='button';
+   exp.dataset.focusKey='expand-'+id;
+   if (nested.length) {
+     exp.setAttribute('aria-expanded',String(expanded));
+     exp.setAttribute('aria-label',(expanded?'收起 ':'展开 ')+n.zh);
+     exp.addEventListener('click',() => { if (q) return; opened.has(id)?opened.delete(id):opened.add(id); refresh(); });
+     if (q) exp.disabled=true;
+   } else exp.disabled=true;
+   const node=element('button','node');
+   node.type='button';
+   node.dataset.focusKey='node-'+id;
+   node.append(element('span','code',id),document.createTextNode(n.zh));
+   if (id===state.selected) node.setAttribute('aria-current','true');
+   node.addEventListener('click',() => { state.selected=id; refresh(); });
+   row.append(exp,node); li.append(row);
+   if (expanded) {
+      const items=element('ul','tree');
+      for (const child of nested) items.append(branch(child));
+      li.append(items);
+   }
+   return li;
+ }
+ const tree=element('ul','tree');
+ if (q && !matches.size) tree.append(element('li','','没有符合条件的节点。'));
+ else tree.append(branch(root));
+ $('explorer').replaceChildren(tree);
+ $('treeTitle').textContent='方案 '+state.track;
+ $('summary').textContent=q ? matches.size+' 个匹配节点' : data.count[state.track]+' 个节点';
+ for (const b of document.querySelectorAll('[data-track]')) b.setAttribute('aria-pressed', String(b.dataset.track===state.track));
+ $('expand').disabled=Boolean(q);
+ $('collapse').disabled=Boolean(q);
+ if (previousFocus) document.querySelector('[data-focus-key="'+previousFocus+'"]')?.focus();
+ detail();
+}
+for (const b of document.querySelectorAll('[data-track]')) b.addEventListener('click',()=>track(b.dataset.track));
+$('search').addEventListener('input',e=>{state.query=e.currentTarget.value.trim().toLowerCase();refresh();});
+$('expand').addEventListener('click',()=>{state.opened[state.track]=new Set(Object.keys(children).filter(id=>byId[id]?.track===state.track));refresh();});
+$('collapse').addEventListener('click',()=>{state.opened[state.track]=new Set([state.track+'-ROOT']);refresh();});
+refresh();
+</script>
+</body>
+</html>

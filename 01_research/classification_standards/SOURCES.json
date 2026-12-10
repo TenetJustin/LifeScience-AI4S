@@ -1,0 +1,873 @@
+{
+  "schema_version": 1,
+  "systems": [
+    {
+      "id": "GB-T-13745",
+      "title": "学科分类与代码",
+      "publisher": "国家市场监督管理总局 / 国家标准化管理委员会",
+      "version": "GB/T 13745-2009",
+      "version_basis": "GB-2009 标准登记页及 GB-ONLINE 封面",
+      "scope": "已归档国家标准委 105 页官方预览，含页 99、100 的两份修改单。目视核对 62 个一级代码和生物学等节选。两份修改单 22 条动作独立核验，基础表未做全量合并。",
+      "coverage": "partial_normalization",
+      "publication_date": "2009-05-06",
+      "effective_date": "2009-11-01",
+      "last_review_date": "2025-03-27",
+      "last_review_conclusion": "继续有效",
+      "amendments_listed": [
+        "第1号修改单",
+        "第2号修改单"
+      ],
+      "amendment_dates": [
+        {
+          "evidence_id": "GB-AMENDMENT-1",
+          "approved_on": "2011-12-29",
+          "effective_on": "2012-03-01"
+        },
+        {
+          "evidence_id": "GB-AMENDMENT-2",
+          "approved_on": "2016-07-25",
+          "effective_on": "2016-07-30"
+        }
+      ],
+      "classification_type": "discipline_standard",
+      "evidence_ids": [
+        "GB-2009",
+        "GB-1992",
+        "GB-ONLINE",
+        "GB-DOWNLOAD",
+        "GB-PREVIEW-01",
+        "GB-PREVIEW-02",
+        "GB-PREVIEW-03",
+        "GB-PREVIEW-04",
+        "GB-PREVIEW-05",
+        "GB-PREVIEW-06",
+        "GB-PREVIEW-07",
+        "GB-PREVIEW-08",
+        "GB-PREVIEW-09",
+        "GB-PREVIEW-10",
+        "GB-PREVIEW-11",
+        "GB-PREVIEW-12",
+        "GB-PREVIEW-13",
+        "GB-PREVIEW-14",
+        "GB-PREVIEW-15",
+        "GB-PREVIEW-16",
+        "GB-PREVIEW-17",
+        "GB-PREVIEW-18",
+        "GB-PREVIEW-19",
+        "GB-PREVIEW-20",
+        "GB-PREVIEW-21",
+        "GB-PREVIEW-22",
+        "GB-PREVIEW-23",
+        "GB-PREVIEW-24",
+        "GB-PREVIEW-25",
+        "GB-PREVIEW-26",
+        "GB-CATALOG",
+        "GB-PUBLIC-NOTICE-INDEX",
+        "GB-AMENDMENT-1",
+        "GB-AMENDMENT-2"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "GB-FULL",
+          "request_url": "https://openstd.samr.gov.cn/bzgk/std/showGb?type=online&hcno=4C13F521FD6ECB6E5EC026FCD779986E&request_locale=zh_CN",
+          "attempts": [
+            {
+              "status": "content_mismatch",
+              "http_status": 200,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C13F521FD6ECB6E5EC026FCD779986E&refer=outter",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        },
+        {
+          "id": "GB-CAS-PDF",
+          "request_url": "https://www.hf.cas.cn/lmjx/glbm/kyghc/kyc_kyghc/tzgg/202411/W020241106519160773137.pdf",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 404,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.hf.cas.cn/lmjx/glbm/kyghc/kyc_kyghc/tzgg/202411/W020241106519160773137.pdf",
+              "run_log": "12_logs/codex_execution/acquisition/gpt-review-sources.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NSFC",
+      "title": "国家自然科学基金申请代码",
+      "publisher": "国家自然科学基金委员会",
+      "version": "2026",
+      "version_basis": "NSFC-GUIDE-2026 年度指南与官方代码索引",
+      "scope": "9 个科学部 27 张官方原图全部归档并做双遍 OCR；目视核验 C01–C22、H01–H35、T01–T05 和部分子代码。",
+      "coverage": "partial_normalization",
+      "classification_type": "funder_project_classification",
+      "evidence_ids": [
+        "NSFC-2026",
+        "NSFC-A",
+        "NSFC-B",
+        "NSFC-C",
+        "NSFC-D",
+        "NSFC-E",
+        "NSFC-F",
+        "NSFC-G",
+        "NSFC-H",
+        "NSFC-T",
+        "NSFC-A-01",
+        "NSFC-A-02",
+        "NSFC-A-03",
+        "NSFC-A-04",
+        "NSFC-B-01",
+        "NSFC-B-02",
+        "NSFC-C-01",
+        "NSFC-C-02",
+        "NSFC-C-03",
+        "NSFC-C-04",
+        "NSFC-D-01",
+        "NSFC-D-02",
+        "NSFC-E-01",
+        "NSFC-E-02",
+        "NSFC-E-03",
+        "NSFC-F-01",
+        "NSFC-F-02",
+        "NSFC-G-01",
+        "NSFC-G-02",
+        "NSFC-H-01",
+        "NSFC-H-02",
+        "NSFC-H-03",
+        "NSFC-H-04",
+        "NSFC-H-05",
+        "NSFC-H-06",
+        "NSFC-H-07",
+        "NSFC-T-01",
+        "NSFC-GUIDE-2026"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "NSFC-GUIDE",
+          "request_url": "https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html",
+          "attempts": [
+            {
+              "status": "content_mismatch",
+              "http_status": 200,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CLC",
+      "title": "中国图书馆分类法",
+      "publisher": "国家图书馆出版社",
+      "version": "第五版（2010）",
+      "version_basis": "CLC-REV5-PDF §3.1 与参考文献 [1]。当前最新版状态待核验。",
+      "scope": "已归档出版机构作者述要、大学馆第五版简表和日本国立国会图书馆 ISBN 书目。复旦详表 PDF 元数据为 2005 年，版次未明。第五版原版正式详表尚缺。 经期刊引文找到国家图书馆历史电子版精确地址，现站不通，Wayback 有索引但三次回放返回 503。",
+      "coverage": "partial_normalization",
+      "isbn": "9787501343935",
+      "publication_date_basis": "原作者述要写 2010 年 8 月，日本国立国会图书馆书目写 2010.9，保留来源口径。",
+      "classification_type": "library_classification",
+      "evidence_ids": [
+        "CLC-PUBLISHER",
+        "CLC-REV5",
+        "CLC-REV5-PDF",
+        "CLC-REV4",
+        "CLC-FUDAN",
+        "CLC-SSPU",
+        "CLC-FUDAN-DETAILED-COPY",
+        "CLC-ISBN-LOC",
+        "CLC-ISBN-OPENLIBRARY",
+        "CLC-ISBN-NDL",
+        "CLC-ISBN-NLC-PUBLISHER",
+        "CLC-NDL-BOOK-RECORD",
+        "CLC-CLSS-PUBLICATION",
+        "CLC-CLSS-PDF",
+        "CLC-NLC-WAYBACK-INDEX"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "CLC-OPAC",
+          "request_url": "https://opac.nlc.cn/F/?func=find-b&find_code=WTI&request=%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://opac.nlc.cn/F/?func=find-b&find_code=WTI&request=%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-FIND",
+          "request_url": "https://find.nlc.cn/search/doSearch?query=%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://find.nlc.cn/search/doSearch?query=%E4%B8%AD%E5%9B%BD%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%88%86%E7%B1%BB%E6%B3%95",
+              "run_log": "12_logs/codex_execution/acquisition/alternate-official.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-FUDAN-PDF",
+          "request_url": "https://library.fudan.edu.cn/_upload/article/files/ef/d3/309cec784f3696f371aef1330250/bbcb6948-fcbf-42e6-8edb-457e3f3fa79a.pdf",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 502,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://library.fudan.edu.cn/_upload/article/files/ef/d3/309cec784f3696f371aef1330250/bbcb6948-fcbf-42e6-8edb-457e3f3fa79a.pdf",
+              "run_log": "12_logs/codex_execution/acquisition/gpt-linked-tables.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-REFERENCE-THESAURUS-WEB",
+          "request_url": "https://cct.nlc.gov.cn/",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://cct.nlc.gov.cn/",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-priority-retrieval.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-ISBN-NLC",
+          "request_url": "https://opac.nlc.cn/F/?func=find-b&find_code=ISB&request=9787501343935",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://opac.nlc.cn/F/?func=find-b&find_code=ISB&request=9787501343935",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-exact-edition-links.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-NLC-LEGACY-WEB",
+          "request_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-clc-cited-web.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-NLC-ALTERNATE-WEB",
+          "request_url": "https://clc.nlc.cn/ztfdzbweb.jsp",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://clc.nlc.cn/ztfdzbweb.jsp",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-clc-cited-web.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-NLC-WAYBACK-WEB",
+          "request_url": "https://web.archive.org/web/20130721000039id_/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://web.archive.org/web/20130721000039id_/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-clc-web-archive.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-NLC-WAYBACK-REPLAY",
+          "request_url": "https://web.archive.org/web/20130721000039/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://web.archive.org/web/20130721000039/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-clc-archive-replay.json"
+            }
+          ]
+        },
+        {
+          "id": "CLC-NLC-WAYBACK-NOPORT",
+          "request_url": "https://web.archive.org/web/20130721000039id_/http://clc.nlc.gov.cn/ztfdzbweb.jsp",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://web.archive.org/web/20130721000039id_/http://clc.nlc.gov.cn/ztfdzbweb.jsp",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-clc-archive-replay.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OECD-FORD",
+      "title": "Frascati Manual 2015 — Fields of R&D classification",
+      "publisher": "OECD",
+      "version": "Frascati Manual 2015",
+      "version_basis": "FORD-2015 PDF 封面与 Table 2.2",
+      "scope": "表 2.2 全部两级分类。",
+      "coverage": "normalized",
+      "doi": "10.1787/9789264239012-en",
+      "classification_type": "research_statistics_classification",
+      "evidence_ids": [
+        "FORD-2015"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "OECD-FOS",
+      "title": "Revised Field of Science and Technology Classification",
+      "publisher": "OECD",
+      "version": "DSTI/EAS/STP/NESTI(2006)19/FINAL",
+      "version_basis": "FOS-2007 PDF 首页文号与日期",
+      "scope": "Annex 1 两级代码与名称。细项说明保留在 PDF 中。",
+      "coverage": "normalized",
+      "document_date": "2007-02-26",
+      "classification_type": "research_statistics_classification",
+      "evidence_ids": [
+        "FOS-2007"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "WOS-CATEGORIES",
+      "title": "Web of Science Core Collection Subject Categories",
+      "publisher": "Clarivate",
+      "version": null,
+      "version_basis": "官方文章 27505726032017 的 updated_at 属于页面修订时间",
+      "scope": "官方文章内全部表格分类名。",
+      "coverage": "normalized",
+      "source_updated_at": "2026-08-27T17:09:42Z",
+      "classification_type": "bibliographic_classification",
+      "evidence_ids": [
+        "WOS-CATEGORIES"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "WOS-AREAS",
+      "title": "Web of Science Research Areas",
+      "publisher": "Clarivate",
+      "version": null,
+      "version_basis": "官方文章 38543541713169 的 updated_at 属于页面修订时间",
+      "scope": "官方页面五个领域与表格条目，按表列保留父子结构。",
+      "coverage": "normalized",
+      "source_updated_at": "2026-08-27T16:13:39Z",
+      "classification_type": "bibliographic_classification",
+      "evidence_ids": [
+        "WOS-AREAS"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "SCOPUS-ASJC",
+      "title": "All Science Journal Classification",
+      "publisher": "Elsevier",
+      "version": null,
+      "version_basis": "出版社网页更新日期与 Wayback 快照时间可核验。现行数字代码表版本未核验。",
+      "scope": "已取得 Elsevier 15181 数字表的 Wayback 官方网页快照，结构化完整网页表。出版社当前工作簿与数字表直连受阻。",
+      "coverage": "historical_publisher_table_normalized",
+      "classification_type": "bibliographic_classification",
+      "evidence_ids": [
+        "ASJC-SUPPORT",
+        "ASJC-PUBLISHER-OVERVIEW",
+        "ASJC-HISTORICAL-COPY",
+        "ASJC-WAYBACK-15181"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "ASJC-DEV",
+          "request_url": "https://dev.elsevier.com/sc_subject_areas.html",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://dev.elsevier.com/sc_subject_areas.html",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-API",
+          "request_url": "https://api.elsevier.com/content/subject/scopus",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://api.elsevier.com/content/subject/scopus",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-SOURCES",
+          "request_url": "https://www.elsevier.com/products/scopus/content",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://www.elsevier.com/products/scopus/content",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-HANDBOOK",
+          "request_url": "https://www.sciencedirect.com/science/article/pii/B9780323913119150066",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://www.sciencedirect.com/science/article/pii/B9780323913119150066",
+              "run_log": "12_logs/codex_execution/acquisition/editorial-sources.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-PUBLISHER-NUMERIC",
+          "request_url": "https://www.elsevier.support/scopus/answer/all-science-journal-classification-codes-asjc",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 404,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.elsevier.support/scopus/answer/all-science-journal-classification-codes-asjc",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-priority-retrieval.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-PUBLISHER-NUMERIC-ALT",
+          "request_url": "https://www.elsevier.support/scopus/answer/what-is-the-complete-list-of-scopus-subject-areas-and-all-science-journal-classification-codes-asjc",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 404,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.elsevier.support/scopus/answer/what-is-the-complete-list-of-scopus-subject-areas-and-all-science-journal-classification-codes-asjc",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-priority-retrieval.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-LEGACY-NUMERIC",
+          "request_url": "https://service.elsevier.com/app/answers/detail/a_id/12314/supporthub/scopus/",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://service.elsevier.com/app/answers/detail/a_id/12314/supporthub/scopus/",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-priority-retrieval.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-WAYBACK-NUMERIC",
+          "request_url": "https://web.archive.org/web/20210301124134id_/https://service.elsevier.com/app/answers/detail/a_id/12314/supporthub/scopus/",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 503,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://web.archive.org/web/20210301124134id_/https://service.elsevier.com/app/answers/detail/a_id/12314/supporthub/scopus/",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-priority-retrieval.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-PUBLISHER-XLSX",
+          "request_url": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/SciVal/ASJC1.xlsx",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/SciVal/ASJC1.xlsx",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-exact-edition-links.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-PUBLISHER-XLSX-DOC",
+          "request_url": "https://www.elsevier.support/scival/answer/what-is-the-complete-list-of-asjc-subject-areas-in-scopus",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 404,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.elsevier.support/scival/answer/what-is-the-complete-list-of-asjc-subject-areas-in-scopus",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-exact-edition-links.json"
+            }
+          ]
+        },
+        {
+          "id": "ASJC-LEGACY-15181",
+          "request_url": "https://service.elsevier.com/app/answers/detail/a_id/15181/supporthub/scopus/",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 0,
+              "curl_exit": 56,
+              "error": "curl: (56) CONNECT tunnel failed, response 403",
+              "effective_url": "https://service.elsevier.com/app/answers/detail/a_id/15181/supporthub/scopus/",
+              "run_log": "12_logs/codex_execution/acquisition/phase01-exact-edition-links.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SCOPUS-SUBJAREA",
+      "title": "Scopus subject area search fields",
+      "publisher": "Elsevier",
+      "version": null,
+      "version_basis": "官方支持文档网页快照",
+      "scope": "官方支持页中 SUBJAREA 四字母检索字段。",
+      "coverage": "normalized",
+      "classification_type": "bibliographic_search_field",
+      "evidence_ids": [
+        "SCOPUS-SUBJAREA"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "MESH",
+      "title": "Medical Subject Headings",
+      "publisher": "U.S. National Library of Medicine",
+      "version": null,
+      "version_basis": "NLM 年度 XML 文件、DTD 和官方下载目录",
+      "scope": "2026、2027 Descriptor XML 中的描述符和 TreeNumber。",
+      "coverage": "normalized",
+      "classification_type": "controlled_vocabulary",
+      "evidence_ids": [
+        "MESH-ACCESS",
+        "MESH-LIST",
+        "MESH-2026",
+        "MESH-2027-DTD",
+        "MESH-2027",
+        "MESH-NEWS",
+        "MESH-TREE-DOCS"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "MESH-2027-GZ",
+          "request_url": "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2027.gz",
+          "attempts": [
+            {
+              "status": "content_mismatch",
+              "http_status": 200,
+              "curl_exit": 0,
+              "error": null,
+              "effective_url": "https://www.nlm.nih.gov/admin/bad_url.html",
+              "run_log": "12_logs/codex_execution/acquisition/official-initial.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EDAM",
+      "title": "EDAM ontology",
+      "publisher": "EDAM ontology project / EMBL-EBI OLS",
+      "version": "1.25-20260626T1230Z",
+      "version_basis": "EDAM-OWL 的 owl:versionIRI 和 owl:versionInfo；EDAM-RELEASE 的 tag_name",
+      "scope": "具名 OWL 类及库内显式 rdfs:subClassOf。",
+      "coverage": "normalized",
+      "release_tag": "1.25.20260626T1230Z",
+      "classification_type": "ontology",
+      "evidence_ids": [
+        "EDAM-RELEASE",
+        "EDAM-OWL",
+        "EDAM-OLS"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "PKU-LIFE",
+      "title": "北京大学生命科学学院学科设置",
+      "publisher": "北京大学生命科学学院",
+      "version": null,
+      "version_basis": "机构官网网页快照",
+      "scope": "学院介绍中自述的重点学科和博士学科条目。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "PKU-LIFE",
+        "PKU-RESEARCH"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "CAS-IBP",
+      "title": "中国科学院生物物理研究所研究单元",
+      "publisher": "中国科学院生物物理研究所",
+      "version": null,
+      "version_basis": "研究所官网网页快照",
+      "scope": "官网首页重点实验室版块。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "CAS-IBP"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "MIT-BIOLOGY",
+      "title": "Areas of Research",
+      "publisher": "MIT Department of Biology",
+      "version": null,
+      "version_basis": "院系官网网页快照",
+      "scope": "研究方向页的研究主题卡片。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "MIT-BIOLOGY"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "EMBL",
+      "title": "EMBL Research Units",
+      "publisher": "European Molecular Biology Laboratory",
+      "version": null,
+      "version_basis": "机构官网网页快照",
+      "scope": "Research Units 版块的研究单元链接。",
+      "coverage": "institution_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "EMBL-RESEARCH"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "MOE-DISCIPLINES",
+      "title": "研究生教育学科专业目录",
+      "publisher": "国务院学位委员会 / 教育部",
+      "version": "2022",
+      "version_basis": "MOE-2022 PDF 标题",
+      "scope": "教育部官方镜像入口的 2022 全文，保留门类、一级学科与专业学位代码及标签。",
+      "coverage": "normalized",
+      "classification_type": "education_discipline_directory",
+      "evidence_ids": [
+        "MOE-NOTICE",
+        "MOE-PDF-HUDONG"
+      ],
+      "unfilled_requests": [
+        {
+          "id": "MOE-2022",
+          "request_url": "https://www.moe.gov.cn/srcsite/A22/moe_833/202209/W020220914572994461110.pdf",
+          "attempts": [
+            {
+              "status": "request_failed",
+              "http_status": 302,
+              "curl_exit": 1,
+              "error": "curl: (1) Protocol \"http\" disabled (in redirect)",
+              "effective_url": "http://www.moe.gov.cn/srcsite/A22/moe_833/202209/W020220914572994461110.pdf",
+              "run_log": "12_logs/codex_execution/acquisition/gpt-review-sources.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ANZSRC-FOR",
+      "title": "Australian and New Zealand Standard Research Classification",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020",
+      "version_basis": "ABS ANZSRC 2020 发布页；FoR 工作簿封面标注 2025-10-24 发布。",
+      "scope": "官方 FoR 全三级代码及组和门类定义已结构化。保留不同发布日期的 ToA、SEO 和 FORD 对照表。",
+      "coverage": "normalized",
+      "classification_type": "research_statistics_classification",
+      "evidence_ids": [
+        "ANZSRC-ABS",
+        "ANZSRC-FOR-XLSX",
+        "ANZSRC-FORD-XLSX"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "LCC",
+      "title": "Library of Congress Classification",
+      "publisher": "Library of Congress",
+      "version": null,
+      "version_basis": "版本依具体分类表与官网记录",
+      "scope": "官方 Q/R/S/T 大纲及 Library of Congress FreeLCC 链接的四份正式分册全文已归档。规范化保留大纲类与子类。",
+      "coverage": "outline_normalized_with_full_schedules_archived",
+      "classification_type": "library_classification",
+      "evidence_ids": [
+        "LCC-HOME",
+        "LCC-OUTLINE",
+        "LCC-OUTLINE-Q",
+        "LCC-OUTLINE-R",
+        "LCC-OUTLINE-S",
+        "LCC-OUTLINE-T",
+        "LCC-PUBLISHED-CATALOG",
+        "LCC-PUBLISHED-Q",
+        "LCC-PUBLISHED-R",
+        "LCC-PUBLISHED-S",
+        "LCC-PUBLISHED-T"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "OPENALEX",
+      "title": "OpenAlex Topics",
+      "publisher": "OpenAlex",
+      "version": "v2.0.0",
+      "version_basis": "OurResearch 官方 GitHub release 和同一 tag 下四份 CSV",
+      "scope": "从官方发布的主题变更 CSV提取原始分类 ID、标签和层级。",
+      "coverage": "normalized",
+      "publication_date": "2026-10-06",
+      "classification_type": "bibliographic_topic_classification",
+      "evidence_ids": [
+        "OPENALEX-TOPICS",
+        "OPENALEX-V2-RELEASE",
+        "OPENALEX-V2-DOMAINS",
+        "OPENALEX-V2-FIELDS",
+        "OPENALEX-V2-SUBFIELDS",
+        "OPENALEX-V2-TOPICS"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "GO",
+      "title": "Gene Ontology",
+      "publisher": "Gene Ontology Consortium",
+      "version": "releases/2026-07-26",
+      "version_basis": "官方 OBO 头部 data-version",
+      "scope": "按原文保存 go-basic.obo，规范化所有 Term、定义及 is_a 关系，其他关系保留在原件。",
+      "coverage": "normalized",
+      "classification_type": "ontology",
+      "evidence_ids": [
+        "GO-DOCS",
+        "GO-BASIC"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "NCBI-TAXONOMY",
+      "title": "NCBI Taxonomy",
+      "publisher": "NCBI",
+      "version": null,
+      "version_basis": "官方文档访问快照",
+      "scope": "官方 Taxonomy 出版说明、taxdump 格式说明与官方 API 返回的 51 条选定 TaxID 的完整祖先链。",
+      "coverage": "bounded_official_lineage_sample",
+      "classification_type": "organism_taxonomy",
+      "evidence_ids": [
+        "NCBI-TAXONOMY",
+        "NCBI-TAXDUMP-README",
+        "NCBI-TAXONOMY-REPORT",
+        "NCBI-TAXONOMY-LINEAGES"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "CAMBRIDGE",
+      "title": "School of Biological Sciences Research Themes",
+      "publisher": "University of Cambridge",
+      "version": null,
+      "version_basis": "机构官网访问快照",
+      "scope": "六组跨学科主题的机构案例。",
+      "coverage": "review_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "CAMBRIDGE-THEMES"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "NIH",
+      "title": "Institutes and Centers",
+      "publisher": "U.S. National Institutes of Health",
+      "version": null,
+      "version_basis": "机构官网访问快照",
+      "scope": "机构设置的案例。",
+      "coverage": "review_snapshot",
+      "classification_type": "institution_case",
+      "evidence_ids": [
+        "NIH-INSTITUTES"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "ANZSRC-TOA",
+      "title": "ANZSRC Type of Activity",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020 / 2020-06-30",
+      "version_basis": "ToA 工作簿 Contents / A2、A4",
+      "scope": "四种研究活动及官方定义。",
+      "coverage": "normalized",
+      "publication_date": "2020-06-30",
+      "classification_type": "research_activity_classification",
+      "evidence_ids": [
+        "ANZSRC-TOA"
+      ],
+      "unfilled_requests": []
+    },
+    {
+      "id": "ANZSRC-SEO",
+      "title": "ANZSRC Socio-Economic Objectives",
+      "publisher": "Australian Bureau of Statistics / Stats NZ",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "version_basis": "SEO 工作簿 Contents / A2、A4",
+      "scope": "三层社会经济目标以及门类与组定义。",
+      "coverage": "normalized",
+      "publication_date": "2025-10-24",
+      "classification_type": "research_objective_classification",
+      "evidence_ids": [
+        "ANZSRC-SEO"
+      ],
+      "unfilled_requests": []
+    }
+  ]
+}

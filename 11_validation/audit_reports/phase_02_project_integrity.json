@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-10T14:06:11+08:00",
+  "result": "pass",
+  "evidence": 208,
+  "acquisition_attempts": 264,
+  "task_ids": 256,
+  "nodes": 254400,
+  "edges": 331220,
+  "crosswalk_rows": 291,
+  "source_definitions": {
+    "ANZSRC-FOR": 236,
+    "ANZSRC-SEO": 145,
+    "ANZSRC-TOA": 4,
+    "EDAM": 3537,
+    "GO": 48340,
+    "MESH": 62029
+  },
+  "image_verification": {
+    "amendments": {
+      "1": {
+        "delete": 1,
+        "add": 14
+      },
+      "2": {
+        "add": 7
+      }
+    },
+    "verified_gb_base_rows": 95,
+    "verified_nsfc_image_rows": 97,
+    "ocr_candidates": {
+      "GB": 4465,
+      "NSFC": 1426
+    },
+    "ocr_source_units": 132
+  },
+  "checks": [
+    "registry JSON Schema",
+    "normalized row JSON Schemas",
+    "negative schema inputs",
+    "captured bytes and SHA-256, including decoded originals",
+    "capture provenance",
+    "source gaps",
+    "unique IDs and relations",
+    "edge references and same-system/version",
+    "acyclic hierarchy",
+    "row counts",
+    "crosswalk endpoint versions and evidence",
+    "plan/tracker parity",
+    "task artifacts and evidence refs",
+    "decision gates",
+    "GB amendment dates and code changes",
+    "image review coverage and provenance"
+  ]
+}

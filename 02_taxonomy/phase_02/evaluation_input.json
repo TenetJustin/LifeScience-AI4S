@@ -1,0 +1,43 @@
+{
+  "criteria": ["coverage", "hierarchy", "unique_assignment", "ai_data", "professional_search", "longevity", "standards", "maintenance"],
+  "reported_aggregate": {
+    "A": {"direct": 8, "competing": 15, "special": 1, "rate_pct": 33.3, "score": 79},
+    "B": {"direct": 11, "competing": 7, "special": 6, "rate_pct": 45.8, "score": 72},
+    "C": {"direct": 12, "competing": 0, "special": 12, "rate_pct": 50.0, "score": 58},
+    "D": {"direct": 13, "competing": 8, "special": 3, "rate_pct": 54.2, "score": 67},
+    "E": {"direct": 15, "competing": 8, "special": 1, "rate_pct": 62.5, "score": 83}
+  },
+  "reported_visible_cases_E": {
+    "02": {"category": "E01", "section": "§6.2"},
+    "04": {"category": "E03", "section": "§6.1"},
+    "11": {"category": "E01", "section": "§6.4"},
+    "15": {"category": "E03", "section": "§6.5"},
+    "16": {"category": "E04", "section": "§6.2"}
+  },
+  "reported_sensitivity_A_E": {
+    "base": {"A": 79, "E": 83},
+    "equal": {"A": 80, "E": 80},
+    "search_standards": {"A": 86, "E": 82, "weights": null},
+    "E_hierarchy_4_to_3": {"A": 79, "E": 79}
+  },
+  "scenarios": {
+    "base": [20, 20, 15, 15, 10, 10, 5, 5],
+    "equal": [1, 1, 1, 1, 1, 1, 1, 1],
+    "search_standards_codex": [14, 10, 8, 5, 31, 6, 20, 6],
+    "governance_codex": [12, 25, 23, 8, 5, 12, 5, 10]
+  },
+  "reviewed_ordinal_scores": {
+    "A": {"coverage":[5,"学科主题覆盖补样六领域；通用方法存在独立类"],"hierarchy":[3,"疾病、物种、方法与传统学科多重判据在同一级并用"],"ai_data":[4,"可表达实验、预测、设计等事实，需附加模态/用途"],"professional_search":[5,"专业术语和现行学科组织接近"],"longevity":[4,"长期学科锚点稳定，跨学科新类有调整成本"],"standards":[5,"四个源体系均有可复核主题投影，传统粒度更接近"],"maintenance":[3,"大量竞争案例要求应用优先级"]},
+    "B": {"coverage":[3,"生命系统层级覆盖实验研究，方法及食品合集靠辅助类"],"hierarchy":[4,"尺度轴清晰，尺度组成与资产包含并不同构"],"ai_data":[4,"多尺度直接可检索；工程及评测用途靠字段"],"professional_search":[3,"可按尺度查，按专业目录检索需要额外投影"],"longevity":[4,"尺度稳定，联合语义落跨尺度节点"],"standards":[2,"学科源只能提供跨轴关联"],"maintenance":[3,"单尺度直接归档简洁，多尺度优先级维护较重"]},
+    "C": {"coverage":[2,"多领域科学问题成批折入跨类群或无物种范围"],"hierarchy":[3,"单一对象轴清楚，但人类例外与各类群的重复主题增加层级负担"],"ai_data":[3,"单物种训练资源可定位，跨物种、非生物任务另挂"],"professional_search":[3,"按物种可理解，按研究问题查询须加筛选"],"longevity":[3,"对象分类可版本化，合成和跨类群资产持续增长"],"standards":[2,"学科映射跨轴；物种本体另行维护"],"maintenance":[2,"同一学科主题跨多个分支重复维护"]},
+    "D": {"coverage":[3,"科研过程可描述核心任务，学科覆盖依赖字段"],"hierarchy":[3,"各目标语义清楚，发布目的多个时需人工排序"],"ai_data":[5,"直接区分描述、机制、预测、干预、设计、评测"],"professional_search":[3,"适合按任务搜索；传统学科要另建入口"],"longevity":[2,"重用和再发布常伴随科学目的变化"],"standards":[2,"问题轴只能与学科分类做横向关联"],"maintenance":[2,"原始目的、新版本变化和衍生界线需要审核"]},
+    "E": {"coverage":[5,"领域和方法范围覆盖补样六领域，林草与生态有重叠"],"hierarchy":[4,"主要科学内容统一口径；工程、应用、方法优先级需落实"],"ai_data":[5,"允许来源、尺度及用途独立查询，并能区分评测与实际科学对象"],"professional_search":[4,"六大领域覆盖常见查询，专业词需要下钻或桥接"],"longevity":[4,"科学问题比模型类型稳定，特殊类需治理"],"standards":[4,"四个体系有主题桥接，方法和工程边界仍待专家复审"],"maintenance":[4,"主归属+参见关系减少双重挂接；版本及用途验证仍需人工"]}
+  },
+  "goals": {
+    "A": [[5,"专业学科入口清楚"],[4,"任务与模态字段提供训练检索"],[3,"同级混合判据增加治理"],[4,"专业主题适合从学科接关系"]],
+    "B": [[3,"主要入口按观测层级"],[4,"多尺度系统有直接入口"],[3,"跨尺度资产依赖 B07"],[3,"尺度关系优于语义领域关系"]],
+    "C": [[3,"主要入口按对象"],[3,"多物种训练资源常需特殊类"],[2,"跨对象会重复主题"],[3,"适合生物对象索引"]],
+    "D": [[3,"主要入口按科学任务"],[5,"预测、设计和验证直接表达"],[2,"发布目的与长期编目关系需重审"],[4,"适合科学任务关系和 Agent 查询"]],
+    "E": [[4,"专业方向需下钻"],[5,"主题和数据形成方式正交查询"],[4,"有候选主链和参见规则"],[5,"科学主题连数据、方法、证据和应用"]]
+  }
+}

@@ -1,0 +1,1356 @@
+{
+  "schema_version": 1,
+  "direction": "candidate_to_external",
+  "relations": {
+    "equivalent": "双方在声明共同轴和适用范围后外延一致",
+    "contains": "左侧候选主题覆盖右侧标准主题，并有其他经说明的成员范围",
+    "contained_by": "左侧候选主题是右侧标准主题的一部分",
+    "overlaps": "有可说明的共有主题，且双方各有独立范围",
+    "related": "存在主题关系，成员判据或分类实体不同，不推导外延关系"
+  },
+  "mappings": [
+    {
+      "candidate": "A01",
+      "external_id": "ANZSRC-FOR:3105",
+      "relation": "contains",
+      "scope": "限遗传学主题。A01 另含基因组资源，不能按该组完整回推。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3105",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Genetics",
+      "external_definition": "This group covers genetics and heredity.",
+      "external_locator": "Table 3 row 168 / 3105 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A02",
+      "external_id": "GB-T-13745:18037",
+      "relation": "overlaps",
+      "scope": "分子机制交集明显，A02 另覆盖结构和生化，GB 项内实验方向可能横跨模型和分析方法。",
+      "external_system": "GB-T-13745",
+      "external_code": "18037",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "分子生物学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=25 / 行 18037",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-07"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A03",
+      "external_id": "NSFC:C07",
+      "relation": "contains",
+      "scope": "以细胞生物学学科主题为共同范围，A03 另含发育及组织。",
+      "external_system": "NSFC",
+      "external_code": "C07",
+      "external_version": "2026",
+      "external_label": "细胞生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C07",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A04",
+      "external_id": "NSFC:C11",
+      "relation": "contains",
+      "scope": "生理学内容可投影；神经科学及免疫学需要另外对应。",
+      "external_system": "NSFC",
+      "external_code": "C11",
+      "external_version": "2026",
+      "external_label": "生理学与整合生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C11",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-03"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A05",
+      "external_id": "NSFC:C04",
+      "relation": "overlaps",
+      "scope": "通用动物学相符；动物演化、生态主题在 A06 也归类。",
+      "external_system": "NSFC",
+      "external_code": "C04",
+      "external_version": "2026",
+      "external_label": "动物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C04",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A06",
+      "external_id": "NSFC:C03",
+      "relation": "contains",
+      "scope": "以生态学主题为范围，A06 同时含演化与环境生物。",
+      "external_system": "NSFC",
+      "external_code": "C03",
+      "external_version": "2026",
+      "external_label": "生态学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C03",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A07",
+      "external_id": "OECD-FORD:3.2",
+      "relation": "contains",
+      "scope": "仅临床医学知识主题；A07 另外有药学及健康科学范围。",
+      "external_system": "OECD-FORD",
+      "external_code": "3.2",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Clinical medicine",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 3.2",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A08",
+      "external_id": "ANZSRC-FOR:30",
+      "relation": "contains",
+      "scope": "仅农林牧渔、兽医和食品研究，遵守 A08 通用制造排除规则。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "30",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "AGRICULTURAL, VETERINARY AND FOOD SCIENCES",
+      "external_definition": "This division covers the sciences and technologies supporting agriculture.\nIt includes:\n• crop and pasture production;\n• agronomy;\n• horticultural production;\n• animal production;\n• forestry sciences;\n• fisheries sciences; \n• food sciences; and,\n• veterinary sciences.",
+      "external_locator": "Table 3 row 11 / 30 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A08",
+      "external_id": "GB-T-13745:230",
+      "relation": "contains",
+      "scope": "畜牧与兽医主题位于 A08，A08 还覆盖林、渔、食等。",
+      "external_system": "GB-T-13745",
+      "external_code": "230",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "畜牧、兽医科学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 230",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A08",
+      "external_id": "GB-T-13745:550",
+      "relation": "contains",
+      "scope": "按食品科学知识责任解释；用途较广的下位资产须判断人工构建是否为主。",
+      "external_system": "GB-T-13745",
+      "external_code": "550",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "食品科学技术",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=2 / 行 550",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A09",
+      "external_id": "OECD-FORD:2.9",
+      "relation": "contains",
+      "scope": "工业生物技术是 A09 场景之一，专项医学或农业需资产级判断。",
+      "external_system": "OECD-FORD",
+      "external_code": "2.9",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Industrial biotechnology",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 2.9",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A10",
+      "external_id": "ANZSRC-FOR:3102",
+      "relation": "overlaps",
+      "scope": "方法和计算研究有交集；以真实生物内容为中心的计算资产可回到实体范围。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3102",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Bioinformatics and computational biology",
+      "external_definition": "This group covers bioinformatics and computational biology.",
+      "external_locator": "Table 3 row 134 / 3102 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "A10",
+      "external_id": "GB-T-13745:1803750",
+      "relation": "overlaps",
+      "scope": "共同支持生物信息方法，具体计算数据可能以科学事实为中心。",
+      "external_system": "GB-T-13745",
+      "external_code": "1803750",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "生物信息学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=25 / 行 1803750",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-07"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B01",
+      "external_id": "NSFC:C05",
+      "relation": "related",
+      "scope": "分子尺度常见于生物物理及生物化学，尺度和学科的成员判据不同。",
+      "external_system": "NSFC",
+      "external_code": "C05",
+      "external_version": "2026",
+      "external_label": "生物物理与生物化学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C05",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B02",
+      "external_id": "NSFC:C07",
+      "relation": "related",
+      "scope": "可作细胞主题的尺度检索入口，不作学科编码转换。",
+      "external_system": "NSFC",
+      "external_code": "C07",
+      "external_version": "2026",
+      "external_label": "细胞生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C07",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B03",
+      "external_id": "GB-T-13745:320",
+      "relation": "related",
+      "scope": "临床科目常分析器官，也覆盖患者及群体。",
+      "external_system": "GB-T-13745",
+      "external_code": "320",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "临床医学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 320",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B04",
+      "external_id": "NSFC:C04",
+      "relation": "related",
+      "scope": "部分动物学资产可记录个体尺度，物种与生态数据也存在。",
+      "external_system": "NSFC",
+      "external_code": "C04",
+      "external_version": "2026",
+      "external_label": "动物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C04",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B05",
+      "external_id": "ANZSRC-FOR:3105",
+      "relation": "related",
+      "scope": "群体遗传研究用该尺度；遗传学还包含分子研究。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3105",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Genetics",
+      "external_definition": "This group covers genetics and heredity.",
+      "external_locator": "Table 3 row 168 / 3105 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B06",
+      "external_id": "ANZSRC-FOR:3103",
+      "relation": "related",
+      "scope": "群落尺度是生态学常用视图，生态学也覆盖多个尺度。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3103",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Ecology",
+      "external_definition": "This group covers ecology other than its environmental applications.",
+      "external_locator": "Table 3 row 144 / 3103 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "B07",
+      "external_id": "OECD-FORD:1.6",
+      "relation": "related",
+      "scope": "多尺度基础研究文献可参照生物学科域，具体尺度由资产事实决定。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.6",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Biological sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.6",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C01",
+      "external_id": "OECD-FORD:3",
+      "relation": "related",
+      "scope": "人类主体覆盖基础基因组和临床，医药活动也可用非人类模型。",
+      "external_system": "OECD-FORD",
+      "external_code": "3",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Medical and health sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 3",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C02",
+      "external_id": "NSFC:C04",
+      "relation": "related",
+      "scope": "非人类动物是常见学科研究对象，C02 同样含动物医学及生产。",
+      "external_system": "NSFC",
+      "external_code": "C04",
+      "external_version": "2026",
+      "external_label": "动物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C04",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C03",
+      "external_id": "NSFC:C02",
+      "relation": "related",
+      "scope": "植物对象跨植物学、农学、生态等专业。",
+      "external_system": "NSFC",
+      "external_code": "C02",
+      "external_version": "2026",
+      "external_label": "植物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C02",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C04",
+      "external_id": "NSFC:C01",
+      "relation": "related",
+      "scope": "真菌研究在微生物学有交集，C04 的分界判据为生物对象。",
+      "external_system": "NSFC",
+      "external_code": "C01",
+      "external_version": "2026",
+      "external_label": "微生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C01",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C05",
+      "external_id": "NSFC:C01",
+      "relation": "related",
+      "scope": "细菌被微生物学纳入，C05 只按对象界定。",
+      "external_system": "NSFC",
+      "external_code": "C01",
+      "external_version": "2026",
+      "external_label": "微生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C01",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C06",
+      "external_id": "NSFC:C01",
+      "relation": "related",
+      "scope": "古菌的对象索引可辅助微生物学检索。",
+      "external_system": "NSFC",
+      "external_code": "C01",
+      "external_version": "2026",
+      "external_label": "微生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C01",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C07",
+      "external_id": "NSFC:C01",
+      "relation": "related",
+      "scope": "部分原生生物研究可参考微生物学，其余需匹配具体对象。",
+      "external_system": "NSFC",
+      "external_code": "C01",
+      "external_version": "2026",
+      "external_label": "微生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C01",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C08",
+      "external_id": "NSFC:C01",
+      "relation": "related",
+      "scope": "病毒学可与微生物学关联，非细胞对象并不等于该申请学科。",
+      "external_system": "NSFC",
+      "external_code": "C01",
+      "external_version": "2026",
+      "external_label": "微生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C01",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "C09",
+      "external_id": "OECD-FORD:1.6",
+      "relation": "related",
+      "scope": "跨类群资产可覆盖基础生物学；也可能属于生态或医药。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.6",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Biological sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.6",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D01",
+      "external_id": "GB-T-13745:180",
+      "relation": "related",
+      "scope": "生物学条目包含描述及参考目标，目标轴横跨各学科。",
+      "external_system": "GB-T-13745",
+      "external_code": "180",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "生物学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=22 / 行 180",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-06"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D02",
+      "external_id": "OECD-FORD:1.6",
+      "relation": "related",
+      "scope": "机制研究贯穿生物学，科学问题类别独立于 FoRD。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.6",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Biological sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.6",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D03",
+      "external_id": "ANZSRC-FOR:3102",
+      "relation": "related",
+      "scope": "预测常用计算生物学方法，预测目标也在医学及农业。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3102",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Bioinformatics and computational biology",
+      "external_definition": "This group covers bioinformatics and computational biology.",
+      "external_locator": "Table 3 row 134 / 3102 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D04",
+      "external_id": "NSFC:H35",
+      "relation": "related",
+      "scope": "药理研究常涉及干预测量，D04 跨医药之外领域。",
+      "external_system": "NSFC",
+      "external_code": "H35",
+      "external_version": "2026",
+      "external_label": "药理学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 H35",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-H-06"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D05",
+      "external_id": "OECD-FORD:2.9",
+      "relation": "related",
+      "scope": "工业生物技术存在设计与优化目标。",
+      "external_system": "OECD-FORD",
+      "external_code": "2.9",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Industrial biotechnology",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 2.9",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "D06",
+      "external_id": "ANZSRC-FOR:3102",
+      "relation": "related",
+      "scope": "计算生物学包含方法验证，D06 也覆盖实验和 Agent 评测。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3102",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Bioinformatics and computational biology",
+      "external_definition": "This group covers bioinformatics and computational biology.",
+      "external_locator": "Table 3 row 134 / 3102 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "GB-T-13745:180",
+      "relation": "overlaps",
+      "scope": "共享基础生命组成和机制，GB 生物学还含生态及计算，E01 对应其他学科的部分自然问题。",
+      "external_system": "GB-T-13745",
+      "external_code": "180",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "生物学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=22 / 行 180",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-06"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "NSFC:C06",
+      "relation": "overlaps",
+      "scope": "遗传自然机制进入 E01，生物信息方法研究与 E06 邻接。",
+      "external_system": "NSFC",
+      "external_code": "C06",
+      "external_version": "2026",
+      "external_label": "遗传学与生物信息学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C06",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "NSFC:C07",
+      "relation": "contains",
+      "scope": "通用细胞生物学的科学知识主体在 E01；疾病专用数据仍需按资产判定。",
+      "external_system": "NSFC",
+      "external_code": "C07",
+      "external_version": "2026",
+      "external_label": "细胞生物学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C07",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "OECD-FORD:1.6",
+      "relation": "overlaps",
+      "scope": "对应自然机制部分；演化、生态和若干方法条目需按主题分流。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.6",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Biological sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.6",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "ANZSRC-FOR:31",
+      "relation": "overlaps",
+      "scope": "生物科学下位同时含生态、演化与计算生物学。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "31",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "BIOLOGICAL SCIENCES",
+      "external_definition": "This division covers biological sciences.",
+      "external_locator": "Table 3 row 117 / 31 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E01",
+      "external_id": "ANZSRC-FOR:3105",
+      "relation": "contains",
+      "scope": "遗传主题归自然遗传领域；专项育种或临床资产需要另判。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3105",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Genetics",
+      "external_definition": "This group covers genetics and heredity.",
+      "external_locator": "Table 3 row 168 / 3105 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E02",
+      "external_id": "GB-T-13745:18044",
+      "relation": "contains",
+      "scope": "生态学是 E02 子范围，E02 还覆盖演化、分类及生物多样性。",
+      "external_system": "GB-T-13745",
+      "external_code": "18044",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "生态学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=25 / 行 18044",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-07"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E02",
+      "external_id": "NSFC:C03",
+      "relation": "contains",
+      "scope": "按生态知识主题理解，E02 另有宏观演化及分类。",
+      "external_system": "NSFC",
+      "external_code": "C03",
+      "external_version": "2026",
+      "external_label": "生态学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C03",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-02"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E02",
+      "external_id": "OECD-FORD:1.5",
+      "relation": "overlaps",
+      "scope": "共有生物环境相互作用，纯地学超出 E02，演化和分类不由地学体系覆盖。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.5",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Earth and related environmental sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.5",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E02",
+      "external_id": "ANZSRC-FOR:3103",
+      "relation": "contains",
+      "scope": "生态主题是 E02 一部分，E02 还有演化与生物分类。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3103",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Ecology",
+      "external_definition": "This group covers ecology other than its environmental applications.",
+      "external_locator": "Table 3 row 144 / 3103 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E02",
+      "external_id": "ANZSRC-FOR:41",
+      "relation": "overlaps",
+      "scope": "生物环境关系共有，纯物理环境研究或偏生产管理的资产另判。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "41",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "ENVIRONMENTAL SCIENCES",
+      "external_definition": "This division covers environmental sciences.",
+      "external_locator": "Table 3 row 1028 / 41 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E03",
+      "external_id": "GB-T-13745:310",
+      "relation": "overlaps",
+      "scope": "医学基础问题共享，与人体自然机制交界，不自动投影整个代码。",
+      "external_system": "GB-T-13745",
+      "external_code": "310",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "基础医学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 310",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E03",
+      "external_id": "GB-T-13745:320",
+      "relation": "contains",
+      "scope": "临床医学专题落在健康领域，E03 还包括药学、公共卫生等。",
+      "external_system": "GB-T-13745",
+      "external_code": "320",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "临床医学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 320",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E03",
+      "external_id": "NSFC:H02",
+      "relation": "contains",
+      "scope": "循环系统临床与病理主题与 E03 相容，范围宽于该资助领域。",
+      "external_system": "NSFC",
+      "external_code": "H02",
+      "external_version": "2026",
+      "external_label": "循环系统",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 H02",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-H-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E03",
+      "external_id": "OECD-FORD:3",
+      "relation": "overlaps",
+      "scope": "含医学健康范围；双方在基础医学和医学生物技术的划分依据有区别。",
+      "external_system": "OECD-FORD",
+      "external_code": "3",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Medical and health sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 3",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E03",
+      "external_id": "ANZSRC-FOR:32",
+      "relation": "overlaps",
+      "scope": "生物医学与临床交集显著，E03 还有独立的公共卫生范围。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "32",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "BIOMEDICAL AND CLINICAL SCIENCES",
+      "external_definition": "This division covers biomedical and clinical science.",
+      "external_locator": "Table 3 row 226 / 32 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "GB-T-13745:230",
+      "relation": "contains",
+      "scope": "覆盖畜牧及动物健康，E04 同时有其余农林渔食内容。",
+      "external_system": "GB-T-13745",
+      "external_code": "230",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "畜牧、兽医科学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 230",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "GB-T-13745:240",
+      "relation": "overlaps",
+      "scope": "水产养殖研究重合，水生生物自然及生态研究依实际主题分流。",
+      "external_system": "GB-T-13745",
+      "external_code": "240",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "水产学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=1 / 行 240",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "GB-T-13745:550",
+      "relation": "overlaps",
+      "scope": "食品成分、食品科学重合；通用生物制造性能和人群营养结局可能另归。",
+      "external_system": "GB-T-13745",
+      "external_code": "550",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "食品科学技术",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 目次 / viewer id=2 / 行 550",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "NSFC:C17",
+      "relation": "contains",
+      "scope": "家畜生产研究主题。",
+      "external_system": "NSFC",
+      "external_code": "C17",
+      "external_version": "2026",
+      "external_label": "畜牧学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C17",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "NSFC:C18",
+      "relation": "contains",
+      "scope": "动物健康及兽医主题。",
+      "external_system": "NSFC",
+      "external_code": "C18",
+      "external_version": "2026",
+      "external_label": "兽医学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C18",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "NSFC:C19",
+      "relation": "overlaps",
+      "scope": "养殖和水产生产重合，水域自然生态不直接归入 E04。",
+      "external_system": "NSFC",
+      "external_code": "C19",
+      "external_version": "2026",
+      "external_label": "水产学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C19",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "NSFC:C20",
+      "relation": "contains",
+      "scope": "以食品科学专业知识主题作为子范围。",
+      "external_system": "NSFC",
+      "external_code": "C20",
+      "external_version": "2026",
+      "external_label": "食品科学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C20",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "NSFC:C22",
+      "relation": "overlaps",
+      "scope": "覆盖牧草生产及草业，草地群落生态需 E02 对照。",
+      "external_system": "NSFC",
+      "external_code": "C22",
+      "external_version": "2026",
+      "external_label": "草学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C22",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "OECD-FORD:4.2",
+      "relation": "contains",
+      "scope": "畜牧和乳制研究属于农业范围，E04 同时包含其他生产主题。",
+      "external_system": "OECD-FORD",
+      "external_code": "4.2",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Animal and dairy science",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 4.2",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "OECD-FORD:4.3",
+      "relation": "contains",
+      "scope": "兽医主题明确纳入 E04。",
+      "external_system": "OECD-FORD",
+      "external_code": "4.3",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Veterinary science",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 4.3",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "OECD-FORD:4",
+      "relation": "overlaps",
+      "scope": "农业兽医有交集，食品边界和专项生物工程优先级仍不同。",
+      "external_system": "OECD-FORD",
+      "external_code": "4",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Agricultural and veterinary sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:30",
+      "relation": "overlaps",
+      "scope": "专业题域接近；正式 FoR 还将农业生物技术置于该分部，E04 需按应用主题及工程试验资产边界区分。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "30",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "AGRICULTURAL, VETERINARY AND FOOD SCIENCES",
+      "external_definition": "This division covers the sciences and technologies supporting agriculture.\nIt includes:\n• crop and pasture production;\n• agronomy;\n• horticultural production;\n• animal production;\n• forestry sciences;\n• fisheries sciences; \n• food sciences; and,\n• veterinary sciences.",
+      "external_locator": "Table 3 row 11 / 30 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:3003",
+      "relation": "contains",
+      "scope": "畜牧生产对应农业应用主题。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3003",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Animal production",
+      "external_definition": "This group covers the sciences and technologies supporting the primary production of livestock, including birds and poultry.\nIt includes:\n• bees and apiary culture;\n• egg production; and\n• animal production for domestic or sporting uses.",
+      "external_locator": "Table 3 row 36 / 3003 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:3005",
+      "relation": "overlaps",
+      "scope": "渔业生产部分共同，资源生态或环境监测需看发布指标。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3005",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Fisheries sciences",
+      "external_definition": "This group covers the sciences and technologies supporting fishing and production of freshwater and marine fisheries (including shellfish and crustaceans).",
+      "external_locator": "Table 3 row 60 / 3005 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:3006",
+      "relation": "contains",
+      "scope": "以食品科学主题为子集；人群结局另议。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3006",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Food sciences",
+      "external_definition": "This group covers the food sciences.",
+      "external_locator": "Table 3 row 68 / 3006 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:3007",
+      "relation": "overlaps",
+      "scope": "林业经营及林业科学交集，森林生态和碳评估可落 E02。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3007",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Forestry sciences",
+      "external_definition": "This group covers forestry sciences and silviculture.",
+      "external_locator": "Table 3 row 77 / 3007 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E04",
+      "external_id": "ANZSRC-FOR:3009",
+      "relation": "contains",
+      "scope": "兽医相符，E04 通用范围更广。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3009",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Veterinary sciences",
+      "external_definition": "This group covers veterinary sciences practised on livestock for primary production, domestic, sporting and other uses.",
+      "external_locator": "Table 3 row 99 / 3009 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "NSFC:C10",
+      "relation": "overlaps",
+      "scope": "通用组织构件和工程性能相交，成像方法及专项医疗的资产另行判断。",
+      "external_system": "NSFC",
+      "external_code": "C10",
+      "external_version": "2026",
+      "external_label": "生物材料、成像与组织工程学",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C10",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-03"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "NSFC:C21",
+      "relation": "overlaps",
+      "scope": "生物技术与工程有交集，该资助类也含自然分子研究。",
+      "external_system": "NSFC",
+      "external_code": "C21",
+      "external_version": "2026",
+      "external_label": "分子生物学与生物技术",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 C21",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-C-04"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "OECD-FORD:2.9",
+      "relation": "contains",
+      "scope": "面向通用制造的工业生物技术投影进入 E05，E05 另含分子与系统设计。",
+      "external_system": "OECD-FORD",
+      "external_code": "2.9",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Industrial biotechnology",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 2.9",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "OECD-FORD:2.8",
+      "relation": "overlaps",
+      "scope": "工程构建或性能可相交，环境状态调查无需归工程。",
+      "external_system": "OECD-FORD",
+      "external_code": "2.8",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Environmental biotechnology",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 2.8",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E06",
+      "external_id": "GB-T-13745:1803930",
+      "relation": "overlaps",
+      "scope": "共同含计算方法，生物科学事实和生命科学实验工具在两边分界不同。",
+      "external_system": "GB-T-13745",
+      "external_code": "1803930",
+      "external_version": "GB/T 13745-2009",
+      "external_label": "计算生物学",
+      "external_definition": null,
+      "external_locator": "GB-ONLINE / 表 1 / viewer id=25 / 行 1803930",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GB-PREVIEW-07"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E06",
+      "external_id": "NSFC:T03",
+      "relation": "related",
+      "scope": "交叉资助领域可支持生命科研方法；用途和学科范围由申请体系界定。",
+      "external_system": "NSFC",
+      "external_code": "T03",
+      "external_version": "2026",
+      "external_label": "生命科学与健康领域",
+      "external_definition": null,
+      "external_locator": "2026 申请代码原图 / 行 T03",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "NSFC-T-01"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E06",
+      "external_id": "OECD-FORD:1.2",
+      "relation": "overlaps",
+      "scope": "有计算方法重合，通用计算机研究在 E06 之外，实验方法在 1.2 之外。",
+      "external_system": "OECD-FORD",
+      "external_code": "1.2",
+      "external_version": "Frascati Manual 2015",
+      "external_label": "Computer and information sciences",
+      "external_definition": null,
+      "external_locator": "Table 2.2. Fields of R&D classification / 1.2",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "FORD-2015"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E06",
+      "external_id": "ANZSRC-FOR:3102",
+      "relation": "overlaps",
+      "scope": "共同含生信和计算方法，E06 另含实验测量与工具评测。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3102",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Bioinformatics and computational biology",
+      "external_definition": "This group covers bioinformatics and computational biology.",
+      "external_locator": "Table 3 row 134 / 3102 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E06",
+      "external_id": "ANZSRC-FOR:46",
+      "relation": "overlaps",
+      "scope": "只在生命科学方法的计算子范围重合；通用计算及生物实验方法分别超出彼此。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "46",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "INFORMATION AND COMPUTING SCIENCES",
+      "external_definition": "This division covers information and computing sciences.",
+      "external_locator": "Table 3 row 1673 / 46 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "ANZSRC-FOR:3106",
+      "relation": "contains",
+      "scope": "以工业生物技术知识主题投影进入，E05 还涵盖通用人工系统设计；专项食品或健康资产仍按研究对象判断。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "3106",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Industrial biotechnology",
+      "external_definition": "This group covers industrial biotechnology .",
+      "external_locator": "Table 3 row 181 / 3106 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    },
+    {
+      "candidate": "E05",
+      "external_id": "ANZSRC-FOR:4003",
+      "relation": "overlaps",
+      "scope": "通用生物医学器件、材料或仿生工程与 E05 交叉；以临床结局为主的验证候选 E03。",
+      "external_system": "ANZSRC-FOR",
+      "external_code": "4003",
+      "external_version": "ANZSRC 2020 / 2025-10-24",
+      "external_label": "Biomedical engineering",
+      "external_definition": "This group covers biomedical engineering.",
+      "external_locator": "Table 3 row 828 / 4003 / definition in Table 4",
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "ANZSRC-FOR-XLSX"
+      ],
+      "status": "candidate_semantic_mapping_pending_scientific_review"
+    }
+  ]
+}

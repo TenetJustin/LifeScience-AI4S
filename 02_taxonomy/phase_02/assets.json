@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset_id": "01",
+      "name": "T2T-CHM13v2.0",
+      "asset_kind": "reference_assembly",
+      "identifier": "GCF_009914755.1",
+      "version": "v2.0 / RefSeq .1",
+      "published_on": "2022-01-24",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-01"
+      ],
+      "locator": "assembly_info / assembly_name / release_date",
+      "boundary": "NCBI RefSeq 人类基因组参考组装；GenBank 配对条目的序列范围在元数据中另述。",
+      "content": "参考组装及遗传组成。",
+      "limitation": "只核查目录，未核对每一条序列；日期为 NCBI 组装发布字段。",
+      "primary_source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_009914755.1/dataset_report",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "02",
+      "name": "Rice Super Pangenome",
+      "asset_kind": "reference_graph",
+      "identifier": "PRJCA004295（组装与注释）; 10.1038/s41422-022-00685-z（论文）",
+      "version": "2022 论文所述发布",
+      "published_on": "2022-07-12",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-02",
+        "P02-SRC-02B",
+        "P02-SRC-02C"
+      ],
+      "locator": "Abstract / Data availability / RiceSuperPIRdb",
+      "boundary": "仅 251 份水稻材料构成的组装、注释与参考图谱；论文的选育、驯化研究，以及另存的补充图表分别定位。",
+      "content": "栽培和野生稻的群体比较、图结构与变异表征。",
+      "limitation": "PRJCA004295 范围为组装与注释；论文 DOI 日期用于定版，Zenodo 补充件不能代替图谱。",
+      "primary_source_url": "https://www.nature.com/articles/s41422-022-00685-z",
+      "retrieved_at": "2026-12-10T13:49:52+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "03",
+      "name": "Tara Oceans OM-RGC 及关联丰度谱",
+      "asset_kind": "catalog_and_abundance",
+      "identifier": "OM-RGC / 10.1126/science.1261359（论文）",
+      "version": "2015 论文对应伴随资源",
+      "published_on": "2015-05-22",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-03B"
+      ],
+      "locator": "Ocean Microbiome Reference Gene Catalog / abundance profiling",
+      "boundary": "作者伴随页的 OM-RGC 基因目录与该研究关联丰度谱。",
+      "content": "海洋样点微生物群落的基因组成及丰度关联。",
+      "limitation": "基因目录可单独使用；联合判定依据该配对的分析语义。",
+      "primary_source_url": "https://ocean-microbiome.embl.de/companion.html",
+      "retrieved_at": "2026-12-10T13:47:29+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "04",
+      "name": "GSE132465",
+      "asset_kind": "accessioned_expression",
+      "identifier": "GSE132465",
+      "version": "GEO Series（2024-02-27 最后更新）",
+      "published_on": "2020-04-04",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-04B",
+        "P02-SRC-04C"
+      ],
+      "locator": "Series title / Public on / Summary / Overall design",
+      "boundary": "结直肠癌研究的 GEO Series 表达数据，与泛癌图谱或技术基准分开。",
+      "content": "结直肠癌样本的单细胞表达和肿瘤微环境。",
+      "limitation": "GEO 元数据公开；此处未查看任何原始患者明细。",
+      "primary_source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465&targ=self&form=text&view=quick",
+      "retrieved_at": "2026-12-10T13:49:50+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "05",
+      "name": "OpenGenome2",
+      "asset_kind": "release_repository",
+      "identifier": "arcinstitute/opengenome2",
+      "version": "84d2a7e690c8bb395d1f4868822dfa031ea561c6",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-05"
+      ],
+      "locator": "repository id / sha / cardData",
+      "boundary": "Arc Institute 的 OpenGenome2 项目仓库在所列提交的公开发布范围。",
+      "content": "跨类群的基因组序列资源，被组织成模型语料。",
+      "limitation": "提交号固定证据快照；权限和许可证细目以具体组成数据为准。",
+      "primary_source_url": "https://huggingface.co/api/datasets/arcinstitute/opengenome2",
+      "retrieved_at": "2026-12-10T13:47:23+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "06",
+      "name": "AlphaGenome 训练资源集合",
+      "asset_kind": "study_collection",
+      "identifier": "10.1038/s41586-025-10014-0（论文）",
+      "version": "期刊版所述集合",
+      "published_on": null,
+      "status": "verified_at_collection_scope",
+      "evidence_ids": [
+        "P02-SRC-06",
+        "P02-SRC-06B"
+      ],
+      "locator": "论文数据描述 / 发布方说明",
+      "boundary": "论文与发布方共同描述的训练输入和多类功能组学读出集合；按研究集合编目。",
+      "content": "人和小鼠的功能基因组测量与变异效应建模资源。",
+      "limitation": "统一数据登记号、不可分割程度及全量清单没有在所存目录证据中核验。",
+      "primary_source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "07",
+      "name": "PDB 20240101 核心档案快照",
+      "asset_kind": "archive_snapshot",
+      "identifier": "wwPDB /20240101/pub",
+      "version": "20240101（PDBj 目录标识）",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-07",
+        "P02-SRC-07D"
+      ],
+      "locator": "公告 2024 段 / PDBj Index of /20240101",
+      "boundary": "时间戳目录中的 PDB 核心档案范围；EMDB 在同一公告讨论，独立于本案。",
+      "content": "实验结构档案中的生物大分子及复合物结构。",
+      "limitation": "PDBe 公告表述 PDB Core snapshot as of January 2, 2024；目录名与公告口径分别保存，未以目录名推定日期。",
+      "primary_source_url": "https://www.ebi.ac.uk/pdbe/news/wwpdb-time-stamped-copies-pdb-and-emdb-archives",
+      "retrieved_at": "2026-12-10T13:47:25+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "08",
+      "name": "AlphaFold DB 人类参考蛋白质组",
+      "asset_kind": "predicted_proteome",
+      "identifier": "UP000005640 / 9606",
+      "version": "v6（FTP 档名）",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-08G",
+        "P02-SRC-08C"
+      ],
+      "locator": "latest FTP 索引 / HUMAN_v6 / UniProt proteome summary",
+      "boundary": "AlphaFold DB FTP 目录中人类参考蛋白质组的 v6 发布，限定 UP000005640。",
+      "content": "按参考蛋白质组组织的预测结构。",
+      "limitation": "FTP 文件时间只作目录证据；UniProt 记录佐证物种与蛋白质组号。",
+      "primary_source_url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/",
+      "retrieved_at": "2026-12-10T13:52:34+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "09",
+      "name": "RFdiffusion 实验验证数据",
+      "asset_kind": "study_validation_subset",
+      "identifier": "10.1038/s41586-023-06415-8（论文）",
+      "version": "2023 论文所述子集",
+      "published_on": "2023-07-11",
+      "status": "verified_at_collection_scope",
+      "evidence_ids": [
+        "P02-SRC-09E",
+        "P02-SRC-09C"
+      ],
+      "locator": "出版方题录 / 实验验证描述",
+      "boundary": "只测试论文所述人工设计品的验证证据，并记录研究集合的范围。",
+      "content": "用于评估人工设计品实际性能的实验性观察。",
+      "limitation": "不同结果不假定共享单一数据号；工程验证和方法基准分别记录。",
+      "primary_source_url": "https://www.nature.com/articles/s41586-023-06415-8",
+      "retrieved_at": "2026-12-10T13:51:44+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "10",
+      "name": "ATLAS 蛋白质分子动力学资源",
+      "asset_kind": "simulated_trajectory_collection",
+      "identifier": "10.1093/nar/gkad1084（论文）",
+      "version": "滚动入口，轨迹整体版次未核验",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-10"
+      ],
+      "locator": "ATLAS 页面资源范围 / protein dynamics",
+      "boundary": "INSERM ATLAS 中的蛋白质分子动力学轨迹集合。",
+      "content": "蛋白质柔性和动态的模拟表征。",
+      "limitation": "物种覆盖以目录为界；没有逐条复核轨迹。",
+      "primary_source_url": "https://www.dsimb.inserm.fr/ATLAS/",
+      "retrieved_at": "2026-12-10T13:47:26+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "11",
+      "name": "Tahoe-100M",
+      "asset_kind": "release_repository",
+      "identifier": "tahoebio/Tahoe-100M",
+      "version": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-11",
+        "P02-SRC-11B"
+      ],
+      "locator": "dataset configs / dataset card",
+      "boundary": "固定仓库提交中的单细胞表达与相伴的细胞系、扰动及样本注释。",
+      "content": "人源癌细胞系的药物扰动分子响应。",
+      "limitation": "表达及药物注释共存，患者疗效未用于归类；仓库 lastModified 与论文发表分开。",
+      "primary_source_url": "https://huggingface.co/api/datasets/tahoebio/Tahoe-100M",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "12",
+      "name": "HEST-1k",
+      "asset_kind": "paired_multimodal_release",
+      "identifier": "MahmoodLab/hest",
+      "version": "7e8d5a0b0aace41d8c8ec0f6ecea80e4ad2a61ec（仓库快照）",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-12",
+        "P02-SRC-12C"
+      ],
+      "locator": "NeurIPS 摘要 / HF 元数据",
+      "boundary": "论文命名的 HEST-1k 组织切片形态与空间表达配对图谱；单独成绩表另判。",
+      "content": "组织空间形态和基因表达的同位关系，包括人和小鼠。",
+      "limitation": "仓库的滚动新增与论文样本总数不可互换。",
+      "primary_source_url": "https://huggingface.co/api/datasets/MahmoodLab/hest",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "13",
+      "name": "10x Human PBMC Multiome 示范数据",
+      "asset_kind": "vendor_demonstration",
+      "identifier": "pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-2-0-0",
+      "version": "Cell Ranger ARC 2.0.0（分析软件版）",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-13"
+      ],
+      "locator": "具体资产标题 / assay / sample",
+      "boundary": "选定健康供体、去除粒细胞的厂商 10k Multiome 示范发布，作为报告未给 accession 的可复核实例。",
+      "content": "同细胞核的染色质开放性与基因表达。",
+      "limitation": "原 GPT 未指明厂商文件标识。未据此归因给某个虚拟细胞模型。",
+      "primary_source_url": "https://www.10xgenomics.com/datasets/pbmc-from-a-healthy-donor-granulocytes-removed-through-cell-sorting-10-k-1-standard-2-0-0",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "14",
+      "name": "ProteinGym DMS 子集",
+      "asset_kind": "benchmark_measurement_subset",
+      "identifier": "ProteinGym / DMS（substitution 与 indel 测量）",
+      "version": null,
+      "published_on": null,
+      "status": "engineering_review_needed",
+      "evidence_ids": [
+        "P02-SRC-14B",
+        "P02-SRC-14C"
+      ],
+      "locator": "作者仓库 DMS 数据及任务分组",
+      "boundary": "只评测 ProteinGym 汇编的 DMS 已测量结果，不把模型评分、预测输出或临床变体混入。",
+      "content": "多来源蛋白质的变异功能或适应度测量。",
+      "limitation": "GPT 未指定发布版及替换/插缺子表，按测量家族归类，版次待另行定位。",
+      "primary_source_url": "https://api.github.com/repos/OATML-Markslab/ProteinGym",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "15",
+      "name": "Precision Medicine Knowledge Graph",
+      "asset_kind": "knowledge_graph",
+      "identifier": "10.7910/DVN/IXA7BM",
+      "version": "Dataverse 2.1",
+      "published_on": "2022-04-25",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-15"
+      ],
+      "locator": "latestVersion / dataset description",
+      "boundary": "Dataverse 的 PrimeKG 精准医学知识图谱发布。",
+      "content": "整合疾病、药物、表型、基因等跨尺度实体和关系。",
+      "limitation": "2022-04-25 为发布记录 publicationDate，v2.1 的 releaseTime 为 2022-05-02。",
+      "primary_source_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/IXA7BM",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "16",
+      "name": "Genomes to Fields 2018 Data Set",
+      "asset_kind": "observational_release",
+      "identifier": "10.25739/anqq-sg86",
+      "version": "2018 田间季",
+      "published_on": "2020",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-16",
+        "P02-SRC-16B"
+      ],
+      "locator": "DataCite title / dates / Abstract",
+      "boundary": "仅 2018 季玉米田间试验发布，排除独立微生物和其他年份数据。",
+      "content": "玉米基因型、环境与田间表型联合观测。",
+      "limitation": "2020 为存档登记的发布年；asset season 2018。",
+      "primary_source_url": "https://api.datacite.org/dois/10.25739/anqq-sg86",
+      "retrieved_at": "2026-12-10T13:49:51+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "17",
+      "name": "TreeOfLife-10M",
+      "asset_kind": "labeled_image_collection",
+      "identifier": "imageomics/TreeOfLife-10M",
+      "version": "91debffb7146c32c89d76feb1eb575b555e2ecc7",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-17",
+        "P02-SRC-17B"
+      ],
+      "locator": "数据卡描述 / 标签与用途",
+      "boundary": "作者发布的生物图像与分类标签；训练使用与数据集编目分离。",
+      "content": "跨物种图像和生物分类标签，也支持机器学习评测。",
+      "limitation": "按所列仓库提交固定记录。",
+      "primary_source_url": "https://huggingface.co/api/datasets/imageomics/TreeOfLife-10M",
+      "retrieved_at": "2026-12-10T13:47:24+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "18",
+      "name": "GeoLifeCLEF 2024",
+      "asset_kind": "competition_benchmark",
+      "identifier": "geolifeclef-2024",
+      "version": "2024 官方赛届",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-18E",
+        "P02-SRC-18B"
+      ],
+      "locator": "主办方任务说明和数据范围 / Kaggle overview",
+      "boundary": "官方赛事的植物物种分布预测基准，含环境和空间信息。",
+      "content": "植物分布测量与面向预测方法的竞赛材料。",
+      "limitation": "独立出现数据可重设为生态资产；赛事打包口径保留。",
+      "primary_source_url": "https://www.imageclef.org/node/317",
+      "retrieved_at": "2026-12-10T13:51:43+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "19",
+      "name": "BacterAI 实验测量数据",
+      "asset_kind": "study_measurement_subset",
+      "identifier": "10.1038/s41564-023-01376-0（论文）",
+      "version": "2023 论文所述测量",
+      "published_on": "2023-05-04",
+      "status": "verified_at_collection_scope",
+      "evidence_ids": [
+        "P02-SRC-19",
+        "P02-SRC-19C"
+      ],
+      "locator": "出版方章节及研究摘要 / Crossref title and date",
+      "boundary": "只评估原研究所述细菌生长及代谢表型测量，独立切出仪器与自动化平台能力评价。",
+      "content": "细菌生长与营养相关表型。",
+      "limitation": "记录研究级题录和测量主题；未把论文 DOI 当作独立数据集号。",
+      "primary_source_url": "https://api.crossref.org/works/10.1038/s41564-023-01376-0",
+      "retrieved_at": "2026-12-10T13:49:51+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "20",
+      "name": "LAB-Bench",
+      "asset_kind": "benchmark_evaluation",
+      "identifier": "arXiv:2407.10362（说明）",
+      "version": null,
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-20"
+      ],
+      "locator": "arXiv title / abstract",
+      "boundary": "面向生命科学研究任务的模型与 Agent 能力评测资源，按发布论文所述基准边界。",
+      "content": "跨生命科学的科学推理、检索与研究能力评估。",
+      "limitation": "没有用题库原始载荷作为此阶段材料，资产版本未从摘要推定。",
+      "primary_source_url": "https://arxiv.org/abs/2407.10362",
+      "retrieved_at": "2026-12-10T13:47:25+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "21",
+      "name": "PMC Open Access Subset",
+      "asset_kind": "rolling_literature_subset",
+      "identifier": "PMC OA Subset",
+      "version": "滚动公开子集",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-21"
+      ],
+      "locator": "PMC About / coverage / licensing",
+      "boundary": "PMC 为开放复用条件整理的跨领域文章子集，测试全子集编目；正式入库范围需额外限定。",
+      "content": "多领域科学文献，以许可及复用条件组织。",
+      "limitation": "逐篇适用许可，子集清单随时间变化。",
+      "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/",
+      "retrieved_at": "2026-12-10T13:47:25+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "22",
+      "name": "MIMIC-IV v3.1",
+      "asset_kind": "credentialed_clinical_release",
+      "identifier": "MIMIC-IV / 3.1",
+      "version": "3.1",
+      "published_on": "2024-10-11",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-22"
+      ],
+      "locator": "PhysioNet version / project description / Access Policy",
+      "boundary": "仅 v3.1 的临床与重症记录数据发布。",
+      "content": "临床就诊、诊疗及重症监测。",
+      "limitation": "公开项目说明核验通过；底层患者记录须凭证和使用协议。",
+      "primary_source_url": "https://physionet.org/content/mimiciv/3.1/",
+      "retrieved_at": "2026-12-10T13:47:26+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "23",
+      "name": "USDA National Nutrient Database for Standard Reference, Legacy Release",
+      "asset_kind": "nutrient_reference",
+      "identifier": "SR Legacy",
+      "version": "2018 final release",
+      "published_on": "2018",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-23"
+      ],
+      "locator": "FoodData Central / SR Legacy 2018 download row",
+      "boundary": "USDA 食品标准参考终版中食品及营养成分，不把 Foundation Foods 或后续发布合入。",
+      "content": "食品成分和营养数据。",
+      "limitation": "2018 为 SR Legacy 最终发布年。",
+      "primary_source_url": "https://fdc.nal.usda.gov/download-datasets",
+      "retrieved_at": "2026-12-10T13:47:25+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "24",
+      "name": "四腔心脏虚拟队列（GPT 称 v2）",
+      "asset_kind": "virtual_cohort",
+      "identifier": "10.5281/zenodo.3890034",
+      "version": null,
+      "published_on": null,
+      "status": "engineering_review_needed",
+      "evidence_ids": [
+        "P02-SRC-24",
+        "P02-SRC-24B",
+        "P02-SRC-24C",
+        "P02-SRC-24D"
+      ],
+      "locator": "Zenodo metadata.version / version history / original paper",
+      "boundary": "候选匹配为 24 个来自心衰病例的人类四腔心脏虚拟模型与网格发布。",
+      "content": "病理背景明确的器官仿真模型资源。",
+      "limitation": "原 GPT 未提供可见 DOI。Zenodo 仅展示一个发布，metadata.version 为空且 revision=2；无法确认“v2”或版本级分层文件，暂用 DOI 作为候选匹配。",
+      "primary_source_url": "https://api.datacite.org/dois/10.5281/zenodo.3890034",
+      "retrieved_at": "2026-12-10T13:49:52+08:00",
+      "cohort": "baseline"
+    },
+    {
+      "asset_id": "25",
+      "name": "USDA 2022 Census of Agriculture Table 12: Cattle and Calves — Inventory",
+      "asset_kind": "tabular_statistical_release",
+      "identifier": "USDA Census / Vol.1 Chapter1 US / Table 12",
+      "version": "2022 census（表内含 2022 和 2017）",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-25"
+      ],
+      "locator": "Volume 1 / Chapter 1 / Table 12",
+      "boundary": "只核验牛和犊牛的存栏统计表。",
+      "content": "牲畜存栏与生产统计。",
+      "limitation": "按表的官方统计单位复核，不能解释为个体表型。",
+      "primary_source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+      "retrieved_at": "2026-12-10T13:47:26+08:00",
+      "cohort": "supplement"
+    },
+    {
+      "asset_id": "26",
+      "name": "NAHMS Dairy 2014 动物健康调查",
+      "asset_kind": "study_report_collection",
+      "identifier": "USDA NAHMS / Dairy 2014",
+      "version": "2014 survey",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-26H"
+      ],
+      "locator": "Dairy Studies / Dairy 2014 发布资料",
+      "boundary": "官方 Dairy 2014 奶牛健康调查公开报告集合；只使用调查域的发布说明。",
+      "content": "家畜健康与管理、流行情况等群体调查。",
+      "limitation": "2014 为调查年份，各报告发布时间不同。报告集合不等于农场级微数据。",
+      "primary_source_url": "https://www.aphis.usda.gov/livestock-poultry-disease/nahms/nahms-dairy-studies",
+      "retrieved_at": "2026-12-10T13:52:24+08:00",
+      "cohort": "supplement"
+    },
+    {
+      "asset_id": "27",
+      "name": "FAO Fishery and Aquaculture Statistics Yearbook 2024 — Aquaculture Production",
+      "asset_kind": "official_production_series",
+      "identifier": "10.4060/ce1217en",
+      "version": "2024 年鉴养殖生产章节",
+      "published_on": "2026",
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-27D",
+        "P02-SRC-27J"
+      ],
+      "locator": "FAO Yearbook 2024 / Chapter 3 Aquaculture production / 3.21–3.22 / ISSCAAP",
+      "boundary": "FAO 2024 年鉴养殖生产章节，覆盖养殖动物及藻类统计，排除独立捕捞章节。",
+      "content": "养殖生产与品类和地域汇总。",
+      "limitation": "2026 为年鉴出版年；归类依据出版者的可检索文本，PDF 直链在本环境未保存，失败和替代路径保留。",
+      "primary_source_url": "https://doi.org/10.4060/ce1217en",
+      "retrieved_at": "2026-12-10T14:02:17+08:00",
+      "cohort": "supplement"
+    },
+    {
+      "asset_id": "28",
+      "name": "FAO Global Forest Resources Assessment 2025 森林资料",
+      "asset_kind": "assessment_release",
+      "identifier": "FRA 2025",
+      "version": "2025 assessment",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-28E",
+        "P02-SRC-28F"
+      ],
+      "locator": "FRA 2025 评估 / Country reports",
+      "boundary": "2025 轮森林资源评估中的国别报告，保留林业管理与森林生态多源指标。",
+      "content": "森林面积、状态、管理和资源的跨国评估。",
+      "limitation": "不同指标可分离时分别标注；森林资源覆盖不代替草地数据。",
+      "primary_source_url": "https://www.fao.org/forest-resources-assessment/past-assessments/fra-2025/en",
+      "retrieved_at": "2026-12-10T13:51:44+08:00",
+      "cohort": "supplement"
+    },
+    {
+      "asset_id": "29",
+      "name": "USDA FoodData Central Foundation Foods",
+      "asset_kind": "nutrient_reference",
+      "identifier": "FoodData Central / Foundation Foods",
+      "version": "滚动发布",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-29",
+        "P02-SRC-23"
+      ],
+      "locator": "Foundation Foods data documentation / download row",
+      "boundary": "只核查 Foundation Foods 的食品、个体样品及成分分析数据。",
+      "content": "食品组成及成分变异，附样本和分析元数据。",
+      "limitation": "与 SR Legacy 各自有发布边界；滚动版次未在本次测试冻结。",
+      "primary_source_url": "https://fdc.nal.usda.gov/data-documentation",
+      "retrieved_at": "2026-12-10T13:47:25+08:00",
+      "cohort": "supplement"
+    },
+    {
+      "asset_id": "30",
+      "name": "USDA ERS Major Land Uses: Grassland Pasture and Range by State",
+      "asset_kind": "tabular_statistical_release",
+      "identifier": "Major Land Uses / Grassland Pasture and Range",
+      "version": "1945–2022 系列",
+      "published_on": null,
+      "status": "verified",
+      "evidence_ids": [
+        "P02-SRC-30"
+      ],
+      "locator": "Data files / Grassland pasture and range 1945–2022 by State",
+      "boundary": "草地放牧及非森林牧地州级时间序列，按发布定义排除耕地放牧及林地放牧。",
+      "content": "土地利用、放牧范围和面积的统计。",
+      "limitation": "草地物种组成或群落监测资料需另列。",
+      "primary_source_url": "https://www.ers.usda.gov/data-products/major-land-uses",
+      "retrieved_at": "2026-12-10T13:52:24+08:00",
+      "cohort": "supplement"
+    }
+  ]
+}

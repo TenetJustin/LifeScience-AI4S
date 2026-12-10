@@ -1,0 +1,3446 @@
+{
+  "schema_version": 1,
+  "project": "LifeScience-AI4S",
+  "plan_task_count": 256,
+  "scope": "Phase 00 与 01 已有工程资产；Phase 02 三版本对账完成，心脏 v2 待核；Phase 03 两轨结构通过独立工程验证，科学签核待定。 后续由 Codex 统一执行，G2 开放，Codex 2 Phase 07-A 和 GPT Phase 05 V0.2 待独立合并。",
+  "phase_dependencies_basis": "MASTER_PLAN.md 第四节及各阶段关卡。逐任务依赖按本轮直接前置关系登记。",
+  "gates": {
+    "G1": "passed_dual_track",
+    "G2": "open",
+    "G3": "open",
+    "G4": "open",
+    "G5": "open"
+  },
+  "capability_check": {
+    "status": "passed",
+    "report": "11_validation/audit_reports/phase_00_capabilities.json",
+    "evidence_id": "CAPABILITIES-REPORT"
+  },
+  "phases": [
+    {
+      "id": "00",
+      "title": "项目初始化与研究规范",
+      "depends_on_phases": [],
+      "status": "completed"
+    },
+    {
+      "id": "01",
+      "title": "权威生命科学分类体系研究",
+      "depends_on_phases": [
+        "00"
+      ],
+      "status": "in_review_with_gaps"
+    },
+    {
+      "id": "02",
+      "title": "生命科学一级分类设计",
+      "depends_on_phases": [
+        "01",
+        "04"
+      ],
+      "status": "partial"
+    },
+    {
+      "id": "03",
+      "title": "完整生命科学学科分类树建设",
+      "depends_on_phases": [
+        "02"
+      ],
+      "status": "partial"
+    },
+    {
+      "id": "04",
+      "title": "AI 时代生命科学研究范式研究",
+      "depends_on_phases": [
+        "00"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "05",
+      "title": "细分研究领域的数据类型设计",
+      "depends_on_phases": [
+        "03",
+        "04"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "06",
+      "title": "一维分类编码与索书号体系设计",
+      "depends_on_phases": [
+        "03",
+        "05"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "07",
+      "title": "数据属性体系与知识关联设计",
+      "depends_on_phases": [
+        "03",
+        "05"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "08",
+      "title": "小规模数据资产试点",
+      "depends_on_phases": [
+        "06",
+        "07"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "09",
+      "title": "国内外生命科学数据资源全面研究",
+      "depends_on_phases": [
+        "08"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "10",
+      "title": "真实数据集筛选、获取与标签标注",
+      "depends_on_phases": [
+        "09"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "11",
+      "title": "科学数据质量治理与合规研究",
+      "depends_on_phases": [
+        "07"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "12",
+      "title": "AI-ready 数据资产建设方案",
+      "depends_on_phases": [
+        "04",
+        "07"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "13",
+      "title": "统一科学数据基础设施与知识库设计",
+      "depends_on_phases": [
+        "08",
+        "09",
+        "10"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "14",
+      "title": "全面验证、审查与迭代",
+      "depends_on_phases": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "15",
+      "title": "AI 工具使用过程复盘",
+      "depends_on_phases": [
+        "00",
+        "14"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "16",
+      "title": "正式交付与面试准备",
+      "depends_on_phases": [
+        "14",
+        "15"
+      ],
+      "status": "planned"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "00.01",
+      "title": "拆解招聘方要求，建立需求与交付物对应关系",
+      "owner": "GPT",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/00.01.md",
+      "outputs": [
+        "01_research/phase_00_protocol.md"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-BRIEF",
+        "PROJECT-USER-REQUIREMENTS"
+      ]
+    },
+    {
+      "id": "00.02",
+      "title": "明确项目研究范围、研究对象及建设目标",
+      "owner": "GPT",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [
+        "00.01"
+      ],
+      "execution_log": "12_logs/codex_execution/00.02.md",
+      "outputs": [
+        "01_research/phase_00_protocol.md"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-USER-REQUIREMENTS"
+      ]
+    },
+    {
+      "id": "00.03",
+      "title": "制定研究原则、执行规范与验收标准",
+      "owner": "GPT",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [
+        "00.01",
+        "00.02"
+      ],
+      "execution_log": "12_logs/codex_execution/00.03.md",
+      "outputs": [
+        "01_research/phase_00_protocol.md",
+        "AGENTS.md",
+        "11_validation/issue_registry.json"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-BRIEF"
+      ]
+    },
+    {
+      "id": "00.04",
+      "title": "建立项目目录及 Git 版本管理",
+      "owner": "Codex",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/00.04.md",
+      "outputs": [
+        "README.md",
+        "11_validation/audit_reports/phase_00_capabilities.json",
+        "11_validation/audit_reports/cloud-status.json"
+      ],
+      "evidence_ids": [
+        "CAPABILITIES-REPORT",
+        "CLOUD-STATUS"
+      ]
+    },
+    {
+      "id": "00.05",
+      "title": "建立统一研究日志与任务状态管理机制",
+      "owner": "Codex",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [
+        "00.04"
+      ],
+      "execution_log": "12_logs/codex_execution/00.05.md",
+      "outputs": [
+        "TASK_TRACKER.json",
+        "12_logs/codex_execution"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN"
+      ]
+    },
+    {
+      "id": "00.06",
+      "title": "建立原始资料库、证据库及引用规范",
+      "owner": "Codex",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [
+        "00.03",
+        "00.04"
+      ],
+      "execution_log": "12_logs/codex_execution/00.06.md",
+      "outputs": [
+        "07_evidence/evidence_registry.json",
+        "07_evidence/README.md",
+        "01_research/classification_standards/schema"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "CAPABILITIES-REPORT"
+      ]
+    },
+    {
+      "id": "00.07",
+      "title": "建立分类决策记录及争议问题记录",
+      "owner": "GPT + Codex",
+      "phase": "00",
+      "status": "completed",
+      "depends_on": [
+        "00.02",
+        "00.03",
+        "00.04"
+      ],
+      "execution_log": "12_logs/codex_execution/00.07.md",
+      "outputs": [
+        "DECISIONS.md",
+        "11_validation/issue_registry.json"
+      ],
+      "evidence_ids": [
+        "PROJECT-PLAN",
+        "PROJECT-USER-REQUIREMENTS"
+      ]
+    },
+    {
+      "id": "01.01",
+      "title": "研究生命科学的学科定义、发展历程及研究边界",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "01.02",
+      "title": "研究我国国家标准《学科分类与代码》及其适用版本",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "GB-2009",
+        "GB-CATALOG",
+        "GB-ONLINE"
+      ]
+    },
+    {
+      "id": "01.03",
+      "title": "研究国家自然科学基金申请代码体系",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "NSFC-2026",
+        "NSFC-C-02",
+        "NSFC-T-01"
+      ]
+    },
+    {
+      "id": "01.04",
+      "title": "研究《中国图书馆分类法》的生命科学相关分类",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "CLC-REV5-PDF",
+        "CLC-FUDAN",
+        "CLC-SSPU"
+      ]
+    },
+    {
+      "id": "01.05",
+      "title": "研究 OECD 科学技术领域分类体系",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "FORD-2015",
+        "FOS-2007",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "id": "01.06",
+      "title": "研究 Web of Science、Scopus 等学术分类体系",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "WOS-CATEGORIES",
+        "WOS-AREAS",
+        "SCOPUS-SUBJAREA"
+      ]
+    },
+    {
+      "id": "01.07",
+      "title": "研究 MeSH、EDAM 等生物医学知识组织体系",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "MESH-2026",
+        "MESH-2027",
+        "EDAM-OWL",
+        "GO-DOCS",
+        "NCBI-TAXONOMY"
+      ]
+    },
+    {
+      "id": "01.08",
+      "title": "研究国内外高校、研究院所的生命科学学科设置",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "MOE-PDF-HUDONG",
+        "CAMBRIDGE-THEMES",
+        "NIH-INSTITUTES"
+      ]
+    },
+    {
+      "id": "01.09",
+      "title": "获取并保存上述体系的官方资料及版本信息",
+      "owner": "Codex",
+      "phase": "01",
+      "status": "partial",
+      "depends_on": [
+        "00.04",
+        "00.06"
+      ],
+      "execution_log": "12_logs/codex_execution/01.09.md",
+      "outputs": [
+        "01_research/classification_standards/SOURCES.json",
+        "01_research/classification_standards/REQUESTS.json",
+        "07_evidence/evidence_registry.json",
+        "12_logs/codex_execution/acquisition",
+        "01_research/classification_standards/GB_AMENDMENTS.json",
+        "01_research/classification_standards/PHASE_01_COMPLETENESS.md"
+      ],
+      "evidence_ids": [
+        "GB-2009",
+        "GB-CATALOG",
+        "GB-ONLINE",
+        "NSFC-2026",
+        "CLC-FUDAN",
+        "FORD-2015",
+        "WOS-CATEGORIES",
+        "SCOPUS-SUBJAREA",
+        "MESH-2027",
+        "EDAM-OWL",
+        "ANZSRC-FOR-XLSX",
+        "GB-AMENDMENT-1",
+        "GB-AMENDMENT-2",
+        "ASJC-WAYBACK-15181",
+        "CLC-NDL-BOOK-RECORD",
+        "GO-BASIC",
+        "OPENALEX-V2-TOPICS",
+        "LCC-PUBLISHED-Q",
+        "NCBI-TAXONOMY-LINEAGES"
+      ],
+      "followup": {
+        "date": "2026-12-10",
+        "summary": "已取得两份国标修改单、历史 ASJC 官方数字表及中图法第五版正式书目。中图法正式详表与 ASJC 现行工作簿待补。",
+        "issue_ids": [
+          "ISSUE-002",
+          "ISSUE-003",
+          "ISSUE-004"
+        ]
+      }
+    },
+    {
+      "id": "01.10",
+      "title": "将不同分类体系转换为结构化数据",
+      "owner": "Codex",
+      "phase": "01",
+      "status": "partial",
+      "depends_on": [
+        "01.09"
+      ],
+      "execution_log": "12_logs/codex_execution/01.10.md",
+      "outputs": [
+        "01_research/classification_standards/normalized",
+        "01_research/classification_standards/schema",
+        "01_research/classification_standards/TRANSCRIPTIONS.json",
+        "01_research/classification_standards/GB_AMENDMENTS.json",
+        "01_research/classification_standards/image_review",
+        "11_validation/audit_reports"
+      ],
+      "evidence_ids": [
+        "ANZSRC-FOR-XLSX",
+        "MOE-PDF-HUDONG",
+        "NSFC-C-02",
+        "MESH-2026",
+        "MESH-2027",
+        "EDAM-OWL",
+        "CLC-FUDAN",
+        "GB-AMENDMENT-1",
+        "GB-AMENDMENT-2",
+        "ASJC-WAYBACK-15181",
+        "GO-BASIC",
+        "OPENALEX-V2-TOPICS",
+        "NCBI-TAXONOMY-LINEAGES",
+        "ANZSRC-SEO",
+        "ANZSRC-TOA"
+      ],
+      "followup": {
+        "date": "2026-12-10",
+        "summary": "国标 62 个一级、基金委 C/H 一级和 T 受理代码完成目视核验。全页 OCR 已保留，其他下级候选等待目视确认。",
+        "issue_ids": [
+          "ISSUE-004",
+          "ISSUE-005"
+        ]
+      }
+    },
+    {
+      "id": "01.11",
+      "title": "建立不同学科分类体系之间的映射关系",
+      "owner": "GPT + Codex",
+      "phase": "01",
+      "status": "partial",
+      "depends_on": [
+        "01.09",
+        "01.10",
+        "01.12"
+      ],
+      "execution_log": "12_logs/codex_execution/01.11.md",
+      "outputs": [
+        "02_taxonomy/classification_mapping.csv",
+        "01_research/classification_standards/HANDOFF.md",
+        "01_research/classification_standards/GPT_REVIEW.md",
+        "11_validation/audit_reports/phase_01_abs_crosswalk.json",
+        "11_validation/audit_reports"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01",
+        "ANZSRC-FORD-XLSX",
+        "NSFC-C-02",
+        "MOE-PDF-HUDONG",
+        "ANZSRC-FOR-XLSX",
+        "FORD-2015"
+      ],
+      "followup": {
+        "date": "2026-12-10",
+        "summary": "取得 283 条官方组映射和 8 条待科学复审候选，保留三条不可直接迁移的官方行。",
+        "issue_ids": [
+          "ISSUE-009"
+        ]
+      }
+    },
+    {
+      "id": "01.12",
+      "title": "分析各分类体系的划分逻辑、优点及局限性",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [
+        "01.01",
+        "01.02",
+        "01.03",
+        "01.04",
+        "01.05",
+        "01.06",
+        "01.07",
+        "01.08"
+      ],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "01.13",
+      "title": "总结适合本项目借鉴的分类原则",
+      "owner": "GPT",
+      "phase": "01",
+      "status": "gpt_draft_received",
+      "depends_on": [
+        "01.12"
+      ],
+      "execution_log": "01_research/classification_standards/GPT_REVIEW.md",
+      "outputs": [
+        "12_logs/gpt_research/phase_01_chat_export.md",
+        "01_research/classification_standards/GPT_REVIEW.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "02.01",
+      "title": "提出不同一级分类方案",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.01.md",
+      "outputs": [
+        "02_taxonomy/phase_02/candidates.json",
+        "02_taxonomy/phase_02/schema.json"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02"
+      ]
+    },
+    {
+      "id": "02.02",
+      "title": "比较各方案的科学合理性",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.02.md",
+      "outputs": [
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/external_mappings.json"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "02.03",
+      "title": "比较各方案的层级包含性与同级一致性",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.03.md",
+      "outputs": [
+        "02_taxonomy/phase_02/candidates.json",
+        "02_taxonomy/phase_02/evaluation.json",
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02"
+      ]
+    },
+    {
+      "id": "02.04",
+      "title": "比较各方案对四大建设目标的适用程度",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.04.md",
+      "outputs": [
+        "02_taxonomy/phase_02/evaluation.json",
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GPT-PHASE04"
+      ]
+    },
+    {
+      "id": "02.05",
+      "title": "分析基础科学、应用科学与方法科学之间的边界",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.05.md",
+      "outputs": [
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md",
+        "02_taxonomy/phase_02/conflict_register.json"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GPT-PHASE04",
+        "P02-SRC-09E",
+        "P02-SRC-13",
+        "P02-SRC-20"
+      ]
+    },
+    {
+      "id": "02.06",
+      "title": "分析医学、农业、生态、生物工程等领域的归属",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.06.md",
+      "outputs": [
+        "02_taxonomy/phase_02/assignments.json",
+        "02_taxonomy/phase_02/external_mappings.json",
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "P02-SRC-04B",
+        "P02-SRC-16",
+        "P02-SRC-18E",
+        "P02-SRC-09E"
+      ]
+    },
+    {
+      "id": "02.07",
+      "title": "研究一级分类的交叉冲突及潜在遗漏",
+      "owner": "GPT",
+      "phase": "02",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_02/02.07.md",
+      "outputs": [
+        "02_taxonomy/phase_02/conflict_register.json",
+        "11_validation/taxonomy_tests/phase_02_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "GPT-PHASE02",
+        "GPT-PHASE04",
+        "P02-SRC-24D",
+        "P02-SRC-26H",
+        "P02-SRC-28E",
+        "P02-SRC-30"
+      ]
+    },
+    {
+      "id": "02.08",
+      "title": "利用代表性学科和典型数据资产进行压力测试",
+      "owner": "GPT + Codex",
+      "phase": "02",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/02.08.md",
+      "outputs": [
+        "02_taxonomy/phase_02/reconciliation/reconciliation.csv",
+        "02_taxonomy/phase_02/reconciliation/audited-revision.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md",
+        "02_taxonomy/phase_03/review/stress_cases.json"
+      ],
+      "evidence_ids": [
+        "P03-PHASE02-WORKBOOK",
+        "GPT-PHASE02",
+        "P03-SRC-24"
+      ]
+    },
+    {
+      "id": "02.09",
+      "title": "对不同方案建立结构化评价矩阵",
+      "owner": "Codex",
+      "phase": "02",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/02.09.md",
+      "outputs": [
+        "02_taxonomy/phase_02/reconciliation/gpt-original.json",
+        "02_taxonomy/phase_02/reconciliation/score-comparison.json",
+        "02_taxonomy/phase_02/reconciliation/RECONCILIATION.md"
+      ],
+      "evidence_ids": [
+        "P03-PHASE02-WORKBOOK",
+        "GPT-PHASE02"
+      ]
+    },
+    {
+      "id": "02.10",
+      "title": "确定一级分类最终方案及选择理由",
+      "owner": "GPT + 你",
+      "phase": "02",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/02.10.md",
+      "outputs": [
+        "MASTER_PLAN.md",
+        "DECISIONS.md",
+        "07_evidence/phase_03/g1-confirmation.md"
+      ],
+      "evidence_ids": [
+        "P03-G1-CONFIRMATION",
+        "P03-PLAN-ACTIVE",
+        "P03-G1-CHAT"
+      ]
+    },
+    {
+      "id": "03.01",
+      "title": "确定每一级分类的定义、作用及划分标准",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.01.md",
+      "outputs": [
+        "02_taxonomy/phase_03/README.md",
+        "02_taxonomy/phase_03/review/scope_rules.tsv",
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "P03-HANDOFF-REPORT",
+        "P03-G1-CONFIRMATION",
+        "GPT-PHASE04"
+      ]
+    },
+    {
+      "id": "03.02",
+      "title": "构建全部二级学科群",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.02.md",
+      "outputs": [
+        "02_taxonomy/phase_03/baseline/taxonomy_a.json",
+        "02_taxonomy/phase_03/baseline/taxonomy_e.json",
+        "11_validation/audit_reports/phase_03_integrity.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-HANDOFF-VALIDATION"
+      ]
+    },
+    {
+      "id": "03.03",
+      "title": "构建全部三级分支学科",
+      "owner": "GPT + Codex",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.03.md",
+      "outputs": [
+        "02_taxonomy/phase_03/baseline/taxonomy_a.json",
+        "02_taxonomy/phase_03/baseline/taxonomy_e.json",
+        "02_taxonomy/phase_03/review/definitions.json",
+        "11_validation/audit_reports/phase_03_integrity.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-HANDOFF-VALIDATION"
+      ]
+    },
+    {
+      "id": "03.04",
+      "title": "构建四级及更细粒度研究主题",
+      "owner": "GPT + Codex",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.04.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/definitions.json",
+        "02_taxonomy/phase_03/baseline/taxonomy_e.json",
+        "11_validation/audit_reports/phase_03_integrity.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-HANDOFF-REPORT"
+      ]
+    },
+    {
+      "id": "03.05",
+      "title": "为每个分类节点建立中英文标准名称",
+      "owner": "Codex",
+      "phase": "03",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.05.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/definitions.json",
+        "11_validation/audit_reports/phase_03_integrity.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON"
+      ]
+    },
+    {
+      "id": "03.06",
+      "title": "为每个分类节点编写科学定义",
+      "owner": "GPT + Codex",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.06.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/definitions.json",
+        "02_taxonomy/phase_03/review/authority_mapping.json",
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-AUTHORITY-19",
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "03.07",
+      "title": "明确每个分类节点的收录范围与排除范围",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.07.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/definitions.json",
+        "02_taxonomy/phase_03/review/boundary_revisions.json",
+        "02_taxonomy/phase_03/review/scope_rules.tsv"
+      ],
+      "evidence_ids": [
+        "P03-HANDOFF-REPORT",
+        "P03-REVISION-10",
+        "P02-SRC-20"
+      ]
+    },
+    {
+      "id": "03.08",
+      "title": "建立学科别名、历史名称及同义词映射",
+      "owner": "Codex",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.08.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/definitions.json",
+        "02_taxonomy/phase_03/review/conflict_register.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-REVISION-10"
+      ]
+    },
+    {
+      "id": "03.09",
+      "title": "补充新兴生命科学及交叉研究方向",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.09.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/coverage.json",
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "P03-HANDOFF-REPORT",
+        "GPT-PHASE04",
+        "GPT-PHASE01"
+      ]
+    },
+    {
+      "id": "03.10",
+      "title": "处理交叉学科、综合学科及方法学归属问题",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.10.md",
+      "outputs": [
+        "02_taxonomy/phase_03/review/stress_cases.json",
+        "02_taxonomy/phase_03/review/conflict_register.json",
+        "02_taxonomy/phase_03/review/crosswalk.json"
+      ],
+      "evidence_ids": [
+        "P03-STRESS-29",
+        "P03-CROSSWALK-A",
+        "P03-REVISION-10",
+        "P02-SRC-20",
+        "P02-SRC-18E"
+      ]
+    },
+    {
+      "id": "03.11",
+      "title": "制定分类树停止细分的判断标准",
+      "owner": "GPT",
+      "phase": "03",
+      "status": "gpt_draft_received",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.11.md",
+      "outputs": [
+        "02_taxonomy/phase_03/README.md",
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md"
+      ],
+      "evidence_ids": [
+        "P03-HANDOFF-REPORT"
+      ]
+    },
+    {
+      "id": "03.12",
+      "title": "将完整分类树转换为机器可读结构",
+      "owner": "Codex",
+      "phase": "03",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.12.md",
+      "outputs": [
+        "02_taxonomy/phase_03/baseline/taxonomy_a.json",
+        "02_taxonomy/phase_03/baseline/taxonomy_e.json",
+        "02_taxonomy/phase_03/baseline/crosswalk.json",
+        "11_validation/audit_reports/phase_03_integrity.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-HANDOFF-VALIDATION",
+        "P03-CROSSWALK-A",
+        "P03-CROSSWALK-E",
+        "P03-CROSSWALK-JSON"
+      ]
+    },
+    {
+      "id": "03.13",
+      "title": "开发可展开、收起、搜索的交互式分类树",
+      "owner": "Codex",
+      "phase": "03",
+      "status": "completed",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.13.md",
+      "outputs": [
+        "10_prototype/taxonomy_explorer/index.html",
+        "11_validation/audit_reports/phase_03_explorer_smoke.json"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "P03-CROSSWALK-A"
+      ]
+    },
+    {
+      "id": "03.14",
+      "title": "检查各级节点的包含关系、重复及遗漏",
+      "owner": "GPT + Codex",
+      "phase": "03",
+      "status": "partial",
+      "depends_on": [],
+      "execution_log": "12_logs/codex_execution/phase_03/03.14.md",
+      "outputs": [
+        "11_validation/audit_reports/phase_03_integrity.json",
+        "11_validation/taxonomy_tests/phase_03_independent_verification.md",
+        "02_taxonomy/phase_03/GPT_REVIEW_HANDOFF.md",
+        "02_taxonomy/phase_03/review/crosswalk.json",
+        "02_taxonomy/phase_03/review/authority_detail_review.json"
+      ],
+      "evidence_ids": [
+        "P03-HANDOFF-REPORT",
+        "P03-CROSSWALK-A",
+        "P03-REVISION-10",
+        "P03-STRESS-29",
+        "P03-AUTHORITY-19",
+        "P03-G1-CONFIRMATION"
+      ]
+    },
+    {
+      "id": "04.01",
+      "title": "研究 AI for Science 在生命科学中的发展与应用",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.02",
+      "title": "研究基因组基础模型及训练数据需求",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.03",
+      "title": "研究蛋白质语言模型、结构模型及生成模型",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.04",
+      "title": "研究单细胞与多组学基础模型",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.05",
+      "title": "研究 AI 制药与分子设计模型",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.06",
+      "title": "研究虚拟细胞、虚拟器官及生命系统建模",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.07",
+      "title": "研究医学与生物多模态模型",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.08",
+      "title": "研究科学世界模型与科学过程仿真",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.09",
+      "title": "研究科研 Agent 与自动化实验室",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.10",
+      "title": "研究科学知识图谱与科学推理模型",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.11",
+      "title": "研究科学模型评测及 Benchmark",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.12",
+      "title": "搜集代表性模型的论文、模型卡及训练数据说明",
+      "owner": "Codex",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.13",
+      "title": "提取模型任务、输入输出、训练数据及评测数据",
+      "owner": "Codex",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.14",
+      "title": "建立 AI 模型—科学问题—数据需求映射表",
+      "owner": "GPT + Codex",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "04.15",
+      "title": "识别传统科学数据体系对 AI 需求的覆盖缺口",
+      "owner": "GPT",
+      "phase": "04",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.01",
+      "title": "建立细分研究主题的数据需求分析模板",
+      "owner": "GPT",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.02",
+      "title": "分析各主题的基础观测数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.03",
+      "title": "分析各主题的实验测量数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.04",
+      "title": "分析各主题的功能、扰动与响应数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.05",
+      "title": "分析各主题的时序及动态过程数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.06",
+      "title": "分析各主题的多模态及配对数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.07",
+      "title": "分析各主题的计算模拟及预测数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.08",
+      "title": "分析各主题的设计、优化及实验验证数据需求",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.09",
+      "title": "分析各主题的负结果、失败实验及不确定性数据",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.10",
+      "title": "分析各主题的文献、科学知识及证据数据",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.11",
+      "title": "分析各主题的训练、验证及独立评测数据",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.12",
+      "title": "将数据类型挂载至对应的研究主题下",
+      "owner": "Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.13",
+      "title": "判断数据类型之间是否存在重复或交叉",
+      "owner": "GPT",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.14",
+      "title": "明确数据类型与数据格式的区别",
+      "owner": "GPT",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.15",
+      "title": "建立各数据类型的标准定义、边界与典型内容",
+      "owner": "GPT + Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.16",
+      "title": "建立完整的研究领域—研究主题—数据类型映射表",
+      "owner": "Codex",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "05.17",
+      "title": "建立尚无成熟公开资源但具有科研价值的数据需求清单",
+      "owner": "GPT",
+      "phase": "05",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.01",
+      "title": "研究图书分类号及生物分类编码的设计逻辑",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.02",
+      "title": "确定分类编码组成及命名空间",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.03",
+      "title": "确定可变分类深度的编码方式",
+      "owner": "GPT + Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.04",
+      "title": "制定父子节点编码继承规则",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.05",
+      "title": "制定新增、合并、拆分及废弃分类的规则",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.06",
+      "title": "制定编码版本管理和历史映射机制",
+      "owner": "Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.07",
+      "title": "制定数据资产唯一主分类规则",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.08",
+      "title": "制定跨学科数据集归类规则",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.09",
+      "title": "制定复合数据集拆分与整体编目规则",
+      "owner": "GPT",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.10",
+      "title": "区分分类号、数据资产唯一 ID 与数据版本号",
+      "owner": "GPT + Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.11",
+      "title": "编写分类编码自动生成程序",
+      "owner": "Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.12",
+      "title": "编写分类编码合法性验证程序",
+      "owner": "Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.13",
+      "title": "编写分类前缀检索与聚合程序",
+      "owner": "Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "06.14",
+      "title": "验证编码唯一性、继承性及扩展性",
+      "owner": "Codex",
+      "phase": "06",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.01",
+      "title": "研究 FAIR 科学数据原则",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.02",
+      "title": "研究 DataCite、DCAT、Bioschemas 等元数据标准",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.03",
+      "title": "研究不同生命科学数据类型的专业元数据标准",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.04",
+      "title": "确定所有数据资产的通用属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.05",
+      "title": "为每种数据类型设计专属属性",
+      "owner": "GPT + Codex",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.06",
+      "title": "设计 AI 训练适用性属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.07",
+      "title": "设计数据质量与可信度属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.08",
+      "title": "设计来源、证据及数据溯源属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.09",
+      "title": "设计访问权限、许可证及合规属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.10",
+      "title": "设计数据版本、更新与生命周期属性",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.11",
+      "title": "建立物种、基因、蛋白质、疾病等实体标准化规则",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.12",
+      "title": "设计数据集与科学文献之间的关联规则",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.13",
+      "title": "设计数据集与科学实体、实验、模型之间的关联规则",
+      "owner": "GPT",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.14",
+      "title": "制定字段名称、类型、单位、必填及枚举约束",
+      "owner": "Codex",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.15",
+      "title": "建立机器可读数据字典和 JSON Schema",
+      "owner": "Codex",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.16",
+      "title": "建立字段级证据及事实核验机制",
+      "owner": "Codex",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "07.17",
+      "title": "制定缺失值、未知值及不适用字段的处理规范",
+      "owner": "GPT + Codex",
+      "phase": "07",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.01",
+      "title": "选择覆盖不同一级领域的试点数据集",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.02",
+      "title": "选择交叉学科及多模态复合数据集",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.03",
+      "title": "选择实验数据、模拟数据和 AI 预测数据",
+      "owner": "Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.04",
+      "title": "验证数据集能否获得唯一合理的分类链",
+      "owner": "GPT",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.05",
+      "title": "验证通用属性与专业属性是否充分",
+      "owner": "GPT",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.06",
+      "title": "验证数据获取及证据记录流程",
+      "owner": "Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.07",
+      "title": "模拟科研人员专业数据检索",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.08",
+      "title": "模拟 AI 研发人员筛选训练数据",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.09",
+      "title": "模拟科学知识库的跨数据关联",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.10",
+      "title": "汇总分类冲突、字段缺失及编码问题",
+      "owner": "Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "08.11",
+      "title": "修订分类树、编码规范与数据字典",
+      "owner": "GPT + Codex",
+      "phase": "08",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.01",
+      "title": "为每个数据类型生成专业中英文搜索词",
+      "owner": "GPT + Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.02",
+      "title": "建立不同数据资源平台的检索策略",
+      "owner": "GPT",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.03",
+      "title": "按一级领域和分支学科拆分并行研究任务",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.04",
+      "title": "搜索国内权威科学数据平台",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.05",
+      "title": "搜索国际权威科学数据平台",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.06",
+      "title": "搜索专业及小众学科数据库",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.07",
+      "title": "搜索大型科研项目与研究机构资源",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.08",
+      "title": "搜索论文关联原始数据",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.09",
+      "title": "搜索 AI 模型训练数据及评测数据",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.10",
+      "title": "搜索新兴数据类型及行业公开资源",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.11",
+      "title": "核验各数据源运营机构与真实性",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.12",
+      "title": "核验数据源覆盖的研究领域与数据内容",
+      "owner": "GPT + Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.13",
+      "title": "核验官方网站、实际下载地址及 API 入口",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.14",
+      "title": "核验数据库维护状态及更新机制",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.15",
+      "title": "核验访问条件、授权及使用限制",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.16",
+      "title": "识别镜像数据库、重复资源及衍生资源",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.17",
+      "title": "建立数据平台与数据分类节点映射",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.18",
+      "title": "检查分类树末端数据类型的资源覆盖情况",
+      "owner": "Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.19",
+      "title": "对覆盖不足的分类节点进行专项补充研究",
+      "owner": "GPT + Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "09.20",
+      "title": "记录暂无成熟公开数据来源的研究方向及检索证据",
+      "owner": "GPT + Codex",
+      "phase": "09",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.01",
+      "title": "制定关键数据集筛选标准",
+      "owner": "GPT",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.02",
+      "title": "制定数据集代表性及科研价值评价标准",
+      "owner": "GPT",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.03",
+      "title": "制定数据集采集与准入条件",
+      "owner": "GPT",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.04",
+      "title": "为每种正式纳入考核的数据类型筛选候选数据集",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.05",
+      "title": "综合科学价值、数据质量及代表性选择示范数据集",
+      "owner": "GPT + Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.06",
+      "title": "尽可能兼顾国内外科研资源",
+      "owner": "GPT + Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.07",
+      "title": "核验真实数据集的官方名称及唯一标识",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.08",
+      "title": "核验数据集原始版本及发布时间",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.09",
+      "title": "核验研究对象、实验条件与数据产生方式",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.10",
+      "title": "核验数据规模、统计单位及文件格式",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.11",
+      "title": "核验原始数据与加工数据之间的关系",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.12",
+      "title": "核验数据许可证、访问权限及获取方式",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.13",
+      "title": "为数据集分配唯一主分类编码",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.14",
+      "title": "填写通用属性及类型专属属性",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.15",
+      "title": "分析并标注可能适用的 AI 科学任务",
+      "owner": "GPT + Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.16",
+      "title": "建立字段级原始证据链接",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.17",
+      "title": "核查论文描述与数据库记录是否一致",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.18",
+      "title": "对允许获取的数据实施代表性文件抽样检查",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.19",
+      "title": "复核数据集科学含义、分类归属及应用判断",
+      "owner": "GPT",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "10.20",
+      "title": "输出标准化真实数据集标注库",
+      "owner": "Codex",
+      "phase": "10",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.01",
+      "title": "研究生命科学数据质量评价方法",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.02",
+      "title": "设计不同数据类型的专业质量评价指标",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.03",
+      "title": "设计数据集真实性与来源可信度评价标准",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.04",
+      "title": "设计缺失、异常及重复数据检测机制",
+      "owner": "Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.05",
+      "title": "研究实验测量值、计算结果与 AI 预测结果的证据差异",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.06",
+      "title": "研究实验批次效应与系统性数据偏差",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.07",
+      "title": "研究人类遗传资源、临床数据及隐私保护要求",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.08",
+      "title": "研究数据知识产权、许可及 AI 训练使用限制",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.09",
+      "title": "设计开放访问与受控访问数据治理规范",
+      "owner": "GPT",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.10",
+      "title": "设计数据文件完整性检查及校验机制",
+      "owner": "Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.11",
+      "title": "设计数据集版本追踪与增量更新机制",
+      "owner": "Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.12",
+      "title": "设计数据撤回、论文撤稿及错误更正处理机制",
+      "owner": "GPT + Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.13",
+      "title": "建立合规准入检查表",
+      "owner": "GPT + Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "11.14",
+      "title": "建立质量评价及异常报告程序",
+      "owner": "Codex",
+      "phase": "11",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.01",
+      "title": "定义不同研究领域的 AI-ready 数据要求",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.02",
+      "title": "研究科学基础模型预训练数据组织方式",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.03",
+      "title": "研究监督学习数据及标签质量要求",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.04",
+      "title": "研究生成式科学模型数据要求",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.05",
+      "title": "研究多模态数据配对及科学实体对齐",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.06",
+      "title": "研究科学时序、仿真及动态系统建模数据",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.07",
+      "title": "研究科学知识图谱与 RAG 数据组织方式",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.08",
+      "title": "研究科研 Agent 的工具、工作流与实验过程数据",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.09",
+      "title": "研究不同模型任务的数据泄漏及污染风险",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.10",
+      "title": "设计不同数据类型的训练、验证、测试集划分原则",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.11",
+      "title": "设计原始数据到 AI-ready 数据的加工流程",
+      "owner": "GPT + Codex",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.12",
+      "title": "选取代表性数据实施小规模标准化加工",
+      "owner": "Codex",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.13",
+      "title": "建立数据加工过程与原始数据的溯源关系",
+      "owner": "Codex",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.14",
+      "title": "建立 AI 模型需求与数据资源的匹配机制",
+      "owner": "GPT + Codex",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.15",
+      "title": "评估现有数据资源对 AI 科研任务的支撑程度",
+      "owner": "GPT + Codex",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "12.16",
+      "title": "总结高价值但供给不足的 AI 科研数据",
+      "owner": "GPT",
+      "phase": "12",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.01",
+      "title": "研究国内外科学数据基础设施建设案例",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.02",
+      "title": "分析科研人员的数据检索与使用流程",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.03",
+      "title": "分析 AI 研发人员的数据筛选与训练流程",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.04",
+      "title": "设计统一科学数据目录架构",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.05",
+      "title": "设计科学数据资产管理架构",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.06",
+      "title": "设计科学实体及知识关系模型",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.07",
+      "title": "设计跨学科与跨模态数据关联机制",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.08",
+      "title": "设计面向科研 Agent 的数据访问机制",
+      "owner": "GPT",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.09",
+      "title": "设计数据资源检索与 API 服务",
+      "owner": "GPT + Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.10",
+      "title": "构建交互式科学数据资源目录原型",
+      "owner": "Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.11",
+      "title": "实现分类树逐级展开和索书号检索",
+      "owner": "Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.12",
+      "title": "实现数据属性筛选及原始证据回查",
+      "owner": "Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.13",
+      "title": "实现数据资源之间的关联浏览",
+      "owner": "Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.14",
+      "title": "实现数据目录导入、导出及版本展示",
+      "owner": "Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "13.15",
+      "title": "通过典型科研场景验证产品原型",
+      "owner": "GPT + Codex",
+      "phase": "13",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.01",
+      "title": "检查生命科学学科覆盖完整性",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.02",
+      "title": "检查传统科学与新兴科学方向覆盖情况",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.03",
+      "title": "检查分类节点的科学合理性",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.04",
+      "title": "检查父子节点是否符合包含关系",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.05",
+      "title": "检查同级分类依据是否一致",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.06",
+      "title": "检查不同分支之间的交叉与重复",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.07",
+      "title": "检查分类编码唯一性与继承性",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.08",
+      "title": "检查分类树循环、孤立节点及无效路径",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.09",
+      "title": "检查数据类型定义完整性",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.10",
+      "title": "检查数据类型与数据源的映射覆盖率",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.11",
+      "title": "检查每种数据类型的真实数据集示范数量",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.12",
+      "title": "检查数据集唯一标识及原始链接",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.13",
+      "title": "检查字段类型、枚举值、计量单位及必填属性",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.14",
+      "title": "检查字段证据是否支持对应结论",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.15",
+      "title": "检查原始事实与 AI 推断是否明确区分",
+      "owner": "GPT",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.16",
+      "title": "检查数据授权及合规描述",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.17",
+      "title": "检查科研检索场景的实际可用性",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.18",
+      "title": "检查 AI 训练数据筛选场景的实际可用性",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.19",
+      "title": "检查知识库关联场景的实际可用性",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.20",
+      "title": "对错误及不足建立修复任务",
+      "owner": "Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.21",
+      "title": "执行修复并进行回归验证",
+      "owner": "GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "14.22",
+      "title": "锁定最终分类体系及数据资源版本",
+      "owner": "你 + GPT + Codex",
+      "phase": "14",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.01",
+      "title": "整理 GPT 的研究过程及关键分类决策",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.02",
+      "title": "整理 Codex 的搜索、数据处理及工程执行记录",
+      "owner": "Codex",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.03",
+      "title": "整理实际使用的 AI 工具、程序及工作方法",
+      "owner": "GPT + Codex",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.04",
+      "title": "总结 AI 在线索发现方面的作用",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.05",
+      "title": "总结 AI 在分类体系设计方面的作用",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.06",
+      "title": "总结 AI 在结构化信息提取方面的作用",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.07",
+      "title": "总结程序化核验在数据质量保障方面的作用",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.08",
+      "title": "记录 AI 生成错误、分类冲突及修正案例",
+      "owner": "GPT + Codex",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.09",
+      "title": "总结人工判断与 AI 执行之间的分工",
+      "owner": "你 + GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.10",
+      "title": "依据实际日志评估效率提升及质量改善",
+      "owner": "Codex",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "15.11",
+      "title": "撰写真实、简明且可在面试中解释的研究复盘",
+      "owner": "GPT",
+      "phase": "15",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.01",
+      "title": "确定正式研究报告的章节结构",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.02",
+      "title": "撰写完整研究报告",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.03",
+      "title": "撰写面向招聘方的简明研究摘要",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.04",
+      "title": "直接回答招聘方三个问题，并标注对应研究证据",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.05",
+      "title": "生成正式 PDF 研究报告",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.06",
+      "title": "生成完整 Excel 数据资源库",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.07",
+      "title": "生成交互式生命科学分类树",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.08",
+      "title": "生成科学数据资源检索原型",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.09",
+      "title": "生成机器可读分类树与数据 Schema",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.10",
+      "title": "整理数据获取脚本及使用说明",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.11",
+      "title": "整理参考资料、原始证据及研究日志",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.12",
+      "title": "检查所有交付文件的完整性与可打开性",
+      "owner": "Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.13",
+      "title": "检查报告中引用、数字、图表与数据库是否一致",
+      "owner": "GPT + Codex",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.14",
+      "title": "生成招聘方要求与交付成果的对应表",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.15",
+      "title": "梳理研究中的关键设计决策及理由",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.16",
+      "title": "整理可能出现的面试追问",
+      "owner": "GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.17",
+      "title": "开展模拟面试及分类方案质询",
+      "owner": "你 + GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.18",
+      "title": "完成最终研究材料与个人简历的审查",
+      "owner": "你 + GPT",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.19",
+      "title": "撰写邮件回复并核对附件",
+      "owner": "GPT + 你",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    },
+    {
+      "id": "16.20",
+      "title": "提交正式成果",
+      "owner": "你",
+      "phase": "16",
+      "status": "planned",
+      "depends_on": [],
+      "execution_log": null,
+      "outputs": [],
+      "evidence_ids": []
+    }
+  ],
+  "active_research_tracks": [
+    "A",
+    "E"
+  ],
+  "execution_model": {
+    "effective_on": "2026-12-10",
+    "lead_agent": "Codex",
+    "approval_owner": "项目负责人",
+    "task_owner_field": "historical_work_allocation",
+    "decision_id": "D-015"
+  },
+  "integration_queue": [
+    {
+      "id": "codex2-phase07-a",
+      "origin": "Codex 2",
+      "phase": "07-A",
+      "state": "awaiting_source_commit",
+      "source_ref": null,
+      "acceptance": "内容清单、字段锚点及依赖核验"
+    },
+    {
+      "id": "gpt-phase05-v0.2",
+      "origin": "GPT，随 Codex 2 Phase 07-A 交接",
+      "phase": "05",
+      "version": "0.2",
+      "state": "awaiting_source_commit",
+      "source_ref": null,
+      "acceptance": "保留同版原件并与现有 A/E 主题和定义对账"
+    }
+  ]
+}

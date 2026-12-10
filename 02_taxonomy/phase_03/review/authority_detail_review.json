@@ -1,0 +1,863 @@
+{
+  "status": "independently_reviewed_scope",
+  "items": [
+    {
+      "node_id": "A01",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C06 还含生信；FoR 3105 遗传学可锚定遗传，但基因组学归属仍需看标注内容和源端定义。",
+      "original": "NSFC C06; ANZSRC FoR 3105",
+      "source_refs": [
+        {
+          "node_id": "A01",
+          "endpoint": "ANZSRC-FOR:3105",
+          "reference_origins": [
+            "handoff_focus_reference"
+          ],
+          "source_label": "Genetics",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 168 / 3105 / definition in Table 4",
+          "source_definition": "This group covers genetics and heredity.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A01",
+          "endpoint": "NSFC:C06",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "遗传学与生物信息学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C06",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A05.01",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C02 和 3108 都是植物方向。A 还明示大型藻类与专项主题界限；适用范围需保留。",
+      "original": "NSFC C02; ANZSRC FoR 3108",
+      "source_refs": [
+        {
+          "node_id": "A05.01",
+          "endpoint": "ANZSRC-FOR:3108",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Plant biology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 198 / 3108 / definition in Table 4",
+          "source_definition": "This group covers plant biology.\nIt includes:\n• plant pathology other than that associated with plant protection procedures used in agriculture and horticulture; and\n• phycology (including algae and marine grasses).",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "与 E 整体生理的层级须按整体或器官主语收窄；细胞级机制可能邻接 E01.05/06。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A05.01",
+          "endpoint": "NSFC:C02",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "植物学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C02",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A05.02",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C04/3109 锚定动物学；A 指非专项的整体动物功能，并排除以一般生理及工程为主的研究。",
+      "original": "NSFC C04; ANZSRC FoR 3109",
+      "source_refs": [
+        {
+          "node_id": "A05.02",
+          "endpoint": "ANZSRC-FOR:3109",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Zoology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 206 / 3109 / definition in Table 4",
+          "source_definition": "This group covers zoology.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A05.02",
+          "endpoint": "NSFC:C04",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "动物学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C04",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "某个脊椎和多个脊椎物种都属于脊椎类群；跨脊椎与无脊椎才满足综合类边界。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A06.02",
+      "status": "context_supported",
+      "relation_scope": "mixed",
+      "finding": "3104 是演化生物学，C06 是遗传与生信；后者仅在群体遗传及比较基因学支持演化处相关。",
+      "original": "NSFC C06等相关方向; ANZSRC FoR 3104",
+      "source_refs": [
+        {
+          "node_id": "A06.02",
+          "endpoint": "ANZSRC-FOR:3104",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Evolutionary biology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 154 / 3104 / definition in Table 4",
+          "source_definition": "This group covers evolutionary biology, including biogeography and adaptation.",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "跨代组成及选择是主要结果；个体基因型和表型关联需另判。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A06.02",
+          "endpoint": "NSFC:C06",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "遗传学与生物信息学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C06",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A06.03",
+      "status": "context_supported",
+      "relation_scope": "contained_by",
+      "finding": "C03 和 3103 为生态领域；种群及群落取该范围的一部分，通量和保护另设主题。",
+      "original": "NSFC C03; ANZSRC FoR 3103",
+      "source_refs": [
+        {
+          "node_id": "A06.03",
+          "endpoint": "ANZSRC-FOR:3103",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Ecology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 144 / 3103 / definition in Table 4",
+          "source_definition": "This group covers ecology other than its environmental applications.",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "分布观测是自然资产；预测竞赛和成绩独立编目。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A06.03",
+          "endpoint": "NSFC:C03",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "生态学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C03",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.01",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C13 支持作物方向；3004 还包括牧草生产，不能替代整套作物学或育种语义。",
+      "original": "NSFC C13; ANZSRC FoR 3004",
+      "source_refs": [
+        {
+          "node_id": "A08.01",
+          "endpoint": "ANZSRC-FOR:3004",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Crop and pasture production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 45 / 3004 / definition in Table 4",
+          "source_definition": "This group covers the sciences and technologies supporting the production of crops, pastures and grains.\nIt includes:\n• agronomy;\n• genetics and field protection procedures for crop and pasture production;\n• post harvest treatment transportation of crops and grains; and\n• weed science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.01",
+          "endpoint": "NSFC:C13",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "农学基础与作物学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C13",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "基因型—环境—表型配对以田间生产问题作主判据。",
+          "authority_evidence_id": "NSFC-C-03"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.02",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C15 包含植物营养而 3008 聚焦园艺生产；源研究目录目的与园艺生产数据不同。",
+      "original": "NSFC C15; ANZSRC FoR 3008",
+      "source_refs": [
+        {
+          "node_id": "A08.02",
+          "endpoint": "ANZSRC-FOR:3008",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Horticultural production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 91 / 3008 / definition in Table 4",
+          "source_definition": "This group covers horticultural production and horticultural science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.02",
+          "endpoint": "NSFC:C15",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "园艺学与植物营养学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C15",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "初级生产和加工切分点应记录；园艺试验以生产端点为判据。",
+          "authority_evidence_id": "NSFC-C-03"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.03",
+      "status": "partial_context",
+      "relation_scope": "mixed",
+      "finding": "C14 直接支持主题；ANZSRC 3004/3008 为作物牧草或园艺生产，与植保相交而范围明显更广。",
+      "original": "NSFC C14; ANZSRC FoR 3004,3008相关部分",
+      "source_refs": [
+        {
+          "node_id": "A08.03",
+          "endpoint": "ANZSRC-FOR:3004",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Crop and pasture production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 45 / 3004 / definition in Table 4",
+          "source_definition": "This group covers the sciences and technologies supporting the production of crops, pastures and grains.\nIt includes:\n• agronomy;\n• genetics and field protection procedures for crop and pasture production;\n• post harvest treatment transportation of crops and grains; and\n• weed science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.03",
+          "endpoint": "ANZSRC-FOR:3008",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Horticultural production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 91 / 3008 / definition in Table 4",
+          "source_definition": "This group covers horticultural production and horticultural science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.03",
+          "endpoint": "NSFC:C14",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "植物保护学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C14",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "明确农业损害、抗性或保护目标，避免只凭宿主名称归类。",
+          "authority_evidence_id": "NSFC-C-03"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.05",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C17/3003 直接支持动物生产；A 排除临床及直接食品成分，额外保留养殖福利与繁殖。",
+      "original": "NSFC C17; ANZSRC FoR 3003",
+      "source_refs": [
+        {
+          "node_id": "A08.05",
+          "endpoint": "ANZSRC-FOR:3003",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Animal production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 36 / 3003 / definition in Table 4",
+          "source_definition": "This group covers the sciences and technologies supporting the primary production of livestock, including birds and poultry.\nIt includes:\n• bees and apiary culture;\n• egg production; and\n• animal production for domestic or sporting uses.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.05",
+          "endpoint": "NSFC:C17",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "畜牧学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C17",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "饮食成分与动物生产动物营养均可能，用直接结果分开。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.06",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C18/3009 支持业界兽医主题，临床定义与动物健康监测必须单独固定资产。",
+      "original": "NSFC C18; ANZSRC FoR 3009",
+      "source_refs": [
+        {
+          "node_id": "A08.06",
+          "endpoint": "ANZSRC-FOR:3009",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Veterinary sciences",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 99 / 3009 / definition in Table 4",
+          "source_definition": "This group covers veterinary sciences practised on livestock for primary production, domestic, sporting and other uses.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.06",
+          "endpoint": "NSFC:C18",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "兽医学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C18",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "一体化健康项目保留人或动物直接结局，需时作衍生单位。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.07",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C19/3005 对应水产渔业范围；A 将自然种群保育及通用生物机制另分。",
+      "original": "NSFC C19; ANZSRC FoR 3005",
+      "source_refs": [
+        {
+          "node_id": "A08.07",
+          "endpoint": "ANZSRC-FOR:3005",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Fisheries sciences",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 60 / 3005 / definition in Table 4",
+          "source_definition": "This group covers the sciences and technologies supporting fishing and production of freshwater and marine fisheries (including shellfish and crustaceans).",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.07",
+          "endpoint": "NSFC:C19",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "水产学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C19",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "养殖和捕捞为不同发布板块；资源利用与自然种群生态明确并列。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A08.08",
+      "status": "partial_context",
+      "relation_scope": "mixed",
+      "finding": "C16/C22 与 3007/3004 分别支持森林和牧草；不存在可靠的单一合并等价码，3004 还包括作物生产。",
+      "original": "NSFC C16,C22; ANZSRC FoR 3007,3004",
+      "source_refs": [
+        {
+          "node_id": "A08.08",
+          "endpoint": "ANZSRC-FOR:3004",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Crop and pasture production",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 45 / 3004 / definition in Table 4",
+          "source_definition": "This group covers the sciences and technologies supporting the production of crops, pastures and grains.\nIt includes:\n• agronomy;\n• genetics and field protection procedures for crop and pasture production;\n• post harvest treatment transportation of crops and grains; and\n• weed science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.08",
+          "endpoint": "ANZSRC-FOR:3007",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Forestry sciences",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 77 / 3007 / definition in Table 4",
+          "source_definition": "This group covers forestry sciences and silviculture.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A08.08",
+          "endpoint": "NSFC:C16",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "林学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C16",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "森林国别报告常覆盖管理和碳指标；群落或碳独立资产另归。",
+          "authority_evidence_id": "NSFC-C-04"
+        },
+        {
+          "node_id": "A08.08",
+          "endpoint": "NSFC:C22",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "草学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C22",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "森林国别报告常覆盖管理和碳指标；群落或碳独立资产另归。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A09.05",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "3106 工业生物技术与生产工艺重合；C21 还含分子生物学，只有生物技术工艺部分有主题关系。",
+      "original": "NSFC C21等相关方向; ANZSRC FoR 3106",
+      "source_refs": [
+        {
+          "node_id": "A09.05",
+          "endpoint": "ANZSRC-FOR:3106",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Industrial biotechnology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 181 / 3106 / definition in Table 4",
+          "source_definition": "This group covers industrial biotechnology .",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "生物反应器设计与可复核过程控制需要清晰的测量责任对象。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A09.05",
+          "endpoint": "NSFC:C21",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "分子生物学与生物技术",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C21",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A10.02",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "3102 计算生物学和生信支持分析方法，C06 还有遗传，其他统计方法需另找锚点。",
+      "original": "NSFC C06; ANZSRC FoR 3102",
+      "source_refs": [
+        {
+          "node_id": "A10.02",
+          "endpoint": "ANZSRC-FOR:3102",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Bioinformatics and computational biology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 134 / 3102 / definition in Table 4",
+          "source_definition": "This group covers bioinformatics and computational biology.",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "评估单元是算法、推断设计或模态对齐，才按方法。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A10.02",
+          "endpoint": "NSFC:C06",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "遗传学与生物信息学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C06",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-02"
+        }
+      ]
+    },
+    {
+      "node_id": "A12",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C01/3107 支持微生物；真菌与病毒的源标准粒度差异、群落和临床边界需分开。",
+      "original": "NSFC C01; ANZSRC FoR 3107",
+      "source_refs": [
+        {
+          "node_id": "A12",
+          "endpoint": "ANZSRC-FOR:3107",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Microbiology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 190 / 3107 / definition in Table 4",
+          "source_definition": "This group covers microbiology, including bacteriology, parasitology and virology.",
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "微生物学覆盖多数主题，病毒对象及临床与群落边界独立处理。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A12",
+          "endpoint": "NSFC:C01",
+          "reference_origins": [
+            "codex_context_reference",
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "微生物学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C01",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_topic_context",
+          "scope_reason": "微生物学覆盖多数主题，病毒对象及临床与群落边界独立处理。",
+          "authority_evidence_id": "NSFC-C-01"
+        }
+      ]
+    },
+    {
+      "node_id": "A14",
+      "status": "context_supported",
+      "relation_scope": "overlaps",
+      "finding": "C20/3006 支持食品科学，食品工业技术或健康结果在源体系入类条件不同。",
+      "original": "NSFC C20; ANZSRC FoR 3006",
+      "source_refs": [
+        {
+          "node_id": "A14",
+          "endpoint": "ANZSRC-FOR:3006",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Food sciences",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 68 / 3006 / definition in Table 4",
+          "source_definition": "This group covers the food sciences.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A14",
+          "endpoint": "NSFC:C20",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "食品科学",
+          "source_version": "2026",
+          "source_locator": "2026 申请代码原图 / 行 C20",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-C-04"
+        }
+      ]
+    },
+    {
+      "node_id": "A07.04.01",
+      "status": "refine_reference",
+      "relation_scope": "contained_by",
+      "finding": "3201 还包含血液病。NSFC H 医学科学部过宽；补充 H02 循环系统作为确切主题锚点。",
+      "original": "NSFC H相关方向; ANZSRC FoR 3201",
+      "source_refs": [
+        {
+          "node_id": "A07.04.01",
+          "endpoint": "ANZSRC-FOR:3201",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Cardiovascular medicine and haematology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 227 / 3201 / definition in Table 4",
+          "source_definition": "This group covers cardiovascular medicine and haematology.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A07.04.01",
+          "endpoint": "NSFC:H",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "医学科学部",
+          "source_version": "2026",
+          "source_locator": "/p1/2931/3971/4002/99886.html",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-2026"
+        }
+      ]
+    },
+    {
+      "node_id": "A07.09",
+      "status": "refine_reference",
+      "relation_scope": "mixed",
+      "finding": "4202 疫学涵盖发生及分布，A 还含暴露、预防和干预。H 为部门，补充 H30 预防医学。",
+      "original": "NSFC H相关方向; ANZSRC FoR 4202",
+      "source_refs": [
+        {
+          "node_id": "A07.09",
+          "endpoint": "ANZSRC-FOR:4202",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Epidemiology",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 1087 / 4202 / definition in Table 4",
+          "source_definition": "This group covers epidemiology.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A07.09",
+          "endpoint": "NSFC:H",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "医学科学部",
+          "source_version": "2026",
+          "source_locator": "/p1/2931/3971/4002/99886.html",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-2026"
+        }
+      ]
+    },
+    {
+      "node_id": "A07.10",
+      "status": "refine_reference",
+      "relation_scope": "mixed",
+      "finding": "4201 支持康复；4203 支持卫生服务；护理应补充独立 FoR 4205 或精确目录校验。",
+      "original": "NSFC H相关方向; ANZSRC FoR 4201,4203",
+      "source_refs": [
+        {
+          "node_id": "A07.10",
+          "endpoint": "ANZSRC-FOR:4201",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Allied health and rehabilitation science",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 1075 / 4201 / definition in Table 4",
+          "source_definition": "This group covers allied health and rehabilitation science.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A07.10",
+          "endpoint": "ANZSRC-FOR:4203",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "Health services and systems",
+          "source_version": "ANZSRC 2020 / 2025-10-24",
+          "source_locator": "Table 3 row 1099 / 4203 / definition in Table 4",
+          "source_definition": "This group covers health services and systems.",
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "ANZSRC-FOR-XLSX"
+        },
+        {
+          "node_id": "A07.10",
+          "endpoint": "NSFC:H",
+          "reference_origins": [
+            "handoff_focus_reference",
+            "node_report_reference"
+          ],
+          "source_label": "医学科学部",
+          "source_version": "2026",
+          "source_locator": "/p1/2931/3971/4002/99886.html",
+          "source_definition": null,
+          "relation": "related",
+          "status": "verified_code_pending_exact_scope",
+          "scope_reason": "源代码可定位时只说明上位或参考关联；同范围与包含关系仍需源定义及反例。",
+          "authority_evidence_id": "NSFC-2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "status": "sampled_domain_coverage",
+  "items": [
+    {
+      "topic": "遗传与参考基因组",
+      "a_paths": "A01.01|A01.03",
+      "e_paths": "E01.01",
+      "authority": "NSFC:C06",
+      "result": "covered",
+      "finding": "参考组装和遗传作用有不同二级/三级入口；遗传变异与单倍型需配合分界。",
+      "authority_evidence_ids": [
+        "NSFC-C-02"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-02"
+      ]
+    },
+    {
+      "topic": "结构、蛋白动态和生化",
+      "a_paths": "A02.02|A02.03|A02.04",
+      "e_paths": "E01.03|E01.04",
+      "authority": "NSFC:C05",
+      "result": "covered",
+      "finding": "结构、构象、功能和代谢均可定位；同一科学主题保留实验、预测、模拟的独立证据属性。",
+      "authority_evidence_ids": [
+        "NSFC-C-02"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-02"
+      ]
+    },
+    {
+      "topic": "细胞发育与组织",
+      "a_paths": "A03.01|A03.03|A03.04",
+      "e_paths": "E01.05|E01.06",
+      "authority": "NSFC:C07|NSFC:C12",
+      "result": "covered",
+      "finding": "可表达全胚时间序列和空间配对资产；器官发生与全胚范围需审。",
+      "authority_evidence_ids": [
+        "NSFC-C-02",
+        "NSFC-C-03"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-02",
+        "NSFC-C-03"
+      ]
+    },
+    {
+      "topic": "免疫与人类医学",
+      "a_paths": "A11|A07",
+      "e_paths": "E01.09|E03",
+      "authority": "NSFC:C08|OECD-FORD:3.2",
+      "result": "covered",
+      "finding": "自然机制与诊疗有路径；适应性免疫的谱系、受体和记忆题域仍重叠。",
+      "authority_evidence_ids": [
+        "FORD-2015",
+        "NSFC-C-02"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "FORD-2015",
+        "NSFC-C-02"
+      ]
+    },
+    {
+      "topic": "微生物与自然病毒",
+      "a_paths": "A12",
+      "e_paths": "E01.10|E02.02.02",
+      "authority": "NSFC:C01",
+      "result": "covered",
+      "finding": "个体或菌种机制、群落及临床终点有不同入口；不能借物种字段推定临床。",
+      "authority_evidence_ids": [
+        "NSFC-C-01"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-01"
+      ]
+    },
+    {
+      "topic": "高等植物与动物比较",
+      "a_paths": "A05.01|A05.02|A05.03",
+      "e_paths": "E01.07.03|E01.07.04|E01.07.05",
+      "authority": "ANZSRC-FOR:3108|ANZSRC-FOR:3109",
+      "result": "covered_with_boundary",
+      "finding": "物种特有过程与通用机制的交叉伤及同级一致性，特别是发育与比较功能。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "topic": "生态、气候与保护",
+      "a_paths": "A06.04|A06.05",
+      "e_paths": "E02.03",
+      "authority": "GB-T-13745:18044|ANZSRC-FOR:4101",
+      "result": "covered_with_boundary",
+      "finding": "有生态及变化范围，但海洋、水文与陆域只是条件或可分支，分支粒度需看资产检索。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX",
+        "GB-PREVIEW-07"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX",
+        "GB-PREVIEW-07"
+      ]
+    },
+    {
+      "topic": "作物与农业生态",
+      "a_paths": "A08.01|A08.04",
+      "e_paths": "E04.02|E04.05",
+      "authority": "NSFC:C13|ANZSRC-FOR:3004",
+      "result": "covered",
+      "finding": "参考组装和田间生产目标须分。农业生态用生产语境阈值。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX",
+        "NSFC-C-03"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX",
+        "NSFC-C-03"
+      ]
+    },
+    {
+      "topic": "畜牧、兽医及水产",
+      "a_paths": "A08.05|A08.06|A08.07",
+      "e_paths": "E04.03|E04.04",
+      "authority": "ANZSRC-FOR:3003|ANZSRC-FOR:3005|ANZSRC-FOR:3009",
+      "result": "covered",
+      "finding": "六个补样中的存栏、奶牛健康和水产养殖有专业路径；渔业捕捞与养殖可分别验证。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "topic": "林业与草地",
+      "a_paths": "A08.08",
+      "e_paths": "E04.03.03|E02.03",
+      "authority": "NSFC:C16|NSFC:C22",
+      "result": "covered_with_boundary",
+      "finding": "自然群落和经营性指标存在竞争，原 29 组中缺乏森林和草地独立代表资产；保留 P02 两项补样。",
+      "authority_evidence_ids": [
+        "NSFC-C-04"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-04"
+      ]
+    },
+    {
+      "topic": "食品成分和食品安全",
+      "a_paths": "A14.01|A14.02|A14.03",
+      "e_paths": "E04.06",
+      "authority": "NSFC:C20|ANZSRC-FOR:3006",
+      "result": "covered",
+      "finding": "USDA 成分与 FDA 项目路径可辨；平台来源记录需先冻结样本范围。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX",
+        "NSFC-C-04"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX",
+        "NSFC-C-04"
+      ]
+    },
+    {
+      "topic": "药学、治疗与临床健康",
+      "a_paths": "A13|A07.09|A07.10",
+      "e_paths": "E03.04|E03.05|E03.03.03",
+      "authority": "NSFC:H34|NSFC:H35|ANZSRC-FOR:4205",
+      "result": "covered",
+      "finding": "临床和药剂研发归医疗主语，通用过程质量和健康效果的边界需药学复审。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX",
+        "NSFC-H-06"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX",
+        "NSFC-H-06"
+      ]
+    },
+    {
+      "topic": "空间多组学、配对图像和虚拟细胞",
+      "a_paths": "A03.04|A10.01|A10.03",
+      "e_paths": "E01.06|E06.01|E06.02",
+      "authority": "ANZSRC-FOR:3102",
+      "result": "covered_with_boundary",
+      "finding": "区分同位配对事实、建模方法及空间测量验证；虚拟系统表示应有实验或模拟属性。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "topic": "科研基础模型、Agent、自动化",
+      "a_paths": "A10.04|A10.05",
+      "e_paths": "E06.03",
+      "authority": "ANZSRC-FOR:4602",
+      "result": "covered_with_boundary",
+      "finding": "明确覆盖新方向，LAB-Bench 历史试判需回到科研工作任务与能力的直接主题。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "topic": "科学知识与数据治理",
+      "a_paths": "A10.06|A00.01",
+      "e_paths": "E06.04|E00.01",
+      "authority": "EDAM:topic_0003",
+      "result": "covered_with_boundary",
+      "finding": "图谱格式与科学主语分开；本体层面只能作辅助入口。综合类须明确多领域证据。",
+      "authority_evidence_ids": [
+        "EDAM-OWL"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "EDAM-OWL"
+      ]
+    },
+    {
+      "topic": "生物制造和工程过程验证",
+      "a_paths": "A09.04|A09.05",
+      "e_paths": "E05.03|E05.04",
+      "authority": "ANZSRC-FOR:3106",
+      "result": "covered_with_boundary",
+      "finding": "E05.03 的父级无法直接概括单细胞构件；建议调整范围并用实测构件结果核验。",
+      "authority_evidence_ids": [
+        "ANZSRC-FOR-XLSX"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "ANZSRC-FOR-XLSX"
+      ]
+    },
+    {
+      "topic": "放射生物学及不同尺度响应",
+      "a_paths": "A02.04|A03.02|A04.01",
+      "e_paths": "E01.03|E01.05|E01.07",
+      "authority": "GB-T-13745:18034",
+      "result": "no_explicit_discipline",
+      "finding": "官方有独立放射生物学条目。两轨可按生理、细胞应答落位，但一二级无专门主题或别名入口。",
+      "authority_evidence_ids": [
+        "GB-PREVIEW-07"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "GB-PREVIEW-07"
+      ]
+    },
+    {
+      "topic": "跨人、动物和环境的 One Health",
+      "a_paths": "A07.09|A08.06|A06.04",
+      "e_paths": "E03.05|E04.04|E02.03",
+      "authority": "NSFC:H30|NSFC:C18",
+      "result": "no_explicit_decision_rule",
+      "finding": "各域有路径，但跨人、动物与环境同时评价的资产缺可复跑主判定规则；建议建资料关系与统一共同指标。",
+      "authority_evidence_ids": [
+        "NSFC-C-04",
+        "NSFC-H-06"
+      ],
+      "evidence_ids": [
+        "P03-A-NODES-JSON",
+        "P03-E-NODES-JSON",
+        "NSFC-C-04",
+        "NSFC-H-06"
+      ]
+    }
+  ]
+}

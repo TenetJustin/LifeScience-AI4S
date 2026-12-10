@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LifeScience-AI4S Phase 02 exchange records",
+  "$defs": {
+    "scheme": {"enum": ["A", "B", "C", "D", "E"]},
+    "candidateId": {"type": "string", "pattern": "^[A-E][0-9]{2}$"},
+    "assetId": {"type": "string", "pattern": "^[0-9]{2}$"},
+    "text": {"type": "string", "minLength": 1},
+    "nullableText": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+    "evidence": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "category": {
+      "type": "object",
+      "required": ["candidate_id", "label", "definition", "includes", "excludes", "special_cataloguing", "boundary_source", "source_locator"],
+      "properties": {
+        "candidate_id": {"$ref": "#/$defs/candidateId"},
+        "label": {"$ref": "#/$defs/text"},
+        "definition": {"$ref": "#/$defs/text"},
+        "includes": {"$ref": "#/$defs/text"},
+        "excludes": {"$ref": "#/$defs/text"},
+        "special_cataloguing": {"type": "boolean"},
+        "boundary_source": {"$ref": "#/$defs/text"},
+        "source_locator": {"$ref": "#/$defs/text"}
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": ["asset_id", "name", "asset_kind", "identifier", "version", "published_on", "status", "evidence_ids", "primary_source_url", "retrieved_at", "cohort", "locator", "boundary", "content", "limitation"],
+      "properties": {
+        "asset_id": {"$ref": "#/$defs/assetId"},
+        "name": {"$ref": "#/$defs/text"},
+        "asset_kind": {"$ref": "#/$defs/text"},
+        "identifier": {"$ref": "#/$defs/text"},
+        "version": {"$ref": "#/$defs/nullableText"},
+        "published_on": {"anyOf": [{"type": "null"}, {"type": "string", "pattern": "^[0-9]{4}$"}, {"type": "string", "format": "date"}]},
+        "status": {"enum": ["verified", "verified_at_collection_scope", "engineering_review_needed"]},
+        "evidence_ids": {"$ref": "#/$defs/evidence"},
+        "primary_source_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "retrieved_at": {"type": "string", "format": "date-time"},
+        "cohort": {"enum": ["baseline", "supplement"]},
+        "locator": {"$ref": "#/$defs/text"},
+        "boundary": {"$ref": "#/$defs/text"},
+        "content": {"$ref": "#/$defs/text"},
+        "limitation": {"$ref": "#/$defs/text"}
+      }
+    },
+    "assignment": {
+      "type": "object",
+      "required": ["asset_id", "cohort", "scheme", "situation", "primary_candidate", "trial_candidate", "competing_candidates", "confidence_status", "rationale", "evidence_ids", "gpt_visible_candidate", "gpt_locator", "case_comparison"],
+      "properties": {
+        "asset_id": {"$ref": "#/$defs/assetId"},
+        "cohort": {"enum": ["baseline", "supplement"]},
+        "scheme": {"$ref": "#/$defs/scheme"},
+        "situation": {"enum": ["direct", "competing", "special"]},
+        "primary_candidate": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/candidateId"}]},
+        "trial_candidate": {"$ref": "#/$defs/candidateId"},
+        "competing_candidates": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/candidateId"}},
+        "confidence_status": {"enum": ["verified", "verified_at_collection_scope", "engineering_review_needed", "pending_source_identity"]},
+        "rationale": {"$ref": "#/$defs/text"},
+        "evidence_ids": {"$ref": "#/$defs/evidence"},
+        "gpt_visible_candidate": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/candidateId"}]},
+        "gpt_locator": {"$ref": "#/$defs/nullableText"},
+        "case_comparison": {"enum": ["agrees_on_candidate", "candidate_disagreement", "original_row_unavailable"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"situation": {"const": "competing"}}},
+          "then": {"properties": {"competing_candidates": {"minItems": 1}}},
+          "else": {"properties": {"competing_candidates": {"maxItems": 0}}}
+        },
+        {
+          "if": {"properties": {"confidence_status": {"const": "pending_source_identity"}}},
+          "then": {"properties": {"primary_candidate": {"type": "null"}}},
+          "else": {"properties": {"primary_candidate": {"$ref": "#/$defs/candidateId"}}}
+        }
+      ]
+    },
+    "mapping": {
+      "type": "object",
+      "required": ["candidate", "external_id", "external_system", "external_code", "external_version", "external_label", "external_definition", "external_locator", "relation", "scope", "evidence_ids", "status"],
+      "properties": {
+        "candidate": {"$ref": "#/$defs/candidateId"},
+        "external_id": {"$ref": "#/$defs/text"},
+        "external_system": {"enum": ["GB-T-13745", "NSFC", "OECD-FORD", "ANZSRC-FOR"]},
+        "external_code": {"$ref": "#/$defs/text"},
+        "external_version": {"$ref": "#/$defs/text"},
+        "external_label": {"$ref": "#/$defs/text"},
+        "external_definition": {"$ref": "#/$defs/nullableText"},
+        "external_locator": {"$ref": "#/$defs/text"},
+        "relation": {"enum": ["equivalent", "contains", "contained_by", "overlaps", "related"]},
+        "scope": {"$ref": "#/$defs/text"},
+        "evidence_ids": {"$ref": "#/$defs/evidence"},
+        "status": {"const": "candidate_semantic_mapping_pending_scientific_review"}
+      }
+    }
+  }
+}

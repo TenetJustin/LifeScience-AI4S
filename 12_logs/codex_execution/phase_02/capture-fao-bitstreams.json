@@ -1,0 +1,49 @@
+{
+  "attempts": [
+    {
+      "id": "P02-SRC-27J",
+      "request_url": "https://openknowledge.fao.org/server/api/core/bitstreams/05ca7839-c7e8-4698-9d23-c981cf8df6ad/content",
+      "effective_url": "https://openknowledge.fao.org/server/api/core/bitstreams/05ca7839-c7e8-4698-9d23-c981cf8df6ad/content",
+      "http_status": 200,
+      "content_type": "text/plain;charset=UTF-8",
+      "curl_exit": 0,
+      "error": null,
+      "required_markers": [
+        "aquaculture production",
+        "aquatic plants"
+      ],
+      "matched_markers": [
+        "aquaculture production",
+        "aquatic plants"
+      ],
+      "finished_at": "2026-12-10T14:04:58+08:00",
+      "status": "saved",
+      "bytes_received": 665753,
+      "path": "07_evidence/phase_02/snapshots/P02-SRC-27J.txt.gz",
+      "format": "txt",
+      "sha256": "35e92ca87bad17676c645defe0c648de950e7d82c08719c112e16b7edbdfe1e2",
+      "stored_bytes": 187501,
+      "stored_sha256": "1da6768cf5834f53dc59d383def3af57c02e4f7c1cb5ac6e6dc7c1f3e3232656",
+      "storage_encoding": "gzip"
+    },
+    {
+      "id": "P02-SRC-27K",
+      "request_url": "https://openknowledge.fao.org/server/api/core/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/content",
+      "effective_url": "https://openknowledge.fao.org/server/api/core/bitstreams/e4007c74-861c-46ea-a398-912d5c3a65d8/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "curl_exit": 63,
+      "error": "curl: (63) Exceeded the maximum allowed file size (18000000) with 18000000 bytes",
+      "required_markers": [
+        "%PDF"
+      ],
+      "matched_markers": [
+        "%PDF"
+      ],
+      "finished_at": "2026-12-10T14:05:00+08:00",
+      "status": "not_verified",
+      "bytes_received": 18000000,
+      "path": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "reconstruction_status": "按对话正文重建，不是上轮内部索引或独立专家核验的原始文件",
+  "level_counts": {
+    "A": {
+      "0": 1,
+      "1": 15,
+      "2": 72,
+      "3": 222
+    },
+    "E": {
+      "0": 1,
+      "1": 7,
+      "2": 33,
+      "3": 83,
+      "4": 208
+    }
+  },
+  "totals": {
+    "A": 310,
+    "E": 332
+  },
+  "leaves": {
+    "A": 222,
+    "E": 221
+  },
+  "mapping_count": 226,
+  "relation_counts": {
+    "equivalent": 211,
+    "broader_than": 6,
+    "narrower_than": 9
+  },
+  "unmapped_leaves": {
+    "A": [],
+    "E": []
+  },
+  "duplicate_mapping_pairs": 0,
+  "invalid_mapping_endpoints": 0,
+  "invalid_parent_ids": 0,
+  "parent_level_mismatch": 0,
+  "cycle_check": "通过：沿已存在父节点逐级回溯且层级严格递减",
+  "expected_report_counts": {
+    "A": 310,
+    "E": 332,
+    "A_leaves": 222,
+    "E_leaves": 221,
+    "mapping_count": 226,
+    "equivalent": 211,
+    "narrower_than": 9,
+    "broader_than": 6
+  },
+  "not_validated": [
+    "全量权威分类代码逐项核验",
+    "专业科学语义及各节点同级互斥性",
+    "独立第三方或 Codex 审查",
+    "资产原始文件及授权",
+    "原始内部索引逐字一致性"
+  ],
+  "stress_case_count": 29,
+  "invalid_stress_case_node_ids": 0,
+  "matches_all_report_counts": true
+}

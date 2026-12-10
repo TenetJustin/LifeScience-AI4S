@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-12-09T23:31:14.114+08:00",
+  "tools": {
+    "python3": "Python 3.12.14",
+    "curl": "curl 8.14.1 (x86_64-pc-linux-gnu) libcurl/8.14.1 OpenSSL/3.5.7 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10",
+    "git": "git version 2.56.1",
+    "pdftotext": "pdftotext version 25.03.0"
+  },
+  "git_root": "/workspace/LifeScience-AI4S",
+  "parallel_https_requests": {
+    "json_api": {
+      "url": "https://webofscience.zendesk.com/api/v2/help_center/en-us/articles/27505726032017.json",
+      "started_at": "2026-12-09T23:31:11.678+08:00",
+      "finished_at": "2026-12-09T23:31:12.148+08:00",
+      "http_status": "200",
+      "curl_exit": 0,
+      "bytes": 26262,
+      "sha256": "ccd92bbdb25ce056c523427b3da2ec42838fbce147b9ec31d793c7d575d4c091",
+      "result": "pass"
+    },
+    "official_pdf": {
+      "url": "https://one.oecd.org/document/DSTI/EAS/STP/NESTI(2006)19/FINAL/en/pdf",
+      "started_at": "2026-12-09T23:31:11.678+08:00",
+      "finished_at": "2026-12-09T23:31:13.112+08:00",
+      "http_status": "200",
+      "curl_exit": 0,
+      "bytes": 176442,
+      "sha256": "009a683df144c67236be72fcf6d1084622add0b1250db5e29e1e610edef21d5c",
+      "result": "pass"
+    },
+    "domestic_html": {
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C13F521FD6ECB6E5EC026FCD779986E",
+      "started_at": "2026-12-09T23:31:11.678+08:00",
+      "finished_at": "2026-12-09T23:31:14.082+08:00",
+      "http_status": "200",
+      "curl_exit": 0,
+      "bytes": 24078,
+      "sha256": "e9cd993eebfa379038dc3a6f21b4a0e499937caee7d9c560d80e0d824fa6059f",
+      "result": "pass"
+    }
+  },
+  "file_operations": {
+    "result": "pass",
+    "checked": [
+      "mkdir",
+      "write",
+      "read",
+      "UTF-8",
+      "rename",
+      "SHA-256",
+      "unlink"
+    ],
+    "sample_sha256": "c2acdc8c1e8cf8efd8d69d2f3633fe3b99c1af020ac15f74a03f8355cb0b730a"
+  },
+  "negative_check": {
+    "result": "pass",
+    "rejected_as_expected": "Wrong PDF signature"
+  }
+}
