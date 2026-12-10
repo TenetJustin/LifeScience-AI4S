@@ -1,0 +1,182 @@
+[
+  {
+    "source_id": "MRM-PHANTOM-DOI",
+    "request_url": "https://doi.org/10.1002/mrm.28779",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1002/mrm.28779",
+    "http_status": 403,
+    "bytes": 5861,
+    "diagnostic": "",
+    "result": "出版商访问返回 403，采用 NIST 官方条目中的原研究摘要。",
+    "substitute_anchor_ids": [
+      "NIST-MRI-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "HLS-VALIDATION",
+    "request_url": "https://hls.gsfc.nasa.gov/validation/",
+    "effective_url": "https://hls.gsfc.nasa.gov/validation/",
+    "http_status": 404,
+    "bytes": 45495,
+    "diagnostic": "",
+    "result": "测试 HLS 项目下旧路径返回 HTTP 404。",
+    "substitute_anchor_ids": [
+      "HLS-RESIDUAL"
+    ]
+  },
+  {
+    "source_id": "HLS-PRODUCT",
+    "request_url": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-hlsl30-2.0",
+    "effective_url": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-hlsl30-2.0",
+    "http_status": 403,
+    "bytes": 919,
+    "diagnostic": "",
+    "result": "Earthdata 目录路径返回 HTTP 403，采用 NASA HLS 可读正文。",
+    "substitute_anchor_ids": [
+      "HLS-SENSOR-DIFFERENCE"
+    ]
+  },
+  {
+    "source_id": "CORDEX-EXPERIMENT",
+    "request_url": "https://cordex.org/experiment-guidelines/",
+    "effective_url": "https://cordex.org/experiment-guidelines/",
+    "http_status": 200,
+    "bytes": 143209,
+    "diagnostic": "",
+    "result": "公开导航可读，改引具体区域协议及版本。",
+    "substitute_anchor_ids": [
+      "CORDEX-REGIONAL-EXPERIMENT"
+    ]
+  },
+  {
+    "source_id": "NEON-REMOTE",
+    "request_url": "https://www.neonscience.org/data/collection-methods/airborne-remote-sensing",
+    "effective_url": "https://www.neonscience.org/data/collection-methods/airborne-remote-sensing",
+    "http_status": 404,
+    "bytes": 48480,
+    "diagnostic": "",
+    "result": "目标 NEON 页面返回 HTTP 404，改引原出版机构提供的研究论文。",
+    "substitute_anchor_ids": [
+      "NEON-CROWN-TASK"
+    ]
+  },
+  {
+    "source_id": "PYTHIA-PAPER",
+    "request_url": "https://proceedings.mlr.press/v202/biderman23a.html",
+    "effective_url": "https://proceedings.mlr.press/v202/biderman23a.html",
+    "http_status": 200,
+    "bytes": 16505,
+    "diagnostic": "",
+    "result": "PMLR 书目信息可读，本批引用同一出版机构提供的正文。",
+    "substitute_anchor_ids": [
+      "PYTHIA-DATA-COMPARISON"
+    ]
+  },
+  {
+    "source_id": "RUN-CRATE",
+    "request_url": "https://www.researchobject.org/workflow-run-crate/",
+    "effective_url": "https://www.researchobject.org/workflow-run-crate/",
+    "http_status": 200,
+    "bytes": 26552,
+    "diagnostic": "",
+    "result": "上游项目导航可读，使用明确版次的运行状态规范。",
+    "substitute_anchor_ids": [
+      "RUN-CRATE-STATUS"
+    ]
+  },
+  {
+    "source_id": "PROVENANCE-RUN-CRATE",
+    "request_url": "https://www.researchobject.org/workflow-run-crate/profiles/provenance_run_crate/",
+    "effective_url": "https://www.researchobject.org/workflow-run-crate/profiles/provenance_run_crate/",
+    "http_status": 200,
+    "bytes": 90649,
+    "diagnostic": "",
+    "result": "完整谱系资料可读，运行状态改用更明确的 Process Run Crate 条款。",
+    "substitute_anchor_ids": [
+      "RUN-CRATE-ERROR"
+    ]
+  },
+  {
+    "source_id": "SCHEMA-FAILURE-STATUS",
+    "request_url": "https://schema.org/FailedActionStatus",
+    "effective_url": "https://schema.org/FailedActionStatus",
+    "http_status": 200,
+    "bytes": 10291,
+    "diagnostic": "",
+    "result": "本体词条可读，在具体运行包装中引用所采用的属性规定。",
+    "substitute_anchor_ids": [
+      "RUN-CRATE-ERROR"
+    ]
+  },
+  {
+    "source_id": "OPEN-TELEMETRY-TRACE",
+    "request_url": "https://opentelemetry.io/docs/specs/otel/trace/api/",
+    "effective_url": "https://opentelemetry.io/docs/specs/otel/trace/api/",
+    "http_status": 200,
+    "bytes": 124164,
+    "diagnostic": "",
+    "result": "通用追踪规范可读，本批采用运行包装和可靠性度量说明。",
+    "substitute_anchor_ids": [
+      "SRE-AVAILABILITY-DENOMINATOR"
+    ]
+  },
+  {
+    "source_id": "CORDEX-CMIP6-PROTOCOL",
+    "request_url": "https://cordex.org/experiment-guidelines/cordex-cmip6/experiment-protocol-cordex-cmip6-rcms/",
+    "effective_url": "https://cordex.org/experiment-guidelines/cordex-cmip6/experiment-protocol-cordex-cmip6-rcms/",
+    "http_status": 200,
+    "bytes": 143721,
+    "diagnostic": "",
+    "result": "协会的官方协议入口可读，改引跟随到的版本指定发布文件。",
+    "substitute_anchor_ids": [
+      "CORDEX-REGIONAL-EXPERIMENT"
+    ]
+  },
+  {
+    "source_id": "HLS-NASA-PUBLICATIONS",
+    "request_url": "https://hls.gsfc.nasa.gov/publications/",
+    "effective_url": "https://hls.gsfc.nasa.gov/publications/",
+    "http_status": 200,
+    "bytes": 49212,
+    "diagnostic": "",
+    "result": "NASA 官方出版清单可读，改引明确给出评价指标语义的官方方法页。",
+    "substitute_anchor_ids": [
+      "HLS-RESIDUAL"
+    ]
+  },
+  {
+    "source_id": "CORDEX-DESIGN",
+    "request_url": "https://zenodo.org/records/15199301",
+    "effective_url": "https://zenodo.org/records/15268192",
+    "http_status": 200,
+    "bytes": 72408,
+    "diagnostic": "",
+    "result": "Zenodo 版本落地页可读，跟随 v2 正式 PDF。",
+    "substitute_anchor_ids": [
+      "CORDEX-REGIONAL-EXPERIMENT"
+    ]
+  },
+  {
+    "source_id": "HLS-JU-DOI",
+    "request_url": "https://doi.org/10.1016/j.rse.2025.114723",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0034425725001270",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "出版者网络连接返回 403，未取得出版商正文。",
+    "substitute_anchor_ids": [
+      "HLS-RESIDUAL"
+    ]
+  },
+  {
+    "source_id": "HLS-CLOUD-PUBLIC-DOCS",
+    "request_url": "https://hls.gsfc.nasa.gov/data-products/",
+    "effective_url": "https://hls.gsfc.nasa.gov/data-products/",
+    "http_status": 200,
+    "bytes": 85781,
+    "diagnostic": "",
+    "result": "NASA 正式产品总览可读，改引有技术残差度量的官方正文。",
+    "substitute_anchor_ids": [
+      "HLS-SENSOR-DIFFERENCE"
+    ]
+  }
+]

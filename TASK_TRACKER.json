@@ -1375,10 +1375,15 @@
       "title": "分析各主题的时序及动态过程数据需求",
       "owner": "GPT + Codex",
       "phase": "05",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/dynamic_data_research_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/dynamic_data_research_next/README.md",
+        "11_validation/audit_reports/dynamic_data_research_next/dreq_context_review.json",
+        "11_validation/audit_reports/dynamic_data_research_next/source_receipts.json",
+        "11_validation/audit_reports/dynamic_data_research_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2712,10 +2717,15 @@
       "title": "定义不同研究领域的 AI-ready 数据要求",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/domain_ai_ready_requirements_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/domain_ai_ready_requirements_next/README.md",
+        "11_validation/audit_reports/domain_ai_ready_requirements_next/requirements.json",
+        "11_validation/audit_reports/domain_ai_ready_requirements_next/source_receipts.json",
+        "11_validation/audit_reports/domain_ai_ready_requirements_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2776,10 +2786,15 @@
       "title": "研究科学时序、仿真及动态系统建模数据",
       "owner": "GPT",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/dynamic_data_research_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/dynamic_data_research_next/README.md",
+        "11_validation/audit_reports/dynamic_data_research_next/source_receipts.json",
+        "11_validation/audit_reports/dynamic_data_research_next/verification.json",
+        "11_validation/audit_reports/dynamic_data_research_next/dreq_context_review.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2887,10 +2902,15 @@
       "title": "建立 AI 模型需求与数据资源的匹配机制",
       "owner": "GPT + Codex",
       "phase": "12",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/ai_task_resource_matching_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/ai_task_resource_matching_next/README.md",
+        "11_validation/audit_reports/ai_task_resource_matching_next/matching_cases.json",
+        "11_validation/audit_reports/ai_task_resource_matching_next/matching_results.json",
+        "11_validation/audit_reports/ai_task_resource_matching_next/verification.log"
+      ],
       "evidence_ids": []
     },
     {
@@ -3861,7 +3881,8 @@
         "02_taxonomy/science_review/g2_batch15/verification.json",
         "02_taxonomy/science_review/combined_scoped_preview/verification_through15.json",
         "02_taxonomy/science_review/g2_batch16/verification.json",
-        "02_taxonomy/science_review/combined_scoped_preview/verification_through16.json"
+        "02_taxonomy/science_review/combined_scoped_preview/verification_through16.json",
+        "02_taxonomy/science_review/g2_batch17/verification.json"
       ]
     },
     {
@@ -3879,7 +3900,8 @@
         "11_validation/audit_reports/g2_asset_identity_batch13/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch14/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch15/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch16/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch16/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch17/verification.json"
       ]
     },
     {
@@ -3901,7 +3923,8 @@
         "11_validation/audit_reports/g2_type_intake_next/verification.json",
         "11_validation/audit_reports/g2_scope_coverage_batch23.json",
         "11_validation/audit_reports/g2_type_overlap_next/verification.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch25.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch25.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch27.json"
       ]
     },
     {
@@ -4187,6 +4210,19 @@
       "new_phase05_scope_reviews": 12,
       "phase05_remaining_scope_reviews": 265,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch25.json"
+    },
+    "twelfth_goal_continuation": {
+      "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+      "completed_task_ids": ["12.01", "12.06", "12.14"],
+      "partial_temporal_dreq_review": "11_validation/audit_reports/dynamic_data_research_next/dreq_context_review.json",
+      "domain_ai_ready_requirements": "11_validation/audit_reports/domain_ai_ready_requirements_next/verification.json",
+      "dynamic_data_research": "11_validation/audit_reports/dynamic_data_research_next/verification.json",
+      "task_resource_matching": "11_validation/audit_reports/ai_task_resource_matching_next/matching_results.json",
+      "g2_mapping_review": "02_taxonomy/science_review/g2_batch17/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch17/verification.json",
+      "new_phase05_scope_reviews": 13,
+      "phase05_remaining_scope_reviews": 252,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch27.json"
     }
   }
 }

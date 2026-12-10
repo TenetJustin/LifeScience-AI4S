@@ -1,0 +1,172 @@
+{
+  "scope": "Public official documentation, no data payloads or licensing decisions for any individual use.",
+  "sources": {
+    "PHYSIONET-CXR-LABELS": {
+      "url": "https://physionet.org/content/mimic-cxr-jpg/2.1.0/",
+      "effective_url": "https://physionet.org/content/mimic-cxr-jpg/2.1.0/",
+      "retrieved_at": "2026-12-10T18:12:38+00:00",
+      "status": 200,
+      "bytes": 76187,
+      "sha256": "c4933c4fc08ab792469717363fb8ab984b8721b3754798f2ff793ed0c1a60293",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "PhysioNet",
+      "edition": "MIMIC-CXR-JPG 2.1.0",
+      "locator": "Abstract and Access Policy",
+      "anchors": [
+        "structured labels derived from free-text radiology reports",
+        "Only credentialed users who sign the DUA can access the files."
+      ],
+      "evidence_scope": "Public landing page and label-generation metadata only. Report extraction and access conditions are documented. No file or individual label accessed."
+    },
+    "DICOM-IMAGE-PLANE": {
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html",
+      "effective_url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html",
+      "retrieved_at": "2026-12-10T18:12:37+00:00",
+      "status": 200,
+      "bytes": 34924,
+      "sha256": "b6c4614c83634c26515744e0164ab77bebd893d69dc1a07c794cda255ffe19ba",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "DICOM Standards Committee / NEMA",
+      "edition": "DICOM PS3.3 2026e as observed on current URL",
+      "locator": "C.7.6.2 Image Plane Module, Table C.7-10, Pixel Spacing (0028,0030)",
+      "anchors": [
+        "2026e",
+        "adjacent column spacing in mm"
+      ],
+      "evidence_scope": "Applicable image plane geometry. Does not establish geometry availability for any public image catalogue or flat conversion."
+    },
+    "ESA-WC-PVR2": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+      "effective_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+      "retrieved_at": "2026-12-10T18:12:37+00:00",
+      "status": 200,
+      "bytes": 2671365,
+      "sha256": "05700af5f1462beebf3007ead5b68bccc5f4c016a7bdb26d5c9b6e3db4a1f4a9",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "European Space Agency WorldCover project",
+      "edition": "Product Validation Report V2.0",
+      "locator": "PDF page 13 and section 2.1.2, Adopting the CGLS Validation dataset for validating WorldCover 2021",
+      "anchors": [
+        "the CGLS-LC validation data is used as an independent validation dataset",
+        "the dataset will not be released to the public."
+      ],
+      "evidence_scope": "Official report describes independence and restricted availability of the cited CGLS-LC validation records. This does not establish access to any individual reference package."
+    },
+    "NOAA-GHCND": {
+      "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+      "effective_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+      "retrieved_at": "2026-12-10T18:12:36+00:00",
+      "status": 200,
+      "bytes": 29587,
+      "sha256": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "NOAA National Centers for Environmental Information",
+      "edition": "GHCNd README Version 3.35",
+      "locator": "Section III, FORMAT OF DATA FILES (.dly files)",
+      "anchors": [
+        "Version 3.35",
+        "TMAX = Maximum temperature (tenths of degrees C)",
+        "missing = -9999",
+        "Blank = did not fail any quality assurance check"
+      ],
+      "evidence_scope": "Native station/day variables, scale units and distinct sentinel/quality meanings. No station records accessed."
+    },
+    "USDA-FDC-DOC": {
+      "url": "https://fdc.nal.usda.gov/data-documentation.html",
+      "effective_url": "https://fdc.nal.usda.gov/data-documentation/",
+      "retrieved_at": "2026-12-10T18:12:37+00:00",
+      "status": 200,
+      "bytes": 117772,
+      "sha256": "83686e2f1754ca006f6e1e66a818e8af0ef6a07cdf38329d1ebe10037ed345b1",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "USDA Agricultural Research Service",
+      "edition": null,
+      "locator": "Data Type Comparison",
+      "anchors": [
+        "Data Type Comparison",
+        "Dietary Studies (FNDDS)",
+        "Branded Foods",
+        "SR Legacy"
+      ],
+      "evidence_scope": "Living documentation snapshot. Data source types differ and must be preserved. No FoodData Central dataset or API payload accessed."
+    },
+    "USDA-FDC-FOUNDATION": {
+      "url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation",
+      "effective_url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+      "retrieved_at": "2026-12-10T18:12:36+00:00",
+      "status": 200,
+      "bytes": 162792,
+      "sha256": "ff2d12cf9146d9f76dc3cbe0f2ad3aad61f1a801271c7b86bbb62a4b9c9955e3",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "USDA Agricultural Research Service",
+      "edition": "April 2024 as stated in the suggested citation",
+      "locator": "Suggested Citation, Weights and Limits of Quantification",
+      "anchors": [
+        "V = nutrient value per 100 g",
+        "W = weight (in g) of portion",
+        "component values are stored as 0",
+        "Version Current: April 2024."
+      ],
+      "evidence_scope": "Living documentation snapshot. Gram weight governs conversion and raw source zero can be the encoding for a censored value paired with a separate LOQ field."
+    },
+    "CROSSREF-UPDATES": {
+      "url": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates/",
+      "effective_url": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates/",
+      "retrieved_at": "2026-12-10T18:12:36+00:00",
+      "status": 200,
+      "bytes": 72551,
+      "sha256": "bf70bdfad99204939cff56a9124dee6d6c3b9be2b1ece712d549d6ca66ebac03",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "Crossref",
+      "edition": null,
+      "locator": "Registering updates, top-level guidance",
+      "anchors": [
+        "editorially significant update is made to a document"
+      ],
+      "evidence_scope": "Living documentation snapshot for editorial relation and provenance. No individual article or status claimed."
+    },
+    "W3C-PROVO": {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "effective_url": "https://www.w3.org/TR/prov-o/",
+      "retrieved_at": "2026-12-10T18:12:36+00:00",
+      "status": 200,
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "World Wide Web Consortium",
+      "edition": "W3C Recommendation 30 April 2013",
+      "locator": "Section 3.1 and wasDerivedFrom term",
+      "anchors": [
+        "W3C Recommendation 30 April 2013",
+        "A derivation is a transformation of one entity into another"
+      ],
+      "evidence_scope": "Derivation vocabulary supports a distinct provenance role. Derivation does not by itself establish that a claim is an independent observation."
+    },
+    "CDC-NHANES-WEIGHTING": {
+      "url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx",
+      "effective_url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx",
+      "retrieved_at": "2026-12-10T18:19:08+00:00",
+      "status": 200,
+      "bytes": 414417,
+      "sha256": "b1421a354a01aaaaf9bc0dd70b35d20a1841393108301eade6170f3ef96a85e6",
+      "exit_code": 0,
+      "error": null,
+      "publisher": "CDC National Center for Health Statistics",
+      "edition": null,
+      "locator": "NHANES Tutorials, Weighting Module, Overview and Selecting the Correct Weight in NHANES",
+      "anchors": [
+        "When a sample is weighted in NHANES it is representative of the U.S. civilian noninstitutionalized population.",
+        "Various sample weights are available on the data release files"
+      ],
+      "evidence_scope": "Living tutorial snapshot describes weighted survey population and analysis-specific weight selection. Supports retaining design and estimand context for a published aggregate. No survey microdata or nutritional estimates accessed."
+    }
+  }
+}

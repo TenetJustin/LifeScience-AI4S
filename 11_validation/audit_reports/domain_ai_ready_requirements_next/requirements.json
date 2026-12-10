@@ -1,0 +1,67 @@
+{
+  "base": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "task_id": "12.01",
+  "version": "12.01-0.1.0-draft",
+  "scope": "representative_domain_requirements_no_real_payload_or_runs",
+  "relationship_to_taxonomy": "Task suitability is a scoped assessment on an asset edition. No domain profile is a new formal A/E category.",
+  "tasks": {
+    "metadata_discovery": {
+      "rights_action": "publish_metadata", "operational_evidence_required": false,
+      "result": "candidate_catalog_metadata",
+      "minimum": "Fixed identity, source pointer, independently confirmed metadata rights and the approved field set."
+    },
+    "supervised_training": {
+      "rights_action": "train", "operational_evidence_required": true,
+      "result": "candidate_for_scientific_and_rights_review",
+      "minimum": "Fixed unit and release, observed or explicitly bounded weak targets, quality and cohort evidence, and prospective split/fitting scope."
+    },
+    "independent_test": {
+      "rights_action": "evaluate", "operational_evidence_required": true,
+      "result": "candidate_for_scientific_and_rights_review",
+      "minimum": "Exact task and cutoff, eligible independent references, frozen held-out units and audited possible source/model exposure."
+    },
+    "evidence_index": {
+      "rights_action": "index_or_embed", "operational_evidence_required": true,
+      "result": "candidate_for_scientific_and_rights_review",
+      "minimum": "Versioned evidence and field-level authorization for the operation, protected held-out answers, and the appropriate document or citation family."
+    }
+  },
+  "domains": {
+    "clinical_imaging": {
+      "unit": "declared clinical study/image/series and, when applicable, image/segmentation frame",
+      "identity_keys": ["unit_level", "native_study_key", "label_scope"],
+      "quality": ["pinned_label_definition", "explicit_report_derived_or_independent_source", "known_missing_or_uncertain", "applicable_geometry_profile"],
+      "independent_group": "authorized case or subject and source-series family; site for cross-site generalization",
+      "group_axis": "case_or_subject",
+      "evidence": ["PHYSIONET-CXR-LABELS", "DICOM-IMAGE-PLANE"]
+    },
+    "ecological_observation": {
+      "unit": "fixed map cell/patch or station-variable-date observation",
+      "identity_keys": ["spatial_or_station_unit", "observation_window", "measurement_or_class_definition"],
+      "quality": ["mask_or_missingness", "measurement_qc", "source_role", "reference_access_and_calibration"],
+      "independent_group": "spatial observation block, epoch/acquisition or station-date lineage under intended forecast/generalization scope",
+      "group_axis": "spatial_temporal_source",
+      "evidence": ["ESA-WC-PVR2", "NOAA-GHCND"]
+    },
+    "food_nutrition": {
+      "unit": "food identity/variant and nutrient basis, or the distinct published survey-cycle/population/estimand",
+      "identity_keys": ["food_record_type"],
+      "quality": ["reported_or_measured_basis", "unit_and_portion_evidence", "LOQ_or_missingness", "source_sample_scope", "survey_population_and_weighting_design_for_aggregates"],
+      "independent_group": "food SKU or source family, batch/study and analytical/source type, or related survey-cycle and population families as predeclared",
+      "group_axis": "food_source_family",
+      "group_axis_for_published_survey_aggregate": "survey_release_population_family",
+      "evidence": ["USDA-FDC-DOC", "USDA-FDC-FOUNDATION", "CDC-NHANES-WEIGHTING"]
+    },
+    "scientific_evidence": {
+      "unit": "versioned claim/evidence span or source field with purpose and locator",
+      "identity_keys": ["claim_id", "source_work_id", "source_locator"],
+      "quality": ["known_epistemic_role", "current_editorial_status_scope", "versioned_evidence", "no_retraction_as_positive_support"],
+      "independent_group": "source work family, related editions, paraphrases or derivations grouped for the intended scientific task",
+      "group_axis": "document_family",
+      "evidence": ["CROSSREF-UPDATES", "W3C-PROVO"]
+    }
+  },
+  "handoff": ["11.02 domain metric definitions", "11.13 scoped rights", "12.03 label and reference quality",
+              "12.05 multimodal correspondence", "12.09 measured leakage limits", "12.10 split profiles",
+              "12.11 workflow and independent replay", "12.13 processing lineage"]
+}

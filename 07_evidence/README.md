@@ -122,3 +122,9 @@
 [加工溯源规范](../11_validation/audit_reports/processing_lineage_next/source_receipts.json) · [加工流程原证](../11_validation/audit_reports/ai_ready_workflow_next/source_receipts.json) · [知识图谱及检索组织原证](../11_validation/audit_reports/scientific_retrieval_organization_next/retrieval_organization.json) · [候选数据类型重叠原证](../11_validation/audit_reports/g2_type_overlap_next/source_receipts.json)
 
 [S03 候选与研究原证](../02_taxonomy/science_review/g2_batch16/source_receipts.json) · [HRS-HCAP 和城市树木发布证据](../11_validation/audit_reports/g2_asset_identity_batch16/source_receipts.json) · [第二十四批科研方法候选](../01_research/phase_05/specialist_batch24/evidence_receipts.json) · [第二十五批领域复核](../01_research/phase_05/specialist_batch25/evidence_receipts.json)
+
+## 时序、数据任务匹配与版本更正
+
+[代表领域数据要求原证](../11_validation/audit_reports/domain_ai_ready_requirements_next/source_receipts.json) · [时间、仿真及阶段转移证据](../11_validation/audit_reports/dynamic_data_research_next/source_receipts.json) · [模型需求匹配的官方元数据与原证](../11_validation/audit_reports/ai_task_resource_matching_next/matching_cases.json) · [第 224 条真实边界案例](../02_taxonomy/science_review/g2_batch17/source_receipts.json) · [HRS-HCAP 早期版本与更正](../11_validation/audit_reports/g2_asset_identity_batch17/source_receipts.json)
+
+[第二十六批科研方法原证](../01_research/phase_05/specialist_batch26/evidence_receipts.json) · [第二十七批自然观察和统计](../01_research/phase_05/specialist_batch27/evidence_receipts.json)

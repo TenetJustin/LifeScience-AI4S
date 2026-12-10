@@ -17,3 +17,5 @@ S04、S05、S06、S18 与 6 个专业案例通过联合预览，逐条回放固�
 S13 续批加入联合预览，复核 RDF 表示下的受控术语、目录互操作、科学事实和治理评测四类内容。映射第 224 条仍候选部分重叠，实际同范围待证。 [S13 复判与原证](g2_batch12/README.md) · [合并复跑](combined_scoped_preview/verification_through12.json)
 
 S14 加入自然物候与局部器官形成的独立证据。与 S10 重叠的三个候选字段已登记各原值及联合修订，保留关卡待审。 [S14 复判](g2_batch14/README.md) · [对账](combined_scoped_preview/reconciliation_through14.json)
+
+第 224 条独立核对五项发布边界，待证关系继续作为部分重叠候选。新证支持分开检查两轨跨一级覆盖、科学事实关系及实际拆分后的共同用途。节点字段与当前候选预览保持固定。 [第 224 条独立复核](g2_batch17/README.md)

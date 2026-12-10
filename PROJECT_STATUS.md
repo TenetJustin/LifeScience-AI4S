@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 28.1%（72/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 29.3%（75/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -161,3 +161,11 @@ Phase 05 第 22、23 批新增 11 项范围证据，累计补齐 172 项，余 2
 05.13 起步，五对近邻 DREQ 已对照用途、观测单位和证据。复核区分词表内关系与跨方案映射、约束验证与 FAIR 评测、单端实测与实际配对，以及重复性与校准。S03 批次区分细胞状态代理、局部组织和个体功能随访，BLSA 底层版本仍待证。另定位 HRS-HCAP 的两项 2024 年正式数据发行，2022 年论文所用快照仍未绑定。纽约市树木普查的具体版本和许可待核。 [近邻复验](11_validation/audit_reports/g2_type_overlap_next/README.md) · [S03 原证](02_taxonomy/science_review/g2_batch16/README.md) · [双轨候选](02_taxonomy/science_review/combined_scoped_preview/verification_through16.json) · [版本与访问证据](11_validation/audit_reports/g2_asset_identity_batch16/README.md)
 
 Phase 05 第 24、25 批新增 12 项重点范围证据，累计 184 项，剩余 265 项。DREQ-0538 的同一资产跨接口误差和独立验证，以及 DREQ-0209 的生活史与功能性状配对，继续待证。正式类型准入为 0，G2 保持开放。 [计量与科研方法](01_research/phase_05/specialist_batch24/README.md) · [自然动物观察](01_research/phase_05/specialist_batch25/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch25.json)
+
+## 时序、科学数据适配及原研究快照
+
+12.01、12.06 与 12.14 通过研究或机制验证。四类代表性领域记录不同任务的最低证据和待验条件。时间支持、观测尺度、仿真运行及再分析参照分列。资源匹配分别登记目标、粒度、独立参考、分区、载荷和权利，真实支撑度仍在 12.15 待验。05.05 按宏生态时序及生物体生活史的 DREQ 边界登记为部分完成。 [代表领域要求](11_validation/audit_reports/domain_ai_ready_requirements_next/README.md) · [时序与动态产物](11_validation/audit_reports/dynamic_data_research_next/README.md) · [任务及数据匹配](11_validation/audit_reports/ai_task_resource_matching_next/README.md)
+
+HRS 官方说明确认 2022 年患病率论文使用 2016 波次早期发行。2024 年发行调整了编码、填补和抽样权重，其发布时间与正式元数据另存。早期数据的具体发行号、实际文件及授权仍缺直接证据，本轮未独立重算患病率。 [HRS 更正材料](11_validation/audit_reports/g2_asset_identity_batch17/README.md)
+
+第 224 条核对的五项真实边界案例支持区分本体、专题事实图谱、初始仓储及书目索引。其两轨的跨一级、领域间事实关系和按领域拆分的实证未齐，保持部分重叠候选。Phase 05 两批新增 13 项范围证据，累计 197 项，剩余 252 项。两条自然植物观察仍缺实测配对或时空阶段可定位的图谱。正式类型准入为 0，G2 保持开放。 [第 224 条待证条件](02_taxonomy/science_review/g2_batch17/README.md) · [第 26 批](01_research/phase_05/specialist_batch26/README.md) · [第 27 批](01_research/phase_05/specialist_batch27/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch27.json)

@@ -1,0 +1,217 @@
+{
+  "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 224,
+    "a": "A00.01.01",
+    "e": "E00.01.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "PO",
+    "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+    "source_comment": 7588315569,
+    "supplemental_comment": 7588419648,
+    "proposed_relation": "overlap_candidate",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+        "candidate_inclusion": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+        "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A00.01",
+        "A00",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+        "candidate_inclusion": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+        "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E00.01",
+        "E00",
+        "E-ROOT"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "OPENBIODIV_FACTS",
+      "sources": [
+        "OPENBIODIV_PRIMARY"
+      ],
+      "identity": "OpenBiodiv-LOD",
+      "asset_doi": null,
+      "asset_version": null,
+      "evidence_doi": "10.3897/bdj.9.e67671",
+      "asset_role": "thematic_facts_described_by_paper",
+      "a": "thematic_facts_scope_only",
+      "e": "thematic_facts_scope_only",
+      "limit": "文献与分类学两类来源共同服务生物多样性信息学。论文 DOI 和日期仅属于文章。"
+    },
+    {
+      "id": "OPENBIODIV_ONTOLOGY",
+      "sources": [
+        "OPENBIODIV_ONTOLOGY_DATACITE"
+      ],
+      "identity": "OpenBiodiv-O: ontology of the OpenBiodiv knowledge management system",
+      "asset_doi": "10.6084/m9.figshare.c.3980559.v1",
+      "asset_version": null,
+      "evidence_doi": "10.6084/m9.figshare.c.3980559.v1",
+      "asset_role": "ontology_collection",
+      "a": "separate_deliverable_role",
+      "e": "separate_deliverable_role",
+      "limit": "引用版次化 DOI，登记的独立 version 字段为空。术语和关系模式集合的发布身份不传给事实图谱。"
+    },
+    {
+      "id": "OPENBIODIV_CATALOGUE",
+      "sources": [
+        "OPENBIODIV_FAIRSHARING_DATACITE"
+      ],
+      "identity": "FAIRsharing record for: The Open Biodiversity Knowledge Management System",
+      "asset_doi": "10.25504/fairsharing.fed2a5",
+      "asset_version": null,
+      "evidence_doi": "10.25504/fairsharing.fed2a5",
+      "asset_role": "catalogue_record",
+      "a": "separate_deliverable_role",
+      "e": "separate_deliverable_role",
+      "limit": "分类依据是条目交付角色。资源登记中的 Dataset 类型不能取代发布资产判定。"
+    },
+    {
+      "id": "KWG_SEED",
+      "sources": [
+        "KWG_SEED_FIGSHARE_META",
+        "KWG_SEED_DATACITE",
+        "KWG_NATIVE_ARTICLE"
+      ],
+      "identity": "KnowWhereGraph Seed Graph Repository",
+      "asset_doi": "10.6084/m9.figshare.28422698.v1",
+      "asset_version": 1,
+      "evidence_doi": "10.1609/aimag.v43i1.19120",
+      "asset_role": "named_seed_repository",
+      "a": "hold_track_specific_scope",
+      "e": "hold_track_specific_scope",
+      "limit": "Seed Graph Repository 的版次与摘要已查。宽范围架构与查询论述并未把同一科学问题的事实、关系边及拆分损失绑定到该 DOI 版本。"
+    },
+    {
+      "id": "OPENALEX_INDEX",
+      "sources": [
+        "OPENALEX_SNAPSHOT"
+      ],
+      "identity": "OpenAlex snapshot documentation",
+      "asset_doi": null,
+      "asset_version": null,
+      "evidence_doi": null,
+      "asset_role": "scholarly_index_documentation",
+      "a": "separate_deliverable_role",
+      "e": "separate_deliverable_role",
+      "limit": "源为快照文档，证实元数据组织和索引角色。未选定快照实例。索引范围不证明对象层科学关系。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "A_SPLITS_CROPS_AND_FOOD",
+      "description": "假设一个可定位事实图谱同时记录作物收获量及食品成分观测，跨主题关系承载同一研究问题，拆分时无法由公开关联恢复。",
+      "roots": {
+        "A": [
+          "A08",
+          "A14"
+        ],
+        "E": [
+          "E04"
+        ]
+      },
+      "fixed_release": true,
+      "scientific_relation": true,
+      "loss_after_split": true,
+      "restorable": false,
+      "expected": {
+        "A": true,
+        "E": false
+      }
+    },
+    {
+      "id": "BOTH_TRACKS_IRREDUCIBLE",
+      "description": "使用两个独立领域范围均具明确证据的虚拟对象，测试在两轨均通过时仍只生成资产级候选归属。",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "fixed_release": true,
+      "scientific_relation": true,
+      "loss_after_split": true,
+      "restorable": false,
+      "expected": {
+        "A": true,
+        "E": true
+      }
+    },
+    {
+      "id": "PUBLISHED_RELATION_RECOVERS_SPLIT",
+      "description": "假设已有发布的稳定关系能在拆分后完整恢复共同查询，检验不能只因为数据涉及多个领域而归综合类。",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "fixed_release": true,
+      "scientific_relation": true,
+      "loss_after_split": true,
+      "restorable": true,
+      "expected": {
+        "A": false,
+        "E": false
+      }
+    },
+    {
+      "id": "NO_FIXED_RELEASE",
+      "description": "假设目录说明引用两轨的多个主题，但没有可固定的被审资产版本，其他条件一律按虚拟充分处理来隔离版本问题。",
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "fixed_release": false,
+      "scientific_relation": true,
+      "loss_after_split": true,
+      "restorable": false,
+      "expected": {
+        "A": false,
+        "E": false
+      }
+    }
+  ],
+  "unknowns": [
+    "暂无已核实的固定发布事实图谱在两轨均通过跨一级领域、共用科学问题及拆分损失验证。",
+    "E 旧排除措辞「有明确主问题」可能把有共同跨域科学用途的图谱也排除。旧值继续保留，应与 S13 候选排除规则共同审查，区分可由单学科涵盖的中心主题及必须联合多个领域的用途。",
+    "尚未核定 S13 对两辅助叶的排除规则提案。两条研究建议分开保存。",
+    "还未找到真实单轨通过边界样本，不能据结构反例声称覆盖全体资产或对称差集已证实。"
+  ]
+}

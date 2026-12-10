@@ -1,0 +1,26 @@
+{
+  "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 224,
+      "field": "scope_condition",
+      "before": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "after": "先固定具体事实图谱的交付单元与发布身份，并分别按 A、E 各自的一级领域核查。在每轨标出至少两个有实质科学内容的一级领域，以可定位的跨域关系支撑可复核的共同科学用途，并记录按领域拆分后会失去且无法由发布的稳定关联恢复的信息或用途。多来源、多实体类、共用索引或技术格式不足以推出这些条件。单轨通过或任一轨证据不足时分别留证。保持候选部分重叠，不能自动转换。"
+    }
+  ],
+  "overlap": {
+    "prior_batch": "../g2_batch12/proposed_edits.json",
+    "issue": "S13",
+    "ids": [
+      "A00.01.01",
+      "E00.01.01"
+    ],
+    "shared_subject_only": true,
+    "fields": [
+      "candidate_exclusion"
+    ],
+    "note": "本提案不写节点字段，只补映射的分轨验收条件。"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "master_task": "12.14",
+  "review_recommendation": "completed_for_standalone_mechanism_design",
+  "sources": {
+    "WC-RELEASE": {
+      "title": "DataCite ESA WorldCover v200 10.5281/zenodo.7254221",
+      "official_url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "status": 200,
+      "locators": [
+        "data.attributes.doi",
+        "data.attributes.version",
+        "data.attributes.rightsList",
+        "data.attributes.relatedIdentifiers"
+      ],
+      "retrieved_at": "2026-12-11T02:12:34+08:00",
+      "bytes": 32112,
+      "sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276"
+    },
+    "WC-ESA": {
+      "title": "ESA WorldCover data access catalogue",
+      "official_url": "https://esa-worldcover.org/en/data-access",
+      "status": 200,
+      "locators": [
+        "WorldCover 2021 produced using v200",
+        "WorldCover maps for 2020 and 2021 were generated with different algorithm versions"
+      ],
+      "retrieved_at": "2026-12-11T02:12:34+08:00",
+      "bytes": 47499,
+      "sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc"
+    },
+    "MIMIC": {
+      "title": "PhysioNet MIMIC-CXR v2.1.0",
+      "official_url": "https://physionet.org/content/mimic-cxr/2.1.0/",
+      "status": 200,
+      "locators": [
+        "A collection of images associated with a single report",
+        "Only credentialed users who sign the DUA can access the files.",
+        "10.13026/4jqj-jw95"
+      ],
+      "retrieved_at": "2026-12-11T02:12:34+08:00",
+      "bytes": 57676,
+      "sha256": "b9d63804fb161d0f6fc4d24e728395a0c885c9720c6e6f7b19cdb1cfbae7e524"
+    },
+    "TREE": {
+      "title": "DataCite TreeSatAI v1.0.1 10.5281/zenodo.6780578",
+      "official_url": "https://api.datacite.org/dois/10.5281/zenodo.6780578",
+      "status": 200,
+      "locators": [
+        "data.attributes.doi",
+        "data.attributes.version",
+        "data.attributes.rightsList",
+        "data.attributes.relatedIdentifiers"
+      ],
+      "retrieved_at": "2026-12-11T02:12:34+08:00",
+      "bytes": 33616,
+      "sha256": "c008d6e810aed6fa36fb6fc2f6441dec2053f19dde76178ee923059743b12135"
+    },
+    "TREC": {
+      "title": "NIST TREC 2024 RAG Track",
+      "official_url": "https://trec.nist.gov/data/rag2024.html",
+      "status": 200,
+      "locators": [
+        "Relevance judgments for document retrieval",
+        "UMBRELA passage relevance judgments",
+        "Final nugget assessments"
+      ],
+      "retrieved_at": "2026-12-11T02:12:34+08:00",
+      "bytes": 3675,
+      "sha256": "8e783206e5518391105e7f897d8771ee1fa425e2ed1008b224843b24fc345fa0"
+    }
+  },
+  "case_basis": "已登记实际题录作为候选。记录中的失败案例作语义、独立性或已限定用途的合成对照，未执行资产用途。",
+  "criteria": {
+    "release": "固定发行文件范围，概念 DOI、网页题录或未测分片须按实际覆盖登记。",
+    "semantic": "科学对象、测量单位、实际内容/来源、目标角色及分辨率、时段、方向必须支撑明确任务。",
+    "independent_reference": "指定可接受的参照类型、来源不重叠和用途证据。任务不要求独立参照时保存理由。",
+    "purpose_split": "确认训练、调参和评估的冻结范围、组粒度和时间窗。",
+    "rights_for_stage": "正式权限需按项目主体、行为、环境及出口核证，公开或 CC元数据保留声明范围。",
+    "payload_validation": "真实样本内容、解析、完整性及输出后验按获准操作验证。"
+  },
+  "evidence_inheritance": {
+    "model_data_mapping": "../phase04_mapping_next/mapping_matrix.json",
+    "alignment_methods": "../multimodal_alignment_next/alignment_evidence.json",
+    "rights": "../training_rights_research_next/rights_evidence.json",
+    "retrieval_evaluation": "../scientific_retrieval_organization_next/retrieval_organization.json",
+    "worldcover_reference": "../../asset_pilot_precheck_next/reference_review.json"
+  },
+  "cases": [
+    {
+      "id": "MATCH-WC-01",
+      "task": "地表分类模型的独立实测评估",
+      "stage": "evaluation",
+      "asset": "ESA WorldCover v200 N00E006 Map",
+      "rationale": "以产品自身预测图层作独立真值，来源角色发生实质冲突。公开验证方法有，所需分片真值仍缺。",
+      "release": "matched",
+      "semantic": "mismatched",
+      "independent_reference": "mismatched",
+      "purpose_split": "unknown",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "WC-RELEASE",
+        "WC-ESA"
+      ],
+      "pilot_case": "P08A-09"
+    },
+    {
+      "id": "MATCH-WC-02",
+      "task": "模型生成地表类型图层的检索与题录展示",
+      "stage": "catalogue",
+      "asset": "ESA WorldCover v200 N00E006 Map",
+      "rationale": "地图本身可用作候选资源语义。题录与响应头已有前序复核，实际用途权利、文件内容与输出未在本轮核验。",
+      "release": "matched",
+      "semantic": "matched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "not_applicable",
+      "rights_for_stage": "unknown",
+      "payload_validation": "not_applicable",
+      "source_ids": [
+        "WC-RELEASE",
+        "WC-ESA"
+      ],
+      "pilot_case": "P08A-09"
+    },
+    {
+      "id": "MATCH-WC-03",
+      "task": "固定地表分片候选发现",
+      "stage": "catalogue",
+      "asset": "ESA WorldCover 概念 DOI 10.5281/zenodo.7254220",
+      "rationale": "概念 DOI 可导航到版本族。未绑定具体版和组件时，保留待核。",
+      "release": "unknown",
+      "semantic": "matched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "not_applicable",
+      "rights_for_stage": "unknown",
+      "payload_validation": "not_applicable",
+      "source_ids": [
+        "WC-RELEASE"
+      ],
+      "pilot_case": "P08A-09"
+    },
+    {
+      "id": "MATCH-TREE-01",
+      "task": "林分遥感传感器融合与标签学习",
+      "stage": "training",
+      "asset": "TreeSatAI v1.0.1",
+      "rationale": "林分空间片与传感器研究任务语义相符。必须再核实际加载件、标签来源及空间/时间组泄漏。",
+      "release": "matched",
+      "semantic": "matched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "unknown",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "TREE"
+      ],
+      "pilot_case": null
+    },
+    {
+      "id": "MATCH-TREE-02",
+      "task": "同株同事件采集的作物表型学习",
+      "stage": "training",
+      "asset": "TreeSatAI v1.0.1",
+      "rationale": "林分图块与株级作物观察粒度、实体与范围不同，不能替代已登记试点目标。",
+      "release": "matched",
+      "semantic": "mismatched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "unknown",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "TREE"
+      ],
+      "pilot_case": "P08A-01"
+    },
+    {
+      "id": "MATCH-CXR-01",
+      "task": "同次临床检查的影像—报告对齐",
+      "stage": "training",
+      "asset": "MIMIC-CXR v2.1.0",
+      "rationale": "发布说明支持检查级题录候选。真实访问依资质和 DUA，并需再核训练级用途和运行环境。",
+      "release": "matched",
+      "semantic": "matched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "unknown",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "MIMIC"
+      ],
+      "pilot_case": "P08A-05"
+    },
+    {
+      "id": "MATCH-TREC-01",
+      "task": "与任务问题及引证评估条件同版的检索评测",
+      "stage": "evaluation",
+      "asset": "NIST TREC 2024 RAG Track",
+      "rationale": "官方目录区分检索相关性判断和文本片段及更细粒度评估。未取得或核验实际划分成员、权利与独立性。",
+      "release": "matched",
+      "semantic": "matched",
+      "independent_reference": "unknown",
+      "purpose_split": "unknown",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "TREC"
+      ],
+      "pilot_case": null
+    },
+    {
+      "id": "MATCH-TREC-02",
+      "task": "用同一封存的确认集问答和评分训练模型后仍作独立评测",
+      "stage": "training",
+      "asset": "NIST TREC 2024 RAG Track 确认集角色",
+      "rationale": "这是针对冻结评估参考的合成硬负例，属于同源答案污染。并未断言官方资产永久限制任何训练用途。",
+      "release": "matched",
+      "semantic": "mismatched",
+      "independent_reference": "not_applicable",
+      "purpose_split": "mismatched",
+      "rights_for_stage": "unknown",
+      "payload_validation": "unknown",
+      "source_ids": [
+        "TREC"
+      ],
+      "pilot_case": null
+    }
+  ],
+  "limits": [
+    "机制不生成许可、匹配排名或分数，不判定通过 G2 或 G3。",
+    "真实材料的利用报表、覆盖分母、实际模型效果及跨任务支撑留待 12.15。"
+  ],
+  "verification_scope": {
+    "sources_refreshed": 5,
+    "locators_checked": 16,
+    "payloads_acquired": 0,
+    "model_runs": 0,
+    "actual_admissions": 0,
+    "task_12_15_completed": false
+  }
+}

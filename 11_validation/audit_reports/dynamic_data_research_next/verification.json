@@ -1,0 +1,28 @@
+{
+  "official_receipts": 6,
+  "synthetic_checks": 18,
+  "cases": {
+    "direct_observation": "documented_observation",
+    "publication_time_does_not_supply_observation_window": "time_window_unresolved",
+    "support_conflict_point_and_mean": "window_and_aggregation_mismatch",
+    "result_before_observation_complete": "observation_identity_or_availability_unresolved",
+    "prediction_origin_plus_lead": "documented_prediction",
+    "wrong_forecast_origin": "forecast_clock_conflict",
+    "result_before_forecast_origin": "forecast_clock_conflict",
+    "simulation_no_boundary_conditions": "run_context_unresolved",
+    "simulation_fixed_run_context": "documented_simulation",
+    "reanalysis_unknown_assimilation": "assimilation_provenance_unresolved",
+    "transition_matrix_no_phase_order": "transition_definition_unresolved",
+    "documented_transition_scope": "documented_transition_estimate",
+    "comparability_same_window": "candidate_scoped_observation_comparison",
+    "different_calendar_same_number": "hold_incomparable_temporal_or_scientific_support",
+    "different_epoch_same_number": "hold_incomparable_temporal_or_scientific_support",
+    "different_aggregation_same_window": "hold_incomparable_temporal_or_scientific_support",
+    "unknown_reference_independence": "hold_reference_independence_unresolved",
+    "model_product_reference": "bounded_product_comparison_only"
+  },
+  "dreq_context_reviews": 4,
+  "new_type_admissions": 0,
+  "real_asset_payloads_read": 0,
+  "model_runs": 0
+}
