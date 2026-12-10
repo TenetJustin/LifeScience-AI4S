@@ -1,0 +1,194 @@
+{
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "captured_at": "2026-12-11T05:46:14+08:00",
+  "authenticated_requests": 0,
+  "research_payload_requests": 0,
+  "sources": [
+    {
+      "id": "NHS_EDITION",
+      "method": "GET",
+      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "catalogue_bytes": 103903,
+      "catalogue_sha256": "3b86c02b49b0df68803806683321f77ee515cdf77f3f6bf1965cd29a76b3f598",
+      "observed": {
+        "anchor_present": {
+          "original_publication": true,
+          "denominator_notice": true,
+          "corrected_geographic_rate_scope": true,
+          "denominator_notice_date": true,
+          "census_restatement_count_and_rate": true,
+          "rebased_download_scope": true,
+          "dashboard_scope": true,
+          "census_restatement_notice_date": true
+        },
+        "licence_metadata": [
+          "https://digital.nhs.uk/about-nhs-digital/terms-and-conditions"
+        ],
+        "selected_release_links": {
+          "NHS_EDITION": {
+            "url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+            "official_card": "Overview"
+          },
+          "NHS_DASHBOARD_PAGE": {
+            "url": "https://digital.nhs.uk/ndrs/data/data-outputs/cancer-data-hub/cancer-registration-statistics",
+            "official_card": "Interactive tool for exploring cancer incidence and mortality counts and rates in England. This interactive tool allows users to explore and download cancer incidence, and mortality counts and rates in England."
+          },
+          "NHS_TERMS": {
+            "url": "https://digital.nhs.uk/about-nhs-digital/terms-and-conditions",
+            "official_card": "Terms and conditions"
+          },
+          "NHS_CURRENT_ZIP": {
+            "url": "https://files.digital.nhs.uk/44/127F60/Cancer_registration_data_tables_updated_June2025.zip",
+            "official_card": "NEW, published June 2025: Cancer Registration Statistics, updated to use 2021 census population estimates zip 3 MB"
+          },
+          "NHS_HISTORICAL_ODS_ZIP": {
+            "url": "https://files.digital.nhs.uk/ED/018956/cancer_registrations_2022_OpenDocument_spreadsheet_update.zip",
+            "official_card": "SUPERSEEDED: Cancer registration statistics, England 2022 data tables - OpenDocument spreadsheet zip 47 MB"
+          },
+          "NHS_HISTORICAL_CSV_ZIP": {
+            "url": "https://files.digital.nhs.uk/37/B19FB1/cancer_registrations_2022_machine_readable_datafiles_update.zip",
+            "official_card": "SUPERSEEDED: Cancer registration statistics, England 2022 data tables - machine readable zip 11 MB"
+          },
+          "NHS_HISTORICAL_METADATA_ZIP": {
+            "url": "https://files.digital.nhs.uk/DB/C4A2B5/Cancer_registrations_2022_metadata_update.zip",
+            "official_card": "SUPERSEEDED: Cancer registration statistics, England 2022 Metadata zip 394 KB"
+          },
+          "NHS_APPENDIX_ODS": {
+            "url": "https://files.digital.nhs.uk/AA/084F46/Appendix_A_cancer_registrations_2022.ods",
+            "official_card": "Appendix A - cancer group definitions ods 312 KB"
+          }
+        }
+      }
+    },
+    {
+      "id": "NHS_DASHBOARD_PAGE",
+      "method": "GET",
+      "url": "https://digital.nhs.uk/ndrs/data/data-outputs/cancer-data-hub/cancer-registration-statistics",
+      "effective_url": "https://digital.nhs.uk/ndrs/data/data-outputs/cancer-data-hub/cancer-registration-statistics",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "catalogue_bytes": 466266,
+      "catalogue_sha256": "2968112554640be9aea8221d49ad5b042a80c72fb0fd27f1c3a4c67a1853a94e",
+      "observed": {
+        "anchor_present": {
+          "dashboard_dynamic_coverage": true,
+          "dashboard_subnational_coverage": true,
+          "incidence_rate_definition": true,
+          "age_standardisation": true
+        }
+      }
+    },
+    {
+      "id": "NHS_TERMS",
+      "method": "GET",
+      "url": "https://digital.nhs.uk/about-nhs-digital/terms-and-conditions",
+      "effective_url": "https://digital.nhs.uk/about-nhs-digital/terms-and-conditions",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "catalogue_bytes": 77211,
+      "catalogue_sha256": "acce9fa1fd0b4016a5c7b4e046c86756f8de9930635b0ead0f2b6fb1121780e0",
+      "observed": {
+        "anchor_present": {
+          "current_ogl": true,
+          "general_licence_exceptions": true,
+          "commercial_if_conditions_followed": true,
+          "third_party_exception": true,
+          "different_licence_exception": true,
+          "credit_unmodified": true,
+          "credit_adapted": true
+        }
+      }
+    },
+    {
+      "id": "NHS_CURRENT_ZIP",
+      "method": "HEAD",
+      "url": "https://files.digital.nhs.uk/44/127F60/Cancer_registration_data_tables_updated_June2025.zip",
+      "effective_url": "https://files.digital.nhs.uk/44/127F60/Cancer_registration_data_tables_updated_June2025.zip",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "2802632",
+        "Content-Disposition": null,
+        "ETag": "\"e5c55687d24ed2d40ccb2c0cb6ea4bf3-1\"",
+        "Last-Modified": "Mon, 02 Jun 2025 15:27:53 GMT"
+      }
+    },
+    {
+      "id": "NHS_HISTORICAL_ODS_ZIP",
+      "method": "HEAD",
+      "url": "https://files.digital.nhs.uk/ED/018956/cancer_registrations_2022_OpenDocument_spreadsheet_update.zip",
+      "effective_url": "https://files.digital.nhs.uk/ED/018956/cancer_registrations_2022_OpenDocument_spreadsheet_update.zip",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "47456094",
+        "Content-Disposition": null,
+        "ETag": "\"748b76e2c1df28998bbb98806c289649-10\"",
+        "Last-Modified": "Mon, 11 Nov 2024 12:26:48 GMT"
+      }
+    },
+    {
+      "id": "NHS_HISTORICAL_CSV_ZIP",
+      "method": "HEAD",
+      "url": "https://files.digital.nhs.uk/37/B19FB1/cancer_registrations_2022_machine_readable_datafiles_update.zip",
+      "effective_url": "https://files.digital.nhs.uk/37/B19FB1/cancer_registrations_2022_machine_readable_datafiles_update.zip",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "11088704",
+        "Content-Disposition": null,
+        "ETag": "\"a2c171016876c63d580b90c4e937aede-3\"",
+        "Last-Modified": "Mon, 11 Nov 2024 12:26:46 GMT"
+      }
+    },
+    {
+      "id": "NHS_HISTORICAL_METADATA_ZIP",
+      "method": "HEAD",
+      "url": "https://files.digital.nhs.uk/DB/C4A2B5/Cancer_registrations_2022_metadata_update.zip",
+      "effective_url": "https://files.digital.nhs.uk/DB/C4A2B5/Cancer_registrations_2022_metadata_update.zip",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "394000",
+        "Content-Disposition": null,
+        "ETag": "\"84e74c56f71c398f2bf561e624b7b3f2-1\"",
+        "Last-Modified": "Mon, 11 Nov 2024 12:26:50 GMT"
+      }
+    },
+    {
+      "id": "NHS_APPENDIX_ODS",
+      "method": "HEAD",
+      "url": "https://files.digital.nhs.uk/AA/084F46/Appendix_A_cancer_registrations_2022.ods",
+      "effective_url": "https://files.digital.nhs.uk/AA/084F46/Appendix_A_cancer_registrations_2022.ods",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/vnd.oasis.opendocument.spreadsheet",
+        "Content-Length": "311555",
+        "Content-Disposition": null,
+        "ETag": "\"ced11fd81bf558cd27e006408aa817f5-1\"",
+        "Last-Modified": "Tue, 12 Nov 2024 11:35:02 GMT"
+      }
+    }
+  ]
+}

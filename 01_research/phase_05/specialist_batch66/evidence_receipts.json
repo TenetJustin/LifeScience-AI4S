@@ -1,0 +1,186 @@
+{
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "capture_scope": "Public non-interventional observational descriptions and registry metadata only.",
+  "sources": [
+    {
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "url": "https://www.mdpi.com/2624-862X/7/6/95",
+      "effective_url": "https://www.mdpi.com/2624-862X/7/6/95",
+      "retrieved_at": "2026-12-10T21:45:22+00:00",
+      "content_type": "text/html;charset=utf-8",
+      "status_code": 200,
+      "bytes": 627678,
+      "sha256": "735d393c82b076d7cef58e26eff43dc5df4abcd17bf34c53abd85cface3f9513",
+      "extension": "html",
+      "edition": "Dairy 7(6):95 (2026), DOI 10.3390/dairy7060095, publisher original full article",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SEAFLOW-CELL-OPTICAL-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6874581/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6874581/",
+      "retrieved_at": "2026-12-10T21:46:51+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 159273,
+      "sha256": "0ffd717df11de41ceab8e33b505242569896b057087c9972b51e3f0ce4bbdd4e",
+      "extension": "html",
+      "edition": "Scientific Data (2019), DOI 10.1038/s41597-019-0292-2, PMC6874581, author full article",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SEAFLOW-ZENODO-ORIGINAL-VERSION",
+      "url": "https://zenodo.org/api/records/2678022",
+      "effective_url": "https://zenodo.org/api/records/2678022",
+      "retrieved_at": "2026-12-10T21:48:33+00:00",
+      "content_type": "application/json",
+      "status_code": 200,
+      "bytes": 6164,
+      "sha256": "efabf38b11aa68d690e20f6d8896a61028f794210bc37557d918b1ebb50d635e",
+      "extension": "json",
+      "edition": "Zenodo exact DOI 10.5281/zenodo.2678022, publisher record 2678022, version 1.0 released 2019-05-22",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SEAFLOW-ZENODO-EXACT-REGISTER",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.2678021",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.2678021",
+      "retrieved_at": "2026-12-10T21:48:05+00:00",
+      "content_type": "application/json; charset=utf-8",
+      "status_code": 200,
+      "bytes": 14909,
+      "sha256": "cfd5e456b4a846e2664458106ccc9cfe2e0bca934d73c063664fe554de947aaa",
+      "extension": "json",
+      "edition": "DataCite DOI 10.5281/zenodo.2678021, concept with distinct HasVersion metadata, not version 1.0",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "SEAFLOW-ZENODO-FIXED-RECORD",
+      "url": "https://zenodo.org/api/records/2678021",
+      "effective_url": "https://zenodo.org/api/records/10896099",
+      "retrieved_at": "2026-12-10T21:48:05+00:00",
+      "content_type": "application/json",
+      "status_code": 200,
+      "bytes": 5940,
+      "sha256": "f089b63968ad71ff9668abdd315d8ab2ef661633feaff3529db451227144a971",
+      "extension": "json",
+      "edition": "Zenodo concept request 2678021 resolved to record 10896099, current returned v1.6, not the research version used here",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B66-CALF-ROUTINE",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Data Collection, routine records and retrospective purpose",
+      "nearby_text": "Data were collected as part of routine farm management",
+      "verified_scope": "常规养殖数据在发表中按观察资料回顾性处理，未证明有随机干预或因果。"
+    },
+    {
+      "id": "B66-CALF-UNIT",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Data Collection, per-calf outcome list",
+      "nearby_text": "The following parameters were recorded for each calf",
+      "verified_scope": "实际记录对象是个体犊牛，原文并列记录每日摄食及不同阶段实际称重。"
+    },
+    {
+      "id": "B66-CALF-CONSUMED",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Data Collection, measured intake versus amount supplied",
+      "nearby_text": "difference between the amount offered and the amount remaining after feeding",
+      "verified_scope": "作者对实际记录摄食的定义与计划喂量分开。未保存任何供应量、饲养时期具体操作或监测参数。"
+    },
+    {
+      "id": "B66-CALF-FOLLOWUP",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Data Collection, routine repeated weighing",
+      "nearby_text": "Thereafter, body weight was recorded",
+      "verified_scope": "明确有早期摄食阶段后的体重实测序列，范围证据仅覆盖作者说明，未核逐动物数据行。"
+    },
+    {
+      "id": "B66-CALF-INTERPOLATED",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Statistical Analysis, outcome interpolation",
+      "nearby_text": "interpolated in the same manner",
+      "verified_scope": "拟合或插值得出的指定年龄体重不当作该年龄实称结果；监测设计中仍包含实际称量。"
+    },
+    {
+      "id": "B66-CALF-ACCESS",
+      "source_id": "CALF-EXACT-OBSERVATION-ORIGINAL",
+      "locator": "Data Availability Statement",
+      "nearby_text": "The data presented in this study are available on request",
+      "verified_scope": "个体数据需受限申请，无公开完整记录、未申请或取得原始表。"
+    },
+    {
+      "id": "B66-SEA-NATURAL",
+      "source_id": "SEAFLOW-CELL-OPTICAL-ORIGINAL",
+      "locator": "Abstract and Data Records, actual maritime observations",
+      "nearby_text": "continuous shipboard observations",
+      "verified_scope": "正式作者原文说明天然海表水体的自然观测来源与连续采样角色。不保留坐标。"
+    },
+    {
+      "id": "B66-SEA-GROUP",
+      "source_id": "SEAFLOW-CELL-OPTICAL-ORIGINAL",
+      "locator": "Optical grouping and the original variables table, pop",
+      "nearby_text": "with high red fluorescence were classified as",
+      "verified_scope": "原作者给出实际光学类群而非物种级鉴定；信号与分类并非独立证据，不能用作物种真值。"
+    },
+    {
+      "id": "B66-SEA-ENDPOINT",
+      "source_id": "SEAFLOW-CELL-OPTICAL-ORIGINAL",
+      "locator": "Original variables table, chl_med and time",
+      "nearby_text": "median of chlorophyll fluorescence",
+      "verified_scope": "原发布字段在采样窗和类群下记录无量纲荧光中位数。源信号为测得、摘要为聚合、光合或色素定量结论未核。"
+    },
+    {
+      "id": "B66-SEA-ARCHIVE",
+      "source_id": "SEAFLOW-ZENODO-ORIGINAL-VERSION",
+      "locator": "Zenodo exact record, metadata.version and official file list",
+      "nearby_text": "SeaFlow_ScientificData_2019-05-22.xlsx",
+      "verified_scope": "初始确切 DOI 由发布端固定 v1.0，清单有文件名字节和发布者 MD5。没有取科学文件。"
+    },
+    {
+      "id": "B66-SEA-CONCEPT",
+      "source_id": "SEAFLOW-ZENODO-EXACT-REGISTER",
+      "locator": "DataCite concept DOI, HasVersion for first and late records",
+      "nearby_text": "10.5281/zenodo.2678022",
+      "verified_scope": "概念 DOI 可链接首版及后续；本次另取得概念请求的 v1.6 元数据，只用来辨别固定原版。"
+    },
+    {
+      "id": "B66-SEA-RESOLUTION",
+      "source_id": "SEAFLOW-ZENODO-FIXED-RECORD",
+      "locator": "Zenodo current response to concept request, metadata.version and record id",
+      "nearby_text": "10.5281/zenodo.10896099",
+      "verified_scope": "概念请求实收 v1.6 的响应，和原作者原始 v1.0 归档区分。未读取 v1.6 文件或推定字段未变。"
+    }
+  ],
+  "identified_releases": [
+    {
+      "demand_id": "DREQ-0427",
+      "article_doi": "10.3390/dairy7060095",
+      "evidence_level": "published observation design",
+      "records_available_only_on_request": true,
+      "raw_data_release_verified": false,
+      "payload_retrieved": false
+    },
+    {
+      "demand_id": "DREQ-0607",
+      "article_doi": "10.1038/s41597-019-0292-2",
+      "archive_doi": "10.5281/zenodo.2678022",
+      "concept_doi": "10.5281/zenodo.2678021",
+      "numbered_version": "1.0",
+      "current_concept_resolution_doi": "10.5281/zenodo.10896099",
+      "current_concept_resolution_version": "v1.6",
+      "published": "2019-05-22",
+      "archive_member": "SeaFlow_ScientificData_2019-05-22.xlsx",
+      "archive_reported_bytes": 194238908,
+      "archive_reported_md5": "27d6bb10f980edad1e12cf6ee35b61b1",
+      "reported_fields": [
+        "time",
+        "pop=picoeuk",
+        "chl_med: unitless"
+      ],
+      "payload_retrieved": false
+    }
+  ]
+}

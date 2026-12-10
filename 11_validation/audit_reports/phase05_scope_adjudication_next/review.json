@@ -1,0 +1,28 @@
+{
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "stage": "independent_type_boundary_review",
+  "tasks": ["05.13", "05.15"],
+  "cases": [
+    {"demand_id": "DREQ-0608", "batch": 60, "result": "split_subscope_supported", "accepted_scope": "事件按天然水样采样时点和形态丰度定位，生活史阶段由作者解释。", "evidence_limit": "同个体阶段转换、实测倍性与独立功能读数待证。", "fresh_sources": ["MARINE-STAGE"], "asset_status": "exact_supplement_record"},
+    {"demand_id": "DREQ-0607", "batch": 60, "result": "hold", "accepted_scope": "归档有群落光生理和分类计数成员。", "evidence_limit": "仍缺从混合读数到具体类群的独立生理观测。", "fresh_sources": [], "asset_status": "related_members_only"},
+    {"demand_id": "DREQ-0604", "batch": 62, "result": "split_subscope_supported", "accepted_scope": "野外来源子实体的一种采后仪器相对光信号，以每秒相对单位表示。", "evidence_limit": "缺绝对校准、原位读数与独立分子状态数据。", "fresh_sources": [], "asset_status": "publication_only"},
+    {"demand_id": "DREQ-0605", "batch": 62, "result": "type_boundary_supported", "accepted_scope": "直接观察的自然真菌子实体部位发光可独立描述为功能表型。", "evidence_limit": "证据适用于原标本和部位，缺独立可定位的逐标本发行。", "fresh_sources": [], "asset_status": "publication_only"},
+    {"demand_id": "DREQ-0578", "batch": 63, "result": "type_boundary_supported", "accepted_scope": "健康研究受试者和产后观察窗口的一次血清体液测量，支持同一队列的重复观察类型。", "evidence_limit": "另一篇母乳研究的设计文字有差异，两篇研究不可合并为同一个人的多介质轨迹。", "fresh_sources": ["SERUM-ARTICLE"], "asset_status": "publication_only"},
+    {"demand_id": "DREQ-0587", "batch": 63, "result": "hold", "accepted_scope": "公开孕前、孕期、产后样本的人群汇总可作对照。", "evidence_limit": "实际个人基线和后期恢复的配对未证。", "fresh_sources": [], "asset_status": "population_summary_only"},
+    {"demand_id": "DREQ-0592", "batch": 63, "result": "hold", "accepted_scope": "单次测量的两种体液与单一体液的重复研究分别存在。", "evidence_limit": "仍无同人跨组织实际配对的时间序列。", "fresh_sources": [], "asset_status": "different_observation_frames"},
+    {"demand_id": "DREQ-0601", "batch": 64, "result": "type_boundary_supported", "accepted_scope": "天然海水里的已识别类群及其样本形态，直径和作者估算质量保持各自角色。", "evidence_limit": "原始调查所支持的是形态与生态语境，无适应因果，也未取实际样本行。", "fresh_sources": ["MARINE-FORM"], "asset_status": "exact_supplement_record"},
+    {"demand_id": "DREQ-0622", "batch": 64, "result": "type_boundary_supported", "accepted_scope": "天然水体混合生物群落的一项已报告光生理代理指标。", "evidence_limit": "群落比值不可用作特定类群的实测值、直接碳固定或呼吸量。", "fresh_sources": ["GROUP-RECORD"], "asset_status": "exact_publisher_record"},
+    {"demand_id": "DREQ-0427", "batch": 64, "result": "hold", "accepted_scope": "论文描述日常记录和动物结果，归档外层只核到论文。", "evidence_limit": "缺少同一动物实际摄食与随后结局的组合记录，日粮安排与摄入量分别登记。", "fresh_sources": [], "asset_status": "publication_only"},
+    {"demand_id": "DREQ-0082", "batch": 65, "result": "type_boundary_supported", "accepted_scope": "指定尿样的一项分析物浓度带单位，与该结果的非检出代码一起解释。", "evidence_limit": "低于检出限的代填值没有直接量值意义，两个周期未证到单个样本的共同分析批次。", "fresh_sources": ["CEN-CONC-G", "CEN-CONC-H"], "asset_status": "two_official_edition_dictionaries"},
+    {"demand_id": "DREQ-0088", "batch": 65, "result": "type_boundary_supported", "accepted_scope": "人静息心肌局部实测谱生成的无量纲能量状态比值。", "evidence_limit": "比值缺绝对 ATP 数量、通量和跨组织样本的可比证据。", "fresh_sources": [], "asset_status": "publication_only"},
+    {"demand_id": "DREQ-0556", "batch": 65, "result": "hold", "accepted_scope": "回顾性图像研究实际有筛选后人工修订的结果与汇总。", "evidence_limit": "材料需申请，逐条决策、反馈键、运行版本和时间线未核。", "fresh_sources": [], "asset_status": "restricted_row_evidence"}
+  ],
+  "reviewed_comparisons": [
+    {"demand_ids": ["DREQ-0604", "DREQ-0605"], "relation": "different_outputs_shared_publication", "boundary": "是否发光的部位表型与特定条件下的仪器相对信号不可互译。部分共用论文，不凭两项需求计两件独立资产。"},
+    {"demand_ids": ["DREQ-0601", "DREQ-0608"], "relation": "partial_overlap_in_taxon_observation", "boundary": "现代水样形态与阶段相关丰度有自然样本交集，实际物种、分母、作者解释和发布标识分别保留。"},
+    {"demand_ids": ["DREQ-0607", "DREQ-0622"], "relation": "different_observation_resolution", "boundary": "群落读数可支撑群落层用途。已识别类群的功能数据要有独立归属证据。"},
+    {"demand_ids": ["DREQ-0578", "DREQ-0587", "DREQ-0592"], "relation": "related_different_pairing_requirements", "boundary": "同一体液重复、本人基线与恢复、同人跨组织时序分别要求不同配对条件。"},
+    {"demand_ids": ["DREQ-0082", "DREQ-0088"], "relation": "related_different_quantities", "boundary": "带体积单位的分析物浓度和无量纲的相对能量状态保留原量种，禁止直接换算。"}
+  ],
+  "limits": {"formal_type_admissions": 0, "real_row_verifications": 0, "registry_changed": false, "g2": "open"}
+}

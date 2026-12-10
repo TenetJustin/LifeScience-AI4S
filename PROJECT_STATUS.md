@@ -321,3 +321,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 05.03 和 14.19 部分完成。已复查直接测量、校准输出、汇总量和推断之间的区别，并复跑来源与数据之间的真实和合成关系。真实正式知识库、科研使用和完整专业测量目录继续待验。 [测量范围](11_validation/audit_reports/phase05_measurement_scope_next/README.md) · [知识关联预检](11_validation/audit_reports/knowledge_linkage_preflight_next/README.md)
 
 第 151 条区分实际新发诊断、时点患病和不同分母的指标。ONS 2023 年登记表的官方附件身份已核，文件修订日期仍待证。WorldCover 对照片保留视觉比较用途，分片对应的独立参照仍待证。Phase 05 第 64、65 批新增 2、2 项限定范围补证，累计 257/449，余 192，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch36/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch32/README.md) · [第 64 批](01_research/phase_05/specialist_batch64/README.md) · [第 65 批](01_research/phase_05/specialist_batch65/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch65.json) · [本轮证据索引](07_evidence/governance/autonomous_batch31.json)
+
+## 候选类型判定、自然响应与节点质询
+
+复判 13 项既有 DREQ 和 5 组近邻条件，新增 6 份机构原证，并回核 43 个源定位。6 项限定类型边界获支持，2 项只支持待拆子范围，5 项待证。逐条保留原裁决，05.13 与 05.15 继续部分完成。基线内待证的 0427、0607 在第 66 批获得限定补证，分别记为独立续查。 [独立复判](11_validation/audit_reports/phase05_scope_adjudication_next/README.md)
+
+05.04 和 14.03 部分完成。五组自然变化资料分别核查事件、时钟、观察对象与结果。四组 A/E 节点以实际观察粒度核查直接及相邻归属。群体事件、个体轨迹和住民或注册分母等范围竞争继续待证。 [自然变化范围](11_validation/audit_reports/phase05_natural_response_next/README.md) · [四组节点质询](11_validation/audit_reports/node_science_preflight_next/README.md)
+
+第 121 条的专科结局和人群级患病估计分列为候选范围。NHS 的人口分母纠正与后来采用普查人口重列计数及比率分开登记，四份附件仅核官方发布和响应头。Phase 05 第 66、67 批新增 2、2 项限定范围补证，累计 261/449，余 188，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch37/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch33/README.md) · [第 66 批](01_research/phase_05/specialist_batch66/README.md) · [第 67 批](01_research/phase_05/specialist_batch67/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch67.json) · [本轮证据索引](07_evidence/governance/autonomous_batch32.json)

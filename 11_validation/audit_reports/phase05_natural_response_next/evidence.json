@@ -1,0 +1,93 @@
+{
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "task": "05.04",
+  "recommendation": "partial",
+  "scope": "无干预的生态、物候及普通人群汇总公开资料。结论限定于题录和研究声明。",
+  "artifacts": {
+    "plant_receipts": "02_taxonomy/science_review/g2_batch14/source_receipts.json",
+    "forest_receipts": "02_taxonomy/science_review/g2_batch26/source_receipts.json",
+    "forest_review": "02_taxonomy/science_review/g2_batch26/review.json",
+    "sea_receipts": "11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json",
+    "sea_review": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+    "flow_receipts": "11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json",
+    "flow_review": "11_validation/audit_reports/g2_asset_identity_batch28/review.json",
+    "health_receipts": "11_validation/audit_reports/g2_asset_identity_batch17/source_receipts.json",
+    "health_review": "11_validation/audit_reports/g2_asset_identity_batch17/review.json"
+  },
+  "receipts": {
+    "HF003_HARVARD": ["plant_receipts", ["sources", 0], "http_status"],
+    "HF003_DATACITE": ["plant_receipts", ["sources", 7], "http_status"],
+    "MODIS_MCD12Q2_CMR": ["plant_receipts", ["sources", 12], "http_status"],
+    "YELLOWSTONE_OBSERVATION_DOI": ["forest_receipts", ["sources", 5], "http_status"],
+    "SAL_ARCHIVE": ["sea_receipts", ["sources", 0], "status"],
+    "SAL_AUTHOR_ARTICLE": ["sea_receipts", ["sources", 5], "status"],
+    "USGS_AUTHOR_RECORDS": ["flow_receipts", ["sources", 4], "status"],
+    "NEON_RELEASE_PAGE": ["flow_receipts", ["sources", 6], "status"],
+    "HC-01": ["health_receipts", ["HC-01"], "status"],
+    "HC-03": ["health_receipts", ["HC-03"], "status"]
+  },
+  "selectors": {
+    "P01": ["plant_receipts", ["sources", 0, "observed", "observation_unit"], "tagged_plant_individual"],
+    "P02": ["plant_receipts", ["sources", 0, "observed", "release_label"], "v.37"],
+    "P03": ["plant_receipts", ["sources", 7, "observed", "version_field"], null],
+    "P04": ["plant_receipts", ["sources", 12, "observed", "collection_version"], "061"],
+    "P05": ["plant_receipts", ["sources", 12, "observed", "time_aggregation"], "annual"],
+    "F01": ["forest_receipts", ["sources", 5, "observed", "relative_years_since_disturbance"], [11, 24]],
+    "F02": ["forest_receipts", ["sources", 5, "observed", "unit"], "repeat_measurement_of_permanent_forest_plots"],
+    "F03": ["forest_review", ["metadata_cases", 0, "formal_recovery_effect"], false],
+    "S01": ["sea_receipts", ["sources", 5, "observed", "anchors", 4], "associations were weak"],
+    "S02": ["sea_review", ["salish", "temperature_input"], "NOAA CoralTemp v3.1"],
+    "S03": ["sea_review", ["salish", "paired_values_or_causal_recovery_verified"], false],
+    "S04": ["sea_review", ["salish", "oisst_used_by_study_verified"], false],
+    "R01": ["flow_review", ["neon", "release"], "RELEASE-2025"],
+    "R02": ["flow_review", ["usgs", "direct_process_rate_measurements_verified"], false],
+    "R03": ["flow_review", ["usgs", "neon_water_quality_verified_as_usgs_input"], false],
+    "R04": ["flow_receipts", ["sources", 4, "observed", "author_record_groups", 2], "6. Model outputs"],
+    "H01": ["health_receipts", ["HC-01", "locators_found", "later_release_differs"], true],
+    "H02": ["health_review", ["historical_analysis_input", "exact_release_id"], null],
+    "H03": ["health_review", ["later_2024_published_release", "independently_recomputed"], false]
+  },
+  "inherited_blockages": [
+    ["plant_receipts", ["sources", 6, "http_status"], 403, "用发布者页和固定 DOI 题录定位 HF003 v.37。"],
+    ["sea_review", ["selection_diagnostics", "dryad_fixed_record_http"], 504, "沿用批26已验证的 Yellowstone 固定 DOI 登记。"],
+    ["flow_receipts", ["sources", 1, "status"], 403, "用既有作者数据记录定位模型产物角色。"]
+  ],
+  "cases": [
+    {
+      "id": "NR01", "topic": "木本物候与陆面物候", "observed_or_estimated_unit": "带标记植株个体与独立年度遥感像元",
+      "role_supported_by_public_document": "自然季节状态的观测需求；独立遥感产品记录为估计指标。",
+      "missing": "逐记录时间对齐及个体到像元的联结均未核，未定位某一自然扰动；周期相位变化无法独立支持扰动响应。",
+      "receipts": ["HF003_HARVARD", "HF003_DATACITE", "MODIS_MCD12Q2_CMR"], "selectors": ["P01", "P02", "P03", "P04", "P05"],
+      "raw_outcome_chain_verified": false, "impact_or_causality_verified": false
+    },
+    {
+      "id": "NR02", "topic": "自然扰动后的林分轨迹", "observed_or_estimated_unit": "重复观察永久样地的林分结构与生态功能指标",
+      "role_supported_by_public_document": "发行记载在扰动后第11和第24年重访，支持事件后观察轨迹的需求。",
+      "missing": "本轮无逐样地绑定、扰动前基线、明确功能恢复目标或因果判定。作者描述的林分趋同和恢复到参照属于两个命题。",
+      "receipts": ["YELLOWSTONE_OBSERVATION_DOI"], "selectors": ["F01", "F02", "F03"],
+      "raw_outcome_chain_verified": false, "impact_or_causality_verified": false
+    },
+    {
+      "id": "NR03", "topic": "Salish Sea 冠层变化与同期环境关联", "observed_or_estimated_unit": "年度自然冠层覆盖和物理温度协变量",
+      "role_supported_by_public_document": "作者报告较弱关联。公开发行区分自然观测与来源为 CoralTemp v3.1 的温度组件。",
+      "missing": "未验个别对象与窗口的配对、效应值或参照一致性，OISST 未证为本研究的实际输入。",
+      "receipts": ["SAL_ARCHIVE", "SAL_AUTHOR_ARTICLE"], "selectors": ["S01", "S02", "S03", "S04"],
+      "raw_outcome_chain_verified": false, "impact_or_causality_verified": false
+    },
+    {
+      "id": "NR04", "topic": "河流水质与生态系统功能估计", "observed_or_estimated_unit": "水质状态的传感器观察和独立发行的建模过程率",
+      "role_supported_by_public_document": "NEON 观察与 USGS 作者记录的模型输出分别支撑状态数据及过程率估计所需的来源字段。",
+      "missing": "储库未核实直接过程率或两件发行的输入关系，也未核定同一自然事件的功能响应。",
+      "receipts": ["USGS_AUTHOR_RECORDS", "NEON_RELEASE_PAGE"], "selectors": ["R01", "R02", "R03", "R04"],
+      "raw_outcome_chain_verified": false, "impact_or_causality_verified": false
+    },
+    {
+      "id": "NR05", "topic": "普通人群健康原研究与后发汇总修订", "observed_or_estimated_unit": "原论文的加权人群汇总和同调查波次的数据修订",
+      "role_supported_by_public_document": "官方勘误提供版本内编码、填补与权重变化的说明。保留发布时钟与科学观测时钟。",
+      "missing": "早期发行精确标识和新旧分析的独立复算均待证。版本差异不能支持新的随时间变化、个体响应或跨调查比较。",
+      "receipts": ["HC-01", "HC-03"], "selectors": ["H01", "H02", "H03"],
+      "raw_outcome_chain_verified": false, "impact_or_causality_verified": false
+    }
+  ],
+  "counts": {"new_network_requests": 0, "asset_payloads_read": 0, "individual_health_records_read": 0, "actual_event_links_verified": 0, "causal_claims_validated": 0, "formal_admissions": 0}
+}

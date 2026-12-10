@@ -100,3 +100,6 @@
 | D-064 | 候选映射回归 · 2026-12-11 | 联合回放 19 条映射条件与两处景观候选节点。双向方向、历史前值和祖先路径随预览登记，自动跨轨转换和正式变更继续等待科学裁决。 | [联合预览及回执](02_taxonomy/science_review/mapping_scope_preview_next/README.md) |
 | D-065 | 研究候选 · 2026-12-11 | 第 151 条区分不同分母、病例单位和修订时间的人群指标，新发诊断、患病及服务记录分别依各自定义核查。 | [疾病分布与分母复核](02_taxonomy/science_review/g2_batch36/README.md) |
 | D-066 | 发行与参照复核 · 2026-12-11 | ONS 附件身份、目录日期及统计公报日期分开登记。WorldCover 视觉对照片与统计验证参照各按角色保存，指定分片独立参照继续待证。 | [发行及参照对账](11_validation/audit_reports/g2_asset_identity_batch32/README.md) |
+| D-067 | 类型边界复判 · 2026-12-11 | 复判 13 项已研究需求，分别保存 6 项限定边界、2 项待拆子范围和 5 项未决需求。保留原需求处置与正式准入状态。 | [独立复判及原证](11_validation/audit_reports/phase05_scope_adjudication_next/README.md) |
+| D-068 | 研究候选 · 2026-12-11 | 第 121 条保留个体生殖及临床直接端点的候选定义，按实际人群估计和住院服务另审。 | [第 121 条原证](02_taxonomy/science_review/g2_batch37/README.md) |
+| D-069 | 发行复核 · 2026-12-11 | NHS 分区年龄别率分母纠正与采用 2021 人口普查重列计数和比率为不同发布事件。附件内容及修订影响数值待证。 | [发行对账](11_validation/audit_reports/g2_asset_identity_batch33/README.md) |
