@@ -1,0 +1,197 @@
+{
+  "scope": "synthetic_boolean_metadata_only",
+  "defaults": {
+    "unit_documented": true,
+    "numerator_scope": true,
+    "denominator_scope": true,
+    "standard_population": true,
+    "actual_individual_outcome": true,
+    "event_covered": true,
+    "target_in_scope": true,
+    "source_detection_explicit": true,
+    "version_label_declared": true,
+    "payload_digest_checked": true,
+    "same_release_bound": true,
+    "benchmark_identity": true,
+    "published_split": true,
+    "actual_run_id": true,
+    "exact_model_release": true,
+    "exact_component_bound": true,
+    "target_labels_accessible": true,
+    "observed_role": true,
+    "training_disjoint_verified": true,
+    "measured_success_by_scope": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "aggregate",
+      "overrides": {},
+      "expected": "eligible_for_aggregate_review"
+    },
+    {
+      "id": "T02",
+      "claim": "aggregate",
+      "overrides": {
+        "denominator_scope": false
+      },
+      "expected": "pending:denominator_scope"
+    },
+    {
+      "id": "T03",
+      "claim": "aggregate",
+      "overrides": {
+        "standard_population": false
+      },
+      "expected": "pending:standard_population"
+    },
+    {
+      "id": "T04",
+      "claim": "individual_outcome",
+      "overrides": {
+        "actual_individual_outcome": false
+      },
+      "expected": "pending:actual_individual_outcome"
+    },
+    {
+      "id": "T05",
+      "claim": "non_detection",
+      "overrides": {},
+      "expected": "event_scoped_evidence"
+    },
+    {
+      "id": "T06",
+      "claim": "non_detection",
+      "overrides": {
+        "event_covered": false
+      },
+      "expected": "pending:event_covered"
+    },
+    {
+      "id": "T07",
+      "claim": "non_detection",
+      "overrides": {
+        "source_detection_explicit": false
+      },
+      "expected": "pending:source_detection_explicit"
+    },
+    {
+      "id": "T08",
+      "claim": "non_detection",
+      "overrides": {
+        "target_in_scope": false
+      },
+      "expected": "pending:target_in_scope"
+    },
+    {
+      "id": "T09",
+      "claim": "catalogue_release",
+      "overrides": {
+        "payload_digest_checked": false
+      },
+      "expected": "source_assertion_only"
+    },
+    {
+      "id": "T10",
+      "claim": "catalogue_release",
+      "overrides": {
+        "version_label_declared": false
+      },
+      "expected": "pending:version_label_declared"
+    },
+    {
+      "id": "T11",
+      "claim": "exact_component",
+      "overrides": {
+        "payload_digest_checked": false
+      },
+      "expected": "pending:payload_digest_checked"
+    },
+    {
+      "id": "T12",
+      "claim": "exact_component",
+      "overrides": {
+        "same_release_bound": false
+      },
+      "expected": "pending:same_release_bound"
+    },
+    {
+      "id": "T13",
+      "claim": "benchmark_design",
+      "overrides": {
+        "actual_run_id": false
+      },
+      "expected": "published_design_only"
+    },
+    {
+      "id": "T14",
+      "claim": "run_claim",
+      "overrides": {
+        "actual_run_id": false
+      },
+      "expected": "pending:actual_run_id"
+    },
+    {
+      "id": "T15",
+      "claim": "run_claim",
+      "overrides": {
+        "exact_model_release": false
+      },
+      "expected": "pending:exact_model_release"
+    },
+    {
+      "id": "T16",
+      "claim": "run_claim",
+      "overrides": {
+        "exact_component_bound": false
+      },
+      "expected": "pending:exact_component_bound"
+    },
+    {
+      "id": "T17",
+      "claim": "run_claim",
+      "overrides": {
+        "observed_role": false
+      },
+      "expected": "pending:observed_role"
+    },
+    {
+      "id": "T18",
+      "claim": "performance_evidence",
+      "overrides": {
+        "target_labels_accessible": false
+      },
+      "expected": "pending:target_labels_accessible"
+    },
+    {
+      "id": "T19",
+      "claim": "performance_evidence",
+      "overrides": {
+        "training_disjoint_verified": null
+      },
+      "expected": "pending:training_disjoint_verified"
+    },
+    {
+      "id": "T20",
+      "claim": "performance_evidence",
+      "overrides": {
+        "measured_success_by_scope": false
+      },
+      "expected": "pending:measured_success_by_scope"
+    },
+    {
+      "id": "T21",
+      "claim": "performance_evidence",
+      "overrides": {},
+      "expected": "eligible_for_performance_review"
+    },
+    {
+      "id": "T22",
+      "claim": "performance_evidence",
+      "overrides": {
+        "training_disjoint_verified": false
+      },
+      "expected": "pending:training_disjoint_verified"
+    }
+  ]
+}

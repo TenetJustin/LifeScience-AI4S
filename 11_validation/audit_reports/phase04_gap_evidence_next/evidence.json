@@ -1,0 +1,521 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "task": "04.15",
+  "recommendation": "partial",
+  "scope": "以公开聚合统计、自然生态观测目录和科研基准为对象，区分传统分类的表达范围、通用 Schema 字段、每条来源记录及独立运行证据。",
+  "artifacts": {
+    "ons": "02_taxonomy/science_review/g2_batch35/source_receipts.json",
+    "bbs": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+    "formica": "11_validation/audit_reports/researcher_data_discovery_next/discovery_workflow.json",
+    "glc": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+    "glc_science": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+    "core": "11_validation/audit_reports/phase04_benchmark_next/benchmark_evidence.json",
+    "dataset": "01_research/phase_07a/m1/dataset.schema.json",
+    "relationship": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+    "run": "11_validation/audit_reports/run_bindings_next/run_bindings.schema.json",
+    "run_integration": "11_validation/audit_reports/run_bindings_integration_next/verification.json",
+    "prior_gap": "11_validation/audit_reports/phase04_coverage_gap_next/coverage_checks.json"
+  },
+  "source_receipts": {
+    "ONS_AVOIDABLE_MORTALITY_2023": [
+      "ons",
+      [
+        "sources",
+        6
+      ],
+      "http_status",
+      "requested_url",
+      "sha256"
+    ],
+    "ONS_2023_AVOIDABLE_EDITION": [
+      "ons",
+      [
+        "sources",
+        13
+      ],
+      "http_status",
+      "requested_url",
+      "sha256"
+    ],
+    "USGS_BBS_DATA_2025": [
+      "bbs",
+      [
+        "sources",
+        2
+      ],
+      "http_status",
+      "requested_url",
+      "sha256"
+    ],
+    "USGS_BBS_ANALYSIS_2025": [
+      "bbs",
+      [
+        "sources",
+        3
+      ],
+      "http_status",
+      "requested_url",
+      "sha256"
+    ],
+    "GBIF_SAMPLING_GUIDE_ALT": [
+      "bbs",
+      [
+        "sources",
+        8
+      ],
+      "http_status",
+      "requested_url",
+      "sha256"
+    ],
+    "FORMICA-GBIF": [
+      "formica",
+      [
+        "sources",
+        "FORMICA-GBIF"
+      ],
+      "status",
+      "official_url",
+      "sha256"
+    ],
+    "FORMICA-DOI": [
+      "formica",
+      [
+        "sources",
+        "FORMICA-DOI"
+      ],
+      "status",
+      "official_url",
+      "sha256"
+    ],
+    "GLC-01": [
+      "glc",
+      [
+        "GLC-01"
+      ],
+      "status",
+      "url",
+      "sha256"
+    ],
+    "GLC-05": [
+      "glc",
+      [
+        "GLC-05"
+      ],
+      "status",
+      "url",
+      "sha256"
+    ],
+    "CORE": [
+      "core",
+      [
+        "sources",
+        "CORE"
+      ],
+      "http_status",
+      "official_url",
+      "source_sha256"
+    ]
+  },
+  "selectors": {
+    "ON1": [
+      "ons",
+      [
+        "sources",
+        6,
+        "observed",
+        "role"
+      ],
+      "population_indicator_by_avoidable_cause_definition"
+    ],
+    "ON2": [
+      "ons",
+      [
+        "sources",
+        13,
+        "observed",
+        "file_downloaded"
+      ],
+      false
+    ],
+    "ON3": [
+      "ons",
+      [
+        "sources",
+        6,
+        "observed",
+        "bulletin_issued"
+      ],
+      "2025-04-28"
+    ],
+    "BB1": [
+      "bbs",
+      [
+        "sources",
+        2,
+        "observed",
+        "historical_superseded"
+      ],
+      true
+    ],
+    "BB2": [
+      "bbs",
+      [
+        "sources",
+        3,
+        "observed",
+        "input_doi"
+      ],
+      "10.5066/p14snuv4"
+    ],
+    "BB3": [
+      "bbs",
+      [
+        "sources",
+        8,
+        "observed",
+        "anchors",
+        1
+      ],
+      "occurrenceStatus = notDetected"
+    ],
+    "BB4": [
+      "bbs",
+      [
+        "sources",
+        2,
+        "observed",
+        "scope"
+      ],
+      "未核原观测表字段的缺失编码"
+    ],
+    "FV1": [
+      "formica",
+      [
+        "examples",
+        1,
+        "reuse"
+      ],
+      "GBIF 标记 v1.6"
+    ],
+    "FV2": [
+      "formica",
+      [
+        "examples",
+        1,
+        "reuse"
+      ],
+      "DataCite 版本字段未填"
+    ],
+    "FV3": [
+      "formica",
+      [
+        "data_payload_downloads"
+      ],
+      0
+    ],
+    "GL1": [
+      "glc",
+      [
+        "GLC-01",
+        "locators_found",
+        "presence_only"
+      ],
+      true
+    ],
+    "GL2": [
+      "glc_science",
+      [
+        "cases",
+        "P03-18",
+        "actual_listed_files",
+        2,
+        "role"
+      ],
+      "presence_absence_test"
+    ],
+    "GL3": [
+      "glc_science",
+      [
+        "cases",
+        "P03-18",
+        "specific_data_doi"
+      ],
+      null
+    ],
+    "GL4": [
+      "glc_science",
+      [
+        "cases",
+        "P03-18",
+        "dataset_license"
+      ],
+      null
+    ],
+    "CO1": [
+      "core",
+      [
+        "sources",
+        "CORE",
+        "locators",
+        "unit",
+        "needle"
+      ],
+      "We split the dataset into 45 papers for training and 45 for testing."
+    ],
+    "CO2": [
+      "core",
+      [
+        "benchmarks",
+        2,
+        "endpoints",
+        0
+      ],
+      "按难度的 pass@1"
+    ],
+    "CO3": [
+      "core",
+      [
+        "benchmarks",
+        2,
+        "independence"
+      ],
+      "另核工具或预训练暴露"
+    ],
+    "SC1": [
+      "dataset",
+      [
+        "properties",
+        "ai_uses",
+        "items",
+        "required"
+      ],
+      [
+        "purpose",
+        "role",
+        "qualification",
+        "context"
+      ]
+    ],
+    "SC2": [
+      "dataset",
+      [
+        "properties",
+        "research_context",
+        "properties",
+        "observation_unit",
+        "type"
+      ],
+      "string"
+    ],
+    "SC3": [
+      "run",
+      [
+        "properties",
+        "inputs",
+        "items",
+        "properties",
+        "asset",
+        "required"
+      ],
+      [
+        "asset_id",
+        "release_id",
+        "release_reference",
+        "component_id",
+        "sha256"
+      ]
+    ],
+    "SC4": [
+      "run",
+      [
+        "properties",
+        "run",
+        "properties",
+        "stage",
+        "enum"
+      ],
+      [
+        "training",
+        "evaluation",
+        "inference"
+      ]
+    ],
+    "SC5": [
+      "prior_gap",
+      [
+        "master_task"
+      ],
+      "04.15"
+    ],
+    "SC6": [
+      "relationship",
+      [
+        "properties",
+        "context",
+        "properties",
+        "sampling_event_id",
+        "type"
+      ],
+      "string"
+    ],
+    "SC7": [
+      "run_integration",
+      [
+        "real_authorizations"
+      ],
+      0
+    ]
+  },
+  "inherited_blockages": {
+    "BBS-SCIENCEBASE": [
+      "bbs",
+      [
+        "sources",
+        4,
+        "http_status"
+      ],
+      403,
+      "使用两件正式数据 DOI 回执，未验证实际表或缺失编码。"
+    ],
+    "FORMICA-GUIDE": [
+      "formica",
+      [
+        "access_blocker",
+        "http_status"
+      ],
+      403,
+      "使用 GBIF 注册 API 与 DataCite 题录，受阻的引证指南不支持本案结论。"
+    ],
+    "GLC-KAGGLE": [
+      "glc",
+      [
+        "GLC-06",
+        "status"
+      ],
+      401,
+      "使用主办者网页和官方分享目录。标签内容、分割摘要及用途权利仍待核。"
+    ]
+  },
+  "cases": [
+    {
+      "id": "GAP01",
+      "object": "ONS 2023 可避免死亡统计",
+      "traditional_capability": "统计公报与独立补充数据发行可识别人群率、年龄标准化指标及编制口径。",
+      "gap_kinds": [
+        "application_profile_field_gap",
+        "actual_target_evidence_gap"
+      ],
+      "gap": "通用数据集 Schema 可描述观测单位，但未提供专业结构化分母、标准人口或参考人群字段；本批未取得具体统计行的分母，也无个体服务暴露证据。人群统计仍可作为已标明范围的研究输入。",
+      "resolution": "专业汇总剖面单列人群、年龄标准、估计量和目标参考范围；明确用途另核逐行统计及数据权利。",
+      "receipts": [
+        "ONS_AVOIDABLE_MORTALITY_2023",
+        "ONS_2023_AVOIDABLE_EDITION"
+      ],
+      "selectors": [
+        "ON1",
+        "ON2",
+        "ON3",
+        "SC2"
+      ]
+    },
+    {
+      "id": "GAP02",
+      "object": "USGS BBS 原观察与 2025 派生分析",
+      "traditional_capability": "发行分别给两个 DOI，派生登记能定位输入；GBIF 正式调查规范支持明确调查范围内的未检出。",
+      "gap_kinds": [
+        "actual_record_evidence_gap",
+        "incorrect_role_transfer"
+      ],
+      "gap": "已知谱系不支持把派生指数、未报告或留空作为基层观测阴性；缺实际事件、目标范围和编码证据。",
+      "resolution": "沿用现有采样事件关系及未检出语义，按实际发行与记录核查。无需为这一缺失新建传统分类。",
+      "receipts": [
+        "USGS_BBS_DATA_2025",
+        "USGS_BBS_ANALYSIS_2025",
+        "GBIF_SAMPLING_GUIDE_ALT"
+      ],
+      "selectors": [
+        "BB1",
+        "BB2",
+        "BB3",
+        "BB4",
+        "SC6"
+      ]
+    },
+    {
+      "id": "GAP03",
+      "object": "FORMICA_VEG 公共目录版本",
+      "traditional_capability": "GBIF 和 DataCite 各能登记书目版本；当前 M1 数据集版本字段可记录发行方的版本声明。",
+      "gap_kinds": [
+        "source_field_unpopulated",
+        "actual_component_evidence_gap"
+      ],
+      "gap": "GBIF 登记 1.6，DataCite 未填版本。空字段不代表 Schema 缺字段或两源版本冲突，现有目录仍无法证实运行使用的分发文件。",
+      "resolution": "分别保存记录与来源值，按实际组件及摘要核验运行绑定。",
+      "receipts": [
+        "FORMICA-GBIF",
+        "FORMICA-DOI"
+      ],
+      "selectors": [
+        "FV1",
+        "FV2",
+        "FV3",
+        "SC3"
+      ]
+    },
+    {
+      "id": "GAP04",
+      "object": "GeoLifeCLEF 2024 科学出现记录与竞赛评测",
+      "traditional_capability": "生态出现资料按科学对象描述。竞赛发布可说明独立评测语义，M1 `asset_kind` 可区分 benchmark。",
+      "gap_kinds": [
+        "incorrect_role_transfer",
+        "authorization_or_access_blockage",
+        "actual_run_evidence_gap"
+      ],
+      "gap": "主办方的 PO 与 PA 组件具有不同角色，PA 测试目录只核到文件元数据；匿名竞赛 API 401。评分结果、切分内容、独立性和许可未取得。",
+      "resolution": "分别登记观察源、评测资产和实际运行，保留测试组件、用途权利及独立性证据。",
+      "receipts": [
+        "GLC-01",
+        "GLC-05"
+      ],
+      "selectors": [
+        "GL1",
+        "GL2",
+        "GL3",
+        "GL4",
+        "SC1",
+        "SC3"
+      ]
+    },
+    {
+      "id": "GAP05",
+      "object": "CORE-Bench 科研计算复现基准",
+      "traditional_capability": "固定作者原文说明按来源论文 45 对 45 分组和按难度报告结果。通用用途可以保存此作者声明。",
+      "gap_kinds": [
+        "core_schema_by_design",
+        "actual_run_evidence_gap"
+      ],
+      "gap": "论文分区是评测设计；不能证明模型训练未接触源论文，也无法作为项目实际运行日志。核心 `ai_uses` 不能写入结构化的运行标识，候选运行伴随 Schema 可表达身份和组件摘要。",
+      "resolution": "引用现有伴随 Schema 及独立清单，按任务和运行核实模型、成员、环境、分母和输入角色。未证暴露及不同运行边界保持待证。",
+      "receipts": [
+        "CORE"
+      ],
+      "selectors": [
+        "CO1",
+        "CO2",
+        "CO3",
+        "SC1",
+        "SC3",
+        "SC4",
+        "SC5",
+        "SC7"
+      ]
+    }
+  ],
+  "counts": {
+    "new_network_requests": 0,
+    "asset_payloads_read": 0,
+    "actual_models_run": 0,
+    "new_use_authorizations": 0,
+    "formal_admissions": 0
+  }
+}

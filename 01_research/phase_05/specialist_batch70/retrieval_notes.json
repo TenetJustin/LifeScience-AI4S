@@ -1,0 +1,74 @@
+[
+  {
+    "source_id": "CFIA-ROSSINETE-MEASURED-REGISTRY",
+    "request_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+    "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "当前同一URL返回503。改用68批留存原件，经长度与SHA-256逐项复验，在同登记另取测量证据，不声称本轮重新取得。",
+    "substitute_anchor_ids": [
+      "B70-FRUIT-MATERIAL"
+    ]
+  },
+  {
+    "source_id": "LIVESTOCK-PEDIGREE-RECORD-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28cattle+OR+sheep%29+AND+TITLE_ABS%3A%28%22pedigree+database%22+OR+herdbook%29+AND+%28%22sire+and+dam%22+OR+%22parent+identifiers%22%29&format=json&pageSize=7",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28cattle+OR+sheep%29+AND+TITLE_ABS%3A%28%22pedigree+database%22+OR+herdbook%29+AND+%28%22sire+and+dam%22+OR+%22parent+identifiers%22%29&format=json&pageSize=7",
+    "http_status": 200,
+    "bytes": 1782,
+    "diagnostic": "",
+    "result": "限定题录定位真实畜牧档案研究，父母字段以官方协会数据的原作者说明为准。",
+    "substitute_anchor_ids": [
+      "B70-HERD-PARENTS"
+    ]
+  },
+  {
+    "source_id": "LIVESTOCK-PEDIGREE-FIXED-ARCHIVE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3Apedigree+AND+%28titles.title%3Acattle+OR+titles.title%3Asheep+OR+descriptions.description%3Aherdbook%29&page%5Bsize%5D=6",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3Apedigree+AND+%28titles.title%3Acattle+OR+titles.title%3Asheep+OR+descriptions.description%3Aherdbook%29&page%5Bsize%5D=6",
+    "http_status": 200,
+    "bytes": 27635,
+    "diagnostic": "",
+    "result": "窄范围索引返回日常登记和部分分子估计题录，只采用历史档案元数据。",
+    "substitute_anchor_ids": [
+      "B70-ZEBU-HISTORICAL"
+    ]
+  },
+  {
+    "source_id": "FOREST-MATERNAL-TREE-META-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22maternal+trees%22+OR+%22mother+trees%22%29+AND+%28%22open+pollinated%22+OR+%22open-pollinated%22%29+AND+TITLE_ABS%3A%28forest+OR+spruce+OR+pine%29+AND+OPEN_ACCESS%3AY&format=json&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22maternal+trees%22+OR+%22mother+trees%22%29+AND+%28%22open+pollinated%22+OR+%22open-pollinated%22%29+AND+TITLE_ABS%3A%28forest+OR+spruce+OR+pine%29+AND+OPEN_ACCESS%3AY&format=json&pageSize=5",
+    "http_status": 200,
+    "bytes": 2118,
+    "diagnostic": "",
+    "result": "备选林业题录涉及分子或干预，无法支持本批要求的独立正常林草亲本档案，未获取文章或资料。",
+    "substitute_anchor_ids": [
+      "B70-HERD-UNKNOWN"
+    ]
+  },
+  {
+    "source_id": "LIVESTOCK-HERDBOOK-SPAIN-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709143/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709143/",
+    "http_status": 200,
+    "bytes": 89808,
+    "diagnostic": "",
+    "result": "独立畜牧论文页面未给本案例正式父母字段及版本数据关系，未将两国同体资料混合。",
+    "substitute_anchor_ids": [
+      "B70-HERD-PARENTS"
+    ]
+  },
+  {
+    "source_id": "LIVESTOCK-HISTORICAL-AZAWAK-CATALOGUE",
+    "request_url": "https://api.datacite.org/dois/10.5281/zenodo.24610430",
+    "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.24610430",
+    "http_status": 200,
+    "bytes": 7651,
+    "diagnostic": "",
+    "result": "注册方书目辅助定位固定 DOI；直接证据采用原发布官方记录而非重复添加。",
+    "substitute_anchor_ids": [
+      "B70-ZEBU-HISTORICAL"
+    ]
+  }
+]

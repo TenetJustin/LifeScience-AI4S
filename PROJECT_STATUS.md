@@ -337,3 +337,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 05.08 和 07.03 部分完成。五案核对候选设计、比较与实证分界，五种标准核对观察标识、缺失、记录粒度和发布语义。完整优化轨迹、独立验证和正式专业字段覆盖仍待证。 [设计验证范围](11_validation/audit_reports/phase05_design_validation_scope_next/README.md) · [专业元数据](11_validation/audit_reports/professional_metadata_standards_next/README.md)
 
 第 62 条补核直接群体动作与个体连续轨迹的分界。BMRB 两项普通参考物分别核实原始与处理文件清单，文件级版次及派生关系待证。Phase 05 第 68、69 批新增 2、2 项，累计 265/449，余 184，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch38/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch34/README.md) · [第 68 批](01_research/phase_05/specialist_batch68/README.md) · [第 69 批](01_research/phase_05/specialist_batch69/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch69.json) · [本轮证据索引](07_evidence/governance/autonomous_batch33.json)
+
+## 双轨联动范围、AI 需求缺口与专业属性
+
+第 62、121 条进入联动审查预览。6 个节点的 15 个字段与 2 条映射条件一起回放，已核旧值及实际依赖，A04、A07、E01、E03 的祖先检查触发全量一级字段对照，确认双轨 22 个候选一级节点的定义与排除完全重合，登记逐项科学复核。WHO 出版地址和印刷 ISBN 已复核。14.04、14.21 增加可复跑的边界与回归证据。 [双轨联动预览](02_taxonomy/science_review/linked_scope_reconciliation_next/README.md)
+
+04.15 续核了传统科学描述与 AI 实际验证的缺口。07.05 从生态出现、公开汇总统计和固定发行设计三个安全专业属性候选，按调查条件、分母时效、访问与权利分别验证。完整类型剖面与实际使用继续待证。 [AI 需求证据](11_validation/audit_reports/phase04_gap_evidence_next/README.md) · [专业属性候选](11_validation/audit_reports/professional_metadata_profiles_next/README.md)
+
+第 95 条复核直接交换观测、氧收支过程率及独立通量预测的不同科学地位。NIST 历史证书与实测运行的对应继续待证，已保留正式引文与日期边界。Phase 05 第 70、71 批新增 3、3 项，累计 271/449，余 178，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch39/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch35/README.md) · [第 70 批](01_research/phase_05/specialist_batch70/README.md) · [第 71 批](01_research/phase_05/specialist_batch71/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch71.json) · [本轮证据索引](07_evidence/governance/autonomous_batch34.json)

@@ -1,0 +1,39 @@
+{
+  "fixed_commit": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "sidecar_version": "0.1.0-draft",
+  "status_vocabulary": {
+    "candidate_ready_for_metadata_review": "在样本范围内结构和条件通过，仍需原证及独立评审。",
+    "pending_evidence": "结构可保存，存在具体的用途或证据待补。",
+    "invalid_for_candidate_profile": "提供的字段违反该候选剖面的结构或声称。"
+  },
+  "standards_preflight": "11_validation/audit_reports/professional_metadata_standards_next/field_matching.json",
+  "profiles": [
+    {
+      "schema_key": "ecological_occurrence",
+      "field_mapping_refs": ["DWC-01", "DWC-02", "DWC-03", "EML-03"],
+      "pinned_scope_case": "02_taxonomy/science_review/g2_batch23/review.json",
+      "pinned_scope_receipt_case_id": "NEON_COUNTS_RELEASE_2025",
+      "primary_observation_unit": "明确调查事件内的分类记录，不变为整区或整个物种的实际缺失判定。",
+      "design_requirement_scope": "项目候选条件，未检出时才额外要求调查覆盖分类与调查努力证据。",
+      "current_companion_integration": "可派生本地已支持的检测状态及调查事件 ID，由现有业务验证器核端点；缺证不派生声明。"
+    },
+    {
+      "schema_key": "public_aggregate",
+      "field_mapping_refs": ["FHIR-01", "FHIR-02"],
+      "pinned_scope_case": "02_taxonomy/science_review/g2_batch35/review.json",
+      "pinned_scope_receipt_case_id": "NHS_HES_INPATIENT_ACTIVITY_2023_24",
+      "primary_observation_unit": "明确国家或汇总发布范围中的事件数、分母与指标口径，不处理患者级资料。",
+      "design_requirement_scope": "统计适用条件为候选规则。计数不强制提供分母；率的分母状态必需，标准化要求方法和标准人群身份。FHIR 仅作粒度边界证据。",
+      "current_companion_integration": "使用通用 observation_unit 供发现，专业结构仍在独立候选文件，避免向严格对象插入未建模字段。"
+    },
+    {
+      "schema_key": "fixed_release",
+      "field_mapping_refs": ["DC-01", "DC-02", "DC-03", "DCAT-01", "DCAT-02", "EML-01"],
+      "pinned_scope_case": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+      "pinned_scope_receipt_case_id": "WORLDCOVER",
+      "primary_observation_unit": "固定发布及精确分发组件。每条可达见证的范围限于已观察动作。",
+      "design_requirement_scope": "固定发行、组件、用途和权利证据分开。版签可以缺省，取得日期和许可作用域由各自证据决定。",
+      "current_companion_integration": "发行分发可对应通用 dataset，逐用途许可保持独立证据剖面。候选工具从不推导或授予真实使用权。"
+    }
+  ]
+}

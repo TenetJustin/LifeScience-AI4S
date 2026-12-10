@@ -106,3 +106,6 @@
 | D-070 | 研究候选 · 2026-12-11 | 第 62 条分列直接群体动作、个体轨迹和聚合空间图。直接群体行为进入候选范围须证明行为观察单元及父级范围，保留对原方案的证据化修订建议。 | [群体动作原证](02_taxonomy/science_review/g2_batch38/README.md) |
 | D-071 | 回归修复 · 2026-12-11 | 14.18 与 14.19 的历史回放核对实际运行依赖，保持既有回执。独立验证无关审查加入与真实依赖变更。 | [回归及复跑](12_logs/process_review/parallel_replay_measurement/README.md) |
 | D-072 | 计时证据 · 2026-12-11 | 8 项离线复验同输入配对计时，四线程的墙钟降幅中位数为 14.20%，原回执一致。人工投入与科学完成周期仍待实测。 | [计时记录](12_logs/process_review/parallel_replay_measurement/verification.json) |
+| D-073 | 候选联动复核 · 2026-12-11 | 第 62、121 条按父级与叶的实际依赖联合回放。登记祖先及 22 个一级节点的定义与排除重复，正式范围继续审查。 | [范围预览](02_taxonomy/science_review/linked_scope_reconciliation_next/README.md) |
+| D-074 | 研究候选 · 2026-12-11 | 第 95 条按原发表的直接测量、推定过程和净交换分别保存。生物归因须有对应过程证据。 | [第 95 条范围复核](02_taxonomy/science_review/g2_batch39/README.md) |
+| D-075 | 发行复核 · 2026-12-11 | NIST 参考材料的历史引文发行日期和当前版分列，实测具体运行及历史证书内容继续待证。 | [证书与论文对账](11_validation/audit_reports/g2_asset_identity_batch35/README.md) |

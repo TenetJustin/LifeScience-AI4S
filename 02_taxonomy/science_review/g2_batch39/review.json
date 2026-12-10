@@ -1,0 +1,302 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "mapping_row": 95,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "baseline_mapping": {
+    "row": 95,
+    "a": "A06.04.01",
+    "e": "E02.03.01.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "生态系统能量和物质循环；储量、通量与模拟来源分字段。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.04",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.01",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "baseline_nodes": {
+    "A06.04.01": {
+      "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "E02.03.01.01": {
+      "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "A06.04": {
+      "candidate_definition": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_inclusion": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "E02.03.01": {
+      "candidate_definition": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_inclusion": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    }
+  },
+  "publication_or_release_cases": [
+    {
+      "id": "SEAFLUX_V20210403",
+      "publication_or_release_doi": "10.5281/zenodo.5482547",
+      "edition": "2021.04.03",
+      "issued": "2021-07-07",
+      "source_ids": [
+        "SEAFLUX_V20210403_REGISTRY",
+        "SEAFLUX_PUBLISHER_PAPER"
+      ],
+      "primary_roles": [
+        "unpartitioned_interface_exchange"
+      ],
+      "evidence_origins": [
+        "harmonized_estimate"
+      ],
+      "row95_paths": [],
+      "external_same_release_component_link": null,
+      "limit": "登记中的交换率及通量计算构成项均不提供同版生物归因。没有从公开登记推定所有文件内容。"
+    },
+    {
+      "id": "LIGURIAN_DUAL_ESTIMATES_2023",
+      "publication_or_release_doi": "10.3389/fmars.2023.1233845",
+      "edition": "Frontiers in Marine Science 10, article 1233845",
+      "issued": "2023-09-15",
+      "source_ids": [
+        "LIGURIAN_PUBLISHER"
+      ],
+      "primary_roles": [
+        "explicit_biological_process",
+        "unpartitioned_interface_exchange"
+      ],
+      "evidence_origins": [
+        "field_oxygen_observation_input",
+        "oxygen_budget_estimate",
+        "co2_network_prediction"
+      ],
+      "row95_paths": [
+        "A06.04.01",
+        "E02.03.01.01"
+      ],
+      "review_granularity": "oxygen_budget_result_only",
+      "external_same_release_component_link": null,
+      "limit": "摘要的实测是水中溶氧等输入。净群落氧生产是溶氧收支估计，海气 CO2 跨界交换是另一个预测。氧生产不能作为同文海气 CO2 预测的数值组成。"
+    },
+    {
+      "id": "SOUTHERN_OCEAN_BUDGET_2015",
+      "publication_or_release_doi": "10.1016/j.jmarsys.2014.04.015",
+      "edition": "Journal of Marine Systems 147 / HAL hal-01232526v1",
+      "issued": "2015-07",
+      "source_ids": [
+        "SOUTHERN_OCEAN_AUTHOR_DEPOSIT",
+        "SOUTHERN_OCEAN_PUBLICATION_REGISTRY"
+      ],
+      "primary_roles": [
+        "explicit_biological_process",
+        "mixed_layer_budget"
+      ],
+      "evidence_origins": [
+        "mixed_layer_budget_estimate"
+      ],
+      "row95_paths": [
+        "A06.04.01",
+        "E02.03.01.01"
+      ],
+      "review_granularity": "mixed_layer_attributed_process_result_only",
+      "external_same_release_component_link": null,
+      "limit": "作者报告评估混合层无机碳及二氧化碳分压的收支，并带有生物、物理和热力的定量区分。净群落生产为派生估计，口径不等于海面交换率，也不是 SeaFlux 特定版的分项。"
+    },
+    {
+      "id": "INDIAN_OCEAN_DIRECT_INTERFACE_2007",
+      "publication_or_release_doi": "10.1007/s10872-007-0040-7",
+      "edition": "Journal of Oceanography 63(3)",
+      "issued": "2007-06",
+      "source_ids": [
+        "INDIAN_OCEAN_DIRECT_PUBLISHER",
+        "INDIAN_OCEAN_DIRECT_REGISTRY"
+      ],
+      "primary_roles": [
+        "unpartitioned_interface_exchange"
+      ],
+      "evidence_origins": [
+        "direct_net_exchange_observation"
+      ],
+      "row95_paths": [],
+      "external_same_release_component_link": null,
+      "limit": "原论文证实直接观测海气净交换。直接性只针对该交换结果，不能证明任何独立生物过程，原数据及其有效样本未核。"
+    }
+  ],
+  "prior_cases": [
+    {
+      "id": "USGS_STREAM_METABOLISM_2007_2017",
+      "role": "modeled_biological_ecosystem_process"
+    },
+    {
+      "id": "NEON_WATER_QUALITY_RELEASE_2025",
+      "role": "observed_environmental_input"
+    },
+    {
+      "id": "NOAA_OCEAN_HEAT_ACCESSION",
+      "role": "aggregated_ocean_physical_estimates"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "DIRECT_INTERFACE_AGGREGATE",
+      "known_release": true,
+      "target": "interface",
+      "origin": "direct",
+      "specific_process": false,
+      "expected": "retain_direct_net_exchange_no_95"
+    },
+    {
+      "id": "ESTIMATED_INTERFACE_AGGREGATE",
+      "known_release": true,
+      "target": "interface",
+      "origin": "estimated",
+      "specific_process": false,
+      "expected": "retain_estimated_net_exchange_no_95"
+    },
+    {
+      "id": "MIXED_LAYER_BIOLOGICAL_TERM_ESTIMATE",
+      "known_release": true,
+      "target": "process",
+      "origin": "estimated",
+      "specific_process": true,
+      "expected": "row95_estimated_process_only"
+    },
+    {
+      "id": "OBSERVED_OXYGEN_CONCENTRATION",
+      "known_release": true,
+      "target": "physical_input",
+      "origin": "direct",
+      "specific_process": false,
+      "expected": "retain_input_observation"
+    },
+    {
+      "id": "GROUP_PRODUCTION_AND_EXCHANGE_SAME_PAPER",
+      "known_release": true,
+      "target": "coissued",
+      "origin": "estimated",
+      "specific_process": true,
+      "matched_budget": false,
+      "expected": "row95_only_explicit_process_component"
+    },
+    {
+      "id": "CROSS_PUBLICATION_SUBTRACTION",
+      "known_release": true,
+      "target": "partition",
+      "origin": "estimated",
+      "specific_process": true,
+      "present_link_fields": [
+        "exchange_substance",
+        "unit"
+      ],
+      "expected": "hold_unmatched_interface_attribution"
+    },
+    {
+      "id": "INTERFACE_PARTITION_SAME_DEFINED_BUDGET",
+      "known_release": true,
+      "target": "partition",
+      "origin": "estimated",
+      "specific_process": true,
+      "present_link_fields": [
+        "documented_release_or_reproducible_alignment",
+        "defined_interface",
+        "exchange_substance",
+        "reference_period",
+        "spatial_integration_support",
+        "sign_convention",
+        "unit",
+        "net_gross_and_partition_method",
+        "uncertainty"
+      ],
+      "expected": "row95_attributed_component_conditional"
+    },
+    {
+      "id": "BUDGET_ALIGNMENT_WITHOUT_FLUX_SIGN",
+      "known_release": true,
+      "target": "partition",
+      "origin": "estimated",
+      "specific_process": true,
+      "present_link_fields": [
+        "documented_release_or_reproducible_alignment",
+        "defined_interface",
+        "exchange_substance",
+        "reference_period",
+        "spatial_integration_support",
+        "unit",
+        "net_gross_and_partition_method",
+        "uncertainty"
+      ],
+      "expected": "hold_unmatched_interface_attribution"
+    },
+    {
+      "id": "DIRECT_BIOLOGICAL_PROCESS_DEFINED_ESTIMAND",
+      "known_release": true,
+      "target": "process",
+      "origin": "direct",
+      "specific_process": true,
+      "expected": "row95_direct_process_candidate"
+    },
+    {
+      "id": "ENVIRONMENT_EFFECT_PRIMARY",
+      "known_release": true,
+      "target": "biotic_environment_response",
+      "origin": "estimated",
+      "specific_process": true,
+      "expected": "review_row96_separately"
+    },
+    {
+      "id": "PROCESS_CLAIM_WITH_UNKNOWN_RELEASE",
+      "known_release": false,
+      "target": "process",
+      "origin": "direct",
+      "specific_process": true,
+      "expected": "hold_release_identity"
+    },
+    {
+      "id": "BIOLOGICAL_LABEL_WITHOUT_ATTRIBUTION",
+      "known_release": true,
+      "target": "process",
+      "origin": "estimated",
+      "specific_process": false,
+      "expected": "hold_unverified_biological_process"
+    }
+  ],
+  "unresolved": [
+    "尚无 SeaFlux 2021.04.03 内可独立核定的生物分项数据或与外部明确同源的对账。总净量只证明汇整口径。",
+    "未下载论文对应样本、时空观测记录、实际分量或模型文件。本批没有证明直接实测生物过程数值。",
+    "个别论文同时发布说明不同目的。第95条仅覆盖科学上已标注的推断组件，正式组件资产版本仍待核。"
+  ]
+}

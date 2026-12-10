@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:lifescience-ai4s:research:professional-metadata-profiles:0.1.0-draft",
+  "title": "Professional metadata profile design samples",
+  "oneOf": [
+    {"$ref": "#/$defs/ecological_occurrence"},
+    {"$ref": "#/$defs/public_aggregate"},
+    {"$ref": "#/$defs/fixed_release"}
+  ],
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "source_id": {"$ref": "#/$defs/text"},
+        "locator": {"$ref": "#/$defs/text"}
+      },
+      "required": ["source_id", "locator"]
+    },
+    "period": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "start": {"type": "string", "format": "date"},
+        "end": {"type": "string", "format": "date"}
+      },
+      "required": ["start", "end"]
+    },
+    "survey_event": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "survey_period": {"$ref": "#/$defs/period"},
+        "scope_id": {"$ref": "#/$defs/text"},
+        "protocol_id": {"$ref": "#/$defs/text"},
+        "surveyed_taxon_ref": {"$ref": "#/$defs/text"},
+        "effort_ref": {"$ref": "#/$defs/evidence"}
+      },
+      "required": ["id", "survey_period", "scope_id", "protocol_id"]
+    },
+    "ecological_occurrence": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "profile": {"const": "ecological_occurrence"},
+        "occurrence_id": {"$ref": "#/$defs/text"},
+        "taxon_ref": {"$ref": "#/$defs/text"},
+        "taxon_authority_version": {"$ref": "#/$defs/text"},
+        "state": {"enum": ["detected", "not_detected", "unknown"]},
+        "source_state": {"enum": ["detected", "notDetected"]},
+        "unknown_reason": {"enum": ["not_reported", "survey_coverage_unknown", "record_unresolved"]},
+        "event": {"$ref": "#/$defs/survey_event"},
+        "source_evidence": {"$ref": "#/$defs/evidence"}
+      },
+      "required": ["profile", "occurrence_id", "taxon_ref", "taxon_authority_version", "state", "source_evidence"],
+      "allOf": [
+        {"if": {"properties": {"state": {"enum": ["detected", "not_detected"]}}},
+         "then": {"required": ["event", "source_state"], "not": {"required": ["unknown_reason"]}}},
+        {"if": {"properties": {"state": {"const": "not_detected"}}},
+         "then": {"properties": {"event": {"required": ["surveyed_taxon_ref", "effort_ref"]}}}},
+        {"if": {"properties": {"state": {"const": "unknown"}}},
+         "then": {"required": ["unknown_reason"], "not": {"required": ["source_state"]}}}
+      ]
+    },
+    "denominator": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "state": {"enum": ["known", "not_reported", "suppressed"]},
+        "population_scope_id": {"$ref": "#/$defs/text"},
+        "unit": {"$ref": "#/$defs/text"},
+        "size": {"type": "integer", "minimum": 1},
+        "reference_period": {"$ref": "#/$defs/period"},
+        "period_relation": {"enum": ["same_period", "explicit_publisher_method"]},
+        "applicability_evidence": {"$ref": "#/$defs/evidence"}
+      },
+      "required": ["state"],
+      "allOf": [
+        {"if": {"properties": {"state": {"const": "known"}}},
+         "then": {"required": ["population_scope_id", "unit", "size", "reference_period", "period_relation", "applicability_evidence"]},
+         "else": {"maxProperties": 1}}
+      ]
+    },
+    "public_aggregate": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "profile": {"const": "public_aggregate"},
+        "indicator_id": {"$ref": "#/$defs/text"},
+        "measure_kind": {"enum": ["published_count", "crude_rate", "standardized_rate"]},
+        "numerator_unit": {"$ref": "#/$defs/text"},
+        "population_scope_id": {"$ref": "#/$defs/text"},
+        "observation_period": {"$ref": "#/$defs/period"},
+        "publication_date": {"type": "string", "format": "date"},
+        "denominator": {"$ref": "#/$defs/denominator"},
+        "standard_population_id": {"$ref": "#/$defs/text"},
+        "standardization_method_evidence": {"$ref": "#/$defs/evidence"},
+        "source_evidence": {"$ref": "#/$defs/evidence"}
+      },
+      "required": ["profile", "indicator_id", "measure_kind", "numerator_unit", "population_scope_id", "observation_period", "source_evidence"],
+      "allOf": [
+        {"if": {"properties": {"measure_kind": {"enum": ["crude_rate", "standardized_rate"]}}},
+         "then": {"required": ["denominator"]}},
+        {"if": {"properties": {"measure_kind": {"const": "standardized_rate"}}},
+         "then": {"required": ["standard_population_id", "standardization_method_evidence"]},
+         "else": {"not": {"anyOf": [{"required": ["standard_population_id"]}, {"required": ["standardization_method_evidence"]}]}}}
+      ]
+    },
+    "fixed_release": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "profile": {"const": "fixed_release"},
+        "release_id": {"$ref": "#/$defs/text"},
+        "concept_id": {"$ref": "#/$defs/text"},
+        "version_label": {"$ref": "#/$defs/text"},
+        "release_evidence": {"$ref": "#/$defs/evidence"},
+        "distribution": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "component_id": {"$ref": "#/$defs/text"},
+            "kind": {"enum": ["landing_page", "download", "service"]},
+            "url": {"type": "string", "format": "uri", "pattern": "^https://"}
+          },
+          "required": ["component_id", "kind", "url"]
+        },
+        "access_observation": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "component_id": {"$ref": "#/$defs/text"},
+            "observed_at": {"type": "string", "format": "date-time"},
+            "method": {"enum": ["metadata_GET", "HEAD", "policy_review"]},
+            "status": {"enum": ["metadata_visible", "response_headers_only", "restricted", "unknown"]},
+            "evidence": {"$ref": "#/$defs/evidence"}
+          },
+          "required": ["component_id", "observed_at", "method", "status", "evidence"]
+        },
+        "use_rights": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "state": {"enum": ["verified_scope", "unknown", "conflicting"]},
+            "release_id": {"$ref": "#/$defs/text"},
+            "component_id": {"$ref": "#/$defs/text"},
+            "purpose": {"$ref": "#/$defs/text"},
+            "licence_id": {"$ref": "#/$defs/text"},
+            "evidence": {"$ref": "#/$defs/evidence"}
+          },
+          "required": ["state", "release_id", "component_id", "purpose"],
+          "allOf": [
+            {"if": {"properties": {"state": {"const": "verified_scope"}}},
+             "then": {"required": ["licence_id", "evidence"]},
+             "else": {"not": {"required": ["licence_id"]}}}
+          ]
+        }
+      },
+      "required": ["profile", "release_id", "release_evidence", "distribution", "use_rights"]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "task": "04.15",
+  "recommendation": "partial",
+  "metadata_cases": 5,
+  "fixed_source_receipts": 10,
+  "fixed_locators": 24,
+  "inherited_blockages": {
+    "BBS-SCIENCEBASE": 403,
+    "FORMICA-GUIDE": 403,
+    "GLC-KAGGLE": 401
+  },
+  "actual_fixed_schema_assertions_passed": 7,
+  "actual_fixed_schema_results": {
+    "core_accepts_unit_without_professional_denominator": true,
+    "core_rejects_unmodeled_statistical_denominator": true,
+    "core_can_store_release_label": true,
+    "core_use_statement_accepted_without_actual_run": true,
+    "core_rejects_unmodeled_id_inside_use": true,
+    "candidate_companion_accepts_structured_run": true,
+    "candidate_companion_requires_component_digest": true
+  },
+  "synthetic_claim_shape_cases_passed": 22,
+  "synthetic_claim_shape_results": {
+    "T01": "eligible_for_aggregate_review",
+    "T02": "pending:denominator_scope",
+    "T03": "pending:standard_population",
+    "T04": "pending:actual_individual_outcome",
+    "T05": "event_scoped_evidence",
+    "T06": "pending:event_covered",
+    "T07": "pending:source_detection_explicit",
+    "T08": "pending:target_in_scope",
+    "T09": "source_assertion_only",
+    "T10": "pending:version_label_declared",
+    "T11": "pending:payload_digest_checked",
+    "T12": "pending:same_release_bound",
+    "T13": "published_design_only",
+    "T14": "pending:actual_run_id",
+    "T15": "pending:exact_model_release",
+    "T16": "pending:exact_component_bound",
+    "T17": "pending:observed_role",
+    "T18": "pending:target_labels_accessible",
+    "T19": "pending:training_disjoint_verified",
+    "T20": "pending:measured_success_by_scope",
+    "T21": "eligible_for_performance_review",
+    "T22": "pending:training_disjoint_verified"
+  },
+  "scope_counts": {
+    "new_network_requests": 0,
+    "asset_payloads_read": 0,
+    "actual_models_run": 0,
+    "new_use_authorizations": 0,
+    "formal_admissions": 0
+  }
+}

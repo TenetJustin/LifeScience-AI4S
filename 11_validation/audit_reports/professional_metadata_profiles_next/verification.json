@@ -1,0 +1,237 @@
+{
+  "task": "07.05",
+  "fixed_commit": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "recommendation": "partial",
+  "g2": "open",
+  "local_contract_version": "0.1.0-draft",
+  "schema_sha256": "f14ac9aabaabec614fb18bf646596fb871c7d19ba6c0b2d09c0a6b80c57ac3fa",
+  "basis_sha256": "30beaebd37abed29d2943bcbced172976d355af8f306aec4f1ab8b08d3c1aa29",
+  "profiles": [
+    "ecological_occurrence",
+    "public_aggregate",
+    "fixed_release"
+  ],
+  "synthetic_cases": [
+    {
+      "id": "known_non_detection_with_scope",
+      "profile": "ecological_occurrence",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "positive_detection_has_supported_source",
+      "profile": "ecological_occurrence",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "missing_survey_event_rejects_non_detection",
+      "profile": "ecological_occurrence",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "missing_effort_rejects_non_detection",
+      "profile": "ecological_occurrence",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "surveyed_taxon_mismatch",
+      "profile": "ecological_occurrence",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "non_detection_taxon_outside_stated_scope"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "source_spelling_cannot_be_normalized_silently",
+      "profile": "ecological_occurrence",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "source_and_normalized_state_disagree"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "unknown_is_retained_without_inferred_absence",
+      "profile": "ecological_occurrence",
+      "status": "pending_evidence",
+      "findings": [
+        "occurrence_unknown_retained"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "known_rate_denominator_for_same_period",
+      "profile": "public_aggregate",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "count_does_not_force_denominator",
+      "profile": "public_aggregate",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "reported_rate_without_denominator_requires_explicit_state",
+      "profile": "public_aggregate",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "suppressed_denominator_stays_pending",
+      "profile": "public_aggregate",
+      "status": "pending_evidence",
+      "findings": [
+        "reported_denominator_unavailable"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "suppressed_denominator_cannot_be_filled_with_zero",
+      "profile": "public_aggregate",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "prior_census_with_scoped_producer_method",
+      "profile": "public_aggregate",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "same_period_requires_actual_period_match",
+      "profile": "public_aggregate",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "denominator_period_assertion_conflict"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "populations_cannot_silently_swap",
+      "profile": "public_aggregate",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "denominator_population_scope_conflict"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "standardized_rate_requires_method_and_population",
+      "profile": "public_aggregate",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "standardized_rate_metadata_keeps_reference_population",
+      "profile": "public_aggregate",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "release_without_label_keeps_fixed_key_and_proof",
+      "profile": "fixed_release",
+      "status": "candidate_ready_for_metadata_review",
+      "findings": [],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "head_never_fills_missing_rights",
+      "profile": "fixed_release",
+      "status": "pending_evidence",
+      "findings": [
+        "use_rights_not_resolved"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "wrong_edition_rights_do_not_transfer",
+      "profile": "fixed_release",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "rights_release_or_component_conflict"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "observed_wrong_component_rejected",
+      "profile": "fixed_release",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "access_component_conflict"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "metadata_request_cannot_assert_head_only",
+      "profile": "fixed_release",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "headers_only_status_requires_head_observation"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "documented_restriction_keeps_access_pending",
+      "profile": "fixed_release",
+      "status": "pending_evidence",
+      "findings": [
+        "access_for_stated_use_not_resolved"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "concept_only_value_requires_release_evidence",
+      "profile": "fixed_release",
+      "status": "pending_evidence",
+      "findings": [
+        "separate_release_identity_needs_evidence"
+      ],
+      "project_or_action_approved": false
+    },
+    {
+      "id": "licence_claim_without_proof_rejected",
+      "profile": "fixed_release",
+      "status": "invalid_for_candidate_profile",
+      "findings": [
+        "candidate_schema_rejected"
+      ],
+      "project_or_action_approved": false
+    }
+  ],
+  "synthetic_case_counts": {
+    "candidate_ready_for_metadata_review": 7,
+    "invalid_for_candidate_profile": 13,
+    "pending_evidence": 5
+  },
+  "prior_07_03_replay_matches": true,
+  "prior_07_03_receipt_sha256": "921702023af79299690d20e8bda0c464571046c51a05a6b7c6e15dd95a280f69",
+  "production_schema_edits": 0,
+  "data_payloads_read": 0,
+  "formal_type_acceptances": 0
+}

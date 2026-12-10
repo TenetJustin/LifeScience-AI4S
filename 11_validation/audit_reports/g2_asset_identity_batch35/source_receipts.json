@@ -1,0 +1,271 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "captured_at": "2026-12-11T06:04:40+08:00",
+  "followed_redirects": false,
+  "certificate_pdf_body_requests": 0,
+  "research_payload_requests": 0,
+  "receipts": [
+    {
+      "id": "NIST_CURRENT_CERTIFICATE_HEAD",
+      "method": "HEAD",
+      "url": "https://tsapps.nist.gov/srmext/certificates/1950.pdf",
+      "status": 200,
+      "effective_url": "https://tsapps.nist.gov/srmext/certificates/1950.pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "789144",
+        "ETag": "\"9c089363efdd91:0\"",
+        "Last-Modified": "Thu, 12 Oct 2023 18:59:22 GMT",
+        "Location": null
+      }
+    },
+    {
+      "id": "NIST_OLD_CITATION_HEAD",
+      "method": "HEAD",
+      "url": "https://www-s.nist.gov/srmors/view_cert.cfm?srm=1950",
+      "status": 301,
+      "effective_url": "https://www-s.nist.gov/srmors/view_cert.cfm?srm=1950",
+      "headers": {
+        "Content-Type": null,
+        "Content-Length": "0",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": "https://shop.nist.gov/ccrz__CCPage?pageKey=SRMORS"
+      }
+    },
+    {
+      "id": "NIST_OLD_SERVICE_VARIANT_HEAD",
+      "method": "HEAD",
+      "url": "https://tsapps.nist.gov/srmors/view_cert.cfm?srm=1950",
+      "status": 404,
+      "effective_url": "https://tsapps.nist.gov/srmors/view_cert.cfm?srm=1950",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "NIST_ARCHIVE_DIAGNOSTIC",
+      "method": "GET",
+      "url": "https://tsapps.nist.gov/srmext/certificates/archives/1950.pdf",
+      "status": 200,
+      "effective_url": "https://tsapps.nist.gov/srmext/certificates/archives/1950.pdf",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": "Mon, 23 Nov 2026 14:51:42 GMT",
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 2092,
+      "public_page_or_registry_sha256": "7bb7cf44560e2dfe67e766ef1e1fd426f1a06d0490fd48204b2cffe36f34e2aa",
+      "observed": {
+        "page_not_found_message_present": true,
+        "certificate_temporarily_unavailable_present": true,
+        "archive_service_text_present": true
+      }
+    },
+    {
+      "id": "SISKOS_PUBLISHER_REGISTRATION",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1021/acs.analchem.6b02930",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1021/acs.analchem.6b02930",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 10752,
+      "public_page_or_registry_sha256": "32c14fa99d9a10610d2c5ac5c8bf6ea809c92ff9a3855072683670e7813ac015",
+      "observed": {
+        "DOI": "10.1021/acs.analchem.6b02930",
+        "type": "journal-article",
+        "publisher": "American Chemical Society (ACS)",
+        "title": [
+          "Interlaboratory Reproducibility of a Targeted Metabolomics Platform for Analysis of Human Serum and Plasma"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              12,
+              13
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              1,
+              3
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2016,
+              12,
+              13
+            ]
+          ]
+        },
+        "volume": "89",
+        "issue": "1",
+        "selected_certificate_or_report_references": [
+          {
+            "key": "ref25/cit25",
+            "year": "2012",
+            "volume-title": "Certificate of Analysis, Standard Reference Material 1950: Metabolites in Human Plasma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BOWDEN_PUBLISHER_REGISTRATION",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1194/jlr.M079012",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1194/jlr.M079012",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 39894,
+      "public_page_or_registry_sha256": "c301df0ee9c13fae5625813466d7ea08bd3085756c4185c1c0fb1ce488b41027",
+      "observed": {
+        "DOI": "10.1194/jlr.m079012",
+        "type": "journal-article",
+        "publisher": "Elsevier BV",
+        "title": [
+          "Harmonizing lipidomics: NIST interlaboratory comparison exercise for lipidomics using SRM 1950–Metabolites in Frozen Human Plasma"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              12
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              12
+            ]
+          ]
+        },
+        "published-online": null,
+        "volume": "58",
+        "issue": "12",
+        "selected_certificate_or_report_references": [
+          {
+            "key": "10.1194/jlr.M079012_bib53",
+            "unstructured": "National Institute of Standards and Technology. 2012. Certificate of Analysis: Standard Reference Material 1950 - Metabolites in Human Plasma. Accessed July 5, 2017, at https://www-s.nist.gov/srmors/view_cert.cfm?srm=1950."
+          },
+          {
+            "key": "10.1194/jlr.M079012_bib54",
+            "DOI": "10.6028/NIST.IR.8185",
+            "unstructured": "Bowden, J. A., A. Heckert, C. Z. Ulmer, C. M. Jones, and R. S. Pugh, 2017. NISTIR 8185. Lipid concentrations in Standard Reference Material (SRM) 1950: results from an interlaboratory comparison exercise for lipidomics. Accessed August 2, 2017, at http://nvlpubs.nist.gov/nistpubs/ir/2017/NIST.IR.8185.pdf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "NIST_REPORT_REGISTRATION",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.6028/NIST.IR.8185",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.6028/NIST.IR.8185",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 2379,
+      "public_page_or_registry_sha256": "988ecb3e11b41e13ffe031dc204fc334e2411e00fddb31b815333dc8559165d8",
+      "observed": {
+        "DOI": "10.6028/nist.ir.8185",
+        "type": "report",
+        "publisher": "National Institute of Standards and Technology",
+        "title": [
+          "Lipid concentrations in standard reference material (SRM) 1950: results from an interlaboratory comparison exercise for lipidomics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              8
+            ]
+          ]
+        },
+        "published-print": null,
+        "published-online": {
+          "date-parts": [
+            [
+              2017,
+              8
+            ]
+          ]
+        },
+        "volume": null,
+        "issue": null
+      }
+    },
+    {
+      "id": "SISKOS_BIBLIOGRAPHY",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317696/",
+      "status": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317696/",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "195540",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 195540,
+      "public_page_or_registry_sha256": "057d3f41b969ec173d3dfaf8ff50c151c2401a9ee915274e9a1e0aefbb45e383",
+      "observed": {
+        "selected_analytical_certificate_citations": [
+          "National Institute of Standards & Technology. Certificate of Analysis, Standard Reference Material 1950: Metabolites in Human Plasma. Certificate Issue Date: 07 November 2012."
+        ]
+      }
+    },
+    {
+      "id": "BOWDEN_BIBLIOGRAPHY",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5711491/",
+      "status": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5711491/",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "392814",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "public_page_or_registry_bytes": 392814,
+      "public_page_or_registry_sha256": "2f9e821b696bf1264fa169997908efa77f42ac58fc44642a43a3306cbc3b9a6f",
+      "observed": {
+        "selected_analytical_certificate_citations": [
+          "National Institute of Standards and Technology. 2012. Certificate of Analysis: Standard Reference Material 1950 - Metabolites in Human Plasma. Accessed July 5, 2017, at https://www-s.nist.gov/srmors/view_cert.cfm?srm=1950."
+        ]
+      }
+    }
+  ]
+}

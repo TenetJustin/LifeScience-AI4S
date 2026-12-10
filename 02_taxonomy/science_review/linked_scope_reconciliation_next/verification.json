@@ -1,0 +1,100 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "atomic_groups": [
+    62,
+    121
+  ],
+  "modified_mapping_conditions_in_projection": 2,
+  "modified_node_fields_in_projection": 15,
+  "nodes_in_projection": 6,
+  "historical_mapping_rows": 228,
+  "ancestor_boundary_flags": [
+    {
+      "node": "A04",
+      "finding": "definition_and_exclusion_repeat",
+      "needs_semantic_check": true
+    },
+    {
+      "node": "A07",
+      "finding": "definition_and_exclusion_repeat",
+      "needs_semantic_check": true
+    },
+    {
+      "node": "E01",
+      "finding": "definition_and_exclusion_repeat",
+      "needs_semantic_check": true
+    },
+    {
+      "node": "E03",
+      "finding": "definition_and_exclusion_repeat",
+      "needs_semantic_check": true
+    }
+  ],
+  "top_level_field_comparison": {
+    "A": {
+      "node_count": 15,
+      "definition_equals_exclusion": [
+        "A00",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ]
+    },
+    "E": {
+      "node_count": 7,
+      "definition_equals_exclusion": [
+        "E00",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ]
+    }
+  },
+  "who_publication_link": {
+    "official_url": "https://www.who.int/publications/i/item/978920068315",
+    "printed_isbn": "9789240068315",
+    "constructed_url_http_status": 404,
+    "fresh_receipt_sha256": "db4212983fa9a7d4fa2f12a086dd2e2d5bb8d3705d8b3e866c1d82ed87001aa6"
+  },
+  "negative_controls": [
+    "reject_partial_movement_change",
+    "reject_missing_clinical_parent_edit",
+    "reject_conflicting_duplicate",
+    "reject_stale_predecessor_scope"
+  ],
+  "input_sha256": {
+    "02_taxonomy/science_review/mapping_scope_preview_next/verify.py": "44991327ebf1fd441c7c9de557fe3f93baa33db9dfc28f4bea2a37b0a17823e5",
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/science_review/mapping_proposals.jsonl": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5",
+    "02_taxonomy/science_review/g2_batch38/proposed_edits.json": "8870300c45235e823df14e138c9ea4f8d11359c85370e0f60fe15c8303a718e2",
+    "02_taxonomy/science_review/g2_batch38/verification.json": "72f98e05a35e90c15c4ff884a62172e2e3757dfc8cd56e91cfe07d905f86420e",
+    "02_taxonomy/science_review/g2_batch37/proposed_edits.json": "c25402def3281a2fc6fc542ca8b5c31090837624180f704990088cef02abf12f",
+    "02_taxonomy/science_review/g2_batch37/verification.json": "ed406c1de93feff4c46508b93356e366ba6734425fd0bf4c984182a9b2ae80ee",
+    "02_taxonomy/science_review/mapping_scope_preview_next/preview.json": "24e2e65b5aedec2e831e4ca4457f848a9e303ec78600f426be05c35e5e3c50ff",
+    "02_taxonomy/science_review/g2_batch34/proposed_edits.json": "ba5ee4ae31fee78b4270abefd2dde39f4a9fb2ff1516c77c726456b01e45ce8a",
+    "02_taxonomy/science_review/proposal_scope.json": "b8dae460274bb0725aeef47ed473c978bceaed3585bf9cd1eecbcef16e6b105a",
+    "02_taxonomy/science_review/g2_batch8/proposed_edits.json": "a4de4e030eefdbef02c4100cf5f85274524fc390a45ae8ee2ea8ccbcea76eaea",
+    "02_taxonomy/science_review/combined_scoped_preview/verify.py": "dd42e3aae7bf78c1ce35f9918122a2f633501b4de7fab9a57350ab4823e778df",
+    "02_taxonomy/science_review/g2_batch37/source_receipts.json": "e41f67718bfd19cb3d0914be9aa20d5d40f84a85d435f5f809c38c549c841286"
+  },
+  "limits": {
+    "g2": "open",
+    "formal_changes": 0,
+    "automatic_conversion": false,
+    "new_real_asset_admissions": 0
+  }
+}
