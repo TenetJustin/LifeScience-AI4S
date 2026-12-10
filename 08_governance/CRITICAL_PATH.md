@@ -9,3 +9,7 @@
 | 后续 | G3 → Phase 09/10 → Phase 13/14 → G4 → Phase 15/16 → G5 → 项目负责人最终验收。 | 规模化资源研究依 G3。以实际研究、质量和交付结果作各关卡判断。 |
 
 本轮已经抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
+
+## 并行执行中的两份任务书
+
+优先处理有共同证据、可以逐项验收的医学药学候选，集中补齐影响类型准入的缺口。真实资产版本和试点准备由另一专项同步执行，主任务推进双轨映射裁决，按批复核入库。 [医学药学](research_briefs/parallel_phase05_medical.md) · [资产与试点](research_briefs/parallel_asset_pilot.md)
