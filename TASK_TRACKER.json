@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "LifeScience-AI4S",
   "plan_task_count": 256,
-  "scope": "Phase 00 与 01 已有工程资产；Phase 02 三版本对账完成，心脏 v2 待核；Phase 03 两轨结构通过独立工程验证，科学签核待定。 后续由 Codex 统一执行，G2 开放，Codex 2 Phase 07-A 和 GPT Phase 05 V0.2 待独立合并。",
+  "scope": "G1 已批准 A/E 双轨。PR #1 已合并，M1 继承 Phase 03、Phase 05 V0.2 及 Phase 07-A。M1 工程核验、独立科学审查和人工 G2 签核分别跟踪。",
   "phase_dependencies_basis": "MASTER_PLAN.md 第四节及各阶段关卡。逐任务依赖按本轮直接前置关系登记。",
   "gates": {
     "G1": "passed_dual_track",
@@ -3429,7 +3429,7 @@
       "id": "codex2-phase07-a",
       "origin": "Codex 2",
       "phase": "07-A",
-      "state": "ready_for_integration_review",
+      "state": "merged_pr1_preserved_and_rechecked",
       "source_ref": "https://github.com/TenetJustin/LifeScience-AI4S/tree/c1cd8f5ea002a5ce818d7bdd518dd0e1595123e0/01_research/phase_07a",
       "acceptance": "内容清单、字段锚点及依赖核验"
     },
@@ -3438,9 +3438,99 @@
       "origin": "GPT，随 Codex 2 Phase 07-A 交接",
       "phase": "05",
       "version": "0.2",
-      "state": "ready_for_integration_review",
+      "state": "merged_pr1_m1_candidate_migration",
       "source_ref": "https://github.com/TenetJustin/LifeScience-AI4S/tree/c1cd8f5ea002a5ce818d7bdd518dd0e1595123e0/01_research/phase_07a/upstream/phase05_v0.2",
       "acceptance": "保留同版原件并与现有 A/E 主题和定义对账"
     }
-  ]
+  ],
+  "m1": {
+    "source_commit": "5a992b93b68ff128e45ea21f2fa84ceb911510ef",
+    "source_pr": 1,
+    "branch": "codex/m1-joint-research",
+    "engineering_validation": "passed",
+    "independent_science_review": "pending",
+    "owner_signoff": {
+      "gate": "G2",
+      "state": "open",
+      "signed_by": null
+    },
+    "tasks": [
+      {
+        "id": "M1-01",
+        "phase": "03",
+        "status": "adjudication_proposals_ready_for_independent_review",
+        "depends_on": [],
+        "outputs": [
+          "02_taxonomy/m1/candidate_nodes.json",
+          "02_taxonomy/m1/node_history.json",
+          "02_taxonomy/m1/node_audit.json",
+          "02_taxonomy/m1/authority_audit.json",
+          "02_taxonomy/m1/crosswalk.json",
+          "02_taxonomy/m1/conflict_review.json",
+          "02_taxonomy/m1/stress_review.json",
+          "02_taxonomy/m1/boundary_review.json"
+        ],
+        "evidence": [
+          "07_evidence/phase_03/registry.json",
+          "07_evidence/m1/source_observations.json"
+        ],
+        "execution_log": "12_logs/codex_execution/m1/EXECUTION.md"
+      },
+      {
+        "id": "M1-02",
+        "phase": "07-A",
+        "status": "regression_and_negative_tests_passed",
+        "depends_on": [],
+        "outputs": [
+          "01_research/phase_07a/m1/dataset.schema.json",
+          "01_research/phase_07a/m1/validate.py",
+          "04_standards/m1/formal_classification_registry.json",
+          "12_logs/codex_execution/m1/metadata_tests.json"
+        ],
+        "evidence": [
+          "01_research/phase_07a/m1/metadata-version.json"
+        ],
+        "execution_log": "12_logs/codex_execution/m1/EXECUTION.md"
+      },
+      {
+        "id": "M1-03",
+        "phase": "05",
+        "status": "migration_verified_professional_research_in_progress",
+        "depends_on": [
+          "M1-01",
+          "M1-02"
+        ],
+        "outputs": [
+          "01_research/phase_05/m1/demand_registry_m1.jsonl",
+          "01_research/phase_05/m1/candidate_review.tsv",
+          "01_research/phase_05/m1/semantic_decisions.tsv",
+          "01_research/phase_05/m1/validation.json"
+        ],
+        "evidence": [
+          "07_evidence/m1/source_observations.json",
+          "01_research/phase_07a/upstream/phase05_v0.2/phase05_batch02/evidence_anchors_v0.2.csv"
+        ],
+        "execution_log": "12_logs/codex_execution/m1/EXECUTION.md"
+      },
+      {
+        "id": "M1-04",
+        "phase": "project",
+        "status": "reviewable_on_feature_branch",
+        "depends_on": [
+          "M1-01",
+          "M1-02",
+          "M1-03"
+        ],
+        "outputs": [
+          "PROJECT_STATUS.md",
+          "11_validation/audit_reports/m1/README.md"
+        ],
+        "evidence": [
+          "11_validation/audit_reports/m1/engineering.json"
+        ],
+        "execution_log": "12_logs/codex_execution/m1/EXECUTION.md"
+      }
+    ],
+    "open_review_items": "11_validation/audit_reports/m1/open_review_items.json"
+  }
 }

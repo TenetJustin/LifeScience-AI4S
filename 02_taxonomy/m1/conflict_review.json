@@ -1,0 +1,275 @@
+{
+  "version": "m1-draft.1",
+  "items": [
+    {
+      "issue_id": "S01",
+      "nodes": "A01.02.01|A01.02.02|A01.02.03|E01.01.02",
+      "aspect": "同级问题",
+      "finding": "变异表示单位、规模和是否相位化是不同维度，可重叠。",
+      "revision": "以发布主要表示规范定主链；同一试验允许派生位点表和单倍型表。",
+      "m1_rule": {
+        "issue_id": "S01",
+        "disposition": "boundary_rule",
+        "decision": "发布单位若是一位点一记录，按该位点资产归类；相位化单倍型区段另编，跨尺度统计保留参见。",
+        "counterexample": "结构变异表附相位标签仍是位点资料，不能因此移到独立单倍型类。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S02",
+      "nodes": "A02.01.01|A02.03.01|A02.03.02|E01.02.02.01|E01.04.01",
+      "aspect": "同级问题",
+      "finding": "核酸结构是大分子结构，两个方向可以同时满足。",
+      "revision": "以结构终点/作用或过程为裁决；用结构类引用核酸主题，不赋双主链。",
+      "m1_rule": {
+        "issue_id": "S02",
+        "disposition": "boundary_rule",
+        "decision": "以三维构象和空间约束为直接输出走结构方向，核酸组成、理化及信息调控现象按相应核酸主题；混合资产核实独立交付内容。",
+        "counterexample": "核酸样品出现在分子结构任务中并不等于基因调控资料。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S03",
+      "nodes": "A03.02.01|A04.04.01|E01.05.02.01|E01.07.02.01",
+      "aspect": "尺度边界",
+      "finding": "细胞衰老和整体衰老可在同一实验中观察，组织生理结果居中。",
+      "revision": "以直接结果和尺度粒度应对分层，组合资产保留参见关系。",
+      "m1_rule": {
+        "issue_id": "S03",
+        "disposition": "boundary_rule",
+        "decision": "按直接观测单位区分细胞衰老和整体年龄结局，面板中次级结局写参见。",
+        "counterexample": "有供者年龄的细胞表达记录仍以细胞及其状态为观测单位。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S04",
+      "nodes": "A05.02.03|A05.03|E01.07.04.03|E01.07.05",
+      "aspect": "横向交叉",
+      "finding": "跨类群描述和比较研究相关却不等价，按物种范围和研究动作划分。",
+      "revision": "跨脊椎与无脊椎组合可先挂 A05.02.03；明确比较假设及形态指标时 A05.03。",
+      "m1_rule": {
+        "issue_id": "S04",
+        "disposition": "boundary_rule",
+        "decision": "同一资产覆盖多个动物谱系，且主要交付是比较假设可检验的形态或生理量时走比较类；仅汇集多个对象走综合类，跨脊椎与无脊椎可留作显式边界记录。",
+        "counterexample": "多个同类物种的图谱没有比较设计时不得因物种数迁入比较主题。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S05",
+      "nodes": "A07.05.01|A07.05.03|E03.02.02.01|E03.02.02.03",
+      "aspect": "潜在相互包含",
+      "finding": "退行性疾病属于神经系统疾病；原标签保留的广义性和排除规则冲突。",
+      "revision": "用名称、定义双重限定；单独临床认知障碍还需按病因判断。",
+      "m1_rule": {
+        "issue_id": "S05",
+        "disposition": "label_and_scope",
+        "decision": "并列的神经疾病节点显式限定为非退行性或病因未定；已确认为退行性的病因资料留在退行节点；精神疾病按主要诊断群区分。",
+        "counterexample": "轻度认知障碍标签缺病因证据时不能推断为神经退行性病。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S06",
+      "nodes": "A07.06|E03.02.03|A07.04|E03.02.01",
+      "aspect": "正交划分",
+      "finding": "按人群生命阶段与按器官疾病并列，可能共享同一资产。",
+      "revision": "生命周期疾病机制或干预优先，以及年龄仅用于抽样的反例；其余按主病理。",
+      "m1_rule": {
+        "issue_id": "S06",
+        "disposition": "boundary_rule",
+        "decision": "只有生命阶段直接构成研究入组定义或主要疾病机制时走阶段医学；年龄只作协变量时按主要器官或临床终点。",
+        "counterexample": "老年人冠心病例集若研究的是血管病理且年龄只是筛选标签，仍以心血管问题为主。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S07",
+      "nodes": "A10.04.02|A10.05.01|E06.03.01.02|E06.03.02.01",
+      "aspect": "评测对象",
+      "finding": "LAB-Bench 的评测对象是模型在实际科研任务中的能力；通用模型能力节点过宽。",
+      "revision": "按科研工作任务归 Agent / 科研推理主题，同时保留模型评价参见。",
+      "m1_rule": {
+        "issue_id": "S07",
+        "disposition": "asset_boundary",
+        "decision": "独立交付若以科研任务、答案及评分规则为单位，主归科研推理或模型评测；原始科学测量若可独立交付，归专业内容并保留关联。",
+        "counterexample": "使用论文图表作为评测输入的任务包不能当作实测生物样本；天然出现记录不能仅因参加比赛改主归方法。",
+        "evidence_ids": "P02-SRC-20|P03-SRC-20B|P02-SRC-18E"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S08",
+      "nodes": "A11.02.01|A11.02.02|A11.02.03|E01.09.02",
+      "aspect": "同级重叠",
+      "finding": "细胞谱系、抗体受体和免疫记忆为互相交叉的划分维度。",
+      "revision": "直接主语是受体谱或跨谱系记忆时走 .03；依单一谱系解释时 .01/.02。",
+      "m1_rule": {
+        "issue_id": "S08",
+        "disposition": "boundary_rule",
+        "decision": "直接目标是受体谱或跨谱系免疫记忆时按相应机制归类；若仅分析某一谱系的分型与响应，则谱系为主，受体标记作参见。",
+        "counterexample": "按 B 细胞门控分析免疫比例并不自动成为跨谱系记忆研究。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S09",
+      "nodes": "E05.02|E05.03|E05.03.01.01|A09.04.01",
+      "aspect": "父子包含",
+      "finding": "多细胞工程标题不能覆盖一般独立工程化细胞，和人工细胞工程重叠。",
+      "revision": "候选可将独立工程细胞归 E05.02；或将 E05.03 重命名并用评价对象区分，需保留历史路径。",
+      "m1_rule": {
+        "issue_id": "S09",
+        "disposition": "reparent",
+        "decision": "独立工程化细胞系统改挂 E05.02.03；E05.03.01 收窄为组织及类器官工程。以实际交付的系统层级及直接评价对象裁决。",
+        "counterexample": "组织研究中的培养细胞若不是独立工程产品，不能从类器官成果自动拆出。",
+        "evidence_ids": "NSFC-C-03|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S10",
+      "nodes": "A03.03.02|A03.03.04|E01.06.01.02|E01.06.01.04",
+      "aspect": "同级重叠",
+      "finding": "全胚发育图谱可描述器官发生及形态发生。",
+      "revision": "全胚时间序列主归胚胎主题；器官特定样本或独立结局归器官发生。",
+      "m1_rule": {
+        "issue_id": "S10",
+        "disposition": "boundary_rule",
+        "decision": "全胚时间序列作为完整资产走胚胎；明确限定器官或器官特定结局的子资产可以走器官发生。",
+        "counterexample": "只在全胚图谱中标注心脏区域，不能判定为独立器官发布。",
+        "evidence_ids": "P03-SRC-25|P03-A-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S11",
+      "nodes": "A06.02.03|A01.03.02|E02.01.02.03|E01.01.03.02",
+      "aspect": "竞争归属",
+      "finding": "群体遗传和数量遗传共享群体样品及频率，预测表型与解释跨代变化不同。",
+      "revision": "以主结果衡量演化还是遗传关联，联合分析保留竞争路径。",
+      "m1_rule": {
+        "issue_id": "S11",
+        "disposition": "boundary_rule",
+        "decision": "主要输出是跨代频率变化、群体结构或选择过程时走演化；直接输出是遗传标记与数量性状效应时走数量遗传。",
+        "counterexample": "重复使用同一批基因型并不能合并选择推断和表型效应模型。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S12",
+      "nodes": "A12.04|E02.02.02|E03.01|E04.05",
+      "aspect": "健康与生态",
+      "finding": "宿主微生物互作同疾病、生产条件或群落功能可同时测量。",
+      "revision": "只在群落过程居中时主归 E02；专病或生产主语转 E03/E04。",
+      "m1_rule": {
+        "issue_id": "S12",
+        "disposition": "boundary_rule",
+        "decision": "群落组成及生态过程决定生态归属；有直接疾病终点或生产目标的跨域资产以该结果主归并保留群落参见。",
+        "counterexample": "在健康受试者中公布无病种终点的群落资源，不能只因采人样本就判疾病资料。",
+        "evidence_ids": "P02-SRC-03B|P03-A-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S13",
+      "nodes": "A10.06|E06.04|A00.01|E00.01",
+      "aspect": "方法与知识内容",
+      "finding": "数据治理工具、本体资源和有专题的知识图谱混用可错误跨域。",
+      "revision": "按主要评价对象与知识范围分别审查，引用规则可通过 PrimeKG/PMC 验证。",
+      "m1_rule": {
+        "issue_id": "S13",
+        "disposition": "boundary_rule",
+        "decision": "测量对象是语义方法、治理流程或平台能力时归方法；稳定领域事实和关系仍按科学主题编目。",
+        "counterexample": "试验对象是本体覆盖率与互操作性时应单独标记方法资产，跟本体中各专业事实分开。",
+        "evidence_ids": "P03-A-NODES-JSON|EDAM-OLS"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S14",
+      "nodes": "E01.07.03.02|E01.06|A05.01.02|A03.03",
+      "aspect": "物种与尺度",
+      "finding": "植物的细胞及组织发育可以处于整体生理之外。",
+      "revision": "明确植物独有发育问题与通用发育问题的优先级，核对 E01.07 父类包含。",
+      "m1_rule": {
+        "issue_id": "S14",
+        "disposition": "label_and_scope",
+        "decision": "保留整体植物生理和繁殖结果，明确组织、器官形成及细胞分化为直接路线时参照 E01.06。",
+        "counterexample": "全株开花适应性与花器官分化标注可以来自同一项目，观测主语不同。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S15",
+      "nodes": "A08.01|A05.01|E04.02|E01.07",
+      "aspect": "A/E 应用范围",
+      "finding": "作物参考资产可无生产终点，同作物生理可有独立生产主题。",
+      "revision": "按田间及生产性状实际交付判定，比较 Rice 图谱和 G2F。",
+      "m1_rule": {
+        "issue_id": "S15",
+        "disposition": "boundary_rule",
+        "decision": "野生或栽培材料不决定归属；无生产或选育终点的基因组参考按基础内容，有产量、品质或选育结果的独立资产按农业。",
+        "counterexample": "植株参考序列来自农作物并不会产生作物生产性状记录。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S16",
+      "nodes": "E01.05.02.05|E01.05.02.03|E01.05.02.04|A03.02.03",
+      "aspect": "父子范围及同级",
+      "finding": "联合扰动与自然状态转移混杂，单一和混合干预存在重叠。",
+      "revision": "联合组要求两个以上可识别的处理轴；无干预的自然轨迹归一般状态动态。",
+      "m1_rule": {
+        "issue_id": "S16",
+        "disposition": "split_scope",
+        "decision": "至少两个可区分且在设计中指定的处理轴才进入联合扰动；单轴处理按实验类型；无计划扰动的状态序列进入独立自然动态节点。",
+        "counterexample": "自然时间序列的多时间点不是多个干预轴；一个处理的重复剂量也不是跨轴联合。",
+        "evidence_ids": "P02-SRC-11|P03-SRC-25|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S17",
+      "nodes": "A08.08|E04.03.03|E02.03",
+      "aspect": "林草生态",
+      "finding": "森林经营资源指标与自然群落/碳指标常在同报告。",
+      "revision": "核对独立指标和主发布用途；用 USDA 与 FAO 验证分界。",
+      "m1_rule": {
+        "issue_id": "S17",
+        "disposition": "boundary_rule",
+        "decision": "森林经营绩效、资源利用和林草生产按农业经营主语；群落自然组成及碳通量按生态交付，不由报告文件名决定。",
+        "counterexample": "经营地中的独立自然群落观测可维持生态主归并参见经营资料。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    },
+    {
+      "issue_id": "S18",
+      "nodes": "A07.07.02|A07.08.03|E03.03.01.02|E03.03.02.03",
+      "aspect": "临床资产边界",
+      "finding": "MIMIC v3.1 全集跨住院与重症，整体编为综合临床；ICU 子单元可另归。",
+      "revision": "明确完整发布与模块边界，单元变化自动触发重新核验。",
+      "m1_rule": {
+        "issue_id": "S18",
+        "disposition": "asset_boundary",
+        "decision": "全发布涵盖多种就医模块时按综合临床记录；具有独立范围和定位的 ICU 模块按重症研究，保留关联。",
+        "counterexample": "从全发布筛选 ICU 行但没有定义正式派生资产时，不把母包直接改为重症。",
+        "evidence_ids": "P03-A-NODES-JSON|P03-E-NODES-JSON"
+      },
+      "state": "proposed_pending_science_review"
+    }
+  ]
+}
