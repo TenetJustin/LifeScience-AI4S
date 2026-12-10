@@ -1,0 +1,88 @@
+{
+  "baseline": "322940ac0cf79883fbb192f3b9412b1d09f98801",
+  "scope": "public_metadata_documents_and_http_headers",
+  "cases": [
+    {
+      "case_id": "P03-24",
+      "outcome": "historical_name_confirmed_original_release_identified_v2_held",
+      "published_title": "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations",
+      "paper_doi": "10.1371/journal.pone.0235145",
+      "published_record_doi": "10.5281/zenodo.3890034",
+      "concept_doi": "10.5281/zenodo.3890033",
+      "historical_label": "四腔心脏虚拟队列 v2",
+      "verified_version": null,
+      "record_revision": 2,
+      "versions_api_total": 1,
+      "primary_a": null,
+      "primary_e": null,
+      "rights": {"published_record_declared_license": "CC BY 4.0", "historical_v2_license": null},
+      "evidence": ["CW-01", "CW-02", "CW-03", "CW-04", "CW-05", "CW-06", "CW-07"],
+      "next_condition": "以发布者的版本字段、独立的发布号或改版说明绑定历史 v2。原论文公开的记录 DOI 可作为单独标识的替换候选，经主任务审核。"
+    },
+    {
+      "case_id": "P08A-09",
+      "outcome": "named_file_header_and_rights_verified",
+      "title": "ESA WorldCover 10 m 2021 v200",
+      "doi": "10.5281/zenodo.7254221",
+      "release": "v200",
+      "reference_year": 2021,
+      "issued": "2022-10-28",
+      "rights": {"declared_license": "CC BY 4.0", "obligations": ["署名并保留来源与许可证链接", "引用数据集及发布者要求的文章", "说明已作的修改"], "metadata_available_anonymously": true},
+      "distribution": {
+        "tile_id": "N00E006",
+        "asset_name": "ESA_WorldCover_10m_2021_v200_N00E006_Map.tif",
+        "locator_evidence": "WC-06",
+        "bytes_from_listing_and_head": 2552807,
+        "header_status": 200,
+        "payload_fetched": false
+      },
+      "scientific_fields": {
+        "legend": "11 个土地覆盖类别，查手册表 3",
+        "crs": "EPSG:4326",
+        "map_role": "模型分类预测并经专家规则融合",
+        "input_quality_role": "三波段 Sentinel-1、Sentinel-2 输入质量指标",
+        "independent_ground_reference": "单列实测或独立验证产品"
+      },
+      "evidence": ["WC-01", "WC-02", "WC-03", "WC-04", "WC-05", "WC-06", "WC-07"],
+      "g3_prepared_checks": ["固定 DOI、版本、参考年、分片 ID、公开对象 URL 与字节数", "核对地图、质量层和独立参照的标注角色，禁止前两者充当独立真值", "获批后再核文件 SHA-256、栅格 CRS、分类码、NoData 和范围"],
+      "g3_accepted": false
+    },
+    {
+      "case_id": "P08A-03",
+      "outcome": "release_metadata_verified_license_scope_requires_review_and_access_blocked",
+      "title": "NEON Plant presence and percent cover",
+      "product_code": "DP1.10058.001",
+      "doi": "10.48443/9g4s-hq52",
+      "release": "RELEASE-2026",
+      "collected": "2013-06/2024-12",
+      "rights": {
+        "datacite_declaration": "CC0 1.0",
+        "current_publisher_release_jsonld": "CC BY 4.0",
+        "publisher_policy_date": "2026-06-30",
+        "new_download_requirement": "需登录并按发布者的 CC BY 4.0 政策办理署名",
+        "historical_copy_requirement": "实际取得于政策变更前且取得事实和条款可证的副本，按原 CC0 核对",
+        "actual_acquired_copy": null,
+        "use_status": "待逐用途和取得凭证裁定"
+      },
+      "distribution": {
+        "site": "HARV",
+        "month": "2021-07",
+        "declared_in_release_for_site": true,
+        "metadata_available_anonymously": true,
+        "anonymous_fixed_release_status": 403,
+        "file_url": null,
+        "file_list_verified": false,
+        "payload_fetched": false
+      },
+      "scientific_fields": {
+        "candidate_tables": ["div_1m2Data_pub", "div_10m2Data100m2Data_pub"],
+        "field_candidates": ["siteID", "plotID", "subplotID", "taxonID", "percentCover", "dataQF", "identificationHistoryID"],
+        "grains": ["1m² 子样方可记录盖度及存在", "10/100m² 子样方记录存在"],
+        "join_check": "嵌套出现记录可只在小尺度表出现，关联前检查重复、无法采样及分类鉴定历史"
+      },
+      "evidence": ["NE-01", "NE-02", "NE-03", "NE-04", "NE-05", "NE-06", "NE-07", "NE-08"],
+      "g3_prepared_checks": ["核对固定发行、样地和月份", "按获取日登记授权并碰到不一致转主任务审核", "获批后校验样方尺度、盖度、未调查与未检出区别、dataQF 和鉴定史，保持报告级置信限制"],
+      "g3_accepted": false
+    }
+  ]
+}
