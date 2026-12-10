@@ -1,0 +1,147 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "scope": "fixed_repository_evidence_only",
+  "tasks": ["15.01", "15.04"],
+  "entries": [
+    {
+      "id": "P01",
+      "task": "15.01",
+      "subject": "GPT 权威分类框架与原证接收",
+      "attribution": "registered_gpt_output_with_codex_review",
+      "disposition": "research_input_with_export_gap",
+      "record": "Phase 01 GPT 研究框架、体系比较和原则已归档与审查。Codex 另取得官方版本、定位和适用范围。",
+      "boundary": "原会话第十四节后续及部分互动组件缺档。标准的用途、分类粒度和外部关系应按各自原文解释。",
+      "sources": [
+        ["01_research/classification_standards/GPT_REVIEW.md", "第十四节后续和部分互动组件明细待补档"],
+        ["07_evidence/evidence_registry.json", "GPT-PHASE01"]
+      ]
+    },
+    {
+      "id": "P02",
+      "task": "15.01",
+      "subject": "A–E 压力试判与权重论证",
+      "attribution": "gpt_export_and_user_supplied_workbook_plus_independent_codex",
+      "disposition": "preserved_comparison_with_rationale_gap",
+      "record": "GPT 原会话前缀标记截断。用户随后通过 Numbers 提供 24×5 归类、5×8 评分及四组权重。Codex 原试判含补样另存，审查版源于独立证据。",
+      "boundary": "工作簿补齐数值与原状态符号，逐项 GPT 竞争清单及推理文字仍缺。独立修订理由不得转归 GPT。",
+      "sources": [
+        ["12_logs/codex_execution/phase_02/source-inheritance.md", "逐例组件显示「当前所选项不可用」"],
+        ["02_taxonomy/phase_02/reconciliation/RECONCILIATION.md", "附件没有逐项竞争列表或理由文本"],
+        ["02_taxonomy/phase_02/reconciliation/score-comparison.json", "same_weight_comparison"]
+      ]
+    },
+    {
+      "id": "P03",
+      "task": "15.01",
+      "subject": "G1 的决策主体及后续权限",
+      "attribution": "project_owner_decision",
+      "disposition": "effective",
+      "record": "GPT 推荐 E，A 与 E 在历史阶段并列比较。D-011 由项目负责人确认两轨均正式研究、共享资产证据和数据字典；允许非一一映射。",
+      "boundary": "分数支持不同目标的比较。G1 来自负责人签核。D-025 为后续关卡权限，科学证据要求继续有效，当前 G2–G5 开放。",
+      "sources": [
+        ["DECISIONS.md", "E 是研究报告推荐候选"],
+        ["DECISIONS.md", "接受非一一映射"],
+        ["DECISIONS.md", "替代 D-014、D-015、D-022"],
+        ["11_validation/audit_reports/governance/README.md", "G2–G5 保持开放"]
+      ]
+    },
+    {
+      "id": "P04",
+      "task": "15.01",
+      "subject": "Phase 03 交接、独立复判和 M1",
+      "attribution": "gpt_reconstruction_then_codex_review_and_candidate_revision",
+      "disposition": "candidate_science_pending",
+      "record": "留存 GPT V1.0 重建交接、Codex Phase 03 独立复判和 M1 修订候选。Phase 03 两版本各 226 对，M1 候选 227 对；A/E 基线节点 310/332。",
+      "boundary": "原会话导出止于 A11 中间，未保存的 GPT 226 行内部索引无法逐字对照。结构、科学语义和关卡分别记录。",
+      "sources": [
+        ["12_logs/codex_execution/phase_03/handoff.md", "原会话的 Phase 03 接口导出止于 A11 中间"],
+        ["07_evidence/phase_03/gpt_v1.0/README.md", "没有原来的226条内部映射文件"],
+        ["11_validation/taxonomy_tests/phase_03_independent_verification.md", "12 对提出改判，另有 11 对"],
+        ["02_taxonomy/m1/README.md", "226 条上游映射的跟踪及一条新提案"]
+      ]
+    },
+    {
+      "id": "P05",
+      "task": "15.01",
+      "subject": "Phase 04 可继承研究与后续 GPT 专项",
+      "attribution": "registered_partial_gpt_output_and_later_public_review_handoff",
+      "disposition": "partial_historical_source",
+      "record": "Phase 04 可见前缀提供测量与预测、多模态配对和科学证据线索。之后的 PR #2 SCI-01/02 评审及 PR #3 研究以 D-027 做可追溯接收。",
+      "boundary": "Phase 04 尾部缺失。独立获取的公开规范只支撑方法，后续评论和合成验证也各有独立作用范围。",
+      "sources": [
+        ["11_validation/audit_reports/phase04_recovery_next/README.md", "§7.3《科学知识关系与证据》"],
+        ["DECISIONS.md", "将 PR #2 已发布 SCI-01/02 审查提案"],
+        ["07_evidence/governance/m1_science_intake.json", "body_sha256"]
+      ]
+    },
+    {
+      "id": "L01",
+      "task": "15.04",
+      "subject": "国标：引用失败后回到发布机关",
+      "attribution": "gpt_cited_lead_codex_substituted_and_checked",
+      "disposition": "primary_replacement_with_bounded_acceptance",
+      "record": "GPT 草稿引用的镜像返回 404；Codex 保存失败并回到 SAMR 官方登记、预览和修改单，检查正文与适用版本。",
+      "boundary": "可复现的是官图重建及定位。未取得的旧镜像及深层全表或映射审核各保留原状态。",
+      "sources": [
+        ["01_research/classification_standards/GPT_REVIEW.md", "GPT 草稿中引用的中科院国标 PDF 在本轮返回 404"],
+        ["12_logs/codex_execution/acquisition/gpt-review-sources.json", "GB-CAS-PDF"],
+        ["11_validation/audit_reports/authority_acceptance_next/README.md", "复跑官方预览图重建"]
+      ]
+    },
+    {
+      "id": "L02",
+      "task": "15.04",
+      "subject": "ASJC：主题线索与数字表分离",
+      "attribution": "gpt_research_scope_codex_discovered_exact_official_answer",
+      "disposition": "official_table_comparison_with_release_gap",
+      "record": "早期研究给 ASJC/SUBJAREA 比较方向。Codex 依 Elsevier 的相关答案定位官方数字表，并与历史归档逐条比对。",
+      "boundary": "两版网页的 334 个代码相符。页面更新时间不代表内部生产发行号；官方工作簿代理 CONNECT 403 仍不可读。",
+      "sources": [
+        ["01_research/classification_standards/GPT_REVIEW.md", "Scopus 的 ASJC 数字代码表仍待取得"],
+        ["11_validation/audit_reports/indexing_classification_next/README.md", "Related answers"],
+        ["11_validation/audit_reports/indexing_classification_next/verification.json", "changed_code_label_or_area"]
+      ]
+    },
+    {
+      "id": "L03",
+      "task": "15.04",
+      "subject": "GeoLifeCLEF：从题材线索转读主办方交付",
+      "attribution": "gpt_trial_hypothesis_codex_independent_edit",
+      "disposition": "revision_proposed_for_fixed_competition_scope",
+      "record": "GPT 重建试判按物种空间分布。Codex 对照主办方赛事任务和评估对象，为竞赛包提出方法研究路径，保留独立出现记录的生态范围。",
+      "boundary": "修订为研究候选；竞赛包的结论不能替代独立出现数据的实际发行和内容核验。",
+      "sources": [
+        ["02_taxonomy/phase_03/review/stress_cases.json", "官方 GeoLifeCLEF 2024 是物种分布预测竞赛"],
+        ["11_validation/taxonomy_tests/phase_03_independent_verification.md", "植物出现记录另设生态资产"]
+      ]
+    },
+    {
+      "id": "L04",
+      "task": "15.04",
+      "subject": "模型需求：独立规范补证",
+      "attribution": "gpt_prefix_design_hint_codex_primary_method",
+      "disposition": "method_support_only",
+      "record": "GPT 可见前缀引出观测/预测与配对元数据要求。Codex 后续读取 MLCommons Croissant 1.0，以版本、记录、字段、文件及拆分定位支持设计。",
+      "boundary": "规范证据支持如何登记，不证明原缺失段落、实际训练素材、评测独立性或使用绩效。",
+      "sources": [
+        ["11_validation/audit_reports/phase04_recovery_next/evidence.json", "public_primary_standard_supporting_metadata_method_only"],
+        ["11_validation/audit_reports/phase04_recovery_next/README.md", "模型实际输入、拆分成员和泄漏情况仍需单独验证"]
+      ]
+    },
+    {
+      "id": "L05",
+      "task": "15.04",
+      "subject": "WorldCover：先证发行，后审独立参照",
+      "attribution": "gpt_pilot_seed_codex_document_and_header_precheck",
+      "disposition": "blocked_reference_and_actual_payload",
+      "record": "独立 GPT 试点研究明确提供 P08A-09。Codex 复查固定版、分片响应头和 ESA 参照方法，区分模型预测、输入质量和标注证据。",
+      "boundary": "HTTP 回执覆盖分发头。ESA 官方验证报告声明参照数据不公开，未获得分片级实际参照或载荷通过的证据。",
+      "sources": [
+        ["01_research/gpt_independent_08a_11_12_14/phase-08a.md", "P08A-09 · 机器学习预测"],
+        ["11_validation/asset_review_batch2/README.md", "此次只取分发头"],
+        ["11_validation/asset_pilot_precheck_next/README.md", "该验证数据不会公开"],
+        ["11_validation/asset_pilot_precheck_next/check_result.json", "\"g3_accepted\": false"]
+      ]
+    }
+  ]
+}

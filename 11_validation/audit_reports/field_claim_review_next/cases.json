@@ -1,0 +1,173 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "cases": [
+    {
+      "id": "P14-F01",
+      "field": "WorldCover v200 固定瓦片分发文档",
+      "claim": "N00E006 的 Map 有匿名响应头证据。",
+      "verdict": "supported_within_scope",
+      "rationale": "精确入口及状态只回查分发边界，文件内容、用途许可和独立观测参照单列。",
+      "observations": [
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/7/id",
+          "value": "WC_MAP_N00"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/7/status",
+          "value": 200
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/worldcover/release_dois/v200/doi",
+          "value": "10.5281/zenodo.7254221"
+        }
+      ]
+    },
+    {
+      "id": "P14-F02",
+      "field": "WorldCover 固定组件和瓦片范围",
+      "claim": "S51W066 的质量层响应表明 N00E006 质量层同样可直接获取。",
+      "verdict": "unsupported_inference",
+      "rationale": "两处目录记录属于不同瓦片。当前 N00 精确键无匿名目录结果，其他渠道仍待核。",
+      "observations": [
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/8/status",
+          "value": 404
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/10/status",
+          "value": 200
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/worldcover/exact_n00_public_iq_prefix_empty",
+          "value": true
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/worldcover/other_channels_availability_verified",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "P14-F03",
+      "field": "NEON RELEASE-2026 许可的实际作用域",
+      "claim": "所核发行的登记许可需要保留两个相异来源并另核具体用途。",
+      "verdict": "conflicting",
+      "rationale": "DataCite 和发行页给出不同登记。没有依据将任一声明扩展为对全部组件和用途的授权。",
+      "observations": [
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/neon/release_records/1/doi",
+          "value": "10.48443/9g4s-hq52"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/neon/release_records/1/datacite_rights",
+          "value": "cc0 1.0"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/24/observed/license",
+          "value": "https://spdx.org/licenses/CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "id": "P14-F04",
+      "field": "AnimalTraits 论文引用",
+      "claim": "原研究引用的是明确的 v1.0.7 发行 DOI。",
+      "verdict": "supported_within_scope",
+      "rationale": "发布方论文参考文献的实际链接可与目标版本精确绑定，仍需独立核对数据内容。",
+      "observations": [
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/animaltraits/article_cited_release_doi",
+          "value": "10.5281/zenodo.6468938"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/animaltraits/versions/1/version",
+          "value": "v1.0.7"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+          "pointer": "/sources/5/id",
+          "value": "AT_PAPER"
+        }
+      ]
+    },
+    {
+      "id": "P14-F05",
+      "field": "AnimalTraits v1.0.6 许可",
+      "claim": "较早档案的适用许可已由其准确版次证明。",
+      "verdict": "unverified",
+      "rationale": "论文引用和 v1.0.7 许可不能传递给早期档案。v1.0.6 的实际许可保留未知。",
+      "observations": [
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/animaltraits/versions/0/doi",
+          "value": "10.5281/zenodo.6354650"
+        },
+        {
+          "path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/animaltraits/versions/0/exact_reuse_terms",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "P14-F06",
+      "field": "BBS 调查与派生趋势的发行角色",
+      "claim": "固定版野外调查和基于调查的趋势分析是两个发布对象。",
+      "verdict": "supported_within_scope",
+      "rationale": "官方目录有两个 DOI 且分析登记引用原调查输入。版本身份和派生关系已证，实际数值和同对象比较未验。",
+      "observations": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+          "pointer": "/sources/2/observed/doi",
+          "value": "10.5066/p14snuv4"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+          "pointer": "/sources/3/observed/doi",
+          "value": "10.5066/p13nu2pr"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+          "pointer": "/sources/3/observed/input_doi",
+          "value": "10.5066/p14snuv4"
+        }
+      ]
+    },
+    {
+      "id": "P14-F07",
+      "field": "NEON 事件内未检出状态",
+      "claim": "固定发布的题录足以证明各任务行的真实未检出值。",
+      "verdict": "unverified",
+      "rationale": "已核的是原生产记录、发行时间和调查出版角色。实际调查行的覆盖、上下文与编码仍未获得。",
+      "observations": [
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/review.json",
+          "pointer": "/metadata_cases/0/id",
+          "value": "NEON_COUNTS_RELEASE_2025"
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/review.json",
+          "pointer": "/metadata_cases/0/event_non_detection_verified",
+          "value": false
+        },
+        {
+          "path": "02_taxonomy/science_review/g2_batch23/review.json",
+          "pointer": "/asset_payloads_fetched",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

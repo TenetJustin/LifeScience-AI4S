@@ -1,0 +1,119 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "sources": [
+    {
+      "source_id": "VET-CAT-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816427/",
+      "retrieved_at": "2026-12-10T19:27:42+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816427/",
+      "content_type": "text/html",
+      "bytes": 142704,
+      "sha256": "81ec34373568fb306c6dd6e574e9e9ab32f09b265215f11f38b3832fae758a56",
+      "extension": "html",
+      "publisher": "SAGE Publications",
+      "edition": "Journal of Feline Medicine and Surgery 17(2), online 2014-04-29, doi:10.1177/1098612X14532088",
+      "access_scope": "通过 PMC 实际取得正式发表的原文 HTML，仅核对可回查内容，未取得数据或图像附件。"
+    },
+    {
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358187/",
+      "retrieved_at": "2026-12-10T19:27:42+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358187/",
+      "content_type": "text/html",
+      "bytes": 443160,
+      "sha256": "0e7f4817a9c1550cca0e661d69fa3bda42203f45774dd40e068bae6e605e3c64",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Protoplasma 261(5), online 2024-04-19, doi:10.1007/s00709-024-01951-0",
+      "access_scope": "通过 PMC 实际取得正式发表的原文 HTML，仅核对可回查内容，未取得数据或图像附件。"
+    },
+    {
+      "source_id": "OAK-NATURAL-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984455/",
+      "retrieved_at": "2026-12-10T19:27:42+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984455/",
+      "content_type": "text/html",
+      "bytes": 224877,
+      "sha256": "f557f3ed56f206eed13881067a259e9e772593b244045fe900e922ee97e17b3e",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Scientific Reports 13:3580, 2023-03-03, doi:10.1038/s41598-023-30762-1",
+      "access_scope": "通过 PMC 实际取得正式发表的原文 HTML，仅核对可回查内容，未取得数据或图像附件。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "CAT-VESICLE",
+      "source_id": "VET-CAT-PMC",
+      "locator": "Results / Figure 2 caption",
+      "nearby_text": "Embryo (E) in an embryonic vesicle",
+      "interpretation": "明确定位真实图中胚胎和胚囊，并在图注注明妊娠日。"
+    },
+    {
+      "id": "CAT-STRUCTURES",
+      "source_id": "VET-CAT-PMC",
+      "locator": "Results / Figure 3 caption",
+      "nearby_text": "Head (H), forelimb bud (FB), hindlimb bud (HB) and allantois (A)",
+      "interpretation": "真实扫描视野中不同结构有各自的位置标签。不据图注推定三维位置。"
+    },
+    {
+      "id": "CAT-LENGTH",
+      "source_id": "VET-CAT-PMC",
+      "locator": "Results / Table 2, size headers and gestation day",
+      "nearby_text": "Craniocaudal length of the embryo (mm)",
+      "interpretation": "实际胚胎长度与胚囊长度是不同计量特征，并标记妊娠日、度量单位和分母。"
+    },
+    {
+      "id": "INDIGO-VOUCHERS",
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "locator": "Materials and methods / Plant materials",
+      "nearby_text": "herbarium specimens of the 13 Indigofera taxa",
+      "interpretation": "明确为植物馆藏标本材料，文中有来源和分类特征对照表。"
+    },
+    {
+      "id": "INDIGO-AREA-STOMATA",
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "locator": "Materials and methods / Imaging and statistical analysis, area denominator",
+      "nearby_text": "the number of stomata per unit area",
+      "interpretation": "公开定义中气孔按面积独立计数。"
+    },
+    {
+      "id": "INDIGO-AREA-CELLS",
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "locator": "Materials and methods / Imaging and statistical analysis, equivalent area for epidermal cells",
+      "nearby_text": "the number of epidermal cells in the same unit area",
+      "interpretation": "另有同样面积的表皮细胞计数，派生指数与计数应区分。"
+    },
+    {
+      "id": "INDIGO-LEAF-SIDES",
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "locator": "Materials and methods / Imaging and statistical analysis, upper and lower leaf surfaces",
+      "nearby_text": "adaxial and abaxial epidermal surfaces were determined separately",
+      "interpretation": "共同分母按叶面空间分区，不能把两面视为无位置的汇总。"
+    },
+    {
+      "id": "INDIGO-TABLE",
+      "source_id": "INDIGO-EPIDERMIS-PMC",
+      "locator": "Results / Table 3 caption",
+      "nearby_text": "Quantitative micro-morphological characteristics of stomata and epidermal cells",
+      "interpretation": "原文报告两类别的定量特征和独立原表定位。"
+    },
+    {
+      "id": "OAK-FOREST",
+      "source_id": "OAK-NATURAL-PMC",
+      "locator": "Material and methods / Study area",
+      "nearby_text": "Fourteen forest stands",
+      "interpretation": "自然栎林观测具有林分取样语境。"
+    },
+    {
+      "id": "OAK-DENSITY",
+      "source_id": "OAK-NATURAL-PMC",
+      "locator": "Results / Leaf anatomical traits under climatic differentiation and Figure 2",
+      "nearby_text": "trichome density (TD)",
+      "interpretation": "图中将表皮结构密度列为实际观察性状。证据不代替同一区域不同细胞类别的直接计数。"
+    }
+  ]
+}

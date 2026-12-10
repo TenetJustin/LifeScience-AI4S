@@ -1,0 +1,78 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "task": "14.16",
+  "recommended_status": "partial",
+  "scope": "Representatively inspect three previously registered public, non-sensitive identities against licensing and access originals",
+  "full_catalogue_audited": false,
+  "g2": "open",
+  "g3": "open",
+  "cases": {
+    "NEON": {
+      "case_id": "P08A-03",
+      "asset_id": "DP1.10058.001",
+      "version": "RELEASE-2026",
+      "version_doi": "10.48443/9g4s-hq52",
+      "notice_timeline": [
+        {"source": "NEON_MAR30", "publication_date": "2026-03-30", "meaning": "Preannouncement expected summer (June) without a launch day"},
+        {"source": "NEON_JUN23", "publication_date": "2026-06-23", "effective_date_named": "2026-06-30", "meaning": "Future launch date and license version confirmed"},
+        {"source": "NEON_JUN30", "publication_date": "2026-06-30", "effective_date_confirmed": "2026-06-30", "meaning": "Download login/token and CC BY 4.0 implementation reported"}
+      ],
+      "publisher_current_license": "CC-BY-4.0",
+      "datacite_other_assertion": "CC0-1.0",
+      "previous_copy_requires_pre_change_acquisition_evidence": true,
+      "individual_acquisition_evidence": null,
+      "record_release_date_is_not_acquisition_date": true,
+      "metadata_visibility": "public_200",
+      "object_access": "authentication_or_api_token_required_anonymous_403",
+      "source_redistribution": "Current lawful copies have CC BY 4.0 conditions; old copies require proven acquisition time to rely on CC0. Separately assess residual rights relevant to the copy.",
+      "training_candidate": "No admission made. Identify actual lawfully obtained file and terms, authorized scope and attribution, and check any non-license constraints.",
+      "training_approved": false,
+      "output_approved": false,
+      "additional_scope": "Current data usage policy mentions privacy and other rights and identifies a separate sample-usage policy; general NEON website terms concern site material. Neither a public citation nor a product DOI establishes actual file access.",
+      "sources": ["NEON_MAR30", "NEON_JUN23", "NEON_JUN30", "NEON_PRIOR_COPY", "NEON_USAGE", "NEON_SITE_TERMS", "NEON_RELEASE", "NEON_DATACITE", "NEON_HARV", "CC_BY_4", "CC0_1"]
+    },
+    "WORLDCOVER": {
+      "case_id": "P08A-09",
+      "version": "v200",
+      "version_doi": "10.5281/zenodo.7254221",
+      "publisher_current_license": "CC-BY-4.0",
+      "metadata_visibility": "public_200",
+      "object_access": "N00E006 map anonymous HEAD 200 on AWS, viewer separately requires login, N00E006 InputQuality on the checked AWS path 404",
+      "map_head_status": 200,
+      "same_tile_input_quality_head_status": 404,
+      "viewer_login_applicable_to_aws": false,
+      "underlying_validation_reference_license_verified": false,
+      "source_redistribution": "Conditional on CC BY 4.0 for the licensed product and complying with the product citation instructions. Verify the actual copy, attribution and modification notices; do not extend the product license to independently issued reference assets.",
+      "training_candidate": "Publisher explicitly requires acknowledgement and citations for models using the product. Assess declared Map as prediction versus InputQuality versus independent validation labels. No training run, ground-reference admission or output review here.",
+      "training_approved": false,
+      "output_approved": false,
+      "sources": ["WC_OWNER", "WC_DATACITE", "WC_MAP", "WC_IQ", "WC_VITO_TERMS", "CC_BY_4"]
+    },
+    "FIGSHARE": {
+      "mapping_index": 98,
+      "version": 1,
+      "version_doi": "10.6084/m9.figshare.22951232.v1",
+      "datacite_other_assertion": "CC-BY-4.0",
+      "publisher_current_license": null,
+      "metadata_visibility": "version_api_200_public_HTML_403",
+      "object_access": "No additional Figshare object transfer requested; admitted access and file integrity remain unverified",
+      "registered_components": [{"id": 40688258, "kind": "index_raster"}, {"id": 40688306, "kind": "index_raster"}, {"id": 40692662, "kind": "associated_code"}],
+      "component_license_confirmed": false,
+      "source_redistribution": "DataCite declares CC BY 4.0 at release level, issuer's fixed version-API license is null. Keep provenance and resolve applicability for each raster and associated R code before clearance.",
+      "training_candidate": "No implication from public metadata, a DOI assertion, or platform guidance alone. Confirm intended raster scope, rights, scientific relevance and output policy for the actual files.",
+      "training_approved": false,
+      "output_approved": false,
+      "sources": ["FIG_ISSUER", "FIG_DATACITE", "FIG_PUBLIC", "FIG_TERMS", "FIG_GUIDE", "CC_BY_4"]
+    }
+  },
+  "scope_controls": {
+    "public_search_or_metadata_means_payload_permission": false,
+    "payload_access_means_redistribution_permission": false,
+    "attributed_reuse_under_license_means_training_approval": false,
+    "training_decision_means_output_release_approval": false,
+    "license_text_can_displace_independent_sources_or_noncovered_rights": false,
+    "future_full_review_requires": ["actual lawfully acquired copy and its release/link identity", "confirmed license text, effective date and rights coverage", "rights check at collection, file/third-party component and output levels", "external sharing/attribution and training decisions linked to evidence", "independent scientific review and the applicable gate decisions"]
+  },
+  "account_operations": 0,
+  "research_payload_requests": 0
+}

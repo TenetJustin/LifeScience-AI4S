@@ -1,0 +1,134 @@
+[
+  {
+    "source_id": "WATER-TRACERS-FREYBERG",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=High+frequency+measurements+stable+water+isotopes+precipitation+streamflow+von+Freyberg+Studer+Swiss+catchment&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=High+frequency+measurements+stable+water+isotopes+precipitation+streamflow+von+Freyberg+Studer+Swiss+catchment&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "定向水文书目请求返回 HTTP 429，改用已读的原实测研究和对应归档。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-SAMPLE-COVERAGE"
+    ]
+  },
+  {
+    "source_id": "WATER-NATURAL-OBSERVED",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=stable+water+isotopes+in+precipitation+and+streamflow+catchment+measured+uncertainty+data+Earth+System+Science+Data&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=stable+water+isotopes+in+precipitation+and+streamflow+catchment+measured+uncertainty+data+Earth+System+Science+Data&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1281,
+    "diagnostic": "",
+    "result": "检索提供 DOI，随后读取实际水文研究全文，未把索引当原始证据。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-ARCHIVE"
+    ]
+  },
+  {
+    "source_id": "LEAF-OPTICAL-SAME-UNIT",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=leaf+level+simultaneous+solar+induced+chlorophyll+fluorescence+photosynthetically+active+radiation+same+leaf+in+the+field+diurnal+photosynthesis+natural+light+downwelling+measurements&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=leaf+level+simultaneous+solar+induced+chlorophyll+fluorescence+photosynthetically+active+radiation+same+leaf+in+the+field+diurnal+photosynthesis+natural+light+downwelling+measurements&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1276,
+    "diagnostic": "",
+    "result": "定向书目定位历史原研究，后另取带同叶实测说明的扫描 PDF。",
+    "substitute_anchor_ids": [
+      "MANGROVE-SAME-READING"
+    ]
+  },
+  {
+    "source_id": "IAEA-NATURAL-WATER",
+    "request_url": "https://www.iaea.org/services/networks/gnip",
+    "effective_url": "https://www.iaea.org/services/networks/gnip",
+    "http_status": 200,
+    "bytes": 67817,
+    "diagnostic": "",
+    "result": "IAEA GNIP 入口可读，不能单独证明特定研究的实测覆盖或样本粒度。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-REFERENCE-SCALE"
+    ]
+  },
+  {
+    "source_id": "WATER-ISOTOPES-HESS",
+    "request_url": "https://hess.copernicus.org/articles/23/4367/2019/",
+    "effective_url": "https://hess.copernicus.org/articles/23/4367/2019/",
+    "http_status": 200,
+    "bytes": 315620,
+    "diagnostic": "",
+    "result": "与入选 PDF 同 DOI 的出版页面可读，使用 PDF 作为原文定位，未重复计。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-PRECISION"
+    ]
+  },
+  {
+    "source_id": "WATER-ISOTOPES-EURASIA",
+    "request_url": "https://essd.copernicus.org/articles/16/1543/2024/",
+    "effective_url": "https://essd.copernicus.org/articles/16/1543/2024/",
+    "http_status": 200,
+    "bytes": 269729,
+    "diagnostic": "",
+    "result": "不同自然降水数据论文可读，未混合研究范围或认定同一观测资产。",
+    "substitute_anchor_ids": [
+      "ESSD-WATER-SAMPLE-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "LIGHT-MANGROVE-REVISION",
+    "request_url": "https://doi.org/10.5962/p.398712",
+    "effective_url": "https://www.biodiversitylibrary.org/part/398712",
+    "http_status": 200,
+    "bytes": 25526,
+    "diagnostic": "",
+    "result": "DOI 跳到 BHL 题录，科学配对证据取其同源原始扫描。",
+    "substitute_anchor_ids": [
+      "MANGROVE-STUDY-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "LIGHT-CANOPY-RS",
+    "request_url": "https://www.mdpi.com/2072-4292/9/9/911",
+    "effective_url": "https://www.mdpi.com/2072-4292/9/9/911",
+    "http_status": 200,
+    "bytes": 1048926,
+    "diagnostic": "",
+    "result": "另一冠层光学论文可读，不能证明逐叶同对象配对。",
+    "substitute_anchor_ids": [
+      "MANGROVE-SAME-LEAF"
+    ]
+  },
+  {
+    "source_id": "LIGHT-MANGROVE-PUBLISHER-PAGE",
+    "request_url": "https://www.biodiversitylibrary.org/page/63700376",
+    "effective_url": "https://www.biodiversitylibrary.org/page/63700376",
+    "http_status": 200,
+    "bytes": 465493,
+    "diagnostic": "",
+    "result": "BHL 查看器可读，直接引用同版论文 PDF 原页。",
+    "substitute_anchor_ids": [
+      "MANGROVE-POINTS-AGGREGATED"
+    ]
+  },
+  {
+    "source_id": "WATER-IAEA-STANDARDS",
+    "request_url": "https://www.iaea.org/services/reference-materials/standards-for-stable-isotopic-ratio-measurements",
+    "effective_url": "https://www.iaea.org/services/reference-materials/standards-for-stable-isotopic-ratio-measurements",
+    "http_status": 404,
+    "bytes": 46713,
+    "diagnostic": "",
+    "result": "IAEA 标准入口 HTTP 404，实际试例直接引用原论文报告的 VSMOW。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-REFERENCE-SCALE"
+    ]
+  },
+  {
+    "source_id": "WATER-IAEA-VSMOW",
+    "request_url": "https://nucleus.iaea.org/rpst/ReferenceProducts/ReferenceMaterials/Stable_Isotopes/2H18O/IAEA-VSMOW2/index.htm",
+    "effective_url": "https://analytical-reference-materials.iaea.org/",
+    "http_status": 200,
+    "bytes": 22479,
+    "diagnostic": "",
+    "result": "IAEA 参考材料入口响应有正文，原研究使用的度量尺度改引原论文直接说明。",
+    "substitute_anchor_ids": [
+      "HESS-WATER-REFERENCE-SCALE"
+    ]
+  }
+]

@@ -162,3 +162,9 @@
 [单位修复的独立黑盒记录](../11_validation/audit_reports/quantity_semantic_recheck_next/verification.json) · [发行和原始链接抽查](../11_validation/audit_reports/dataset_identity_review_next/source_receipts.json) · [内部关键设计决定](../13_deliverables/report/design_decisions/index.json)
 
 [第 91 条自然动物调查原证](../02_taxonomy/science_review/g2_batch23/source_receipts.json) · [第三十八批普通物性与食品观察](../01_research/phase_05/specialist_batch38/evidence_receipts.json) · [第三十九批自然植物视野和野外表型](../01_research/phase_05/specialist_batch39/evidence_receipts.json)
+
+## 过程证据、字段论证与用途权利
+
+[Codex 固定执行日志及工具索引](../12_logs/process_review/codex_operations/verification.json) · [GPT 研究与原证线索](../12_logs/process_review/gpt_and_leads/verification.json) · [校验与纠错复跑](../12_logs/process_review/quality_and_corrections/replay_receipt.json) · [字段证据抽查](../11_validation/audit_reports/field_claim_review_next/verification.json) · [同版分发权利原证](../11_validation/audit_reports/rights_scope_independent_next/source_receipts.json)
+
+[第 90 条群落与互作原证](../02_taxonomy/science_review/g2_batch24/source_receipts.json) · [第四十批水文与同叶自然观测](../01_research/phase_05/specialist_batch40/evidence_receipts.json) · [第四十一批正常观察与表皮计数](../01_research/phase_05/specialist_batch41/evidence_receipts.json)

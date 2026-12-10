@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 37.5%（96/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 39.8%（102/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -217,3 +217,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 14.21 部分完成。P14-R13 的研究校验接入 M1 可选入口，覆盖原 11 个量纲、计数、换算和区间漏检，保留默认行为。独立黑盒验证通过 80 项，另补区间单独出现以及已验证证据里的精确小数回查。专业单位、正式发布验证和其他修复事项仍待。14.12 部分完成，分别核对 WorldCover、NEON 与 AnimalTraits 的实际题录标识、分发入口和许可字段。16.15 已将确切项目决策、证据、候选和开放关卡的差异组织为可回查的内部索引。 [单位修复](11_validation/audit_reports/quantity_repair_candidate_next/README.md) · [独立复跑](11_validation/audit_reports/quantity_semantic_recheck_next/README.md) · [标识核验](11_validation/audit_reports/dataset_identity_review_next/README.md) · [设计决策](13_deliverables/report/design_decisions/README.md)
 
 第 91 条的自然物种分布关系保持有条件的同范围候选。实际出现、受调查事件限定的未检出、无调查、覆盖未知和派生预测分别保留。Phase 05 新增 5 项范围证据，累计 220、余 229。正式类型准入为 0，G2 保持开放。 [第 91 条复核](02_taxonomy/science_review/g2_batch23/README.md) · [第 38 批](01_research/phase_05/specialist_batch38/README.md) · [第 39 批](01_research/phase_05/specialist_batch39/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch39.json)
+
+## 研究过程、字段依据及使用权复核
+
+15.01–15.04、15.07 与 15.08 通过当前固定基线的过程复盘验收。GPT 研究过程、线索到官方原证、Codex 执行与实际工具角色、程序化校验与纠错已经分别归档和复跑。86 个日志对象和 126 条任务日志引用保留 Git 追溯。报告列实际方法、错误和修正，未测的效率或全库准确率不作估算。 [GPT 研究](12_logs/process_review/gpt_and_leads/15.01_gpt_research.md) · [线索发现](12_logs/process_review/gpt_and_leads/15.04_lead_discovery.md) · [Codex 执行](12_logs/process_review/codex_operations/15.02.md) · [工具方法](12_logs/process_review/codex_operations/15.03.md) · [核验作用](12_logs/process_review/quality_and_corrections/15.07_programmatic_verification.md) · [纠错案例](12_logs/process_review/quality_and_corrections/15.08_corrections.md)
+
+14.14 与 14.16 部分完成。字段语义复核覆盖 WorldCover 组件范围、AnimalTraits 论文与发行及 NEON/BBS 题录角色。NEON 同版登记许可差异和政策时间、WorldCover 模型引用要求及 Figshare 组件权利分别登记。真实内容、许可作用域及正式全库复核仍待证。 [字段证据](11_validation/audit_reports/field_claim_review_next/README.md) · [权利证据](11_validation/audit_reports/rights_scope_independent_next/README.md)
+
+第 90 条保留群落结构和物种互作的局部条件候选，群落时序、共现、直接观测及代理推断分别保存。Phase 05 新增 4 项范围证据，累计 224、余 225。正式类型准入仍为 0，G2 继续开放。 [第 90 条证据](02_taxonomy/science_review/g2_batch24/README.md) · [第 40 批](01_research/phase_05/specialist_batch40/README.md) · [第 41 批](01_research/phase_05/specialist_batch41/README.md) · [跨批去重](11_validation/audit_reports/g2_scope_coverage_batch41.json)
