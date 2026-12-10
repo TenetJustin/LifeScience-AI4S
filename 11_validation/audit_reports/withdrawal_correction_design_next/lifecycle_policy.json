@@ -1,0 +1,59 @@
+{
+  "policy_version": "0.1.0-draft",
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "task_id": "11.12",
+  "scope": "open_literature_ecological_assets_files_public_metadata",
+  "subject_key": ["record_kind", "record_id", "release_id"],
+  "notice_required": ["notice_id", "notice_type", "target", "scope", "authority_id", "verified", "notice_uri", "source_evidence_id", "observed_at", "effective_at"],
+  "notice_types": {
+    "article_retraction": {
+      "target_kind": "publication",
+      "scope_kinds": ["whole"],
+      "record_action": "mark_article_retracted_and_retain_public_notice",
+      "routes": {"relies_on_claim": "hold_scientific_assertion", "uses_payload": "review_claim_support", "citation_only": "notify_reference_warning"},
+      "evidence": ["COPE-RETRACT", "CR-REGISTER", "CR-RETRACTION-WATCH"]
+    },
+    "article_expression_of_concern": {
+      "target_kind": "publication",
+      "scope_kinds": ["whole"],
+      "record_action": "show_editorial_concern_pending_review",
+      "routes": {"relies_on_claim": "review_claim_support", "citation_only": "notify_reference_warning"},
+      "evidence": ["COPE-RETRACT", "CR-REGISTER"]
+    },
+    "data_withdrawal": {
+      "target_kind": "dataset",
+      "scope_kinds": ["whole", "component"],
+      "record_action": "block_affected_payload_and_retain_tombstone",
+      "routes": {"uses_payload": "hold_payload_use", "relies_on_claim": "hold_scientific_assertion", "uses_metadata": "notify_metadata_status_change", "citation_only": "notify_reference_warning"},
+      "evidence": ["DC-TOMB", "DC-DOI-STATES", "W3C-PROVO"]
+    },
+    "data_payload_correction": {
+      "target_kind": "dataset",
+      "scope_kinds": ["whole", "component"],
+      "record_action": "hold_affected_payload_pending_versioned_correction",
+      "routes": {"uses_payload": "hold_recompute", "relies_on_claim": "hold_scientific_assertion", "uses_metadata": "notify_metadata_status_change"},
+      "evidence": ["DC-TOMB", "DC-REL-47", "W3C-PROVO"]
+    },
+    "data_metadata_correction": {
+      "target_kind": "dataset",
+      "scope_kinds": ["metadata"],
+      "record_action": "review_affected_metadata_without_payload_change",
+      "routes": {"uses_metadata": "review_metadata_dependents"},
+      "evidence": ["DC-REL-47", "W3C-PROVO"]
+    }
+  },
+  "propagated_holds": ["hold_scientific_assertion", "hold_payload_use", "hold_recompute"],
+  "review_reason_on_unknown_relationship": "review_impact_without_propagating_block",
+  "tombstone_minimum": ["stable_identifier", "record_title", "version", "scope", "public_reason", "notice_uri", "event_dates"],
+  "retention_rules": {
+    "publication": "Retain the independently identified article and openly locatable editorial status. Citation for research on the retraction remains distinguishable from asserting the withdrawn claims.",
+    "dataset_or_component": "Keep the original stable identifier and a public tombstone or scoped withdrawal marker as appropriate. Preserve authorized provenance, inventory and historical decision links without exposing affected bytes.",
+    "corrections": "Preserve previous metadata or release identity and any reviewed fixed replacement as separate provenance. Do not substitute it in existing consumers or reopen withdrawn actions automatically.",
+    "deposits_and_access": "DOI lookup, discovery status, repository updates and actual access checks are separate observations."
+  },
+  "qualification": {
+    "unknown_relationship": "Explicit uncertain edges create review tasks only. Do not infer a same asset, reinstatement or newly permitted use.",
+    "authority": "Resolve notice scope and responsible issuing body from primary evidence. Indexes can locate a notice but do not replace the steward/editor decision.",
+    "downstream": "Record reindexing, suppression, reassessment, recipient and delivery status. Aggregate only covered derived artifacts and authorized actions. Follow uncertain lineage with investigation."
+  }
+}

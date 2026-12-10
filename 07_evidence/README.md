@@ -86,3 +86,9 @@
 [临床与生态多模态原证](../11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json) · [权威科学实体标识](../11_validation/audit_reports/scientific_identity_design_next/identity_sources.json) · [机器字典与 Schema 复验](../11_validation/audit_reports/machine_dictionary_release_next/verification.json) · [文件完整性原始规范](../11_validation/audit_reports/file_integrity_design_next/source_receipts.json)
 
 [S05 诊断与队列原证](../02_taxonomy/science_review/g2_batch10/source_receipts.json) · [RAM 与 TRY 发布证据](../11_validation/audit_reports/g2_asset_identity_batch10/source_receipts.json) · [第十二批农业候选原证](../01_research/phase_05/specialist_batch12/evidence_receipts.json) · [第十三批临床候选原证](../01_research/phase_05/specialist_batch13/evidence_receipts.json)
+
+## 质量机制与候选映射复核
+
+[缺失异常重复原证](../11_validation/audit_reports/record_quality_design_next/source_receipts.json) · [版本及增量原证](../11_validation/audit_reports/release_delta_design_next/source_receipts.json) · [撤回及更正原证](../11_validation/audit_reports/withdrawal_correction_design_next/source_receipts.json) · [模型与需求映射原证](../11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json) · [S04 跨动物比较原证](../02_taxonomy/science_review/g2_batch11/source_receipts.json) · [GeoLifeCLEF 与 USDA SR Legacy 发布证据](../11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json)
+
+[第十四批农业候选原证](../01_research/phase_05/specialist_batch14/evidence_receipts.json) · [第十五批宏生态候选原证](../01_research/phase_05/specialist_batch15/evidence_receipts.json)

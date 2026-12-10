@@ -1,0 +1,36 @@
+{
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "input_registry_sha256": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+  "reviewed_rows": 9,
+  "sources": 14,
+  "anchor_count": 22,
+  "by_domain_and_evidence_state": {
+    "A08": {
+      "focused_scope_candidate": 8,
+      "limited_evidence_pending": 1
+    }
+  },
+  "disposition_changes": [
+    {
+      "demand_id": "DREQ-0398",
+      "prior": "independent_data_type_candidate",
+      "proposed": "split_by_observation_unit_or_evidence"
+    },
+    {
+      "demand_id": "DREQ-0419",
+      "prior": "independent_data_type_candidate",
+      "proposed": "split_by_observation_unit_or_evidence"
+    }
+  ],
+  "pending_evidence": [
+    "DREQ-0425"
+  ],
+  "rejected_source_attempts": 23,
+  "task_evidence_coverage": {
+    "05.02_observation_units_and_context": 9,
+    "05.11_evaluation_units_and_partition_conditions": 9
+  },
+  "formal_admissions": 0,
+  "g2": "open",
+  "status": "structure_ids_receipts_cross_references_verified"
+}

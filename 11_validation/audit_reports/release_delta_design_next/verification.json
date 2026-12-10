@@ -1,0 +1,62 @@
+{
+  "verified_source_receipts": 4,
+  "synthetic_checks": 14,
+  "cases": {
+    "add_remove_replace": {
+      "status": "manifest_update_ready",
+      "file_verification": "pending_release_scoped_fixity",
+      "counts": {
+        "add": 1,
+        "remove": 1,
+        "replace": 1
+      }
+    },
+    "idempotent_retry": {
+      "status": "already_applied"
+    },
+    "stale_current_pointer": {
+      "status": "stale_base_release"
+    },
+    "unexpected_base_content": {
+      "status": "base_manifest_mismatch"
+    },
+    "unexpected_target_content": {
+      "status": "target_manifest_mismatch"
+    },
+    "cross_asset": {
+      "status": "asset_mismatch"
+    },
+    "target_version_mismatch": {
+      "status": "target_release_mismatch"
+    },
+    "same_id_changed_content": {
+      "status": "mutated_release_identity"
+    },
+    "series_membership_alone": {
+      "status": "predecessor_unverified"
+    },
+    "omitted_removal": {
+      "status": "delta_operations_mismatch"
+    },
+    "repeated_replace": {
+      "status": "delta_operations_mismatch"
+    },
+    "unsafe_logical_path": {
+      "status": "manifest_invalid_or_incomplete"
+    },
+    "incomplete_file_fixity": {
+      "status": "manifest_invalid_or_incomplete"
+    },
+    "metadata_only_release": {
+      "status": "manifest_update_ready",
+      "file_verification": "pending_release_scoped_fixity",
+      "counts": {
+        "add": 0,
+        "remove": 0,
+        "replace": 0
+      }
+    }
+  },
+  "real_asset_files_read": 0,
+  "registry_changes": 0
+}

@@ -11,3 +11,5 @@
 映射复核先应用补充裁决，原 227 项包含条件同范围 202、候选较广 10、候选较窄 9、候选重叠 4、未决 2。三个综合辅助类按各轨跨一级判据保留为重叠候选。新增放射生物学第 228 项只含细胞、组织层的直接生物响应。关系适用性还需独立正例、近邻反例、祖先范围及资产发布边界。 [科学审查接收](../../11_validation/audit_reports/governance/README.md)
 
 重建时从 GitHub PR #2 获取评论 JSON，运行 `python -B 09_scripts/governance/import_m1_science.py PR2_COMMENTS.json`。原始评论号和正文摘要可按 [证据登记](../../07_evidence/governance/m1_science_intake.json) 对照。历史分类和研究资产保存在原路径。
+
+S04、S05、S06、S18 与 6 个专业案例通过联合预览，逐条回放固定层字段并报告受影响祖先范围。正式路径条件继续按 G2 科学验收。 [候选边界预览](combined_scoped_preview/README.md)

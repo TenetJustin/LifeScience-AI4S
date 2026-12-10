@@ -1,0 +1,274 @@
+[
+  {
+    "source_id": "NASS-HORT",
+    "request_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Horticultural_Specialties/",
+    "http_status": 404,
+    "effective_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Horticultural_Specialties/",
+    "bytes": 34848,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "NASS-HORT-AREA"
+    ]
+  },
+  {
+    "source_id": "USDA-ARMS",
+    "request_url": "https://www.ers.usda.gov/data-products/arms-farm-financial-and-management-data/",
+    "http_status": 404,
+    "effective_url": "https://www.ers.usda.gov/data-products/arms-farm-financial-and-management-data/",
+    "bytes": 29814,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "ARMS-PHASES"
+    ]
+  },
+  {
+    "source_id": "NEON-EVENTS-1",
+    "http_status": 200,
+    "result": "候选产品名与环境事件不符，元数据核对后排除。",
+    "substitute_anchor_ids": [
+      "NEON-EVENT-TIME"
+    ]
+  },
+  {
+    "source_id": "EURLEX-FOREST-ID",
+    "request_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31999L0105",
+    "http_status": 202,
+    "effective_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31999L0105",
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "HTTP 202，无正文。以英国官方留存的同版欧盟公报 PDF 替代。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "FAO-MCPD-NAV",
+    "request_url": "https://www.genesys-pgr.org/content/mcpd",
+    "http_status": 200,
+    "effective_url": "https://www.genesys-pgr.org/content/mcpd",
+    "bytes": 213458,
+    "diagnostic": "",
+    "result": "HTTP 200，仅为目录或导航；本轮通过更直接的具体原文支持范围。",
+    "substitute_anchor_ids": [
+      "MIAPPE-PASSPORT"
+    ]
+  },
+  {
+    "source_id": "USFS-FIA-DATAMART",
+    "request_url": "https://apps.fs.usda.gov/fia/datamart/datamart.html",
+    "http_status": 200,
+    "effective_url": "https://apps.fs.usda.gov/fia/datamart/datamart.html",
+    "bytes": 752,
+    "diagnostic": "",
+    "result": "HTTP 200，仅为目录或导航；本轮通过更直接的具体原文支持范围。",
+    "substitute_anchor_ids": [
+      "NEON-VEGTREE"
+    ]
+  },
+  {
+    "source_id": "USFS-FIA-P2",
+    "request_url": "https://www.fia.fs.usda.gov/library/database-documentation/current/ver900/FIADB%20User%20Guide%20P2_9.0.pdf",
+    "http_status": null,
+    "effective_url": "https://www.fia.fs.usda.gov/library/database-documentation/current/ver900/FIADB%20User%20Guide%20P2_9.0.pdf",
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "代理未取得源站 HTTP 响应。",
+    "substitute_anchor_ids": [
+      "NEON-VEGTREE"
+    ]
+  },
+  {
+    "source_id": "USFS-FIA-GUIDE",
+    "request_url": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr245.pdf",
+    "http_status": 403,
+    "effective_url": "https://www.fs.usda.gov/rm/pubs/rmrs_gtr245.pdf",
+    "bytes": 1484,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围验证。",
+    "substitute_anchor_ids": [
+      "NEON-VEGTREE"
+    ]
+  },
+  {
+    "source_id": "USFS-FIA-GUIDE-DOI",
+    "request_url": "https://doi.org/10.2737/RMRS-GTR-245",
+    "http_status": 403,
+    "effective_url": "https://research.fs.usda.gov/treesearch/37446",
+    "bytes": 1484,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围验证。",
+    "substitute_anchor_ids": [
+      "NEON-VEGTREE"
+    ]
+  },
+  {
+    "source_id": "UK-FOREST-MATERIAL",
+    "request_url": "https://www.gov.uk/guidance/forest-reproductive-material",
+    "http_status": 404,
+    "effective_url": "https://www.gov.uk/guidance/forest-reproductive-material",
+    "bytes": 52491,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "UK-FOREST-LEGAL",
+    "request_url": "https://www.legislation.gov.uk/eudr/1999/105/contents",
+    "http_status": 200,
+    "effective_url": "https://www.legislation.gov.uk/eudr/1999/105/contents/adopted",
+    "bytes": 21958,
+    "diagnostic": "",
+    "result": "HTTP 200，仅为目录或导航；本轮通过更直接的具体原文支持范围。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "OECD-FOREST-SCHEME",
+    "request_url": "https://www.oecd.org/en/about/programmes/oecd-forest-seed-and-plant-scheme.html",
+    "http_status": 404,
+    "effective_url": "https://www.oecd.org/en/about/programmes/oecd-forest-seed-and-plant-scheme.html",
+    "bytes": 1227016,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "FAO-MCPD-FINDER",
+    "request_url": "https://cropgenebank.sgrp.cgiar.org/index.php?option=com_content&view=article&id=65&Itemid=198",
+    "http_status": null,
+    "effective_url": "https://cropgenebank.sgrp.cgiar.org/index.php?option=com_content&view=article&id=65&Itemid=198",
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "代理未取得源站 HTTP 响应。",
+    "substitute_anchor_ids": [
+      "MIAPPE-PASSPORT"
+    ]
+  },
+  {
+    "source_id": "UK-FOREST-ARTICLE2",
+    "request_url": "https://www.legislation.gov.uk/eudr/1999/105/article/2/adopted",
+    "http_status": 200,
+    "effective_url": "https://www.legislation.gov.uk/eudr/1999/105/article/2/adopted",
+    "bytes": 22543,
+    "diagnostic": "",
+    "result": "HTTP 200，仅为目录或导航；本轮通过更直接的具体原文支持范围。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "UK-FOREST-ARTICLE13",
+    "request_url": "https://www.legislation.gov.uk/eudr/1999/105/article/13/adopted",
+    "http_status": 200,
+    "effective_url": "https://www.legislation.gov.uk/eudr/1999/105/article/13/adopted",
+    "bytes": 22544,
+    "diagnostic": "",
+    "result": "HTTP 200，仅为目录或导航；本轮通过更直接的具体原文支持范围。",
+    "substitute_anchor_ids": [
+      "FOREST-CERTIFICATE"
+    ]
+  },
+  {
+    "source_id": "OECD-FOREST-SCHEME-ALT",
+    "request_url": "https://www.oecd.org/en/topics/sub-issues/forest-seeds-and-plants.html",
+    "http_status": 404,
+    "effective_url": "https://www.oecd.org/en/topics/sub-issues/forest-seeds-and-plants.html",
+    "bytes": 1227016,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "FOREST-ORIGIN"
+    ]
+  },
+  {
+    "source_id": "FAO-MCPD-DIRECT",
+    "request_url": "https://www.fao.org/plant-treaty/tools/toolbox-for-sustainable-use/details/en/c/1071002/",
+    "http_status": 404,
+    "effective_url": "https://www.fao.org/plant-treaty/tools/toolbox-for-sustainable-use/details/en/c/1071002/",
+    "bytes": 58991,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "MIAPPE-PASSPORT"
+    ]
+  },
+  {
+    "source_id": "USFS-FIA-OPEN",
+    "request_url": "https://research.fs.usda.gov/treesearch/37446",
+    "http_status": 403,
+    "effective_url": "https://research.fs.usda.gov/treesearch/37446",
+    "bytes": 1484,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用于范围验证。",
+    "substitute_anchor_ids": [
+      "NEON-VEGTREE"
+    ]
+  },
+  {
+    "source_id": "FEED-COMP-DB",
+    "request_url": "https://animalnutrition.org/feed-composition-database/",
+    "http_status": 404,
+    "effective_url": "https://animalnutrition.org/feed-composition-database/",
+    "bytes": 18264,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "FORAGE-ANALYSIS"
+    ]
+  },
+  {
+    "source_id": "FEEDIPEDIA-TERMS",
+    "request_url": "https://www.feedipedia.org/content/technical-terms",
+    "http_status": 404,
+    "effective_url": "https://www.feedipedia.org/content/technical-terms",
+    "bytes": 23598,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求地址未提供文档。",
+    "substitute_anchor_ids": [
+      "FORAGE-ANALYSIS"
+    ]
+  },
+  {
+    "source_id": "ANIMAL-WELFARE-MEASURE",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10186071/",
+    "http_status": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10186071/",
+    "bytes": 1948999,
+    "diagnostic": "",
+    "result": "HTTP 200，核对后仍未找到与牧草批次同窗口的独立摄入记录。",
+    "substitute_anchor_ids": [
+      "FORAGE-ANALYSIS"
+    ]
+  },
+  {
+    "source_id": "FAO-MCPD-V21",
+    "request_url": "https://hdl.handle.net/10568/69166",
+    "http_status": 200,
+    "effective_url": "https://cgspace.cgiar.org/items/e2aab885-8e08-4a0a-86eb-4494974c5199",
+    "bytes": 60433,
+    "diagnostic": "curl: (28) Operation timed out after 14605 milliseconds with 60433 out of 352245 bytes received",
+    "result": "文献入口获得题录但响应超时不完整。",
+    "substitute_anchor_ids": [
+      "MCPD-ACCESSION"
+    ]
+  },
+  {
+    "source_id": "FAO-MCPD-V21-PDF",
+    "request_url": "https://cgspace.cgiar.org/bitstreams/7947d48c-5cf1-4164-8c61-fa276d658463/download",
+    "http_status": 200,
+    "effective_url": "https://cgspace.cgiar.org/server/api/core/bitstreams/7947d48c-5cf1-4164-8c61-fa276d658463/content",
+    "bytes": 89135,
+    "diagnostic": "curl: (28) Operation timed out after 14018 milliseconds with 89135 out of 111557 bytes received",
+    "result": "首次 PDF 传输超时不完整，延长正常公开请求时间后取得原件。",
+    "substitute_anchor_ids": [
+      "MCPD-ACCESSION"
+    ]
+  }
+]

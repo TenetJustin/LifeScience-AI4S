@@ -1,0 +1,50 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "scope": "public_document_metadata_and_headers_only",
+  "cases": {
+    "P03-18": {
+      "asset": "GeoLifeCLEF 2024",
+      "release_identity": "主办方 2024 竞赛主题及官方所链公开 share，不以目录时间推断发行版号。",
+      "specific_data_doi": null,
+      "scientific_boundary": "PO 训练文件为机会式植物出现记录，未记录某物种不能据此视作不存在；PA 调查以样方多标签出现信息支持模型评测。遥感与环境变量属于输入。",
+      "actual_listed_files": [
+        {"role":"presence_only_training","file":"/PresenceOnlyOccurrences/GLC24-PO-metadata-train.csv","listed_bytes":502022409},
+        {"role":"presence_absence_training","file":"/PresenceAbsenceSurveys/GLC24-PA-metadata-train.csv","listed_bytes":97677806},
+        {"role":"presence_absence_test","file":"/PresenceAbsenceSurveys/GLC24-PA-metadata-test.csv","listed_bytes":275277}
+      ],
+      "organiser_text_paths": [
+        "PresenceOnlyOccurences/GLC24_PO_metadata_train.csv",
+        "PresenceAbsenceSurveys/GLC24_PA_metadata_train.csv"
+      ],
+      "competition_platform": "Kaggle 竞赛数据清单匿名 GET 返回 401",
+      "access_verified_scope": "Pl@ntNet 官方分享页及目录元数据可读，文件内容及实际权限范围未核。",
+      "dataset_license": null,
+      "related_toolkit_license": "MIT",
+      "published_checksum": null,
+      "candidate_a": "A10.04.02",
+      "candidate_e": "E06.03.01.02",
+      "standalone_occurrence_candidate_a": "A06.03.03",
+      "standalone_occurrence_candidate_e": "E02.02.01.03",
+      "standalone_occurrence_release": null
+    },
+    "P03-23": {
+      "asset": "USDA FoodData Central SR Legacy final",
+      "edition_month": "2018-04",
+      "official_rights": "CC0-1.0",
+      "scientific_unit": "食品描述编号与营养素编号组合，对每 100 克可食部给出含量并区分分析、计算、插补等来源。",
+      "interpretive_scope": "食品成分为主要科学内容，人体摄入、暴露和健康结局只是潜在应用关系。",
+      "distributions": [
+        {"format":"JSON ZIP","file":"FoodData_Central_sr_legacy_food_json_2018-04.zip","head_bytes":13456312},
+        {"format":"CSV ZIP","file":"FoodData_Central_sr_legacy_food_csv_2018-04.zip","head_bytes":6074592}
+      ],
+      "content_hash_verified": false,
+      "actual_file_rows_verified": false,
+      "candidate_a": "A14.01.01",
+      "candidate_e": "E04.06.01.01"
+    }
+  },
+  "full_data_payload_downloaded": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

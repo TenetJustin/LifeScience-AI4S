@@ -1291,10 +1291,15 @@
       "title": "建立 AI 模型—科学问题—数据需求映射表",
       "owner": "GPT + Codex",
       "phase": "04",
-      "status": "planned",
+      "status": "partial",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/phase04_mapping_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/phase04_mapping_next/README.md",
+        "11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json",
+        "11_validation/audit_reports/phase04_mapping_next/verification.json",
+        "11_validation/audit_reports/phase04_mapping_next/negative_verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2511,10 +2516,14 @@
       "title": "设计缺失、异常及重复数据检测机制",
       "owner": "Codex",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/record_quality_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/record_quality_design_next/README.md",
+        "11_validation/audit_reports/record_quality_design_next/source_receipts.json",
+        "11_validation/audit_reports/record_quality_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2592,10 +2601,14 @@
       "title": "设计数据集版本追踪与增量更新机制",
       "owner": "Codex",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/release_delta_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/release_delta_design_next/README.md",
+        "11_validation/audit_reports/release_delta_design_next/source_receipts.json",
+        "11_validation/audit_reports/release_delta_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -2603,10 +2616,15 @@
       "title": "设计数据撤回、论文撤稿及错误更正处理机制",
       "owner": "GPT + Codex",
       "phase": "11",
-      "status": "planned",
+      "status": "completed",
       "depends_on": [],
-      "execution_log": null,
-      "outputs": [],
+      "execution_log": "11_validation/audit_reports/withdrawal_correction_design_next/README.md",
+      "outputs": [
+        "11_validation/audit_reports/withdrawal_correction_design_next/README.md",
+        "11_validation/audit_reports/withdrawal_correction_design_next/lifecycle_policy.json",
+        "11_validation/audit_reports/withdrawal_correction_design_next/source_receipts.json",
+        "11_validation/audit_reports/withdrawal_correction_design_next/verification.json"
+      ],
       "evidence_ids": []
     },
     {
@@ -3741,7 +3759,9 @@
         "02_taxonomy/science_review/mapping_proposals.jsonl",
         "02_taxonomy/science_review/g2_batch8/verification.json",
         "02_taxonomy/science_review/g2_batch9/verification.json",
-        "02_taxonomy/science_review/g2_batch10/verification.json"
+        "02_taxonomy/science_review/g2_batch10/verification.json",
+        "02_taxonomy/science_review/g2_batch11/verification.json",
+        "02_taxonomy/science_review/combined_scoped_preview/verification.json"
       ]
     },
     {
@@ -3753,7 +3773,8 @@
         "07_evidence/governance/source_rechecks.json",
         "11_validation/audit_reports/g2_asset_identity_batch8/verification.json",
         "11_validation/audit_reports/g2_asset_identity_batch9/verification.json",
-        "11_validation/audit_reports/g2_asset_identity_batch10/verification.json"
+        "11_validation/audit_reports/g2_asset_identity_batch10/verification.json",
+        "11_validation/audit_reports/g2_asset_identity_batch11/verification.json"
       ]
     },
     {
@@ -3767,7 +3788,8 @@
         "11_validation/audit_reports/g2_type_intake_batch7/review.json",
         "11_validation/audit_reports/g2_scope_coverage_batch9.json",
         "11_validation/audit_reports/g2_scope_coverage_batch11.json",
-        "11_validation/audit_reports/g2_scope_coverage_batch13.json"
+        "11_validation/audit_reports/g2_scope_coverage_batch13.json",
+        "11_validation/audit_reports/g2_scope_coverage_batch15.json"
       ]
     },
     {
@@ -3968,6 +3990,20 @@
       "new_phase05_scope_reviews": 14,
       "phase05_remaining_scope_reviews": 340,
       "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch13.json"
+    },
+    "sixth_goal_continuation": {
+      "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+      "completed_task_ids": ["11.04", "11.11", "11.12"],
+      "partial_model_mapping": "11_validation/audit_reports/phase04_mapping_next/verification.json",
+      "record_quality": "11_validation/audit_reports/record_quality_design_next/verification.json",
+      "release_delta": "11_validation/audit_reports/release_delta_design_next/verification.json",
+      "withdrawal_correction": "11_validation/audit_reports/withdrawal_correction_design_next/verification.json",
+      "g2_boundary_review": "02_taxonomy/science_review/g2_batch11/verification.json",
+      "combined_boundary_preview": "02_taxonomy/science_review/combined_scoped_preview/verification.json",
+      "g2_asset_identity": "11_validation/audit_reports/g2_asset_identity_batch11/verification.json",
+      "new_phase05_scope_reviews": 17,
+      "phase05_remaining_scope_reviews": 323,
+      "scope_coverage": "11_validation/audit_reports/g2_scope_coverage_batch15.json"
     }
   }
 }

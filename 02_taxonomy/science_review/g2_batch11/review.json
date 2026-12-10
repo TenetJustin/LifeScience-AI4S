@@ -1,0 +1,110 @@
+{
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S04",
+  "recommended_resolution": "resolve_single_major_clade_exclusion_ambiguity_in_candidate_when_patch_applied",
+  "patch": "proposed_edits.json",
+  "prior_work": "g2_batch1 的 AnimalTraits 复判保留；本批采用 AnAge、GBIF、EltonTraits 及两篇原论文，对独立覆盖和科学比较补充反例。",
+  "candidate_mappings": [
+    {"row": 54, "pair": ["A05.02.01", "E01.07.04.01"], "status": "conditional_same_scope"},
+    {"row": 56, "pair": ["A05.02.03", "E01.07.04.03"], "status": null},
+    {"row": 58, "pair": ["A05.03.02", "E01.07.05.02"], "status": "conditional_same_scope"}
+  ],
+  "scope_rules": [
+    "署名对象优先判定科学主交付，描述性整编、可用于比较、直接科学比较、纯分类名称与模型能力评测分开。",
+    "跨动物类群综合要求实际覆盖脊椎与无脊椎动物、共享明确生命功能主题。其他生物界的记录不从母包直接覆盖；有证据定位的动物组件可以单独形成候选范围。",
+    "有明确比较对象、可追溯结果和生物功能问题时，同一大类群内部的多物种研究可纳入比较类别。模型承担推断科学关系时按科学主交付识别。",
+    "组件描述、注册集合、论文结论和载荷分别核验。猜测或可疑链接不替代实际证据。"
+  ],
+  "cases": [
+    {
+      "id": "S04-ALERSTAM-AVES-COMPARISON",
+      "kind": "published_primary_scope",
+      "source_ids": ["ALERSTAM_PLOS", "ALERSTAM_DOI_CROSSREF"],
+      "output": "direct_functional_comparison",
+      "identity": "10.1371/journal.pbio.0050197",
+      "nodes": ["A05.03.02", "E01.07.05.02"],
+      "disposition": "functional_comparison_candidate",
+      "finding": "研究在鸟纲范围分析 138 个物种的飞行速度与体量、翼载、系统发育的关系；该确切比较表明跨越脊椎与无脊椎并非比较支系的必要条件。资料身份限定论文结论。"
+    },
+    {
+      "id": "S04-HIRT-MULTITAXA-LOCOMOTION",
+      "kind": "published_primary_scope",
+      "source_ids": ["HIRT_PUBLISHER"],
+      "output": "direct_functional_comparison",
+      "identity": "10.1038/s41559-017-0241-4",
+      "nodes": ["A05.03.02", "E01.07.05.02"],
+      "disposition": "functional_comparison_candidate",
+      "finding": "原文的科学结果是动物体量与最大移动速度的跨运动方式、生态系统和类群的比较关系。虽采用模型，研究主输出是生物学定标关系。未从摘要推断全部物种名单或采集方法。"
+    },
+    {
+      "id": "S04-ELTONTRAITS-VERTEBRATE-COMPILATION",
+      "kind": "versioned_repository_metadata",
+      "source_ids": ["ELTON_VERSIONED_DATACITE", "ELTON_CROSSREF"],
+      "output": "vertebrate_organism_trait_compilation",
+      "identity": "10.6084/m9.figshare.c.3306933.v1",
+      "nodes": ["A05.02.01", "E01.07.04.01"],
+      "disposition": "vertebrate_scope_candidate",
+      "finding": "登记集合统一编制鸟、兽物种层摄食等整体性状，覆盖多个脊椎类群。按该直接动物性状范围候选，未提供比较机制作为主要交付；派生生态问题与具体完整文件待另核。"
+    },
+    {
+      "id": "S04-ANAGE-ANIMALIA-COMPONENT",
+      "kind": "official_scope_component",
+      "source_ids": ["ANAGE_RELEASE", "ANAGE_TAXON_BROWSER", "ANAGE_INVERT_SAMPLE", "ANAGE_VERT_SAMPLE"],
+      "output": "integrated_cross_animal_component",
+      "identity": null,
+      "nodes": ["A05.02.03", "E01.07.04.03"],
+      "disposition": "cross_animal_component_candidate_only",
+      "finding": "官方 Build 15 浏览索引与实际典型动物条目证实，Animalia 内同一寿命和生命史资料结构包含鸟纲与昆虫纲。该范围是正向组件证据。未证实独立 Animalia 发布、整版文件和排除非动物项后的完整目录。"
+    },
+    {
+      "id": "S04-ANAGE-UNFILTERED-BUILD15",
+      "kind": "release_metadata",
+      "source_ids": ["ANAGE_RELEASE", "ANAGE_DECLARED_DOWNLOAD", "ANAGE_TAXON_BROWSER"],
+      "output": "multi_kingdom_unpartitioned_release",
+      "identity": "AnAge Build 15",
+      "nodes": [],
+      "disposition": "hold_mixed_scope_release",
+      "finding": "官方浏览器同时列有 Animalia 与其他界。Build 15 是发布方明示的数据库版本标签，整包未经动物范围切分和固定版本文件核验，A/E 主归暂缓。"
+    },
+    {
+      "id": "S04-GBIF-BACKBONE",
+      "kind": "official_registration_metadata",
+      "source_ids": ["GBIF_BACKBONE_REGISTRY"],
+      "output": "taxonomy_or_phylogeny_only",
+      "identity": "10.15468/39omei",
+      "nodes": [],
+      "disposition": "outside_animal_function_leaves",
+      "finding": "GBIF 登记为整合名称的合成管理分类，Checklist 记录用于一致检索，不提供动物整体功能的性状记录或直接比较。"
+    },
+    {
+      "id": "S04-SHARED-PUBLISHER-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "output": "multi_kingdom_unpartitioned_release",
+      "identity": null,
+      "nodes": [],
+      "disposition": "hold_mixed_scope_release",
+      "finding": "描述不同类群的报表只有同一发布渠道，缺共同动物功能范围、清楚的发行范围或稳定组件定位。"
+    },
+    {
+      "id": "S04-ONLY-PHYLOGENY-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "output": "taxonomy_or_phylogeny_only",
+      "identity": null,
+      "nodes": [],
+      "disposition": "outside_animal_function_leaves",
+      "finding": "记录动物共同祖先及关系树，没有生命周期或整体功能的比较结果。纯亲缘输出需另判。"
+    }
+  ],
+  "unresolved": [
+    "AnAge 只核对网页 Build 与两个范畴的真实动物条目。行 56 所需独立、动物范围清楚、可复核的跨类群整版正例仍待核，未下载数据文件。",
+    "EltonTraits 的版本化外部标识和描述已核，记录抽取、内容一致以及具体使用条款未走试点。",
+    "拟议字段仍待主线审查和修改，G2 保持开放。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

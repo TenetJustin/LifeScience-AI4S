@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 20.3%（52/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 21.5%（55/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -113,3 +113,11 @@ S18 复查综合病历母包、ICU 组件和独立急诊发行，形成六项候
 S05 复判区分有病理证据的退行性病例、病因未定的遗忘型轻度认知障碍及已明确诊断的非退行病例。NACC 量表版本已定位，病例级发布身份仍待查。资产案例 RAM 已定位精确版本和公开文件元数据，TRY 已确认第 7 版发布，相关文件身份和使用权继续待证。 [S05 复判](02_taxonomy/science_review/g2_batch10/README.md) · [压力案例资产身份](11_validation/audit_reports/g2_asset_identity_batch10/README.md)
 
 Phase 05 第十二和十三批新增 14 项范围补证，剩余 340 项。农业案例区分实测小区产量与统计推定产量，临床案例中仍有两项直接证据不足。原 DREQ ID 和候选状态均保留，正式准入另行验收。 [农业补证](01_research/phase_05/specialist_batch12/README.md) · [临床补证](01_research/phase_05/specialist_batch13/README.md) · [去重复核](11_validation/audit_reports/g2_scope_coverage_batch13.json)
+
+## 记录质量、版本追踪与分类候选复核
+
+11.04、11.11、11.12 通过机制设计验收。质量检查区分缺值、超界和合法重复测量。版本更新验证项目据以更新的发行关系、清单与增量结果。撤稿、更正或撤回分别绑定已证实的对象及影响范围。合成复跑与生产部署、通知及真实资产处置分别记录。 [质量检测](11_validation/audit_reports/record_quality_design_next/README.md) · [版本增量](11_validation/audit_reports/release_delta_design_next/README.md) · [撤回更正](11_validation/audit_reports/withdrawal_correction_design_next/README.md)
+
+04.14 首批完成 8 条模型、科学问题及数据需求映射，接通 11 个既有 DREQ 与 4 个试点准备条目，任务部分完成。S04 用 138 个鸟种的原始比较研究发现旧规则排除范围过宽，第 56 条映射继续待论证。四组候选修订及 6 个专业案例已在固定基线联合预览。GeoLifeCLEF 的训练及测试数据身份有三项新定位，榜评文件与逐来源数据许可尚待证。USDA SR Legacy 2018-04 的分发路径、版本和 CC0 有原证，文件字节内容待验。 [模型映射](11_validation/audit_reports/phase04_mapping_next/README.md) · [S04 复判](02_taxonomy/science_review/g2_batch11/README.md) · [双轨预览](02_taxonomy/science_review/combined_scoped_preview/README.md) · [压力案例](11_validation/audit_reports/g2_asset_identity_batch11/README.md)
+
+Phase 05 第十四及十五批新增 17 项范围证据，余 323 项待补。农业研究区分实测与设施设定，森林事件与树木复测分别编目。宏生态研究区分直接观测、未检出和推断关系。DREQ-0425 的牧草成分与实际摄取配对留待后续取证，两批均未产生正式准入。 [农业原证与裁决](01_research/phase_05/specialist_batch14/README.md) · [宏生态原证与裁决](01_research/phase_05/specialist_batch15/README.md) · [跨批去重复核](11_validation/audit_reports/g2_scope_coverage_batch15.json)

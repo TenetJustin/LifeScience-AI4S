@@ -1,0 +1,573 @@
+{
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "task_id": "11.12",
+  "scope": "design_synthetic_events_only",
+  "passed": 17,
+  "total": 17,
+  "cases": [
+    {
+      "case": "paper_retraction_keeps_associated_data_status",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-article_retraction",
+            "notice_uri": "https://example.invalid/notices/article_retraction",
+            "source_evidence_id": "synthetic-primary-notice-article_retraction",
+            "target": "publication/synthetic-paper/vo-r1",
+            "scope": [
+              "whole",
+              ""
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "mark_article_retracted_and_retain_public_notice",
+            "downstream": [
+              [
+                "hold_scientific_assertion",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "notify_reference_warning",
+                "dataset/synthetic-forest-counts/r1",
+                [
+                  "whole",
+                  ""
+                ]
+              ],
+              [
+                "review_claim_support",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "review_impact_without_propagating_block",
+                "dataset/synthetic-independent-forest-survey/r2",
+                [
+                  "whole",
+                  ""
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "editorial_concern_is_not_retraction",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-article_expression_of_concern",
+            "notice_uri": "https://example.invalid/notices/article_expression_of_concern",
+            "source_evidence_id": "synthetic-primary-notice-article_expression_of_concern",
+            "target": "publication/synthetic-paper/vo-r1",
+            "scope": [
+              "whole",
+              ""
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "show_editorial_concern_pending_review",
+            "downstream": [
+              [
+                "notify_reference_warning",
+                "dataset/synthetic-forest-counts/r1",
+                [
+                  "whole",
+                  ""
+                ]
+              ],
+              [
+                "review_claim_support",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "review_impact_without_propagating_block",
+                "dataset/synthetic-independent-forest-survey/r2",
+                [
+                  "whole",
+                  ""
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "whole_withdrawal_stops_only_registered_edition_dependencies",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "notice_uri": "https://example.invalid/notices/data_withdrawal",
+            "source_evidence_id": "synthetic-primary-notice-data_withdrawal",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "whole",
+              ""
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "block_affected_payload_and_retain_tombstone",
+            "downstream": [
+              [
+                "hold_payload_use",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_payload_use",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_payload_use",
+                "dataset/synthetic-independent-forest-survey/r2",
+                [
+                  "component",
+                  "site-map"
+                ]
+              ],
+              [
+                "notify_metadata_status_change",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "metadata",
+                  "/title"
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "component_withdrawal_preserves_sibling_and_handles_cycle",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "notice_uri": "https://example.invalid/notices/data_withdrawal",
+            "source_evidence_id": "synthetic-primary-notice-data_withdrawal",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "block_affected_payload_and_retain_tombstone",
+            "downstream": [
+              [
+                "hold_payload_use",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_payload_use",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "partial_payload_correction_holds_derived_files_and_links_fixed_replacement",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_payload_correction",
+            "notice_uri": "https://example.invalid/notices/data_payload_correction",
+            "source_evidence_id": "synthetic-primary-notice-data_payload_correction",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "hold_affected_payload_pending_versioned_correction",
+            "downstream": [
+              [
+                "hold_recompute",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_recompute",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ],
+            "reviewed_replacement_reference": "dataset/synthetic-forest-counts/r2"
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "same_edition_cannot_pass_as_replacement",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_payload_correction",
+            "notice_uri": "https://example.invalid/notices/data_payload_correction",
+            "source_evidence_id": "synthetic-primary-notice-data_payload_correction",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "hold_affected_payload_pending_versioned_correction",
+            "downstream": [
+              [
+                "hold_recompute",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_recompute",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_payload_correction",
+            "reason": "fixed_replacement_unresolved",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "local_metadata_correction_leaves_payload_unaffected",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_metadata_correction",
+            "notice_uri": "https://example.invalid/notices/data_metadata_correction",
+            "source_evidence_id": "synthetic-primary-notice-data_metadata_correction",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "metadata",
+              "/title"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "review_affected_metadata_without_payload_change",
+            "downstream": [
+              [
+                "review_metadata_dependents",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "metadata",
+                  "/title"
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "unknown_dataset_version_creates_no_block",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "notice_target_or_version_unresolved",
+            "target": "dataset/synthetic-forest-counts/unknown"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "unknown_component_cannot_be_promoted_to_whole_release",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "notice_scope_unresolved",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "aggregator_cannot_retract_a_publication",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-article_retraction",
+            "reason": "notice_issuer_not_verified_for_target",
+            "target": "publication/synthetic-paper/vo-r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "paper_editor_cannot_withdraw_repository_asset",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "notice_issuer_not_verified_for_target",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "missing_primary_notice_evidence",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "notice_issuer_not_verified_for_target",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "doi_discovery_status_is_not_withdrawal",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-doi_state_transition",
+            "reason": "notice_type_not_actionable",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "unknown_effective_time_does_not_change_lifecycle",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "notice_effective_or_observation_time_unresolved",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "repeat_delivery_replays_same_notice_once",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "notice_uri": "https://example.invalid/notices/data_withdrawal",
+            "source_evidence_id": "synthetic-primary-notice-data_withdrawal",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "block_affected_payload_and_retain_tombstone",
+            "downstream": [
+              [
+                "hold_payload_use",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_payload_use",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ]
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "same_notice_id_with_conflicting_scope_defaults_to_review",
+      "passed": true,
+      "observed": {
+        "applied": [],
+        "pending_review": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "reason": "conflicting_notice_id",
+            "target": "dataset/synthetic-forest-counts/r1"
+          }
+        ],
+        "delivered_notifications": 0
+      }
+    },
+    {
+      "case": "replacement_does_not_reopen_withdrawn_component",
+      "passed": true,
+      "observed": {
+        "applied": [
+          {
+            "notice_id": "synthetic-data_withdrawal",
+            "notice_uri": "https://example.invalid/notices/data_withdrawal",
+            "source_evidence_id": "synthetic-primary-notice-data_withdrawal",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "block_affected_payload_and_retain_tombstone",
+            "downstream": [
+              [
+                "hold_payload_use",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_payload_use",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ]
+          },
+          {
+            "notice_id": "synthetic-data_payload_correction",
+            "notice_uri": "https://example.invalid/notices/data_payload_correction",
+            "source_evidence_id": "synthetic-primary-notice-data_payload_correction",
+            "target": "dataset/synthetic-forest-counts/r1",
+            "scope": [
+              "component",
+              "count-table"
+            ],
+            "effective_at": "2026-12-09T00:00:00+00:00",
+            "observed_at": "2026-12-10T03:00:00+00:00",
+            "registry_action": "hold_affected_payload_pending_versioned_correction",
+            "downstream": [
+              [
+                "hold_recompute",
+                "dataset/synthetic-derived-figure/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ],
+              [
+                "hold_recompute",
+                "dataset/synthetic-fitting-table/r1",
+                [
+                  "component",
+                  "count-table"
+                ]
+              ]
+            ],
+            "reviewed_replacement_reference": "dataset/synthetic-forest-counts/r2"
+          }
+        ],
+        "pending_review": [],
+        "delivered_notifications": 0
+      }
+    }
+  ],
+  "real_notices_sent": 0,
+  "real_actions_applied": 0,
+  "g2": "open",
+  "g3": "open"
+}

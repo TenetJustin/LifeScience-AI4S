@@ -1,0 +1,10 @@
+# 双轨候选边界合并预览
+
+以 `m1-draft.1` 节点及冲突注册表为固定基线，合并预览 S06 生命周期、S18 多场景临床病历、S05 已知非退行或病因未定与已确立神经退行的区别、S04 动物性状汇编与跨物种比较，以及 6 个专业案例的范围建议。每项使用原科学复判输出。其他候选修订继续按其独立记录审查。 [S06](../g2_batch8/README.md) · [S18](../g2_batch9/README.md) · [S05](../g2_batch10/README.md) · [S04](../g2_batch11/README.md) · [专业案例](../candidate_scope_batch8/overlay.json)
+
+复跑逐项检查字段前值、同一字段争用和有效祖先路径。各范围共 50 项字段、27 个节点，均可同批预览。两个合成反例覆盖同位争用和过期前值。预览列出相关节点及完整祖先范围，便于继续逐项科学审查。原注册表、现行主链、自动转换和 G2 均维持既有状态。 [复验结果](verification.json)
+
+```sh
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py | cmp - 02_taxonomy/science_review/combined_scoped_preview/verification.json
+python -B 02_taxonomy/science_review/combined_scoped_preview/verify.py --preview
+```

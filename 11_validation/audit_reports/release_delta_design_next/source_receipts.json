@@ -1,0 +1,79 @@
+[
+  {
+    "evidence_id": "DCAT3",
+    "publisher": "W3C",
+    "version": "3",
+    "published": "2024-08-22",
+    "url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+    "locators": [
+      "Property:resource_previous_version",
+      "Property:resource_has_current_version",
+      "Class:Dataset_Series"
+    ],
+    "verified_fact": "版本链、当前快照及数据集序列为不同关系。",
+    "status": 200,
+    "acquired_at": "2026-12-10T17:13:13+00:00",
+    "bytes": 664822,
+    "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+    "snapshot_location_kind": "external_url",
+    "scope": "official_public_document_only"
+  },
+  {
+    "evidence_id": "DATACITE46",
+    "publisher": "DataCite",
+    "version": "4.6",
+    "published": null,
+    "url": "https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/",
+    "locators": [
+      "hasversion",
+      "isversionof",
+      "isnewversionof",
+      "ispreviousversionof"
+    ],
+    "verified_fact": "成员版本关系不直接给出前代，记录上下行方向。",
+    "status": 200,
+    "acquired_at": "2026-12-10T17:13:27+00:00",
+    "bytes": 44218,
+    "sha256": "150a276af6be7b230c8774b86b5f57f33d1261be3c00ab27ac03a5c1d89430ed",
+    "snapshot_location_kind": "external_url",
+    "scope": "official_public_document_only"
+  },
+  {
+    "evidence_id": "OCFL11",
+    "publisher": "Oxford Common File Layout Editorial Group",
+    "version": "1.1",
+    "published": null,
+    "url": "https://ocfl.io/1.1/spec/",
+    "locators": [
+      "inventory",
+      "manifest",
+      "versions",
+      "inventory-digest"
+    ],
+    "verified_fact": "逻辑文件状态、内容摘要和 inventory 摘要分别显式表示。",
+    "status": 200,
+    "acquired_at": "2026-12-10T17:13:14+00:00",
+    "bytes": 139510,
+    "sha256": "3e9c49a20d7e04cf89910eb72bd8e07c2127651ef85eb46241b80831910daf46",
+    "snapshot_location_kind": "external_url",
+    "scope": "official_public_document_only"
+  },
+  {
+    "evidence_id": "WORLD-COVER",
+    "publisher": "ESA WorldCover Consortium",
+    "version": "2020 v100 / 2021 v200",
+    "published": null,
+    "url": "https://esa-worldcover.org/en/data-access",
+    "locators": [
+      "Proceed to data access · v100 and v200 algorithm note",
+      "How to Cite · 10.5281/zenodo.5571936 and 10.5281/zenodo.7254221"
+    ],
+    "verified_fact": "不同年份和算法版本的两个独立产品可引用，但地图差异同时包含地表变化及算法影响。",
+    "status": 200,
+    "acquired_at": "2026-12-10T17:13:14+00:00",
+    "bytes": 47499,
+    "sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc",
+    "snapshot_location_kind": "external_url",
+    "scope": "official_public_document_only"
+  }
+]
