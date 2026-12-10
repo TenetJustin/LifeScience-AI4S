@@ -1,0 +1,188 @@
+{
+  "scope": "synthetic_boolean_metadata_only",
+  "defaults": {
+    "release_linked": true,
+    "same_event": true,
+    "instrument_provenance": true,
+    "units_defined": true,
+    "transformation_defined": true,
+    "measurand_defined": true,
+    "traceability_defined": true,
+    "uncertainty_defined": true,
+    "aggregation_defined": true,
+    "estimand_defined": true,
+    "model_provenance": true,
+    "score_semantics": true,
+    "population_defined": true,
+    "weighting_defined": true,
+    "documented_experiment": "same_event"
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "declared_role": "source_signal",
+      "overrides": {},
+      "expected_role": "source_signal",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T02",
+      "declared_role": "source_signal",
+      "overrides": {
+        "units_defined": false
+      },
+      "expected_role": "source_signal",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T03",
+      "declared_role": "corrected_signal",
+      "overrides": {},
+      "expected_role": "corrected_signal",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T04",
+      "declared_role": "corrected_signal",
+      "overrides": {
+        "same_event": false
+      },
+      "expected_role": "pending:event_link",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T05",
+      "declared_role": "corrected_signal",
+      "overrides": {
+        "transformation_defined": false
+      },
+      "expected_role": "pending:transformation",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T06",
+      "declared_role": "measurement",
+      "overrides": {},
+      "expected_role": "measurement_candidate",
+      "expected_experimental_evidence": true
+    },
+    {
+      "id": "T07",
+      "declared_role": "measurement",
+      "overrides": {
+        "documented_experiment": null
+      },
+      "expected_role": "measurement_candidate",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T08",
+      "declared_role": "measurement",
+      "overrides": {
+        "documented_experiment": "other_event"
+      },
+      "expected_role": "measurement_candidate",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T09",
+      "declared_role": "measurement",
+      "overrides": {
+        "uncertainty_defined": false
+      },
+      "expected_role": "pending:uncertainty",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T10",
+      "declared_role": "measurement",
+      "overrides": {
+        "traceability_defined": false
+      },
+      "expected_role": "pending:traceability",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T11",
+      "declared_role": "measurement",
+      "overrides": {
+        "units_defined": false
+      },
+      "expected_role": "pending:units",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T12",
+      "declared_role": "measurement",
+      "overrides": {
+        "release_linked": false
+      },
+      "expected_role": "pending:release",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T13",
+      "declared_role": "measurement_summary",
+      "overrides": {},
+      "expected_role": "measurement_summary",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T14",
+      "declared_role": "measurement_summary",
+      "overrides": {
+        "aggregation_defined": false
+      },
+      "expected_role": "pending:aggregation",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T15",
+      "declared_role": "derived_estimate",
+      "overrides": {},
+      "expected_role": "derived_estimate",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T16",
+      "declared_role": "derived_score",
+      "overrides": {},
+      "expected_role": "derived_score",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T17",
+      "declared_role": "derived_score",
+      "overrides": {
+        "score_semantics": false
+      },
+      "expected_role": "pending:score_definition",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T18",
+      "declared_role": "population_aggregate",
+      "overrides": {},
+      "expected_role": "population_aggregate",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T19",
+      "declared_role": "population_aggregate",
+      "overrides": {
+        "weighting_defined": false
+      },
+      "expected_role": "pending:weighting",
+      "expected_experimental_evidence": false
+    },
+    {
+      "id": "T20",
+      "declared_role": "derived_estimate",
+      "overrides": {
+        "model_provenance": false
+      },
+      "expected_role": "pending:model_provenance",
+      "expected_experimental_evidence": false
+    }
+  ]
+}

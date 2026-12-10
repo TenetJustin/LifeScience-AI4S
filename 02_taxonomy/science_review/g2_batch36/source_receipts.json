@@ -1,0 +1,156 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "NCI_SEER_CSR_2018",
+      "requested_url": "https://seer.cancer.gov/csr/1975_2018/",
+      "retrieved_utc": "2026-12-10T21:34:37.133650+00:00",
+      "http_status": 200,
+      "effective_url": "https://seer.cancer.gov/archive/csr/1975_2018/index.html",
+      "bytes": 15182,
+      "sha256": "0143925f7554fc9e9637ba8864e63e66abd42ca12b60a4b6e050aac9619dede3",
+      "content_type": "text/html; charset=UTF-8",
+      "locator": "NCI 归档 Cancer Statistics Review 的版次、数据提交及发布说明",
+      "anchors": [
+        "November 2020 SEER data submission",
+        "April 2021",
+        "incidence, mortality, survival, and prevalence"
+      ],
+      "observed": {
+        "edition": "1975–2018",
+        "input_submission": "November 2020",
+        "publication_month": "2021-04",
+        "scope": "固定专业统计汇编包含新发、死亡、生存和患病等不同输出。入口只证固定报告及内容类别，不当成具体 SEER 数据库快照。"
+      }
+    },
+    {
+      "id": "NCI_PREVALENCE_DEFINITION",
+      "requested_url": "https://seer.cancer.gov/statistics/types/prevalence.html",
+      "retrieved_utc": "2026-12-10T21:34:37.134446+00:00",
+      "http_status": 200,
+      "effective_url": "https://seer.cancer.gov/statistics/types/prevalence.html",
+      "bytes": 34593,
+      "sha256": "73f507bbf4038dc491985d919381fa7f7a9a0acc3648ec4657764a2217ea1e22",
+      "content_type": "text/html; charset=UTF-8",
+      "locator": "NCI 定义中患病统计的参考时点、分子及既往诊断条件",
+      "anchors": [
+        "people alive on a certain date",
+        "previously had a diagnosis",
+        "past incidence and survival"
+      ],
+      "observed": {
+        "indicator": "cancer_prevalence",
+        "counting_unit": "living_persons_with_prior_diagnosis",
+        "denominator": "reference_population_on_defined_date",
+        "scope": "固定时点的生存诊断史人数受历史新发及生存影响。该定义不能冒充当期新诊断人数，也不直接表示此刻仍有活动性疾病。"
+      }
+    },
+    {
+      "id": "NCI_INCIDENCE_DEFINITION",
+      "requested_url": "https://seer.cancer.gov/statistics/types/incidence.html",
+      "retrieved_utc": "2026-12-10T21:34:37.134956+00:00",
+      "http_status": 200,
+      "effective_url": "https://seer.cancer.gov/statistics/types/incidence.html",
+      "bytes": 35260,
+      "sha256": "22a6c36531139f2269486ee15328ed1335668de13c95264e3e6ef4fee9fb0bfa",
+      "content_type": "text/html; charset=UTF-8",
+      "locator": "NCI 定义中 Cancer incidence rate 的分子和人口口径",
+      "anchors": [
+        "new cancers of a specific site/type",
+        "population at risk",
+        "multiple primary cancers occurring in one patient"
+      ],
+      "observed": {
+        "indicator": "cancer_incidence",
+        "counting_unit": "incident_primary_cancer_count",
+        "denominator": "population_at_risk_with_reference_period",
+        "scope": "同一患者可有多个新发原发癌，发病计量对象不能自动去重为患者人数。定义与科学统计操作场景区分。"
+      }
+    },
+    {
+      "id": "NHS_CANCER_2022_EDITION",
+      "requested_url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+      "retrieved_utc": "2026-12-10T21:34:37.135932+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+      "bytes": 103903,
+      "sha256": "3b86c02b49b0df68803806683321f77ee515cdf77f3f6bf1965cd29a76b3f598",
+      "content_type": "text/html;charset=UTF-8",
+      "locator": "NHS England 原发行及重新计算分母和分区率的更正说明",
+      "anchors": [
+        "Publication Date: 17 Oct 2024",
+        "incorrect populations being used as a denominator",
+        "reflecting the updated populations available using the 2021 census"
+      ],
+      "observed": {
+        "edition": "England 2022",
+        "issued": "2024-10-17",
+        "axis": "incident_registry_diagnoses",
+        "denominator_revision_disclosed": true,
+        "corrected_specific_table_payload_verified": false,
+        "scope": "新登记癌症诊断及人群率。公报明确有参考人口版本和分区年龄特异率更正。题录已证更正的存在，未核各更正文件的版次及数值。"
+      }
+    },
+    {
+      "id": "NHS_QOF_2023_24",
+      "requested_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24",
+      "retrieved_utc": "2026-12-10T21:34:37.142898+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24",
+      "bytes": 144624,
+      "sha256": "dc1af960e3892036568489bb5b9f55f361b7c30ae0c63eb28e8ce2a496a6181c",
+      "content_type": "text/html;charset=UTF-8",
+      "locator": "NHS England Quality and Outcomes Framework 的固定发行标记",
+      "anchors": [
+        "Quality and Outcomes Framework, 2023-24",
+        "Publication Date: 29 Aug 2024"
+      ],
+      "observed": {
+        "edition": "2023–24",
+        "issued": "2024-08-29",
+        "scope": "同一发行体系含登记患病率与其他服务考核内容，必须按具体出版指标界定。"
+      }
+    },
+    {
+      "id": "NHS_QOF_ANNEX_2023_24",
+      "requested_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/technical-annex",
+      "retrieved_utc": "2026-12-10T21:35:27.517811+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/technical-annex",
+      "bytes": 129152,
+      "sha256": "463876f5e8c89feda7df19399551ebb10cc13d1f05136c855b9fc769cebff674",
+      "content_type": "text/html;charset=UTF-8",
+      "locator": "同一发行的 Technical annex 中 recorded prevalence 定义",
+      "anchors": [
+        "calculate recorded disease prevalence",
+        "the number of patients on each register",
+        "the number of patients on GP practices"
+      ],
+      "observed": {
+        "edition": "2023–24",
+        "counting_unit": "people_listed_on_condition_register",
+        "denominator": "gp_practice_registered_lists",
+        "scope": "以基层诊所的注册名单为分母，分子是疾病登记人数。该记录率限于相应注册人群。"
+      }
+    },
+    {
+      "id": "NHS_QOF_DATA_QUALITY_ANNEX",
+      "requested_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/data-quality-annex",
+      "retrieved_utc": "2026-12-10T21:35:27.518463+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/data-quality-annex",
+      "bytes": 102097,
+      "sha256": "22d613b1f667af25f8706abaa54b8977b0b5a981a7c850b10cc26777bb5e2201",
+      "content_type": "text/html;charset=UTF-8",
+      "locator": "同一发行的数据质量附录对未提供基层登记人数的说明",
+      "anchors": [
+        "count of registered patients was not recorded",
+        "prior to 31 March 2024"
+      ],
+      "observed": {
+        "scope": "官方单列基层实践缺失分母问题，不能用无登记人数的机构假设零患病，也不能据标题推定全人群覆盖。"
+      }
+    }
+  ]
+}

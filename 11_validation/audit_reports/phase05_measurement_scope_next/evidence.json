@@ -1,0 +1,141 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "task": "05.03",
+  "recommendation": "partial",
+  "scope": "普通非干预临床观察元数据、自然生态与天气的测量角色。无实验操作、模型执行或科学载荷。",
+  "artifacts": {
+    "vim_noaa": "11_validation/audit_reports/measurement_evidence_next/source_receipts.json",
+    "noaa_role": "11_validation/audit_reports/measurement_evidence_next/README.md",
+    "clinical_catalogue": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "gedi_grid": "11_validation/audit_reports/g2_asset_identity_batch9/review.json",
+    "river_water": "11_validation/audit_reports/g2_asset_identity_batch28/review.json",
+    "hrs_score": "11_validation/audit_reports/g2_asset_identity_batch16/review.json",
+    "hrs_population": "11_validation/audit_reports/g2_asset_identity_batch17/review.json"
+  },
+  "document_receipts": [
+    {
+      "id": "DICOM-PS33",
+      "method": "GET",
+      "url": "https://dicom.nema.org/medical/dicom/2025e/output/chtml/part03/sect_C.11.html",
+      "status": 200,
+      "version": "PS3.3 2025e, C.11.1",
+      "cache_name": "phase05_measure_dicom_lut.html",
+      "retrieval_completed_file_mtime": "2026-12-11T05:34:57+08:00",
+      "bytes": 84377,
+      "sha256": "ca3a97a74fca0c845d41caa69c2736a30201a093363b723552cb7bd516ff52a6",
+      "article_markers": ["Modality LUT Module Attributes", "stored values (SV) and the output units", "Specifies the units of the output of the Modality LUT"],
+      "role": "已发布格式定义的存储值与输出单位声明，未证明某实际记录经过校准或特定影像组件具有该转换。"
+    },
+    {
+      "id": "GEDI-L1B-DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5067/GEDI/GEDI01_B.002",
+      "status": 200,
+      "version": "GEDI01_B product V002 title; structured version absent",
+      "cache_name": "phase05_measure_gedi_datacite.json",
+      "retrieval_completed_file_mtime": "2026-12-11T05:35:13+08:00",
+      "bytes": 4747,
+      "sha256": "86e9ac0b249bba613b6782ae14f11293dadb007fb23c33323675512e8663e1ce",
+      "field_checks": [
+        [["data", "attributes", "doi"], "10.5067/gedi/gedi01_b.002"],
+        [["data", "attributes", "version"], null],
+        [["data", "attributes", "titles", 0, "title"], "GEDI L1B Geolocated Waveform Data Global Footprint Level V002"]
+      ],
+      "role": "波形产品的固定身份和原版本含义。"
+    },
+    {
+      "id": "GEDI-L1B-CMR",
+      "method": "GET",
+      "url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?short_name=GEDI01_B&version=002&page_size=3",
+      "status": 200,
+      "version": "NASA CMR GEDI01_B 002",
+      "cache_name": "phase05_measure_gedi_cmr.json",
+      "retrieval_completed_file_mtime": "2026-12-11T05:35:36+08:00",
+      "bytes": 58892,
+      "sha256": "46159208a09757ac875a7bf18bb943c2f8e9ccd9834238cbf87c04e45c8b7f36",
+      "field_checks": [
+        [["items", 0, "umm", "Version"], "002"],
+        [["items", 0, "umm", "DOI", "DOI"], "10.5067/GEDI/GEDI01_B.002"],
+        [["items", 0, "umm", "Abstract"], "corrected and smoothed waveforms"],
+        [["items", 0, "umm", "Abstract"], "GEDI01_A raw waveform data"]
+      ],
+      "role": "发行方说明较早层的原始信号与 L1B 修正波形的来源关系；单次记录及校准追溯未核。"
+    }
+  ],
+  "blocked_attempts": [
+    {
+      "id": "GEDI-OWNER-ENTRY",
+      "method": "GET",
+      "url": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-gedi01-b-002",
+      "status": 403,
+      "client_exit": 22,
+      "saved_response_bytes": 0,
+      "recovery": ["GEDI-L1B-DOI", "GEDI-L1B-CMR"],
+      "scope": "公开产品页的接入结果，无数据档案访问尝试。"
+    }
+  ],
+  "source_locators": {
+    "VIM-MEASUREMENT": ["vim_noaa", [0, "locator", 1], "2.9 Measurement result"],
+    "VIM-TRACE": ["vim_noaa", [0, "locator", 2], "2.41 Metrological traceability"],
+    "GHCN-CODING": ["vim_noaa", [1, "locator", 2], "MFLAG1 / QFLAG1"],
+    "GHCN-HOURLY": ["noaa_role", [], "H 表示对小时记录取极值"],
+    "CXR-ROLE": ["clinical_catalogue", ["sources", "MIMIC-CXR", "locators", "study"], "a single report"],
+    "CXR-DOI": ["clinical_catalogue", ["sources", "MIMIC-CXR", "locators", "doi"], "10.13026/4jqj-jw95"],
+    "GEDI-GRID": ["gedi_grid", ["cases", "GEDI_L4B", "scientific_unit"], "模型统计推断及均值标准误"],
+    "GEDI-DOI21": ["gedi_grid", ["cases", "GEDI_L4B", "versions", "2.1", "doi"], "10.3334/ORNLDAAC/2299"],
+    "NEON-OBS": ["river_water", ["neon", "science_role"], "in-situ sensor observations"],
+    "USGS-DIRECT": ["river_water", ["usgs", "direct_process_rate_measurements_verified"], false],
+    "NEON-USGS-LINK": ["river_water", ["usgs", "neon_water_quality_verified_as_usgs_input"], false],
+    "HRS-SCORE": ["hrs_score", ["cases", "HRS-HCAP", "public_metadata_products", 1, "scope"], "认知与功能汇总措施"],
+    "HRS-POP": ["hrs_population", ["paper", "published_research_scope"], "加权人群"],
+    "HRS-INPUT": ["hrs_population", ["historical_analysis_input", "exact_release_id"], null]
+  },
+  "cases": [
+    {
+      "id": "M01", "area": "普通临床图像与描述",
+      "issued_evidence": "DICOM 2025e 的 Modality LUT 区分存储量和输出量的单位。MIMIC-CXR 2.1.0 公开题录明确检查图像与报告的关系。",
+      "scientific_chain": ["存储图像数值", "有明确输出单位的已记录转换", "解读结果另有证据"],
+      "same_actual_event_or_record_chain_verified": null,
+      "measurement_candidate_use": "用于核查表示层数据的原值、目标单位、变换声明和来源。",
+      "missing": "原检测器信号、校准链、具体实例转换和测量不确定度未核；公开规范的变换定义没有代证该发行任何记录完成这项变换。",
+      "evidence": ["DICOM-PS33", "CXR-ROLE", "CXR-DOI", "VIM-TRACE"]
+    },
+    {
+      "id": "M02", "area": "天气站日尺度汇总",
+      "issued_evidence": "NOAA GHCN-Daily 文档说明日最高和最低温度的特定测量标记关联小时值汇总。",
+      "scientific_chain": ["小时测量", "日窗内的极值统计", "来源与质量标记"],
+      "same_actual_event_or_record_chain_verified": null,
+      "measurement_candidate_use": "日统计可按有证测量来源和聚合窗登记在测量汇总类。",
+      "missing": "特定站点日、独立小时记录、已用方法及校准信息未核。",
+      "evidence": ["GHCN-CODING", "GHCN-HOURLY", "VIM-MEASUREMENT"]
+    },
+    {
+      "id": "M03", "area": "自然生态遥感信号与模型估计",
+      "issued_evidence": "GEDI L1B 发行说明从较早层原始波形生成修正波形；L4B 为网格生物量密度及标准误估计。",
+      "scientific_chain": ["原始波形角色", "修正波形产品", "另版的高层模型统计估计"],
+      "same_actual_event_or_record_chain_verified": null,
+      "measurement_candidate_use": "波形及高层生态指标分别建模，若需同一观察的测量链，按实际记录证明输入与修正及不确定性。发布说明不提供逐记录匹配。",
+      "missing": "本轮没有取得载荷、单次对应关系、校准材料或直接生物量实测。L4B 不占原始传感器读数分母。",
+      "evidence": ["GEDI-L1B-DOI", "GEDI-L1B-CMR", "GEDI-GRID", "GEDI-DOI21"]
+    },
+    {
+      "id": "M04", "area": "自然水体的现场状态量与过程估计",
+      "issued_evidence": "NEON 固定版说明含现场传感器水质观察；另一 USGS 发行的过程率属于模型估计。",
+      "scientific_chain": ["独立现场状态量", "条件模型的历史估计，须另验实际输入"],
+      "same_actual_event_or_record_chain_verified": null,
+      "measurement_candidate_use": "按实际被测量、观测事件与原传感器说明登记状态量；通量类需求单列直接测量或经过物理关系支持的推断。",
+      "missing": "无同点同窗原始测量记录、实际被用作模型输入证明及发布版本间对应关系。",
+      "evidence": ["NEON-OBS", "USGS-DIRECT", "NEON-USGS-LINK"]
+    },
+    {
+      "id": "M05", "area": "普通人群健康的分值与总结",
+      "issued_evidence": "HRS 公开产品分别说明认知与功能汇总、派生分类。另有发表的人群加权估计及历史输入更正。",
+      "scientific_chain": ["汇总分值或模型派生类别", "权重和研究人群定义", "人群聚合统计"],
+      "same_actual_event_or_record_chain_verified": null,
+      "measurement_candidate_use": "该公开资料支持区分派生评估和群体估计，报告时保留分值定义与人群分母。",
+      "missing": "早期精确版和该发表估计的复算尚缺，现行汇总产品既不能代证原版也不能回推出任何原始观测。",
+      "evidence": ["HRS-SCORE", "HRS-POP", "HRS-INPUT"]
+    }
+  ],
+  "scope_counts": {"actual_measurement_records": 0, "clinical_records_read": 0, "data_payloads": 0, "formal_admissions": 0}
+}

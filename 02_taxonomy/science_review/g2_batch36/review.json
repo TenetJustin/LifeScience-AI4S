@@ -1,0 +1,199 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "mapping_row": 151,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 151,
+    "a": "A07.09.01",
+    "e": "E03.05.01.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "人群发生分布及分母；个体病历与监测/传播过程分开。",
+    "source_comment": 7588314363,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "以人群为分母的疾病发生、分布和变化。",
+        "candidate_inclusion": "以人群为分母的疾病发生、分布和变化。",
+        "candidate_exclusion": "个体临床、非人动物疫病、环境本身的自然研究。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A07.09",
+        "A07",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "以人群为分母的疾病发生、分布和变化。",
+        "candidate_inclusion": "以人群为分母的疾病发生、分布和变化。",
+        "candidate_exclusion": "自然种群生态、单次临床病例过程或一般动物疫病。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E03.05.01",
+        "E03.05",
+        "E03",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "ENGLAND_CANCER_REGISTRATION_2022",
+      "role": "fixed_population_incident_diagnoses_release",
+      "edition": "England 2022",
+      "issued": "2024-10-17",
+      "link": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+      "source_ids": [
+        "NHS_CANCER_2022_EDITION"
+      ],
+      "candidate_paths": [
+        "A07.09.01",
+        "E03.05.01.01"
+      ],
+      "unit": "new_registered_cancer_diagnoses",
+      "population_scope": "age_and_region_specific_population",
+      "version_hazard": "published_incidence_rates_revised_after_reference_population_changes",
+      "verified_payload": false,
+      "limit": "登记新诊断、参考人口与发布明确。没有把发布的登记日期当症状起始或已去重的患者人数；未核更正文件中的结果。"
+    },
+    {
+      "id": "SEER_CSR_1975_2018_INCIDENCE_PREVALENCE",
+      "role": "fixed_report_with_distinct_population_quantities",
+      "edition": "1975–2018",
+      "issued": "2021-04",
+      "link": "https://seer.cancer.gov/csr/1975_2018/",
+      "source_ids": [
+        "NCI_SEER_CSR_2018",
+        "NCI_INCIDENCE_DEFINITION",
+        "NCI_PREVALENCE_DEFINITION"
+      ],
+      "candidate_paths": [
+        "A07.09.01",
+        "E03.05.01.01"
+      ],
+      "unit": "independent_incidence_and_prevalence_definitions",
+      "population_scope": "report_specific_reference_coverage",
+      "version_hazard": "report_release_not_research_database_snapshot",
+      "verified_payload": false,
+      "limit": "固定统计汇编可在两轨占人口统计候选。每一癌症指标的分母和时间还须具体查。既往诊断后仍生存的患病统计与当期癌症新诊断分开。"
+    },
+    {
+      "id": "NHS_QOF_REGISTERED_PREVALENCE_2023_24",
+      "role": "fixed_registered_population_prevalence_and_service_indicators",
+      "edition": "2023–24",
+      "issued": "2024-08-29",
+      "link": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24",
+      "source_ids": [
+        "NHS_QOF_2023_24",
+        "NHS_QOF_ANNEX_2023_24",
+        "NHS_QOF_DATA_QUALITY_ANNEX"
+      ],
+      "candidate_paths": [
+        "A07.09.01",
+        "E03.05.01.01"
+      ],
+      "unit": "people_on_condition_register",
+      "population_scope": "people_on_gp_practice_lists",
+      "version_hazard": "registered_practice_not_total_resident_population",
+      "verified_payload": false,
+      "limit": "疾病记录率可按注册人群的151子范围候选。并不表示全住民率、客观全部病例或同发布的服务质量指标。缺失分母不能填零。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "NEW_PRIMARY_CASES_WITH_VERSIONED_DENOMINATOR",
+      "role": "incidence",
+      "unit": "cancer_diagnosis",
+      "denominator": "at_risk_population",
+      "time_basis": "diagnosis_period",
+      "fixed": true,
+      "expected": "row151_incidence_case_unit"
+    },
+    {
+      "id": "LIVING_WITH_PREVIOUS_DIAGNOSIS_AT_DATE",
+      "role": "point_prevalence",
+      "unit": "living_person_with_diagnosis_history",
+      "denominator": "reference_population",
+      "time_basis": "reference_date",
+      "fixed": true,
+      "expected": "row151_prevalence_person_unit"
+    },
+    {
+      "id": "DIAGNOSED_REGISTER_OVER_PRACTICE_LIST",
+      "role": "practice_register_rate",
+      "unit": "condition_register_person",
+      "denominator": "gp_practice_list",
+      "time_basis": "register_reference_period",
+      "fixed": true,
+      "expected": "row151_registered_population_only"
+    },
+    {
+      "id": "EPISODES_CODED_WITH_DIAGNOSES",
+      "role": "service_episodes",
+      "unit": "care_episode",
+      "denominator": null,
+      "fixed": true,
+      "expected": "row136_not_population_rate"
+    },
+    {
+      "id": "NEW_COUNT_WITH_NO_REFERENCE_POPULATION",
+      "role": "count_without_denominator",
+      "unit": "cancer_diagnosis",
+      "denominator": null,
+      "fixed": true,
+      "expected": "count_only_no_population_rate"
+    },
+    {
+      "id": "RATES_UNDER_CHANGED_CENSUS_DENOMINATOR",
+      "role": "revision_without_new_case_evidence",
+      "unit": "cancer_diagnosis",
+      "denominator": "at_risk_population",
+      "time_basis": "diagnosis_period",
+      "denominator_changed": true,
+      "fixed": true,
+      "expected": "check_denominator_before_change_claim"
+    },
+    {
+      "id": "VINTAGE_UNKNOWN",
+      "role": "incidence",
+      "unit": "cancer_diagnosis",
+      "denominator": "at_risk_population",
+      "time_basis": "diagnosis_period",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    },
+    {
+      "id": "REGISTER_COUNT_OVER_RESIDENT_POPULATION",
+      "role": "invalid_inferred_resident_prevalence",
+      "unit": "condition_register_person",
+      "denominator": "reference_population",
+      "time_basis": "register_reference_period",
+      "fixed": true,
+      "expected": "hold_nonconcordant_population_frame"
+    },
+    {
+      "id": "POINT_PREVALENCE_WITH_PERIOD_BASIS",
+      "role": "invalid_inferred_point_prevalence",
+      "unit": "living_person_with_diagnosis_history",
+      "denominator": "reference_population",
+      "time_basis": "diagnosis_period",
+      "fixed": true,
+      "expected": "hold_nonconcordant_time_basis"
+    }
+  ],
+  "open": [
+    "没有下载原始表格或登记病例。截至当前，已核分子、分母的定义及分母更正事实，未验证修订具体值。",
+    "未把某版 SEER 报告中的多指标共有主题变成同一指标或数据档案。没有跨地域、登记体系和报告期比较。",
+    "未验证 QOF 探测覆盖、未登记病例或服务效果，注册名单不能推为全部居民或因果。"
+  ]
+}

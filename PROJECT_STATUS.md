@@ -313,3 +313,11 @@ Phase 05 第 32、33 批新增 2 项重点范围证据，累计 208 项，尚有
 05.17 和 14.18 部分完成。五项供给证据按实际访问、公开范围、粒度和发行身份核对，公开成熟度仍待系统性证据。训练筛选复跑五个题录场景和十四个合成用例，正式样本、真实用户与训练均未验收。 [证据缺口](11_validation/audit_reports/phase05_supply_gap_next/README.md) · [训练数据筛选](11_validation/audit_reports/training_selection_preflight_next/README.md)
 
 第 136 条区分服务利用、家庭未获服务和人群死亡统计。灰雁叫声文档的官方外层清单未见单列音频，科学内容及可获取的组件粒度分别登记。Phase 05 第 62、63 批新增 2、1 项限定范围补证，累计 253/449，余 196，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch35/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch31/README.md) · [第 62 批](01_research/phase_05/specialist_batch62/README.md) · [第 63 批](01_research/phase_05/specialist_batch63/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch63.json) · [本轮证据索引](07_evidence/governance/autonomous_batch30.json)
+
+## A/E 映射联合预览、测量层级与知识关联
+
+19 条映射条件和两处景观节点的 6 个字段按固定 Git 基线联合回放。原值、双向关系、源建议与祖先路径均可追溯，4 项负例覆盖重复改写、过期原值、空结果和越权自动转换。14.21 增加候选回归证据，全面修复与科学验收仍待证。 [映射联合预览](02_taxonomy/science_review/mapping_scope_preview_next/README.md)
+
+05.03 和 14.19 部分完成。已复查直接测量、校准输出、汇总量和推断之间的区别，并复跑来源与数据之间的真实和合成关系。真实正式知识库、科研使用和完整专业测量目录继续待验。 [测量范围](11_validation/audit_reports/phase05_measurement_scope_next/README.md) · [知识关联预检](11_validation/audit_reports/knowledge_linkage_preflight_next/README.md)
+
+第 151 条区分实际新发诊断、时点患病和不同分母的指标。ONS 2023 年登记表的官方附件身份已核，文件修订日期仍待证。WorldCover 对照片保留视觉比较用途，分片对应的独立参照仍待证。Phase 05 第 64、65 批新增 2、2 项限定范围补证，累计 257/449，余 192，正式准入为零。G2–G5 开放。 [分类复核](02_taxonomy/science_review/g2_batch36/README.md) · [发行复查](11_validation/audit_reports/g2_asset_identity_batch32/README.md) · [第 64 批](01_research/phase_05/specialist_batch64/README.md) · [第 65 批](01_research/phase_05/specialist_batch65/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch65.json) · [本轮证据索引](07_evidence/governance/autonomous_batch31.json)

@@ -97,3 +97,6 @@
 | D-061 | 研究候选 · 2026-12-11 | 第 136 条按医疗接触事件、获得服务的人群需求、疾病频率及死亡结果分别核验。服务和结局的配对及因果判断分别保留待证。 | [健康服务与结局复核](02_taxonomy/science_review/g2_batch35/README.md) |
 | D-062 | 候选依据修订 · 2026-12-11 | ANZSRC 3007 与林木生产范围部分重叠。两个科学模型方法叶的 4602 家族锚点需限缩，4611 可作相关方法参见，实际对应继续按研究用途审查。 | [详细原表和处置](11_validation/audit_reports/traditional_emerging_coverage_next/review.json) |
 | D-063 | 发行证据复判 · 2026-12-11 | 第 34 批所引灰雁叫声补件须按文档外层清单登记。另存精确 v6 起飞档案及独立许可，概念 DOI 的权利声明与具体发行分别核验。 | [组件和权利对账](11_validation/audit_reports/g2_asset_identity_batch31/README.md) |
+| D-064 | 候选映射回归 · 2026-12-11 | 联合回放 19 条映射条件与两处景观候选节点。双向方向、历史前值和祖先路径随预览登记，自动跨轨转换和正式变更继续等待科学裁决。 | [联合预览及回执](02_taxonomy/science_review/mapping_scope_preview_next/README.md) |
+| D-065 | 研究候选 · 2026-12-11 | 第 151 条区分不同分母、病例单位和修订时间的人群指标，新发诊断、患病及服务记录分别依各自定义核查。 | [疾病分布与分母复核](02_taxonomy/science_review/g2_batch36/README.md) |
+| D-066 | 发行与参照复核 · 2026-12-11 | ONS 附件身份、目录日期及统计公报日期分开登记。WorldCover 视觉对照片与统计验证参照各按角色保存，指定分片独立参照继续待证。 | [发行及参照对账](11_validation/audit_reports/g2_asset_identity_batch32/README.md) |
