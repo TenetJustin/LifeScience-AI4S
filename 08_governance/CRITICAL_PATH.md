@@ -68,7 +68,9 @@
 
 上一轮增加受体水环境的实际正面候选，并复验实际签核结构和承接顺序。继续推进剩余科学证据及独立资产身份，现行关卡依原标准。 [正面范围](../02_taxonomy/science_review/g2_batch57/README.md) · [签核回归](../11_validation/audit_reports/governance/gate_approval_validation_next/README.md)
 
-本轮明确一项可递交独立科学审查的事件级丰度候选。下一步核对调查框与可比性、跨事件矩阵和联合功能序列的独立交付。 [候选类型](../11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/README.md)
+前一轮明确事件级丰度候选可递交独立科学审查。 [候选类型](../11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/README.md)
+
+本轮补核事件、计数与缺报的可回查条件。独立科学审查继续核同版本真实调查分母和矩阵发行；更新许可范围另依原证。 [事件范围](../11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) · [NEON 发行](../11_validation/audit_reports/g2_asset_identity_batch55/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

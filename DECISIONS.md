@@ -166,3 +166,6 @@
 | D-130 | 事件级物种计数的准入预核 · 2026-12-11 | 单事件物种身份与计数支持递交独立审查。矩阵、跨域可比性、联合功能和正式准入仍按既定标准验证。 | [预核](11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) |
 | D-131 | 林分结构与宏观粮食统计的结果角色 · 2026-12-11 | 分别保留实际观察或汇总的对象，权威来源、研究背景和数据交付按各自证据核对。 | [森林](02_taxonomy/science_review/g2_batch58/README.md) · [粮食统计](11_validation/audit_reports/discipline_production_flow_next/README.md) |
 | D-132 | GLORYS12 的观测参照 · 2026-12-11 | 按同化观测、未同化对照及历史发行分别登记。单项精度限于原评估口径。 | [评测证据](11_validation/audit_reports/phase04_source_validation_boundaries_next/README.md) |
+| D-133 | 事件级计数与跨事件矩阵候选界限 · 2026-12-11 | 按事件、覆盖、明确未检出、可比投入和辨识修订复核。矩阵发行、历史字段及准入仍待证。 | [事件范围](11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) |
+| D-134 | 淡水生态状态与资源水压力 · 2026-12-11 | 按实测状态和资源分母分别登记，保留两轨候选区别。 | [淡水范围](11_validation/audit_reports/discipline_observation_axes_next/README.md) |
+| D-135 | NEON 历史发行与现行许可显示 · 2026-12-11 | 分开保留两个精确 DOI、各自时间及不同通道的权利声明。具体文件取用与复用仍按权利核验。 | [发行复核](11_validation/audit_reports/g2_asset_identity_batch55/README.md) |

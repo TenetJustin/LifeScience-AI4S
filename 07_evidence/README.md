@@ -372,3 +372,9 @@
 [本轮索引](governance/autonomous_batch53.json) · [类型预核原证](../11_validation/audit_reports/g2_macro_type_admission_screen_next/source_receipts.json) · [森林结构原证](../02_taxonomy/science_review/g2_batch58/source_receipts.json) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/verification.json) · [Dryad 发行](../11_validation/audit_reports/g2_asset_identity_batch54/source_receipts.json) · [GLORYS12](../11_validation/audit_reports/phase04_source_validation_boundaries_next/verification.json)
 
 [第 108 批](../01_research/phase_05/specialist_batch108/evidence_receipts.json) · [第 109 批](../01_research/phase_05/specialist_batch109/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch109.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch109.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch109.jsonl)
+
+## 事件计数、淡水状态与 NEON 版本
+
+[本轮索引](governance/autonomous_batch54.json) · [事件元数据](../11_validation/audit_reports/g2_event_count_matrix_scope_next/source_receipts.json) · [群落邻域](../02_taxonomy/science_review/g2_batch59/source_receipts.json) · [湖泊及水压力](../11_validation/audit_reports/discipline_observation_axes_next/verification.json) · [NEON 发行原证](../11_validation/audit_reports/g2_asset_identity_batch55/source_receipts.json) · [GLEAM](../11_validation/audit_reports/phase04_observed_uncertainty_next/verification.json)
+
+[第 110 批](../01_research/phase_05/specialist_batch110/evidence_receipts.json) · [第 111 批](../01_research/phase_05/specialist_batch111/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch111.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch111.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch111.jsonl)

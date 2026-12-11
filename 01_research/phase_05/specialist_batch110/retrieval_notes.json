@@ -1,0 +1,43 @@
+[
+  {
+    "source_id": "DBVAR-OFFICIAL-DATA-MODEL",
+    "url": "https://www.ncbi.nlm.nih.gov/dbvar/content/overview/data_model/",
+    "retrieved_at": "2026-12-11T01:01:33+00:00",
+    "http_status": 200,
+    "diagnostic": "",
+    "result": "当前数据模型入口 HTTP 200 实为验证中间页，无法核正式内容；改用历史发布者原文，不推断现行版。",
+    "substitute_anchor_ids": [
+      "B110-ARCHIVE-RECORD-ROLE"
+    ]
+  },
+  {
+    "source_id": "DBVAR-DGVA-AUTHOR-OUP-PUBLISHER",
+    "url": "https://doi.org/10.1093/nar/gks1213",
+    "retrieved_at": "2026-12-11T01:02:15+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "原出版站返回 HTTP 403。采用 DOI 登记和同一原文的合法 PMC 存档。",
+    "substitute_anchor_ids": [
+      "B110-ARCHIVE-ISSUE-METADATA",
+      "B110-ARCHIVE-PMC-PROVENANCE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-TUFA-CONCURRENT-QUERY",
+    "url": "https://api.crossref.org/works?query.bibliographic=natural%20freshwater%20tufa%20field%20sampling%20calcite%20precipitation%20dissolved%20calcium%20bicarbonate%20same%20site%20paired%20travertine%20coeval%20water%20and%20carbonate&rows=8",
+    "retrieved_at": "2026-12-11T01:01:33+00:00",
+    "http_status": 429,
+    "diagnostic": "Too Many Requests",
+    "result": "筛选 DREQ-0078 的天然沉积题录入口 HTTP 429。其余可读原件未提供新的同事件具体底物及矿物配对，原待证保持且未另列裁决。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "NATURAL-TRAVERTINE-MINERAL-FIELD-PRIMARY",
+    "url": "https://doi.org/10.1111/j.1365-3091.1991.tb01857.x",
+    "retrieved_at": "2026-12-11T01:01:58+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "筛选 DREQ-0078 的出版页 HTTP 403。可读 DOI 摘要只表明观察水体与伴生矿物，缺可回查的具体溶解底物事件配对。",
+    "substitute_anchor_ids": []
+  }
+]

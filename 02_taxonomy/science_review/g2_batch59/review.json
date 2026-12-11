@@ -1,0 +1,205 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "g2": "open",
+  "dreq_id": "DREQ-0234",
+  "source_registry": "01_research/phase_05/specialist/registry.jsonl",
+  "registry_as_found": {
+    "definition": "以样方或事件为单位的生态群落组成和丰度矩阵。",
+    "observation_unit": "调查单元的一物种丰度",
+    "required_scientific_context": "框架、分类基准、分母及检测方式",
+    "independent_scientific_acceptance": "pending",
+    "admission": "candidate_only"
+  },
+  "admission_review_baseline": "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json",
+  "pinned_files": {
+    "01_research/phase_05/specialist/registry.jsonl": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+    "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json": "255a9bb897bed28b14b7a80e15a6d8b8bffc6491c61af67812f321ac0336f465",
+    "02_taxonomy/science_review/g2_batch24/proposed_edits.json": "0101222f17abb0213f3a2c1cf4f79d10737bb500cf6dc2c188eac44e42e1ac79",
+    "02_taxonomy/science_review/g2_batch54/review.json": "89e7282f07c589fdfd672fa81e9cbd17757dff9f7f9d158abfc4274b8e77c4cc"
+  },
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "protected_mappings": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "matched_cases": [
+    {
+      "id": "INBO_SAMPLING_EVENT",
+      "doi": "10.15468/wwrgcd",
+      "version": "1.7",
+      "publication_date": "2025-10-08",
+      "gbif_schema": "SAMPLING_EVENT",
+      "source_ids": [
+        "INBO_EML_PIN",
+        "INBO_GBIF_CATALOG",
+        "INBO_BUTTERFLY_REGISTRY"
+      ],
+      "scope": "已公开的版本元数据明确给调查事件标识及发生记录扩展，并说明每个发生记录可有个体数和显式状态。",
+      "reported_elements": [
+        "eventID",
+        "occurrenceID",
+        "recorded_individual_count",
+        "present_absent_status"
+      ],
+      "candidate_primary": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "disposition": "independent_metadata_support_for_event_taxon_count",
+      "proof_limit": "支持事件内分类单元计数候选。未核行数据、多个事件能否比较、未记录分类单元的检测状态或可生成的矩阵。"
+    },
+    {
+      "id": "NATUURPUNT_OCCURRENCE",
+      "doi": "10.15468/ezfbee",
+      "version": "1.10",
+      "publication_date": "2021-04-30",
+      "gbif_schema": "OCCURRENCE",
+      "source_ids": [
+        "NATUURPUNT_EML_PIN",
+        "NATUURPUNT_GBIF_CATALOG",
+        "NATUURPUNT_CITIZEN_REGISTRY",
+        "ZOOKEYS_DISTRIBUTION",
+        "ZOOKEYS_DISTRIBUTION_CROSSREF"
+      ],
+      "scope": "志愿者蝶类出现记录汇编。出版说明与目录未证明同一调查事件的成员全集、调查分母或针对未报告分类单元的采样状态。",
+      "reported_elements": [
+        "resolved_species_occurrence"
+      ],
+      "candidate_primary": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "disposition": "occurrence_candidate_not_complete_event_assemblage",
+      "proof_limit": "已证出现类交付。未读行，不把整版声明为仅有正记录，也不从无记录推导未出现或未检出。"
+    }
+  ],
+  "historical_population_trend_comparator": {
+    "source": "02_taxonomy/science_review/g2_batch54/review.json",
+    "row": 89,
+    "case": "USGS_SPECIES_RESULT_SCOPE",
+    "candidate_primary": [
+      "A06.03.01",
+      "E02.02.01.01"
+    ],
+    "scope": "多个物种分别计算的丰度和时间变化，不能据合刊视为同次群落调查。"
+  },
+  "row90_clarification": {
+    "status": "research_note_only",
+    "overlay_source": "02_taxonomy/science_review/g2_batch24/proposed_edits.json",
+    "field": "scope_condition",
+    "suggestion": "群落构成和计数须可回溯到可辨认的共同调查事件，或具等价可追溯范围的发布对象。仅共地点、时间标签或物种列表不能替代成员归属。存在与状态要显式记录，缺行保持未知。跨事件矩阵另校事件范围、重复和比较分母，互作证据另审。",
+    "allowed_route": "conditional_same_scope",
+    "automatic_conversion": false,
+    "did_apply": false
+  },
+  "table_status_examples": [
+    {
+      "id": "identified_event_taxa_observed_counts",
+      "role": "event_counts",
+      "event_identity": true,
+      "stated_status": "present",
+      "complete_frame_verified": false,
+      "expected": "candidate_event_observed_count",
+      "presence_state": "present_as_recorded"
+    },
+    {
+      "id": "explicit_event_nondetection",
+      "role": "event_counts",
+      "event_identity": true,
+      "stated_status": "explicit_nondetection",
+      "complete_frame_verified": true,
+      "expected": "candidate_event_explicit_status",
+      "presence_state": "nondetection_as_recorded"
+    },
+    {
+      "id": "explicit_status_without_matrix_denominator",
+      "role": "event_counts",
+      "event_identity": true,
+      "stated_status": "explicit_nondetection",
+      "complete_frame_verified": false,
+      "expected": "candidate_event_explicit_status",
+      "presence_state": "nondetection_as_recorded"
+    },
+    {
+      "id": "absent_row_not_nondetection",
+      "role": "event_counts",
+      "event_identity": true,
+      "stated_status": null,
+      "complete_frame_verified": false,
+      "expected": "candidate_event_unknown_status",
+      "presence_state": "unknown"
+    },
+    {
+      "id": "same_area_taxa_missing_event",
+      "role": "event_counts",
+      "event_identity": false,
+      "stated_status": null,
+      "complete_frame_verified": false,
+      "expected": "hold_event_identity",
+      "presence_state": "unknown"
+    },
+    {
+      "id": "opportunistic_occurrence",
+      "role": "occurrence",
+      "event_identity": false,
+      "stated_status": "present",
+      "complete_frame_verified": false,
+      "expected": "review_occurrence_distribution",
+      "presence_state": "present_as_recorded"
+    },
+    {
+      "id": "separate_species_trends",
+      "role": "species_trends",
+      "event_identity": false,
+      "stated_status": null,
+      "complete_frame_verified": false,
+      "expected": "review_separate_population_trends",
+      "presence_state": "unknown"
+    },
+    {
+      "id": "cross_event_matrix_without_comparison_frame",
+      "role": "matrix",
+      "event_identity": true,
+      "stated_status": null,
+      "complete_frame_verified": false,
+      "expected": "hold_comparable_matrix",
+      "presence_state": "unknown"
+    },
+    {
+      "id": "coevent_not_interaction",
+      "role": "unverified_interaction",
+      "event_identity": true,
+      "stated_status": null,
+      "complete_frame_verified": true,
+      "expected": "hold_interaction_evidence",
+      "presence_state": "unknown"
+    }
+  ],
+  "candidate_field_changes": 0,
+  "formal_type_admissions": 0,
+  "formal_mapping_changes": 0,
+  "science_payloads_fetched": 0,
+  "formal_gate_approval": false
+}

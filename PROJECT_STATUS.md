@@ -505,3 +505,13 @@ Phase 05 第 106、107 批新增 2 项限定补证，涉及版本化参考条目
 Phase 05 第 108、109 批新增 0 项限定补证，另 4 项保留待证。累计 313/449，余 136，其中 30 项已复核仍待证，106 项待重点审核。 [第 108 批](01_research/phase_05/specialist_batch108/README.md) · [第 109 批](01_research/phase_05/specialist_batch109/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch109.jsonl)
 
 GLORYS12 的同化参照与未同化漂流器比对已分开。Dryad 鸟类群落档案查到正式文件登记，原件哈希与组件 DOI 绑定仍待证。 [再分析评测](11_validation/audit_reports/phase04_source_validation_boundaries_next/README.md) · [鸟类群落发行](11_validation/audit_reports/g2_asset_identity_batch54/README.md) · [证据索引](07_evidence/governance/autonomous_batch53.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH53.md)
+
+## 事件计数与跨事件矩阵、湖泊状态与数据发行
+
+DREQ-0234 已核事件表、计数子表及识别修订的现行元数据角色，并区分 GBIF 独立采样登记。14 项对照复跑。观察计数、明确的事件未检出、未调查、是否完成未知与缺报分别登记。跨事件矩阵的实际发行、调查分母和同版字段仍待独立复核。 [事件与矩阵](11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) · [相邻科学范围](02_taxonomy/science_review/g2_batch59/README.md)
+
+EPA 湖泊调查的生物状态与联合国水压力统计的受体与分母各自登记，完整科学范围待核。NEON 两个正式发行版本的公开权利声明存在不同口径，保留精确版本和权利缺口。G2–G5 开放。 [淡水边界](11_validation/audit_reports/discipline_observation_axes_next/README.md) · [NEON 发行](11_validation/audit_reports/g2_asset_identity_batch55/README.md)
+
+Phase 05 第 110、111 批新增 0 项限定补证，另 3 项保留待证。累计 313/449，余 136，其中 33 项已复核仍待证，103 项待重点审核。正式类型准入为零。 [第 110 批](01_research/phase_05/specialist_batch110/README.md) · [第 111 批](01_research/phase_05/specialist_batch111/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch111.jsonl)
+
+GLEAM v3 的不同层级验证、共同样本及缺评价版本已分开登记。 [评测范围](11_validation/audit_reports/phase04_observed_uncertainty_next/README.md) · [证据索引](07_evidence/governance/autonomous_batch54.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH54.md)

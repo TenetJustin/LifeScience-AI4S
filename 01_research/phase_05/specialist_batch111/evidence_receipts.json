@@ -1,0 +1,132 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "sources": [
+    {
+      "source_id": "SRA-OBJECT-PROVENANCE",
+      "url": "https://www.ncbi.nlm.nih.gov/sra/docs/submitmeta/",
+      "retrieved_at": "2026-12-11T09:01:33+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/sra/docs/submitmeta/",
+      "content_type": "text/html",
+      "bytes": 38260,
+      "sha256": "90a62122f248cfcc9b94adaecb333878bc74fd2df927f70bf70e45cedf2637f9",
+      "publisher": "NCBI",
+      "edition": "SRA Metadata and Submission Overview；未见独立发布日期",
+      "publication_date": null,
+      "revision_date": "2026-06-26"
+    },
+    {
+      "source_id": "ENA-METADATA-MODEL",
+      "url": "https://ena-docs.readthedocs.io/en/latest/submit/general-guide/metadata.html",
+      "retrieved_at": "2026-12-11T09:01:33+08:00",
+      "status_code": 200,
+      "effective_url": "https://ena-docs.readthedocs.io/en/latest/submit/general-guide/metadata.html",
+      "content_type": "text/html",
+      "bytes": 121912,
+      "sha256": "aaad2d4e45f5d11ea306f91d85d86caa2bc14975bb16756edfdfa1ed1513e72f",
+      "publisher": "EMBL-EBI ENA",
+      "edition": "ENA Documentation 1 / The ENA Metadata Model；未见独立发布日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "ENA-RUN-RETURN-FIELDS",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=read_run",
+      "retrieved_at": "2026-12-11T09:01:33+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=read_run",
+      "content_type": "text/plain",
+      "bytes": 12070,
+      "sha256": "60352da6e29c2d906a116289f923dc1def32766ec95bf73d95547102a98cdc52",
+      "publisher": "EMBL-EBI ENA",
+      "edition": "ENA Portal API / read_run 的列定义接口；未见独立版本号或发布日",
+      "publication_date": null
+    },
+    {
+      "source_id": "ENSEMBL-REGIONAL-RELATION",
+      "url": "https://www.ensembl.org/info/genome/compara/synteny.html",
+      "retrieved_at": "2026-12-11T09:01:33+08:00",
+      "status_code": 200,
+      "effective_url": "https://jun2026.archive.ensembl.org/info/genome/compara/synteny.html",
+      "content_type": "text/html",
+      "bytes": 28237,
+      "sha256": "7cae752f866a50384f42e0b7328639fa703bade2143b75328c8ffee0eae61a5c",
+      "publisher": "Ensembl / EMBL-EBI",
+      "edition": "Ensembl 116 - June 2026；未核发布日号",
+      "publication_date": null
+    },
+    {
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "url": "https://www.ensembl.org/info/docs/api/compara/compara_schema.html",
+      "retrieved_at": "2026-12-11T09:01:33+08:00",
+      "status_code": 200,
+      "effective_url": "https://jun2026.archive.ensembl.org/info/docs/api/compara/compara_schema.html",
+      "content_type": "text/html",
+      "bytes": 324735,
+      "sha256": "255b5814c07530b6120eb270d2d2753170eec61f87391719b49dd7331a61e407",
+      "publisher": "Ensembl / EMBL-EBI",
+      "edition": "Ensembl 116 - June 2026，Compara Schema Documentation；未核发布日号",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B111-SRA-RUN",
+      "source_id": "SRA-OBJECT-PROVENANCE",
+      "locator": "Anatomy of an SRA submission / RUN object",
+      "nearby_text": "RUN is simply a manifest of data file(s)",
+      "interpretation": "运行是归档文件关联层。未获取任何实际运行或文件。"
+    },
+    {
+      "id": "B111-ENA-MODEL",
+      "source_id": "ENA-METADATA-MODEL",
+      "locator": "The ENA Metadata Model / Study, Sample and Run / 对象定义",
+      "nearby_text": "A sample contains information / A run is part of an experiment",
+      "interpretation": "样本和运行是来源约束不同的对象。运行与对应的配置对象存在明确归档关系。"
+    },
+    {
+      "id": "B111-ENA-KEYS",
+      "source_id": "ENA-RUN-RETURN-FIELDS",
+      "locator": "官方字段清单 / columnId and type",
+      "nearby_text": "study_accession / sample_accession / experiment_accession / run_accession",
+      "interpretation": "项目、样本、配置对象及运行都有各自的标识字段。未读取字段实例。",
+      "expected_columns": {
+        "study_accession": "text",
+        "sample_accession": "text",
+        "experiment_accession": "text",
+        "run_accession": "text"
+      }
+    },
+    {
+      "id": "B111-ENA-DATES",
+      "source_id": "ENA-RUN-RETURN-FIELDS",
+      "locator": "官方字段清单 / publication and revision roles",
+      "nearby_text": "first_public / last_updated",
+      "interpretation": "可分别记录公开日期和更新日期。字段定义不证明单条记录已合法公开。",
+      "expected_columns": {
+        "first_public": "date",
+        "last_updated": "date"
+      }
+    },
+    {
+      "id": "B111-ENS-DEFINITION",
+      "source_id": "ENSEMBL-REGIONAL-RELATION",
+      "locator": "Synteny / 定义与发布页脚",
+      "nearby_text": "Synteny is the conserved order of aligned genomic blocks between species / Ensembl release 116 - June 2026",
+      "interpretation": "共线性定义对比较对象及顺序有明确语义。引用仅限发布定义。"
+    },
+    {
+      "id": "B111-ENS-RELATION",
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "locator": "Schema Documentation / synteny_region",
+      "nearby_text": "Contains all the syntenic relationships found and the relative orientation",
+      "interpretation": "区段关系和相对方向可正式追溯到发布结构。"
+    },
+    {
+      "id": "B111-ENS-REGION",
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "locator": "Schema Documentation / dnafrag_region",
+      "nearby_text": "This table contains the genomic regions corresponding to every synteny relationship / Strand of this region",
+      "interpretation": "正式结构将成员区域以及方向字段与关系对象相连。无实际成员或具体值。"
+    }
+  ]
+}

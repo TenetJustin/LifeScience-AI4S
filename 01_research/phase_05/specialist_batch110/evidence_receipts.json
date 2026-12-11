@@ -1,0 +1,89 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "capture_scope": "Public historical archive record definitions and bibliographic identity. No event, coordinate or molecule-specific records.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch109.jsonl",
+    "sha256": "83227b53f322924452a3ce61458fb402576781aad53cd5c1393f5ba4536f5176",
+    "candidate_status": "awaits_focused_review"
+  },
+  "sources": [
+    {
+      "source_id": "DBVAR-DGVA-LEGAL-ARCHIVE-PAPER",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531204/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531204/",
+      "retrieved_at": "2026-12-11T01:02:35+00:00",
+      "status_code": 200,
+      "bytes": 148554,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3ffbd3fd62ad64c3f06ff4f1a1b26388e08712148b8db4b6f64a425601ecdc9b",
+      "edition": "NCBI PMC mirror of publisher version, PMCID PMC3531204, Nucleic Acids Research 41 D1, 2013 issue",
+      "extension": "html",
+      "access_scope": "public_archive_schema_and_publication_metadata_only"
+    },
+    {
+      "source_id": "DBVAR-DGVA-AUTHOR-PRIMARY-ABSTRACT",
+      "url": "https://api.crossref.org/works/10.1093/nar/gks1213",
+      "effective_url": "https://api.crossref.org/works/10.1093/nar/gks1213",
+      "retrieved_at": "2026-12-11T01:02:15+00:00",
+      "status_code": 200,
+      "bytes": 9610,
+      "content_type": "application/json",
+      "sha256": "f5332642e4c8d7f634fefaab939abdc0d653a2ec1a8f06de85989647fa7c2570",
+      "edition": "Publisher DOI registration 10.1093/nar/gks1213, issue and online publication metadata",
+      "extension": "json",
+      "access_scope": "public_archive_schema_and_publication_metadata_only"
+    },
+    {
+      "source_id": "DBVAR-DGVA-AUTHOR-ARCHIVE-RECORD",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgks1213&resultType=core&format=json",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgks1213&resultType=core&format=json",
+      "retrieved_at": "2026-12-11T01:02:15+00:00",
+      "status_code": 200,
+      "bytes": 5448,
+      "content_type": "application/json;charset=UTF-8",
+      "sha256": "ee0c9fc8a61d0a8479bd5c5247029db2d5c5a0e8e69934c4b34f26f7c6480ee8",
+      "edition": "Europe PMC original article repository metadata, DOI and PMCID cross-identification",
+      "extension": "json",
+      "access_scope": "public_archive_schema_and_publication_metadata_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B110-ARCHIVE-RECORD-ROLE",
+      "source_id": "DBVAR-DGVA-LEGAL-ARCHIVE-PAPER",
+      "locator": "DATA MODEL, introductory paragraph",
+      "nearby_text": "原始发布者文件明示研究、区域记录与单项来源证据是分别登记的三类可追溯对象。"
+    },
+    {
+      "id": "B110-ARCHIVE-EVIDENCE-RELATION",
+      "source_id": "DBVAR-DGVA-LEGAL-ARCHIVE-PAPER",
+      "locator": "DATA MODEL, introductory paragraph on supporting reports and Figure 1 text caption only",
+      "nearby_text": "该资料以单项观察形成归档区域依据。作者区分归并结果与支持观察的角色，未提取任何具体实例、图或位置。"
+    },
+    {
+      "id": "B110-ARCHIVE-ISSUE-METADATA",
+      "source_id": "DBVAR-DGVA-AUTHOR-PRIMARY-ABSTRACT",
+      "locator": "message.DOI, volume, issue and published-online",
+      "nearby_text": "出版者 DOI 可定位卷期和线上日期。正式刊期月份来自 PMC 原文刊期说明。资料只确认历史归档规范。"
+    },
+    {
+      "id": "B110-ARCHIVE-PMC-PROVENANCE",
+      "source_id": "DBVAR-DGVA-AUTHOR-ARCHIVE-RECORD",
+      "locator": "resultList.result DOI and pmcid",
+      "nearby_text": "原 DOI 和可公开查阅的文档存档一致，未将存档当数据实例。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0015",
+      "article_doi": "10.1093/nar/gks1213",
+      "article_pmcid": "PMC3531204",
+      "archive_distinct_assertions_and_sources_verified": true,
+      "historic_identity_scope_only": true,
+      "individual_independent_observation_evidence_pair_verified": false,
+      "molecular_object_retrieved": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}
