@@ -1,0 +1,1701 @@
+{
+  "rows": [
+    {
+      "id": "E01.01.01.01",
+      "question": "同物种参考组装更新后，哪些记录还能与原发行可靠对齐？",
+      "unit": "参考组装发行 × 染色体级组分的登记记录",
+      "data_types": [
+        {
+          "name": "参考组装版本与覆盖清单",
+          "minimum": [
+            "物种标识",
+            "组装 accession 及版本",
+            "组装级别",
+            "组分数量",
+            "来源时间",
+            "替换关系"
+          ],
+          "use": "检索相容参考版本，检查跨版汇总误并",
+          "sources": [
+            "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+            "https://www.genome.gov/genetics-glossary/Genome"
+          ]
+        },
+        {
+          "name": "参考版本迁移证据表",
+          "minimum": [
+            "旧版 ID",
+            "新版 ID",
+            "对应程度",
+            "版本日期",
+            "发行方出处"
+          ],
+          "use": "辅助发现单一 accession 模糊引用和跨版数据错误合并",
+          "sources": [
+            "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限已公开人类参考组装的题录、长度或覆盖汇总。序列及下载入口不作为本叶示例。",
+      "source_note": "NCBI 组装报告给出版本与统计字段；NHGRI 的 genome 词条限定观察对象。资料支持元数据结构。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.01.02",
+      "question": "比较已公开的人类泛基因组发行时，代表样本构成和覆盖定义是否相容？",
+      "unit": "泛基因组发行 × 已公布的抽样或覆盖汇总单元",
+      "data_types": [
+        {
+          "name": "泛基因组发行比较摘要",
+          "minimum": [
+            "发行标识",
+            "覆盖定义",
+            "人群汇总口径",
+            "参与样本数",
+            "参考版本",
+            "缺失类别"
+          ],
+          "use": "比对覆盖盲区和版本间纳入差异",
+          "sources": [
+            "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+            "https://www.genome.gov/genetics-glossary/Genome",
+            "https://api.crossref.org/works/10.1038/s41586-023-05896-x"
+          ]
+        }
+      ],
+      "scope": "限公开人类发行摘要和研究级汇总。没有经验证的个人或序列级图结构。",
+      "source_note": "人类泛基因组正式论文摘要和 NCBI 组装报告支持发行及样本范围。原 NHGRI 候选页返回 404，已用原论文摘要替代。不能推断人群实际覆盖相同。",
+      "evidence_state": "direct_research_scope_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.01.03",
+      "question": "核基因组染色体与线粒体组分在来源登记和计数上如何区分？",
+      "unit": "组装发行 × 核染色体或线粒体组分题录",
+      "data_types": [
+        {
+          "name": "染色体与细胞器成分记录",
+          "minimum": [
+            "组分类型",
+            "发行标识",
+            "参考组装",
+            "注释来源",
+            "完整性状态",
+            "证据定位"
+          ],
+          "use": "分辨文献和档案的组分身份，标出错误合并",
+          "sources": [
+            "https://medlineplus.gov/genetics/understanding/basics/chromosome/",
+            "https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/"
+          ]
+        }
+      ],
+      "scope": "限通用细胞生物学和非敏感的人类数据库条目元数据。质体发行实例未在本批核验。",
+      "source_note": "MedlinePlus 的染色体、线粒体 DNA 条目分别支持两种观测对象；完整性状态仍需具体发行证据。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.02.01",
+      "question": "临床资料记录的单核苷酸或短片段差异，是否引用了相容的命名和证据版本？",
+      "unit": "去标识公开变异类型记录 × 来源版本",
+      "data_types": [
+        {
+          "name": "小变异类型及证据交叉参照",
+          "minimum": [
+            "变异类别",
+            "参考版本",
+            "匿名记录键",
+            "来源版本",
+            "审查状态",
+            "证据日期"
+          ],
+          "use": "检查导入命名歧义和相互矛盾的审查状态",
+          "sources": [
+            "https://vrs.ga4gh.org/en/stable/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/"
+          ]
+        }
+      ],
+      "scope": "限公开的人类临床档案类别和状态字段。仅登记类型、版本及证据，不列具体序列或功能热点。",
+      "source_note": "VRS 支持表示层，ClinVar 正式论文摘要支持临床档案证据类别，审查分层原专项页待证；二者不能替代原始生物测量或验证效应。 ClinVar 专项帮助页返回访问校验，采用正式期刊概要做限定替代。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.02.02",
+      "question": "同一公开临床记录里的片段结构描述与拷贝数结论分别指什么？",
+      "unit": "已发表人类结构差异类别 × 一次证据记录",
+      "data_types": [
+        {
+          "name": "结构与剂量差异分类记录",
+          "minimum": [
+            "事件类别",
+            "拷贝数或结构判断状态",
+            "参考版本",
+            "检测层级",
+            "证据位置",
+            "不确定性"
+          ],
+          "use": "帮助发现把区段事件、剂量指标和审查状态混成一项的记录",
+          "sources": [
+            "https://vrs.ga4gh.org/en/stable/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/"
+          ]
+        }
+      ],
+      "scope": "限既有临床类别和摘要。断点、样本身份及序列级资产不进入本批。",
+      "source_note": "VRS 区分结构化类别与记录对象；ClinVar 论文摘要确认档案收集证据链，审查字段未直接核，支持逐条证据边界。 ClinVar 专项帮助页返回访问校验，采用正式期刊概要做限定替代。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.02.03",
+      "question": "使用公开汇总时，单倍型频率的分母和参考版本如何保持可比？",
+      "unit": "研究 × 公开群体层单倍型类别 × 汇总期",
+      "data_types": [
+        {
+          "name": "人群类别与单倍型频率摘要",
+          "minimum": [
+            "群体汇总定义",
+            "匿名类别键",
+            "分母",
+            "频率",
+            "参考版本",
+            "质控范围"
+          ],
+          "use": "查出分母缺失以及跨群体频率的错误拼接",
+          "sources": [
+            "https://www.genome.gov/genetics-glossary/Haplotype",
+            "https://vrs.ga4gh.org/en/stable/"
+          ]
+        }
+      ],
+      "scope": "限公开已聚合的人类观察。个体相位、精确变异列表和可逆身份不可用。",
+      "source_note": "NHGRI 给出单倍型共同遗传概念；VRS 是表示参考，不证明任何群体的参与人群和均衡性。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.03.01",
+      "question": "同一已发表遗传病例的家系关系与报告的遗传模式有何对应？",
+      "unit": "经授权发表的去标识家系内关系 × 作者的遗传判定",
+      "data_types": [
+        {
+          "name": "家系传递证据摘要",
+          "minimum": [
+            "亲缘关系类别",
+            "代次",
+            "公开表型状态",
+            "遗传模式",
+            "作者判断",
+            "缺失状态"
+          ],
+          "use": "整理不同遗传模式证据，标注不完整家系和未观察状态",
+          "sources": [
+            "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/"
+          ]
+        }
+      ],
+      "scope": "限已公布的关系摘要及审查状态，不引入可辨认家系、原始成员信息或过程设计。",
+      "source_note": "MedlinePlus 列常见遗传方式；ClinVar 支持作者证据档案范围，详细状态规则待证，家系证据需回到原发表。 ClinVar 专项帮助页返回访问校验，采用正式期刊概要做限定替代。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.03.02",
+      "question": "公开人类性状关联结果在不同抽样和控制因素下是否可比？",
+      "unit": "研究 × 性状定义 × 一组已发表效应汇总",
+      "data_types": [
+        {
+          "name": "自然性状的群体关联摘要",
+          "minimum": [
+            "性状定义",
+            "抽样分母",
+            "效应方向和单位",
+            "区间",
+            "混杂控制字段",
+            "独立复验状态"
+          ],
+          "use": "面向已发表结果检索，发现重复研究和缺少协变量的比较",
+          "sources": [
+            "https://www.ebi.ac.uk/gwas/docs/faq",
+            "https://obofoundry.org/ontology/obi.html"
+          ]
+        }
+      ],
+      "scope": "限公开人类统计和普通性状。逐人基因型、定向性状优化及易受滥用的特征筛查不纳入。",
+      "source_note": "GWAS Catalog FAQ 支持研究与性状、汇总统计口径；OBI 可标记观察或实验关系而非证明因果。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.01.03.03",
+      "question": "公开临床资料中的作者功能结论有多少可由独立证据重查？",
+      "unit": "已发布的人类临床功能解释 × 一条证据",
+      "data_types": [
+        {
+          "name": "已发表功能解释与证据等级记录",
+          "minimum": [
+            "结论类别",
+            "人类临床语境",
+            "来源",
+            "审查层级",
+            "是否独立复核",
+            "冲突状态"
+          ],
+          "use": "检索证据出处和互相矛盾的解释，降低从相关性误推功能",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
+            "https://geneontology.org/docs/go-annotations/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限公开临床解释元数据和对既有结论的回查。序列、定向功能预测和变异优选不纳入。",
+      "source_note": "ClinVar 正式档案说明与 GO 注释证据分别适用于临床解释或既有功能陈述；没有逐效应预测来源。 ClinVar 专项帮助页返回访问校验，采用正式期刊概要做限定替代。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.02.01.01",
+      "question": "已发表的调控区域记录是否写明参考版次、细胞背景和证据身份？",
+      "unit": "公开调控注释记录 × 注释版本 × 证据类别",
+      "data_types": [
+        {
+          "name": "调控区注释的来源摘要",
+          "minimum": [
+            "匿名记录键",
+            "组织背景",
+            "参考版本",
+            "证据种类",
+            "来源文章",
+            "判断等级"
+          ],
+          "use": "排查研究背景或发行混淆，为结论加出处",
+          "sources": [
+            "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限普通人类发育和健康组织的注释题录；位置、序列、活性优化和操作设计留出本批。",
+      "source_note": "NLM 通识说明调控层级；PROV-O 支持证据记录，但不能支持具体元件的实验验证。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 1
+    },
+    {
+      "id": "E01.02.01.02",
+      "question": "一个文献中的调控因子判断是功能注释、共同表达还是独立验证？",
+      "unit": "已发表的调控判断 × 证据来源",
+      "data_types": [
+        {
+          "name": "调控因子功能证据记录",
+          "minimum": [
+            "匿名记录键",
+            "组织语境",
+            "作用描述类别",
+            "证据强度",
+            "研究来源",
+            "冲突字段"
+          ],
+          "use": "审核作者明确声称的证据类别，提示间接关联",
+          "sources": [
+            "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/",
+            "https://geneontology.org/docs/go-annotations/"
+          ]
+        }
+      ],
+      "scope": "限自然调控主题的已刊术语与通用证据，不列可用靶标、因子组合或调控手段。",
+      "source_note": "NLM 给出基因表达调控概念；GO 说明功能与证据，而非具体调控因素的因果确定。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 1
+    },
+    {
+      "id": "E01.02.01.03",
+      "question": "已发表的普通发育调控网络中，哪些边仅由统计关系支持？",
+      "unit": "既有网络的匿名边 × 证据版本",
+      "data_types": [
+        {
+          "name": "调控网络边的证据摘要",
+          "minimum": [
+            "匿名节点键",
+            "边方向状态",
+            "证据类型",
+            "组织和发育阶段",
+            "来源",
+            "证据冲突"
+          ],
+          "use": "为文献审阅区分共变边与作者验证的边",
+          "sources": [
+            "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/",
+            "https://www.w3.org/TR/prov-o/",
+            "https://geneontology.org/docs/go-annotations/"
+          ]
+        }
+      ],
+      "scope": "限安全文献的回顾性质控，不捕捉可执行网络、目标推理或推荐候选干预。",
+      "source_note": "GO 和 PROV-O 支持功能与来源表述；现有来源未直接核任何具体网络边。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 2
+    },
+    {
+      "id": "E01.02.01.04",
+      "question": "已发表人类染色质空间观察是否交代层级、分辨率和结构不确定性？",
+      "unit": "公开空间组织描述 × 已标明分辨率层级",
+      "data_types": [
+        {
+          "name": "染色质空间组织的非坐标摘要",
+          "minimum": [
+            "组织类型",
+            "分辨率口径",
+            "观察装置类别",
+            "批次",
+            "结构层级",
+            "质量状态"
+          ],
+          "use": "识别把不同尺度、同一组织重复记录当成可配对结构的错误",
+          "sources": [
+            "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet",
+            "https://www.nature.com/articles/s41592-021-01166-8"
+          ]
+        }
+      ],
+      "scope": "限空间组织概念与公开研究级摘要。精确基因位点、接触矩阵、分子坐标和调控设计未纳入。",
+      "source_note": "NHGRI 表观基因组说明支持背景解释；REMBI 支持图像证据和空间尺度记录，无特定接触表的直接证据。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.02.01.05",
+      "question": "正常组织间的表观状态研究能否追溯标记类别、组织和变化的证据级别？",
+      "unit": "组织或公开细胞类别 × 已发布标记类别 × 研究背景",
+      "data_types": [
+        {
+          "name": "表观状态证据清单",
+          "minimum": [
+            "组织类别",
+            "标记类别",
+            "统计口径",
+            "重复性摘要",
+            "来源",
+            "审查状态"
+          ],
+          "use": "检索一致的表观状态比较，提示不匹配的组织与版本",
+          "sources": [
+            "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet",
+            "https://www.ebi.ac.uk/gxa/home"
+          ]
+        }
+      ],
+      "scope": "限正常人类组织及普通植物的研究层汇总；不列可编辑区域、序列、操作细节或表型增强方案。",
+      "source_note": "NHGRI 事实页解释标记与表达关联；EMBL-EBI Expression Atlas 概述能回查研究和样本信息，具体标记细目仍待证。 GEO 专项页返回访问校验，采用公开 Expression Atlas 概述。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.02.02.01",
+      "question": "一条 RNA 结构图或二级结构结论来自观察、推断还是教学示意？",
+      "unit": "已公开结构结论 × 报告方式",
+      "data_types": [
+        {
+          "name": "通用 RNA 结构证据记录",
+          "minimum": [
+            "RNA 类别",
+            "结构层级",
+            "测量/推断属性",
+            "模型版本",
+            "质量摘要",
+            "出处"
+          ],
+          "use": "识别把推断或教学图误引用为结构测量的陈述",
+          "sources": [
+            "https://www.genome.gov/genetics-glossary/RNA-Ribonucleic-Acid",
+            "https://www.wwpdb.org/validation/validation-reports"
+          ]
+        }
+      ],
+      "scope": "限结构角色与术语说明；结构坐标、序列、结合基序和设计训练资产未采。",
+      "source_note": "NHGRI 给出 RNA 类别通识；wwPDB 的验证报告规范区分模型和实验信息，不证个案结构。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.02.02.02",
+      "question": "已发表 RNA 加工或相对稳定性结果是否记录时间基准和测量条件？",
+      "unit": "普通组织的已刊状态比较 × 加工类结论",
+      "data_types": [
+        {
+          "name": "转录后加工与稳定性摘要",
+          "minimum": [
+            "加工类别",
+            "时间或阶段口径",
+            "观察指标",
+            "定量单位",
+            "参考状态",
+            "出处"
+          ],
+          "use": "比对研究的观察尺度，防止把单点丰度当时间变化",
+          "sources": [
+            "https://www.genome.gov/genetics-glossary/RNA-Ribonucleic-Acid",
+            "https://www.ebi.ac.uk/gxa/home",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限回顾性起始和终点的研究摘要。原始序列和实验干预步骤不在本批。",
+      "source_note": "RNA 词条和 EMBL-EBI Expression Atlas 概述支持分子类别与研究级来源，具体加工与稳定性实验尚无直接证据。 GEO 专项页返回访问校验，采用公开 Expression Atlas 概述。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.02.02.03",
+      "question": "正常组织和自然发育状态的转录记录在样本、计数单位与批次上是否匹配？",
+      "unit": "经授权公开的非敏感样本标签 × 表达特征汇总",
+      "data_types": [
+        {
+          "name": "转录状态摘要表",
+          "minimum": [
+            "匿名样本标签",
+            "表达单位",
+            "组织和阶段",
+            "批次",
+            "归档版本",
+            "缺失与覆盖"
+          ],
+          "use": "筛出跨批次或分母失配，辅助比较普通发育状态",
+          "sources": [
+            "https://www.ebi.ac.uk/gxa/home",
+            "https://www.genome.gov/genetics-glossary/RNA-Ribonucleic-Acid"
+          ]
+        }
+      ],
+      "scope": "限公开聚合的生理或自然发育资料。序列、个体临床标识和工程筛查排除在可用范围。",
+      "source_note": "EMBL-EBI Expression Atlas 概述说明系列和样本的关联；RNA 词条支持分子类别；直接实例须核定具体样本和单位。 GEO 专项页返回访问校验，采用公开 Expression Atlas 概述。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.01.01",
+      "question": "公开的普通组织蛋白条目如何区分功能观察、人工注释与计算推断？",
+      "unit": "蛋白功能证据的一条非序列注释 × 版本",
+      "data_types": [
+        {
+          "name": "蛋白功能证据和注释核对表",
+          "minimum": [
+            "匿名蛋白标签",
+            "功能术语",
+            "观察或推断类型",
+            "组织",
+            "证据代码",
+            "归档版本"
+          ],
+          "use": "查出没有原文支持的功能声明，整理两种意见",
+          "sources": [
+            "https://geneontology.org/docs/go-annotations/",
+            "https://medlineplus.gov/genetics/understanding/howgeneswork/protein/"
+          ]
+        }
+      ],
+      "scope": "限非敏感的人类普通生理支持和公开词汇；不采序列、可优化结构或功能靶点评分。",
+      "source_note": "MedlinePlus 的蛋白用途通识结合 GO 注释，在此仅支持功能证据字段。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.01.02",
+      "question": "健康人体与普通植物组织的蛋白丰度差异是否使用相同的信号尺度和组织分母？",
+      "unit": "组织样本 × 蛋白组的丰度信号",
+      "data_types": [
+        {
+          "name": "组织蛋白丰度及覆盖矩阵",
+          "minimum": [
+            "组织样本类别",
+            "蛋白组标签",
+            "强度单位",
+            "批次",
+            "检测状态",
+            "发行编号"
+          ],
+          "use": "辅助比较组织表达模式，并识别单位和缺失率差异",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+            "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868"
+          ]
+        },
+        {
+          "name": "健康组织检测覆盖摘要",
+          "minimum": [
+            "组织类别",
+            "可用批次",
+            "可定量蛋白组数",
+            "未检出比例",
+            "研究版本"
+          ],
+          "use": "核对真实未检出和技术缺失，比较研究覆盖率",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+            "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868"
+          ]
+        }
+      ],
+      "scope": "限健康人或普通拟南芥组织定量部件；未把父发行中其他部件继承为同类或绝对浓度。",
+      "source_note": "健康人体 29 类组织论文和 PRIDE 普通组织部件支持 iBAQ 与质谱标签自由强度语义。样本量及单位按各自来源。",
+      "evidence_state": "direct_research_scope_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.01.03",
+      "question": "功能论文是否把修饰类型、证据级别与蛋白总丰度分别表达？",
+      "unit": "匿名蛋白类 × 已发表修饰类别 × 依据",
+      "data_types": [
+        {
+          "name": "修饰与降解证据摘要",
+          "minimum": [
+            "修饰或周转类别",
+            "组织语境",
+            "是否定量",
+            "观测支持",
+            "判定来源",
+            "精度说明"
+          ],
+          "use": "整理普通生理文献中的分层证据和缺失信息",
+          "sources": [
+            "https://geneontology.org/docs/go-annotations/",
+            "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868"
+          ]
+        }
+      ],
+      "scope": "限普通组织及研究级类别摘要，不采具体位点、序列、降解控制或增强相关数据。",
+      "source_note": "植物图谱原元数据证实多部件包含普通组织蛋白研究及修饰类别；GO 仅支持术语与注释证据，不证具体周转过程。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.02.01",
+      "question": "酶条目中的功能分类、产物概述和实验性证据是否分别标识？",
+      "unit": "公开通用酶分类条目 × 证据记录",
+      "data_types": [
+        {
+          "name": "酶类及反应证据题录",
+          "minimum": [
+            "酶分类号",
+            "反应概念类型",
+            "来源版本",
+            "证据态",
+            "天然生理背景",
+            "测量单位状态"
+          ],
+          "use": "协助文献分类，提示未证的速率值和反应方向",
+          "sources": [
+            "https://iubmb.qmul.ac.uk/enzyme/",
+            "https://geneontology.org/docs/go-annotations/"
+          ]
+        }
+      ],
+      "scope": "限无害通用代谢类的本体、正常生理和期刊摘要。催化工程、实验条件和危险产物路径不收录。",
+      "source_note": "IUBMB 提供命名分类，GO 给出功能证据规范；反应速率与方向的实际测量须另立证据。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.02.02",
+      "question": "普通餐后与植物发育剖面的测量值是归一化计数、相对信号还是已标定浓度？",
+      "unit": "未识别个人的样本标签 × 代谢特征",
+      "data_types": [
+        {
+          "name": "普通样本代谢物剖面",
+          "minimum": [
+            "样本类别",
+            "代谢特征类别",
+            "度量单位",
+            "辨识等级",
+            "批次",
+            "归档标识"
+          ],
+          "use": "检索可比的相对丰度资料，规范缺测和未定量字段",
+          "sources": [
+            "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158543/",
+            "https://www.ebi.ac.uk/chebi/aboutChebiForward.do"
+          ]
+        },
+        {
+          "name": "代谢特征识别状态词汇表",
+          "minimum": [
+            "术语标识",
+            "报告名称",
+            "化学类别",
+            "证据类型",
+            "冲突和版本"
+          ],
+          "use": "校验名称匹配的证据，避免将匿名峰视作已鉴定化合物",
+          "sources": [
+            "https://www.ebi.ac.uk/chebi/aboutChebiForward.do",
+            "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary"
+          ]
+        }
+      ],
+      "scope": "限健康普通营养观察和安全植物生理的公开汇总；不含合成、定向代谢改造或危险信号。",
+      "source_note": "Workbench 具体餐后发行及花粉正刊能定位研究资产；ChEBI 支持代谢特征术语，未经核对的绝对浓度不得填充。",
+      "evidence_state": "direct_research_scope_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.02.03",
+      "question": "既有文献中的通路活动评分和实际代谢流是否有不同类型的证据？",
+      "unit": "无害生理研究 × 非操作通路术语 × 结论",
+      "data_types": [
+        {
+          "name": "代谢过程与测定角色摘要",
+          "minimum": [
+            "过程术语",
+            "量的单位",
+            "是否直接测量",
+            "时间背景",
+            "不确定性",
+            "出处"
+          ],
+          "use": "检查把丰度变化、通路注释、代谢流结果混用的记录",
+          "sources": [
+            "https://geneontology.org/docs/go-annotations/",
+            "https://iubmb.qmul.ac.uk/enzyme/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限非敏感普通哺乳动物生理综述和研究级结论，不列通量优化、具体合成通路或操作。",
+      "source_note": "IUBMB/GO 提供词汇与类别；目前没有对本叶独立选取的真实通量数据及测量验证。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.02.04",
+      "question": "普通生理研究中能量指标和氧化还原代理量是在什么测量尺度报告的？",
+      "unit": "组织类别 × 研究级能量或氧化还原变量",
+      "data_types": [
+        {
+          "name": "生物能量与氧化还原观测摘要",
+          "minimum": [
+            "报告量",
+            "单位",
+            "直接或代理",
+            "组织",
+            "时期",
+            "处理与缺失说明"
+          ],
+          "use": "形成仅可比较同物理量的文献索引",
+          "sources": [
+            "https://iubmb.qmul.ac.uk/enzyme/",
+            "https://geneontology.org/docs/go-annotations/",
+            "https://obofoundry.org/ontology/obi.html"
+          ]
+        }
+      ],
+      "scope": "限常规营养及自然阶段的汇总；药物干预、增强表型和工程用途不纳入。",
+      "source_note": "GO 和 IUBMB 支持该领域术语，OBI 提供观察结构；没有直接核定能量测量的发行示例。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.03.03",
+      "question": "普通内源分子的化学标识与来源所称相互作用证据是否匹配？",
+      "unit": "无害内源小分子类别 × 已公开证据条目",
+      "data_types": [
+        {
+          "name": "小分子标识与相互作用证据题录",
+          "minimum": [
+            "分子词汇标识",
+            "证据类别",
+            "来源和版本",
+            "体内及体外判定字段",
+            "不确定性"
+          ],
+          "use": "核对词汇同义、重复注释与来源轨迹",
+          "sources": [
+            "https://www.ebi.ac.uk/chebi/aboutChebiForward.do",
+            "https://geneontology.org/docs/go-annotations/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限营养和普通代谢物概念，未采可用结合参数、结构构建、化学合成或筛选目标。",
+      "source_note": "ChEBI 提供分子词汇，GO/PROV-O 提供出处和说明；没有直接科学文证核验特定相互作用。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 8
+    },
+    {
+      "id": "E01.04.01.01",
+      "question": "公开结构陈述的模型来源和验证报告能否区分已观察信息与计算近似？",
+      "unit": "普通对象的公开结构题录 × 验证报告版本",
+      "data_types": [
+        {
+          "name": "三维结构研究质量摘要",
+          "minimum": [
+            "结构类别",
+            "实验或预测记录",
+            "模型版本",
+            "分辨率类别",
+            "缺失区摘要",
+            "质量说明"
+          ],
+          "use": "辅助审阅结构文献来源，防止混用置信度与实测指标",
+          "sources": [
+            "https://www.wwpdb.org/validation/validation-reports",
+            "https://www.nature.com/articles/s41592-021-01166-8"
+          ]
+        }
+      ],
+      "scope": "限普通非致病对象的公开报告元数据。结构坐标、运行模型、位点推断或稳定性优化不纳入。",
+      "source_note": "wwPDB 验证报告支持质量旗标与参照对象；REMBI 可补充影像或重构证据的来源。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.04.01.02",
+      "question": "已有复合物研究的组分关系与空间接近证据，分别由哪种记录支撑？",
+      "unit": "普通复合物匿名记录 × 已公开结构证据",
+      "data_types": [
+        {
+          "name": "复合物结构关系摘要",
+          "minimum": [
+            "匿名复合物标签",
+            "组分数",
+            "空间关系类型",
+            "证据种类",
+            "验证状态",
+            "来源"
+          ],
+          "use": "核查文献声称的组分关系与对应出处是否一致",
+          "sources": [
+            "https://www.wwpdb.org/validation/validation-reports",
+            "https://geneontology.org/docs/go-annotations/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限普通生理或公开通用摘要。不采分子对接坐标、结合界面或亲和力设计。",
+      "source_note": "wwPDB 对结构报告有质量说明，GO 支持组分类别和功能注释；不能将空间接近的记录视为功能等价。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.04.02",
+      "question": "一条关于构象变化的已刊判断来自静态对照、直接时序观察还是模拟？",
+      "unit": "已发布普通分子结构论断 × 观察阶段或模型快照口径",
+      "data_types": [
+        {
+          "name": "构象变化证据索引",
+          "minimum": [
+            "观察或模拟标签",
+            "状态类别",
+            "时间单位可用性",
+            "模型版本",
+            "验证类型",
+            "证据位置"
+          ],
+          "use": "标注论文中的模型估计层级，防止把模拟轨迹误作实测",
+          "sources": [
+            "https://www.wwpdb.org/validation/validation-reports",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限学术陈述与测量角色梳理；不采实际轨迹、初始构象、分子工程参数或动力学步骤。",
+      "source_note": "wwPDB 仅支持结构报告，PROV-O 支持派生关系；暂无直接核定的安全构象轨迹发行。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.05.01.01",
+      "question": "天然组织的显微影像是否有足够空间元数据分辨细胞器和亚细胞结构？",
+      "unit": "正常组织的显微视野 × 匿名亚细胞区域",
+      "data_types": [
+        {
+          "name": "亚细胞结构图像及角色元数据",
+          "minimum": [
+            "图像方式",
+            "视野关系",
+            "像素单位",
+            "标注来源",
+            "标签质量",
+            "发布版本"
+          ],
+          "use": "验证空间尺度和标注一致性，辅助已标注图像的结构分类",
+          "sources": [
+            "https://www.nature.com/articles/s41592-021-01166-8",
+            "https://www.ebi.ac.uk/bioimage-archive/",
+            "https://obofoundry.org/ontology/uberon.html"
+          ]
+        }
+      ],
+      "scope": "限正常细胞或普通植物的已公开影像；致病样本及处理方法不纳入。未独立选择载荷。",
+      "source_note": "REMBI 定义图像元数据需求；BioImage Archive 支持归档部件；实际亚细胞标签须对应指定安全发行。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.05.01.02",
+      "question": "健康组织图谱中的细胞类型标签和瞬时状态标签是否有可追溯的定义？",
+      "unit": "已公开健康组织图谱 × 细胞类别或样本聚合状态",
+      "data_types": [
+        {
+          "name": "细胞类型与状态的公共汇总",
+          "minimum": [
+            "组织",
+            "细胞术语",
+            "状态定义",
+            "批次和计数分母",
+            "标注来源",
+            "版本"
+          ],
+          "use": "支持分类标签对齐、发现过度合并的细胞类型或状态",
+          "sources": [
+            "https://www.humancellatlas.org/",
+            "https://obofoundry.org/ontology/cl.html",
+            "https://www.ebi.ac.uk/gxa/sc/home"
+          ]
+        }
+      ],
+      "scope": "限健康组织、普通发育或研究级匿名汇总，未经授权个人数据和操作实验资产不纳入。",
+      "source_note": "CL 支持细胞类型标准术语；HCA 和单细胞图谱服务支持图谱发现，状态定义仍须逐组可回查。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.05.01.03",
+      "question": "普通细胞影像支持哪些形态量，而哪些功能判断来自独立的量表或读数？",
+      "unit": "非敏感显微图像中的单细胞实例 × 可追溯功能摘要",
+      "data_types": [
+        {
+          "name": "细胞形态和功能分列的观测记录",
+          "minimum": [
+            "匿名细胞实例",
+            "形态计量单位",
+            "功能读数类别",
+            "是否确有配对",
+            "时间窗",
+            "标注证据"
+          ],
+          "use": "验证形态和功能配对的逻辑，提示跨样本错误归因",
+          "sources": [
+            "https://www.nature.com/articles/s41592-021-01166-8",
+            "https://obofoundry.org/ontology/cl.html",
+            "https://obofoundry.org/ontology/obi.html"
+          ]
+        },
+        {
+          "name": "影像配对覆盖记录",
+          "minimum": [
+            "安全视野或匿名对象身份",
+            "配对批次",
+            "是否共时",
+            "匹配支持",
+            "未匹配原因"
+          ],
+          "use": "按观察层级分开直接配对、仅同类和未知",
+          "sources": [
+            "https://www.nature.com/articles/s41592-021-01166-8",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限正常组织或普通植物的影像属性；形态本身不作为功能或处理成功的证据。",
+      "source_note": "REMBI 支持空间观察与图像来源，CL 定义细胞术语，OBI 支持观察质控；没有已核实例级功能配对。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.05.02.01",
+      "question": "普通组织更新研究如何把周期、衰老和凋亡的作者标签与观测时间对齐？",
+      "unit": "健康组织研究 × 公开聚合的状态计数时点",
+      "data_types": [
+        {
+          "name": "自然细胞周期和存活状态摘要",
+          "minimum": [
+            "组织及阶段",
+            "状态词汇",
+            "时间",
+            "有效计数分母",
+            "证据来源",
+            "缺失口径"
+          ],
+          "use": "识别异步状态及稀疏时间窗，辅助公开文献分组",
+          "sources": [
+            "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+            "https://obofoundry.org/ontology/cl.html"
+          ]
+        }
+      ],
+      "scope": "限正常生理与自然发育的摘要。药物、病原、工程或操作性诱导不纳入。",
+      "source_note": "NHGRI 细胞周期通识和 CL 支持周期与细胞类别。凋亡页面没有返回可定位正文，衰老与死亡样本尚未独立核实。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.05.02.02",
+      "question": "正常组织研究提出的细胞通信结论是否有直接时序观察，还是仅共表达推断？",
+      "unit": "公开研究 × 两类匿名细胞状态的证据关联",
+      "data_types": [
+        {
+          "name": "细胞通信与调控证据索引",
+          "minimum": [
+            "组织",
+            "发送和接收方向状态",
+            "证据类型",
+            "配对范围",
+            "作者结论",
+            "复验状态"
+          ],
+          "use": "审核文献中的直接观察与推断角色，防止误将配体共变当功能实证",
+          "sources": [
+            "https://geneontology.org/docs/go-annotations/",
+            "https://obofoundry.org/ontology/cl.html",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限普通组织自然协调机制的回顾描述；不记录可执行调控、具体靶标或刺激程序。",
+      "source_note": "GO/CL 适用于术语，PROV-O 用于记录推断链。本叶暂无独立的直接通信实例核验。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.05.02.03",
+      "question": "既有研究能否从摘要分清报告的扰动属性、响应、对照和证据缺失？",
+      "unit": "已发表安全研究的匿名条件 × 研究级观察摘要",
+      "data_types": [
+        {
+          "name": "遗传扰动研究的匿名质量与出处记录",
+          "minimum": [
+            "匿名比较键",
+            "是否报告对照",
+            "是否有重复",
+            "响应证据类型",
+            "发表版本",
+            "独立复核状态"
+          ],
+          "use": "仅做质控与来源回查，帮助识别不充分的证据",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/",
+            "https://obofoundry.org/ontology/obi.html",
+            "https://www.nature.com/articles/s41592-021-01205-4"
+          ]
+        }
+      ],
+      "scope": "本批限对已发表安全摘要的回顾性元数据。无遗传改造方案、靶点、材料、实验流程、响应载荷或干预设计。",
+      "source_note": "PROV-O、OBI 与 DOME 支持证据及质量字段；没有为本叶核实任何直接遗传扰动数据源。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.05.02.04",
+      "question": "已发表的普通环境比较是否有可确认的时间边界、观测分母或基线？",
+      "unit": "公开普通生态或生理观察的匿名条件比较 × 聚合摘要",
+      "data_types": [
+        {
+          "name": "非遗传条件关联的观察摘要",
+          "minimum": [
+            "条件类别",
+            "时间窗",
+            "基线来源",
+            "直接测量或代理",
+            "观察分母",
+            "混杂状态"
+          ],
+          "use": "文献核验与状态变化分类，区分关联和因果证据",
+          "sources": [
+            "https://obofoundry.org/ontology/obi.html",
+            "https://www.w3.org/TR/prov-o/",
+            "https://obofoundry.org/ontology/po.html"
+          ]
+        }
+      ],
+      "scope": "限非感染、非药物、非工程的天然环境观察；不提供刺激参数、载荷或实验操作。",
+      "source_note": "OBI 支持观察类型与角色，Plant Ontology 提供发育语境；没有直接干预案例证据。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.05.02.05",
+      "question": "同一已发表的状态变化如何记录多个已观察条件及对照证据的缺项？",
+      "unit": "既有普通自然观察中匿名状态组合 × 公开研究期",
+      "data_types": [
+        {
+          "name": "联合状态比较的非操作证据摘要",
+          "minimum": [
+            "匿名条件键",
+            "观察窗口",
+            "是否区分各条件贡献",
+            "缺失与混杂状态",
+            "证据来源",
+            "结论范围"
+          ],
+          "use": "检索语义一致的观察研究，提示缺对照时无法拆分贡献",
+          "sources": [
+            "https://obofoundry.org/ontology/obi.html",
+            "https://www.w3.org/TR/prov-o/",
+            "https://www.nature.com/articles/s41592-021-01205-4"
+          ]
+        }
+      ],
+      "scope": "仅限自然共同变化的研究级回顾记录。此安全子范围不构成联合扰动实验数据，干预设计和工程路径留空。",
+      "source_note": "仅核证据结构与质量条件；本批没有可提供的直接联合扰动资料。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.06.01.01",
+      "question": "已发表正常发育图谱中的细胞阶段是否记录观察支持及命运推断的方法类别？",
+      "unit": "公开聚合的正常发育阶段 × 细胞标签或状态转换结论",
+      "data_types": [
+        {
+          "name": "发育细胞状态的阶段证据表",
+          "minimum": [
+            "阶段术语",
+            "组织类别",
+            "细胞类别",
+            "是否直接追踪",
+            "匹配口径",
+            "来源版本"
+          ],
+          "use": "筛查混用了发育顺序和推断轨迹的条目",
+          "sources": [
+            "https://obofoundry.org/ontology/cl.html",
+            "https://obofoundry.org/ontology/hsapdv.html",
+            "https://www.humancellatlas.org/"
+          ]
+        }
+      ],
+      "scope": "限天然正常发育的公开研究级概况；培养、分化操作、改造方案和个体资料不收录。",
+      "source_note": "CL 和发育阶段本体为两类标签提供定位，HCA 是研究项目来源，并不证明某个命运转换得到实测。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.06.01.02",
+      "question": "自然胚胎发育记录能否同时定位阶段定义和可见形态观察？",
+      "unit": "自然胚胎的公开参考阶段 × 报告的形态观察",
+      "data_types": [
+        {
+          "name": "自然胚胎阶段与形态摘要",
+          "minimum": [
+            "物种普通名称",
+            "阶段术语",
+            "时间定义",
+            "形态特征类别",
+            "来源",
+            "异常或缺测状态"
+          ],
+          "use": "辅助影像注释和阶段检索，保持不同物种阶段语义",
+          "sources": [
+            "https://obofoundry.org/ontology/po.html",
+            "https://obofoundry.org/ontology/hsapdv.html",
+            "https://medlineplus.gov/ency/article/002398.htm"
+          ]
+        }
+      ],
+      "scope": "限正常自然发育的非操作图谱和高层描述；个体材料、实验优化、干预及敏感机制排除。",
+      "source_note": "MedlinePlus 是人类发育常识；发育阶段及植物术语帮助定位不同语境。没有实际形态图像配对核证。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.06.01.03",
+      "question": "正常生殖发育的教材或论文是否分清直接观察阶段和分子代理？",
+      "unit": "普通物种的已发表生殖发育阶段 × 观察类别",
+      "data_types": [
+        {
+          "name": "正常生殖阶段的证据摘要",
+          "minimum": [
+            "阶段名称",
+            "组织或样本类别",
+            "观察或代理",
+            "时间基准",
+            "证据层级",
+            "来源"
+          ],
+          "use": "科研检索和术语排歧，不承担过程复现",
+          "sources": [
+            "https://obofoundry.org/ontology/po.html",
+            "https://medlineplus.gov/ency/article/002398.htm",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158543/"
+          ]
+        }
+      ],
+      "scope": "限普通植物花粉阶段及高层天然发育知识。不涉及生殖操作、受精流程、促繁或改造。",
+      "source_note": "Plant Ontology 提供阶段词；安全花粉观察支持期段比较，不证明发生了受精或任何后代结果。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.06.01.04",
+      "question": "正常器官形成比较中的尺度、阶段和观察单元能否匹配？",
+      "unit": "单株某器官实例 × 观察日或自然发育阶段",
+      "data_types": [
+        {
+          "name": "植物器官形态时序观察",
+          "minimum": [
+            "器官类别",
+            "匿名植株标识",
+            "日或发育阶段",
+            "测量尺度",
+            "标注类型",
+            "发行"
+          ],
+          "use": "辅助普通植物器官轮廓分割及阶段检索，记录同株重复",
+          "sources": [
+            "https://obofoundry.org/ontology/po.html",
+            "https://www.ipb.uni-bonn.de/data/pheno4d/",
+            "https://www.nature.com/articles/s41592-021-01166-8"
+          ]
+        },
+        {
+          "name": "自然发育阶段对照题录",
+          "minimum": [
+            "物种普通名称",
+            "阶段",
+            "器官术语",
+            "观察窗",
+            "证据等级",
+            "数据发行"
+          ],
+          "use": "把阶段定义编入影像检索，不从形态直接推断分子调控",
+          "sources": [
+            "https://obofoundry.org/ontology/po.html",
+            "https://www.ipb.uni-bonn.de/data/pheno4d/"
+          ]
+        }
+      ],
+      "scope": "限普通模型作物的非干预器官形态，不证发育调控机制。是否涉及种植产量等按整项研究目的另审。",
+      "source_note": "Pheno4D 的发行说明支持同株点云和器官类别，Plant Ontology 提供解剖与阶段术语。未将形态变化推断为调控。",
+      "evidence_state": "direct_research_scope_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.06.02.01",
+      "question": "正常组织内细胞邻近、像素共同落位和解剖分区有哪些不同的观察支持？",
+      "unit": "经授权公开的健康组织切片类别 × 空间区域",
+      "data_types": [
+        {
+          "name": "组织空间架构摘要与尺度证据",
+          "minimum": [
+            "组织类别",
+            "切片和区域标识状态",
+            "空间单位",
+            "区域标注",
+            "共现范围",
+            "出处"
+          ],
+          "use": "核证原文空间标签、尺度或相邻判断，防止与功能关系混写",
+          "sources": [
+            "https://obofoundry.org/ontology/uberon.html",
+            "https://www.nature.com/articles/s41592-021-01166-8",
+            "https://www.humancellatlas.org/"
+          ]
+        }
+      ],
+      "scope": "限正常组织的元数据和空间类别，不采有风险的详细位点、个人标识或敏感载荷。",
+      "source_note": "Uberon 提供组织分区名，REMBI 支持图像及坐标系元数据，HCA 支持主题范围；微环境直接证据需具体数据。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    },
+    {
+      "id": "E01.06.02.02",
+      "question": "已发表的稳态研究如何区别一时共现和在同一对象上反复观察的细胞协作？",
+      "unit": "普通健康组织 × 重复观察时间窗的聚合记录",
+      "data_types": [
+        {
+          "name": "组织自然稳态与协作证据索引",
+          "minimum": [
+            "研究单位",
+            "重复观察与否",
+            "组织",
+            "分母",
+            "证据类型",
+            "混杂或缺测说明"
+          ],
+          "use": "识别静态图谱不支持动态协作的情形，帮助添加研究证据限制",
+          "sources": [
+            "https://obofoundry.org/ontology/cl.html",
+            "https://obofoundry.org/ontology/uberon.html",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限自然组织稳态和学术元数据。调节或增强协作的实验、干预和模拟操作不纳入。",
+      "source_note": "解剖和细胞本体支持实体标签；PROV-O 支持重复观察的来源链，无本叶已核动态对照实例。",
+      "evidence_state": "scope_only_direct_evidence_pending",
+      "related_dreq_count": 3
+    },
+    {
+      "id": "E01.06.02.03",
+      "question": "多个模态声称观察到同一细胞或组织系统时，是否有可回查的配对和版本证据？",
+      "unit": "经证实的普通组织样本标签 × 模态 × 时间窗",
+      "data_types": [
+        {
+          "name": "样本多组学证据关联与对齐记录",
+          "minimum": [
+            "匿名样本键",
+            "模态类型",
+            "观察时窗",
+            "配对等级",
+            "归档和版本",
+            "缺失类别"
+          ],
+          "use": "关联公开健康样本层证据，检查把同论文或同组织误当配对的情况",
+          "sources": [
+            "https://www.ebi.ac.uk/biostudies/",
+            "https://www.w3.org/TR/prov-o/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/"
+          ]
+        },
+        {
+          "name": "版本配对与允许复用的出处表",
+          "minimum": [
+            "模态源标识",
+            "版本",
+            "共用范围",
+            "缺失类别",
+            "再利用权利状态",
+            "回查位置"
+          ],
+          "use": "检测逐模态语义差异以及缺证配对",
+          "sources": [
+            "https://www.ebi.ac.uk/biostudies/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限健康样本聚合的身份与资料来源核对；未经授权个体和原始序列、工程或高风险数据均不采。",
+      "source_note": "BioStudies 提供项目及子资产登记；健康组织定量图谱支持普通组织跨部件背景，但精确配对仍需逐部件证据。",
+      "evidence_state": "terminology_or_record_design_supported",
+      "related_dreq_count": 4
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://obofoundry.org/ontology/uberon.html",
+      "title": "Uberon anatomy ontology",
+      "publisher": "OBO Foundry",
+      "sha256": "ea1c454aa5745de9bddc7795a0fdf2723ad21854bfbe697adfecb841c4de0f94",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "OBO Foundry Uberon 对跨物种解剖结构术语的定位",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://obofoundry.org/ontology/hsapdv.html",
+      "title": "Human Developmental Stages Ontology",
+      "publisher": "OBO Foundry",
+      "sha256": "e51221411d31e38f4fa208dd4440294cd0742edc8fdefe16cf634fd60956b827",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "OBO Foundry Human Developmental Stages 概述",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+      "title": "Genome assembly data report metadata",
+      "publisher": "NCBI",
+      "sha256": "45c85a48d4bf73605d53d7fac0c7551ea6ed12a566e945a04859bc56af95174f",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "NCBI Genome assembly report 的组装 accession、level、assembly statistics 字段说明",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/bioimage-archive/",
+      "title": "BioImage Archive metadata overview",
+      "publisher": "EMBL-EBI",
+      "sha256": "7e5e2e20329ba54fcafcd07e171a7496f43f6f6ea5bedb9b82920f37d0ad0701",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "BioImage Archive 的项目与影像元数据概述",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+      "title": "Cell cycle glossary",
+      "publisher": "NHGRI",
+      "sha256": "c9ef59ec942200f3474d990dd398df2d368818256d1d120fe1773644f576e3d6",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "NHGRI Cell Cycle 通识中的状态和阶段定义",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/apoptosis",
+      "title": "Apoptosis glossary entry",
+      "publisher": "US National Cancer Institute",
+      "sha256": "5edbe1f43965d920e9b46834894686bbfc7bb0575088e31aa941975928967a7e",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "入口返回非目标页面，未取得凋亡词条正文",
+      "status": "blocked_or_no_target_content",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/gxa/sc/home",
+      "title": "Single Cell Expression Atlas documentation and metadata",
+      "publisher": "EMBL-EBI",
+      "sha256": "5d41ba2c419bfb589a5adb43190b2339516993aabe5d7498973f162940104a28",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "Single Cell Expression Atlas 首页数据和分组元数据语境",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/chebi/aboutChebiForward.do",
+      "title": "About ChEBI",
+      "publisher": "EMBL-EBI",
+      "sha256": "020e5214e8e258ec6ee842bb03fb3e0dd341eb06fd3508b997dbb1e21b17250e",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "About ChEBI 的实体词汇和本体作用",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/understanding/basics/chromosome/",
+      "title": "What is a chromosome?",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "2ec3bff8578bd0d37b17cf418868d20375528c71b32773eeda7427bdbe2dc14a",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "MedlinePlus Genetics 页面定义与人类染色体描述",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://obofoundry.org/ontology/cl.html",
+      "title": "Cell Ontology",
+      "publisher": "OBO Foundry",
+      "sha256": "ff7135ceb322954c37465622587b52f0ef3872aabba8cdf03728ffe18441942e",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "OBO Foundry Cell Ontology 的领域和术语范围",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/",
+      "title": "ClinVar review status",
+      "publisher": "NCBI",
+      "sha256": "dd9e46eaa9369843ff1e5fa287d91d861c99220dc462372cb3fdecd2004739b5",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "访问仅返回反自动化页，未取得审查等级内容",
+      "status": "blocked_or_no_target_content",
+      "http_status": 200
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
+      "title": "ClinVar: public archive of relationships among sequence variation and human phenotype",
+      "publisher": "NLM PMC / Nucleic Acids Research",
+      "sha256": "adc17b8968c7b8757e50639740e3a221f2b78349877c30d611dc8ed293d4bfde",
+      "retrieved_at": "2026-12-11T05:22:41+00:00",
+      "locator": "归档论文的临床解释、提供者断言和证据类字段",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/ency/article/002398.htm",
+      "title": "Fetal development overview",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "8b1c16db25ec6ad4110f9c3f8451b799777c734a0a4277b030fd72235ed28bb3",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "MedlinePlus 医学百科中自然发育阶段的高层介绍",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://iubmb.qmul.ac.uk/enzyme/",
+      "title": "Enzyme nomenclature",
+      "publisher": "IUBMB",
+      "sha256": "1d72280ffb18c05f23d885105fb6ae311e0a0b4b108c930516963cf1a4510156",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "IUBMB 公开酶命名与分类总览",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet",
+      "title": "Epigenomics fact sheet",
+      "publisher": "NHGRI",
+      "sha256": "3ad6c5e5c99a55e43c5a5a13d37e47010474c770e2598696f907eaa5a3dec8f2",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "Fact Sheet 中表观标记与表达关系的通识说明",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/gxa/home",
+      "title": "Expression Atlas overview",
+      "publisher": "EMBL-EBI",
+      "sha256": "fce6de893ae9ac682b1ba42f6eb286934f2364019644de917916351ffe82672b",
+      "retrieved_at": "2026-12-11T05:20:56+00:00",
+      "locator": "Expression Atlas 首页面的表达资料与条件入口",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/genetics-glossary/Genome",
+      "title": "Genome",
+      "publisher": "NHGRI",
+      "sha256": "907f869a99ec8382301c11b64180032409508123591c906cb2921de36c3bd246",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "NHGRI 术语定义 Genome",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://geneontology.org/docs/go-annotations/",
+      "title": "GO annotations",
+      "publisher": "Gene Ontology Consortium",
+      "sha256": "1f1f09fec7484f0fc566b1d1e4dd11e65ee5e2ea48a5dc24996a2463f217f32c",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "Introduction to GO annotations 中术语、来源和证据代码角色",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/gwas/docs/faq",
+      "title": "GWAS Catalog FAQ",
+      "publisher": "EMBL-EBI",
+      "sha256": "2bc236af7644ea74ccddc068ad3d99c80fcf54269d2151570af54dd9d4f4309f",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "FAQ 中研究、样本人群及总结统计的定义",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/genetics-glossary/Haplotype",
+      "title": "Haplotype",
+      "publisher": "NHGRI",
+      "sha256": "cd66445cb005922cbb74cabec4b9ed280ba2ccb8679dbd42bf0d805b332005ac",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "NHGRI Haplotype 定义及 illustrative text",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.humancellatlas.org/",
+      "title": "Human Cell Atlas project scope",
+      "publisher": "Human Cell Atlas",
+      "sha256": "865b546f6d4704eb86e4cc3a4bee6a64810ad16c3cdf23ddb9c322ea00211d92",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "Human Cell Atlas 官网的健康人体细胞图谱研究范围",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+      "title": "Patterns of genetic inheritance",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "2ebae69d6e347695cd716fbe64752e7e16e41f4d17678699b87729f78d002e2a",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "MedlinePlus Genetics 的 inheritance patterns 分类表",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/",
+      "title": "How genes are regulated",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "f1a1a16bc1afac66841b1bdc27202f1875a9d98dd3fc93e21aaa0b0b6dcf6a2b",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "MedlinePlus Can genes be turned on and off in cells? 的表达调控通识",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/protein/",
+      "title": "What are proteins and what do they do?",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "7594f64a57e069fc5a542bce4a1762ad82d72c613ba4591666bb2440bfb7adbc",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "MedlinePlus 蛋白分子类型与功能通识",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary",
+      "title": "Postprandial metabolomic study summary",
+      "publisher": "NIH NMDR / UCSD Metabolomics Workbench",
+      "sha256": "d3f6af4e1be615b22716b3c1fd88c88f8dea898b1531e04240f80dd691369f8c",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "Study ID、测量类别、样本数及发行版本；仅定位普通餐后研究",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://obofoundry.org/ontology/obi.html",
+      "title": "Ontology for Biomedical Investigations",
+      "publisher": "OBO Foundry",
+      "sha256": "9cf99c73f127dcbcfa3b81cd69dd3a80fde13d0592706ad68252ab8eef0574f6",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "OBO Foundry Ontology for Biomedical Investigations 公开范围概述",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/",
+      "title": "Mitochondrial DNA overview",
+      "publisher": "US NLM MedlinePlus",
+      "sha256": "b9566390091dbf83cc66c0cfe5f3eb78e174c752b15e82bbc5e11c3b5d8361c8",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "MedlinePlus Genetics 的 mitochondrial DNA 定义",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/data/pheno4d/",
+      "title": "Pheno4D public morphology release description",
+      "publisher": "University of Bonn",
+      "sha256": "f8242df37c6929e432570b7650c0f3447fb184ed7e9f684690c43c2db6440998",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "Dataset 小节的植株、观察日与点云标注计数",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/biostudies/",
+      "title": "BioStudies metadata service",
+      "publisher": "EMBL-EBI",
+      "sha256": "ec03ae780576749029debce4cc01dfa94292d79e0c49e8a3ec349695f5f44d7e",
+      "retrieved_at": "2026-12-11T05:17:04+00:00",
+      "locator": "BioStudies 官网研究和部件集合的项目索引",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/our-work/Advances-in-Genomics/new-human-pangenome-reference",
+      "title": "Human pangenome reference overview",
+      "publisher": "NHGRI",
+      "sha256": "0c7b868b40c18bec0fdd8613e4c437c62c354c61cdd2590c4fbc826da58dba52",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "候选 NHGRI 入口返回 404。另用正式期刊摘要验证高层范围",
+      "status": "blocked_or_no_target_content",
+      "http_status": 404
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41586-023-05896-x",
+      "title": "A draft human pangenome reference",
+      "publisher": "Crossref / Nature",
+      "sha256": "ee0a953a42df24784c6734af13ab80b604820cd6a2cfd7f7068bf896dc90e431",
+      "retrieved_at": "2026-12-11T05:20:29+00:00",
+      "locator": "出版摘要的人类泛基因组样本与公共组装发行范围，仅作汇总证据",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://obofoundry.org/ontology/po.html",
+      "title": "Plant Ontology",
+      "publisher": "OBO Foundry",
+      "sha256": "672ded123dbedc17ecbdcb9132f7c31ebd11b54cce58d4a3c47d9becf4efc2fe",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "OBO Foundry Plant Ontology 对解剖及发育术语的定位",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158543/",
+      "title": "Published ordinary Arabidopsis pollen-stage observations",
+      "publisher": "Frontiers in Plant Science / NLM",
+      "sha256": "25f6cdeda057e0bd9f45c3723b398ef4ba33acef9a551a83c609f10dde5afb39",
+      "retrieved_at": "2026-12-11T05:17:37+00:00",
+      "locator": "Data Availability 的 ST002060 与项目 DOI；只用于普通花粉阶段的观测摘要",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+      "title": "Quantitative atlas of 29 healthy human tissues",
+      "publisher": "Molecular Systems Biology / NLM",
+      "sha256": "0fd0cdabbdae3369ed0bdb37512095ef9ab4ebf6ff854c33cccaf5d6f02a8401",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "Results 的 iBAQ 及 15,210 protein groups；Data availability 的蛋白归档",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868",
+      "title": "Arabidopsis proteomic tissue atlas metadata",
+      "publisher": "EMBL-EBI PRIDE",
+      "sha256": "61d619b8707bf400c7a36f3b719d46f26998ea423a300fb05b227757ea155318",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "PRIDE 的 accession、projectDescription 及 quantificationMethods；适用普通组织丰度部件",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-021-01166-8",
+      "title": "REMBI image metadata standard",
+      "publisher": "Nature Methods",
+      "sha256": "1a2badcb19d8f86100dae413e99109d7112cf2477f66d49799b2cbd5b37e783a",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "REMBI 正文 Recommended Metadata 及其影像元数据说明",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.genome.gov/genetics-glossary/RNA-Ribonucleic-Acid",
+      "title": "RNA glossary",
+      "publisher": "NHGRI",
+      "sha256": "4c5adeaa0bf43de0836c0e91d3774ef187b4ea8fef604d809e47b982b536b4c8",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "NHGRI 术语 Ribonucleic Acid (RNA)",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/info/overview.html",
+      "title": "GEO overview",
+      "publisher": "NCBI",
+      "sha256": "eff69521fd2dcb85b264fd35375634a9397db9b2365a4c5e818a93274adc090c",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "访问仅返回反自动化页，未取得预期资料正文",
+      "status": "blocked_or_no_target_content",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-021-01205-4",
+      "title": "DOME recommendations for supervised learning validation in biology",
+      "publisher": "Nature Methods",
+      "sha256": "be2e4423fff673bdd8c4623e3bc7d2eadf943935871219e911292ea336a16c00",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "DOME 正文的四类验证、报告与监督学习透明度条目",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://vrs.ga4gh.org/en/stable/",
+      "title": "Variation Representation Specification",
+      "publisher": "GA4GH",
+      "sha256": "ea5c303245f8d8bdbdf502397ff1c171bcb0d4803877ca0eb314d53073e76736",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "VRS 文档主页面及方案总体说明，仅用于表示概念",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.wwpdb.org/validation/validation-reports",
+      "title": "wwPDB validation reports",
+      "publisher": "wwPDB",
+      "sha256": "6b667d64064fc454929720ed1639c86e86288d60f367637bec0fb13f9f63c6a9",
+      "retrieved_at": "2026-12-11T05:17:03+00:00",
+      "locator": "Validation Reports 公开文档目录与模型验证报告角色",
+      "status": "retrieved",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "title": "PROV-O: The PROV Ontology",
+      "publisher": "W3C",
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "retrieved_at": "2026-12-11T05:17:02+00:00",
+      "locator": "PROV-O 对 entity、activity、agent、derived relation 的说明",
+      "status": "retrieved",
+      "http_status": 200
+    }
+  ]
+}

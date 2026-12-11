@@ -1,0 +1,736 @@
+{
+  "rows": [
+    {
+      "id": "E05.01.01",
+      "question": "分子层性能研究条目的发布和权限状态如何稳定登记？",
+      "unit": "限定到一条受限研究目录记录或其版本。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "本叶面向分子设计和性能，不适用惰性医用材料物性。科学观测单元及必要数据类型不在本交付内。 M1 线索仅作范围检查（DREQ-0467、DREQ-0468、DREQ-0469、DREQ-0470等）。"
+    },
+    {
+      "id": "E05.01.02",
+      "question": "遗传设计类条目如何在分类树修订中保留身份和挂接状态？",
+      "unit": "条目版本或迁移关系。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "目录身份与其研究内容分开。该叶的设计数据不作公开招募或 AI 规划。 M1 线索仅作范围检查（DREQ-0458、DREQ-0459、DREQ-0460）。"
+    },
+    {
+      "id": "E05.02.01.01",
+      "question": "受限条目如何证明其审批记录适用于同一版本？",
+      "unit": "向溯源登记提供的条目版本和审查事件。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "无可交付的非生物体材料测试子范围。 M1 线索仅作范围检查（DREQ-0461、DREQ-0462、DREQ-0463）。"
+    },
+    {
+      "id": "E05.02.01.02",
+      "question": "人工生命系统类别在迁移中如何避免与公开合规记录混成一项资产？",
+      "unit": "分类引用或版本化合规记录。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "外部治理材料仅作登记语境，不挂接该主题的设计、验证或评测数据。 M1 线索仅作范围检查（DREQ-0464、DREQ-0465、DREQ-0466）。"
+    },
+    {
+      "id": "E05.02.02.01",
+      "question": "历史分类条目和现行受限目录如何保持可追溯的引用边界？",
+      "unit": "一对历史与现行条目引用。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "只保留治理入口。没有可核准招募的惰性材料属性。 M1 线索仅作范围检查（DREQ-0476、DREQ-0477、DREQ-0478）。"
+    },
+    {
+      "id": "E05.02.02.02",
+      "question": "仅有研究标签时如何标示范围仍待核和引用不足？",
+      "unit": "受限发布的题录状态。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "类别聚焦工程化生物体性能，惰性材料结果不可映射到此。 M1 线索仅作范围检查（DREQ-0479、DREQ-0480、DREQ-0481）。"
+    },
+    {
+      "id": "E05.02.02.03",
+      "question": "合规清单怎样分别标识发行范围、访问限制和复用许可？",
+      "unit": "登记级记录，不包含生产测量。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "生产率属于受限生物系统性能，本轮无此类数据类型或来源。 M1 线索仅作范围检查（DREQ-0482、DREQ-0483、DREQ-0484）。"
+    },
+    {
+      "id": "E05.03.01.01",
+      "question": "拟议的分类路由如何记录人工系统条目的范围限制？",
+      "unit": "一条候选分类路由。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "惰性医用材料应在相邻材料叶审查，活体工程主材料不在本轮。 M1 线索仅作范围检查（DREQ-0485、DREQ-0486、DREQ-0487）。"
+    },
+    {
+      "id": "E05.03.01.02",
+      "question": "如何给敏感研究条目保留权利审查和撤回状态？",
+      "unit": "一个可版本化的题录状态或治理事件。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "只允许保留目录级审查信息。非生命材料测试在 E05.03.02 另核。 M1 线索仅作范围检查（DREQ-0488、DREQ-0489、DREQ-0490）。"
+    },
+    {
+      "id": "E05.03.02",
+      "question": "用于接触或支承生物体的惰性医用材料，其物性结论与成品配合表现分别如何比较？",
+      "unit": "固定版本中的惰性材料试件或器械配合组件的独立测试结果。",
+      "data_types": [
+        {
+          "name": "惰性医用材料物性结果",
+          "minimum": "材料或成品版本、试件类别、性质名、报告单位、结果值或汇总统计、适用条件及原发表定位",
+          "use": "在相容的试件与单位内比较力学终点；保留不可横比的条件。",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.5569184"
+          ]
+        },
+        {
+          "name": "惰性植入器械组件配合结果",
+          "minimum": "组件版本、配合指标、测量层级、报告单位、记录缺失状态、发布证据",
+          "use": "提取配合边界及其报告出处；不转作临床安全预测。",
+          "sources": [
+            "https://api.datacite.org/dois/10.6084/m9.figshare.14304784.v1"
+          ]
+        }
+      ],
+      "scope": "局部可研究。限非活体医用材料物性与器械配合结果，主要目的须明确为生物/医用场景的材料功能。临床疗效、活体改造、通用商品复合材料及制备工艺另行处理。",
+      "source_note": "两份不同发布者的正式 DOI 支持牙科材料和器械配合的安全物性范围。证据只到题录与已说明的结果类型，完整测试单位和值仍需原表核对。 M1 线索仅作范围检查（DREQ-0491、DREQ-0492、DREQ-0493）。"
+    },
+    {
+      "id": "E05.04.01.01",
+      "question": "合规审查应如何区分科学数据载荷与公开登记？",
+      "unit": "登记文档或权限声明。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "发酵和细胞培养属于活体工艺，即使只出现生产质控名称也不能转成可用的过程基线。 M1 线索仅作范围检查（DREQ-0494、DREQ-0495、DREQ-0496）。"
+    },
+    {
+      "id": "E05.04.01.02",
+      "question": "受限工艺类的审查和撤回事件如何保留责任方？",
+      "unit": "审批或撤回事件记录。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "安全范围不包含操作参数、过程控制逻辑、设备数据或模拟评测，未发现与惰性材料相同的科学单元。 M1 线索仅作范围检查（DREQ-0497、DREQ-0498、DREQ-0499）。"
+    },
+    {
+      "id": "E05.04.01.03",
+      "question": "非活体医用成品的公开身份和非操作性质量判定能否绑定各自来源和版本？",
+      "unit": "器械型号登记、成品阶段的单次质控结论记录。",
+      "data_types": [
+        {
+          "name": "非活体医用成品质量结论元数据",
+          "minimum": "器械标识、报告版本、已公开的判定指标和结果状态、批次关联证据存在状态、适用性及权限依据",
+          "use": "辅助检查成品质量结论的追溯完整性，证据不足保留未知；不生成优化建议。",
+          "sources": [
+            "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid",
+            "https://www.w3.org/TR/vocab-dqv/"
+          ]
+        }
+      ],
+      "scope": "限定候选。只涉及非活体成品的后端质量文证和公开的合规身份。若主目的属于目录身份或合规管理，则仅供参见；是否纳入本叶取决于父组准入。中间制造过程和生物产品优化受限。",
+      "source_note": "FDA GUDID 定位的是器械标识，批次身份不能从公开 DI 反推。W3C DQV 支持质控测量与规则的溯源结构。没有同一发布的实际放行结果，因此质量类型仍待证。 M1 线索仅作范围检查（DREQ-0500、DREQ-0501、DREQ-0502）。"
+    },
+    {
+      "id": "E05.04.02",
+      "question": "治理目录如何标识环境工程条目的审查状态与生态结果的独立身份？",
+      "unit": "一条治理登记或科学成果的参见链接。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "本叶定义要求工程过程及性能，安全范围内没有可认定的主研究数据。公开生态监测结果可另审相应生态节点。 M1 线索仅作范围检查（DREQ-0503、DREQ-0504、DREQ-0505、DREQ-0506等）。"
+    },
+    {
+      "id": "E06.01.01.01",
+      "question": "分类登记可怎样标明测量技术条目的版本和敏感范围？",
+      "unit": "术语或注册记录。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "本轮不整理组学测量资料、仪器性能数据或能力评测。其他安全仪器的元数据在独立测量叶处理。 M1 线索仅作范围检查（DREQ-0509、DREQ-0510、DREQ-0511）。"
+    },
+    {
+      "id": "E06.01.01.02",
+      "question": "成像方法的空间参照和分割评估结果能否在独立发布中校对？",
+      "unit": "固定的影像成像参照说明或一次无敏感数据的分割方法评价。",
+      "data_types": [
+        {
+          "name": "成像坐标与测量证据",
+          "minimum": "影像或参照系标识、标准版本、单位、观测分辨率、坐标适用范围及证据定位",
+          "use": "核对影像和标注之间的空间参照声明。",
+          "sources": [
+            "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.4.html"
+          ]
+        },
+        {
+          "name": "影像分割方法评价记录",
+          "minimum": "基准任务、独立评价子集、标签对象、聚合指标、评分版本、许可状态",
+          "use": "比较同任务的分割误差和适用范围；不重用患者级载荷。",
+          "sources": [
+            "https://registry.opendata.aws/msd/"
+          ]
+        }
+      ],
+      "scope": "只研究成像和定量测量方法。通用临床或生态影像科学内容另行编目；没有经核适用的一致坐标时不推定跨影像对齐。",
+      "source_note": "DICOM PS3.3 为参照系身份提供正式位置，Medical Segmentation Decathlon 只作为图像分割发布角色的例证。 M1 线索仅作范围检查（DREQ-0512、DREQ-0513、DREQ-0514）。"
+    },
+    {
+      "id": "E06.01.02.01",
+      "question": "普通生理或环境信号的通道、单位及校准状态足以支撑测量方法比较吗？",
+      "unit": "一个仪器通道、一个测量定义或元数据层的校准结果。",
+      "data_types": [
+        {
+          "name": "信号通道和测量可比性记录",
+          "minimum": "通道角色、量名、单位、时间基准、采样声明、校准和缺失状态、证据",
+          "use": "审查信号能否合并比较，必要时指出单位或来源缺口。",
+          "sources": [
+            "https://physionet.org/physiotools/wag/header-5.htm",
+            "https://www.bipm.org/en/committees/jc/jcgm/publications"
+          ]
+        }
+      ],
+      "scope": "安全范围限通用临床时序、环境物理读数和质量文证。排除危险对象检测、病原、分子传感和专门部署步骤。",
+      "source_note": "PhysioNet 的 WFDB 头格式支持核对单位、采样与通道。JCGM 提供不确定度的通用计量依据。 M1 线索仅作范围检查（DREQ-0515、DREQ-0516、DREQ-0517）。"
+    },
+    {
+      "id": "E06.01.02.02",
+      "question": "同一公开测量标准下的偏差、不确定度与验收判定如何分别描述？",
+      "unit": "一项限定量、参考值和评价条件的测量核对记录。",
+      "data_types": [
+        {
+          "name": "测量标准与误差验证表",
+          "minimum": "被测量、单位、参考标准版本、结果与偏差、标准不确定度或未报状态、预先登记的验收口径",
+          "use": "检查标准与证据使用是否一致，识别缺值和适用边界。",
+          "sources": [
+            "https://www.bipm.org/en/committees/jc/jcgm/publications",
+            "https://www.w3.org/TR/vocab-dqv/"
+          ]
+        }
+      ],
+      "scope": "非操作性测量标准与仪器验证。普通科学结果留在专业叶，涉及受限实验和专门操作的材料排除。",
+      "source_note": "JCGM 100:2008 是通用计量原证；DQV 中有量化质量和指标描述。两项标准未替特定产品确定验收阈值。 M1 线索仅作范围检查（DREQ-0518、DREQ-0519、DREQ-0520）。"
+    },
+    {
+      "id": "E06.02.01.01",
+      "question": "序列方法类如何保留来源标签而不引入能力评测资料？",
+      "unit": "分类项或历史版本引用。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "组学和序列方法不在本轮安全范围，人工无害数据不能被当作现成专业资源。 M1 线索仅作范围检查（DREQ-0521、DREQ-0522、DREQ-0523）。"
+    },
+    {
+      "id": "E06.02.01.02",
+      "question": "公开汇总研究能否以可对照的分母、估计对象和不确定度区分关联与因果陈述？",
+      "unit": "一个预先声明的估计量、对比对象或分层统计观察。",
+      "data_types": [
+        {
+          "name": "估计对象与统计比较记录",
+          "minimum": "分母单位和覆盖、观察与发布时期、估计量和对比组、区间或缺失原因、解释边界、证据",
+          "use": "比较估计量的粒度及来源，发现把差异、关联或预测改写成因果结论的情况。",
+          "sources": [
+            "https://www.strobe-statement.org/checklists/",
+            "https://raw.githubusercontent.com/sdmx-twg/sdmx-ml/29f1a3d856c4259429f5ec0eae811653adc5cdb5/schemas/SDMXStructureDataStructure.xsd"
+          ]
+        }
+      ],
+      "scope": "限非敏感公开汇总或无害合成审查。原学科观测结果和方法评估分别编目，不能从关联推断因果。",
+      "source_note": "STROBE 支持观察性研究报告所需的上下文，SDMX 3.0.0 支持维度及属性层级；两者均不是具体估计结果或因果许可。 M1 线索仅作范围检查（DREQ-0524、DREQ-0525、DREQ-0526）。"
+    },
+    {
+      "id": "E06.02.01.03",
+      "question": "同一生态题录或安全医学影像的不同模态能否在确定版本和粒度上对齐？",
+      "unit": "一条跨模态匹配断言、参照系或输入/输出溯源边。",
+      "data_types": [
+        {
+          "name": "跨模态关系与对齐验证记录",
+          "minimum": "两侧固定标识、版本、对象粒度、关系类型、时空参照适用状态、同源证据和审查结论",
+          "use": "去重并核对源账，识别错误拼接或跨版本替换。",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/",
+            "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.4.html"
+          ]
+        }
+      ],
+      "scope": "仅通用元数据和无害示例的对齐验证。缺少共标识、共同时间语义或已核空间参照时保持待证；不推导组学生物属性。",
+      "source_note": "PROV-O 可定位实体与活动关系，DICOM 本节提供空间参照标识。共享标题或发布组织不能充当匹配原证。 M1 线索仅作范围检查（DREQ-0527、DREQ-0528、DREQ-0529）。"
+    },
+    {
+      "id": "E06.02.02.01",
+      "question": "分子模拟条目的版本和访问限制能否保留可审查的登记位置？",
+      "unit": "限定于题录条目版本。",
+      "data_types": [],
+      "scope": "受限。仅保留分类或合规登记位置，不形成科学数据招募、AI用例或资源清单。",
+      "source_note": "分子层训练、模拟能力和应用指引不在本轮；通用计量另归安全测量叶。 M1 线索仅作范围检查（DREQ-0530、DREQ-0531、DREQ-0532）。"
+    },
+    {
+      "id": "E06.02.02.02",
+      "question": "公开合成生理信号能否支持区分模型输出质量与真实观测来源？",
+      "unit": "一条合成生理时序产品或不含个体的公开误差摘要。",
+      "data_types": [
+        {
+          "name": "生理合成信号与评价元数据",
+          "minimum": "来源标记为合成、版本、指标、单位、时间支持范围、评估来源和真实验证状态",
+          "use": "检查模型输出和真实测量的角色分离，测试评分在非临床数据上的负例。",
+          "sources": [
+            "https://physionet.org/content/ecgsyn/1.0.0/",
+            "https://physionet.org/physiotools/wag/header-5.htm"
+          ]
+        }
+      ],
+      "scope": "仅非敏感合成心电与普通信号方法。排除细胞操作、工程模拟、诊疗推断及患者级信息。",
+      "source_note": "PhysioNet ECGSYN 1.0.0 提供合成波形发布实例，WFDB 提供通道和采样描述。其生成数据不能充当独立患者验证。 M1 线索仅作范围检查（DREQ-0533、DREQ-0534、DREQ-0535）。"
+    },
+    {
+      "id": "E06.02.02.03",
+      "question": "生态尺度改变时，模型比较能否保持量、时间覆盖和聚合操作的语义一致？",
+      "unit": "一个尺度对照、输入输出关系或区域/时间汇总的生态模型评价。",
+      "data_types": [
+        {
+          "name": "跨尺度生态模型比较元数据",
+          "minimum": "模型和发行版、输入/输出角色、尺度及时间单位、聚合方法与覆盖、独立验证状态及出处",
+          "use": "审查尺度变更是否误把聚合与直接观测混为同类，比较获准的宏观模型结果。",
+          "sources": [
+            "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.11/cf-conventions.html",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "仅开放生态模型的非操作性方法核验。生态系统碳水等科学结果另归主题叶；不得用于推导生物体工程。",
+      "source_note": "CF 1.11 的时间坐标、单位与 cell_methods 给出尺度比较的明确语义，PROV-O 支持分别登记模型、输入和输出发布。 M1 线索仅作范围检查（DREQ-0536、DREQ-0537、DREQ-0538）。"
+    },
+    {
+      "id": "E06.03.01.01",
+      "question": "安全影像或公开环境任务之间的学习方法比较，能否区分模型版本、输入选择与独立评价？",
+      "unit": "一个跨任务学习比较的模型/任务版本登记及相应结果证据。",
+      "data_types": [
+        {
+          "name": "跨任务学习比较元数据",
+          "minimum": "模型及权利版本、目标任务、训练与测试角色、比较方法的公开标签、基线、评价分层及可复核证据",
+          "use": "按任务和模型版本比对发表评价，识别来源或测试范围变化。",
+          "sources": [
+            "https://www.nist.gov/itl/ai-risk-management-framework",
+            "https://mlcommons.org/benchmarks/training/"
+          ]
+        }
+      ],
+      "scope": "仅无害影像、环境和文献任务的公开方法研究。序列、结构、病原、生物工程以及未经核实的训练许可排除。",
+      "source_note": "NIST AI RMF 支持评价证据与风险语境，MLCommons 提供通用非生物基准的方法比较结构。基准典型任务不构成对生命科学训练范围的授权。 M1 线索仅作范围检查（DREQ-0539、DREQ-0540、DREQ-0541）。"
+    },
+    {
+      "id": "E06.03.01.02",
+      "question": "固定任务下的模型能力评测，怎样区分标注语料、测试发行与可比评分？",
+      "unit": "单个基准任务/子集的发行或一次已固定的评分结果。",
+      "data_types": [
+        {
+          "name": "独立基准语料发行元数据",
+          "minimum": "任务和标签对象、固定发行、训练/验证/测试角色与重叠检查、分发渠道、权利来源",
+          "use": "检查评测样本与训练资料是否串用，验证标签粒度和发布身份。",
+          "sources": [
+            "https://registry.opendata.aws/msd/",
+            "https://api.datacite.org/dois/10.5524/100439"
+          ]
+        },
+        {
+          "name": "模型评测结果与规则记录",
+          "minimum": "任务、独立子集、指标定义、评分程序版本、运行声明、结果范围、不确定性与证据",
+          "use": "对照同任务可比结果，标出只公布训练或验证指标的情形。",
+          "sources": [
+            "https://www.nist.gov/itl/ai-risk-management-framework",
+            "https://registry.opendata.aws/msd/"
+          ]
+        }
+      ],
+      "scope": "限非风险医学影像、生态与通用数据分析的公开基准；严禁转为科研 Agent 执行能力或生物实验能力评测。临床影像本身另按内容编目。",
+      "source_note": "MSD 与 CAMELYON 是不同的固定评测线索。MSD 的登记许可显示和链接存在差异，CAMELYON 的底层文件访问也需要独立确认。 M1 线索仅作范围检查（DREQ-0542、DREQ-0543、DREQ-0544）。"
+    },
+    {
+      "id": "E06.03.01.03",
+      "question": "模型解释、偏差和跨来源泛化的结论在哪些已验证的条件下成立？",
+      "unit": "一个明确版本、群组或外部来源下的评价测量。",
+      "data_types": [
+        {
+          "name": "模型稳健性与解释证据",
+          "minimum": "模型和输入版、任务、独立性证据、适用分层/时间窗、测量定义、误差/不确定度、解释局限及出处",
+          "use": "查出评价口径漂移与混淆因果，跟踪解释结论可推广到的范围。",
+          "sources": [
+            "https://www.nist.gov/itl/ai-risk-management-framework",
+            "https://www.w3.org/TR/vocab-dqv/"
+          ]
+        }
+      ],
+      "scope": "限无害影像分类、公开汇总和生态推断的一般模型可靠性；不识别个人、不开展诊断分层操作，禁止风险能力加速。",
+      "source_note": "NIST AI RMF 的风险与衡量语境用于规定证据边界，DQV 可区分测量、指标和解释。 M1 线索仅作范围检查（DREQ-0545、DREQ-0546、DREQ-0547）。"
+    },
+    {
+      "id": "E06.03.02.01",
+      "question": "科研助手对公开生态或一般学术文献作只读查证时，能否给出可复核的来源与适当的不确定性？",
+      "unit": "一个固定的非风险查证问题、独立来源和评价判决。",
+      "data_types": [
+        {
+          "name": "科研助手证据查证评测记录",
+          "minimum": "事先固定的安全问题、可查对的出处、候选回答、支持/不足/冲突的判定理由、版本和评价者角色",
+          "use": "评估引文真实性、错误归因及对未知的显式保留。",
+          "sources": [
+            "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        }
+      ],
+      "scope": "仅只读的非风险题录检索、来源回查及论文结论核对。无外部执行、实验规划、攻防或生物能力评估。",
+      "source_note": "Crossref 只支持定位已登记文献及题录，科学结论仍须原文证据。NIST AI RMF 支持记录适用前提和评价风险。 M1 线索仅作范围检查（DREQ-0548、DREQ-0549、DREQ-0550、DREQ-0551）。"
+    },
+    {
+      "id": "E06.03.02.02",
+      "question": "公开科学文档与目录的只读处理工作流能否复核输入输出与人工审查？",
+      "unit": "一项已登记的只读运行记录、审批事件或固定发布产物。",
+      "data_types": [
+        {
+          "name": "只读科研工作流溯源记录",
+          "minimum": "活动和授权范围、固定输入与输出身份、来源摘要、版本、开始结束状态、人工审查和异常",
+          "use": "回放目录生成的依据，识别缺少授权或断裂的证据链。",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/",
+            "https://www.researchobject.org/ro-crate/1.1/"
+          ]
+        }
+      ],
+      "scope": "限文档、元数据整理和无害记录的工作流证据。自动化实验系统和任何实际执行动作不在范围。",
+      "source_note": "PROV-O 和 RO-Crate 适合描述输入输出和责任实体，而课题本身的实验事实不能由工作流数据替代。 M1 线索仅作范围检查（DREQ-0552、DREQ-0553、DREQ-0554）。"
+    },
+    {
+      "id": "E06.03.02.03",
+      "question": "在固定人工标注预算内，公开生态影像案例如何比较既定选样方案而保持独立评价？",
+      "unit": "一个安全标注研究方案及其对应的已提交评价记录。",
+      "data_types": [
+        {
+          "name": "无害标注选样比较记录",
+          "minimum": "已冻结的研究问题、对象单位、可比选择方案的登记名、预算单位、独立测试划分与测量口径、权限及版本",
+          "use": "核对两个既有方案是否公平可比并识别重复样本；不自动执行选样。",
+          "sources": [
+            "https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        }
+      ],
+      "scope": "只研究无害公开影像和题录复核设计元数据。排除模型自主调度、实验动作、风险材料和生物实验优化。",
+      "source_note": "NIST/SEMATECH 结构可参照区分设计问题与结果，NIST AI RMF 提供评价语境。这里不提供采样算法或研究操作。 M1 线索仅作范围检查（DREQ-0555、DREQ-0556、DREQ-0557）。"
+    },
+    {
+      "id": "E06.04.01.01",
+      "question": "跨术语体系的同义、上下位与相关概念能否按原语义及版本分别表示？",
+      "unit": "一个规范概念或一条有方向的语义关系。",
+      "data_types": [
+        {
+          "name": "术语关系和证据记录",
+          "minimum": "概念及体系标识、版本、语言和标签、带方向的关系、原证和核验状态",
+          "use": "术语消歧和知识链接；拒绝仅因同名就产生正式等价。",
+          "sources": [
+            "https://www.w3.org/TR/skos-reference/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "只研究通用知识组织、术语或关系设计。具体专业知识资产保留领域归属，候选映射不覆盖源原义。",
+      "source_note": "SKOS 提供概念体系、首选词和映射关系类型，PROV-O 供记录判断来源。其技术关系允许类型不替代科学等价证明。 M1 线索仅作范围检查（DREQ-0558、DREQ-0559、DREQ-0560）。"
+    },
+    {
+      "id": "E06.04.01.02",
+      "question": "元数据或溯源标准如何将研究实体、发行、分发和原始活动区分并验证？",
+      "unit": "一项版本化字段定义、来源关系或字段映射裁决。",
+      "data_types": [
+        {
+          "name": "标准字段映射与原证记录",
+          "minimum": "原标准版、字段名和层级、目标字段与 Schema 版、必填/可选含义、方向、关系粒度和原证定位",
+          "use": "检查映射能否支撑同步与字段证据追溯，提示不可无损转换的约束。",
+          "sources": [
+            "https://schema.datacite.org/meta/kernel-4.7/",
+            "https://www.w3.org/TR/vocab-dcat-3/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "参考通用标准和安全的专业适用性；通用目录规范不替代研究项目的正式必填与专业规则。",
+      "source_note": "DataCite 提供引用元数据入口，DCAT 区分数据资产和分发，PROV-O 描述来源活动与责任。三者不能互换发布对象。 M1 线索仅作范围检查（DREQ-0561、DREQ-0562、DREQ-0563）。"
+    },
+    {
+      "id": "E06.04.02",
+      "question": "治理中的数据质量、访问观察和用途权利分别用什么证据复核？",
+      "unit": "一个资产发行在指定用途下的一次治理或质量检查。",
+      "data_types": [
+        {
+          "name": "质量与用途适用性回执",
+          "minimum": "版本和组件身份、规则版、量纲、适用范围、结果/未知状态、时间、证据及责任方",
+          "use": "找出证据期限、组件错配及缺测，审查复用的可解释性。",
+          "sources": [
+            "https://www.w3.org/TR/vocab-dqv/",
+            "https://www.w3.org/TR/vocab-dcat-3/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "通用治理审查可混合不同安全专业的证据；禁止将技术可访问性视为再分发权限或将设计记录视为真实验收。",
+      "source_note": "W3C DQV 提供质量测量词汇。DCAT 区分分发与服务入口。两份规范均未替单个项目批准权利或制定科学阈值。 M1 线索仅作范围检查（DREQ-0564、DREQ-0565、DREQ-0566）。"
+    },
+    {
+      "id": "E00.01.01",
+      "question": "综合科学图谱能否用原始关系与实际覆盖证明其跨越多个一级领域？",
+      "unit": "一个综合图谱发布或一条可定位关系。",
+      "data_types": [
+        {
+          "name": "综合图谱辅助编目元数据",
+          "minimum": "固定发布、图谱角色、源与证据、跨一级的可定位覆盖、关系类型和角色、公开范围状态",
+          "use": "提供跨领域发现及证据回查，不由图谱标题替代主主题。",
+          "sources": [
+            "https://help.openalex.org/data/works/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "辅助路径。仅当固定发行可证跨真实一级领域、资产本身围绕通用参考，才进入该辅助路径。单一学科图谱仍按专门内容。",
+      "source_note": "OpenAlex 的 Works 提供通用身份、引用与主题字段例证，PROV-O 提供溯源关系角色；入口请求成功不能确认具体图谱版次或覆盖。 M1 线索仅作范围检查（DREQ-0690、DREQ-0691、DREQ-0692）。"
+    },
+    {
+      "id": "E00.01.02",
+      "question": "综合科学文献语料是否具有实际跨领域覆盖，同时能逐份定位来源和权限？",
+      "unit": "一个明确边界的跨领域语料发行或一条文献题录。",
+      "data_types": [
+        {
+          "name": "综合文献语料辅助编目记录",
+          "minimum": "语料发行标识、覆盖原证、各文献固定标识、来源、对象是元数据或全文、用途权利与版本",
+          "use": "检索跨学科文献并复核引用边界，按证据控制语料访问。",
+          "sources": [
+            "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+            "https://www.w3.org/TR/vocab-dcat-3/"
+          ]
+        }
+      ],
+      "scope": "辅助路径。确证跨越多个一级主题才纳入。元数据、可公开正文、只存引用及专业语料分别保留。",
+      "source_note": "Crossref 提供文献及发表关系的来源定位，DCAT 可登记语料分发。标题索引或已公开题录不能作为正文再利用授权。 M1 线索仅作范围检查（DREQ-0693、DREQ-0694、DREQ-0695）。"
+    },
+    {
+      "id": "E00.01.03",
+      "question": "固定综合知识资源如何证明跨一级主题、能定位内容组件和更新状态？",
+      "unit": "一个综合知识发行或其有版本的组件。",
+      "data_types": [
+        {
+          "name": "综合参考资源辅助编目元数据",
+          "minimum": "发布标识与时间、组件清单、可定位跨一级声明与样本原证、维护状态、相关索引及权限",
+          "use": "提供可追溯的通用参考入口，校验指针和版本；正式主归仍走双轨规则。",
+          "sources": [
+            "https://www.w3.org/TR/vocab-dcat-3/",
+            "https://schema.datacite.org/meta/kernel-4.7/"
+          ]
+        }
+      ],
+      "scope": "辅助路径。由实际交付证明综合性；不以门户名称或声称全领域代替覆盖证据。已有明确专题的资产走其专业主题路径。",
+      "source_note": "DCAT 与 DataCite 支持分发、组件和出版标识。即使来源有权威身份，也需实际逐组件证据来确认跨一级科学范围。 M1 线索仅作范围检查（DREQ-0696、DREQ-0697、DREQ-0698）。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.14304784.v1",
+      "title": "Internal and Marginal Fit and Fracture Strength of Narrow Diameter Dental Implant-Abutment Assembly",
+      "publisher": "SciELO journals / DataCite registry",
+      "locator": "固定 v1 DOI 的 titles、dates 与出版摘要；配合及断裂结果",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "92399142de40e9456824e9b4119e4d41017ef308326f3c9bbf845183c16eccfb"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5569184",
+      "title": "Comparative mechanical properties of dental composites",
+      "publisher": "Zenodo / DataCite registry",
+      "locator": "固定 DOI 与 Issued 2021-10-17；摘要有 hardness、flexural、tensile",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "69a9cbbb4dc430ed5184b0226b810ea6e8c4d10d5687f93809b1e5176c474e0f"
+    },
+    {
+      "url": "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid",
+      "title": "Global Unique Device Identification Database",
+      "publisher": "US FDA",
+      "locator": "GUDID 的 Device Identifier 与 Production Identifier 的区分",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "9b36b8b25a4742b25ec525ccd518b706422b5be0ebe1ef08571e14daf1719106"
+    },
+    {
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.4.html",
+      "title": "DICOM PS3.3 Frame of Reference Module",
+      "publisher": "DICOM Standards Committee / NEMA",
+      "locator": "C.7.4；Frame of Reference UID 与空间参照模块",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "2aa920c2cda60247019742f74eec65387c96a6cc927ce5490f581bfd9967c63c"
+    },
+    {
+      "url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+      "title": "JCGM publications",
+      "publisher": "BIPM / JCGM",
+      "locator": "JCGM 100:2008 Guide to the expression of uncertainty in measurement 列表",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "f0e8fb394785a6bdb4d289666415e36a4677336115e581f19cb69396cba347eb"
+    },
+    {
+      "url": "https://physionet.org/physiotools/wag/header-5.htm",
+      "title": "WFDB header format",
+      "publisher": "PhysioNet",
+      "locator": "header(5)；信号单位、采样频率、记录与通道标识",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "a52a4f06b2a227bc13794847e6a2c6f3b5455bd160c70aea2eca423080f92037"
+    },
+    {
+      "url": "https://physionet.org/content/ecgsyn/1.0.0/",
+      "title": "ECGSYN 1.0.0",
+      "publisher": "PhysioNet",
+      "locator": "固定版本 Summary；合成心电波形的资源身份",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "15525ecbab6aa91a088a54eb6b493f37aaf73183199c84b8bd03c3bb50a35c5d"
+    },
+    {
+      "url": "https://www.strobe-statement.org/checklists/",
+      "title": "STROBE Checklists",
+      "publisher": "STROBE Initiative",
+      "locator": "适用观察性研究设计的报告清单",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "faa415aece9e8c5112dc183c43a0d1df5ea0109489ba8b3641ec88b9f630de81"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sdmx-twg/sdmx-ml/29f1a3d856c4259429f5ec0eae811653adc5cdb5/schemas/SDMXStructureDataStructure.xsd",
+      "title": "SDMX-ML 3.0.0 Data Structure",
+      "publisher": "SDMX Technical Working Group",
+      "locator": "DataStructureComponentsType、AttributeRelationshipType；维度与属性附着角色",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "21704cffdb68b0e1f19043fa8d0b520f46c983ae7a291ebda9f63e8df6a341c3"
+    },
+    {
+      "url": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.11/cf-conventions.html",
+      "title": "CF Conventions 1.11",
+      "publisher": "CF Conventions Committee",
+      "locator": "#time-coordinate；#cell-methods",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "93d0abfa2cd4cabac97e6c87a02369ba2dc1fe0bbab0544fb3ef6bb0ef56b080"
+    },
+    {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "title": "PROV-O W3C Recommendation",
+      "publisher": "W3C",
+      "locator": "Starting Point Terms；prov:Entity、prov:Activity、prov:Agent",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555"
+    },
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "title": "AI Risk Management Framework",
+      "publisher": "NIST",
+      "locator": "AI RMF 1.0 发布引用和风险管理及 MEASURE 指引",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "1049da7673bca405ffc63ddbfccbae96c724c684a27b0f9064fddb6d4c91b0a1"
+    },
+    {
+      "url": "https://registry.opendata.aws/msd/",
+      "title": "Medical Segmentation Decathlon",
+      "publisher": "Registry of Open Data on AWS",
+      "locator": "Medical Segmentation Decathlon 数据发布、分割用途与开放目录；许可显示和链接另核",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "7d71d47b3e30338ece3b904d2de7b27593c48b275a51ec50a9fa93ecc280dda0"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5524/100439",
+      "title": "CAMELYON challenge data release",
+      "publisher": "GigaScience Database / DataCite registry",
+      "locator": "固定 DOI；1399 张切片和 CAMELYON16/17 项目引用",
+      "retrieved_at": "2026-12-11T05:21:32+00:00",
+      "status": 200,
+      "sha256": "c02c89f261f8df4feab8918f3295a243181333f42d9286dae474d287ca93dce0"
+    },
+    {
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "title": "Crossref REST API",
+      "publisher": "Crossref",
+      "locator": "REST API 的 Works 等公开文献元数据说明",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "ddc25e3a6a7fa5edb2f6e7360179ecc9e3a324f4b68f0a2c3206ff3fff280481"
+    },
+    {
+      "url": "https://www.researchobject.org/ro-crate/1.1/",
+      "title": "RO-Crate Metadata Specification 1.1",
+      "publisher": "Research Object community",
+      "locator": "Root Data Entity、Contextual Entities 和元数据描述",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "b0e862d83fd4a616cbeaf12258be757a7464961a70aa2f75789481ecd67ad9da"
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+      "title": "NIST/SEMATECH Engineering Statistics Handbook",
+      "publisher": "NIST / SEMATECH",
+      "locator": "What is Experimental Design；仅参考问题、结果与计划的区分",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "020286c30f7ae3c33b5f296ff7ced86d89645bc53626972ae071fa7c97830cd7"
+    },
+    {
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "title": "SKOS Simple Knowledge Organization System Reference",
+      "publisher": "W3C",
+      "locator": "ConceptScheme、prefLabel 与 exactMatch、broadMatch 等语义",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "3aa00cd16ee4d86d3a19b75501bb317d0b0c134e1f4029e9f3098c4dd3669e4c"
+    },
+    {
+      "url": "https://www.w3.org/TR/vocab-dcat-3/",
+      "title": "Data Catalog Vocabulary (DCAT) Version 3",
+      "publisher": "W3C",
+      "locator": "dcat:Dataset、dcat:Distribution、dcat:CatalogRecord 与 dcat:DataService",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb"
+    },
+    {
+      "url": "https://schema.datacite.org/meta/kernel-4.7/",
+      "title": "DataCite Metadata Schema 4.7",
+      "publisher": "DataCite",
+      "locator": "4.7 发布入口；资源标识与 Version、RelatedIdentifier 字段权威入口",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "a0a3dc12e8ec1464ffc78d722a38ed6fcb46706b0b942f6cf64c51c8ec6a6d40"
+    },
+    {
+      "url": "https://www.w3.org/TR/vocab-dqv/",
+      "title": "Data Quality Vocabulary",
+      "publisher": "W3C",
+      "locator": "dqv:Metric、dqv:QualityMeasurement、dqv:QualityAnnotation",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "271d3e820c681127131595d2c8bf8345e925149192f6cab821f101f09d372a63"
+    },
+    {
+      "url": "https://help.openalex.org/data/works/",
+      "title": "OpenAlex Works",
+      "publisher": "OpenAlex / OurResearch",
+      "locator": "Works 的标识、作者、主题及引用字段说明",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "61948d8edb354d8f9c948d72dfbd68f2a6f97f198ce55df8e7d27ef79540dabe"
+    },
+    {
+      "url": "https://mlcommons.org/benchmarks/training/",
+      "title": "MLPerf Training",
+      "publisher": "MLCommons",
+      "locator": "基准任务、发布结果及版本；仅对应非生物的适用性举例",
+      "retrieved_at": "2026-12-11T05:21:33+00:00",
+      "status": 200,
+      "sha256": "8283ff86df95286e2f0d8541e639456486677d04da2f137f201dfd1db665c4ad"
+    }
+  ]
+}

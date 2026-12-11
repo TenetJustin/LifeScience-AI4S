@@ -1,0 +1,1443 @@
+{
+  "rows": [
+    {
+      "id": "E03.01.01.01",
+      "question": "不同疾病或参考状态有哪些可比较的组织病理变化，哪些观察支持已提出的疾病解释？",
+      "unit": "一份有来源的病理观察记录，或同一研究中的一对疾病与参考观察。",
+      "scope": "跨疾病病理和具有独立证据的机制陈述。肿瘤、感染和专科疾病优先归其各自叶。自然观察差异保留关联语义。",
+      "source_note": "FHIR Observation 与 DiagnosticReport 支撑观察和报告分开。配对证据是本叶整理要求，不能由格式标准推定关系已验证。",
+      "data_types": [
+        {
+          "name": "病理形态和病理报告",
+          "minimum": "脱敏观察键、组织区域、标注术语版本、判读结论、参考证据及未判定标记",
+          "use": "病理提要、术语归一与读片一致性分析",
+          "sources": [
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        },
+        {
+          "name": "跨疾病对照关系",
+          "minimum": "两端实际观察索引、来源及纳入条件、匹配层级、观察时间、失配记录和证据等级",
+          "use": "检查队列可比性及跨病种特征泛化",
+          "sources": [
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.01.02",
+      "question": "罕见病与遗传病的正式疾病身份如何对应不同阶段的临床表型和诊断证据？",
+      "unit": "一条有版本的疾病—表型断言，或同一获授权主体的一次专科访视。",
+      "scope": "疾病目录、非序列临床表型和临床确证状态。家系仅可用获授权的去标识关系索引，避免少数病例重识别。具体序列、分子设计与个人明细不进入公共准备范围。",
+      "source_note": "Orphanet 支撑罕见病名称与版本的区分。FHIR Condition/Observation 用于记录诊断及实际表型，规范本身不能证实致病。",
+      "data_types": [
+        {
+          "name": "罕见病参考身份与临床证据索引",
+          "minimum": "疾病代码、词表版本、确诊状态、出典或专科报告索引、证据层级和不确定性",
+          "use": "疾病提及归一、多语术语检索与证据路径审核",
+          "sources": [
+            "https://www.orphadata.com/orphanet-nomenclature-for-coding/",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        },
+        {
+          "name": "罕见病纵向临床表型",
+          "minimum": "去标识访视键、相对时间、实际表型、涉及功能及严重度、缺访及转归状态",
+          "use": "形成时间切片的表型轨迹评估和遗漏检查",
+          "sources": [
+            "https://www.orphadata.com/orphanet-nomenclature-for-coding/",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.01.03",
+      "question": "哪些标志物观察能跨多种疾病或研究模型描述状态，且参考结论的证据是什么？",
+      "unit": "一条有来源和计量口径的标志物实测，或一个有独立参考的模型表型—疾病状态关联。",
+      "scope": "跨疾病、跨语境比较，分别保存实测、参考状态和计算关联。肿瘤专项标志物优先 E03.01.02，单病种常规检验优先专科。",
+      "source_note": "LOINC 和 FHIR 约束观察语义与出处。NCI 给出标志物概念的一个肿瘤专业例，不能外推为通用疾病诊断正确性。",
+      "data_types": [
+        {
+          "name": "标志物值和参考状态",
+          "minimum": "观察代码、取值和单位、计量时点、疾病与比较状态、检测与缺失标志、研究来源",
+          "use": "进行量纲核对、标志物识别和跨队列可比性审核",
+          "sources": [
+            "https://loinc.org/",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment"
+          ]
+        },
+        {
+          "name": "疾病模型表型和独立对照",
+          "minimum": "研究模型的自然类别、发表版、直接表型、参考状态、可核局限和证据关系",
+          "use": "复核关联证据、区分模型结果与人群观察",
+          "sources": [
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.02.01",
+      "question": "在肿瘤形成或进展中，哪些已发布的观测和独立证据支持过程解释？",
+      "unit": "一个同研究、同时间语境的肿瘤状态观察，或一项附原出处的机制断言。",
+      "scope": "限肿瘤形成/进展的研究状态及证据归档。相关结果和原因断言分列，不生成分子、靶点、试剂或实验操作。治疗队列的疗效和预后置 E03.01.02.03。",
+      "source_note": "GDC 数据字典支撑临床、标本和分析文件的记录分层。NCI 标志物页面支撑临床物质观测的解释边界，不能验证任一具体因果通路。",
+      "data_types": [
+        {
+          "name": "肿瘤状态及进展证据的归档元数据",
+          "minimum": "公开合规参考、肿瘤类别语汇、进展时间或阶段、结果的证据角色、证据出典、模型与观察标记",
+          "use": "审查文献证据来源和作用域，拒绝把进展标成确定机制",
+          "sources": [
+            "https://docs.gdc.cancer.gov/Data_Dictionary/viewer/",
+            "https://www.cancer.gov/about-cancer/diagnosis-staging/staging"
+          ]
+        },
+        {
+          "name": "研究断言与支持观察索引",
+          "minimum": "断言原出处、证据对象粒度、正负不确定状态、时间键、分组和是否得到独立核实",
+          "use": "支持逐条检索、冲突提示和模型结论可解释性核查",
+          "sources": [
+            "https://docs.gdc.cancer.gov/Data_Dictionary/viewer/",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.02.02",
+      "question": "同一肿瘤的不同区域和病例间，局部组织结构与细胞组成为何表现不同？",
+      "unit": "组织切片的一个已定位区域或样本域的一条组成状态，可与同研究的比较区域建立关系。",
+      "scope": "肿瘤内部空间、组成及异质性描述；同组织识别键和空间程度必须已证。只准备归档要素，仅核已授权的归档角色与来源语义。",
+      "source_note": "HTAN 支撑空间组织与肿瘤异质性研究的正式范围，GDC 档案字段可分标本和结果。作者图谱目录并不证明不同模态在同一位置已配对。",
+      "data_types": [
+        {
+          "name": "肿瘤区域及组织构成观察",
+          "minimum": "切片与区域来源、分辨与采样层、细胞/组织组成的受控类别和推断标记、缺测区和来源",
+          "use": "组织区域检索、空间表型审核及同组织差异比较",
+          "sources": [
+            "https://humantumoratlas.org/",
+            "https://docs.gdc.cancer.gov/Data_Dictionary/viewer/"
+          ]
+        },
+        {
+          "name": "同样本跨模态观察和配对证据",
+          "minimum": "去标识样本与区域关联、两端各自版本、组织观察与经审核状态、空间和时点匹配层级",
+          "use": "验证多模态标注、区分并置和同对象联合观察",
+          "sources": [
+            "https://humantumoratlas.org/",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.02.03",
+      "question": "肿瘤的诊断和分期如何关联经过确认的疾病进展、复发或生存结局？",
+      "unit": "一次有出处的肿瘤临床判读或一个具有时间起点与删失记录的随访窗口。",
+      "scope": "患者去标识键仅在授权范围使用；允许按人群或试验组交付汇总。区分真实结局和模型风险，病因机制与肿瘤空间状态另列。",
+      "source_note": "NCI staging 规范病程分类，FHIR DiagnosticReport/Observation 支撑报告来源和结局时间。",
+      "data_types": [
+        {
+          "name": "肿瘤诊断、分期及临床路径记录",
+          "minimum": "诊断依据与肿瘤部位、分期体系及版本、初诊/更新时点、治疗事件类别和缺失说明",
+          "use": "进行诊断证据抽取及分期版本核对",
+          "sources": [
+            "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/procedure-definitions.html"
+          ]
+        },
+        {
+          "name": "肿瘤进展、复发和生存结局",
+          "minimum": "基线时钟、随访窗口、结局定义、实际观测分母、丢访及删失状态、事件证据",
+          "use": "复验生存分析标签与随访偏差",
+          "sources": [
+            "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.03.01",
+      "question": "公共卫生汇总中可确认的疾病状态分布和临床严重程度有何差别，哪些推断尚需证据？",
+      "unit": "一个地区—报告期—分层定义的公开汇总，或一个供目录审核的登记状态类别。",
+      "scope": "感染方向仅核非双用途公开临床元数据、病例定义版本、总体监测和不确定性。排除病原序列、培养、传播研究实例、实验与能力增强。机制本身仍需要独立的授权科学审查。",
+      "source_note": "CDC 呼吸疾病汇总提供人群监测粒度；ICD-11/FHIR 提供不具个人信息的类别与证据状态表达。来源不能支持机制或病原能力判断。",
+      "data_types": [
+        {
+          "name": "人群疾病状态与严重度汇总",
+          "minimum": "病例类别定义版、区域、报告周期、实际分母、住院等总体严重度、迟报和缺失规则",
+          "use": "对照地区与报告期口径，审计累计或新增混用",
+          "sources": [
+            "https://www.cdc.gov/respiratory-viruses/data/index.html",
+            "https://icd.who.int/en/"
+          ]
+        },
+        {
+          "name": "临床状态与来源类别索引",
+          "minimum": "公共病例定义、确认程度、临床状态层、来源机构和时间范围",
+          "use": "诊断术语抽取与证据分类检查",
+          "sources": [
+            "https://www.cdc.gov/respiratory-viruses/data/index.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.03.02",
+      "question": "临床报告中哪些诊断结论有可追溯参考标准，不明确或尚未评估的状态如何表达？",
+      "unit": "一条非个体的报告语义元数据或一个公共人群点的诊断类别汇总。",
+      "scope": "只设计临床报告角色、行政代码和人群层验证。排除病原、原始标本、检测平台操作、敏感临床明细与病原影像。",
+      "source_note": "FHIR DiagnosticReport/Coding 支撑结果、报告和参照的区分；CDC NHSN 是官方汇总来源，用于界定监测类别。",
+      "data_types": [
+        {
+          "name": "诊断口径与报告状态索引",
+          "minimum": "参考标准出处和版本、结论类别、发出状态、缺失、暂定及复核标记",
+          "use": "核验记录状态，避免把未评估当阴性",
+          "sources": [
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        },
+        {
+          "name": "人群诊断汇总与计量说明",
+          "minimum": "发表分层、报告期、地区及适用人群、结局定义、资料覆盖率和无法适用范围",
+          "use": "审核频度分母和术语边界，排除个体临床判读用途",
+          "sources": [
+            "https://www.cdc.gov/nhsn/datastat/index.html",
+            "https://icd.who.int/en/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.01.03.03",
+      "question": "已公开的人群疾病结局或健康服务指标如何区分有效随访、转归和行政覆盖差异？",
+      "unit": "一次公开人群随访窗口或一个地区—报告期的临床结局汇总。",
+      "scope": "感染方向只处理行政元数据、人群结果定义、来源和分母。排除治疗方案、暴露机制、传播优化及个体结局归因。",
+      "source_note": "CDC NHSN/RESP 支撑监测及住院等汇总口径，FHIR Encounter 可作就诊事件来源格式依据，不验证疗效。",
+      "data_types": [
+        {
+          "name": "公开住院、出院或复访结局汇总",
+          "minimum": "报告时间、人群范围、就诊事件定义、实际分母、删失及复访覆盖、出处",
+          "use": "核查汇总结局关联和跨机构分母一致性",
+          "sources": [
+            "https://www.cdc.gov/nhsn/datastat/index.html",
+            "https://www.cdc.gov/respiratory-viruses/data/index.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        },
+        {
+          "name": "总体结局与发布来源关系",
+          "minimum": "结局类型、随访资格、资料延迟、分层单位，以及观察与分析差值的明确标记",
+          "use": "对比汇总报告版本及识别跨时间窗重复计数",
+          "sources": [
+            "https://www.cdc.gov/respiratory-viruses/data/index.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.01",
+      "question": "心血管疾病的临床表型、可测生理状态及后续结局在哪些时窗共变？",
+      "unit": "一次就诊、一次已标明时点的测量或一项有来源的病人级随访窗口。",
+      "scope": "心血管疾病或确立的心血管风险研究，区别基础正常循环生理。人口调查只能用于相应抽样语境；临床处方资料须获授权。",
+      "source_note": "NHANES BPXO_L 支撑血压观察字段单位和缺失语义，FHIR 规范诊断和观测；人群读数不是临床病种进展记录。",
+      "data_types": [
+        {
+          "name": "心血管观察与临床表型",
+          "minimum": "病例类别、观测时间和单位、同访视来源及症状/诊断语义、伪影和缺失",
+          "use": "信号与表型汇总、核查单位与可用于时序标签的范围",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        },
+        {
+          "name": "心血管病变与结局记录",
+          "minimum": "有来源的病变描述/影像索引、复查起点、结局定义、事件时间和失访",
+          "use": "影像检索与结局资料溯源，避免将模型概率作为事件",
+          "sources": [
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.02",
+      "question": "呼吸疾病的实际功能障碍和影像表型怎样关联纵向加重或恢复？",
+      "unit": "一次有质量标记的呼吸功能测量，一个有出处影像报告或一个随访端点。",
+      "scope": "以慢性或非感染性呼吸功能和疾病评估为例，急性感染诊断入 E03.01.03；一般健康呼吸生理入基础分支。",
+      "source_note": "ATS/ERS 专业原件支撑测量角色及质量标注，FHIR ImagingStudy、DiagnosticReport 支撑影像和诊断证据出处。",
+      "data_types": [
+        {
+          "name": "呼吸功能及症状观察",
+          "minimum": "观测类别、单位、有效状态、参考值语境、稳定或加重状态、比较时间和缺测",
+          "use": "质量控制、报告字段提取及长期变化标签验证",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "呼吸影像及临床结局",
+          "minimum": "呼吸病种、影像取得时段与来源、判读证据、加重或复访定义、观察和治疗事件区分",
+          "use": "病例按影像和临床证据检索，验证复访结局可解释性",
+          "sources": [
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.03",
+      "question": "消化和肝胆疾病有哪些诊断证据、实际功能观测和可追溯的进展结局？",
+      "unit": "同一患者的一次消化/肝胆检查报告、一项独立观察或一个随访窗口。",
+      "scope": "纳入消化或肝胆疾病的专科病程和临床证据。泛内镜流程归 E03.03.01，肿瘤专科终点归 E03.01.02。",
+      "source_note": "NIDDK 肝病及消化检查说明支撑疾病对象和检查角色。FHIR 报告及临床观察支持链接和数据字段。",
+      "data_types": [
+        {
+          "name": "消化与肝胆专科诊断报告",
+          "minimum": "解剖部位、资料来源、内镜/影像或病理索引、诊断分类版本、判读状态",
+          "use": "诊断文本检索及审核跨报告证据的一致性",
+          "sources": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        },
+        {
+          "name": "功能观察及进展事件",
+          "minimum": "肝胆或消化相关观测及单位、参考范围和时间、疾病状态、进展或复查窗口",
+          "use": "可比量纲检查、建立经过核查的纵向表型任务",
+          "sources": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.04",
+      "question": "肾脏和泌尿疾病的实际功能变化是否符合阶段划分，并如何关联随访？",
+      "unit": "一次实验室或器官功能观察、一条疾病阶段判断或明确起点的复查。",
+      "scope": "含疾病特异性肾脏/泌尿记录。实测指标、派生功能量、风险分层和影像不能混用；健康参考观测另列。",
+      "source_note": "KDIGO 临床标准支撑肾脏疾病分层和随访语境，FHIR 规范实测与报告角色。标准不代表具体单位或诊断已通过。",
+      "data_types": [
+        {
+          "name": "肾功能和尿液临床观察",
+          "minimum": "检查记录、数值及单位、标本类别和日期、实测/派生指示、参考状态",
+          "use": "核查单位与实际/计算指标，不混淆同一指标的不同量纲",
+          "sources": [
+            "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "疾病阶段、组织和随访记录",
+          "minimum": "疾病部位、分类版本、确诊依据、影像或病理报告键、重复测量和阶段变化证据",
+          "use": "肾脏病程分层与随访质量评价",
+          "sources": [
+            "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.05",
+      "question": "代谢和内分泌疾病的直接观察、临床解释及随访终点如何区分？",
+      "unit": "一次与状态相联的临床计量读数、一个明确时间窗口的复诊或干预结局。",
+      "scope": "收录疾病语境下的血糖、激素及代谢指标与临床表型。通用基础内分泌归 E01。治疗方案与阈值规则不在本次数据准备定义。",
+      "source_note": "NIDDK 临床测试页面支撑不同检验分层，FHIR Observation/Condition 规范实际值及临床语义。",
+      "data_types": [
+        {
+          "name": "代谢或内分泌临床观测时序",
+          "minimum": "观测类别与单位、取样和实际时间、临床状态、时间聚合值与直接读数分列、缺测",
+          "use": "审计时序特征来源并进行代谢表型聚类验证",
+          "sources": [
+            "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "疾病分型与随访结局",
+          "minimum": "确诊类别、条件和证据、随访实例、事件与统计分母、是否达到可验证终点",
+          "use": "训练证据抽取和时间窗一致性检查，不作个人治疗建议",
+          "sources": [
+            "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.06",
+      "question": "风湿和肌肉骨骼疾病的局部组织变化、活动限制与随访症状是否一致？",
+      "unit": "一处身体部位的一次病变记录、功能量或一项可追溯的症状随访。",
+      "scope": "优先病种和关节、结缔组织专题。以功能恢复过程为主的跨病种康复研究归 E03.03.03.01。",
+      "source_note": "NIAMS 支撑风湿临床表现的范围，ICF 是功能评估规范，FHIR Observation 支持观察和评分出处。",
+      "data_types": [
+        {
+          "name": "关节及结缔组织表型与影像",
+          "minimum": "部位和侧别、疾病及症状类型、图像及观察出处、标签版本和判读状态",
+          "use": "局部影像检索、关节表型与资料缺失审核",
+          "sources": [
+            "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        },
+        {
+          "name": "活动受限和症状随访",
+          "minimum": "评估量表及版本、分项和总体量、观察日期、临床状态、复诊未完成状态",
+          "use": "功能变化评测和观察重复性检验",
+          "sources": [
+            "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis",
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.01.07",
+      "question": "非恶性血液疾病的细胞计量、形态及结局能否按同一临床语境比较？",
+      "unit": "一次有样本来源的血液观察、一次诊断判定或一项之后的临床结局。",
+      "scope": "非恶性血液异常与随访，区分数量、形态、功能和参考。白血病等恶性病优先肿瘤，不能用单项正常范围替代疾病判定。",
+      "source_note": "NHLBI 贫血诊断支持常规血液观察的用途，LOINC/FHIR 提供记录和量值语义。",
+      "data_types": [
+        {
+          "name": "血液计数和形态记录",
+          "minimum": "项目及单位、标本类别、实际日期、计数和缺失、形态描述的证据来源",
+          "use": "检查临床计量结构和证据层级",
+          "sources": [
+            "https://www.nhlbi.nih.gov/health/anemia/diagnosis",
+            "https://loinc.org/",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "非肿瘤血液疾病诊断及随访",
+          "minimum": "疾病类型与证据出处、阶段和针对性结果、同主体关联及删失状态",
+          "use": "纵向追溯异常与临床结局，不以缺失作为正常",
+          "sources": [
+            "https://www.nhlbi.nih.gov/health/anemia/diagnosis",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.02.01",
+      "question": "非退行性神经疾病的事件、生理和功能状态如何区分，并与随后临床结局关联？",
+      "unit": "一个神经症状或发作时间窗、一次有来源的检查或一个随访时点。",
+      "scope": "癫痫等非退行性神经疾病的临床记录。以认知退变为研究主题的资产归 E03.02.02.03；精神行为诊断归 E03.02.02.02。",
+      "source_note": "CDC Epilepsy Basics 支撑非退行性发作的疾病语境；FHIR Observation 与 DiagnosticReport 仅支持信息结构和出处。",
+      "data_types": [
+        {
+          "name": "神经症状和实际事件记录",
+          "minimum": "症状类别、发生时窗及来源、病例确认状态和参考证据、功能影响与未见记录",
+          "use": "事件时间线抽取和病例标签初审",
+          "sources": [
+            "https://www.cdc.gov/epilepsy/about/index.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "神经检查与随访功能记录",
+          "minimum": "检查类型、取值或影像/生理报告索引、质量和判读、访视时间、活动终点及随访覆盖",
+          "use": "联结检查与功能报告，验证事件与症状量是否用同一窗口",
+          "sources": [
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.02.02",
+      "question": "精神或心理健康的诊断陈述、患者自报体验与纵向结果有什么差异？",
+      "unit": "一次合格访视中的确诊或量表记录，或一项明确时窗的状态随访。",
+      "scope": "纳入受控访问的心理或精神健康结果，避免自由文本重识别。筛查阳性、实际诊断和量表分数单独记录，规定用途不包括个体诊断。",
+      "source_note": "NIMH 支撑事件和疾病形态区分；PROMIS 与 FHIR QuestionnaireResponse 支撑量表或自报粒度。",
+      "data_types": [
+        {
+          "name": "诊断与心理量表",
+          "minimum": "被审查的临床诊断码及版本、量表语种及分项、评分缺失、评估方式、访视时间",
+          "use": "校对自报与诊断并区分语言版本，审核量表迁移公平性",
+          "sources": [
+            "https://www.nimh.nih.gov/health/topics/depression",
+            "https://www.healthmeasures.net/explore-measurement-systems/promis",
+            "https://hl7.org/fhir/R5/questionnaireresponse-definitions.html"
+          ]
+        },
+        {
+          "name": "纵向行为和健康结局",
+          "minimum": "重复状态、数据收集窗口、干预记录类别、失访、分母和结局证据",
+          "use": "风险模型的时间切分和失访偏差审计，不替代临床判断",
+          "sources": [
+            "https://www.nimh.nih.gov/health/topics/depression",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.02.03",
+      "question": "纵向认知变化何时符合退行性疾病研究的状态、进展或复评定义？",
+      "unit": "一名获授权去标识主体的一次认知或功能评估、影像报告或独立随访窗口。",
+      "scope": "以认知退行及相应临床障碍为主。区分年龄组差异与真实同人变化，避免稀有轨迹或身份重识别。",
+      "source_note": "NIA 原文说明疾病表现及认知变化；PROMIS、FHIR 记录评价单位和观察证据边界，来源不是疾病真值库。",
+      "data_types": [
+        {
+          "name": "认知、功能和诊断观察",
+          "minimum": "量表和版本、评估时点、诊断依据、与参考状态的关系、受检观察与实测缺失",
+          "use": "认知变化线索提取及同量表重复可比性审查",
+          "sources": [
+            "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-alzheimers-disease",
+            "https://www.healthmeasures.net/explore-measurement-systems/promis",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "纵向进展和支持性报告",
+          "minimum": "真实同人时间键、进展判定出处、影像或非操作性标志报告索引、相对基线和离开研究状态",
+          "use": "轨迹切分、缺随访审核和进展标签溯源",
+          "sources": [
+            "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-alzheimers-disease",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.03.01",
+      "question": "生殖与围产健康的多阶段观察，如何关联同一次妊娠和母婴结局？",
+      "unit": "一项生殖健康观察、一次围产访视或一对分开归档的母婴相关结局。",
+      "scope": "限定妇产与生殖健康。孕产时钟和出生后时钟分开，母婴仅以合规不可识别的关联键联结。无独立家系数据发布。",
+      "source_note": "CDC NVSS Birth Data 支撑公开出生统计的发布粒度。FHIR Encounter/Observation 提供临床记录关联，公众汇总不能推断同人链。",
+      "data_types": [
+        {
+          "name": "围产访视及生殖状态记录",
+          "minimum": "妊娠参照时点、孕产阶段、状态和观测单位、缺失和补报、授权关联键",
+          "use": "围产事件时钟核对及访视标签抽取",
+          "sources": [
+            "https://www.cdc.gov/nchs/nvss/births.htm",
+            "https://hl7.org/fhir/R5/encounter-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "母婴结局及统计口径",
+          "minimum": "母体/新生儿层级、指征定义和相对时间、纳入分母、地区及隐私边界",
+          "use": "评估结局分层和归属是否把母婴混记",
+          "sources": [
+            "https://www.cdc.gov/nchs/nvss/births.htm",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://icd.who.int/en/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.03.02",
+      "question": "不同发育阶段的儿童与新生儿结果如何对齐适用参考，并记录筛查和复核差异？",
+      "unit": "一次儿童生长测量、一次新生儿筛查结论或同一儿童的一次随访。",
+      "scope": "以年龄阶段和专属临床语境为主，孕产母体结局归妇产。筛查提示与确诊分列，公开统计避免儿童识别。",
+      "source_note": "CDC Growth Charts 支撑年龄参考和生长指标，HRSA 新生儿筛查正式说明支持筛查类别；不提供实际筛查操作。",
+      "data_types": [
+        {
+          "name": "儿童发育及参考区间观察",
+          "minimum": "年龄或校正年龄、性别口径、量纲、实际值或参考百分位的角色、观察期和缺失",
+          "use": "年龄标准化及参考曲线误用审核",
+          "sources": [
+            "https://www.cdc.gov/growth-chart-training/hcp/overview/index.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "新生儿筛查、确认和后续结局",
+          "minimum": "筛查时点、筛查结果与确认角色、参考来源、诊断类别、随访覆盖及未确诊状态",
+          "use": "审核筛查和确证标签，不生成个体健康结论",
+          "sources": [
+            "https://newbornscreening.hrsa.gov/about-newborn-screening",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.03.03",
+      "question": "多病共存背景下，老年人的功能受限、衰弱及健康终点发生什么长期变化？",
+      "unit": "一次老年功能或衰弱评估，或一个有起源和复评的老人队列观察窗口。",
+      "scope": "涵盖老年综合征和疾病负担语境。年龄标签和不同年龄人群一次测量不充当同人变化。纯康复过程按 E03.03.03.01。",
+      "source_note": "NIA 跌倒与老年健康说明功能和临床观察角色，ICF 统一功能语义。LIFE 注册结果说明活动能力端点的聚合记录示例，未复用个体资料。",
+      "data_types": [
+        {
+          "name": "衰弱和独立活动能力评估",
+          "minimum": "评估框架或量表版本、活动和功能域、多病共存来源、观察时点及缺失",
+          "use": "支撑能力轨迹标签，审查年龄和地区分层偏差",
+          "sources": [
+            "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "老年随访及不良结局汇总",
+          "minimum": "纳入分母、失访、跌倒或能力受限等实际事件时间、比较窗和结局解释",
+          "use": "核验同人重复记录及人群终点的分母",
+          "sources": [
+            "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+            "https://clinicaltrials.gov/api/v2/studies/NCT01072500",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.04.01",
+      "question": "口腔疾病如何由牙位观察、影像与组织报告独立定位，并随复诊改变？",
+      "unit": "一次有牙位或部位的口腔检查、影像描述或随访事件。",
+      "scope": "只收口腔疾病和牙周健康专题。保留牙位和影像来源，未知部位不能由图像外观填补；临床操作说明不在范围。",
+      "source_note": "NIDCR 的牙周病页面支持疾病和观察语境，FHIR ImagingStudy/DiagnosticReport 支撑定位及判读关联字段。",
+      "data_types": [
+        {
+          "name": "口腔表型与影像索引",
+          "minimum": "牙位标准、局部组织部位、体征分类、影像版和判读角色、缺失及非目标区域",
+          "use": "牙位匹配、口腔影像和报告检索",
+          "sources": [
+            "https://www.nidcr.nih.gov/health-info/gum-disease",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        },
+        {
+          "name": "口腔诊疗过程和复诊状态",
+          "minimum": "病例类别、同牙位的观察窗、过程类别、测量结果、复诊结束或失访",
+          "use": "评估同部位的随访标签与几何/临床尺度一致性",
+          "sources": [
+            "https://www.nidcr.nih.gov/health-info/gum-disease",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.04.02",
+      "question": "能否区分皮肤外观影像、临床病理判读和实际进展变化？",
+      "unit": "一个有局部部位及来源的皮肤检查或图像观察，以及可核对同位置的随访。",
+      "scope": "限皮肤专科的临床结果记录，尤其以非感染性皮肤病例说明字段。避免罕见纹身或身体区域产生重识别，公共目录不提供实际影像载荷。",
+      "source_note": "NIAMS 支撑非感染性皮肤表现，FHIR Observation/DiagnosticReport 提供图像判读和临床证据关系。",
+      "data_types": [
+        {
+          "name": "皮肤影像和局部表型",
+          "minimum": "部位、记录类型、影像条件语境、临床标注、判读确认方式及不一致状态",
+          "use": "皮肤表现检索及按来源检查标注误差与偏差",
+          "sources": [
+            "https://www.niams.nih.gov/health-topics/atopic-dermatitis",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        },
+        {
+          "name": "疾病状态及进展记录",
+          "minimum": "证据类型、配对患处、相对时间、观测严重度、复诊结局、缺失和不确定性",
+          "use": "审核进展分层及同部位纵向可比性",
+          "sources": [
+            "https://www.niams.nih.gov/health-topics/atopic-dermatitis",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.04.03",
+      "question": "眼部结构与视功能如何在同眼及相同时间窗内建立可复核关联？",
+      "unit": "一次带眼别的结构观察、视功能读数或一次实际复诊结局。",
+      "scope": "疾病诊断和视功能临床研究，非干预正常视觉功能另按基础生理。双眼不能当两个独立主体，保存眼别及测量角色。",
+      "source_note": "NEI 说明眼科病种与眼检查语境；FHIR Observation、ImagingStudy 支持眼别、测量与影像关系。",
+      "data_types": [
+        {
+          "name": "眼部影像与专科诊断",
+          "minimum": "眼别及局部部位、影像记录与设备类别、疾患及判读状态、参考结论、缺遮挡状态",
+          "use": "组合检索眼别一致的影像及临床证据",
+          "sources": [
+            "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/diabetic-retinopathy",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html"
+          ]
+        },
+        {
+          "name": "视功能及随访结局",
+          "minimum": "视功能指标、量纲、采集时点、眼别、同眼基线和复查、缺失、来源",
+          "use": "眼别分组的质量控制及纵向评估，避免把图像当视力真值",
+          "sources": [
+            "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/diabetic-retinopathy",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.02.04.04",
+      "question": "听力、平衡及其他耳鼻咽喉专科表现如何以明确部位和功能单位比较？",
+      "unit": "一次耳别或局部部位的检查、一项听觉或前庭端点、一个回顾结局窗。",
+      "scope": "限定耳鼻咽喉专科临床评估；通用感官生理观察或其他神经科病因另置。定义症状报告和直接测量各自单位。",
+      "source_note": "NIDCD 听力与平衡网页直接支持功能与症状角色，FHIR Observation/DiagnosticReport 支持取值和临床报告的出处。",
+      "data_types": [
+        {
+          "name": "耳鼻咽喉表型与功能观察",
+          "minimum": "部位和耳侧、听觉/前庭或症状类别、量纲、记录方式、诊断角色和未测状态",
+          "use": "审核侧别和量纲，区分自报症状与实际功能量",
+          "sources": [
+            "https://www.nidcd.nih.gov/health/age-related-hearing-loss",
+            "https://www.nidcd.nih.gov/health/balance-disorders",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "报告与诊疗后随访",
+          "minimum": "影像或专科报告键、诊断分类、关联时点、复评的功能或临床结局、缺访",
+          "use": "对照同侧测量的纵向一致性及资料参照",
+          "sources": [
+            "https://www.nidcd.nih.gov/health/age-related-hearing-loss",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.01.01",
+      "question": "一般手术及临床操作的记录事件如何与结果质量和后续恢复对齐？",
+      "unit": "一次获授权的手术或临床过程记录及其独立的质量观察窗口。",
+      "scope": "只设计术前、中、后记录角色及风险调整结果。排除侵入操作步骤、设备参数和可识别影像；以麻醉为主则归 E03.03.01.03。",
+      "source_note": "ACS NSQIP 支撑手术质量结果及风险调整语境；FHIR Procedure/Observation 支撑记录级的事件、结果和时窗。",
+      "data_types": [
+        {
+          "name": "手术事件及过程索引",
+          "minimum": "类别码与版、发生相对时段、事件出处、有效或取消状态、事件边界索引",
+          "use": "临床事件抽取、核查病例记录时段和状态",
+          "sources": [
+            "https://www.facs.org/quality-programs/data-and-registries/acs-nsqip/",
+            "https://hl7.org/fhir/R5/procedure-definitions.html"
+          ]
+        },
+        {
+          "name": "并发症及后续功能结局",
+          "minimum": "风险集分母、终点定义、复诊或随访窗、实际并发症证据、失访与转院状态",
+          "use": "质量比较和评测偏差审查，避免把疾病严重度简单归因于过程",
+          "sources": [
+            "https://www.facs.org/quality-programs/data-and-registries/acs-nsqip/",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.01.02",
+      "question": "急诊和重症中的真实生理观察、紧急程度与后续结局如何在共同时间轴上定位？",
+      "unit": "一次急诊分诊事件、一个实际监测窗口或一次重症就诊过程统计。",
+      "scope": "记录临床过程和观察范围。缺数、未监测和设备伪影分开。个体级高敏感病历仅按授权流程访问和脱敏。",
+      "source_note": "MIMIC-IV v3.1 官方发布说明给出重症和院内对象的独立表域及访问约束。FHIR Encounter/Observation 提供版本化临床语义，不要求获取原人资料。",
+      "data_types": [
+        {
+          "name": "急诊、重症过程与监测元数据",
+          "minimum": "去标识就诊键、分诊类别、入组与观察相对时间、单位、异常来源、事件版本",
+          "use": "记录抽取和时序质量检查，保持不同就诊范围",
+          "sources": [
+            "https://physionet.org/content/mimiciv/3.1/",
+            "https://hl7.org/fhir/R5/encounter-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "器官功能及离院结局",
+          "minimum": "实际监测与计算评分分别标记、出院/转入判据及时间、覆盖窗及失访",
+          "use": "核查器官功能标签出处和转归分母",
+          "sources": [
+            "https://physionet.org/content/mimiciv/3.1/",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.01.03",
+      "question": "围术期监测覆盖和实际恢复结局如何匹配到同一就诊时段？",
+      "unit": "一次围术期就诊、一个围术观察窗及一项实际恢复端点。",
+      "scope": "以麻醉及恢复记录的归档类别为主。排除给药方式、剂量和麻醉操作建议；不以泛手术过程代替特定时窗。",
+      "source_note": "ASA 监测标准确认麻醉监测的专业视角；FHIR Procedure/Observation 用于记录角色，不转写临床监测操作和参数。",
+      "data_types": [
+        {
+          "name": "围术期监测与事件类别",
+          "minimum": "围术阶段、指标与单位、实际监测时间、缺失及异常状态、匿名临床事件类别和关联出处",
+          "use": "核查阶段对齐、识别记录偏移和伪影",
+          "sources": [
+            "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/procedure-definitions.html"
+          ]
+        },
+        {
+          "name": "恢复及不良结局观察",
+          "minimum": "终点定义、恢复时间和窗口、有效分母、结局证据、不同围术阶段和失访",
+          "use": "验证恢复事件标签和数据泄漏，不进行临床方案选择",
+          "sources": [
+            "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.02.01",
+      "question": "跨疾病的影像表现、报告和独立诊断参考能否明确配对？",
+      "unit": "一次已定义影像检查系列及其报告或一个有出处的独立参考标准。",
+      "scope": "疾病无关的影像诊断研究。按对象与时窗标志分组；模态、报告、标注和病例终点可有不同权限。专病图像以病种主语为准。",
+      "source_note": "DICOM 出版标准明确图像及对象结构，FHIR ImagingStudy/DiagnosticReport 支持报告和实际检查的来源关系。",
+      "data_types": [
+        {
+          "name": "跨疾病检查和影像记录",
+          "minimum": "检查与系列 ID、模态、部位、去标识来源、检查日期粒度、影像和标注版本",
+          "use": "影像检索及跨中心输入资料质量核验",
+          "sources": [
+            "https://www.dicomstandard.org/current",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html"
+          ]
+        },
+        {
+          "name": "诊断参考与标注配对",
+          "minimum": "判读单位、报告来源、独立参考、角色及版本、标注者一致性和未判定情况",
+          "use": "建立有来源的验证集，并审查同病例跨训练测试重复",
+          "sources": [
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.02.02",
+      "question": "跨疾病的单次检验、病理和诊断报告如何定义可比的结果及参考结论？",
+      "unit": "一次检验读数、一个有来源的病理注释或一件独立诊断报告。",
+      "scope": "跨疾病诊断信息架构。区分数值与参照、病理报告与组织图像、记录空白与明确阴性。涉及病原或分子对象仅保存一般公开报告元数据。",
+      "source_note": "LOINC 支撑观察代码和项目，FHIR DiagnosticReport/Observation 分开结果、参考及缺失；不能据平台字段认定标注正确。",
+      "data_types": [
+        {
+          "name": "检验值及参考语义",
+          "minimum": "检测项目通用代码、单位、参考区间来源和适用人群、取样及观测窗口、数据缺失说明",
+          "use": "术语映射、参考区间误用审核及质控",
+          "sources": [
+            "https://loinc.org/",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "病理或诊断标签与参考结论",
+          "minimum": "样本范围、报告与注释角色、参照来源、是否审定、复核不一致、时间和版本",
+          "use": "诊断证据归档和识别未经独立确认的标签",
+          "sources": [
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.02.03",
+      "question": "多来源综合病历如何重建可信的事件、表型与结局时序？",
+      "unit": "一条有日期语义的病历事件、一次访视或一段可审计的去标识主体轨迹。",
+      "scope": "综合 EHR 和跨疾病临床表型。区分给定标准字段、实际事件及推断表型。个体级资料仅在授权去标识环境访问，公共呈现为模式和汇总。",
+      "source_note": "FHIR Condition/Encounter/Observation 支持来源关联合规性。MIMIC 官方发布用于核对事件域与覆盖说明，并不把一个发布视作普遍人群。",
+      "data_types": [
+        {
+          "name": "纵向就诊与观察事件",
+          "minimum": "去标识关联键、事件来源及真实发生/录入时间、就诊类型、临床记录及缺失或撤销状态",
+          "use": "建立就诊时间线抽取及数据泄漏审计",
+          "sources": [
+            "https://hl7.org/fhir/R5/encounter-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://physionet.org/content/mimiciv/3.1/"
+          ]
+        },
+        {
+          "name": "多来源表型与结局关联",
+          "minimum": "临床条件码及版、确认与推断区分、基线和结局窗、参照出处、失访及派生规则",
+          "use": "复核表型标签和结局配对，按机构及主体划分验证",
+          "sources": [
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+            "https://physionet.org/content/mimiciv/3.1/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.03.01",
+      "question": "经过康复或照护后，实际活动与参与能力如何相对本人基线变化？",
+      "unit": "一次明确量表的功能评估，或一个具有实际发生记录的康复事件关联复评。",
+      "scope": "跨疾病康复和功能恢复，以功能终点为主。报告依从、评估与治疗效果均保留其各自的资料出处，不提供训练强度或临床方案。",
+      "source_note": "WHO ICF 由功能、活动和参与描述能力域。PROMIS 及 FHIR Observation 支持评估尺度与实际结果记录。",
+      "data_types": [
+        {
+          "name": "功能与活动能力评估",
+          "minimum": "功能域、量表版本、直接量和问卷结果分开、基线和复评、缺失理由",
+          "use": "量表版本与基线配对审核，验证恢复标签",
+          "sources": [
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+            "https://www.healthmeasures.net/explore-measurement-systems/promis",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "康复服务及随访结果",
+          "minimum": "康复事件类别与过程时点、有源依从状态、独立的功能终点、转院或失访及窗口",
+          "use": "建立事件关联及跨时点复验，不提供康复操作建议",
+          "sources": [
+            "https://hl7.org/fhir/R5/careplan-definitions.html",
+            "https://hl7.org/fhir/R5/procedure-definitions.html",
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.03.02",
+      "question": "护理需求、记录的照护事件与观察到的功能或风险变化怎样分别验证？",
+      "unit": "一份护理评估、一次已实施照护事件及一个独立观察窗。",
+      "scope": "跨疾病照护和状态观察。计划、完成和有效性必须分开，敏感个体材料只考虑合规去标识或汇总。",
+      "source_note": "FHIR CarePlan 区分规划记录与相关事项，Observation 支撑实际状态，ICF 供功能与参与类别定义。规范不建立照护因果。",
+      "data_types": [
+        {
+          "name": "照护需求与功能状态",
+          "minimum": "评估时点、适用量表与版本、风险类别、观察和自报来源、缺访状态",
+          "use": "护理状态抽取与时点角色判别",
+          "sources": [
+            "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/questionnaireresponse-definitions.html"
+          ]
+        },
+        {
+          "name": "照护事件及结果归档",
+          "minimum": "护理类别、实际发生或计划状态、复核窗口及观察结果、来源和资料不全标记",
+          "use": "检查照护过程纵向对齐及质量指标的分母",
+          "sources": [
+            "https://hl7.org/fhir/R5/careplan-definitions.html",
+            "https://hl7.org/fhir/R5/procedure-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.03.03",
+      "question": "同一口径下，医疗服务可及性、实施范围与患者结局有何证据联系？",
+      "unit": "一次公开医疗服务记录、一个机构报告期的指标或有明确随访的结局统计。",
+      "scope": "侧重服务利用、医疗路径、服务质量与临床健康结局。行政绩效不自动成为临床结局，要求发表来源、匿名汇总及合规用途。",
+      "source_note": "AHRQ HCUP 正式说明支撑就诊和利用资料角色，FHIR Encounter 描述事件语义。跨来源质量需要各自分母和适用范围。",
+      "data_types": [
+        {
+          "name": "服务利用与就诊路径记录",
+          "minimum": "就诊编码和制度范围、时期及服务类别、分母、地区、转诊和重复来访处理",
+          "use": "审核医疗服务可及性与口径一致性",
+          "sources": [
+            "https://hcup-us.ahrq.gov/overview.jsp",
+            "https://hl7.org/fhir/R5/encounter-definitions.html"
+          ]
+        },
+        {
+          "name": "医疗质量与健康结局指标",
+          "minimum": "质量指标定义版、有效分母、风险调整说明和结局观察窗、实际和估计分别标明",
+          "use": "用于数据质量和分层表现评估，不据汇总归因单个机构或患者",
+          "sources": [
+            "https://hcup-us.ahrq.gov/overview.jsp",
+            "https://hl7.org/fhir/R5/observation-definitions.html",
+            "https://hl7.org/fhir/R5/condition-definitions.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E03.03.04",
+      "question": "传统或整合医疗研究是否用可追溯对照和一致的结局口径报告观察与安全结果？",
+      "unit": "一次有明示术语语境的临床观察，或一项有对照和随访窗口的公开结局统计。",
+      "scope": "限人用传统及整合医学的临床研究元数据。保留原证候语汇及可核版本，禁止推断与现代诊断的等价或给出用法、配方和治疗建议。",
+      "source_note": "NCCIH 支持传统/补充与整合医学角色的公开定义，FHIR Condition、Observation、Procedure 提供观察和临床事件记录结构。未以术语说明见证任何疗效。",
+      "data_types": [
+        {
+          "name": "证候及临床表型记录",
+          "minimum": "原语种、证候或外部代码体系版本、诊断角色、时间、来源及独立现代临床结论；不确定性单列",
+          "use": "术语对照审核和临床证据检索，控制名称误等价",
+          "sources": [
+            "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name",
+            "https://hl7.org/fhir/R5/condition-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        },
+        {
+          "name": "传统和整合诊疗临床研究结果",
+          "minimum": "项目类别、干预与实际执行语义、独立对照、端点口径及随访、相关不良结果的来源",
+          "use": "验证研究主体、分母和实际结局，避免以缺失当有效",
+          "sources": [
+            "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name",
+            "https://hl7.org/fhir/R5/procedure-definitions.html",
+            "https://hl7.org/fhir/R5/observation-definitions.html"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.facs.org/quality-programs/data-and-registries/acs-nsqip/",
+      "title": "ACS NSQIP | ACS",
+      "publisher": "American College of Surgeons",
+      "status": 200,
+      "locator": "ACS NSQIP / 概述及随访质量口径。检索锚点：risk-adjusted / 30-day",
+      "sha256": "51c3dc8ef610f3df78b05f32da85265fd018bb5062d5ae1e11a7378ac4627faf",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-alzheimers-disease",
+      "title": "What Is Alzheimer's Disease? | National Institute on Aging",
+      "publisher": "National Institute on Aging, NIH",
+      "status": 200,
+      "locator": "疾病概述 / 认知与记忆变化语境。检索锚点：memory / cognitive",
+      "sha256": "8100e6beb3c2020c644014870cc276a06b545de740adb0ef806f2be1f978350c",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://www.nhlbi.nih.gov/health/anemia/diagnosis",
+      "title": "Anemia - Diagnosis | NHLBI, NIH",
+      "publisher": "National Heart, Lung, and Blood Institute, NIH",
+      "status": 200,
+      "locator": "Diagnosis / Complete blood count。检索锚点：complete blood count / hemoglobin",
+      "sha256": "61cb551b76274120ec358b2d8cf86a323a54c54997e3420fe7bd6debd43e01c7",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis",
+      "title": "Rheumatoid Arthritis Symptoms, Causes, & Risk Factors | NIAMS",
+      "publisher": "National Institute of Arthritis and Musculoskeletal and Skin Diseases, NIH",
+      "status": 200,
+      "locator": "症状说明 / joint pain and swelling。检索锚点：joint pain / swelling",
+      "sha256": "819139a31c6fb19c61ca95f7684379a6df008ab9ee75b4ee8170af14b993be6e",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring",
+      "title": "Standards for Basic Anesthetic Monitoring",
+      "publisher": "American Society of Anesthesiologists",
+      "status": 200,
+      "locator": "Standards for Basic Anesthetic Monitoring / 适用范围与记录语境。检索锚点：Basic Anesthetic Monitoring / anesthesia care",
+      "sha256": "89a34e56290c2fa75987a104dbb1f12c7050884516eee4175343a5fd2fa6bc80",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/",
+      "title": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement - PMC",
+      "publisher": "American Thoracic Society / European Respiratory Society，NCBI PMC 收录原文",
+      "status": 200,
+      "locator": "2019 Technical Statement / Forced Vital Capacity and quality。检索锚点：Forced Vital Capacity / quality control",
+      "sha256": "7c52a9f49b97e8d66e9e213c7e839c4b5d875f32000b270ff0b6e6f5e989f0e9",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.nidcd.nih.gov/health/balance-disorders",
+      "title": "Balance Disorders — Causes, Types & Treatment | NIDCD",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "status": 200,
+      "locator": "Balance Disorders / 症状及功能语境。检索锚点：balance disorders / unsteady",
+      "sha256": "25c325ea24bf7f1158cec2dd4fad9781b095b985c07af55632f9b6e53c03f23b",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment",
+      "title": "Biomarker Testing for Cancer Treatment - NCI",
+      "publisher": "National Cancer Institute, NIH",
+      "status": 200,
+      "locator": "Biomarker Testing for Cancer Treatment / 标志物与临床用途。检索锚点：biomarker testing / biomarkers",
+      "sha256": "78f44ed31936a53e6dda4bc2bd8dda1f6bf9dc87cf9db0e42fa7fbfaab89db16",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.cdc.gov/nchs/nvss/births.htm",
+      "title": "NVSS - Birth Data",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NVSS Birth Data / Birth certificates and birth data。检索锚点：birth certificates / birth data",
+      "sha256": "401c538d666a54687c0372717f3405a9610f1fc860fd30f49aae638f965ef2ec",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "title": "BPXO_L",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NHANES BPXO_L / 文件与 BPXOSY1 代码簿。检索锚点：First Published / BPXOSY1",
+      "sha256": "9f0f7db59f1df6a0ba546aa92a5414810cc367d7015625578cf8d5a98df8b949",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/careplan-definitions.html",
+      "title": "CarePlan - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 CarePlan Detailed Descriptions / status and activity。检索锚点：CarePlan.status / CarePlan.activity",
+      "sha256": "932a6e0723de7fcc5850cad9627d67985b399503bec6f63c1ce21f4e6ac3fe1b",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/condition-definitions.html",
+      "title": "Condition - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 Condition Detailed Descriptions / code, verification and onset。检索锚点：Condition.verificationStatus / Condition.code / Condition.onset[x]",
+      "sha256": "e780eb270008c89a617464963d557171eb4df00db13c2f9df89416b9c27f2689",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.nidcr.nih.gov/health-info/gum-disease",
+      "title": "Periodontal (Gum) Disease | NIDCR",
+      "publisher": "National Institute of Dental and Craniofacial Research, NIH",
+      "status": 200,
+      "locator": "Periodontal Disease / Diagnosis。检索锚点：periodontal / diagnosis",
+      "sha256": "6a98dd70ec5749e9b426e07bc3ad36d8949ab886ada5f01ae9d9da0913de3e35",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+      "title": "Diabetes Tests & Diagnosis - NIDDK",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+      "status": 200,
+      "locator": "Diabetes Tests & Diagnosis / A1C and fasting glucose test roles。检索锚点：A1C test / fasting plasma glucose",
+      "sha256": "248b30f94b10e58e6bf5f0711f209f89118e04701a3f15d22f84fa45a965a260",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/diagnosticreport-definitions.html",
+      "title": "DiagnosticReport - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 DiagnosticReport Detailed Descriptions / status and result。检索锚点：DiagnosticReport.status / DiagnosticReport.result",
+      "sha256": "f2080301ed784d4be083e846e9d7f5b718c09aa9d6d09eb350d75ac2749e57d9",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.dicomstandard.org/current",
+      "title": "Current Edition",
+      "publisher": "National Electrical Manufacturers Association / DICOM Standards Committee",
+      "status": 200,
+      "locator": "Current Edition / Information Object Definitions。检索锚点：Current Edition / Information Object Definitions",
+      "sha256": "ad4210c7eecc8ecba6ca1fa53ca7550eca687684ced8ea4290f139bdf4ccd5a7",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.nidcd.nih.gov/health/age-related-hearing-loss",
+      "title": "Age-Related Hearing Loss (Presbycusis)",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "status": 200,
+      "locator": "Age-Related Hearing Loss / 听觉与专科评估。检索锚点：hearing loss / audiologist",
+      "sha256": "e926014f99aeaa0f56893a36747b93e2ba7d094b6759038505567c4f6ffadcc8",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/encounter-definitions.html",
+      "title": "Encounter - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 Encounter Detailed Descriptions / status, type and actualPeriod。检索锚点：Encounter.status / Encounter.actualPeriod",
+      "sha256": "5fe897a058bc2b381f74dde93703fe0e294ad5f935cbe79fd23c4cfa000074f3",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/diabetic-retinopathy",
+      "title": "Diabetic Retinopathy | National Eye Institute",
+      "publisher": "National Eye Institute, NIH",
+      "status": 200,
+      "locator": "Diabetic Retinopathy / vision loss and eye exam。检索锚点：diabetic retinopathy / eye exam",
+      "sha256": "845de170d94ee331f59004a0bcc92b7b6fe2fbbf003719e9146d768d6cdfe1a8",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://newbornscreening.hrsa.gov/about-newborn-screening",
+      "title": "About Newborn Screening | Newborn Screening",
+      "publisher": "Health Resources and Services Administration, U.S. HHS",
+      "status": 200,
+      "locator": "About Newborn Screening / Screening results。检索锚点：newborn screening / screening results",
+      "sha256": "979e9911e63608fd9618ffc243667f804d6539f400d0f51fcc46ae2bc5ab55e2",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://docs.gdc.cancer.gov/Data_Dictionary/viewer/",
+      "title": "Viewer - GDC Docs",
+      "publisher": "National Cancer Institute / Genomic Data Commons",
+      "status": 200,
+      "locator": "GDC Data Dictionary Viewer / clinical and biospecimen categories。检索锚点：data dictionary / clinical / biospecimen",
+      "sha256": "2d80e7c9b85801a2565aee46634f5a1dcc599855ef8182c6e535d0a748dc7210",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+      "title": "Falls and Fractures in Older Adults: Causes and Prevention | National Institute on Aging",
+      "publisher": "National Institute on Aging, NIH",
+      "status": 200,
+      "locator": "Falls and Fractures in Older Adults / 老年结局范围。检索锚点：fractures / older adults",
+      "sha256": "8f9599e73d1663f7e4b0fdeeb3c6cab688e5f61e9b7d5bc671dd768c7720dd53",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
+      "title": "Upper GI Endoscopy - NIDDK",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+      "status": 200,
+      "locator": "Upper GI Endoscopy / 检查与活检的语义范围。检索锚点：upper GI endoscopy / biopsy",
+      "sha256": "7b6e46a8ea5418a2ad524650756f50d1c25701bed577d2981f53392bcf47def2",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.cdc.gov/growth-chart-training/hcp/overview/index.html",
+      "title": "Training Module: Overview of CDC Growth Charts | Growth Chart Training | CDC",
+      "publisher": "CDC",
+      "status": 200,
+      "locator": "Growth Chart Training / Growth charts and percentile interpretation。检索锚点：growth charts are / percentile",
+      "sha256": "36136176c125f7d1685604c2895bd5e8385263d4f339c22cb28b45f8f7f7c4a7",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://hcup-us.ahrq.gov/overview.jsp",
+      "title": "HCUP-US Overview",
+      "publisher": "Agency for Healthcare Research and Quality / HCUP",
+      "status": 200,
+      "locator": "HCUP Overview / Hospital care and discharge data。检索锚点：hospital care / discharge",
+      "sha256": "2954b52119302cb76ea5ae911d4c9a19098e61ad5574f3cbc7f7b467f886a4d4",
+      "retrieved_at": "2026-12-11T05:17:36+00:00"
+    },
+    {
+      "url": "https://humantumoratlas.org/",
+      "title": "NCI Human Tumor Atlas Network",
+      "publisher": "National Cancer Institute / Human Tumor Atlas Network",
+      "status": 200,
+      "locator": "HTAN official overview / spatial tumor atlases。检索锚点：tumor / atlases / spatial",
+      "sha256": "14e28e282c703906f10e760bc6655e583cb9fd25c81876ec40a75d635b467a49",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://icd.who.int/en/",
+      "title": "ICD-11",
+      "publisher": "World Health Organization",
+      "status": 200,
+      "locator": "ICD-11 / International Classification of Diseases 入口。检索锚点：International Classification of Diseases / ICD-11",
+      "sha256": "7e07b897975c017023815acb5595428ba499b2711c2f78a28fc494e25a639fac",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+      "title": "International Classification of Functioning, Disability and Health (ICF)",
+      "publisher": "World Health Organization",
+      "status": 200,
+      "locator": "ICF official Overview / functioning and disability。检索锚点：functioning and disability",
+      "sha256": "039f904d35c9620ae568edb47aece9f02c006547d754b4de0bcf494e5676e300",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/imagingstudy-definitions.html",
+      "title": "ImagingStudy - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 ImagingStudy Detailed Descriptions / study series and time。检索锚点：ImagingStudy.series / ImagingStudy.started",
+      "sha256": "98b2c22815afbb000c9cffa03c5769d6fea470aee9b4d414c7610f6367e976b9",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "title": "CKD Evaluation and Management – KDIGO",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "status": 200,
+      "locator": "CKD Evaluation and Management / 2024 clinical practice guideline。检索锚点：2024 Clinical Practice Guideline / chronic kidney disease",
+      "sha256": "745131c12aaca6ed6da5f713ef3d3634ce5f85d6131d9e58801811b0d9f725ad",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01072500",
+      "title": "ClinicalTrials.gov NCT01072500 / The LIFE Study research record",
+      "publisher": "ClinicalTrials.gov / U.S. National Library of Medicine",
+      "status": 200,
+      "locator": "NCT01072500 JSON / resultsSection.outcomeMeasuresModule / Major Mobility Disability。检索锚点：Major Mobility Disability / outcomeMeasuresModule",
+      "sha256": "4f9f3751daa93e7e506c15c0cb7fc976c2bc3f5a27570dc9beda8fde50d12c9b",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+      "title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH - NIDDK",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+      "status": 200,
+      "locator": "NAFLD/NASH / Diagnosis principles。检索锚点：NAFLD / NASH / diagnosis",
+      "sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://loinc.org/",
+      "title": "LOINC - LOINC is the international standard for identifying health observations, measurements, and documents.",
+      "publisher": "Regenstrief Institute",
+      "status": 200,
+      "locator": "LOINC Homepage / observation, measurement and document terminology scope。检索锚点：observations / measurements / documents",
+      "sha256": "c342310229ac034b2461c9fcc539add35cc0ad2ea9d165c809a2da252a6f6cde",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://physionet.org/content/mimiciv/3.1/",
+      "title": "MIMIC-IV v3.1",
+      "publisher": "MIT Laboratory for Computational Physiology / PhysioNet",
+      "status": 200,
+      "locator": "MIMIC-IV v3.1 / Data Description and Access Policy。检索锚点：credentialed users / intensive care",
+      "sha256": "25ab72abcdada10f229de28785568ceb2b96f02ad8eda9e31ce8ff134faf5eb8",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name",
+      "title": "Complementary, Alternative, or Integrative Health: What’s In a Name? | NCCIH",
+      "publisher": "National Center for Complementary and Integrative Health, NIH",
+      "status": 200,
+      "locator": "Complementary, Alternative, or Integrative Health / 各术语区别。检索锚点：integrative health / complementary health / conventional",
+      "sha256": "3d02aed4b002b4cf8eabe2cf391e29d8839ee4991f69ede1b41a6d1b532e94fd",
+      "retrieved_at": "2026-12-11T05:17:36+00:00"
+    },
+    {
+      "url": "https://www.cdc.gov/epilepsy/about/index.html",
+      "title": "Epilepsy Basics | Epilepsy | CDC",
+      "publisher": "CDC",
+      "status": 200,
+      "locator": "Epilepsy Basics / Seizures and neurological condition。检索锚点：epilepsy / seizures",
+      "sha256": "8d9db4f29dc11fe8215e803f9d7f0bc0fc6f48cf2100f0c8e405c1c824dfa55f",
+      "retrieved_at": "2026-12-11T05:18:03+00:00"
+    },
+    {
+      "url": "https://www.cdc.gov/nhsn/datastat/index.html",
+      "title": "NHSN Reports | NHSN | CDC",
+      "publisher": "CDC / National Healthcare Safety Network",
+      "status": 200,
+      "locator": "NHSN Reports / 汇总监测出版索引。检索锚点：NHSN Reports",
+      "sha256": "abd2e545b7b6e43faf49d40f9b18b063e738fe128096afaf80abc2cbb2563cb4",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.nimh.nih.gov/health/topics/depression",
+      "title": "Depression - National Institute of Mental Health (NIMH)",
+      "publisher": "National Institute of Mental Health, NIH",
+      "status": 200,
+      "locator": "Depression / Signs and symptoms。检索锚点：Depression / symptoms",
+      "sha256": "7cda7613d05a0b90c3009d3d350488b55a04c0f59ab0ab337f072a2573fb8161",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/observation-definitions.html",
+      "title": "Observation - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 Observation Detailed Descriptions / value, effective and absent reason。检索锚点：Observation.value[x] / Observation.effective[x] / Observation.dataAbsentReason",
+      "sha256": "0a5c29e7e7ad91f136492282b1c16c764663720bb44510da3394a36c3fec40cc",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.orphadata.com/orphanet-nomenclature-for-coding/",
+      "title": "ORPHAcodes",
+      "publisher": "Orphanet / Orphadata",
+      "status": 200,
+      "locator": "ORPHAcodes / Orphanet nomenclature and classification。检索锚点：Orphanet nomenclature / ORPHAcodes",
+      "sha256": "19396b95359f012eb84e8d86d328bd1c94bdb05c2fbf6a2740495859bd1a3ff0",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/procedure-definitions.html",
+      "title": "Procedure - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 Procedure Detailed Descriptions / category, code and occurrence。检索锚点：Procedure.status / Procedure.occurrence[x] / Procedure.code",
+      "sha256": "bf633e85298226dcc17c2cd83172d185653e5be08463b2d26c33a81b1a789fb3",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.healthmeasures.net/explore-measurement-systems/promis",
+      "title": "PROMIS® - HealthMeasures",
+      "publisher": "HealthMeasures / PROMIS",
+      "status": 200,
+      "locator": "PROMIS overview / patient-reported and physical function scope。检索锚点：Patient-Reported Outcomes Measurement Information System / physical",
+      "sha256": "88b1c06ceb19599e3dc669530cd82c6d6a1bdc9d6acaec38e30955d011404f54",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://hl7.org/fhir/R5/questionnaireresponse-definitions.html",
+      "title": "QuestionnaireResponse - FHIR v5.0.0",
+      "publisher": "HL7 International",
+      "status": 200,
+      "locator": "FHIR R5 QuestionnaireResponse Detailed Descriptions / answered items and questionnaire。检索锚点：QuestionnaireResponse.item.answer / QuestionnaireResponse.questionnaire",
+      "sha256": "81f7ebadb42f47d7d9b8698b4f0bd6e7f4affdef457f6f3598ed030fa1ea0c82",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    },
+    {
+      "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
+      "title": "Respiratory Illnesses Data Channel | Respiratory Illnesses | CDC",
+      "publisher": "CDC",
+      "status": 200,
+      "locator": "Respiratory Illnesses Data Channel / aggregate hospitalization surveillance。检索锚点：Respiratory Illnesses Data Channel / hospitalization",
+      "sha256": "e1c0e09b12dd71279cff96393390d293a07c904c7e85f3c32b2791c6885abdec",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.niams.nih.gov/health-topics/atopic-dermatitis",
+      "title": "Atopic Dermatitis–Eczema Symptoms & Causes | NIAMS",
+      "publisher": "National Institute of Arthritis and Musculoskeletal and Skin Diseases, NIH",
+      "status": 200,
+      "locator": "Atopic Dermatitis / Symptoms。检索锚点：atopic dermatitis / itchy",
+      "sha256": "609474826d704af12a80ca17b19c4acd315837cc74736eb0a7a106036ca9c8f7",
+      "retrieved_at": "2026-12-11T05:17:35+00:00"
+    },
+    {
+      "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+      "title": "Cancer Staging - NCI",
+      "publisher": "National Cancer Institute, NIH",
+      "status": 200,
+      "locator": "Cancer Staging / extent and TNM definitions。检索锚点：extent / TNM",
+      "sha256": "67f6cc78b2d1d32752c7ceb67d4aabecb4bf6808dc90653b042912e1d70cf7c0",
+      "retrieved_at": "2026-12-11T05:17:34+00:00"
+    }
+  ]
+}

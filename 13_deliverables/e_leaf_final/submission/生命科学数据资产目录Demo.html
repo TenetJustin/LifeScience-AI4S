@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生命科学数据资产目录</title>
+<style>
+:root{color-scheme:light;--ink:#153e48;--line:#cedfdd;--soft:#eef7f3;--action:#0f6256;--muted:#526a71}
+*{box-sizing:border-box}body{margin:0;background:#f5f8f7;color:var(--ink);font:15px/1.55 system-ui,"Noto Sans CJK SC",sans-serif}
+header{background:#153e48;color:#fff;padding:26px max(18px,calc((100vw - 1060px)/2)) 21px}
+h1,h2,h3,p{margin:0}h1{font-size:28px;line-height:1.2}header p{margin-top:8px;color:#d3e6e4}
+main{max-width:1100px;margin:auto;padding:18px 14px 35px}
+form{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:12px}
+label{font-weight:620;display:block}input,select{width:100%;display:block;margin-top:3px;padding:8px 10px;border:1px solid #86a6a7;border-radius:6px;background:#fff;font:inherit;color:var(--ink)}
+a,summary{color:var(--action)}a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #57b49d;outline-offset:2px}
+.asset{background:#fff;border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:15px;min-width:0}
+.asset h2{font-size:21px}.asset .code{font:13px/1.5 monospace;color:var(--action);overflow-wrap:anywhere}.asset .path{color:var(--muted);margin:4px 0 10px}
+.use{background:var(--soft);padding:9px 11px;border-radius:5px;margin:9px 0}
+details{padding:8px 0;min-width:0}summary{cursor:pointer;font-weight:650}
+dl{display:grid;grid-template-columns:minmax(95px,150px) minmax(0,1fr);border-bottom:1px solid var(--line);margin:7px 0}
+dt,dd{margin:0;padding:6px;border-top:1px solid var(--line);overflow-wrap:anywhere}dt{font-weight:650}
+.download{display:inline-block;padding:7px 11px;background:#105c53;color:#fff;text-decoration:none;border-radius:5px;margin-top:7px}
+#count{margin-bottom:7px;color:var(--muted)}nav{margin-top:18px}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}form label:first-child{grid-column:1/-1}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header><h1>生命科学数据资产目录</h1><p>从研究需求出发，用 E 分类和观测粒度找到数据。</p></header>
+<main>
+<form onsubmit="return false">
+<label>关键词<input type="search" id="query" spellcheck="false" placeholder="例如心电、盖度、记录级"></label>
+<label>E 一级分类<select id="domain"><option value="">全部</option><option value="E03">医学、药学与人类健康</option><option value="E02">演化、生态与生物多样性</option></select></label>
+<label>观测粒度<select id="unit"><option value="">全部</option><option value="10 秒">单次心电记录</option><option value="样方">样方 × 测次</option></select></label>
+</form>
+<p id="count" aria-live="polite"></p><div id="assets"></div>
+<nav><a href="生命科学分类树.html">浏览完整 E 分类树</a> · <a href="生命科学数据资源与标签库.xlsx">打开标签库</a></nav>
+</main>
+<script id="data" type="application/json">[{"title": "PTB-XL", "publisher": "PhysioNet", "identity": "doi:10.13026/kfzx-aw45", "release": "1.0.3", "object": "人，临床 12 导联 ECG", "unit": "单个 10 秒记录与记录级诊断或心电声明", "count": "21,799 条记录，18,869 名患者", "context": "原始 500 Hz，另提供 100 Hz 降采样。同一记录可有多个声明", "formats": "WFDB 波形与头文件，CSV 元数据", "rights": "CC BY 4.0，保留署名", "access": "版本页提供文件树及下载", "download": "https://physionet.org/content/ptb-xl/1.0.3/#files-panel", "page": "https://physionet.org/content/ptb-xl/1.0.3/", "E": {"node": "E03.02.01.01", "facet": "器官系统疾病 / 患者记录 / 临床原始测量", "why": "观测对象为心脏电活动及诊断声明，波形技术单列。", "path": "生命科学 > 医学、药学与人类健康科学 > 器官系统与专科医学 > 内科及器官系统疾病 > 心血管疾病", "number": "E.MED.ORS.INT.CVS.ECG", "parent_prefix": "E.MED.ORS.INT.CVS", "version": "E-DEMO-0.2", "state": "招聘交付试行"}, "related": {"type": "子组件", "target": "v1.0.3 的 records100 与 records500", "url": "https://physionet.org/content/ptb-xl/1.0.3/#description"}, "id": "样例01", "purpose": "适用于有证据支持的记录级心电分类。以患者划分训练或评价，两个采样率共享一组记录标签。", "search": "搜「心电」，选择医学与心血管疾病分支，再按记录级标签筛选。", "special": "12 导联；10 秒；500 Hz 原版与 100 Hz 降采样；SCP-ECG 记录级声明；患者级划分。", "tag": "E.MED.ORS.INT.CVS.ECG", "type_name": "临床心电波形与记录级标注", "type_id": "T004", "access_tag": "公开入口", "source_role": "临床实测与发布方记录级标注"}, {"title": "NEON 植物出现及百分比盖度", "publisher": "National Ecological Observatory Network", "identity": "DP1.10058.001 / doi:10.48443/9g4s-hq52", "release": "RELEASE-2026，2026-01-22 发布", "object": "野外植物群落、多尺度样方", "unit": "样方 × 测次 × 分类单元；出现与盖度分别记录", "count": "2013-06-01 至 2024-12-31，1.6 GB（发行登记）", "context": "1 m² 子样方记录盖度，10 m² 和 100 m² 子样方记录出现，来自 400 m² 样地", "formats": "CSV，多表", "rights": "CC0 1.0（该 DOI 版本）", "access": "打开固定发行门户，按站点和月份选择。", "download": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026", "page": "https://doi.org/10.48443/9g4s-hq52", "E": {"node": "E02.02.01.02", "facet": "种群与群落过程 / 样方尺度 / 原位观测", "why": "数据刻画同一采样体系下群落组成与覆盖。", "path": "生命科学 > 演化、生态与生物多样性科学 > 种群、群落与生物互作 > 种群、物种分布及群落过程 > 群落结构、物种互作及食物网", "number": "E.ECO.PCM.CPE.CMS.FLD", "parent_prefix": "E.ECO.PCM.CPE.CMS", "version": "E-DEMO-0.2", "state": "招聘交付试行"}, "related": {"type": "数据采集规程", "target": "NEON 产品页 Documentation / Plant Diversity", "url": "https://data.neonscience.org/api/v0/products/DP1.10058.001"}, "id": "样例02", "purpose": "可比较植物群落组成或相同尺度下的盖度。筛选站点和月份，并将不同尺度的出现与盖度分别分析。", "search": "搜「盖度」，选择生态与群落结构分支，再按样方观测与百分比盖度筛选。", "special": "样方 × 测次 × 分类单元；1 m² 子样方盖度；10 m² 与 100 m² 子样方出现；400 m² 样地。", "tag": "E.ECO.PCM.CPE.CMS.FLD", "type_name": "野外样方物种出现与盖度", "type_id": "T250", "access_tag": "公开入口", "source_role": "原位直接观测"}]</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent), get=id=>document.getElementById(id);
+function el(tag,cls,text){const x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;return x;}
+function make(asset){
+ const card=el('article','asset');
+ card.append(el('h2','',asset.title),el('p','code',asset.tag),el('p','path',asset.E.path));
+ card.append(el('p','use',asset.search+' '+asset.purpose));
+ const details=el('details'); details.append(el('summary','','展开标签'));
+ const list=el('dl');
+ for(const [field,value] of [
+   ['数据类型',asset.type_name],['发布者',asset.publisher],['标识与版本',asset.identity+' · '+asset.release],
+   ['对象与单位',asset.object+' · '+asset.unit],['规模',asset.count],['数据来源',asset.source_role],
+   ['测量与标注',asset.special],['格式',asset.formats],['权限',asset.access+' · '+asset.rights],
+   ['关联',asset.related.type+' · '+asset.related.target]
+ ]){list.append(el('dt','',field),el('dd','',value));}
+ const related=el('a','related','查看关联的文件说明或观测规程');related.href=asset.related.url;related.target='_blank';related.rel='noopener noreferrer';
+ details.append(list,related);card.append(details);
+ const download=el('a','download','打开具体获取入口');download.href=asset.download;download.target='_blank';download.rel='noopener noreferrer';card.append(download);
+ return card;
+}
+function render(){
+ const q=get('query').value.trim().toLowerCase(),domain=get('domain').value,unit=get('unit').value;
+ const items=data.filter(a=>{
+  const doc=[a.title,a.tag,a.E.path,a.identity,a.unit,a.special,a.search,a.purpose].join(' ').toLowerCase();
+ return (!q || doc.includes(q)) && (!domain || a.E.node.startsWith(domain)) && (!unit || a.unit.includes(unit));
+ });
+ get('count').textContent='匹配 '+items.length+' 个示范数据集';
+ get('assets').replaceChildren(...items.map(make));
+ if(!items.length)get('assets').append(el('p','','当前筛选没有匹配项。'));
+}
+for(const field of ['query','domain','unit'])get(field).addEventListener('input',render);
+for(const field of ['domain','unit'])get(field).addEventListener('change',render);
+render();
+</script>
+</body>
+</html>

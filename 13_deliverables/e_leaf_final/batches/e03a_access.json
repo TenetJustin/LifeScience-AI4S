@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "id": "E03.01.02.03",
+      "name": "肿瘤诊断、分期及临床路径记录",
+      "url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+      "title": "LUNG-PET-CT-DX - The Cancer Imaging Archive (TCIA)",
+      "publisher": "The Cancer Imaging Archive（NCI 资助）",
+      "status": 200,
+      "locator": "LUNG-PET-CT-DX Data Access / Version 5，2020-12-22，页面直列公开成像清单与临床记录链接。本叶仅匹配诊断影像与关联临床记录，未断定全部记录有分期。",
+      "sha256": "be729d257dd701a48d680f5f2eb635c9afe179f4afb3737283f8e1b780b758c1",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.01.03.03",
+      "name": "公开住院、出院或复访结局汇总",
+      "url": "https://data.cdc.gov/api/views/vdzy-6i9v.json",
+      "title": "Weekly Hospital Respiratory Admission Levels and Rates by Jurisdiction, NHSN – official metadata",
+      "publisher": "CDC / NHSN",
+      "status": 200,
+      "locator": "正式对象 vdzy-6i9v，元数据 description 明确是辖区×周的公开汇总住院率及等级。浏览表 https://data.cdc.gov/d/vdzy-6i9v；官网 CSV 导出 https://data.cdc.gov/api/views/vdzy-6i9v/rows.csv?accessType=DOWNLOAD 仅作 HEAD 核实 200。仅匹配入院总体统计。",
+      "sha256": "27b44bdaf8e9941c3b420c4b8ad0d7836d9f684eb3c5460255c6680623fa29b2",
+      "retrieved_at": "2026-12-11T05:25:24+00:00"
+    },
+    {
+      "id": "E03.02.01.01",
+      "name": "心血管观察与临床表型",
+      "url": "https://physionet.org/content/ptb-xl/1.0.1/",
+      "title": "PTB-XL, a large publicly available electrocardiography dataset v1.0.1",
+      "publisher": "PhysioNet / Physikalisch-Technische Bundesanstalt and contributors",
+      "status": 200,
+      "locator": "固定版本 PTB-XL v1.0.1：Files 入口发布 WFDB 心电记录和临床标签元数据。公开下载。只核数据页，不使用无法访问的 v1.0.3 路径。",
+      "sha256": "58b99c77813102124f2aad15fd5c254ac747c821030710e29af6785cf2d0e83d",
+      "retrieved_at": "2026-12-11T05:25:24+00:00"
+    },
+    {
+      "id": "E03.02.01.01",
+      "name": "心血管观察与临床表型",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "title": "BPXO_L",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NHANES 2021–2023 正式 BPXO_L 组件，2024-09 首发。Data File BPXO_L.xpt：https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt。公开调查血压读数，只匹配观察部分，不能代替心血管确诊。",
+      "sha256": "9f0f7db59f1df6a0ba546aa92a5414810cc367d7015625578cf8d5a98df8b949",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.01.01",
+      "name": "心血管病变与结局记录",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00017953",
+      "title": "ClinicalTrials.gov / NCT00017953 Look AHEAD – summary results JSON",
+      "publisher": "U.S. National Library of Medicine / ClinicalTrials.gov",
+      "status": 200,
+      "locator": "NCT00017953 官方聚合结果 JSON。resultsSection 的 PRIMARY 是 First Occurrence of a Severe Cardiovascular Event；仅匹配心血管结局记录，未取得个体结果。公开。",
+      "sha256": "88a3d0ded796864172c1a3aa222fb5927f43cb5cccf8a378f9670e54eede0730",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.01.04",
+      "name": "肾功能和尿液临床观察",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.htm",
+      "title": "ALB_CR_L",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NHANES 2021–2023 ALB_CR_L 代码簿，2025-09 首发、2026-11 修订；公开 XPT https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.xpt ，HEAD 200。只匹配一般尿液观察，不能充作肾病诊断或阶段。",
+      "sha256": "c5a76e06b0b68d1aec9c8e481fe94a15409d64d3606126141d2c7bba784d65b9",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.01.05",
+      "name": "代谢或内分泌临床观测时序",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.htm",
+      "title": "GLU_L",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NHANES 2021–2023 GLU_L 代码簿，2024-09 首发；公开 XPT https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt ，HEAD 200。仅用于代谢直接临床观察的成分，不宣称个体纵向时序。",
+      "sha256": "737169f95a63beb8fb4c7f44c596b31f2c6b0229637c1993d1d9ce2c0874c138",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.02.03",
+      "name": "认知、功能和诊断观察",
+      "url": "https://www.naccdata.org/data-request-process/",
+      "title": "Data Request Process - National Alzheimer’s Coordinating Center (NACC)",
+      "publisher": "National Alzheimer’s Coordinating Center / University of Washington",
+      "status": 200,
+      "locator": "Data Request Process / Submit Data Request，按 NACC Data Use Agreement 申请。官方入口链接 https://nacc.redcap.rit.uw.edu/surveys/?s=KHNPKLJW8TKAD4DA 。仅核查公开申请说明。",
+      "sha256": "e8157cf2d19bab92aaa828b4890159d421b188fb6327430c2293e99dcb629499",
+      "retrieved_at": "2026-12-11T05:25:24+00:00"
+    },
+    {
+      "id": "E03.02.02.03",
+      "name": "纵向进展和支持性报告",
+      "url": "https://adni.loni.usc.edu/data-samples/adni-data/",
+      "title": "ADNI | ADNI Data",
+      "publisher": "Alzheimer’s Disease Neuroimaging Initiative / Laboratory of Neuro Imaging",
+      "status": 200,
+      "locator": "ADNI Data / Apply for Access through IDA，提交正式申请并遵循 DUA。申请入口 https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=ADNI 。只匹配纵向成像及支持性报告，未申请或读取资料。",
+      "sha256": "2c095732b83c4666069c5fbc16259453778d93ee30b261d9c6819f91455d6851",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.03.03",
+      "name": "老年随访及不良结局汇总",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01072500",
+      "title": "ClinicalTrials.gov / NCT01072500 The LIFE Study – summary results JSON",
+      "publisher": "U.S. National Library of Medicine / ClinicalTrials.gov",
+      "status": 200,
+      "locator": "NCT01072500 官方 resultsSection JSON，已公开主要活动能力终点与按组汇总的随访信息。非个体记录。",
+      "sha256": "4f9f3751daa93e7e506c15c0cb7fc976c2bc3f5a27570dc9beda8fde50d12c9b",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.04.02",
+      "name": "皮肤影像和局部表型",
+      "url": "https://challenge.isic-archive.com/data/",
+      "title": "ISIC Challenge",
+      "publisher": "International Skin Imaging Collaboration",
+      "status": 200,
+      "locator": "ISIC Challenge Data / 2019 Training：公开输入影像、Ground Truth 及元数据的具体发布，按子资料所示署名及许可，未下载。只匹配皮肤局部表型影像。",
+      "sha256": "d783aa40850b467b01a3b579593447467d5577a3e71ad44628e7eb0a52c4e76a",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.02.04.04",
+      "name": "耳鼻咽喉表型与功能观察",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUX_J.htm",
+      "title": "AUX_J",
+      "publisher": "CDC / National Center for Health Statistics",
+      "status": 200,
+      "locator": "NHANES 2017–2018 Audiometry / AUX_J，2021-11 首发；公开 XPT https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUX_J.xpt ，HEAD 200。仅匹配听觉功能测量。",
+      "sha256": "5d3c9633944098e2db8ecc747d53ca4760cfbb8552f7926c6950bc3b2b10999e",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.03.01.02",
+      "name": "急诊、重症过程与监测元数据",
+      "url": "https://physionet.org/content/mimiciv/3.1/",
+      "title": "MIMIC-IV v3.1",
+      "publisher": "MIT Laboratory for Computational Physiology / PhysioNet",
+      "status": 200,
+      "locator": "MIMIC-IV v3.1 / Access Policy：仅有凭证且签 DUA 的用户可读取。只匹配 ICU 及住院相关表域，未将单独的急诊发布并入。未申请、下载或访问个体记录。",
+      "sha256": "25ab72abcdada10f229de28785568ceb2b96f02ad8eda9e31ce8ff134faf5eb8",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    },
+    {
+      "id": "E03.03.03.03",
+      "name": "服务利用与就诊路径记录",
+      "url": "https://hcup-us.ahrq.gov/nisoverview.jsp",
+      "title": "HCUP-US NIS Overview",
+      "publisher": "U.S. Agency for Healthcare Research and Quality / HCUP",
+      "status": 200,
+      "locator": "National Inpatient Sample 的 Purchase the AHRQ HCUP NIS 段列正式购买途径与 DUA 条件，中央分发 https://cdors.ahrq.gov/ 。仅匹配服务利用/出院事件，未声称提供同人纵向临床路径。",
+      "sha256": "c3e0f9ff9b04eff4a1734b3de2a0b404b9372aa1de36f9025fd0e044733eb895",
+      "retrieved_at": "2026-12-11T05:24:36+00:00"
+    }
+  ]
+}

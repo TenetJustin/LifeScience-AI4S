@@ -16,7 +16,7 @@
 
 **整体进度口径**　按主计划任务的完成登记计算。当前为 43.4%（111/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
-**招聘答题交付 E-DEMO-0.2**　前两题正文统一采用 E。完成 20 类 40 个真实发行的 E 标签和具体获取索引。内部保留 80 条 A/E 路径、310/332 节点字典及 698 个历史候选的索引审计。 [E 提交版](13_deliverables/recruitment_e_v02/README.md) · [验证结果](13_deliverables/recruitment_e_v02/verification.json) · [历史 0.1](13_deliverables/recruitment_ae/README.md) · [标注研究审核稿](08_governance/proposals/LIFESCIENCE_AI_ANNOTATION_REVIEW.md)
+**招聘答题交付 E-LEAF-1.0**　E 基线 221 个末端逐项登记，形成 263 类候选，88 类有可定位的数据门户或发行入口，175 类保留标准或研究参考。五件对外交付，完整标注共两例。GPT 协作起草并独立审阅报告与指南。主计划及关卡状态沿用原验收。 [五件交付](13_deliverables/e_leaf_final/submission/) · [内部研究索引](13_deliverables/e_leaf_final/README.md) · [前版 E-DEMO-0.2](13_deliverables/recruitment_e_v02/README.md)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 

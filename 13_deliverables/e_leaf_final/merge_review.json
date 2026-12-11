@@ -1,0 +1,364 @@
+{
+  "base_files": {
+    "e01a.json": "51f8c4fddc2e8a56fd8a337b120e69e0736228249ebfb50f0c3eafe0a56c82db",
+    "e01b.json": "3a28bb734f4f306430ae827eec1a225fddaacdd797eef8cf85f301657801c2fb",
+    "e03a.json": "1482ca6af6e06af1864faa8d17bb821e73fa7876cbc513a87171d8b4ceefa1ef",
+    "engineering_methods.json": "fd8d3cb791ede672095e5443da47d3ad01ab115782767f712ec8448e626a22a1",
+    "med_agri.json": "5c0702d633ec15e7f1bd62a0072548e3a1b54fe6120023da33db3df3afae7843",
+    "eco_food.json": "292483897c365979ff45ecf82d0867a54fef9063d25696a317f569febefab1ec"
+  },
+  "reviewed_leaf_count": 221,
+  "aliases": {
+    "人群诊断汇总与计量说明": "人群疾病分类频数与分母汇总",
+    "人群疾病频率及覆盖调查汇总": "人群疾病分类频数与分母汇总",
+    "非特异作物损失与外观目录": "普通作物非特异外观或损失汇总",
+    "农业非特异外观与损失汇总目录": "普通作物非特异外观或损失汇总",
+    "研究断言与支持观察索引": "公开科学陈述与支持证据索引",
+    "食品属性与声称证据摘要": "公开科学陈述与支持证据索引",
+    "先天免疫识别术语索引": "公开生命科学术语定义索引",
+    "正常免疫相关组织解剖标签": "公开生命科学术语定义索引",
+    "原核生物基础概念索引": "公开生命科学术语定义索引",
+    "主题级来源与边界审计元数据": "公开主题级来源与边界审计记录",
+    "生命周期主题概念审计元数据": "公开主题级来源与边界审计记录",
+    "主题出处和证据归类审计": "公开主题级来源与边界审计记录"
+  },
+  "reasons": [
+    {
+      "canonical": "人群疾病分类频数与分母汇总",
+      "role": "science_summary",
+      "members": [
+        {
+          "leaf": "E03.01.03.02",
+          "original": "人群诊断汇总与计量说明",
+          "input_file": "e03a.json"
+        },
+        {
+          "leaf": "E03.05.01.01",
+          "original": "人群疾病频率及覆盖调查汇总",
+          "input_file": "med_agri.json"
+        }
+      ],
+      "same_unit": "人群分层 × 地区/代表范围 × 报告期 × 疾病或诊断分类的一个公布汇总",
+      "reason": "两项均围绕已公布分类频数及其覆盖与分母语义。来源角色、病例确认程度、估计方式与报告编码作为字段保留。",
+      "scope_guard": "仅用于具有明确分类频数和实际分母的汇总。独立覆盖指标、诊断规范索引、严重度结局及一般健康自报率另计。",
+      "automatic_conversion_allowed": false
+    },
+    {
+      "canonical": "普通作物非特异外观或损失汇总",
+      "role": "science_summary",
+      "members": [
+        {
+          "leaf": "E04.02.02.01",
+          "original": "非特异作物损失与外观目录",
+          "input_file": "med_agri.json"
+        },
+        {
+          "leaf": "E04.02.02.02",
+          "original": "农业非特异外观与损失汇总目录",
+          "input_file": "med_agri.json"
+        }
+      ],
+      "same_unit": "普通作物类别 × 粗粒度报告区 × 报告时间窗 × 一项外观或损失类别",
+      "reason": "共同交付为粗尺度非特异外观或损失描述，均要求来源和归因不确定性单列。保持不同指标的原值及单位。",
+      "scope_guard": "只适用于同粒度的普通作物外观或损失报告。伴生植物独立记录、确定因果目标、特异机制及方法均不进入该名称。",
+      "automatic_conversion_allowed": false
+    },
+    {
+      "canonical": "公开科学陈述与支持证据索引",
+      "role": "reference_evidence_index",
+      "members": [
+        {
+          "leaf": "E03.01.02.01",
+          "original": "研究断言与支持观察索引",
+          "input_file": "e03a.json"
+        },
+        {
+          "leaf": "E04.06.01.03",
+          "original": "食品属性与声称证据摘要",
+          "input_file": "eco_food.json"
+        }
+      ],
+      "same_unit": "一个公开的科学陈述 × 一个可定位的证据来源与适用范围",
+      "reason": "两项类型都交付陈述与证据的索引，并区分支持范围及审核状态；共同角色为证据关系，没有合并各自的实测取值或结局。",
+      "scope_guard": "只有确实具有逐陈述证据引用的索引适用。源观察、食品成分量值、审批决定与目录登记均保留原角色。",
+      "automatic_conversion_allowed": false
+    },
+    {
+      "canonical": "公开生命科学术语定义索引",
+      "role": "normative_reference",
+      "members": [
+        {
+          "leaf": "E01.09.01.01",
+          "original": "先天免疫识别术语索引",
+          "input_file": "e01b.json"
+        },
+        {
+          "leaf": "E01.09.03.02",
+          "original": "正常免疫相关组织解剖标签",
+          "input_file": "e01b.json"
+        },
+        {
+          "leaf": "E01.10.01.01",
+          "original": "原核生物基础概念索引",
+          "input_file": "e01b.json"
+        }
+      ],
+      "same_unit": "一条公开术语或概念 × 一个定义及其版本化出处",
+      "reason": "三个类型实际交付同样的概念定义记录，仍按原叶保留主题、适用范围及是否具有额外解剖分类字段。",
+      "scope_guard": "只合并定义索引的名称。实际识别、组织测量、分类单元出现和注释关系不进入此别名。",
+      "automatic_conversion_allowed": false
+    },
+    {
+      "canonical": "公开主题级来源与边界审计记录",
+      "role": "audit_only",
+      "members": [
+        {
+          "leaf": "E01.10.03.01",
+          "original": "主题级来源与边界审计元数据",
+          "input_file": "e01b.json"
+        },
+        {
+          "leaf": "E01.10.03.02",
+          "original": "生命周期主题概念审计元数据",
+          "input_file": "e01b.json"
+        },
+        {
+          "leaf": "E01.10.03.03",
+          "original": "主题出处和证据归类审计",
+          "input_file": "e01b.json"
+        }
+      ],
+      "same_unit": "一个公开主题索引条目 × 一个来源与适用范围状态",
+      "reason": "三个条目只交付同行政粒度的出处与审计状态，不交付可独立计算的科学数据。保留审计主题和原叶编号。",
+      "scope_guard": "仅作为审计名义别名，整个组不进入科学类型数量。",
+      "automatic_conversion_allowed": false
+    }
+  ],
+  "exclude_from_scientific_type_count": [
+    {
+      "leaf": "E00.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [
+        "综合图谱辅助编目元数据"
+      ],
+      "reason": "仅辅助编目字段；不计科学数据类型，图谱、语料与综合参考的角色原样保留。",
+      "role": "auxiliary_cataloguing"
+    },
+    {
+      "leaf": "E00.01.02",
+      "input_file": "engineering_methods.json",
+      "names": [
+        "综合文献语料辅助编目记录"
+      ],
+      "reason": "仅辅助编目字段；不计科学数据类型，图谱、语料与综合参考的角色原样保留。",
+      "role": "auxiliary_cataloguing"
+    },
+    {
+      "leaf": "E00.01.03",
+      "input_file": "engineering_methods.json",
+      "names": [
+        "综合参考资源辅助编目元数据"
+      ],
+      "reason": "仅辅助编目字段；不计科学数据类型，图谱、语料与综合参考的角色原样保留。",
+      "role": "auxiliary_cataloguing"
+    },
+    {
+      "leaf": "E01.10.03.01",
+      "input_file": "e01b.json",
+      "names": [
+        "主题级来源与边界审计元数据"
+      ],
+      "reason": "只保留公开题录、分类边界或证据审计。该项未交付独立科学观察结果。",
+      "role": "catalogue_evidence_audit_only"
+    },
+    {
+      "leaf": "E01.10.03.02",
+      "input_file": "e01b.json",
+      "names": [
+        "生命周期主题概念审计元数据"
+      ],
+      "reason": "只保留公开题录、分类边界或证据审计。该项未交付独立科学观察结果。",
+      "role": "catalogue_evidence_audit_only"
+    },
+    {
+      "leaf": "E01.10.03.03",
+      "input_file": "e01b.json",
+      "names": [
+        "主题出处和证据归类审计"
+      ],
+      "reason": "只保留公开题录、分类边界或证据审计。该项未交付独立科学观察结果。",
+      "role": "catalogue_evidence_audit_only"
+    },
+    {
+      "leaf": "E01.10.01.02",
+      "input_file": "e01b.json",
+      "names": [
+        "非敏感培养外的标题/证据角色审计标记"
+      ],
+      "reason": "只保留公开题录、分类边界或证据审计。该项未交付独立科学观察结果。",
+      "role": "catalogue_evidence_audit_only"
+    },
+    {
+      "leaf": "E01.10.01.03",
+      "input_file": "e01b.json",
+      "names": [
+        "分类标签与科学声明溯源记录"
+      ],
+      "reason": "只保留公开题录、分类边界或证据审计。该项未交付独立科学观察结果。",
+      "role": "catalogue_evidence_audit_only"
+    },
+    {
+      "leaf": "E04.02.02.03",
+      "input_file": "med_agri.json",
+      "names": [
+        "普通农情保护资料归档元数据"
+      ],
+      "reason": "该项按实际声明只交付通用农情归档身份、范围与判据出处，未核独立保护效应或安全科学结果。",
+      "role": "publication_archive_audit_only"
+    },
+    {
+      "leaf": "E05.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.01.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.02.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.02.01.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.02.02.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.02.02.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.02.02.03",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.03.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.03.01.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.04.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.04.01.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E05.04.02",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E06.01.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E06.02.01.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    },
+    {
+      "leaf": "E06.02.02.01",
+      "input_file": "engineering_methods.json",
+      "names": [],
+      "reason": "该叶仅保留分类/合规登记位置，data_types 为空。",
+      "role": "no_science_type_entry"
+    }
+  ],
+  "retained_distinctions": [
+    {
+      "names": [
+        "无脊椎宏观形态与生活史性状",
+        "无脊椎生活史刊载性状"
+      ],
+      "reason": "粒度相同，完整主范围不同。原类型的形态范围仍需分列，只有实际生活史记录可在后续人工判重。"
+    },
+    {
+      "names": [
+        "公开人群白细胞分型计量",
+        "血液计数和形态记录"
+      ],
+      "reason": "前者为公众白细胞分型计量；后者含病理形态与临床上下文，证据角色不同。"
+    },
+    {
+      "names": [
+        "功能与活动能力评估",
+        "衰弱和独立活动能力评估",
+        "照护需求与功能状态"
+      ],
+      "reason": "功能评估、衰弱评估与护理需求具有不同输出，不能据相似量表或体能变量认定为同义。"
+    },
+    {
+      "names": [
+        "群落组成与数量矩阵",
+        "发生事件及可比较分布格网"
+      ],
+      "reason": "共同事件内群落统计和出现/格网数据的单位与比较前提不同。"
+    },
+    {
+      "names": [
+        "动物卫生通报汇总与报告质量",
+        "兽医监管结局与报告信号汇总"
+      ],
+      "reason": "报告覆盖和结局所需分母不同，后者可含独立比较队列。"
+    }
+  ],
+  "apply_policy": "人工逐组检查边界。保留原题名、节点、单位和结果字段；超出各组共同边界的实例继续独立审查。此清单不赋正式类型或跨轨关系。"
+}

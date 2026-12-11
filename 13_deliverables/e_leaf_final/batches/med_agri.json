@@ -1,0 +1,1051 @@
+{
+  "rows": [
+    {
+      "id": "E03.04.01.01",
+      "question": "已上市药说明书中的已公开靶点归属能否追到可区分的机制说明与证据状态？",
+      "unit": "一项获批产品标签中的一条靶点类别陈述",
+      "data_types": [
+        {
+          "name": "已批准产品的靶点说明索引",
+          "minimum": "监管产品标识、标签版次、标签位置、公开陈述类别、证据层次、使用限制",
+          "use": "辅助文献证据定位和标签声明抽查",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          ]
+        }
+      ],
+      "scope": "只核已批准人用产品标签的引用层。未核靶点可操作验证、疾病靶点选择或即时有效性。",
+      "source_note": "DREQ-0627–0629。法规支持标签位置；产品目录支持身份，不能区分每个实验断言的因果质量。"
+    },
+    {
+      "id": "E03.04.01.02",
+      "question": "可否用明确的发布对象与授权证据层区分已公开疗效评价和早期化合物筛选？",
+      "unit": "一个已批准申请公开汇总中的一条评价状态",
+      "data_types": [
+        {
+          "name": "注册公开评价证据索引",
+          "minimum": "申请标识、评估文档版次、评价领域、结论是否公开、来源章节",
+          "use": "审核评估证据层和缺失原因",
+          "sources": [
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        }
+      ],
+      "scope": "只登记审批已有结局层和证据可见性。筛选资产、活性数值、对照条件和候选清单均无合格安全实证。",
+      "source_note": "DREQ-0630–0632。批准和标签规范只作邻近体裁对照，不能代替化合物筛选的实际科学结果。"
+    },
+    {
+      "id": "E03.04.01.03",
+      "question": "上市产品可回查到怎样的活性物质标识，公开登记能否同研发设计证据分开？",
+      "unit": "一个公开上市的批准产品条目",
+      "data_types": [
+        {
+          "name": "监管活性物质身份元数据",
+          "minimum": "公开表登记标识、产品名称、上市状态、证据角色、发布日期",
+          "use": "药品别名消歧和引用归档",
+          "sources": [
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+            "https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface"
+          ]
+        }
+      ],
+      "scope": "只使用已上市标签与公开登记字段。无安全可核验的分子设计、性质预测或候选实测配对。",
+      "source_note": "DREQ-0633–0635。产品状态不提供实现设计、候选排名或研发预测的独立实证，原叶研究覆盖受限。"
+    },
+    {
+      "id": "E03.04.02.01",
+      "question": "监管文档是否明确把作用机制栏目、药效学栏目和临床疗效表述分开？",
+      "unit": "一份现行标签的一个临床药理小节",
+      "data_types": [
+        {
+          "name": "药效学陈述出处记录",
+          "minimum": "标签标识、版本、栏目类别、声明对象、支持程度与出处",
+          "use": "发现栏目混淆及未证机制表述",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        }
+      ],
+      "scope": "公开人用药标签摘要仅登记陈述位置和类别。无剂量、时间、作用优化或机制干预内容。",
+      "source_note": "DREQ-0636–0638。21 CFR 201.57 的 12.1、12.2、12.3 规定栏目层，不验证具体因果机制或数值效应曲线。"
+    },
+    {
+      "id": "E03.04.02.02",
+      "question": "公开产品文本的药物相互作用警示与靶点结合主张怎样避免形成同一种关系？",
+      "unit": "一个已批准标签的一个关系类型声明",
+      "data_types": [
+        {
+          "name": "监管相互作用与机制声明类型元数据",
+          "minimum": "主体监管标识、声明类别、原文栏目标识、版次、证据限度",
+          "use": "在证据抽取中区分相互作用警示与机制语句",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          ]
+        }
+      ],
+      "scope": "只核已上市药标签体裁和声明类型。没有安全直接的亲和力、结构或可提高结合活性的研究证据。",
+      "source_note": "DREQ-0639–0641。标签药物相互作用不是药物和靶点的定量结合记录，登记字段不得自动改写为已证靶点边。"
+    },
+    {
+      "id": "E03.04.02.03",
+      "question": "已上市标签的患者适用结论、观察到的治疗反应和可能不适用人群怎样分层？",
+      "unit": "一个固定版公开批准材料的评价或限制条目",
+      "data_types": [
+        {
+          "name": "监管适用与响应证据层索引",
+          "minimum": "产品标识、已公布一般适用人群语义、评价类型、限制类别、证据出处及无结果原因",
+          "use": "识别公开摘要中选择性、反应或适用范围术语歧义",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          ]
+        }
+      ],
+      "scope": "仅公众标签与批准摘要元数据。无耐药筛选、病原选择性信息或可以改变生物活性的内容。",
+      "source_note": "DREQ-0642–0644。人群适用范围可作安全目录；体外敏感性和耐药机制仍待证，不从响应限制外推。"
+    },
+    {
+      "id": "E03.04.03.01",
+      "question": "公开获准药品标签是否明确区分药代动力学与药效学栏目，其证据统计层是否注明？",
+      "unit": "一个上市药标签中的一个药代栏目或概述条目",
+      "data_types": [
+        {
+          "name": "药代栏目与证据层索引",
+          "minimum": "标签版次、栏目位置、过程类别、观察或模型摘要标识、计划用途",
+          "use": "药代与药效出处自动去混淆",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          ]
+        }
+      ],
+      "scope": "登记吸收、分布、代谢或排泄作为栏目主题。无具体数值、配伍、体内建模实施、药率调节或给药方案。",
+      "source_note": "DREQ-0645–0647。12.3 确立标签栏目，不能代表提供了底层浓度采样记录或验证模型。"
+    },
+    {
+      "id": "E03.04.03.02",
+      "question": "上市后自发报告、监管安全性判断和已发表关联，各自能支持哪类安全性陈述？",
+      "unit": "一项监管公开安全性摘要或某类报告计数的发布单元",
+      "data_types": [
+        {
+          "name": "监管安全性结果与报告统计",
+          "minimum": "报告时期、产品类别、事件汇总类别、资料来源、信号或判决状态、明确分母缺失",
+          "use": "对举报重复风险和非因果证据做受控提示",
+          "sources": [
+            "https://www.fda.gov/drugs/surveillance-post-drug-approval-activities/fda-adverse-event-monitoring-system-aems",
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        },
+        {
+          "name": "上市药标签安全性章节索引",
+          "minimum": "正式产品标识、标签版本、禁忌或不良反应章节的证据角色、是否包含已公开背景、出处",
+          "use": "区分获批标签文字和自发报告来源层",
+          "sources": [
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        }
+      ],
+      "scope": "只登记公开汇总和来源局限，不取个案、暴露条件和实验毒理测量。",
+      "source_note": "DREQ-0648–0650。自发报告不能计算个体风险或证明因果，研究性毒理端点仍待证。"
+    },
+    {
+      "id": "E03.04.03.03",
+      "question": "FDA 标签能否明确标记药物基因组学信息的位置和证据用途，而不泄露个体层信息？",
+      "unit": "一项获准产品标签中药物基因组学栏目的登记",
+      "data_types": [
+        {
+          "name": "药物基因组学标签位置元数据",
+          "minimum": "批准标识、标签版次、栏目、公开披露的证据用途类型、原件链接",
+          "use": "区分标签指引与直接个体证据",
+          "sources": [
+            "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        }
+      ],
+      "scope": "只核监管标签目录及栏目角色。无基因型、序列、分子靶点、患者基因或可用预测模型。",
+      "source_note": "DREQ-0651–0653。FDA 目录只说明部分标签含相关信息，不证明同人样本与临床反应的连接。"
+    },
+    {
+      "id": "E03.04.04.01",
+      "question": "如何按批准产品区分剂型和公开制剂类别，同时保留制剂性能实测尚未确证的状态？",
+      "unit": "一个已批准产品的一个标示剂型条目",
+      "data_types": [
+        {
+          "name": "批准剂型与产品目录记录",
+          "minimum": "批准号、公开剂型称谓、记录版次、标签引用和身份范围",
+          "use": "去重公众标签同一剂型与产品的重名识别",
+          "sources": [
+            "https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+            "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57"
+          ]
+        }
+      ],
+      "scope": "仅已上市制剂身份字段，不登记配方、递送路线、释放指标或生产实施信息。",
+      "source_note": "DREQ-0654–0656。监管目录标识剂型，不能证明释放特性或制剂—性能因果。"
+    },
+    {
+      "id": "E03.04.04.02",
+      "question": "公开召回档案如何保存批次层披露和监管处置而不混同为制造或稳定性观测？",
+      "unit": "一个监管召回公告及其公布版本",
+      "data_types": [
+        {
+          "name": "公开药品质量与召回处置元数据",
+          "minimum": "公告标识、产品定义、批次身份是否公开、宏观原因类别、日期、记录状态",
+          "use": "比对公告版本和避免把缺失误判为无问题",
+          "sources": [
+            "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          ]
+        }
+      ],
+      "scope": "不登记工艺、原料、厂址、废弃处置、储藏设置或批次质量测量值。",
+      "source_note": "DREQ-0657–0659。召回是监管状态或公开声明，无法确认制造过程、连续稳定性试验和批次质量原始值。"
+    },
+    {
+      "id": "E03.04.04.03",
+      "question": "传统药用物质相关公共登记能否区分名录、政策及声称的科学活性证据？",
+      "unit": "一个明确地域与年份的传统药用范围或政策目录记录",
+      "data_types": [
+        {
+          "name": "传统药物身份与政策出处元数据",
+          "minimum": "公开目录或制度标识、发布机构、统计范围、记录版次、名称证据类型",
+          "use": "名录出处匹配和传统使用与实验证据的语义消歧",
+          "sources": [
+            "https://www.who.int/publications/i/item/978924151536"
+          ]
+        }
+      ],
+      "scope": "保持公开政策与公开身份范围，不提取成分、可操作配方、活性试验或疗效主张。",
+      "source_note": "DREQ-0660–0662。WHO 报告支持政策层与总体覆盖，不提供原材料鉴定、活性或个体结果；直接科学证据未确认。"
+    },
+    {
+      "id": "E03.05.01.01",
+      "question": "在不同人群与统计窗内，调查患病率、发病率与多变量关联能否基于一致口径比较？",
+      "unit": "一个人群层、一个统计窗、一个指标的公开估计",
+      "data_types": [
+        {
+          "name": "人群疾病频率及覆盖调查汇总",
+          "minimum": "病例定义、样本框、人口分母、时间、粗率或标化、离散或置信区间、发布时间",
+          "use": "辅助识别口径变化及比较可用性",
+          "sources": [
+            "https://www.who.int/data/gho/indicator-metadata-registry",
+            "https://www.cdc.gov/brfss/annual_data/annual_data.htm"
+          ]
+        },
+        {
+          "name": "调查自报健康状态与分组率",
+          "minimum": "调查版本、公开人群分层、指标问法或编码定义、适用分母、样本质量或加权提示、时期",
+          "use": "审查依赖自报口径的估计可比性",
+          "sources": [
+            "https://www.cdc.gov/brfss/annual_data/annual_data.htm"
+          ]
+        }
+      ],
+      "scope": "仅宏观统计和方法元数据，分开调查自报、登记发病和派生风险估计。",
+      "source_note": "DREQ-0347–0349。WHO 与 CDC 说明指标和调查单位，单条估计仍需实际版本、调整口径和官方证据。"
+    },
+    {
+      "id": "E03.05.01.02",
+      "question": "按固定监测覆盖和统计窗，公共结局报告的趋势能否与报告补记、分类变更区分？",
+      "unit": "一个宽地域统计单元在一个报告期的公开监测汇总",
+      "data_types": [
+        {
+          "name": "公共监测覆盖与报告变化元数据",
+          "minimum": "期间、广域行政层级、分母、报告完整性、汇总结局、发布及修订状态",
+          "use": "识别时序口径断点与改版引入的值差异",
+          "sources": [
+            "https://wisqars.cdc.gov/",
+            "https://www.who.int/data/gho/indicator-metadata-registry"
+          ]
+        }
+      ],
+      "scope": "仅非传染性公共监测体裁作为例证，不处理病例位置、病原分布、传播关联、事件链或感染规律。",
+      "source_note": "DREQ-0350–0352。明确实际证据限伤害等非传染公共报告；感染传播分支未取直接证据。"
+    },
+    {
+      "id": "E03.05.02.01",
+      "question": "环境或职业暴露记录的观测来源、职业分类和健康效应能否被独立核验？",
+      "unit": "一个公布人群或工作类型和一类观察指标的时间窗汇总",
+      "data_types": [
+        {
+          "name": "人群暴露与行为出处汇总",
+          "minimum": "来源、宽层群体、报告期、指标类别、分母、检测与自报区别、健康量可否合法关联",
+          "use": "提示横断面关联与宏观暴露的尺度差异",
+          "sources": [
+            "https://www.cdc.gov/environmental-exposure-report/index.html",
+            "https://www.cdc.gov/brfss/annual_data/annual_data.htm"
+          ]
+        }
+      ],
+      "scope": "以非操作性公共健康描述为限。不列溶剂、毒理参数、个体暴露精度或操作路线。",
+      "source_note": "DREQ-0353–0355。两套官方来源分别支持宏观生物监测和调查，不证实个体暴露—疾病同表关联。"
+    },
+    {
+      "id": "E03.05.02.02",
+      "question": "公共卫生政策的覆盖指标与群体结局在有无对照的报告中可怎样比较？",
+      "unit": "一项公开预防政策、一个统计窗及其覆盖或人群结局",
+      "data_types": [
+        {
+          "name": "一般安全政策覆盖与评估摘要",
+          "minimum": "公开项目或措施、指标定义、统计窗、分母、对照是否出现、证据类型和局限",
+          "use": "从评估正文识别覆盖量与估计效应，防混合层",
+          "sources": [
+            "https://www.nhtsa.gov/vehicle-safety/seat-belts",
+            "https://wisqars.cdc.gov/"
+          ]
+        },
+        {
+          "name": "政策年龄层覆盖的公开报告",
+          "minimum": "地区与年份、覆盖对象定义、报告来源、估计或观测、分母是否公开",
+          "use": "找出政策覆盖与健康结局的层次冲突",
+          "sources": [
+            "https://www.nhtsa.gov/vehicle-safety/seat-belts"
+          ]
+        }
+      ],
+      "scope": "仅一般伤害预防公开政策及汇总，保留参与率和观察性关联区别，不提供临床干预操作。",
+      "source_note": "DREQ-0356–0358。CDC、NHTSA 支持公开政策与伤害监测体裁，同设计、同人群的因果效果仍须额外实证。"
+    },
+    {
+      "id": "E04.01.01.01",
+      "question": "非敏感普通作物的在册品种或保育汇总记录如何和遗传选育证明分开？",
+      "unit": "一个登记稳定名称或一个国家年度作物保育汇总",
+      "data_types": [
+        {
+          "name": "普通作物登记与保育元数据",
+          "minimum": "正式物种称谓、公开品种或统计身份、发布机构、申请或登记年度、计数范围、层次",
+          "use": "品种名称去重和统计上报跨版核对",
+          "sources": [
+            "https://www.fao.org/wiews/en/",
+            "https://cpvo.europa.eu/en/applications-and-examinations/cpvo-variety-finder"
+          ]
+        }
+      ],
+      "scope": "只核合法公开的名称和汇总，排除遗传、亲本、样本访问及育种实验素材。",
+      "source_note": "DREQ-0386–0388。保育计划和在册品种身份是元数据，相关育种关系或同株性状均不能推定。"
+    },
+    {
+      "id": "E04.01.01.02",
+      "question": "正式园艺品种登记如何保留分类身份与表型描述可能异名同物的区分？",
+      "unit": "一个园艺注册条目在某次发行中的名称状态",
+      "data_types": [
+        {
+          "name": "园艺登记身份记录",
+          "minimum": "注册机构、正式名称、记录标识、登记状态、分类单元、证据出处和版本",
+          "use": "查重历史名称与分类层级召回",
+          "sources": [
+            "https://cpvo.europa.eu/en/applications-and-examinations/cpvo-variety-finder",
+            "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/census-of-horticulture-specialties"
+          ]
+        }
+      ],
+      "scope": "以普通果蔬花卉公开登记为限。无谱系、育种条件、选择性状或危害优化。",
+      "source_note": "DREQ-0395–0397。CPVO 界定登记范围，园艺普查只做生产门类边界，不能兜底品种的遗传或单株信息。"
+    },
+    {
+      "id": "E04.01.01.03",
+      "question": "林草资源的国家状态统计是否说明来源、库存与现地表现数据分别归属于哪种证据？",
+      "unit": "一个国家在一版官方报告中的普通林草资源汇总项",
+      "data_types": [
+        {
+          "name": "国家林草保育目录元数据",
+          "minimum": "报告版次、统计区域层级、受统计门类、来源或保护类别、汇总单位和缺失状态",
+          "use": "区域资产对照和汇编来源去重",
+          "sources": [
+            "https://www.fao.org/forest-genetic-resources/en/",
+            "https://www.fao.org/forest-resources-assessment/en/"
+          ]
+        }
+      ],
+      "scope": "只有保育范围及国家统计，不记录遗传来源个体、产地具体位置、调配或改良操作。",
+      "source_note": "DREQ-0449–0451。FAO 报告提供汇总类别；同株基因型与生产性状没有安全直接实证。"
+    },
+    {
+      "id": "E04.01.02.01",
+      "question": "公开畜禽品种档案的名字、行政用途和种群规模是否来自同一国家统计口径？",
+      "unit": "一个国家目录中的品种身份或品种年度规模汇总",
+      "data_types": [
+        {
+          "name": "畜禽种群身份和公开汇总",
+          "minimum": "记录标识、分类单元、公开品种名、登记国家、年度、统计范围与来源",
+          "use": "清理品种名称重复，识别累计数量归属歧义",
+          "sources": [
+            "https://www.fao.org/dad-is/en/",
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Cattle_Inventory/index.php"
+          ]
+        }
+      ],
+      "scope": "仅品种行政身份与普通种群量。无遗传、个体身份、配种用品或育种指引。",
+      "source_note": "DREQ-0422–0424。FAO 与 USDA 不共享个体键。种群平均或官方品种身份不能代表动物的遗传型和同个体产量。"
+    },
+    {
+      "id": "E04.01.02.02",
+      "question": "公开水产生物统计的种类称谓、养殖与捕捞门类能否与品系改良记录明确分开？",
+      "unit": "一个水生统计类群、国家与报告年下的公开养殖记录",
+      "data_types": [
+        {
+          "name": "水产统计类群登记与地区汇总",
+          "minimum": "官方类群标识、生产方式大类、报告期、计量约定及版本",
+          "use": "解决捕捞或养殖统计的重名和门类误用",
+          "sources": [
+            "https://www.fao.org/aquatic-genetic-resources/en/",
+            "https://openknowledge.fao.org/handle/20.500.14283/cd0683en"
+          ]
+        }
+      ],
+      "scope": "只核普通公开汇总和类群。无种群采集点、家系、遗传变异、繁育或性能筛选参数。",
+      "source_note": "DREQ-0440–0442。FAO 说明资源类别和统计产出，不能确认品系遗传或同个体性能，原育种分支待证。"
+    },
+    {
+      "id": "E04.02.01.01",
+      "question": "作物宏观物候与产量评估的观察值、汇总估计和生长阶段如何在一季内对应？",
+      "unit": "一个农作物类别在一个报告区和参考窗的观测或估计指标",
+      "data_types": [
+        {
+          "name": "季产量观测与估计归档",
+          "minimum": "作物类别、观察或估计角色、测量单位、采样发布语义、参考期、所属版次",
+          "use": "校准分期和区分产量预测与观测",
+          "sources": [
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php",
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Objective_Yield/index.php"
+          ]
+        },
+        {
+          "name": "生长期宏观物候的分期报告",
+          "minimum": "产品标识、官方状态定义、单位、周窗、粗尺度行政区域、质量状态",
+          "use": "从公开报告提取物候状态并标注时间窗口",
+          "sources": [
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php"
+          ]
+        }
+      ],
+      "scope": "仅通常作物的粗尺度状态和产量，保留独立对照及估计分开，不取遥感地块或敏感时空。",
+      "source_note": "DREQ-0389–0391。NASS 的观测和模型估计是不同层次；两独立调查无同地块连接证明。"
+    },
+    {
+      "id": "E04.02.01.02",
+      "question": "普通农作物报告中环境分层与产量趋势能否在多地区多年内保持可比？",
+      "unit": "一个地区、品类、年度的已发布观察或估计单元",
+      "data_types": [
+        {
+          "name": "多地区多年度作物状态汇总",
+          "minimum": "科学对象、粗尺度环境分层、指标单位、数据角色、时间窗、版本和缺测原因",
+          "use": "识别跨地区定义漂移和汇总层转移",
+          "sources": [
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php",
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Objective_Yield/index.php"
+          ]
+        }
+      ],
+      "scope": "仅无遗传的宏观观察或汇总，禁止个体、品系改良、处理组合及可优化条件。",
+      "source_note": "DREQ-0392–0394。农业统计来源支持多地区多年比较但未核同对象基因型—环境—表型三联记录。"
+    },
+    {
+      "id": "E04.02.01.03",
+      "question": "普通果蔬可见开花和果实成熟类别怎样与时间窗口、观察对象和缺测配对？",
+      "unit": "同一可标记观察对象或样区的一个自然物候观察日",
+      "data_types": [
+        {
+          "name": "果蔬宏观物候与生长状态观察",
+          "minimum": "普通植物类别、非敏感观察对象标识、日期粒度、可见发育状态、记录来源、缺测",
+          "use": "检出时间次序和状态标签冲突",
+          "sources": [
+            "https://data.neonscience.org/api/v0/products/DP1.10055.001",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317793/"
+          ]
+        }
+      ],
+      "scope": "限普通天然宏观观察，不提供生长调节、激素、设备和精准地点。",
+      "source_note": "DREQ-0398–0400。物候术语标准支持肉眼阶段，不能替代体内生理量、环境响应配对或农业试验。"
+    },
+    {
+      "id": "E04.02.01.04",
+      "question": "园艺交易质量等级、成熟状态与采后观测分别按什么单位发布，何时可以回接至同一批？",
+      "unit": "一项普通园艺品类质量分类或一个批次的一次已公开状态观测",
+      "data_types": [
+        {
+          "name": "普通果蔬商品质量等级与目视状态归档",
+          "minimum": "品类、等级依据、成熟或缺陷类别、观测阶段、证据版本和是否同批",
+          "use": "比对各发行等级并标出质量状态记录缺失",
+          "sources": [
+            "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+            "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/census-of-horticulture-specialties"
+          ]
+        },
+        {
+          "name": "普通园艺类目生产统计",
+          "minimum": "普通商品大类、生产年、汇总地区、统计单位、公开统计范围、数据发布版本",
+          "use": "区分商品等级与生产数量观察",
+          "sources": [
+            "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/census-of-horticulture-specialties"
+          ]
+        }
+      ],
+      "scope": "只记公开的普通产品等级与宏观状态称谓，无贮运、操作、处理参数或生理干预。",
+      "source_note": "DREQ-0401–0403。AMS 等级支持外观判据，园艺普查是生产汇总。尚缺同批采后时间链或条件关系。"
+    },
+    {
+      "id": "E04.02.02.01",
+      "question": "植物健康资料是否把宏观损失或外观记录与病原身份、传播及互作证据明确区分？",
+      "unit": "普通作物在一个广域报告窗的一项损失状态或质量类别",
+      "data_types": [
+        {
+          "name": "非特异作物损失与外观目录",
+          "minimum": "作物类别、汇总区域粒度、观察期、损失或外观类别、记录出处、未知原因",
+          "use": "支持外观和损失来源检索，标识未证因果",
+          "sources": [
+            "https://www.rma.usda.gov/tools-reports/summary-of-business",
+            "https://www.ams.usda.gov/grades-standards/apple-grades-standards"
+          ]
+        }
+      ],
+      "scope": "只提供普通商品或行政损失字段。没有可用安全证据支持病原身份、宿主定位、互作实验或传播；相关业务资源不列。",
+      "source_note": "DREQ-0404–0406。近邻来源不证明外观由病原造成，明确把本叶核心科学子范围保留为未核。"
+    },
+    {
+      "id": "E04.02.02.02",
+      "question": "粗尺度农情记录能否区分非特异伴生植物观察、作物损失和推断的原因？",
+      "unit": "一个普通作物或伴生植物状况的宽地域公开报告单元",
+      "data_types": [
+        {
+          "name": "农业非特异外观与损失汇总目录",
+          "minimum": "报告覆盖、时间窗、植物或作物大类、田间状态标签、损失类别及是否有独立确证",
+          "use": "辅助检索农情并防止观察和归因混用",
+          "sources": [
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php",
+            "https://www.rma.usda.gov/tools-reports/summary-of-business"
+          ]
+        }
+      ],
+      "scope": "仅粗尺度观察和一般损失统计，不列害虫目标、出现位置或有害过程。",
+      "source_note": "DREQ-0407–0409。州级农情和行政损失表是近邻来源，无害虫、杂草和作物损失的同一测量单位证据。"
+    },
+    {
+      "id": "E04.02.02.03",
+      "question": "公开保险或生产报告能否标明损失状态与记录修订，使其和防治效果评价保持可分？",
+      "unit": "一项普通作物生产计划或广域行政损失的发行条目",
+      "data_types": [
+        {
+          "name": "普通农情保护资料归档元数据",
+          "minimum": "发行标识、广域范围、指定损失类别、是否仅行政归档、判据出处、合法可见性",
+          "use": "筛查把行政变化误判为措施效果的资料",
+          "sources": [
+            "https://www.rma.usda.gov/tools-reports/summary-of-business",
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php"
+          ]
+        }
+      ],
+      "scope": "仅通用非生物操作的结果和归档语义。未收录抗性测量、病虫防治方案、生物保护方法或可操作剂量。",
+      "source_note": "DREQ-0410–0412。损失与一般农情能说明归档类别，不能证明防治作用、抗性或现场效果。"
+    },
+    {
+      "id": "E04.03.01.01",
+      "question": "饲料消费统计与畜产品产量汇总能否在群级口径中独立回溯？",
+      "unit": "普通畜牧统计中一个报告期、一个群类的一项饲养经济量或产量记录",
+      "data_types": [
+        {
+          "name": "饲料消费和畜牧产量宏观统计",
+          "minimum": "统计品类、报告期、公开汇总单位、估计性质、覆盖范围、是否同群的记录",
+          "use": "识别消费量和产量口径冲突，保留未配对状态",
+          "sources": [
+            "https://www.ers.usda.gov/data-products/feed-grains-database",
+            "https://www.ers.usda.gov/data-products/dairy-data"
+          ]
+        }
+      ],
+      "scope": "仅一般农业经济统计，缺直接能证明饲料成分、动物代谢及同群响应的安全原件。不使用配方、定量饲喂或操作。",
+      "source_note": "DREQ-0425–0427。美国农业部两套统计分别报告饲用与残差总量和奶产量；饲用与残差不等于群内实际采食，彼此无法按同一群识别。"
+    },
+    {
+      "id": "E04.03.01.02",
+      "question": "公开畜群产量、出生总数与动物福利记录是否具有相同统计对象和时期？",
+      "unit": "一个非敏感畜群的公开时期汇总，或一项已定义的福利观察指标",
+      "data_types": [
+        {
+          "name": "畜群繁殖统计与福利指标档案",
+          "minimum": "动物类群、期间、出生或产量指标、分母、福利定义、科学资料来源、是否存在记录连接",
+          "use": "比较生产统计与福利文本的边界，提示不可推定因果",
+          "sources": [
+            "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Cattle_Inventory/index.php",
+            "https://www.efsa.europa.eu/en/topics/topic/animal-welfare",
+            "https://www.ers.usda.gov/data-products/dairy-data"
+          ]
+        },
+        {
+          "name": "福利评价观测定义索引",
+          "minimum": "动物类群、评价指标语义、判定层、观察场景大类、规范版本",
+          "use": "识别福利指标和生产性能指标的误匹配",
+          "sources": [
+            "https://www.efsa.europa.eu/en/topics/topic/animal-welfare"
+          ]
+        }
+      ],
+      "scope": "只核公开温和状态与宏观统计。无繁殖介入、生产优化、场位置、健康干预及个体。",
+      "source_note": "DREQ-0428–0430。USDA 与 EFSA 证据层不同，群产量不能代替福利表现，分列独立归档。"
+    },
+    {
+      "id": "E04.03.02.01",
+      "question": "养殖产量在类群及报告期之间可比到什么程度，何时仍需单独说明环境观测和生长测量？",
+      "unit": "一个公开养殖类别、宽地域和报告年的生产量汇总",
+      "data_types": [
+        {
+          "name": "养殖生产宏观统计",
+          "minimum": "统计类群、部门、参考年、广域区域、计量单位、报告及估计状态",
+          "use": "对养殖汇总跨门类和跨年份做一致性检查",
+          "sources": [
+            "https://openknowledge.fao.org/handle/20.500.14283/cd0683en"
+          ]
+        }
+      ],
+      "scope": "只核行政量和合法公开定义，未证养殖水体—生长配对；无环境控制、选择或健康养殖操作。",
+      "source_note": "DREQ-0443–0445。FAO 汇总有公开资产类别，不能代表同养殖单位的水体指标与生长表现。"
+    },
+    {
+      "id": "E04.03.02.02",
+      "question": "捕获量、上岸量、努力量和经评估的资源状态如何在发布中区分？",
+      "unit": "一个渔业统计类群与时期的一项记录，或一个评估版本中的种群状态",
+      "data_types": [
+        {
+          "name": "渔业捕获与努力量汇总",
+          "minimum": "官方统计单位、捕获与上岸量区分、努力量定义、时间、评估模型版本、汇总状态和缺测",
+          "use": "检查状态预测用了观测量还是派生结果",
+          "sources": [
+            "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/catch-and-landings/en/",
+            "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/fishing-effort/en/",
+            "https://www.fisheries.noaa.gov/national/sustainable-fisheries/status-stocks-2024"
+          ]
+        },
+        {
+          "name": "渔业存量评估状态记录",
+          "minimum": "评估空间口径大类、统计种群标识、评估版次、状态定义、确定性和报告出处",
+          "use": "辅助识别评估状态变化和监测缺口",
+          "sources": [
+            "https://www.fisheries.noaa.gov/national/sustainable-fisheries/status-stocks-2024"
+          ]
+        }
+      ],
+      "scope": "限宽域汇总，不记录渔场地点、罕见对象精确时空、作业路线及捕捞方法。",
+      "source_note": "DREQ-0446–0448。FAO 与 NOAA 定义各层；无同样本丰度、年龄结构或因果利用强度验证。"
+    },
+    {
+      "id": "E04.03.03.01",
+      "question": "单株或样地结构观察如何与国家森林资源面积和生产量统计保持层级一致？",
+      "unit": "一次可定位至非敏感观察标识的结构记录，或国家年度汇总",
+      "data_types": [
+        {
+          "name": "林木结构观察及森林统计",
+          "minimum": "观察单位、树木或样地层、宏观结构量、汇总范围、时间、版次以及估计属性",
+          "use": "区分样地重复和国家统计，辅助趋势分析",
+          "sources": [
+            "https://data.neonscience.org/api/v0/products/DP1.10098.001",
+            "https://www.fao.org/forest-resources-assessment/en/"
+          ]
+        },
+        {
+          "name": "国家森林资源汇总量",
+          "minimum": "国家、参考年、汇总指标、估计口径、统一报告版次",
+          "use": "在检索中区分直接结构观测与国家森林面积汇总",
+          "sources": [
+            "https://www.fao.org/forest-resources-assessment/en/"
+          ]
+        }
+      ],
+      "scope": "只取公开定义和一般结构变量，不包括地点、营林操作、营养处理和优化。",
+      "source_note": "DREQ-0452–0454。NEON 产品定义支持直接观察单位，FAO 是汇总；两源不证明林业经营干预效果。"
+    },
+    {
+      "id": "E04.03.03.02",
+      "question": "草地站点尺度的单次生物量观察与跨季生产力变化的发布量分别怎样解释？",
+      "unit": "一个广义样方的单次生物量观测或固定窗口的派生生产力汇总",
+      "data_types": [
+        {
+          "name": "草地天然生物量与生产力量归档",
+          "minimum": "样方匿名标识、观测窗、植物物候大类、量纲、是否直接或换算、版本及覆盖说明",
+          "use": "审查生物量和率的量纲混用及跨季缺测",
+          "sources": [
+            "https://data.neonscience.org/api/v0/products/DP1.10023.001",
+            "https://www.fao.org/forest-resources-assessment/en/"
+          ]
+        }
+      ],
+      "scope": "只公开天然宏观观察定义，排除割取步骤、放牧优化、施肥试验及地点细节。",
+      "source_note": "DREQ-0455–0457。NEON 产品支持面积单位/样本语义，生产力率需要时间尺度的额外依据，未证管理措施效果。"
+    }
+  ],
+  "sources": [
+    {
+      "status": "verified_bounded",
+      "sha256": "aa49c19e9bdae4b33481c44460c9860695c5752817f6abef19ec6739bf7388a0",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B/section-201.57",
+      "title": "21 CFR §201.57 prescription drug labelling",
+      "publisher": "U.S. Electronic Code of Federal Regulations",
+      "locator": "Clinical Pharmacology 12.1–12.3, adverse reactions, indications, dosage forms and strengths"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "91d96ad6e3c2ec778a2a95a0c08052fcbb0495cbc255949b86de7ac14edadec5",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "title": "Drugs@FDA Data Files",
+      "publisher": "U.S. FDA",
+      "locator": "Table names and relationships of applications, products and submissions"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "1c5ae16fe774e05ab2dbbb6fd60041505ce561f247ce9ca2667e0e99f5ccf950",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface",
+      "title": "Orange Book Preface",
+      "publisher": "U.S. FDA",
+      "locator": "Approved Drug Products and dosage-form/product identities"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "6e08a64bd28db2a9c4a21ac306f589b652cf062365ed1e6407c485edceda5993",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+      "title": "Table of Pharmacogenomic Biomarkers in Drug Labeling",
+      "publisher": "U.S. FDA",
+      "locator": "Table headings and labeling section scope only"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "25491669b6ab43271baccc0dd62801b1ae6ddadf12033253a62a0ea0c929f9a9",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fda.gov/drugs/surveillance-post-drug-approval-activities/fda-adverse-event-monitoring-system-aems",
+      "title": "FDA Adverse Event Monitoring System (AEMS)",
+      "publisher": "U.S. FDA",
+      "locator": "Current FDA Adverse Event Monitoring System public monitoring and reporting limitations; previous FAERS URL redirected"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "56e1f5767b3926362b89b08a01de02d1c094b5b3ec1b9e31904dd2a983bb4c75",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "title": "FDA Recalls, Market Withdrawals, and Safety Alerts",
+      "publisher": "U.S. FDA",
+      "locator": "Recall notices and product-level public status; no factory details"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "0bb747babf9c32c2b8d626500134c2c275d25fdb55d60369f97e54daf2037b63",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.who.int/publications/i/item/978924151536",
+      "title": "WHO Global Report on Traditional and Complementary Medicine 2019",
+      "publisher": "WHO",
+      "locator": "2019 report scope and survey of national policies; no botanical recipes or activity claims"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "918bb12ddfc2db7eff24d887cce898df05350a790421da11a55bde9666693f6a",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.cdc.gov/brfss/annual_data/annual_data.htm",
+      "title": "Behavioral Risk Factor Surveillance System annual documentation",
+      "publisher": "U.S. CDC",
+      "locator": "Survey scope, questionnaires and annual documentation"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "0d49640069a64fa5fcad8ca57241e9d64d73d18b9f2f9d2d039f79a859cf0907",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.who.int/data/gho/indicator-metadata-registry",
+      "title": "Global Health Observatory indicators",
+      "publisher": "WHO",
+      "locator": "Official indicator metadata and titles for rates, denominators and coverage"
+    },
+    {
+      "status": "http_404_unavailable",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.cdc.gov/injury-wisqars/",
+      "title": "WISQARS injury data programme",
+      "publisher": "U.S. CDC",
+      "locator": "Fatal and nonfatal injury modules and aggregate scope"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "10ab982f176ed783781c3bfe17f49982209b9f64e06fac54490f7f46072ffe02",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.cdc.gov/environmental-exposure-report/index.html",
+      "title": "National Report on Human Exposure to Environmental Chemicals",
+      "publisher": "U.S. CDC",
+      "locator": "Population biomonitoring publication context and limitations, no analytical methods"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "3cebae10d3e292e9471dd9472c5170ec2dc7a5d2362fb4673f172f9f4fe09f9f",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.nhtsa.gov/vehicle-safety/seat-belts",
+      "title": "Seat belt safety",
+      "publisher": "U.S. NHTSA",
+      "locator": "Programme and safety context; observational data and normative recommendation remain separate"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "18406ae0e821c9287c8039d11d6023a9fac836ae351b99025c0467d17027781a",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/wiews/en/",
+      "title": "FAO WIEWS",
+      "publisher": "FAO",
+      "locator": "Plant genetic resource national reporting and high-level collection statistics only"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "18a68bc280573cf27832bfee172fddafe947f002e80e4492ae22948573c27a59",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://cpvo.europa.eu/en/applications-and-examinations/cpvo-variety-finder",
+      "title": "CPVO Variety Finder",
+      "publisher": "Community Plant Variety Office, EU",
+      "locator": "Variety name and official registry status scope only, no pedigrees or genotypes"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "c4fe3c902ba6bd17f2a4d063ddd0454c546e789e8bb80adc53ac6a6befb0609f",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/forest-genetic-resources/en/",
+      "title": "Global Forest Genetic Resources",
+      "publisher": "FAO",
+      "locator": "Country reports and high-level provenance and conservation scope, no genetic information"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "2dabf1e8f14cebe3944e48ec587385aa4cf946da03a04713777ad72690e2379d",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/dad-is/en/",
+      "title": "Domestic Animal Diversity Information System (DAD-IS)",
+      "publisher": "FAO",
+      "locator": "Breed registration and national aggregate trends; identity, not genetic validation"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "aff9bb5290d895644454e5fafbe68b2c6b2424f3408d1bdc10a792309af087ba",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/aquatic-genetic-resources/en/",
+      "title": "Aquatic genetic resources",
+      "publisher": "FAO",
+      "locator": "High-level stocks and country reporting scope only, no selection or strain records"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "f6110d199dbf051ac0696f3f1e13764bc3735bf3438a0b31bed3faacd61415c1",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/index.php",
+      "title": "Crop Progress and Condition",
+      "publisher": "USDA NASS",
+      "locator": "Survey time scale and crop progress and condition observations, aggregated only"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "6c4675abfb4a4b573773ea8d62525a5bbc7a5e9030f76f21d26f73ac785c5722",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Objective_Yield/index.php",
+      "title": "Objective Yield Survey",
+      "publisher": "USDA NASS",
+      "locator": "Published distinction of objective field counts and aggregate yield estimates"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "8e6c832919c2a155c25545a8c9bd623fee01aeda01ceaa6aff40838c6809af2a",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/census-of-horticulture-specialties",
+      "title": "2024 Census of Horticultural Specialties",
+      "publisher": "USDA NASS",
+      "locator": "2024 horticulture Census overview and published statistical categories"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "a525c7017c534cca9fb816133a85a2b390532bcd39119b72ecaa734e03fae2a7",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317793/",
+      "title": "MIAPPE 1.1 plant phenomics metadata publication",
+      "publisher": "Original paper authors",
+      "locator": "Open article metadata scope and observation-unit concept; no sites other than general topic"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "5e76a016946963c1be4caec5f7b8e9da75da4e25d7f812354fa84d83011d62dc",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+      "title": "Apple Grades Standards",
+      "publisher": "USDA AMS",
+      "locator": "Named ordinary quality grade and nonoperational qualitative defect categories"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "d7f3852d03f79578c7a3cf77697911944a0f812dd63e1eb40f4edbc22d5a006a",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.rma.usda.gov/tools-reports/summary-of-business",
+      "title": "U.S. Crop Insurance programme summaries",
+      "publisher": "USDA Risk Management Agency",
+      "locator": "High-level coverage and loss publications; no pathogen records or timing"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "9e57a2eec797216ceb339851443df7283cc8f039424a7e98468b72812057b71a",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Cattle_Inventory/index.php",
+      "title": "Cattle Inventory survey",
+      "publisher": "USDA NASS",
+      "locator": "Cattle inventory, breeding herd and calf crop aggregate categories"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "9411a6f8b18b88ab5f5fff3a89a894ef5b6e576b53e43783dff59b98cff35f1c",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.ers.usda.gov/data-products/dairy-data",
+      "title": "Dairy Data",
+      "publisher": "USDA ERS",
+      "locator": "Milk production, commercial use and release tables; no feed protocols"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "358faadb86a9ec2f68ba60d34cf1b1cd781b1776ab0f3978b344f26f95414d31",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/animal-welfare",
+      "title": "Scientific opinions on farmed animal welfare",
+      "publisher": "European Food Safety Authority",
+      "locator": "Animal welfare indicator frameworks; do not use performance recipes"
+    },
+    {
+      "status": "client_shell_no_verified_content",
+      "sha256": "d257feca3d9c9bef86fa81666d3048c7ef1cdc319cbc5eca415f7f7f14add2d8",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/fishery/statistics-query/en",
+      "title": "Fisheries and Aquaculture statistics",
+      "publisher": "FAO",
+      "locator": "Capture and aquaculture statistical resource scopes, landing weight and national aggregates"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "e3126399f6e75277767927900bde8f541a9356eb20efc39752cc08f9dd3bf9b3",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/catch-and-landings/en/",
+      "title": "Handbook of Fishery Statistics, catch and landings",
+      "publisher": "FAO CWP",
+      "locator": "Distinguishes catch and landed catch definitions"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "2adb870239bf49c2fa856f63cf9a12fa49e58943a29fb00c9e1e423df0e9588e",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/fishing-effort/en/",
+      "title": "Handbook of Fishery Statistics, fishing effort",
+      "publisher": "FAO CWP",
+      "locator": "Effort as different observation quantity from catches or stock estimates"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "9384d4f3f10a4a6725caf265466a90078867dad0b589fb548c381ada6ef1fe90",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fisheries.noaa.gov/national/sustainable-fisheries/status-stocks-2024",
+      "title": "Status of Stocks 2024",
+      "publisher": "NOAA Fisheries",
+      "locator": "Status of assessed fish stocks, summary scope and status definitions"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "d7e7fa39716aed380bfec2fd953ff83cafcc584890a5a9f757a0c000d28b475e",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/forest-resources-assessment/en/",
+      "title": "Global Forest Resources Assessment",
+      "publisher": "FAO",
+      "locator": "Reporting area and forest stock summary scope"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "40e2aabce6b045e0ab16793d806c408414f319740fb791d1fae4da4b7ed20964",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10098.001",
+      "title": "Woody plant vegetation structure",
+      "publisher": "NEON",
+      "locator": "DP1.10098.001 product metadata defining forest structure observations; no sampling sites requested"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "7ec04fa7b490f10ca6983e221e88c233d5e5ba1e909e444c01a573e62c10894d",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10023.001",
+      "title": "Herbaceous clip harvest",
+      "publisher": "NEON",
+      "locator": "DP1.10023.001 product metadata for biomass measurement roles only; no methods or location included"
+    },
+    {
+      "status": "client_shell_no_verified_content",
+      "sha256": "5535bcc607d5cd5fcc7a52ee17cc8f3d6ef36630a93aaf17f514c9a669d05ded",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/fishery/en/collection/aquaculture",
+      "title": "Global aquaculture production statistics database",
+      "publisher": "FAO",
+      "locator": "Official aquaculture production collection type and species or national grouping"
+    },
+    {
+      "status": "client_shell_no_verified_content",
+      "sha256": "367732ad89812f37aeebb711b4d7dcfdcfa1482dd2c1406806f4fe61600f1481",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.fao.org/fishery/en/statistics/software/fishstatj",
+      "title": "FishStatJ statistical collection description",
+      "publisher": "FAO",
+      "locator": "Aquatic production publication software and collection scopes"
+    },
+    {
+      "status": "http_404_unavailable",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/crop-insurance",
+      "title": "Crop Insurance programme",
+      "publisher": "USDA Economic Research Service",
+      "locator": "Overview of programme and distinction between insurance claims and scientific loss observations"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "bfb1f353723d4f80c197b12a08a726bc9ae7906649e4783f36ed384af1196614",
+      "retrieved_at": "2026-12-11T05:21:25+00:00",
+      "url": "https://wisqars.cdc.gov/",
+      "title": "WISQARS directory",
+      "publisher": "U.S. CDC",
+      "locator": "Injury reporting scope and official modules"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "5f8e84173693c4ed0d67167ae2794caa3dfaf520e4f425c250cee16c53260990",
+      "retrieved_at": "2026-12-11T05:21:26+00:00",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10055.001",
+      "title": "NEON Plant phenology observations",
+      "publisher": "NEON",
+      "locator": "Public product identity and phenophase observation units only; no site or record query"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "47e102bec987b601bf8f02232a92a0e3b200ea68795f9a93beaaae3026c0650d",
+      "retrieved_at": "2026-12-11T05:21:26+00:00",
+      "url": "https://www.ers.usda.gov/data-products/feed-grains-database",
+      "title": "Feed Grains Database",
+      "publisher": "USDA ERS",
+      "locator": "Release scope and national feed/use statistics, not animal intake"
+    },
+    {
+      "status": "http_404_unavailable",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:21:26+00:00",
+      "url": "https://www.fao.org/interactive/state-of-fisheries-aquaculture/2024/en",
+      "title": "The State of World Fisheries and Aquaculture 2024",
+      "publisher": "FAO",
+      "locator": "Published chapter scope, aquatic production and aquaculture versus capture, aggregated only"
+    },
+    {
+      "status": "verified_bounded",
+      "sha256": "6fc9d8fb4bc7be4f53df53ebe38894afc1057154039713d9409424948053e3b1",
+      "retrieved_at": "2026-12-11T05:21:26+00:00",
+      "url": "https://openknowledge.fao.org/handle/20.500.14283/cd0683en",
+      "title": "The State of World Fisheries and Aquaculture 2024, publication record",
+      "publisher": "FAO",
+      "locator": "Official 2024 book record and macro production scope"
+    }
+  ]
+}
