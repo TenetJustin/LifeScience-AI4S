@@ -535,3 +535,13 @@ ABS 的 FoR–FORD 原表在独立六位列给出 410401 对 1.5 的排除与对
 IMERG 参照的供应方和网络有交点，站点及日期实际复用仍待证。四腔心脏案例保留论文、附属与独立数据发行角色，v2 继续无法绑定。G2–G5 开放。 [参照证据](11_validation/audit_reports/phase04_reference_overlap_next/README.md) · [发行核验](11_validation/audit_reports/g2_asset_identity_batch57/README.md)
 
 Phase 05 第 114、115 批新增 1 项限定补证，另 1 项保留待证。累计 314/449，余 135，其中 33 项已复核仍待证，102 项待重点审核。正式类型准入为零。 [第 114 批](01_research/phase_05/specialist_batch114/README.md) · [第 115 批](01_research/phase_05/specialist_batch115/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch115.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH56.md)
+
+## 食品组成观测、调查覆盖与外推范围
+
+USDA 同一目录地址的公开响应分别给出 Foundation Foods 10/2026 的普通和更正 v2 标签，同一文件名下的实际载荷版次待查。平台版与 CSV 版分别登记。英国 CoFID 的固定指南提供食品代码汇编、复合样本及衍生值的直接边界。DREQ-0666 继续以样本级组成定量为限定候选，实际行和双轨科学验收待证。 [食品组成](11_validation/audit_reports/g2_food_composition_release_next/README.md)
+
+NEON 发行前后指南的事件连接表述和未调查规则分列，GBIF 对完整报告范围和显式未检出的适用条件独立登记。现有题录仍无法证明 RELEASE-2025 逐字段实施和未检出分母。 [调查覆盖](02_taxonomy/science_review/g2_batch62/README.md)
+
+ABS FoR–FORD 原表继续定位六位显式例外及上下级继承限制。Daymet 站点日的交叉验证回执和格点版本分开定位。WorldCover v200 有准确的质量报告关联，报告和独立参照的复用权仍待证。G2–G5 开放。 [权威对应](11_validation/audit_reports/authority_mapping_constraints_next/README.md) · [评测](11_validation/audit_reports/phase04_validation_unit_next/README.md) · [报告身份与许可](11_validation/audit_reports/g2_asset_identity_batch58/README.md)
+
+Phase 05 第 116、117 批新增 0 项限定补证，另 2 项保留待证。累计 314/449，余 135，其中 34 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 116 批](01_research/phase_05/specialist_batch116/README.md) · [第 117 批](01_research/phase_05/specialist_batch117/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch117.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH57.md)

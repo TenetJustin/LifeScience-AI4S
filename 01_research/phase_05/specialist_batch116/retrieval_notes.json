@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "WILD-NATURAL-HATCH-TIMES-PUBLISHER",
+    "url": "https://doi.org/10.1525/california/9780520273139.003.0004",
+    "retrieved_at": "2026-12-11T01:26:38+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "出版物入口 HTTP 403，采用正式章 DOI 登记和高校公开存档中的作者摘要。未索取受限正文。",
+    "substitute_anchor_ids": [
+      "B116-VALIDATED-OUTER-EVENT-TIMING",
+      "B116-AUTHOR-CHAPTER-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "NATURAL-STAGE-BIRD-PIPPING-PRIMARY-SEARCH",
+    "url": "https://api.crossref.org/works?query.bibliographic=natural%20wild%20nests%20bird%20hatching%20pipping%20observed%20hatching%20interval%20video%20camera%20time%20field&rows=8",
+    "retrieved_at": "2026-12-11T01:26:00+00:00",
+    "http_status": 429,
+    "diagnostic": "Too Many Requests",
+    "result": "组合题录检索返回 HTTP 429。实际证据来自观察者机构正式发布。",
+    "substitute_anchor_ids": [
+      "B116-EXTERNAL-PIP-AND-EMERGENCE",
+      "B116-SAME-INDIVIDUAL-EXTERNAL-CLOCK"
+    ]
+  },
+  {
+    "source_id": "WILD-HATCH-CORNELL-EXTERNAL-STAGE-META",
+    "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdJNVLRdb6Dc&format=json",
+    "retrieved_at": "2026-12-11T01:31:06+00:00",
+    "http_status": null,
+    "diagnostic": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "作者关联媒体的文字编目接口连接遭 403，未能核早阶段独立时间戳。未获取影像。",
+    "substitute_anchor_ids": [
+      "B116-EXTERNAL-PIP-AND-EMERGENCE"
+    ]
+  }
+]

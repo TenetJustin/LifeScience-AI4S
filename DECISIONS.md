@@ -175,3 +175,6 @@
 | D-139 | 论文分析粒度与发行行键 · 2026-12-11 | 论文的样方汇总及轮次模型进入证据链。工作簿行键、事件分母与零值继续待证。 | [矩阵范围](02_taxonomy/science_review/g2_batch61/README.md) |
 | D-140 | FoR–FORD 组级关系及六位例外 · 2026-12-11 | 保留 4104 的部分对应，同时单列 410401 在 1.5 的排除及在 1.6 的纳入。禁止从组级关系自动转写至项目路径。 | [代码原证](11_validation/audit_reports/authority_mapping_granularity_next/README.md) |
 | D-141 | 分类树历史名称查询 · 2026-12-11 | 用 Phase 03 原节点、固定词条与 M1 候选去向分别标示两个版本。多候选保留并列，正式同义词和迁移须另审。 | [工程回放](11_validation/audit_reports/explorer_history_preview_next/README.md) |
+| D-142 | 食品组成定量与参考表 · 2026-12-11 | 以实际样本、分析物、单位和基准区分直接观测、组合样本、参考汇编和估计。保留食品 CSV 更正标签及逐行证据缺口。 | [类型边界](11_validation/audit_reports/g2_food_composition_release_next/README.md) |
+| D-143 | 调查键和未检出 · 2026-12-11 | 分别登记不同版指南的连接与未调查约定。仅在已确认的报告范围内使用可核的未检出语义。 | [产品指南](02_taxonomy/science_review/g2_batch62/README.md) |
+| D-144 | 验证报告与数据许可 · 2026-12-11 | WorldCover 产品发行、验证报告及底层独立样本分别登记。以实际对象的权利证据复核使用资格。 | [发行复核](11_validation/audit_reports/g2_asset_identity_batch58/README.md) |

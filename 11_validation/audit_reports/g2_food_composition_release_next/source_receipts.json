@@ -1,0 +1,86 @@
+{
+  "USDA-RELEASE": {
+    "method": "GET",
+    "url": "https://fdc.nal.usda.gov/download-datasets/",
+    "status": 200,
+    "type": "text/html",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "bytes": 184723,
+    "metadata_sha256": "e503051c61cf2d8d7013db9d71905fe20c43fcc1e0153cf07732d9ab0c720347",
+    "anchors": [
+      "October 2026 v2 (CSV)",
+      "An issue with the CSV download was corrected on 11/19/2026",
+      "FoodData_Central_foundation_food_csv_2026-10-29.zip"
+    ]
+  },
+  "USDA-RELEASE-HISTORY": {
+    "method": "GET",
+    "url": "https://fdc.nal.usda.gov/log/",
+    "status": 200,
+    "type": "text/html",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "bytes": 213001,
+    "metadata_sha256": "835bb29ebc2ed42e0b09fd8026955fd94c949e81eece234814abd82033f78f7a",
+    "anchors": [
+      "November 19, 2026 - FoodData Central Version 16.1",
+      "October 29, 2026 - FoodData Central Version 16.0"
+    ]
+  },
+  "USDA-FOUNDATION": {
+    "method": "GET",
+    "url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+    "status": 200,
+    "type": "text/html",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "bytes": 162792,
+    "metadata_sha256": "ff2d12cf9146d9f76dc3cbe0f2ad3aad61f1a801271c7b86bbb62a4b9c9955e3",
+    "anchors": [
+      "specific values associated with each independent sample",
+      "FDC_ID number identifies individual samples",
+      "sample-to-sample variability was lost",
+      "Limits of Quantification"
+    ]
+  },
+  "USDA-CSV": {
+    "method": "HEAD",
+    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+    "status": 200,
+    "type": "application/zip",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "declared_content_length": 4209875,
+    "http_last_modified": "Thu, 19 Nov 2026 14:27:08 GMT",
+    "etag": "\"6aff073c-403cd3\"",
+    "body_read": false,
+    "payload_sha256": null
+  },
+  "COFID-RELEASE": {
+    "method": "GET",
+    "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+    "status": 200,
+    "type": "text/html",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "bytes": 78788,
+    "metadata_sha256": "f9e219d228591142e65952147b28c7743b4ccf15c30ae70638c06c40be7f1b4e",
+    "anchors": [
+      "Updated dataset and user guide",
+      "19 March 2021",
+      "Composition of Foods Integrated Dataset 2021: user guide"
+    ]
+  },
+  "COFID-GUIDE": {
+    "method": "GET",
+    "url": "https://assets.publishing.service.gov.uk/media/60538e66d3bf7f03249bac58/McCance_and_Widdowsons_Composition_of_Foods_integrated_dataset_2021.pdf",
+    "status": 200,
+    "type": "application/pdf",
+    "retrieved_at": "2026-12-11T01:27:25+00:00",
+    "bytes": 777103,
+    "metadata_sha256": "cbac83af403531f1db260a15de058ceca1c1bae6707a8748ee3788fee7f945ec",
+    "anchors": [
+      "Samples analysed were composite samples",
+      "values for a specific food code will occur in the same row",
+      "A trace value for a nutrient is represented by Tr.",
+      "no reliable information on the amount, the value is represented by N.",
+      "may be taken from different sources, calculated or estimated from other codes."
+    ]
+  }
+}

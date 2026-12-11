@@ -1,0 +1,168 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "original_paper",
+      "url": "https://www.nature.com/articles/s41597-021-00973-0",
+      "status": 200,
+      "bytes": 401614,
+      "sha256": "6c98fc81db7ce93d2463a2545a763dd2249b5e329c093d2333c13c731af09e81",
+      "observed_at": "2026-12-11T09:26:34+08:00",
+      "cache_name": "phase04_unit_daymet_paper_final.html"
+    },
+    {
+      "id": "station_days_table",
+      "url": "https://www.nature.com/articles/s41597-021-00973-0/tables/2",
+      "status": 200,
+      "bytes": 167749,
+      "sha256": "0049b3925428c6e6f789d6ddbd59fbed73f01454181f4d04e707b4691238b726",
+      "observed_at": "2026-12-11T09:27:35+08:00",
+      "cache_name": "phase04_unit_daymet_table2.html"
+    },
+    {
+      "id": "precipitation_context_table",
+      "url": "https://www.nature.com/articles/s41597-021-00973-0/tables/4",
+      "status": 200,
+      "bytes": 169793,
+      "sha256": "54d326a201ad24dfc4f766f6e0d55fec48285c97aba6ed71640b94b0e138e840",
+      "observed_at": "2026-12-11T09:27:59+08:00",
+      "cache_name": "phase04_unit_daymet_table4.html"
+    },
+    {
+      "id": "journal_registration",
+      "url": "https://api.crossref.org/works/10.1038/s41597-021-00973-0",
+      "status": 200,
+      "bytes": 17516,
+      "sha256": "3b8206d8aee704fd64c8f951bbc41d838fa4c12619cb592fb1f2156ee807b3fd",
+      "observed_at": "2026-12-11T09:26:34+08:00",
+      "cache_name": "phase04_unit_daymet_registry_paper.json"
+    },
+    {
+      "id": "gridded_registry",
+      "url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2129",
+      "status": 200,
+      "bytes": 13429,
+      "sha256": "89b94fe2a0721176634b0731c16bd47456acf537e5d4ae675effd46672c6ac94",
+      "observed_at": "2026-12-11T09:25:38+08:00",
+      "cache_name": "phase04_unit_daymet_registry.json"
+    },
+    {
+      "id": "historical_station_registry",
+      "url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/1850",
+      "status": 200,
+      "bytes": 10274,
+      "sha256": "a4572e0ff0f3fc1fe335ed9c88f6a99197c5a35aa1e27d1fdcb0f8e8c954d874",
+      "observed_at": "2026-12-11T09:26:59+08:00",
+      "cache_name": "phase04_unit_daymet_xval_historical.json"
+    },
+    {
+      "id": "station_r1_registry",
+      "url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2132",
+      "status": 200,
+      "bytes": 11623,
+      "sha256": "a1f1455fc87504a87d9416146d25f84ffb9baeba226a33ecf8890864b020678f",
+      "observed_at": "2026-12-11T09:26:58+08:00",
+      "cache_name": "phase04_unit_daymet_xval_archive.json"
+    },
+    {
+      "id": "grid_user_guide",
+      "url": "https://daac.ornl.gov/DAYMET/guides/Daymet_Daily_V4R1.html",
+      "status": 200,
+      "bytes": 2947884,
+      "sha256": "57672bf26ebc6382823749154fbea3540c25c85e852e4fae812e5d4eae0c87b4",
+      "observed_at": "2026-12-11T09:26:09+08:00",
+      "cache_name": "phase04_unit_daymet_product.html"
+    },
+    {
+      "id": "station_user_guide",
+      "url": "https://data.ornldaac.earthdata.nasa.gov/public/daymet/Daymet_xval_V4R1/comp/Daymet_xval_V4R1.pdf",
+      "status": 200,
+      "bytes": 795860,
+      "sha256": "92504c34d90f70925521ac00e13c53d3fc2b9492789102fe2af24b5dc3a1a0fc",
+      "observed_at": "2026-12-11T09:27:19+08:00",
+      "cache_name": "phase04_unit_daymet_xval_doc.pdf"
+    },
+    {
+      "id": "citation_attempt",
+      "url": "https://www.nature.com/articles/s41597-021-00950-w",
+      "status": 404,
+      "bytes": 99525,
+      "sha256": "1bbd295186ee75749aee0bacb85ffe1b30461e9a7e5aac3ade5747410d77c7b7",
+      "observed_at": "2026-12-11T09:26:09+08:00",
+      "cache_name": "phase04_unit_daymet_nature.html"
+    }
+  ],
+  "original": {
+    "doi": "10.1038/s41597-021-00973-0",
+    "date": "2021-07-23",
+    "volume": "8",
+    "article": "190"
+  },
+  "identity": {
+    "grid_v4r1": {
+      "doi": "10.3334/ornldaac/2129",
+      "version": "4.1",
+      "target": "1 km grid-cell day"
+    },
+    "xval_v4": {
+      "doi": "10.3334/ornldaac/1850",
+      "version": "4",
+      "target": "station-level cross-validation and inputs"
+    },
+    "xval_v4r1": {
+      "doi": "10.3334/ornldaac/2132",
+      "version": "4.1",
+      "target": "station-level cross-validation and inputs"
+    },
+    "release_change_years": [
+      2020,
+      2021
+    ],
+    "actual_grid_ensemble_files_compared": false
+  },
+  "validation_roles": {
+    "input_network": "GHCN-Daily",
+    "direct_station_cross_validation": [
+      "Tmin",
+      "Tmax",
+      "Prcp"
+    ],
+    "secondary_quantities": [
+      "Srad",
+      "VP",
+      "SWE",
+      "daylength"
+    ],
+    "holdout_unit": "single observation from same-day nearby-station sample",
+    "summary_unit": "station-day",
+    "gridded_reference": "1 km grid-cell day",
+    "whole_station_or_group_disjointness_verified": false,
+    "weather_grid_forecast_skill_verified": false,
+    "other_analysis": {
+      "comparison": "ST4 radar and gauge fused reference",
+      "question": "timing of precipitation",
+      "does_not_verify_spatial_universal_amount_skill": true
+    }
+  },
+  "table_3_case": {
+    "year": 2015,
+    "metric_label": "percent change from no time adjustment",
+    "total_day": {
+      "daily_mae_pct": "−8.3990",
+      "period_mae_pct": "0.0000",
+      "bias_pct": "4.5455",
+      "mean_total_nstns": 20476
+    },
+    "fractional_day": {
+      "daily_mae_pct": "−19.0945",
+      "period_mae_pct": "2.6515",
+      "bias_pct": "14.7727",
+      "mean_total_nstns": 20467
+    },
+    "reported_period_change_zero_at_published_precision_only": true,
+    "table_1_prcp_station_days": 6877546,
+    "table_1_and_table_3_same_valid_records_verified": false,
+    "table_1_2017_tmax_raw_count": "1,63,5940"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "result": "passed_source_defined_survey_status_and_scoped_detection_distinction",
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "dreq_id": "DREQ-0234",
+  "official_metadata_or_guide_responses": 7,
+  "historical_documented_join": [
+    "eventID"
+  ],
+  "later_documented_join": [
+    "eventID",
+    "plotID",
+    "pointID"
+  ],
+  "release_2025_field_dictionary_verified": false,
+  "release_2025_per_taxon_nondetection_policy_verified": false,
+  "synthetic_tests": {
+    "event_not_conducted": "not_surveyed",
+    "event_linked_reported_count": "positive_count_as_reported",
+    "completed_event_no_matching_row": "missing_or_unreported_unknown",
+    "official_notDetected_status": "explicit_non_detection",
+    "bare_zero_no_documented_status": "zero_measure_pending_semantics",
+    "full_scope_no_implicit_policy": "missing_or_unreported_unknown",
+    "full_scope_and_published_implicit_policy": "scoped_inferred_non_detection",
+    "undocumented_survey_status": "survey_status_unknown",
+    "not_surveyed_with_count_conflict": "conflicting_event_and_observation"
+  },
+  "science_payloads_fetched": 0,
+  "formal_admissions": 0,
+  "g2": "open"
+}

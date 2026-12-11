@@ -390,3 +390,9 @@
 [本轮索引](governance/autonomous_batch56.json) · [蝶类矩阵与作者稿原证](../02_taxonomy/science_review/g2_batch61/source_receipts.json) · [FoR–FORD](../11_validation/audit_reports/authority_mapping_granularity_next/verification.json) · [历史浏览器回放](../11_validation/audit_reports/explorer_history_preview_next/verification.json) · [评测参照](../11_validation/audit_reports/phase04_reference_overlap_next/verification.json) · [四腔心脏发行](../11_validation/audit_reports/g2_asset_identity_batch57/source_receipts.json)
 
 [第 114 批](../01_research/phase_05/specialist_batch114/evidence_receipts.json) · [第 115 批](../01_research/phase_05/specialist_batch115/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch115.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch115.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch115.jsonl)
+
+## 食品组成、调查状态及验证数据
+
+[本轮索引](governance/autonomous_batch57.json) · [食品发行和指南](../11_validation/audit_reports/g2_food_composition_release_next/source_receipts.json) · [鸟类调查指南](../02_taxonomy/science_review/g2_batch62/source_receipts.json) · [六位分类](../11_validation/audit_reports/authority_mapping_constraints_next/verification.json) · [模型评测单位](../11_validation/audit_reports/phase04_validation_unit_next/verification.json) · [WorldCover 报告身份](../11_validation/audit_reports/g2_asset_identity_batch58/source_receipts.json)
+
+[第 116 批](../01_research/phase_05/specialist_batch116/evidence_receipts.json) · [第 117 批](../01_research/phase_05/specialist_batch117/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch117.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch117.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch117.jsonl)

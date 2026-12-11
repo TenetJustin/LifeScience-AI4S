@@ -74,7 +74,9 @@
 
 上一轮核到可定位的出版矩阵组件。是否以独立事件为行、分母及缺失解释，继续以同版实证核查。复用另核文件取得及同版许可澄清。 [组件核验](../02_taxonomy/science_review/g2_batch60/README.md) · [逐用途证据](../11_validation/audit_reports/release_license_scope_next/README.md)
 
-本轮查证论文的样方汇总及轮次模型。发布工作簿实际行键、分母、零值仍需同版本直接证据。权威对应表与检索预览分开记录。 [作者稿范围](../02_taxonomy/science_review/g2_batch61/README.md) · [标准对照](../11_validation/audit_reports/authority_mapping_granularity_next/README.md) · [历史查询](../11_validation/audit_reports/explorer_history_preview_next/README.md)
+上一轮查证论文的样方汇总及轮次模型。发布工作簿实际行键、分母、零值仍需同版本直接证据。权威对应表与检索预览分开记录。 [作者稿范围](../02_taxonomy/science_review/g2_batch61/README.md) · [标准对照](../11_validation/audit_reports/authority_mapping_granularity_next/README.md) · [历史查询](../11_validation/audit_reports/explorer_history_preview_next/README.md)
+
+本轮将食品样本定量和参考汇编分别定位。下一步核实际单行来源、食品状态及单位，同时确认同版调查缺报和事件分母。 [食品组成](../11_validation/audit_reports/g2_food_composition_release_next/README.md) · [调查覆盖](../02_taxonomy/science_review/g2_batch62/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

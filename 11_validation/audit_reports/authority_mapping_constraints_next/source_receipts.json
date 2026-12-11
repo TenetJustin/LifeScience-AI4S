@@ -1,0 +1,86 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "source_receipts": {
+    "crosswalk": {
+      "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020for_ford_correspondence.xlsx",
+      "effective_url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020for_ford_correspondence.xlsx",
+      "retrieved_at": "2026-12-11T09:27:12+08:00",
+      "http_status": 200,
+      "bytes": 71521,
+      "sha256": "7e159d92a61d13e06a4c0f294025a1f083cde10cbe8c7d6d95ab9371d0b36108",
+      "anchors": {
+        "Contents!A3": "Released at 11.30am (Canberra time) 30 June 2020",
+        "Contents!B10": "A 'p' after a code indicates that only a part of the category matches the reference category.",
+        "Table 1!B8": "FORD 2015 subfields (2-digit level)",
+        "Table 1!D8": "Matching FoR 2020 Groups (4-digit level)",
+        "Table 1!E8": "Included FoR 2020 Fields (6-digit level)",
+        "Table 1!F8": "Excluded FoR 2020 Fields (6-digit level)",
+        "Table 1!B53": "1.5 Earth and related Environmental sciences",
+        "Table 1!D63": "4101 Climate change impacts and adaptation (p)",
+        "Table 1!D65": "4104 Environmental management (p)",
+        "Table 1!D69": "4509 Ngā mātauranga taiao o te Māori (Māori environmental knowledges) (p)",
+        "Table 1!F53": "410103 Human impacts of climate change and human adaptation",
+        "Table 1!F54": "410401 Conservation and biodiversity",
+        "Table 1!F56": "450901 Te ahuwhenua me ngā mahi ngahere o te Māori (Māori agriculture and forestry)",
+        "Table 1!B71": "1.6 Biological sciences",
+        "Table 1!D71": "3101 Biochemistry and cell biology",
+        "Table 1!D79": "4104 Environmental management (p)",
+        "Table 1!E71": "410401 Conservation and biodiversity",
+        "Table 1!B168": "4.1 Agriculture, forestry and fisheries",
+        "Table 1!D175": "4509 Ngā mātauranga taiao o te Māori (Māori environmental knowledges) (p)",
+        "Table 1!E169": "450901 Te ahuwhenua me ngā mahi ngahere o te Māori (Māori agriculture and forestry)",
+        "Table 1!B255": "5.7 Social and economic geography",
+        "Table 1!D256": "4101 Climate change impacts and adaptation (p)",
+        "Table 1!E255": "410103 Human impacts of climate change and human adaptation"
+      }
+    },
+    "current_for": {
+      "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+      "effective_url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+      "retrieved_at": "2026-12-11T09:27:12+08:00",
+      "http_status": 200,
+      "bytes": 504228,
+      "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+      "anchors": {
+        "Contents!A4": "Released at 11.30am (Canberra time) 24 October 2025",
+        "Table 3!B1029": 4101,
+        "Table 3!C1032": 410103,
+        "Table 3!D1032": "Human impacts of climate change and human adaptation",
+        "Table 3!B1050": 4104,
+        "Table 3!C1051": 410401,
+        "Table 3!D1051": "Conservation and biodiversity ",
+        "Table 3!B1478": 4509,
+        "Table 3!C1479": 450901,
+        "Table 3!D1479": "Te ahuwhenua me ngā mahi ngahere o te Māori (Māori agriculture and forestry)"
+      }
+    },
+    "oecd_pdf": {
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+      "effective_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf",
+      "retrieved_at": "2026-12-11T09:27:12+08:00",
+      "http_status": 200,
+      "bytes": 4974093,
+      "sha256": "98e19466a97c2c63e2d8070fe66de7ac8ad18db253429d979349f8a2e72f3775",
+      "anchors": {
+        "table": "Table 2.2. Fields of R&D classification",
+        "pdf_page": 61,
+        "1.5": "1.5 Earth and related environmental sciences",
+        "1.6": "1.6 Biological sciences",
+        "4.1": "4.1 Agriculture, forestry, and fisheries",
+        "5.7": "5.7 Social and economic geography"
+      }
+    }
+  },
+  "normalizer_replay": {
+    "command": "python -B 09_scripts/normalizers/official_crosswalk.py --check",
+    "exit_code": 0,
+    "output": {
+      "official": 283,
+      "candidates": 8,
+      "unmaterialized_rows": 3
+    },
+    "error": "",
+    "scratch_input_unchanged": true,
+    "fixed_normalizer_sha256": "3114d23dcbed54d719107b89126e73c988b56ba0a2e2cb6065f6dce50e2585e5"
+  }
+}

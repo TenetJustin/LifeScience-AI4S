@@ -1,0 +1,177 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "g2": "open",
+  "dreq_id": "DREQ-0234",
+  "registry": "01_research/phase_05/specialist/registry.jsonl",
+  "prior_dreq_state": {
+    "independent_scientific_acceptance": "pending",
+    "admission": "candidate_only",
+    "observation_unit": "调查单元的一物种丰度"
+  },
+  "prior_sha256": {
+    "02_taxonomy/science_review/g2_batch59/review.json": "25919321636b696295795e44d38ca621681d99c917ba47174519e1f068309bc6",
+    "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json": "255a9bb897bed28b14b7a80e15a6d8b8bffc6491c61af67812f321ac0336f465"
+  },
+  "mapping": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "mapping_as_found": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "official_release": {
+    "doi": "10.48443/3nka-yg96",
+    "product": "DP1.10003.001",
+    "release": "RELEASE-2025",
+    "generation_utc": "2025-01-29T00:07:30Z",
+    "exact_schema_bound_to_release": false,
+    "applied_document_version": null
+  },
+  "new_product_scope": [
+    {
+      "guide": "D",
+      "published": "2024-04-09",
+      "documented_event_join_keys": [
+        "eventID"
+      ],
+      "evidence_role": "historical_definition_before_release",
+      "records_can_be_missing_or_duplicated": true,
+      "identifies_product_level_explicit_no_survey_value": false
+    },
+    {
+      "guide": "G",
+      "published": "2026-03-23",
+      "documented_event_join_keys": [
+        "eventID",
+        "plotID",
+        "pointID"
+      ],
+      "evidence_role": "later_product_documentation_no_release_backfill",
+      "records_can_be_missing_or_duplicated": true,
+      "identifies_product_level_explicit_no_survey_value": true,
+      "no_survey_field": "samplingImpractical",
+      "rule": "不是 OK 的可采样状态可表明因故未调查；有调查的 OK 记录可连接明细，不证明每个目标物种被观察或报告。"
+    }
+  ],
+  "authoritative_non_detection_policy": {
+    "guide": "GBIF Guide to Publishing Survey Data v2.0",
+    "standard_fragment": "7.3 Reporting absences or non-detections",
+    "explicit": "已调查的分类对象记录可用 dwc:occurrenceStatus=notDetected；显式状态须落在定义的分类和调查范围内。",
+    "implicit": "只在完整声明分类范围并明确采用隐式策略时，才可按规范从目标对象无行推断未检出。不能用缺行填零补齐所有候选分类。",
+    "isAbsenceReported_false": "表示该事件未显式报告未检出；不能单独作为没有观察、没有调查或隐式报告的结论。",
+    "applied_to_neon2025": false
+  },
+  "actual_remaining_proof": [
+    "须取得 RELEASE-2025 专有且版本可定位的字段词典或出版方声明，确认调查异常状态、连接键以及对应表结构。",
+    "须取得该版物种级显式未检出字段和值，或同时证明完整分类范围、已调查和该版有明文隐式报告策略。",
+    "计数取自可定位观测字段或有明文定义的零值，空计数字段与缺行须分别保留。观察行数不能当个体数。"
+  ],
+  "fixtures": [
+    {
+      "id": "event_not_conducted",
+      "survey_performed": false,
+      "present_count": null,
+      "explicit_status": null,
+      "full_scope": false,
+      "published_implicit": false,
+      "expected": "not_surveyed"
+    },
+    {
+      "id": "event_linked_reported_count",
+      "survey_performed": true,
+      "present_count": 3,
+      "explicit_status": "present",
+      "full_scope": false,
+      "published_implicit": false,
+      "expected": "positive_count_as_reported"
+    },
+    {
+      "id": "completed_event_no_matching_row",
+      "survey_performed": true,
+      "present_count": null,
+      "explicit_status": null,
+      "full_scope": false,
+      "published_implicit": false,
+      "expected": "missing_or_unreported_unknown"
+    },
+    {
+      "id": "official_notDetected_status",
+      "survey_performed": true,
+      "present_count": null,
+      "explicit_status": "notDetected",
+      "full_scope": true,
+      "published_implicit": false,
+      "expected": "explicit_non_detection"
+    },
+    {
+      "id": "bare_zero_no_documented_status",
+      "survey_performed": true,
+      "present_count": 0,
+      "explicit_status": null,
+      "full_scope": false,
+      "published_implicit": false,
+      "expected": "zero_measure_pending_semantics"
+    },
+    {
+      "id": "full_scope_no_implicit_policy",
+      "survey_performed": true,
+      "present_count": null,
+      "explicit_status": null,
+      "full_scope": true,
+      "published_implicit": false,
+      "expected": "missing_or_unreported_unknown"
+    },
+    {
+      "id": "full_scope_and_published_implicit_policy",
+      "survey_performed": true,
+      "present_count": null,
+      "explicit_status": null,
+      "full_scope": true,
+      "published_implicit": true,
+      "expected": "scoped_inferred_non_detection"
+    },
+    {
+      "id": "undocumented_survey_status",
+      "survey_performed": null,
+      "present_count": null,
+      "explicit_status": null,
+      "full_scope": true,
+      "published_implicit": true,
+      "expected": "survey_status_unknown"
+    },
+    {
+      "id": "not_surveyed_with_count_conflict",
+      "survey_performed": false,
+      "present_count": 2,
+      "explicit_status": "present",
+      "full_scope": false,
+      "published_implicit": false,
+      "expected": "conflicting_event_and_observation"
+    }
+  ],
+  "formal_admissions": 0,
+  "candidate_field_edits": 0,
+  "mapping_edits": 0,
+  "science_payloads_fetched": 0,
+  "gate_signed": false
+}
