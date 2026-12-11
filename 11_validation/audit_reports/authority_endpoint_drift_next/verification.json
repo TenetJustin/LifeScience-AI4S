@@ -1,0 +1,61 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "status": "bounded_endpoint_identity_replayed",
+  "source_receipts_sha256": "97465e04bc10991cd6f6281a6cbbe821cdaefd3c689ad6ad927c754c44a1eddd",
+  "ledger_endpoint_status_counts": {
+    "label_differs/label_matches": 11,
+    "label_matches/label_differs": 7,
+    "label_matches/label_matches": 148,
+    "missing_current_endpoint/label_matches": 1
+  },
+  "verified_ford_label_variants": {
+    "3.5": 4,
+    "4.1": 3
+  },
+  "ford_label_difference_rows": 7,
+  "current_for_counterexample": {
+    "historical_code": "440708",
+    "historical_label": "Urban community development",
+    "historical_claims": [
+      {
+        "ford": "5.4",
+        "direction": "explicit_exclusion",
+        "block": "B223",
+        "cell": "F225"
+      },
+      {
+        "ford": "5.7",
+        "direction": "explicit_inclusion",
+        "block": "B255",
+        "cell": "E258"
+      }
+    ],
+    "current_same_code": {
+      "code": "440708",
+      "label": "Public administration",
+      "parent": "4407",
+      "locator": "C1285:D1285"
+    },
+    "current_same_label": {
+      "code": "440408",
+      "label": "Urban community development",
+      "parent": "4404",
+      "locator": "C1250:D1250"
+    },
+    "migration_evidence": "not_established_by_checked_sources"
+  },
+  "fixture_decisions": {
+    "verified_35_target": "verified_target_identity_label_variant",
+    "verified_41_target": "verified_target_identity_label_variant",
+    "same_code_wrong_edition": "pending_target_evidence",
+    "similar_name_wrong_anchor": "pending_target_evidence",
+    "unobserved_spelling": "pending_target_evidence",
+    "endpoint_not_equivalence": "scope_promotion_requires_independent_evidence",
+    "endpoint_not_inheritance": "scope_promotion_requires_independent_evidence",
+    "unsafe_same_code_forwarding": "same_code_label_drift_requires_migration_evidence",
+    "unsafe_same_label_forwarding": "same_label_different_code_requires_migration_evidence",
+    "unverified_destination": "pending_migration_evidence"
+  },
+  "scope_promotions": 0,
+  "formal_approval": false
+}

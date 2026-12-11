@@ -78,7 +78,9 @@
 
 上一轮将食品样本定量和参考汇编分别定位。下一步核实际单行来源、食品状态及单位，同时确认同版调查缺报和事件分母。 [食品组成](../11_validation/audit_reports/g2_food_composition_release_next/README.md) · [调查覆盖](../02_taxonomy/science_review/g2_batch62/README.md)
 
-本轮定位植物个体的直接物候状态，阶段起止、峰值和未观测条件仍逐项核。ABS 原始六位规则已可复跑，正式科学映射继续按两侧范围判断。 [物候准入预核](../02_taxonomy/science_review/g2_batch63/README.md) · [权威约束](../11_validation/audit_reports/authority_field_import_next/README.md)
+上一轮定位植物个体的直接物候状态，阶段起止、峰值和未观测条件仍逐项核。ABS 原始六位规则已可复跑，正式科学映射继续按两侧范围判断。 [物候准入预核](../02_taxonomy/science_review/g2_batch63/README.md) · [权威约束](../11_validation/audit_reports/authority_field_import_next/README.md)
+
+本轮完成 DREQ-0190 与 DREQ-0234 的独立科学送审材料。优先核实际发行字段、观察覆盖及两轨范围。派生时间和跨事件可比另审。 [送审范围](../11_validation/audit_reports/g2_observation_review_docket_next/README.md) · [新反证](../02_taxonomy/science_review/g2_batch64/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

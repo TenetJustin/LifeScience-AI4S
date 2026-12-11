@@ -181,3 +181,6 @@
 | D-145 | FoR–FORD 独立字段约束导入 · 2026-12-11 | 167 条原表纳入或排除按 FORD 区块和 E、F 列登记。端点名称差异和缺失保留，另行科学复核跨版本适用性。 | [导入记录](11_validation/audit_reports/authority_field_import_next/README.md) |
 | D-146 | 自然物候的实际观察状态 · 2026-12-11 | 以个体、日期、直接物候阶段和收录覆盖限定可审范围。转变时点、可靠缺失规则及正式路径仍独立审查。 | [物候证据](02_taxonomy/science_review/g2_batch63/README.md) |
 | D-147 | 地表水评测与控制点分母 · 2026-12-11 | 分别登记校验控制点、像元月份和实际有效观察数。依据具体产品和验证总体保留适用边界。 | [评价原证](11_validation/audit_reports/phase04_evaluation_denominator_next/README.md) |
+| D-148 | 两项直接观测的独立送审范围 · 2026-12-11 | 分别按观察日物候状态和单事件分类单元计数准备审查。字段实施、近邻排他、两轨范围及正式裁决继续核实。 | [送审材料](11_validation/audit_reports/g2_observation_review_docket_next/README.md) |
+| D-149 | 权威端点同码标签和历史漂移 · 2026-12-11 | 记录 FORD 3.5、4.1 两套词形，保留 FoR 440708 历史原项。版本不同的同码或同名均须另有迁移依据。 | [端点原证](11_validation/audit_reports/authority_endpoint_drift_next/README.md) |
+| D-150 | 物候制品的相机参照范围 · 2026-12-11 | 按实际配对、评测对象与独立来源的含义记录验证范围，分开站点、像元和阶段量。 | [参照范围](11_validation/audit_reports/phase04_reference_scope_next/README.md) |

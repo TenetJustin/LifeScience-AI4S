@@ -1,0 +1,165 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "g2": "open",
+  "dreq": "DREQ-0190",
+  "registry": "01_research/phase_05/specialist/registry.jsonl",
+  "preserved_neighbor_demands": {
+    "DREQ-0190": {
+      "label": "开花与繁殖物候测量",
+      "definition": "在自然植物语境中记录开花、结实等繁殖相关物候。",
+      "required_scientific_context": "阶段判据、日期、地点、调查频率",
+      "observation_unit": "植物个体或样地的一阶段事件",
+      "inclusion_scope": "时间清楚的开始、峰期及结束记录",
+      "exclusion_scope": "没有调查被视为未开花",
+      "independent_scientific_acceptance": "pending",
+      "admission": "candidate_only"
+    },
+    "DREQ-0389": {
+      "label": "作物生长与物候时序",
+      "definition": "观测作物生长轨迹和达到物候标志的时间。",
+      "required_scientific_context": "种植日期、物候尺度、取样一致性",
+      "observation_unit": "植株或小区的观察点",
+      "inclusion_scope": "连续长势、物候阶段与实际缺测",
+      "exclusion_scope": "单次成年状态伪作生长序列",
+      "independent_scientific_acceptance": "pending",
+      "admission": "candidate_only"
+    }
+  },
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "preserved_mapping_52": {
+    "a": "A05.01.02",
+    "e": "E01.07.03.02",
+    "scope_condition": "A若保留植物特有局部发育，E全株/整体子集；其他局部发育至E01.06候选。",
+    "proposed_relation": "broader_than_candidate",
+    "exact_match_authorized": false,
+    "usable_for_automatic_conversion": false
+  },
+  "prior_sha256": {
+    "02_taxonomy/science_review/g2_batch63/review.json": "ebdc2cf85e48b376c24d42a097720af4a6a3661fd9f8de009df9d265a2ca9cdc",
+    "02_taxonomy/science_review/g2_batch63/verification.json": "58062cbab7a3ff51e1e12f82405bae89c095fa89fb1aeec1f45328d3103c5221"
+  },
+  "exclusion_cases": [
+    {
+      "id": "MODELED_GRIDDED_FIRST_BLOOM",
+      "doi": "10.4121/aca56a60-8fcc-45b5-b817-50b68d4b5c63.v1",
+      "version": "1",
+      "published": "2024-03-19",
+      "source_ids": [
+        "TU_FIXED_INDEX",
+        "TU_PUBLISHER_V1"
+      ],
+      "observed_deliverable_role": "modeled_grid_based_first_leaf_and_bloom_indices",
+      "distinction": "已发行格网指数对地面物候观测的验证关系不改变交付的模型或空间网格性质。个体、实际访查日期和阶段状态未由此交付。",
+      "fits_direct_status": false
+    },
+    {
+      "id": "ANNUAL_FIRST_BLOOM_ARCHIVE",
+      "doi": "10.25921/yr1r-wy24",
+      "version": null,
+      "publication_year_registry": 2003,
+      "source_ids": [
+        "NOAA_BLOOM_ARCHIVE",
+        "NOAA_BLOOM_PROVIDER"
+      ],
+      "observed_deliverable_role": "annual_first_bloom_or_leaf_dates",
+      "distinction": "目录描述的是年度首次日期。配套研究称使用了模型与实际材料，题录无法为归档中的具体日期逐项区分来源。年度日期不能恢复每次调查的观测状态、缺报或确定的起始事件。",
+      "fits_direct_status": false
+    },
+    {
+      "id": "CROP_PROGRESS_STAGE_PERCENTAGE",
+      "fixed_issue_day": "2025-07-28",
+      "source_ids": [
+        "NASS_CROP_PROGRESS_PERIOD",
+        "NASS_CROP_PROGRESS_PROGRAM"
+      ],
+      "observed_deliverable_role": "reported_aggregate_stage_progress_estimate",
+      "distinction": "官方调查说明的赋值对象是达到或超出一阶段的比例估计，固定期次给出报告日期。两者均不能定位每个个体达到时点，也不证明连续植株或小区记录。",
+      "fits_direct_status": false,
+      "official_issue_numbers_read": false
+    }
+  ],
+  "neighbor_boundary": {
+    "DREQ-0190": "自然繁殖语境的个体或已定义斑块、观察日期、阶段和明确状态。",
+    "DREQ-0389": "以生产科学为背景的作物生长和阶段时序，原需求限定到植株或小区观察点及可比重复。",
+    "reuse_trial": "可以在独立科学审查中检验共享个体/斑块、观测日期、阶段和状态的基础表示。语义上仍须分别核对自然/生产主科学用途、直接观测/推算对象和重复观察条件。",
+    "duplicates_proven": false,
+    "merge_dreq_ids": false
+  },
+  "qualified_for_independent_review": true,
+  "referral_scope": {
+    "by_subject": true,
+    "by_actual_observation_date": true,
+    "named_reproductive_stage": true,
+    "explicit_visited_status": true,
+    "full_dreq_0190_acceptance": false,
+    "applied_formal_classification": false
+  },
+  "remaining_work_for_review": [
+    "固定发布仍需说明候选繁殖阶段的实际覆盖、发行专属状态和未调查编码，并提供与主体/事件键的公开文证。",
+    "首个阳性、实际启始、峰、结束及缺失处理需有各自结果定义和发布层证据；无法辨认来源的历史年度日期继续待审。",
+    "相邻作物以真实连续个体/小区测量与明确生产用途评估。农业场景、阶段同名、区域汇总或模型指数不构成直接状态入口。",
+    "独立科学复审后再判定同类型内的字段应用范围、G2正式状态及两轨正式路径。"
+  ],
+  "fixtures": [
+    {
+      "id": "fixed_natural_status",
+      "output": "visit_status",
+      "explicit_visit_status": true,
+      "unit_bound": true,
+      "production_scope": false,
+      "expected": "refer_limited_direct_status"
+    },
+    {
+      "id": "similar_stage_with_production_objective",
+      "output": "visit_status",
+      "explicit_visit_status": true,
+      "unit_bound": true,
+      "production_scope": true,
+      "expected": "review_crop_neighbor"
+    },
+    {
+      "id": "stage_status_without_subject",
+      "output": "visit_status",
+      "explicit_visit_status": true,
+      "unit_bound": false,
+      "production_scope": false,
+      "expected": "hold_direct_unit"
+    },
+    {
+      "id": "dated_blank_not_negative",
+      "output": "visit_status",
+      "explicit_visit_status": false,
+      "unit_bound": true,
+      "production_scope": false,
+      "expected": "status_unknown"
+    },
+    {
+      "id": "ground_validated_grid",
+      "output": "modeled_grid",
+      "explicit_visit_status": false,
+      "unit_bound": false,
+      "production_scope": false,
+      "expected": "derived_index_no_direct_observation"
+    },
+    {
+      "id": "first_date_only",
+      "output": "annual_marker",
+      "explicit_visit_status": false,
+      "unit_bound": true,
+      "production_scope": false,
+      "expected": "annual_marker_no_reconstructable_visits"
+    },
+    {
+      "id": "fixed_report_crop_aggregate",
+      "output": "production_progress_aggregate",
+      "explicit_visit_status": false,
+      "unit_bound": false,
+      "production_scope": true,
+      "expected": "aggregate_no_plant_or_plot_time_series"
+    }
+  ],
+  "science_payloads_fetched": 0,
+  "live_classification_edits": 0,
+  "formal_type_admissions": 0,
+  "g2_signed": false
+}

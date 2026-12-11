@@ -1,0 +1,130 @@
+[
+  {
+    "id": "confirmed_archive",
+    "claim": "version",
+    "value": [
+      "HP-LSP",
+      "1"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "upstream_hls_1_4",
+    "claim": "version",
+    "value": [
+      "HLS",
+      "1.4"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "camera_2_0",
+    "claim": "version",
+    "value": [
+      "PhenoCam",
+      "2.0"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "camera_v2_as_final",
+    "claim": "version",
+    "value": [
+      "HP-LSP",
+      "2.0"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "pixel_site_pairs",
+    "claim": "scope",
+    "value": [
+      125,
+      116,
+      2019,
+      2020
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "all_cameras_as_ref",
+    "claim": "scope",
+    "value": [
+      125,
+      146,
+      2019,
+      2020
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "grid_instead_of_paired_support",
+    "claim": "scope",
+    "value": [
+      78,
+      116,
+      2019,
+      2020
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "product_year_shift",
+    "claim": "scope",
+    "value": [
+      125,
+      116,
+      2020,
+      2021
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "separate_roi",
+    "claim": "roi_independence",
+    "value": true,
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "separate_site",
+    "claim": "site_year_independence",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "exact_expanded_count",
+    "claim": "exact_n_by_phase",
+    "value": 1000,
+    "expected": "unverified"
+  },
+  {
+    "id": "exact_returned_accuracy",
+    "claim": "reported_r2_rmse",
+    "value": [
+      "0.95",
+      8
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "true_rmse_below_unverified_threshold",
+    "claim": "reported_r2_rmse",
+    "value": [
+      "0.95",
+      5
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "got_stated_publication_year",
+    "claim": "exact_fixed_release_year",
+    "value": 2025,
+    "expected": "unresolved_metadata"
+  },
+  {
+    "id": "true_in_situ_event",
+    "claim": "ground_event_direct",
+    "value": true,
+    "expected": "unverified"
+  }
+]

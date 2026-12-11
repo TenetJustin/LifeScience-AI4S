@@ -1,0 +1,48 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "source_relationship": "ABS_2020-06-30_workbook_to_Frascati_Manual_2015",
+  "targets": [
+    {
+      "code": "3.5",
+      "version": "Frascati Manual 2015",
+      "abs_locator": "B162",
+      "abs_label": "Other medical sciences",
+      "oecd_label": "Other medical science",
+      "difference": "singular_plural",
+      "affected_cells": ["E162", "E163", "E164", "E165"]
+    },
+    {
+      "code": "4.1",
+      "version": "Frascati Manual 2015",
+      "abs_locator": "B168",
+      "abs_label": "Agriculture, forestry and fisheries",
+      "oecd_label": "Agriculture, forestry, and fisheries",
+      "difference": "serial_comma",
+      "affected_cells": ["E168", "E169", "E170"]
+    }
+  ],
+  "for_counterexample": {
+    "historical_code": "440708",
+    "historical_label": "Urban community development",
+    "historical_claims": [
+      {"ford": "5.4", "direction": "explicit_exclusion", "block": "B223", "cell": "F225"},
+      {"ford": "5.7", "direction": "explicit_inclusion", "block": "B255", "cell": "E258"}
+    ],
+    "current_same_code": {"code": "440708", "label": "Public administration", "parent": "4407", "locator": "C1285:D1285"},
+    "current_same_label": {"code": "440408", "label": "Urban community development", "parent": "4404", "locator": "C1250:D1250"},
+    "migration_evidence": "not_established_by_checked_sources"
+  },
+  "fixtures": [
+    {"id": "verified_35_target", "intent": "locate_target", "target": "3.5", "version": "Frascati Manual 2015", "source_label": "Other medical sciences", "source_anchor": "B162", "expected": "verified_target_identity_label_variant"},
+    {"id": "verified_41_target", "intent": "locate_target", "target": "4.1", "version": "Frascati Manual 2015", "source_label": "Agriculture, forestry and fisheries", "source_anchor": "B168", "expected": "verified_target_identity_label_variant"},
+    {"id": "same_code_wrong_edition", "intent": "locate_target", "target": "3.5", "version": "Frascati Manual 2002", "source_label": "Other medical sciences", "source_anchor": "B162", "expected": "pending_target_evidence"},
+    {"id": "similar_name_wrong_anchor", "intent": "locate_target", "target": "3.5", "version": "Frascati Manual 2015", "source_label": "Other medical sciences", "source_anchor": "B168", "expected": "pending_target_evidence"},
+    {"id": "unobserved_spelling", "intent": "locate_target", "target": "3.5", "version": "Frascati Manual 2015", "source_label": "Medical science", "source_anchor": "B162", "expected": "pending_target_evidence"},
+    {"id": "endpoint_not_equivalence", "intent": "promote_relation", "target": "3.5", "expected": "scope_promotion_requires_independent_evidence"},
+    {"id": "endpoint_not_inheritance", "intent": "promote_relation", "target": "4.1", "expected": "scope_promotion_requires_independent_evidence"},
+    {"id": "unsafe_same_code_forwarding", "intent": "project_current_for", "destination": "440708", "expected": "same_code_label_drift_requires_migration_evidence"},
+    {"id": "unsafe_same_label_forwarding", "intent": "project_current_for", "destination": "440408", "expected": "same_label_different_code_requires_migration_evidence"},
+    {"id": "unverified_destination", "intent": "project_current_for", "destination": "440409", "expected": "pending_migration_evidence"}
+  ],
+  "formal_approval": false
+}

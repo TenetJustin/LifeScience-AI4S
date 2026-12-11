@@ -1,0 +1,128 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "journal_article",
+      "url": "https://www.nature.com/articles/s41597-023-02605-1",
+      "status": 200,
+      "bytes": 463291,
+      "sha256": "89319cb3d6f295494b9e74c79c4d0ea9f330e40200e0c70cffa7da5b126ab9a1",
+      "observed_at": "2026-12-11T09:44:01+08:00",
+      "cache_name": "phase04_refscope_pheno_paper.html"
+    },
+    {
+      "id": "journal_registration",
+      "url": "https://api.crossref.org/works/10.1038/s41597-023-02605-1",
+      "status": 200,
+      "bytes": 35841,
+      "sha256": "44076882d5a68e2b28fbf8daa35ffb8b4651d9eb917d095c25a10790cb50a9b2",
+      "observed_at": "2026-12-11T09:44:01+08:00",
+      "cache_name": "phase04_refscope_pheno_bib.json"
+    },
+    {
+      "id": "archive_registration",
+      "url": "https://api.datacite.org/dois/10.3334/ornldaac/2248",
+      "status": 200,
+      "bytes": 11571,
+      "sha256": "b789d82dd8991e6dd81d84b973cb08fc3d9977def101147986eeab817a7592d2",
+      "observed_at": "2026-12-11T09:44:35+08:00",
+      "cache_name": "phase04_refscope_pheno_asset.json"
+    },
+    {
+      "id": "archive_user_guide",
+      "url": "https://data.ornldaac.earthdata.nasa.gov/public/global_vegetation/Landsat8_Sentinel2_Phenocam/comp/Landsat8_Sentinel2_Phenocam.pdf",
+      "status": 200,
+      "bytes": 6899403,
+      "sha256": "9f473c5280073bccfec929ad6574393f1c9cf0c72f62918dae9c24173438e08c",
+      "observed_at": "2026-12-11T09:44:55+08:00",
+      "cache_name": "phase04_refscope_pheno_ornl.pdf"
+    },
+    {
+      "id": "figure_5_caption",
+      "url": "https://www.nature.com/articles/s41597-023-02605-1/figures/5",
+      "status": 200,
+      "bytes": 166050,
+      "sha256": "69859f2a22fce1254adc0371de625d074753ee8f6f5f5b9f211a08d72711c967",
+      "observed_at": "2026-12-11T09:44:55+08:00",
+      "cache_name": "phase04_refscope_pheno_fig5.html"
+    },
+    {
+      "id": "unavailable_alternate_guide",
+      "url": "https://daac.ornl.gov/VEGETATION/guides/HP_LSP_2019_2020.html",
+      "status": 404,
+      "bytes": 32963,
+      "sha256": "dac18f21844c7fd8c6a3fbb7a4dcf35186fc200da8e050d3677e53e6363c7439",
+      "observed_at": "2026-12-11T09:44:35+08:00",
+      "cache_name": "phase04_refscope_pheno_guide.html"
+    }
+  ],
+  "previous_scope": "11_validation/audit_reports/phase05_natural_response_next/README.md",
+  "paper": {
+    "doi": "10.1038/s41597-023-02605-1",
+    "published": "2023-10-11",
+    "article": "691",
+    "volume": "10"
+  },
+  "archive": {
+    "title": "Phenology derived from Satellite Data and PhenoCam across CONUS and Alaska, 2019-2020",
+    "doi": "10.3334/ornldaac/2248",
+    "version": "1",
+    "documentation_revision": "2023-09-27",
+    "registry_publication_year": 2025,
+    "registry_issued": "2023-01-01",
+    "publication_year_reconciled": false,
+    "official_observation_span": [
+      "2019-01-01",
+      "2020-12-31"
+    ],
+    "data_release_bytes_verified": false
+  },
+  "versioned_inputs": {
+    "HLS": {
+      "version": "1.4",
+      "role": "satellite reflectance source of EVI2"
+    },
+    "PhenoCam": {
+      "version": "2.0",
+      "role": "near-surface camera time-series input and separate ROI-based reference stream"
+    },
+    "HP-LSP": {
+      "version": "1",
+      "role": "fused proxy-derived phenology dataset"
+    }
+  },
+  "roles": {
+    "sensor": "near-surface RGB canopy observation",
+    "derived_reference": "ROI-based PhenoCam GCC time series with derived transition dates",
+    "evaluated_output": "30 m fused satellite-camera estimates, synthetic three-day EVI2 and derived dates",
+    "reference_spatial_support": "separately defined matching ROI, different from fusion grid",
+    "full_station_or_year_holdout_verified": false,
+    "independent_field_plant_event_observation_verified": false,
+    "comparison_metric_values": {
+      "r2_floor": "0.95",
+      "mad_days_ceiling": 5,
+      "rmse_days_ceiling": 8,
+      "msb_days_ceiling_reported": 2
+    }
+  },
+  "coverage": {
+    "producer_regions": 78,
+    "camera_site_population": 146,
+    "matched_sites": 116,
+    "matched_pixels": 125,
+    "not_matched_sites_used_only_for_fusion": 30,
+    "evaluation_years": [
+      2019,
+      2020
+    ],
+    "phases": [
+      "greenup",
+      "maturity",
+      "senescence",
+      "dormancy"
+    ],
+    "valid_pair_count_by_year_and_phase": null,
+    "regional_or_temporal_out_of_scope_generalization_verified": false
+  }
+}

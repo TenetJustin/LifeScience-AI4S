@@ -555,3 +555,13 @@ ABS 全表的 167 条六位约束已进入独立账本，含 139 条明示纳入
 JRC 地表水论文的子组控制点分母按验证目标另存，实际像元有效观察数不作同一口径解释。WorldCover 独立验证角色和地图引用条款各有新原证，报告及底层参照权利仍待确认。G2–G5 开放。 [地表水评测](11_validation/audit_reports/phase04_evaluation_denominator_next/README.md) · [WorldCover 角色](11_validation/audit_reports/g2_asset_identity_batch59/README.md)
 
 Phase 05 第 118、119 批新增 1 项限定补证，另 1 项保留待证。累计 315/449，余 134，其中 33 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 118 批](01_research/phase_05/specialist_batch118/README.md) · [第 119 批](01_research/phase_05/specialist_batch119/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch119.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH58.md)
+
+## 直接观测候选送审及版本端点复核
+
+将 DREQ-0190 的观察日物候状态和 DREQ-0234 的同次调查物种计数分别形成独立科学送审材料。分别保留最小观测键、发行、近邻反例、双轨候选路径及剩余核验条件。派生转变日、未检出分母与跨事件矩阵各自审查。新的首花指数及作物进展报告证实模型日期、群体比例与个体直接状态的区别。 [送审材料](11_validation/audit_reports/g2_observation_review_docket_next/README.md) · [独立反证](02_taxonomy/science_review/g2_batch64/README.md)
+
+ABS 和 OECD 原文复核保留 3.5、4.1 的同码标签差异。FoR 440708 的旧词与现行同代码或同词的其他端点均不可自行互换。NEON 物候 2025、2026 两版 DOI 及采集终期已定位，实际版专属词典仍待证。 [权威端点](11_validation/audit_reports/authority_endpoint_drift_next/README.md) · [物候发行](11_validation/audit_reports/g2_asset_identity_batch60/README.md)
+
+HP-LSP 的像元—地面相机配对和实际评测覆盖分开登记，用途限制随评测单位记录。G2–G5 开放。 [评测对照](11_validation/audit_reports/phase04_reference_scope_next/README.md)
+
+Phase 05 第 120、121 批新增 0 项限定补证，另 2 项保留待证。累计 315/449，余 134，其中 33 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 120 批](01_research/phase_05/specialist_batch120/README.md) · [第 121 批](01_research/phase_05/specialist_batch121/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch121.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH59.md)

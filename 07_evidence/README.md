@@ -402,3 +402,9 @@
 [本轮索引](governance/autonomous_batch58.json) · [字段导入原表](../11_validation/audit_reports/authority_field_import_next/source_receipts.json) · [权威规格独立复核](../11_validation/audit_reports/authority_import_independent_next/verification.json) · [物候原证](../02_taxonomy/science_review/g2_batch63/source_receipts.json) · [地表水评测](../11_validation/audit_reports/phase04_evaluation_denominator_next/verification.json) · [WorldCover 引用与角色](../11_validation/audit_reports/g2_asset_identity_batch59/source_receipts.json)
 
 [第 118 批](../01_research/phase_05/specialist_batch118/evidence_receipts.json) · [第 119 批](../01_research/phase_05/specialist_batch119/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch119.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch119.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch119.jsonl)
+
+## 直接观测送审、端点词形及物候参照
+
+[本轮索引](governance/autonomous_batch59.json) · [送审材料](../11_validation/audit_reports/g2_observation_review_docket_next/docket.json) · [物候反证](../02_taxonomy/science_review/g2_batch64/source_receipts.json) · [端点原证](../11_validation/audit_reports/authority_endpoint_drift_next/verification.json) · [地面相机评测](../11_validation/audit_reports/phase04_reference_scope_next/verification.json) · [物候发行](../11_validation/audit_reports/g2_asset_identity_batch60/source_receipts.json)
+
+[第 120 批](../01_research/phase_05/specialist_batch120/evidence_receipts.json) · [第 121 批](../01_research/phase_05/specialist_batch121/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch121.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch121.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch121.jsonl)

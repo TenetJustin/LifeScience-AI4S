@@ -1,0 +1,80 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "sources": [
+    {
+      "id": "TU_FIXED_INDEX",
+      "url": "https://api.datacite.org/dois/10.4121/aca56a60-8fcc-45b5-b817-50b68d4b5c63.v1",
+      "role": "fixed_model_index_doi_and_role",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:44:24+00:00",
+      "response_bytes": 18034,
+      "response_sha256": "a9827a451686032ebff7592c414907add780a0ccdc2e4e5d2ac5b7063af99f76",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "TU_PUBLISHER_V1",
+      "url": "https://data.4tu.nl/datasets/aca56a60-8fcc-45b5-b817-50b68d4b5c63/1",
+      "role": "versioned_original_publisher",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:44:49+00:00",
+      "response_bytes": 30644,
+      "response_sha256": "452d7bf8d3c27b818903814b00b2b4d22c198b5fa4172057075d73b0094b5c79",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "NOAA_BLOOM_ARCHIVE",
+      "url": "https://api.datacite.org/dois/10.25921/yr1r-wy24",
+      "role": "registered_annual_archive_not_per_visit_status",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:44:24+00:00",
+      "response_bytes": 7725,
+      "response_sha256": "e5bd2955395e41dc662b42caf65e1e7ea3e2b7a56bfdfa2f3357d94defed8725",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "NOAA_BLOOM_PROVIDER",
+      "url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/noaa-other-5981/html",
+      "role": "publisher_historical_citation_and_output",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:45:29+00:00",
+      "response_bytes": 51483,
+      "response_sha256": "f9819d3648d51a71b4ff5dbe462918dcc524a801853aa1e55ef1d05b91f4ff8e",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "NASS_CROP_PROGRESS_PERIOD",
+      "url": "https://esmis.nal.usda.gov/publication/crop-progress/2025-07-28",
+      "role": "fixed_crop_progress_issue_identity",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:44:48+00:00",
+      "response_bytes": 20664,
+      "response_sha256": "8913f16dbf17842e641032383ec47156217d465d616fd342556601fe8521cc48",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "NASS_CROP_PROGRESS_PROGRAM",
+      "url": "https://www.nass.usda.gov/surveys/guide-to-nass-surveys/crop-progress-and-condition",
+      "role": "official_program_role_and_aggregation",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:44:50+00:00",
+      "response_bytes": 43677,
+      "response_sha256": "f6110d199dbf051ac0696f3f1e13764bc3735bf3438a0b31bed3faacd61415c1",
+      "response_committed": false,
+      "scientific_payload_loaded": false
+    }
+  ],
+  "scientific_payloads_fetched": 0,
+  "redirects": {
+    "NASS_CROP_PROGRESS_PROGRAM": "From official legacy URL to current lowercase publisher path."
+  },
+  "unselected_endpoint_status": {
+    "url": "https://www.usanpn.org/data/spring",
+    "status": "HTTP 404",
+    "used_for_findings": false
+  }
+}
