@@ -565,3 +565,13 @@ ABS 和 OECD 原文复核保留 3.5、4.1 的同码标签差异。FoR 440708 的
 HP-LSP 的像元—地面相机配对和实际评测覆盖分开登记，用途限制随评测单位记录。G2–G5 开放。 [评测对照](11_validation/audit_reports/phase04_reference_scope_next/README.md)
 
 Phase 05 第 120、121 批新增 0 项限定补证，另 2 项保留待证。累计 315/449，余 134，其中 33 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 120 批](01_research/phase_05/specialist_batch120/README.md) · [第 121 批](01_research/phase_05/specialist_batch121/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch121.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH59.md)
+
+## 两项直接观测的独立边界和权威回归
+
+两项送审材料均形成独立边界复核。事件内声明个体数可独立于跨事件矩阵审查。发生记录行数不作个体数，同事件同分类单元需有相同计数口径和已核重复策略才能进一步汇总。第 90 条共同路径仍限可回查的共同多分类群调查及群落主交付。 [计数复核](02_taxonomy/science_review/g2_batch65/README.md)
+
+物候复核将直接整株观察、定义斑块、局部器官和派生日期分别对照双轨。第 52 条原条件继续适用。Zenodo 公开登记已复核，记录修订序号与发布版号分开，摘要的非商业表述和正式 BY-SA 并列，具体商用权利待核。 [物候独立复核](11_validation/audit_reports/phenology_dual_track_independent_next/README.md) · [Zenodo 发行与权利](11_validation/audit_reports/g2_asset_identity_batch61/README.md)
+
+ABS 的 167 条字段约束已进入仓库常规复验，九项改写、漏项和升级误判的负例均被拒绝。eBird 预测性能与独立 BBS 宏观趋势对照采用各自分母，BBS 历史发行仍有范围缺口。G2–G5 开放。 [权威回归](11_validation/audit_reports/authority_field_repository_gate_next/README.md) · [独立参照](11_validation/audit_reports/phase04_independent_observation_next/README.md)
+
+Phase 05 第 122、123 批新增 1 项限定补证，另 1 项保留待证。累计 316/449，余 133，其中 32 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 122 批](01_research/phase_05/specialist_batch122/README.md) · [第 123 批](01_research/phase_05/specialist_batch123/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch123.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH60.md)

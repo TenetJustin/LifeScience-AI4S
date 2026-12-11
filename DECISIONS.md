@@ -184,3 +184,6 @@
 | D-148 | 两项直接观测的独立送审范围 · 2026-12-11 | 分别按观察日物候状态和单事件分类单元计数准备审查。字段实施、近邻排他、两轨范围及正式裁决继续核实。 | [送审材料](11_validation/audit_reports/g2_observation_review_docket_next/README.md) |
 | D-149 | 权威端点同码标签和历史漂移 · 2026-12-11 | 记录 FORD 3.5、4.1 两套词形，保留 FoR 440708 历史原项。版本不同的同码或同名均须另有迁移依据。 | [端点原证](11_validation/audit_reports/authority_endpoint_drift_next/README.md) |
 | D-150 | 物候制品的相机参照范围 · 2026-12-11 | 按实际配对、评测对象与独立来源的含义记录验证范围，分开站点、像元和阶段量。 | [参照范围](11_validation/audit_reports/phase04_reference_scope_next/README.md) |
+| D-151 | FoR 字段账本的仓库复验 · 2026-12-11 | 常规仓库校验复核工作簿哈希、原列与区块及当前端点状态。未批准跨版本写入和正式语义提升。 | [仓库复验](11_validation/audit_reports/authority_field_repository_gate_next/README.md) |
+| D-152 | 单事件计数与物候阶段状态的独立边界 · 2026-12-11 | 限定可回查的同一事件报告个体数并保留汇总与去重复核。物候按观察对象和实际状态限定第 52 条。正式准入与路径待另审。 | [事件](02_taxonomy/science_review/g2_batch65/README.md) · [物候](11_validation/audit_reports/phenology_dual_track_independent_next/README.md) |
+| D-153 | 物候档案版号与授权范围 · 2026-12-11 | 正式记录修订序号、发布版号、接受日、更新日和发行日分别登记。对许可证与摘要的非商业范围须查实际适用条款。 | [档案元数据](11_validation/audit_reports/g2_asset_identity_batch61/README.md) |

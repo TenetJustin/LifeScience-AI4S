@@ -1,0 +1,81 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "sources": [
+    {
+      "source_id": "EFSA-DATA-STANDARDS",
+      "url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+      "retrieved_at": "2026-12-11T09:51:30+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+      "content_type": "text/html",
+      "bytes": 76352,
+      "sha256": "7683475e73471000dab5191a9e3e104a83b43c28d03dd20f186a2b87ac1b7913",
+      "publisher": "European Food Safety Authority",
+      "edition": "Data standardisation / SSD2 官方说明；网页未独立核验发布日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "EFSA-SSD2-CROSSREF",
+      "url": "https://api.crossref.org/works/10.2903/j.efsa.2013.3424",
+      "retrieved_at": "2026-12-11T09:51:30+08:00",
+      "status_code": 200,
+      "effective_url": "https://api.crossref.org/works/10.2903/j.efsa.2013.3424",
+      "content_type": "application/json",
+      "bytes": 8231,
+      "sha256": "9d50916b8128341d7263dfeb4174b1befdae3780cb0182b1b9d54ad2bc2135e0",
+      "publisher": "EFSA Journal，Crossref 收录的正式出版题录",
+      "edition": "Standard Sample Description ver. 2.0；DOI 10.2903/j.efsa.2013.3424；2013-10，未核发布日期到日号，仅题录",
+      "publication_date": null
+    },
+    {
+      "source_id": "USDA-FDC-FOUNDATION-DOC",
+      "url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+      "retrieved_at": "2026-12-11T09:52:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+      "content_type": "text/html",
+      "bytes": 162792,
+      "sha256": "ff2d12cf9146d9f76dc3cbe0f2ad3aad61f1a801271c7b86bbb62a4b9c9955e3",
+      "publisher": "USDA FoodData Central",
+      "edition": "Foundation Foods Documentation，署名引用块 Version Current: April 2024，未核日号",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B123-EFSA-MODEL",
+      "source_id": "EFSA-DATA-STANDARDS",
+      "locator": "Data standardisation / Standard Sample Description",
+      "nearby_text": "format for describing food and feed samples and analytical results",
+      "interpretation": "EFSA 正式发布页面定义食品样本和结果的目录角色，未取得 SSD2 字段原文。"
+    },
+    {
+      "id": "B123-EFSA-ISSUE",
+      "source_id": "EFSA-SSD2-CROSSREF",
+      "locator": "DOI metadata / title and published",
+      "nearby_text": "Standard Sample Description ver. 2.0",
+      "interpretation": "已核正式版本和出版月份，题录不视为数据字段或结果证据。"
+    },
+    {
+      "id": "B123-USDA-SAMPLES",
+      "source_id": "USDA-FDC-FOUNDATION-DOC",
+      "locator": "Foundation Foods documentation / metadata and independent sample units",
+      "nearby_text": "independent samples analyzed from a single acquisition",
+      "interpretation": "同次获取可包括分别记录的独立样本，获取事件和样本身份不共用一个归档单位。"
+    },
+    {
+      "id": "B123-USDA-COMPOSITE",
+      "source_id": "USDA-FDC-FOUNDATION-DOC",
+      "locator": "Foundation Foods documentation / analytical sample reporting",
+      "nearby_text": "variability of the analytical samples, not the individual samples composited",
+      "interpretation": "汇总粒度属于分析单位；不能从该记录恢复组成件的独立结果。"
+    },
+    {
+      "id": "B123-USDA-VERSION",
+      "source_id": "USDA-FDC-FOUNDATION-DOC",
+      "locator": "Foundation Foods documentation / suggested citation",
+      "nearby_text": "Version Current: April 2024",
+      "interpretation": "页面引用块提供正式文档版本；当前只核安全通用食品元数据边界。"
+    }
+  ]
+}

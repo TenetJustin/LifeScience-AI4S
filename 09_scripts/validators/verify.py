@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "01_research/classification_standards"
 OUT = BASE / "normalized"
 SCHEMA = BASE / "schema"
+ABS_FIELDS = OUT / "anzsrc_ford_field_constraints.json"
+ABS_FIELD_REPLAY = ROOT / "11_validation/audit_reports/authority_field_import_next/workbook_replay.json"
 
 
 def require(condition, message):
@@ -144,6 +146,7 @@ def check_structure(evidence, table_manifest=None):
     incoming = Counter()
     outgoing = defaultdict(list)
     definitions = Counter()
+    authority_endpoints = {}
     asjc_numeric = 0
     for row in read_rows("nodes", node_schema, table_manifest):
         identifier, system, eid = (row[key] for key in ("id", "system", "evidence_id"))
@@ -151,6 +154,8 @@ def check_structure(evidence, table_manifest=None):
         require(evidence[eid]["system"] == system and evidence[eid]["version"] == row["version"],
                 f"Node version or system differs from evidence: {identifier}")
         nodes[identifier] = (system, row["kind"], row["version"])
+        if system in {"ANZSRC-FOR", "OECD-FORD"}:
+            authority_endpoints[identifier] = row
         node_counts[system] += 1
         if row.get("definition"):
             definitions[system] += 1
@@ -212,7 +217,53 @@ def check_structure(evidence, table_manifest=None):
     require(asjc_numeric == 334, "Historical ASJC table did not yield 334 numeric codes")
     require(all(definitions[key] for key in ["GO", "MESH", "EDAM", "ANZSRC-FOR", "ANZSRC-TOA", "ANZSRC-SEO"]),
             "Expected official definitions missing from structured output")
-    return len(nodes), len(seen), count, dict(sorted(definitions.items()))
+    field_report = check_abs_field_ledger(ABS_FIELDS.read_bytes(), read_json(ABS_FIELD_REPLAY), evidence, authority_endpoints)
+    return len(nodes), len(seen), count, dict(sorted(definitions.items())), field_report
+
+
+def check_abs_field_ledger(body, replay, evidence, authority_endpoints):
+    ledger = json.loads(body)
+    source = ledger["source"]
+    require(source["evidence_id"] == "ANZSRC-FORD-XLSX"
+            and source["sha256"] == evidence["ANZSRC-FORD-XLSX"]["source_sha256"]
+            and source["sheet"] == "Table 1" and source == replay["source"],
+            "ABS field ledger source differs from the registered workbook replay")
+    require(ledger["direction"] == "ANZSRC-FOR-2020_to_OECD-FORD-2015"
+            and ledger["interpretation"] == "explicit_source_scope_constraint"
+            and replay["authorizes_current_version_merge"] is False,
+            "ABS field ledger must retain source-scope constraints")
+    counts = Counter()
+    examined = set()
+    cells = set()
+    for row in ledger["constraints"]:
+        pair = (row["for_code"], row["ford_code"])
+        require(re.fullmatch(r"[0-9]{6}", pair[0]) and re.fullmatch(r"[1-6]\.[0-9]+", pair[1])
+                and pair not in examined, f"Invalid or repeated ABS field and FORD pair: {pair}")
+        examined.add(pair)
+        column = {"explicit_inclusion": "E", "explicit_exclusion": "F"}.get(row["constraint"])
+        block, cell = row["location"]["ford_block"], row["location"]["field_cell"]
+        require(column and re.fullmatch(r"B[1-9][0-9]*", block)
+                and re.fullmatch(rf"{column}[1-9][0-9]*", cell)
+                and int(block[1:]) <= int(cell[1:]) and cell not in cells,
+                f"Invalid ABS field column or position: {block},{cell}")
+        cells.add(cell)
+        for side, system, code in (("for", "ANZSRC-FOR", pair[0]), ("ford", "OECD-FORD", pair[1])):
+            identifier = f"{system}:{code}"
+            found = authority_endpoints.get(identifier)
+            original_label = row[f"{side}_label_in_source"]
+            require(bool(original_label.strip()), f"ABS original label missing: {identifier}")
+            if found is None:
+                expected = {"status": "missing_current_endpoint", "node_id": None}
+            else:
+                same = " ".join(found["label"].split()).casefold() == " ".join(original_label.split()).casefold()
+                expected = {"status": "label_matches" if same else "label_differs", "node_id": identifier,
+                            "label": found["label"], "version": found["version"]}
+            require(row["normalized_endpoints"][side] == expected, f"ABS endpoint evidence drift: {identifier}")
+        counts[row["constraint"]] += 1
+    require(dict(counts) == ledger["counts"] == replay["rows"]
+            and hashlib.sha256(body).hexdigest() == replay["ledger_sha256"],
+            "ABS field ledger differs from its full workbook replay")
+    return dict(counts)
 
 
 def check_image_work(evidence):
@@ -387,7 +438,7 @@ def main():
         require(len(external) == len(placement["external_evidence"])
                 and len(tables) == len(placement["normalized_tables"]), "Duplicate storage manifest records")
     evidence, attempts, omitted = check_files(external)
-    nodes, edges, mappings, definitions = check_structure(evidence, tables)
+    nodes, edges, mappings, definitions, field_constraints = check_structure(evidence, tables)
     image_work = check_image_work(evidence)
     tasks = check_project(evidence, {external[eid]["path"] for eid in omitted})
     report = {
@@ -396,11 +447,12 @@ def main():
         "evidence": len(evidence), "acquisition_attempts": attempts,
         "external_only_evidence": sorted(omitted),
         "task_ids": tasks, "nodes": nodes, "edges": edges, "crosswalk_rows": mappings,
-        "source_definitions": definitions, "image_verification": image_work,
+        "source_definitions": definitions, "image_verification": image_work, "abs_field_constraints": field_constraints,
         "checks": ["registry JSON Schema", "normalized row JSON Schemas", "negative schema inputs",
                    "stored and decoded SHA-256 for present evidence", "capture provenance",
                    "source gaps", "unique IDs and relations", "edge references and same-system/version",
-                   "acyclic hierarchy", "row counts", "crosswalk endpoint versions and evidence", "plan/tracker parity", "task artifacts and evidence refs",
+                   "acyclic hierarchy", "row counts", "crosswalk endpoint versions and evidence", "ABS field scope, endpoints and workbook replay",
+                   "plan/tracker parity", "task artifacts and evidence refs",
                    "acyclic task and phase dependencies", "decision gates", "GB amendment dates and code changes", "image review coverage and provenance"],
     }
     if omitted:

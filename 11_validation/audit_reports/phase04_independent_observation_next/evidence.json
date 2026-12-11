@@ -1,0 +1,150 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "journal_registration",
+      "url": "https://api.crossref.org/works/10.1002/eap.2056",
+      "status": 200,
+      "bytes": 15445,
+      "sha256": "1f9ec35333858e1c0bb6c9809f1d0497c8e0156931ded2965cf8d44b6be3aa3c",
+      "observed_at": "2026-12-11T09:51:38+08:00",
+      "cache_name": "phase04_independent_bird_fink_bib.json"
+    },
+    {
+      "id": "publisher_article_archive",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187145/",
+      "status": 200,
+      "bytes": 246129,
+      "sha256": "61df1724d81471d9f7012da6ad026e49409790de0bf446ad604588b464969926",
+      "observed_at": "2026-12-11T09:51:57+08:00",
+      "cache_name": "phase04_independent_bird_pmc.html"
+    },
+    {
+      "id": "ebird_current_catalog",
+      "url": "https://science.ebird.org/use-ebird-data/download-ebird-data-products",
+      "status": 200,
+      "bytes": 202751,
+      "sha256": "2f7c6d4c911c03959e66730302c5deff58be51f7ea369e801acb549da1714155",
+      "observed_at": "2026-12-11T09:53:02+08:00",
+      "cache_name": "phase04_independent_bird_fink_erd_meta.html"
+    },
+    {
+      "id": "current_bbs_observation_registry",
+      "url": "https://api.datacite.org/dois/10.5066/P14SNUV4",
+      "status": 200,
+      "bytes": 12153,
+      "sha256": "f0eef85766050449b2c28a417e9165c83be05eeb5dce53123e1f418bc4c303f9",
+      "observed_at": "2026-12-11T09:51:57+08:00",
+      "cache_name": "phase04_independent_bird_usgs_doi.json"
+    },
+    {
+      "id": "current_bbs_analysis_registry",
+      "url": "https://api.datacite.org/dois/10.5066/P13NU2PR",
+      "status": 200,
+      "bytes": 11275,
+      "sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea",
+      "observed_at": "2026-12-11T09:53:12+08:00",
+      "cache_name": "phase04_independent_bird_usgs_results.json"
+    },
+    {
+      "id": "usgs_general_site_access",
+      "url": "https://www.usgs.gov/programs/eastern-ecological-science-center/science/north-american-breeding-bird-survey",
+      "status": 403,
+      "bytes": 919,
+      "sha256": "54d755d52c26a3fcd0f75accef1da92bf3a32ff0c975eea566d9366ccebd74d8",
+      "observed_at": "2026-12-11T09:51:38+08:00",
+      "cache_name": "phase04_independent_bird_bbs.html"
+    },
+    {
+      "id": "unverified_erd2016_doi_candidate",
+      "url": "https://api.crossref.org/works/10.2173/ebirdst.2016",
+      "status": 404,
+      "bytes": 19,
+      "sha256": "ae8462e3af85ca7577aaa97ff22a194f9dfd7fada58cf4944b53d2fdfa7b1f92",
+      "observed_at": "2026-12-11T09:53:12+08:00",
+      "cache_name": "phase04_independent_bird_ebird_2016.json"
+    }
+  ],
+  "prior_review": "11_validation/audit_reports/g2_asset_identity_batch53/README.md",
+  "original": {
+    "doi": "10.1002/eap.2056",
+    "pmcid": "PMC7187145",
+    "published": "2020-01-08",
+    "article": "e02056",
+    "volume": "30"
+  },
+  "training_input": {
+    "dataset_label": "ERD2016",
+    "period": [
+      "2004-01-01",
+      "2016-12-31"
+    ],
+    "unit": "complete checklist",
+    "eligible_total_approx_million": "11.7",
+    "random_heldout_fraction": "0.10",
+    "exact_frozen_archive_doi_verified": false
+  },
+  "internal_evaluation": {
+    "observation_unit": "held-out eBird checklist observation",
+    "grid_step_km": "2.8",
+    "temporal_unit": "week",
+    "spatially_balanced_samples_per_week": 25,
+    "loc_group_disjoint_verified": false,
+    "precise_per_week_record_counts_verified": false,
+    "aoo": {
+      "analysis_domain": "study extent",
+      "mean_of_weekly_median_auc": "0.82",
+      "mean_of_weekly_median_kappa": "0.40"
+    },
+    "occurrence": {
+      "analysis_domain": "within predicted occupied domain",
+      "mean_of_weekly_median_auc": "0.72",
+      "mean_of_weekly_median_kappa": "0.28"
+    }
+  },
+  "external_comparison": {
+    "source": "BBS independently collected and separately analyzed",
+    "observation_unit_confirmed_current_archive": "survey point count",
+    "compared_unit": "broad breeding-season trend, one study species",
+    "paper_reported_period": [
+      2007,
+      2016
+    ],
+    "posterior_mean_annual_percent": "−1.26",
+    "interval_type": "95% credible interval",
+    "credible_interval": [
+      "−1.7259",
+      "−0.7980"
+    ],
+    "bibliographical_input_coverage": [
+      1966,
+      2015
+    ],
+    "bibliographical_input_version": "2.07. 2017",
+    "historical_bbs_cutoff_reconciled": false,
+    "nonbreeding_comparison_with_bbs_verified": false,
+    "record_level_overlap_verification": false
+  },
+  "current_archives": {
+    "observed": {
+      "doi": "10.5066/p14snuv4",
+      "role": "observation archive",
+      "period": [
+        1966,
+        2024
+      ],
+      "version_label": null
+    },
+    "analyzed": {
+      "doi": "10.5066/p13nu2pr",
+      "role": "model-derived BBS analysis results",
+      "period": [
+        1966,
+        2024
+      ],
+      "version_label": null
+    },
+    "current_archive_is_paper_data": false
+  }
+}

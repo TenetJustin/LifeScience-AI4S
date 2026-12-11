@@ -408,3 +408,9 @@
 [本轮索引](governance/autonomous_batch59.json) · [送审材料](../11_validation/audit_reports/g2_observation_review_docket_next/docket.json) · [物候反证](../02_taxonomy/science_review/g2_batch64/source_receipts.json) · [端点原证](../11_validation/audit_reports/authority_endpoint_drift_next/verification.json) · [地面相机评测](../11_validation/audit_reports/phase04_reference_scope_next/verification.json) · [物候发行](../11_validation/audit_reports/g2_asset_identity_batch60/source_receipts.json)
 
 [第 120 批](../01_research/phase_05/specialist_batch120/evidence_receipts.json) · [第 121 批](../01_research/phase_05/specialist_batch121/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch121.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch121.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch121.jsonl)
+
+## 观测候选独立审查、发行登记与仓库回归
+
+[本轮索引](governance/autonomous_batch60.json) · [ABS 仓库校验](../11_validation/audit_reports/authority_field_repository_gate_next/verification.json) · [计数原证](../02_taxonomy/science_review/g2_batch65/source_receipts.json) · [物候双轨复核](../11_validation/audit_reports/phenology_dual_track_independent_next/verification.json) · [独立参照](../11_validation/audit_reports/phase04_independent_observation_next/verification.json) · [Zenodo 发行元数据](../11_validation/audit_reports/g2_asset_identity_batch61/source_receipts.json)
+
+[第 122 批](../01_research/phase_05/specialist_batch122/evidence_receipts.json) · [第 123 批](../01_research/phase_05/specialist_batch123/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch123.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch123.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch123.jsonl)

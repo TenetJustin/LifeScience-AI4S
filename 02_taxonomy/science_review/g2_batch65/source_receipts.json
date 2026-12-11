@@ -1,0 +1,61 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "sources": [
+    {
+      "id": "DARWIN_CORE_TERMS",
+      "url": "https://dwc.tdwg.org/terms/",
+      "role": "current_tdgw_normative_terms_captured_by_hash",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:51:41+00:00",
+      "response_bytes": 624320,
+      "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+      "source_response_in_git": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "GBIF_FORMAL_GUIDE",
+      "url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "role": "official_publishing_guide_quantity_sections",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:51:42+00:00",
+      "response_bytes": 506397,
+      "sha256": "e24bc7a8bac1d727759195d5b6c203b0ba0e5d78dfa73a3ab7e3dc80c60f2a0c",
+      "source_response_in_git": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "GBIF_GUIDE_VERSION",
+      "url": "https://api.github.com/repos/gbif/doc-guide-publishing-survey-data/releases/tags/v2.0",
+      "role": "official_normative_guide_release_metadata",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:51:41+00:00",
+      "response_bytes": 1975,
+      "sha256": "c583750b86afa0540712647cde6b39f3fd7114051626981914c606f7e3da17f7",
+      "source_response_in_git": false,
+      "scientific_data_payload": false
+    }
+  ],
+  "scientific_payloads_fetched": 0,
+  "standard_anchors": {
+    "DARWIN_CORE_TERMS": {
+      "dwc:eventID": "An identifier for the set of information associated with a dwc:Event",
+      "dwc:parentEventID": "An identifier for a broader dwc:Event that contains this and potentially other dwc:Events.",
+      "dwc:occurrenceID": "An identifier for a dwc:Occurrence (as opposed to a particular digital record of a dwc:Occurrence).",
+      "dwc:individualCount": "The number of individuals present at the time of the dwc:Occurrence.",
+      "dwc:organismQuantity": "A number or enumeration value for the quantity of dwc:Organisms.",
+      "dwc:organismQuantityType": "The type of quantification system used for the quantity of dwc:Organisms.",
+      "dwc:taxonID": "An identifier for a dwc:Taxon."
+    },
+    "GBIF_FORMAL_GUIDE": {
+      "reporting-multiple-individuals-as-a-single-occurrence": "all individuals should be reported as a single Occurrence",
+      "reporting-multiple-individuals-as-multiple-occurrences": "each unique combination of taxonomic identification-organism traits",
+      "reporting-abundances": "use the paired terms dwc:organismQuantity and dwc:organismQuantityType"
+    }
+  },
+  "darwin_core_version_binding": null,
+  "gbif_version": {
+    "tag": "v2.0",
+    "published_utc": "2026-12-04T13:26:10Z",
+    "source_id": "GBIF_GUIDE_VERSION"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "capture_scope": "Public non-operational aggregate clinical tissue physiology and publication metadata only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch121.jsonl",
+    "sha256": "b663fbc3525d09c13025a236caa5ee6cd1f01fef90de83b0bcedddec4d3f074e",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-NCBI-EXACT",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=2040005&retmode=xml",
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=2040005&retmode=xml",
+      "retrieved_at": "2026-12-11T01:52:40+00:00",
+      "status_code": 200,
+      "bytes": 6842,
+      "content_type": "text/xml; charset=UTF-8",
+      "sha256": "8a96948dde6c508d36d12eff5c56708a677932370c7304e94bbd66a50cf03a84",
+      "edition": "Original author abstract reproduced by NCBI, PMID 2040005, Cancer Research 51(12), 1991-06",
+      "extension": "xml",
+      "access_scope": "public_author_abstract_and_publication_identity_only"
+    },
+    {
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-EUROPEPMC-PUBLISHER-RECORD",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A2040005%20AND%20SRC%3AMED&resultType=core&format=json",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A2040005%20AND%20SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-11T01:52:40+00:00",
+      "status_code": 200,
+      "bytes": 5907,
+      "content_type": "application/json;charset=UTF-8",
+      "sha256": "f9bc0356d3d8480641a9e78a41fb0f79e6459220841977e38200c1f24572951f",
+      "edition": "Europe PMC archive metadata for same MED/PMID record, 1991",
+      "extension": "json",
+      "access_scope": "public_author_abstract_and_publication_identity_only"
+    },
+    {
+      "source_id": "TUMOUR-BRAIN-PERFUSION-INDUSTRY-INDEPENDENT-PUBLISHER",
+      "url": "https://doi.org/10.3174/ajnr.a0903",
+      "effective_url": "https://www.ajnr.org/content/29/4/688",
+      "retrieved_at": "2026-12-11T01:52:02+00:00",
+      "status_code": 200,
+      "bytes": 309440,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4d9dbde38ed6c97a470558c16db2aefc4a449a33fc3eb3263f10a91e11f65974",
+      "edition": "American Journal of Neuroradiology publisher record for DOI 10.3174/ajnr.a0903, 2008; observation roles only",
+      "extension": "html",
+      "access_scope": "public_author_abstract_and_publication_identity_only"
+    },
+    {
+      "source_id": "TUMOUR-BRAIN-PERFUSION-ORIGINAL-META",
+      "url": "https://api.crossref.org/works/10.3174/ajnr.a0903",
+      "effective_url": "https://api.crossref.org/works/10.3174/ajnr.a0903",
+      "retrieved_at": "2026-12-11T01:52:02+00:00",
+      "status_code": 200,
+      "bytes": 7820,
+      "content_type": "application/json",
+      "sha256": "397b550051a50a9d05ac1dddeb1d38d8ad4f13adb2942de8a01aaad6c10e3722",
+      "edition": "Publisher DOI registration for independent perfusion comparison",
+      "extension": "json",
+      "access_scope": "public_author_abstract_and_publication_identity_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B122-DIRECT-TISSUE-ENDPOINT",
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-NCBI-EXACT",
+      "locator": "original author AbstractText, initial direct tissue partial pressure assertion and group distributions",
+      "nearby_text": "正式作者摘要支持按组织观察单位直接记录局部氧分压，并报告组织组层面的分布比较。只保留测量指标角色和单位。"
+    },
+    {
+      "id": "B122-TISSUE-AND-GROUP-DISTINCTION",
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-NCBI-EXACT",
+      "locator": "AbstractText, tissue classes and separate within-tumour and between-tumour variation assertions",
+      "nearby_text": "正文摘要列明肿瘤组织、良性改变类别和正常组织，作者将组织内差异与组间变异分开。不能据此恢复同一个体的配对。"
+    },
+    {
+      "id": "B122-OXYGENATION-ISSUE-PROVENANCE",
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-NCBI-EXACT",
+      "locator": "JournalIssue PubDate, Volume, Issue and MedlineCitations PMID",
+      "nearby_text": "原题录固定 PMID、正式卷期及印刷日期。"
+    },
+    {
+      "id": "B122-OXYGENATION-ARCHIVE-CROSSID",
+      "source_id": "TUMOUR-OXYGEN-PRIMARY-EUROPEPMC-PUBLISHER-RECORD",
+      "locator": "resultList.result PMID, source and pageInfo",
+      "nearby_text": "两个法定题录指向同一正式摘要与卷期书目。Europe PMC 的月份默认日不用作原刊日期。"
+    },
+    {
+      "id": "B122-DISTINCT-PERFUSION-COMPARATOR",
+      "source_id": "TUMOUR-BRAIN-PERFUSION-INDUSTRY-INDEPENDENT-PUBLISHER",
+      "locator": "version of record abstract, stated relation of relative tumour perfusion to histological observations",
+      "nearby_text": "独立原著对影像灌注量与组织学血管密度分开解释，不能替代主证的直接氧分压。只作为字段及证据角色对照。"
+    },
+    {
+      "id": "B122-COMPARATOR-DOI",
+      "source_id": "TUMOUR-BRAIN-PERFUSION-ORIGINAL-META",
+      "locator": "message.DOI and title",
+      "nearby_text": "固定独立对照研究的书目身份，不与前一队列或观测值拼接。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0272",
+      "original_pmid": "2040005",
+      "original_print_issue": "Cancer Research 51(12), 1991-06-15",
+      "primary_tissue_endpoint": "local tissue oxygen partial pressure",
+      "endpoint_unit_category": "pressure",
+      "published_unit": "mm Hg",
+      "direct_tissue_physiology_observation_verified": true,
+      "nonmalignant_and_normal_tissue_comparator_groups_defined": true,
+      "publication_aggregates_distinguished_from_observation_units_verified": true,
+      "secondary_comparator_doi": "10.3174/ajnr.a0903",
+      "per_person_linked_data_verified": false,
+      "causal_mechanism_evidence_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}
