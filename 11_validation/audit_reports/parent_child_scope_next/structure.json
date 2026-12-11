@@ -1,0 +1,7830 @@
+{
+  "fixed_commit": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "candidate_version": "m1-draft.1",
+  "input_sha256": {
+    "02_taxonomy/phase_03/baseline/taxonomy_a.json": "440782f06780b27f57f41c54a3859639cc7903a1b90cb97de20980f68dcfde68",
+    "02_taxonomy/phase_03/baseline/taxonomy_e.json": "d46c769946f814fc5027a9304b9fab386d590218235eb8307ec99d89c9d2f028",
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/m1/node_history.json": "3f7c0710c68c8c478e36b4cad5aff38610818df1584b7d299907fa9334aa4cfe"
+  },
+  "structural_scope": "candidate research IDs only, parent edges, root-to-node path cache and provenance of old paths",
+  "historical_AE": {
+    "A": {
+      "nodes_including_root": 310,
+      "direct_edges": 309,
+      "ancestor_pairs_including_direct": 825,
+      "maximum_depth": 3
+    },
+    "E": {
+      "nodes_including_root": 332,
+      "direct_edges": 331,
+      "ancestor_pairs_including_direct": 1154,
+      "maximum_depth": 4
+    }
+  },
+  "candidate_AE": {
+    "A": {
+      "nodes_including_root": 312,
+      "direct_edges": 311,
+      "ancestor_pairs_including_direct": 830,
+      "maximum_depth": 3
+    },
+    "E": {
+      "nodes_including_root": 334,
+      "direct_edges": 333,
+      "ancestor_pairs_including_direct": 1158,
+      "maximum_depth": 4
+    }
+  },
+  "history": {
+    "old_paths": 642,
+    "new_candidate_nodes": 4,
+    "formal_migration": false
+  },
+  "candidate_direct_edges": [
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A00",
+      "ancestor_path": [
+        "A-ROOT",
+        "A00"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A00",
+      "child_id": "A00.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A00",
+        "A00.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A00.01",
+      "child_id": "A00.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A00",
+        "A00.01",
+        "A00.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A00.01",
+      "child_id": "A00.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A00",
+        "A00.01",
+        "A00.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A00.01",
+      "child_id": "A00.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A00",
+        "A00.01",
+        "A00.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A01",
+      "child_id": "A01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.01",
+      "child_id": "A01.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.01",
+        "A01.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.01",
+      "child_id": "A01.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.01",
+        "A01.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.01",
+      "child_id": "A01.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.01",
+        "A01.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01",
+      "child_id": "A01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.02",
+      "child_id": "A01.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.02",
+        "A01.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.02",
+      "child_id": "A01.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.02",
+        "A01.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.02",
+      "child_id": "A01.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.02",
+        "A01.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01",
+      "child_id": "A01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.03",
+      "child_id": "A01.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.03",
+        "A01.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.03",
+      "child_id": "A01.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.03",
+        "A01.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.03",
+      "child_id": "A01.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.03",
+        "A01.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01",
+      "child_id": "A01.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.04",
+      "child_id": "A01.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.04",
+        "A01.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.04",
+      "child_id": "A01.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.04",
+        "A01.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A01.04",
+      "child_id": "A01.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A01",
+        "A01.04",
+        "A01.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A02",
+      "child_id": "A02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.01",
+      "child_id": "A02.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.01",
+        "A02.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.01",
+      "child_id": "A02.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.01",
+        "A02.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.01",
+      "child_id": "A02.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.01",
+        "A02.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02",
+      "child_id": "A02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.02",
+      "child_id": "A02.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.02",
+        "A02.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.02",
+      "child_id": "A02.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.02",
+        "A02.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.02",
+      "child_id": "A02.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.02",
+        "A02.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02",
+      "child_id": "A02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.03",
+      "child_id": "A02.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.03",
+        "A02.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.03",
+      "child_id": "A02.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.03",
+        "A02.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.03",
+      "child_id": "A02.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.03",
+        "A02.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02",
+      "child_id": "A02.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.04",
+      "child_id": "A02.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.04",
+        "A02.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.04",
+      "child_id": "A02.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.04",
+        "A02.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.04",
+      "child_id": "A02.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.04",
+        "A02.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.04",
+      "child_id": "A02.04.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.04",
+        "A02.04.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02",
+      "child_id": "A02.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.05",
+      "child_id": "A02.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.05",
+        "A02.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A02.05",
+      "child_id": "A02.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A02",
+        "A02.05",
+        "A02.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A03",
+      "child_id": "A03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.01",
+      "child_id": "A03.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.01",
+        "A03.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.01",
+      "child_id": "A03.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.01",
+        "A03.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.01",
+      "child_id": "A03.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.01",
+        "A03.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03",
+      "child_id": "A03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.02",
+      "child_id": "A03.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.02",
+        "A03.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.02",
+      "child_id": "A03.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.02",
+        "A03.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.02",
+      "child_id": "A03.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.02",
+        "A03.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.02",
+      "child_id": "A03.02.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.02",
+        "A03.02.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03",
+      "child_id": "A03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.03",
+      "child_id": "A03.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.03",
+        "A03.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.03",
+      "child_id": "A03.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.03",
+        "A03.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.03",
+      "child_id": "A03.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.03",
+        "A03.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.03",
+      "child_id": "A03.03.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.03",
+        "A03.03.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03",
+      "child_id": "A03.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.04",
+      "child_id": "A03.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.04",
+        "A03.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.04",
+      "child_id": "A03.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.04",
+        "A03.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03.04",
+      "child_id": "A03.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.04",
+        "A03.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A03",
+      "child_id": "A03.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A03",
+        "A03.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A04",
+      "child_id": "A04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.01",
+      "child_id": "A04.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.01",
+        "A04.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.01",
+      "child_id": "A04.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.01",
+        "A04.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.01",
+      "child_id": "A04.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.01",
+        "A04.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.01",
+      "child_id": "A04.01.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.01",
+        "A04.01.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04",
+      "child_id": "A04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.02",
+      "child_id": "A04.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.02",
+        "A04.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.02",
+      "child_id": "A04.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.02",
+        "A04.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.02",
+      "child_id": "A04.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.02",
+        "A04.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04",
+      "child_id": "A04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.03",
+      "child_id": "A04.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.03",
+        "A04.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.03",
+      "child_id": "A04.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.03",
+        "A04.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.03",
+      "child_id": "A04.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.03",
+        "A04.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04",
+      "child_id": "A04.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.04",
+      "child_id": "A04.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.04",
+        "A04.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A04.04",
+      "child_id": "A04.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A04",
+        "A04.04",
+        "A04.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A05",
+      "child_id": "A05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.01",
+      "child_id": "A05.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.01",
+        "A05.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.01",
+      "child_id": "A05.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.01",
+        "A05.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.01",
+      "child_id": "A05.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.01",
+        "A05.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05",
+      "child_id": "A05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.02",
+      "child_id": "A05.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.02",
+        "A05.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.02",
+      "child_id": "A05.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.02",
+        "A05.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.02",
+      "child_id": "A05.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.02",
+        "A05.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05",
+      "child_id": "A05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.03",
+      "child_id": "A05.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.03",
+        "A05.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A05.03",
+      "child_id": "A05.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A05",
+        "A05.03",
+        "A05.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A06",
+      "child_id": "A06.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.01",
+      "child_id": "A06.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.01",
+        "A06.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.01",
+      "child_id": "A06.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.01",
+        "A06.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.01",
+      "child_id": "A06.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.01",
+        "A06.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06",
+      "child_id": "A06.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.02",
+      "child_id": "A06.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.02",
+        "A06.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.02",
+      "child_id": "A06.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.02",
+        "A06.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.02",
+      "child_id": "A06.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.02",
+        "A06.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.02",
+      "child_id": "A06.02.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.02",
+        "A06.02.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06",
+      "child_id": "A06.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.03",
+      "child_id": "A06.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.03",
+        "A06.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.03",
+      "child_id": "A06.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.03",
+        "A06.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.03",
+      "child_id": "A06.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.03",
+        "A06.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06",
+      "child_id": "A06.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.04",
+      "child_id": "A06.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.04",
+        "A06.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.04",
+      "child_id": "A06.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.04",
+        "A06.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.04",
+      "child_id": "A06.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.04",
+        "A06.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.04",
+      "child_id": "A06.04.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.04",
+        "A06.04.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06",
+      "child_id": "A06.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.05",
+      "child_id": "A06.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.05",
+        "A06.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.05",
+      "child_id": "A06.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.05",
+        "A06.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A06.05",
+      "child_id": "A06.05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A06",
+        "A06.05",
+        "A06.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A07",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.01",
+      "child_id": "A07.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.01",
+        "A07.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.01",
+      "child_id": "A07.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.01",
+        "A07.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.01",
+      "child_id": "A07.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.01",
+        "A07.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.02",
+      "child_id": "A07.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.02",
+        "A07.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.02",
+      "child_id": "A07.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.02",
+        "A07.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.02",
+      "child_id": "A07.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.02",
+        "A07.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.03",
+      "child_id": "A07.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.03",
+        "A07.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.03",
+      "child_id": "A07.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.03",
+        "A07.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.03",
+      "child_id": "A07.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.03",
+        "A07.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.05"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.06"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.04",
+      "child_id": "A07.04.07",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.04",
+        "A07.04.07"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.05",
+      "child_id": "A07.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.05",
+        "A07.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.05",
+      "child_id": "A07.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.05",
+        "A07.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.05",
+      "child_id": "A07.05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.05",
+        "A07.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.06",
+      "child_id": "A07.06.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.06",
+        "A07.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.06",
+      "child_id": "A07.06.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.06",
+        "A07.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.06",
+      "child_id": "A07.06.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.06",
+        "A07.06.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.07",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.07"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.07",
+      "child_id": "A07.07.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.07",
+        "A07.07.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.07",
+      "child_id": "A07.07.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.07",
+        "A07.07.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.07",
+      "child_id": "A07.07.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.07",
+        "A07.07.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.08",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.08"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.08",
+      "child_id": "A07.08.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.08",
+        "A07.08.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.08",
+      "child_id": "A07.08.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.08",
+        "A07.08.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.08",
+      "child_id": "A07.08.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.08",
+        "A07.08.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.09",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.09"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.09",
+      "child_id": "A07.09.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.09",
+        "A07.09.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.09",
+      "child_id": "A07.09.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.09",
+        "A07.09.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.09",
+      "child_id": "A07.09.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.09",
+        "A07.09.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.09",
+      "child_id": "A07.09.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.09",
+        "A07.09.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.10",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.10"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.10",
+      "child_id": "A07.10.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.10",
+        "A07.10.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.10",
+      "child_id": "A07.10.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.10",
+        "A07.10.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.10",
+      "child_id": "A07.10.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.10",
+        "A07.10.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.11",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.11"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.11",
+      "child_id": "A07.11.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.11",
+        "A07.11.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.11",
+      "child_id": "A07.11.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.11",
+        "A07.11.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.11",
+      "child_id": "A07.11.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.11",
+        "A07.11.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.11",
+      "child_id": "A07.11.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.11",
+        "A07.11.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07",
+      "child_id": "A07.12",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.12"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.12",
+      "child_id": "A07.12.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.12",
+        "A07.12.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A07.12",
+      "child_id": "A07.12.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A07",
+        "A07.12",
+        "A07.12.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A08",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.01",
+      "child_id": "A08.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.01",
+        "A08.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.01",
+      "child_id": "A08.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.01",
+        "A08.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.01",
+      "child_id": "A08.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.01",
+        "A08.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.02",
+      "child_id": "A08.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.02",
+        "A08.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.02",
+      "child_id": "A08.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.02",
+        "A08.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.02",
+      "child_id": "A08.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.02",
+        "A08.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.03",
+      "child_id": "A08.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.03",
+        "A08.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.03",
+      "child_id": "A08.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.03",
+        "A08.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.03",
+      "child_id": "A08.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.03",
+        "A08.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.04",
+      "child_id": "A08.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.04",
+        "A08.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.04",
+      "child_id": "A08.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.04",
+        "A08.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.04",
+      "child_id": "A08.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.04",
+        "A08.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.05",
+      "child_id": "A08.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.05",
+        "A08.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.05",
+      "child_id": "A08.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.05",
+        "A08.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.05",
+      "child_id": "A08.05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.05",
+        "A08.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.06",
+      "child_id": "A08.06.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.06",
+        "A08.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.06",
+      "child_id": "A08.06.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.06",
+        "A08.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.06",
+      "child_id": "A08.06.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.06",
+        "A08.06.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.07",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.07"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.07",
+      "child_id": "A08.07.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.07",
+        "A08.07.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.07",
+      "child_id": "A08.07.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.07",
+        "A08.07.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.07",
+      "child_id": "A08.07.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.07",
+        "A08.07.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08",
+      "child_id": "A08.08",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.08"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.08",
+      "child_id": "A08.08.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.08",
+        "A08.08.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.08",
+      "child_id": "A08.08.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.08",
+        "A08.08.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A08.08",
+      "child_id": "A08.08.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A08",
+        "A08.08",
+        "A08.08.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A09",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.01",
+      "child_id": "A09.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.01",
+        "A09.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.01",
+      "child_id": "A09.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.01",
+        "A09.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.01",
+      "child_id": "A09.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.01",
+        "A09.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.02",
+      "child_id": "A09.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.02",
+        "A09.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.02",
+      "child_id": "A09.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.02",
+        "A09.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.02",
+      "child_id": "A09.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.02",
+        "A09.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.03",
+      "child_id": "A09.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.03",
+        "A09.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.03",
+      "child_id": "A09.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.03",
+        "A09.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.03",
+      "child_id": "A09.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.03",
+        "A09.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.04",
+      "child_id": "A09.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.04",
+        "A09.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.04",
+      "child_id": "A09.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.04",
+        "A09.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.04",
+      "child_id": "A09.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.04",
+        "A09.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.05",
+      "child_id": "A09.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.05",
+        "A09.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.05",
+      "child_id": "A09.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.05",
+        "A09.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.05",
+      "child_id": "A09.05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.05",
+        "A09.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09",
+      "child_id": "A09.06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.06",
+      "child_id": "A09.06.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.06",
+        "A09.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A09.06",
+      "child_id": "A09.06.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A09",
+        "A09.06",
+        "A09.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A10",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.01",
+      "child_id": "A10.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.01",
+        "A10.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.01",
+      "child_id": "A10.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.01",
+        "A10.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.01",
+      "child_id": "A10.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.01",
+        "A10.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.01",
+      "child_id": "A10.01.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.01",
+        "A10.01.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.02",
+      "child_id": "A10.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.02",
+        "A10.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.02",
+      "child_id": "A10.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.02",
+        "A10.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.02",
+      "child_id": "A10.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.02",
+        "A10.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.03",
+      "child_id": "A10.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.03",
+        "A10.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.03",
+      "child_id": "A10.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.03",
+        "A10.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.03",
+      "child_id": "A10.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.03",
+        "A10.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.04",
+      "child_id": "A10.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.04",
+        "A10.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.04",
+      "child_id": "A10.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.04",
+        "A10.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.04",
+      "child_id": "A10.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.04",
+        "A10.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.05",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.05",
+      "child_id": "A10.05.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.05",
+        "A10.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.05",
+      "child_id": "A10.05.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.05",
+        "A10.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.05",
+      "child_id": "A10.05.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.05",
+        "A10.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10",
+      "child_id": "A10.06",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.06",
+      "child_id": "A10.06.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.06",
+        "A10.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.06",
+      "child_id": "A10.06.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.06",
+        "A10.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A10.06",
+      "child_id": "A10.06.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A10",
+        "A10.06",
+        "A10.06.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A11",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A11",
+      "child_id": "A11.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.01",
+      "child_id": "A11.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.01",
+        "A11.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.01",
+      "child_id": "A11.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.01",
+        "A11.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.01",
+      "child_id": "A11.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.01",
+        "A11.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11",
+      "child_id": "A11.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.02",
+      "child_id": "A11.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.02",
+        "A11.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.02",
+      "child_id": "A11.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.02",
+        "A11.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.02",
+      "child_id": "A11.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.02",
+        "A11.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11",
+      "child_id": "A11.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.03",
+      "child_id": "A11.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.03",
+        "A11.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.03",
+      "child_id": "A11.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.03",
+        "A11.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A11.03",
+      "child_id": "A11.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A11",
+        "A11.03",
+        "A11.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A12",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A12",
+      "child_id": "A12.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.01",
+      "child_id": "A12.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.01",
+        "A12.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.01",
+      "child_id": "A12.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.01",
+        "A12.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.01",
+      "child_id": "A12.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.01",
+        "A12.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12",
+      "child_id": "A12.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.02",
+      "child_id": "A12.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.02",
+        "A12.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.02",
+      "child_id": "A12.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.02",
+        "A12.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12",
+      "child_id": "A12.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.03",
+      "child_id": "A12.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.03",
+        "A12.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.03",
+      "child_id": "A12.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.03",
+        "A12.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.03",
+      "child_id": "A12.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.03",
+        "A12.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12",
+      "child_id": "A12.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.04",
+      "child_id": "A12.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.04",
+        "A12.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.04",
+      "child_id": "A12.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.04",
+        "A12.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A12.04",
+      "child_id": "A12.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A12",
+        "A12.04",
+        "A12.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A13",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A13",
+      "child_id": "A13.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.01",
+      "child_id": "A13.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.01",
+        "A13.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.01",
+      "child_id": "A13.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.01",
+        "A13.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.01",
+      "child_id": "A13.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.01",
+        "A13.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13",
+      "child_id": "A13.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.02",
+      "child_id": "A13.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.02",
+        "A13.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.02",
+      "child_id": "A13.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.02",
+        "A13.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.02",
+      "child_id": "A13.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.02",
+        "A13.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13",
+      "child_id": "A13.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.03",
+      "child_id": "A13.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.03",
+        "A13.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.03",
+      "child_id": "A13.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.03",
+        "A13.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.03",
+      "child_id": "A13.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.03",
+        "A13.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13",
+      "child_id": "A13.04",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.04",
+      "child_id": "A13.04.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.04",
+        "A13.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.04",
+      "child_id": "A13.04.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.04",
+        "A13.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A13.04",
+      "child_id": "A13.04.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A13",
+        "A13.04",
+        "A13.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A-ROOT",
+      "child_id": "A14",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "A",
+      "parent_id": "A14",
+      "child_id": "A14.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.01",
+      "child_id": "A14.01.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.01",
+        "A14.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.01",
+      "child_id": "A14.01.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.01",
+        "A14.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.01",
+      "child_id": "A14.01.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.01",
+        "A14.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14",
+      "child_id": "A14.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.02",
+      "child_id": "A14.02.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.02",
+        "A14.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.02",
+      "child_id": "A14.02.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.02",
+        "A14.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.02",
+      "child_id": "A14.02.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.02",
+        "A14.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14",
+      "child_id": "A14.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.03",
+      "child_id": "A14.03.01",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.03",
+        "A14.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.03",
+      "child_id": "A14.03.02",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.03",
+        "A14.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "A",
+      "parent_id": "A14.03",
+      "child_id": "A14.03.03",
+      "ancestor_path": [
+        "A-ROOT",
+        "A14",
+        "A14.03",
+        "A14.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E00",
+      "ancestor_path": [
+        "E-ROOT",
+        "E00"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E00",
+      "child_id": "E00.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E00",
+        "E00.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E00.01",
+      "child_id": "E00.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E00",
+        "E00.01",
+        "E00.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E00.01",
+      "child_id": "E00.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E00",
+        "E00.01",
+        "E00.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E00.01",
+      "child_id": "E00.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E00",
+        "E00.01",
+        "E00.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01",
+      "child_id": "E01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.01",
+      "child_id": "E01.01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.01",
+        "E01.01.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.01",
+      "child_id": "E01.01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.01",
+        "E01.01.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.01",
+      "child_id": "E01.01.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.01",
+        "E01.01.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01",
+      "child_id": "E01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.02",
+      "child_id": "E01.01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.02",
+        "E01.01.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.02",
+      "child_id": "E01.01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.02",
+        "E01.01.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.02",
+      "child_id": "E01.01.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.02",
+        "E01.01.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01",
+      "child_id": "E01.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.03",
+      "child_id": "E01.01.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.03",
+        "E01.01.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.03",
+      "child_id": "E01.01.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.03",
+        "E01.01.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.01.03",
+      "child_id": "E01.01.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.01",
+        "E01.01.03",
+        "E01.01.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02",
+      "child_id": "E01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.01",
+      "child_id": "E01.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01",
+        "E01.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.01",
+      "child_id": "E01.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01",
+        "E01.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.01",
+      "child_id": "E01.02.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01",
+        "E01.02.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.01",
+      "child_id": "E01.02.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01",
+        "E01.02.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.01",
+      "child_id": "E01.02.01.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.01",
+        "E01.02.01.05"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02",
+      "child_id": "E01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.02",
+      "child_id": "E01.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.02",
+        "E01.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.02",
+      "child_id": "E01.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.02",
+        "E01.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.02.02",
+      "child_id": "E01.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.02",
+        "E01.02.02",
+        "E01.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03",
+      "child_id": "E01.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.01",
+      "child_id": "E01.03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.01",
+        "E01.03.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.01",
+      "child_id": "E01.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.01",
+        "E01.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.01",
+      "child_id": "E01.03.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.01",
+        "E01.03.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03",
+      "child_id": "E01.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.02",
+      "child_id": "E01.03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.02",
+        "E01.03.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.02",
+      "child_id": "E01.03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.02",
+        "E01.03.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.02",
+      "child_id": "E01.03.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.02",
+        "E01.03.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03.02",
+      "child_id": "E01.03.02.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.02",
+        "E01.03.02.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.03",
+      "child_id": "E01.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.03",
+        "E01.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.04",
+      "child_id": "E01.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.04",
+        "E01.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.04.01",
+      "child_id": "E01.04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.04",
+        "E01.04.01",
+        "E01.04.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.04.01",
+      "child_id": "E01.04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.04",
+        "E01.04.01",
+        "E01.04.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.04",
+      "child_id": "E01.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.04",
+        "E01.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05",
+      "child_id": "E01.05.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.01",
+      "child_id": "E01.05.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.01",
+        "E01.05.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.01",
+      "child_id": "E01.05.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.01",
+        "E01.05.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.01",
+      "child_id": "E01.05.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.01",
+        "E01.05.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05",
+      "child_id": "E01.05.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.02",
+      "child_id": "E01.05.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.05.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.02",
+      "child_id": "E01.05.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.05.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.02",
+      "child_id": "E01.05.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.05.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.02",
+      "child_id": "E01.05.02.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.05.02.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05.02",
+      "child_id": "E01.05.02.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.05.02.05"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.05",
+      "child_id": "E01.05.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.05",
+        "E01.05.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.06",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06",
+      "child_id": "E01.06.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.01",
+      "child_id": "E01.06.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.01",
+        "E01.06.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.01",
+      "child_id": "E01.06.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.01",
+        "E01.06.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.01",
+      "child_id": "E01.06.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.01",
+        "E01.06.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.01",
+      "child_id": "E01.06.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.01",
+        "E01.06.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06",
+      "child_id": "E01.06.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.02",
+      "child_id": "E01.06.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.02",
+        "E01.06.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.02",
+      "child_id": "E01.06.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.02",
+        "E01.06.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.06.02",
+      "child_id": "E01.06.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.06",
+        "E01.06.02",
+        "E01.06.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.07",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07",
+      "child_id": "E01.07.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.01",
+      "child_id": "E01.07.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.01",
+        "E01.07.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.01",
+      "child_id": "E01.07.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.01",
+        "E01.07.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.01",
+      "child_id": "E01.07.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.01",
+        "E01.07.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.01",
+      "child_id": "E01.07.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.01",
+        "E01.07.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07",
+      "child_id": "E01.07.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.02",
+      "child_id": "E01.07.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.02",
+        "E01.07.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.02",
+      "child_id": "E01.07.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.02",
+        "E01.07.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07",
+      "child_id": "E01.07.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.03",
+      "child_id": "E01.07.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.03",
+        "E01.07.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.03",
+      "child_id": "E01.07.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.03",
+        "E01.07.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.03",
+      "child_id": "E01.07.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.03",
+        "E01.07.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07",
+      "child_id": "E01.07.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.04",
+      "child_id": "E01.07.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.04",
+        "E01.07.04.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.04",
+      "child_id": "E01.07.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.04",
+        "E01.07.04.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.04",
+      "child_id": "E01.07.04.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.04",
+        "E01.07.04.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07",
+      "child_id": "E01.07.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.05"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.05",
+      "child_id": "E01.07.05.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.05",
+        "E01.07.05.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.07.05",
+      "child_id": "E01.07.05.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.07",
+        "E01.07.05",
+        "E01.07.05.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.08",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08",
+      "child_id": "E01.08.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.01",
+      "child_id": "E01.08.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.01",
+        "E01.08.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.01",
+      "child_id": "E01.08.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.01",
+        "E01.08.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.01",
+      "child_id": "E01.08.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.01",
+        "E01.08.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08",
+      "child_id": "E01.08.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.02",
+      "child_id": "E01.08.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.02",
+        "E01.08.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.02",
+      "child_id": "E01.08.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.02",
+        "E01.08.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.08.02",
+      "child_id": "E01.08.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.08",
+        "E01.08.02",
+        "E01.08.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.09",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09",
+      "child_id": "E01.09.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.01",
+      "child_id": "E01.09.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.01",
+        "E01.09.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.01",
+      "child_id": "E01.09.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.01",
+        "E01.09.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.01",
+      "child_id": "E01.09.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.01",
+        "E01.09.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09",
+      "child_id": "E01.09.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.02",
+      "child_id": "E01.09.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.02",
+        "E01.09.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.02",
+      "child_id": "E01.09.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.02",
+        "E01.09.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.02",
+      "child_id": "E01.09.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.02",
+        "E01.09.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09",
+      "child_id": "E01.09.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.03",
+      "child_id": "E01.09.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.03",
+        "E01.09.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.03",
+      "child_id": "E01.09.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.03",
+        "E01.09.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.09.03",
+      "child_id": "E01.09.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.09",
+        "E01.09.03",
+        "E01.09.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.10",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10",
+      "child_id": "E01.10.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.01",
+      "child_id": "E01.10.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.01",
+        "E01.10.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.01",
+      "child_id": "E01.10.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.01",
+        "E01.10.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.01",
+      "child_id": "E01.10.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.01",
+        "E01.10.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10",
+      "child_id": "E01.10.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.02",
+      "child_id": "E01.10.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.02",
+        "E01.10.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.02",
+      "child_id": "E01.10.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.02",
+        "E01.10.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10",
+      "child_id": "E01.10.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.03",
+      "child_id": "E01.10.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.03",
+        "E01.10.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.03",
+      "child_id": "E01.10.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.03",
+        "E01.10.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01.10.03",
+      "child_id": "E01.10.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.10",
+        "E01.10.03",
+        "E01.10.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E01",
+      "child_id": "E01.11",
+      "ancestor_path": [
+        "E-ROOT",
+        "E01",
+        "E01.11"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E02",
+      "child_id": "E02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01",
+      "child_id": "E02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.01",
+      "child_id": "E02.01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.01",
+        "E02.01.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.01",
+      "child_id": "E02.01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.01",
+        "E02.01.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.01",
+      "child_id": "E02.01.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.01",
+        "E02.01.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01",
+      "child_id": "E02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.02",
+      "child_id": "E02.01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.02",
+        "E02.01.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.02",
+      "child_id": "E02.01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.02",
+        "E02.01.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.02",
+      "child_id": "E02.01.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.02",
+        "E02.01.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.01.02",
+      "child_id": "E02.01.02.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.01",
+        "E02.01.02",
+        "E02.01.02.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02",
+      "child_id": "E02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02",
+      "child_id": "E02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.01",
+      "child_id": "E02.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.01",
+        "E02.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.01",
+      "child_id": "E02.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.01",
+        "E02.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.01",
+      "child_id": "E02.02.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.01",
+        "E02.02.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02",
+      "child_id": "E02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.02",
+      "child_id": "E02.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.02",
+        "E02.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.02",
+      "child_id": "E02.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.02",
+        "E02.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.02.02",
+      "child_id": "E02.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.02",
+        "E02.02.02",
+        "E02.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02",
+      "child_id": "E02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03",
+      "child_id": "E02.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.01",
+      "child_id": "E02.03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.01",
+        "E02.03.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.01",
+      "child_id": "E02.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.01",
+        "E02.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.01",
+      "child_id": "E02.03.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.01",
+        "E02.03.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.01",
+      "child_id": "E02.03.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.01",
+        "E02.03.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03",
+      "child_id": "E02.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.02",
+      "child_id": "E02.03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.02",
+        "E02.03.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.02",
+      "child_id": "E02.03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.02",
+        "E02.03.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E02.03.02",
+      "child_id": "E02.03.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E02",
+        "E02.03",
+        "E02.03.02",
+        "E02.03.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E03",
+      "child_id": "E03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01",
+      "child_id": "E03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.01",
+      "child_id": "E03.01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.01",
+        "E03.01.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.01",
+      "child_id": "E03.01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.01",
+        "E03.01.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.01",
+      "child_id": "E03.01.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.01",
+        "E03.01.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01",
+      "child_id": "E03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.02",
+      "child_id": "E03.01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.02",
+        "E03.01.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.02",
+      "child_id": "E03.01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.02",
+        "E03.01.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.02",
+      "child_id": "E03.01.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.02",
+        "E03.01.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01",
+      "child_id": "E03.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.03",
+      "child_id": "E03.01.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.03",
+        "E03.01.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.03",
+      "child_id": "E03.01.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.03",
+        "E03.01.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.01.03",
+      "child_id": "E03.01.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.01",
+        "E03.01.03",
+        "E03.01.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03",
+      "child_id": "E03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02",
+      "child_id": "E03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.05"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.06",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.06"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.01",
+      "child_id": "E03.02.01.07",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.01",
+        "E03.02.01.07"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02",
+      "child_id": "E03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.02",
+      "child_id": "E03.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.02",
+        "E03.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.02",
+      "child_id": "E03.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.02",
+        "E03.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.02",
+      "child_id": "E03.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.02",
+        "E03.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02",
+      "child_id": "E03.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.03",
+      "child_id": "E03.02.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.03",
+        "E03.02.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.03",
+      "child_id": "E03.02.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.03",
+        "E03.02.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.03",
+      "child_id": "E03.02.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.03",
+        "E03.02.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02",
+      "child_id": "E03.02.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.04",
+      "child_id": "E03.02.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.04",
+        "E03.02.04.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.04",
+      "child_id": "E03.02.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.04",
+        "E03.02.04.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.04",
+      "child_id": "E03.02.04.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.04",
+        "E03.02.04.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.02.04",
+      "child_id": "E03.02.04.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.02",
+        "E03.02.04",
+        "E03.02.04.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03",
+      "child_id": "E03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03",
+      "child_id": "E03.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.01",
+      "child_id": "E03.03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.01",
+        "E03.03.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.01",
+      "child_id": "E03.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.01",
+        "E03.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.01",
+      "child_id": "E03.03.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.01",
+        "E03.03.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03",
+      "child_id": "E03.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.02",
+      "child_id": "E03.03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.02",
+        "E03.03.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.02",
+      "child_id": "E03.03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.02",
+        "E03.03.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.02",
+      "child_id": "E03.03.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.02",
+        "E03.03.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03",
+      "child_id": "E03.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.03",
+      "child_id": "E03.03.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.03",
+        "E03.03.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.03",
+      "child_id": "E03.03.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.03",
+        "E03.03.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03.03",
+      "child_id": "E03.03.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.03",
+        "E03.03.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.03",
+      "child_id": "E03.03.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.03",
+        "E03.03.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03",
+      "child_id": "E03.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04",
+      "child_id": "E03.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.01",
+      "child_id": "E03.04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.01",
+        "E03.04.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.01",
+      "child_id": "E03.04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.01",
+        "E03.04.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.01",
+      "child_id": "E03.04.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.01",
+        "E03.04.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04",
+      "child_id": "E03.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.02",
+      "child_id": "E03.04.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.02",
+        "E03.04.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.02",
+      "child_id": "E03.04.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.02",
+        "E03.04.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.02",
+      "child_id": "E03.04.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.02",
+        "E03.04.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04",
+      "child_id": "E03.04.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.03",
+      "child_id": "E03.04.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.03",
+        "E03.04.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.03",
+      "child_id": "E03.04.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.03",
+        "E03.04.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.03",
+      "child_id": "E03.04.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.03",
+        "E03.04.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04",
+      "child_id": "E03.04.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.04"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.04",
+      "child_id": "E03.04.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.04",
+        "E03.04.04.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.04",
+      "child_id": "E03.04.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.04",
+        "E03.04.04.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.04.04",
+      "child_id": "E03.04.04.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.04",
+        "E03.04.04",
+        "E03.04.04.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03",
+      "child_id": "E03.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05",
+      "child_id": "E03.05.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05.01",
+      "child_id": "E03.05.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.01",
+        "E03.05.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05.01",
+      "child_id": "E03.05.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.01",
+        "E03.05.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05",
+      "child_id": "E03.05.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05.02",
+      "child_id": "E03.05.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.02",
+        "E03.05.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E03.05.02",
+      "child_id": "E03.05.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E03",
+        "E03.05",
+        "E03.05.02",
+        "E03.05.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01",
+      "child_id": "E04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01.01",
+      "child_id": "E04.01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.01",
+        "E04.01.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01.01",
+      "child_id": "E04.01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.01",
+        "E04.01.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01.01",
+      "child_id": "E04.01.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.01",
+        "E04.01.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01",
+      "child_id": "E04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01.02",
+      "child_id": "E04.01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.02",
+        "E04.01.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.01.02",
+      "child_id": "E04.01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.01",
+        "E04.01.02",
+        "E04.01.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02",
+      "child_id": "E04.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.01",
+      "child_id": "E04.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.01",
+        "E04.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.01",
+      "child_id": "E04.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.01",
+        "E04.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.01",
+      "child_id": "E04.02.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.01",
+        "E04.02.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.01",
+      "child_id": "E04.02.01.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.01",
+        "E04.02.01.04"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02",
+      "child_id": "E04.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.02",
+      "child_id": "E04.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.02",
+        "E04.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.02",
+      "child_id": "E04.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.02",
+        "E04.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.02.02",
+      "child_id": "E04.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.02",
+        "E04.02.02",
+        "E04.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03",
+      "child_id": "E04.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.01",
+      "child_id": "E04.03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.01",
+        "E04.03.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.01",
+      "child_id": "E04.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.01",
+        "E04.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03",
+      "child_id": "E04.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.02",
+      "child_id": "E04.03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.02",
+        "E04.03.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.02",
+      "child_id": "E04.03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.02",
+        "E04.03.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03",
+      "child_id": "E04.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.03",
+      "child_id": "E04.03.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.03",
+        "E04.03.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.03.03",
+      "child_id": "E04.03.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.03",
+        "E04.03.03",
+        "E04.03.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.04",
+      "child_id": "E04.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.04",
+        "E04.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.04.01",
+      "child_id": "E04.04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.04",
+        "E04.04.01",
+        "E04.04.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.04.01",
+      "child_id": "E04.04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.04",
+        "E04.04.01",
+        "E04.04.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.04",
+      "child_id": "E04.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.04",
+        "E04.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.05"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.05",
+      "child_id": "E04.05.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.05",
+        "E04.05.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.05.01",
+      "child_id": "E04.05.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.05",
+        "E04.05.01",
+        "E04.05.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.05.01",
+      "child_id": "E04.05.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.05",
+        "E04.05.01",
+        "E04.05.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.05",
+      "child_id": "E04.05.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.05",
+        "E04.05.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04",
+      "child_id": "E04.06",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06",
+      "child_id": "E04.06.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.01",
+      "child_id": "E04.06.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.01",
+        "E04.06.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.01",
+      "child_id": "E04.06.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.01",
+        "E04.06.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.01",
+      "child_id": "E04.06.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.01",
+        "E04.06.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06",
+      "child_id": "E04.06.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.02",
+      "child_id": "E04.06.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.02",
+        "E04.06.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.02",
+      "child_id": "E04.06.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.02",
+        "E04.06.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.02",
+      "child_id": "E04.06.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.02",
+        "E04.06.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06",
+      "child_id": "E04.06.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.03",
+      "child_id": "E04.06.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.03",
+        "E04.06.03.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.03",
+      "child_id": "E04.06.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.03",
+        "E04.06.03.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E04.06.03",
+      "child_id": "E04.06.03.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E04",
+        "E04.06",
+        "E04.06.03",
+        "E04.06.03.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E05",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E05",
+      "child_id": "E05.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.01",
+      "child_id": "E05.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.01",
+        "E05.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.01",
+      "child_id": "E05.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.01",
+        "E05.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05",
+      "child_id": "E05.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02",
+      "child_id": "E05.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02.01",
+      "child_id": "E05.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.01",
+        "E05.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02.01",
+      "child_id": "E05.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.01",
+        "E05.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02",
+      "child_id": "E05.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02.02",
+      "child_id": "E05.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.02",
+        "E05.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02.02",
+      "child_id": "E05.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.02",
+        "E05.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02.02",
+      "child_id": "E05.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.02",
+        "E05.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.02",
+      "child_id": "E05.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.02",
+        "E05.02.03"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05",
+      "child_id": "E05.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.03",
+      "child_id": "E05.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.03",
+        "E05.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.03.01",
+      "child_id": "E05.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.03",
+        "E05.03.01",
+        "E05.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.03",
+      "child_id": "E05.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.03",
+        "E05.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05",
+      "child_id": "E05.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.04",
+      "child_id": "E05.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04",
+        "E05.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.04.01",
+      "child_id": "E05.04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04",
+        "E05.04.01",
+        "E05.04.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.04.01",
+      "child_id": "E05.04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04",
+        "E05.04.01",
+        "E05.04.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.04.01",
+      "child_id": "E05.04.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04",
+        "E05.04.01",
+        "E05.04.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E05.04",
+      "child_id": "E05.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E05",
+        "E05.04",
+        "E05.04.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E-ROOT",
+      "child_id": "E06",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06"
+      ],
+      "depth": 1
+    },
+    {
+      "track": "E",
+      "parent_id": "E06",
+      "child_id": "E06.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01",
+      "child_id": "E06.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01.01",
+      "child_id": "E06.01.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.01",
+        "E06.01.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01.01",
+      "child_id": "E06.01.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.01",
+        "E06.01.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01",
+      "child_id": "E06.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01.02",
+      "child_id": "E06.01.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.02",
+        "E06.01.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.01.02",
+      "child_id": "E06.01.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.01",
+        "E06.01.02",
+        "E06.01.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06",
+      "child_id": "E06.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02",
+      "child_id": "E06.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.01",
+      "child_id": "E06.02.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.01",
+        "E06.02.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.01",
+      "child_id": "E06.02.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.01",
+        "E06.02.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.01",
+      "child_id": "E06.02.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.01",
+        "E06.02.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02",
+      "child_id": "E06.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.02",
+      "child_id": "E06.02.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.02",
+        "E06.02.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.02",
+      "child_id": "E06.02.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.02",
+        "E06.02.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.02.02",
+      "child_id": "E06.02.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.02",
+        "E06.02.02",
+        "E06.02.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06",
+      "child_id": "E06.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03",
+      "child_id": "E06.03.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.01",
+      "child_id": "E06.03.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.01",
+        "E06.03.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.01",
+      "child_id": "E06.03.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.01",
+        "E06.03.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.01",
+      "child_id": "E06.03.01.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.01",
+        "E06.03.01.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03",
+      "child_id": "E06.03.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.02"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.02",
+      "child_id": "E06.03.02.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.02",
+        "E06.03.02.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.02",
+      "child_id": "E06.03.02.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.02",
+        "E06.03.02.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.03.02",
+      "child_id": "E06.03.02.03",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.03",
+        "E06.03.02",
+        "E06.03.02.03"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06",
+      "child_id": "E06.04",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.04"
+      ],
+      "depth": 2
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.04",
+      "child_id": "E06.04.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.04",
+        "E06.04.01"
+      ],
+      "depth": 3
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.04.01",
+      "child_id": "E06.04.01.01",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.04",
+        "E06.04.01",
+        "E06.04.01.01"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.04.01",
+      "child_id": "E06.04.01.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.04",
+        "E06.04.01",
+        "E06.04.01.02"
+      ],
+      "depth": 4
+    },
+    {
+      "track": "E",
+      "parent_id": "E06.04",
+      "child_id": "E06.04.02",
+      "ancestor_path": [
+        "E-ROOT",
+        "E06",
+        "E06.04",
+        "E06.04.02"
+      ],
+      "depth": 3
+    }
+  ]
+}

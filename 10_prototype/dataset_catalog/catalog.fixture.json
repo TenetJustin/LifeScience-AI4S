@@ -1,0 +1,152 @@
+{
+  "schema_version": "catalog-fixture-1",
+  "snapshot": "catalog-demo-1",
+  "label": "LifeScience-AI4S 数据目录 · 合成演示夹具",
+  "synthetic": true,
+  "tracks": {
+    "A": {
+      "version": "A-demo.1",
+      "label": "A 轨 · 按科学主题演示",
+      "nodes": [
+        {"id": "a-ecology", "parent": null, "name": "生态主题", "code": "A-DEMO-01"},
+        {"id": "a-ecosystems", "parent": "a-ecology", "name": "生态系统观测", "code": "A-DEMO-01.01"},
+        {"id": "a-wetlands", "parent": "a-ecosystems", "name": "湿地地表变化", "code": "A-DEMO-01.01.01"},
+        {"id": "a-phenology", "parent": "a-ecosystems", "name": "植物季节变化", "code": "A-DEMO-01.01.02"},
+        {"id": "a-communities", "parent": "a-ecology", "name": "生态群落观测", "code": "A-DEMO-01.02"},
+        {"id": "a-birds", "parent": "a-communities", "name": "鸟类出现记录", "code": "A-DEMO-01.02.01"},
+        {"id": "a-literature", "parent": null, "name": "科研文献主题", "code": "A-DEMO-02"},
+        {"id": "a-literature-index", "parent": "a-literature", "name": "文献检索资料", "code": "A-DEMO-02.01"},
+        {"id": "a-paper-catalog", "parent": "a-literature-index", "name": "观测文献题录", "code": "A-DEMO-02.01.01"}
+      ]
+    },
+    "E": {
+      "version": "E-demo.1",
+      "label": "E 轨 · 按资料形成方式演示",
+      "nodes": [
+        {"id": "e-observation", "parent": null, "name": "自然观测资料", "code": "E-DEMO-01"},
+        {"id": "e-remote", "parent": "e-observation", "name": "遥感观测", "code": "E-DEMO-01.01"},
+        {"id": "e-cover-grid", "parent": "e-remote", "name": "地表覆盖格网", "code": "E-DEMO-01.01.01"},
+        {"id": "e-field", "parent": "e-observation", "name": "地面记录", "code": "E-DEMO-01.02"},
+        {"id": "e-visit-series", "parent": "e-field", "name": "重复巡访记录", "code": "E-DEMO-01.02.01"},
+        {"id": "e-support", "parent": null, "name": "科研支撑资料", "code": "E-DEMO-02"},
+        {"id": "e-index", "parent": "e-support", "name": "证据检索", "code": "E-DEMO-02.01"},
+        {"id": "e-biblio", "parent": "e-index", "name": "书目元数据", "code": "E-DEMO-02.01.01"}
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "DEMO-WETLAND-2024",
+      "asset_id": "DEMO-WETLAND",
+      "release": "2024-demo.2",
+      "previous_release": "2023-demo.1",
+      "title": "合成示例 · 河口湿地地表覆盖格网 2024",
+      "summary": "演示同一概念资产的第二次发行。记录模拟的表层水域、泥滩与湿地植被类别，增加格网质量标记。仅有目录字段。",
+      "format": "GeoTIFF",
+      "visibility": "public",
+      "classification": {"A": "a-wetlands", "E": "e-cover-grid"},
+      "evidence": [
+        {"label": "合成发行说明", "locator": "/records/0/summary", "note": "说明本夹具的版本变更与格网内容边界。"},
+        {"label": "合成前版号", "locator": "/records/1/release", "note": "前一发行属于相同的合成资产。"}
+      ],
+      "relations": [
+        {"kind": "supersedes", "target": "DEMO-WETLAND-2023"},
+        {"kind": "derived_from", "target": "DEMO-TIDAL-COVER"}
+      ]
+    },
+    {
+      "id": "DEMO-WETLAND-2023",
+      "asset_id": "DEMO-WETLAND",
+      "release": "2023-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 河口湿地地表覆盖格网 2023",
+      "summary": "演示河口湿地地表覆盖概念资产的首次发行。类别字段采用简化示例，未登记质量标记。",
+      "format": "GeoTIFF",
+      "visibility": "public",
+      "classification": {"A": "a-wetlands", "E": "e-cover-grid"},
+      "evidence": [
+        {"label": "合成初版说明", "locator": "/records/1/summary", "note": "初版无上级发行。"}
+      ],
+      "relations": []
+    },
+    {
+      "id": "DEMO-TIDAL-COVER",
+      "asset_id": "DEMO-TIDAL-SOURCE",
+      "release": "2024-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 潮滩岸线覆盖格网",
+      "summary": "抽象出覆盖类别与格网空间单元，用于演示派生资料指向虚构上游输入。只登记 E 轨示例路径。",
+      "format": "GeoTIFF",
+      "visibility": "public",
+      "classification": {"E": "e-cover-grid"},
+      "evidence": [
+        {"label": "合成观测说明", "locator": "/records/2/summary", "note": "目录中的上游资料范围，夹具不包含影像。"}
+      ],
+      "relations": []
+    },
+    {
+      "id": "DEMO-PHENOLOGY",
+      "asset_id": "DEMO-PHENOLOGY",
+      "release": "2025-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 林缘展叶物候巡访",
+      "summary": "模拟在同一植被样方反复评估展叶阶段的目录描述。表格样式包含样方、日期、巡访次数与阶段字段。",
+      "format": "CSV",
+      "visibility": "public",
+      "classification": {"A": "a-phenology", "E": "e-visit-series"},
+      "evidence": [
+        {"label": "合成观测单位", "locator": "/records/3/summary", "note": "观测单位为样方的一次巡访，夹具不包含观测行。"}
+      ],
+      "relations": []
+    },
+    {
+      "id": "DEMO-BIRD-VISITS",
+      "asset_id": "DEMO-BIRD-VISITS",
+      "release": "2025-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 湖滨鸟类出现巡访",
+      "summary": "演示以巡访事件登记鸟类出现的目录。条目解释出现记录和采样努力，未报告真实地点、物种或数量。",
+      "format": "CSV",
+      "visibility": "public",
+      "classification": {"A": "a-birds", "E": "e-visit-series"},
+      "evidence": [
+        {"label": "合成内容说明", "locator": "/records/4/summary", "note": "用于演示不同科学主题使用同一种资料结构。"}
+      ],
+      "relations": []
+    },
+    {
+      "id": "DEMO-ECO-BIBLIO",
+      "asset_id": "DEMO-ECO-BIBLIO",
+      "release": "2025-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 湿地与物候观测题录",
+      "summary": "虚构的书目目录示例，字段包含题名、年份、观测主题与关联的目录记录。夹具不包含真实论文或正文。",
+      "format": "JSONL",
+      "visibility": "public",
+      "classification": {"A": "a-paper-catalog", "E": "e-biblio"},
+      "evidence": [
+        {"label": "合成题录内容", "locator": "/records/5/summary", "note": "用于演示题录与观测资料之间可区分的内容角色。"},
+        {"label": "合成关联对象", "locator": "/records/3/title", "note": "当前目录中的演示关联记录标题。"}
+      ],
+      "relations": [
+        {"kind": "describes", "target": "DEMO-PHENOLOGY"},
+        {"kind": "references", "target": "DEMO-WETLAND-2024"}
+      ]
+    },
+    {
+      "id": "DEMO-INDEX-PENDING",
+      "asset_id": "DEMO-INDEX-PENDING",
+      "release": "2025-demo.1",
+      "previous_release": null,
+      "title": "合成示例 · 沉积物观测文献待归类条目",
+      "summary": "演示只有题名与主题说明的待编目资料。交付内容边界未明确，A、E 两轨均保留未归类状态。可按沉积物观测文献检索。",
+      "format": "JSON",
+      "visibility": "public",
+      "classification": {},
+      "evidence": [
+        {"label": "合成待归类说明", "locator": "/records/6/summary", "note": "夹具为未分类状态保留可搜索的题名与说明。"}
+      ],
+      "relations": [{"kind": "references", "target": "DEMO-ECO-BIBLIO"}]
+    }
+  ]
+}

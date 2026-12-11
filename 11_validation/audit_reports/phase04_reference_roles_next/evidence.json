@@ -1,0 +1,124 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "task": "04.15",
+  "article": {
+    "doi": "10.1038/s41597-022-01307-4",
+    "xml_id": "PMC9184477.1",
+    "published": "2022-06-09",
+    "publisher": "Scientific Data"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.nature.com/articles/s41597-022-01307-4",
+      "status": 200,
+      "observed_at": "2026-12-11T08:32:40+08:00",
+      "bytes": 415383,
+      "sha256": "f599bddd491b01bef1381368e347b699c751c3ab293e59e88053a56d2af6761d",
+      "cache_name": "phase04_reference_roles_dynamic_nature.html"
+    },
+    {
+      "id": "publisher_archive",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9184477/fullTextXML",
+      "status": 200,
+      "observed_at": "2026-12-11T08:31:52+08:00",
+      "bytes": 136744,
+      "sha256": "8a200b21186c03058c91bc8be9a6ed3efe8f6f56ae19b81d8f7c83fa6c203911",
+      "cache_name": "phase04_reference_roles_dynamic_fulltext.xml"
+    },
+    {
+      "id": "catalog",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1?hl=en",
+      "status": 200,
+      "observed_at": "2026-12-11T08:31:37+08:00",
+      "bytes": 136761,
+      "sha256": "fedf7295c0dfec02c2c00978566c7fd508ad8d08a709ab1cd11e0b552866b263",
+      "cache_name": "phase04_reference_roles_dynamic_catalog_alt.html"
+    },
+    {
+      "id": "training_registry",
+      "url": "https://api.datacite.org/dois/10.1594/pangaea.933475",
+      "status": 200,
+      "observed_at": "2026-12-11T08:32:15+08:00",
+      "bytes": 14393,
+      "sha256": "4dc00f484edae4dff665d6d9a87eafbb03f95af4c9d117699477684f3fcd73e0",
+      "cache_name": "phase04_reference_roles_dynamic_pangaea.json"
+    },
+    {
+      "id": "test_archive",
+      "url": "https://zenodo.org/api/records/4766508",
+      "status": 200,
+      "observed_at": "2026-12-11T08:32:15+08:00",
+      "bytes": 6244,
+      "sha256": "233e8fd70f89d4ec2e90eb326e710dd1ee965517fe785334d6d1ad9fa2e21087",
+      "cache_name": "phase04_reference_roles_dynamic_zenodo.json"
+    },
+    {
+      "id": "test_registry",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.4766508",
+      "status": 200,
+      "observed_at": "2026-12-11T08:32:15+08:00",
+      "bytes": 13986,
+      "sha256": "eb4fbd3ad501e9b40d22cd1303ee33e5af428d03f4e849bb410b453c5427eb7c",
+      "cache_name": "phase04_reference_roles_dynamic_testdoi.json"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-022-01307-4",
+      "status": 429,
+      "bytes": 0,
+      "alternative": [
+        "publisher",
+        "publisher_archive"
+      ]
+    }
+  ],
+  "reference_roles": {
+    "input_reflectance_for_annotation": "Sentinel-2 Level 2 A Surface Reflectance",
+    "input_reflectance_for_model": "Sentinel-2 Level 1 C Top of Atmosphere",
+    "test_reference": "expert consensus",
+    "test_tiles": 409,
+    "training_holdout": {
+      "image": true,
+      "other_images_same_locations": true,
+      "external_independent_replication_verified": false
+    },
+    "author_model_to_consensus_pct": "73.8",
+    "author_non_expert_to_consensus_pct": "77.8",
+    "consensus_operational_definition_fully_reconciled": false,
+    "catalog": {
+      "id": "GOOGLE/DYNAMICWORLD/V1",
+      "per_scene": true,
+      "classes": 9,
+      "per_image_version_fields": [
+        "dynamicworld_algorithm_version",
+        "qa_algorithm_version"
+      ],
+      "paper_exact_per_image_algorithm_and_qa_revisions_verified": false
+    },
+    "annual_comparator": {
+      "name": "ESA CGLS ProbaV 2019",
+      "native_resolution_m": 100,
+      "model_resolution_m": 10,
+      "same_examples": 409,
+      "agreement_pct": "66.3",
+      "identical_observation_window": false
+    },
+    "confusion_matrix_scope": "validation tile comparison, not design-based population accuracy",
+    "arbitrary_temporal_aggregate_accuracy_verified": false
+  },
+  "releases": {
+    "training": {
+      "doi": "10.1594/pangaea.933475",
+      "version": null,
+      "license": "cc-by-4.0"
+    },
+    "test": {
+      "doi": "10.5281/zenodo.4766508",
+      "concept_doi": "10.5281/zenodo.4766450",
+      "version": "v2",
+      "license": "cc-by-4.0"
+    }
+  }
+}

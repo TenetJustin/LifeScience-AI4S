@@ -1,0 +1,349 @@
+{
+  "master_task": "14.15",
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "review_recommendation": "partial_representative_audit",
+  "sample": "有目的选取证据边界较明显的自然生态、环境预测和 A/E 候选共九条。按已登记范围逐项复核，无随机或全库分母。",
+  "field_origins": {
+    "source_fact": "有固定来源支撑的可核查值，保留题录或直接观测的独立角色",
+    "author_judgment": "发布者或具名作者陈述及解释，只在方法和范围内引用",
+    "model_estimate": "模拟、再分析及模型推算，有条件及不确定性",
+    "project_candidate": "项目或 AI 的候选分类、解释或拟用途，保持研究状态",
+    "unknown": "缺失、受限、未核验、无法判断或不适用等按原因保留"
+  },
+  "structured_source_artifacts": {
+    "wc_receipts": {
+      "path": "11_validation/asset_pilot_precheck/live_receipts.json",
+      "sha256": "dd4e7db5503396041c6333aad4475143b5d8017284e61cb49c4338269dc99669"
+    },
+    "wc_tile": {
+      "path": "11_validation/asset_pilot_precheck/worldcover.json",
+      "sha256": "deff30523e4e1dd31ed21d5e0b6ef1bc3a1fb1547e3d059169039111160fbd74"
+    },
+    "wc_claims": {
+      "path": "11_validation/asset_review_batch2/case_decisions.json",
+      "sha256": "0c3c358c98912d0ec498c96542dcd95d5e99736fdb2faf29135188981f905d1a"
+    },
+    "wc_reference": {
+      "path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+      "sha256": "79536e28e3542f19416cae251e597481d77a7859516e0e95d239d27d59c831d2"
+    },
+    "simulation": {
+      "path": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+      "sha256": "4e722a3ab8f1bcca6a6b8841a15ca972748c77cf2bf675c6ed7ecdd36c674d43"
+    },
+    "gencast": {
+      "path": "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+      "sha256": "bfd1b2e68f5448069e7157aef06e927e6469c94e77eb58c717b50332fc722fb2"
+    },
+    "formica": {
+      "path": "11_validation/audit_reports/researcher_data_discovery_next/discovery_workflow.json",
+      "sha256": "f3ab8ea13ff8f5a59867204693b40ebcb067d50057639ac665f3c0b5a2161222"
+    },
+    "crosswalk": {
+      "path": "02_taxonomy/science_review/g2_batch11/review.json",
+      "sha256": "b2b3b90fd8b0d1e12f67a2e7f6d4c38024e34da7c33ffd4ccfea880e0018162c"
+    },
+    "crosswalk_sources": {
+      "path": "02_taxonomy/science_review/g2_batch11/source_receipts.json",
+      "sha256": "4ba89f966dc1534f83c4c7e1d35eabae79d75bdb78927d457d1403f772b41c36"
+    }
+  },
+  "original_bytes_rechecked_from_prior_cache": [
+    {
+      "receipt_index": "gencast",
+      "source_id": "GENCAST",
+      "file_name": "gencast_nature.html",
+      "url": "https://www.nature.com/articles/s41586-024-08252-9",
+      "bytes": 505783,
+      "sha256": "2600c34bcc57466728f4b2acd41bf2372a2f8cf22141ae1729e4ec0d1e602608"
+    },
+    {
+      "receipt_index": "formica",
+      "source_id": "FORMICA-GBIF",
+      "file_name": "formica_gbif.json",
+      "url": "https://api.gbif.org/v1/dataset/93fb6063-1eb7-463b-abbb-95d828147d19",
+      "bytes": 15183,
+      "sha256": "2a21adf292a29c9fd5983d61f7634cc8b7bbbd741b7a6735e27e43a0a3495e5b"
+    },
+    {
+      "receipt_index": "formica",
+      "source_id": "FORMICA-DOI",
+      "file_name": "formica_datacite.json",
+      "url": "https://api.datacite.org/dois/10.15468/be9pwc",
+      "bytes": 14615,
+      "sha256": "92cc31f4e4316fe070b1885435b75bf7f59b6dac373456309bff3d76376b3531"
+    },
+    {
+      "receipt_index": "simulation",
+      "source_id": "ERA5-PRODUCT",
+      "file_name": "era5_cds.html",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "bytes": 433522,
+      "sha256": "087b853ccb1d948e8f21b9636dae0de8f88a8e4a1d8ec783f07791a11e5b772f"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F01",
+      "classification": "source_fact",
+      "scope": "published_registration",
+      "version": "10.5281/zenodo.7254221 / v200",
+      "statement": "两套 release 元数据公开登记 WorldCover v200，时间与身份按接收报告解释。",
+      "limit": "声明范围为对应发行的题录与许可字段。所涉具体资产与使用权限仍按相关任务。",
+      "field_checks": [
+        {
+          "ref": "wc_receipts",
+          "pointer": "/datacite/doi",
+          "check": "equal",
+          "value": "10.5281/zenodo.7254221"
+        },
+        {
+          "ref": "wc_receipts",
+          "pointer": "/datacite/release",
+          "check": "equal",
+          "value": "v200"
+        },
+        {
+          "ref": "wc_receipts",
+          "pointer": "/zenodo/record_id",
+          "check": "equal",
+          "value": 7254221
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "classification": "source_fact",
+      "scope": "object_head_only",
+      "version": "v200 / N00E006",
+      "statement": "历史 HEAD 返回 HTTP 200 和 2,552,807 字节的 Content-Length。",
+      "limit": "响应头不代证载荷内容、独立 SHA-256、格点质量、权利或适用性。",
+      "field_checks": [
+        {
+          "ref": "wc_receipts",
+          "pointer": "/object_head/method",
+          "check": "equal",
+          "value": "HEAD"
+        },
+        {
+          "ref": "wc_receipts",
+          "pointer": "/object_head/status",
+          "check": "equal",
+          "value": 200
+        },
+        {
+          "ref": "wc_receipts",
+          "pointer": "/object_head/content_length",
+          "check": "equal",
+          "value": "2552807"
+        },
+        {
+          "ref": "wc_tile",
+          "pointer": "/payload_fetched",
+          "check": "equal",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "classification": "model_estimate",
+      "scope": "product_method_metadata",
+      "version": "v200 / N00E006",
+      "statement": "WorldCover Map 组件的内容来自模型分类预测并经专家规则融合。",
+      "limit": "产品结果的生成角色明确，具体像元未核，输入质量或分类预测均不可直接当作独立实地调查。",
+      "field_checks": [
+        {
+          "ref": "wc_tile",
+          "pointer": "/object/role",
+          "check": "equal",
+          "value": "Map"
+        },
+        {
+          "ref": "wc_claims",
+          "pointer": "/cases/1/case_id",
+          "check": "equal",
+          "value": "P08A-09"
+        },
+        {
+          "ref": "wc_claims",
+          "pointer": "/cases/1/scientific_fields/map_role",
+          "check": "contains",
+          "value": "模型分类预测"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "classification": "unknown",
+      "scope": "independent_reference_for_tile",
+      "version": "v200 / N00E006",
+      "statement": "公开验证报告可解释评估方法。固定分片的独立参照发布、样本覆盖和可用性未核定。",
+      "limit": "本项目的待证不意味着不存在验证记录，也不意味发布方报告的所有结果失效。",
+      "field_checks": [
+        {
+          "ref": "wc_reference",
+          "pointer": "/candidate/reference_release_id",
+          "check": "equal",
+          "value": null
+        },
+        {
+          "ref": "wc_reference",
+          "pointer": "/candidate/distribution/exact_asset_locator",
+          "check": "equal",
+          "value": null
+        },
+        {
+          "ref": "wc_reference",
+          "pointer": "/candidate/decision",
+          "check": "equal",
+          "value": "method_evidence_only"
+        },
+        {
+          "ref": "wc_reference",
+          "pointer": "/g3_accepted",
+          "check": "equal",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "classification": "model_estimate",
+      "scope": "assimilation_method",
+      "version": "10.24381/cds.adbb2d47",
+      "statement": "ERA5 是同化观测与模型所得的历史状态估计。",
+      "limit": "官网方法说明可以确定该角色，具体产品对象及数值未取得，直接站点观测证据另存。",
+      "field_checks": [
+        {
+          "ref": "simulation",
+          "pointer": "/findings/0/classification_value",
+          "check": "equal",
+          "value": "observation_assimilated_state"
+        },
+        {
+          "ref": "simulation",
+          "pointer": "/findings/0/publication_identity/doi",
+          "check": "equal",
+          "value": "10.24381/cds.adbb2d47"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "classification": "author_judgment",
+      "scope": "paper_reported_validation",
+      "version": "10.1038/s41586-024-08252-9",
+      "statement": "GenCast 作者报告的 2019 测试用设置区分 ERA5 参照与对照系统的分析参考。",
+      "limit": "测试设计和结论归于论文。没有对本项目重新验证天气预测技能，也不能由文章记录推导所有候选资产准确率。",
+      "field_checks": [
+        {
+          "ref": "gencast",
+          "pointer": "/requirements_by_task/0/id",
+          "check": "equal",
+          "value": "GEN-CLIMATE-01"
+        },
+        {
+          "ref": "gencast",
+          "pointer": "/requirements_by_task/0/training_data_boundary",
+          "check": "contains",
+          "value": "2019 测试"
+        },
+        {
+          "ref": "gencast",
+          "pointer": "/requirements_by_task/0/validation_reference",
+          "check": "contains",
+          "value": "HRES-fc0"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "classification": "source_fact",
+      "scope": "two_namespace_catalogue_metadata",
+      "version": "GBIF version 1.6 / DOI 10.15468/be9pwc",
+      "statement": "FORMICA_VEG 登记可在 GBIF 见 1.6。同一 DOI 的 DataCite version 未填。",
+      "limit": "来源值差异保留。未验证实际分发文件、字段缺失率、数据对齐或下载许可。",
+      "field_checks": [
+        {
+          "ref": "formica",
+          "pointer": "/examples/1/reuse",
+          "check": "contains",
+          "value": "GBIF 标记 v1.6"
+        },
+        {
+          "ref": "formica",
+          "pointer": "/examples/1/reuse",
+          "check": "contains",
+          "value": "DataCite 版本字段未填"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "classification": "project_candidate",
+      "scope": "conditional_dual_track_mapping",
+      "version": "m1-draft.1 / row 54",
+      "statement": "EltonTraits 的 A05.02.01 与 E01.07.04.01 在同范围条件下仍为候选关系。",
+      "limit": "原件登记和该案例用途相符可支持待审定位，不扩大为科学等价或正式分类。",
+      "field_checks": [
+        {
+          "ref": "crosswalk",
+          "pointer": "/candidate_mappings/0/row",
+          "check": "equal",
+          "value": 54
+        },
+        {
+          "ref": "crosswalk",
+          "pointer": "/candidate_mappings/0/pair",
+          "check": "equal",
+          "value": [
+            "A05.02.01",
+            "E01.07.04.01"
+          ]
+        },
+        {
+          "ref": "crosswalk",
+          "pointer": "/candidate_mappings/0/status",
+          "check": "equal",
+          "value": "conditional_same_scope"
+        },
+        {
+          "ref": "crosswalk",
+          "pointer": "/formal_acceptance",
+          "check": "equal",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "classification": "unknown",
+      "scope": "mapping_state_unresolved",
+      "version": "m1-draft.1 / row 56",
+      "statement": "候选映射第 56 条状态为 null，保留待论证。",
+      "limit": "不能按零相似度、错误或可迁移等价自动编码。",
+      "field_checks": [
+        {
+          "ref": "crosswalk",
+          "pointer": "/candidate_mappings/1/row",
+          "check": "equal",
+          "value": 56
+        },
+        {
+          "ref": "crosswalk",
+          "pointer": "/candidate_mappings/1/status",
+          "check": "equal",
+          "value": null
+        },
+        {
+          "ref": "crosswalk",
+          "pointer": "/g2",
+          "check": "equal",
+          "value": "open"
+        }
+      ]
+    }
+  ],
+  "remaining": "正式确认集、双盲人工标注、全库误差和置信区间、真实资源或模型运行、项目正式关卡均未执行。"
+}

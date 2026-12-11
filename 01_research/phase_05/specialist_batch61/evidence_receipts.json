@@ -1,0 +1,133 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "sources": [
+    {
+      "source_id": "ENERGY-REPRO-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546330/",
+      "retrieved_at": "2026-12-10T21:13:30+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546330/",
+      "content_type": "text/html",
+      "bytes": 170779,
+      "sha256": "911a5b9eb4d6c0c220665df7cfb0097be0c6a9668b91e328df8c71774924971e",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "Obesity 30(9), 2022-08-03, doi:10.1002/oby.23476",
+      "access_scope": "从 PMC 实际取得正式发表全文的 HTML。限公开测量角色。"
+    },
+    {
+      "source_id": "ENERGY-FUEL-EXACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1016/j.metabol.2009.02.025",
+      "retrieved_at": "2026-12-10T21:13:30+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1016/j.metabol.2009.02.025",
+      "content_type": "application/json",
+      "bytes": 5919,
+      "sha256": "e6fe7bc35e4675feba96388d558418f91eeee98bb9a60616b733fdf274002b2e",
+      "extension": "html",
+      "publisher": "Elsevier",
+      "edition": "Metabolism 58(7):920–926, 2009-07, doi:10.1016/j.metabol.2009.02.025",
+      "access_scope": "Europe PMC 实际获取正式发表的原论文摘要。发表方原文未取得。"
+    },
+    {
+      "source_id": "GLAUCOMA-1982-EXACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1001/archopht.1982.01030030137016",
+      "retrieved_at": "2026-12-10T21:13:30+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1001/archopht.1982.01030030137016",
+      "content_type": "application/json",
+      "bytes": 4925,
+      "sha256": "31fd3a2429244a0984f32b1601558af08ad481865a760d2ca77e05b25eb9ef9a",
+      "extension": "html",
+      "publisher": "American Medical Association",
+      "edition": "Archives of Ophthalmology 100(1):135–146, 1982-01, doi:10.1001/archopht.1982.01030030137016",
+      "access_scope": "Europe PMC 实际取得正式摘要。期刊原文未取得。"
+    },
+    {
+      "source_id": "WBC-CYCLE-EXACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=DOI%3A10.1016/j.physbeh.2016.04.002",
+      "retrieved_at": "2026-12-10T21:15:27+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=DOI%3A10.1016/j.physbeh.2016.04.002",
+      "content_type": "application/json",
+      "bytes": 6463,
+      "sha256": "d9a9fa37b44c9f9f1ec149b6065e5834b4316c1ff3d544724215aae597d4cf61",
+      "extension": "html",
+      "publisher": "Elsevier",
+      "edition": "Physiology & Behavior 161:60–65, online 2016-04-11, doi:10.1016/j.physbeh.2016.04.002",
+      "access_scope": "Europe PMC 实际取得正式摘要。仅核对重复计数的研究口径。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "ENERGY-VALIDATED-GASES",
+      "source_id": "ENERGY-REPRO-PMC",
+      "locator": "Abstract / Results, observed gas exchange rates",
+      "nearby_text": "carbon dioxide production rate (VCO 2 ) and oxygen consumption rate",
+      "interpretation": "气体观察数据区分标定的耗氧和产二氧化碳量，能量输出另外计算。"
+    },
+    {
+      "id": "ENERGY-REPEATED",
+      "source_id": "ENERGY-REPRO-PMC",
+      "locator": "Discussion, cross-room repeated observations",
+      "nearby_text": "the same participants in both WRICs",
+      "interpretation": "这组实际报告的是同一组对象参与不同次观察，保持主体和时间边界。"
+    },
+    {
+      "id": "ENERGY-ESTIMATE",
+      "source_id": "ENERGY-REPRO-PMC",
+      "locator": "Methods, metabolic rate derivation and sleeping energy window",
+      "nearby_text": "the metabolic rate was calculated",
+      "interpretation": "耗能由原气体交换观察派生，不能登记为直接测量的热量。"
+    },
+    {
+      "id": "ENERGY-SLEEP-WINDOW",
+      "source_id": "ENERGY-FUEL-EXACT",
+      "locator": "Publisher abstract, overnight participant and measurement window",
+      "nearby_text": "until natural awakening in a whole-body indirect calorimeter",
+      "interpretation": "独立原研究摘要明确正常睡眠起始至自然觉醒的观察范围。时间组内耗能从间接测热获得。"
+    },
+    {
+      "id": "GLAUCOMA-AXONS",
+      "source_id": "GLAUCOMA-1982-EXACT",
+      "locator": "Publisher abstract, observed nerve count and location",
+      "nearby_text": "The number and distribution of human optic nerve axons",
+      "interpretation": "人体原观察以实际来源的组织数量和分布为端点，不能从减少程度确定某个细胞死亡。"
+    },
+    {
+      "id": "GLAUCOMA-SAME-EYE",
+      "source_id": "GLAUCOMA-1982-EXACT",
+      "locator": "Publisher abstract, same-eye outcomes and their role",
+      "nearby_text": "the same eyes, including visual acuity",
+      "interpretation": "记录同一只眼的不同临床量。原摘要没有发生于单个细胞的死亡时钟。"
+    },
+    {
+      "id": "GLAUCOMA-FIELD",
+      "source_id": "GLAUCOMA-1982-EXACT",
+      "locator": "Publisher abstract, independently observed visual field",
+      "nearby_text": "visual field studies",
+      "interpretation": "视野为独立的临床结果，不是细胞死亡判据。"
+    },
+    {
+      "id": "WBC-CYCLE-COUNT",
+      "source_id": "WBC-CYCLE-EXACT",
+      "locator": "Publisher abstract, direct clinical count",
+      "nearby_text": "white blood cell count (WBC)",
+      "interpretation": "公开摘要确认实际白细胞计数观测。本文只核细胞计数和时序。"
+    },
+    {
+      "id": "WBC-CYCLE-TWO",
+      "source_id": "WBC-CYCLE-EXACT",
+      "locator": "Publisher abstract, observation intervals",
+      "nearby_text": "Measurements were conducted twice",
+      "interpretation": "自然生理阶段有两次测量，未核实另一次回归至实际个人基线的观察。"
+    },
+    {
+      "id": "WBC-CYCLE-ANALYSIS",
+      "source_id": "WBC-CYCLE-EXACT",
+      "locator": "Publisher abstract, group analysis design",
+      "nearby_text": "The results were analyzed longitudinally and using cross-sectional comparisons",
+      "interpretation": "分析保留两类设计，不能从出版的群体差异推断每个人的恢复轨迹。"
+    }
+  ]
+}

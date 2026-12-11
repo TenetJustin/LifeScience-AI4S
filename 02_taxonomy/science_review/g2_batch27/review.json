@@ -1,0 +1,195 @@
+{
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "mapping": 89,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 89,
+    "a": "A06.03.01",
+    "e": "E02.02.01.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "同种群体丰度、年龄结构及出生、死亡、迁移的变化。",
+        "candidate_inclusion": "同种群体丰度、年龄结构及出生、死亡、迁移的变化。",
+        "candidate_exclusion": "以专门数据任务评分、经营性资源评估或生态物质通量为主体。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.03",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "同种群体丰度、年龄结构及出生、死亡、迁移的变化。",
+        "candidate_inclusion": "同种群体丰度、年龄结构及出生、死亡、迁移的变化。",
+        "candidate_exclusion": "人群临床终点、产业管理结果、只评估方法的比赛。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.02.01",
+        "E02.02",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "UKBMS_SITE_INDEX_2024",
+      "doi": "10.5285/53a1c705-4437-48bb-9bcd-b68977f8edd9",
+      "version": null,
+      "edition": "2024",
+      "level": "individual_species_and_site",
+      "output": "relative_population_index",
+      "source_ids": [
+        "UKBMS_SITE_2024_DOI",
+        "UKBMS_SITE_2024_OWNER",
+        "UKBMS_DATA_REQUEST"
+      ],
+      "candidate_paths": [
+        "A06.03.01",
+        "E02.02.01.01"
+      ],
+      "absolute_population_verified": false,
+      "direct_demographic_process_verified": false,
+      "bears_historical_link_validation": false,
+      "limit": "实际发行的站点指数可用于种群动态研究，指标与直接绝对个体量区分。并未获取或绑定底层计数版次。"
+    },
+    {
+      "id": "UKBMS_COLL_INDEX_2024",
+      "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "version": null,
+      "edition": "2024",
+      "level": "individual_species_and_nation_or_region",
+      "output": "relative_population_index",
+      "source_ids": [
+        "UKBMS_COLL_2024_DOI",
+        "UKBMS_COLL_2024_OWNER"
+      ],
+      "candidate_paths": [
+        "A06.03.01",
+        "E02.02.01.01"
+      ],
+      "absolute_population_verified": false,
+      "direct_demographic_process_verified": false,
+      "bears_historical_link_validation": false,
+      "limit": "聚合各站点，仍按单个物种发布。没有证明与同年站点 DOI 的记录级精确链、绝对个体量或多物种生态指标。"
+    },
+    {
+      "id": "UKBMS_SPECIES_TRENDS_2024",
+      "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "version": null,
+      "edition": "2024",
+      "level": "individual_species_and_reference_interval",
+      "output": "derived_population_trend",
+      "source_ids": [
+        "UKBMS_TRENDS_2024_DOI",
+        "UKBMS_TRENDS_2024_OWNER"
+      ],
+      "candidate_paths": [
+        "A06.03.01",
+        "E02.02.01.01"
+      ],
+      "absolute_population_verified": false,
+      "direct_demographic_process_verified": false,
+      "bears_historical_link_validation": false,
+      "limit": "主交付为按时间窗估计同物种趋势，明确采用年度综合指数类别，不意味着已证每条历史输入的实际版本或推断机制。"
+    },
+    {
+      "id": "BELGIUM_LPI_OCCUPANCY_INPUT_V1",
+      "doi": "10.5281/zenodo.4004609",
+      "version": "v1.0",
+      "edition": null,
+      "level": "species_observation_input_record",
+      "output": "occupancy_model_input",
+      "source_ids": [
+        "BELGIUM_LPI_RELEASE_V1",
+        "BELGIUM_LPI_RELEASE_NATIVE"
+      ],
+      "candidate_paths": [],
+      "absolute_population_verified": false,
+      "direct_demographic_process_verified": false,
+      "bears_historical_link_validation": false,
+      "limit": "记录用于占域模型及后续复合指数研究，不继承两个下游产出的身份。"
+    },
+    {
+      "id": "AUSTRALIA_LPI_COVERAGE_V20",
+      "doi": "10.25959/7gbq-yk88",
+      "version": null,
+      "edition": "v.20",
+      "level": "species_level_monitoring_metadata",
+      "output": "monitoring_coverage_register",
+      "source_ids": [
+        "LPI_SPECIES_DATA_V20",
+        "LPI_SPECIES_DATA_OWNER"
+      ],
+      "candidate_paths": [],
+      "absolute_population_verified": false,
+      "direct_demographic_process_verified": false,
+      "bears_historical_link_validation": false,
+      "limit": "时间序列条数及元数据覆盖不具有平均个体计数的量纲，也不等于观测种群变化。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FIXED_CONSPECIFIC_COUNT_ESTIMATE",
+      "role": "single_species_observation",
+      "fixed": true,
+      "expected": "population_observation_scope"
+    },
+    {
+      "id": "MANY_SPECIES_BUT_INDEX_PER_SPECIES",
+      "role": "separate_relative_indices",
+      "fixed": true,
+      "expected": "population_relative_index_scope"
+    },
+    {
+      "id": "DERIVED_SPECIES_TREND_ONLY",
+      "role": "derived_trend",
+      "fixed": true,
+      "expected": "population_trend_without_process"
+    },
+    {
+      "id": "OCCUPANCY_OR_PRESENCE_ONLY",
+      "role": "occupancy",
+      "fixed": true,
+      "expected": "different_distribution_scope"
+    },
+    {
+      "id": "CROSS_SPECIES_COMPOSITE",
+      "role": "multi_species_composite",
+      "fixed": true,
+      "expected": "separate_composite_scope"
+    },
+    {
+      "id": "COVERAGE_METADATA",
+      "role": "metadata_register",
+      "fixed": true,
+      "expected": "metadata_not_population_observation"
+    },
+    {
+      "id": "UNKNOWN_FIXED_INPUT",
+      "role": "derived_trend",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "unresolved": [
+    "UKBMS 三个发布的公式类别与科学对象可定位，行级具体历史窗口、公式结果和独立来源键未核。",
+    "未申请底层记录，未用整体指数反推绝对种群量，也无出生、死亡或迁移分量的直接验证。",
+    "实际多物种指数的正式发布身份未固定。比利时模型输入与澳洲元数据计数均不能替代它。"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "task": "04.14",
+  "fixtures": {
+    "confirmed_archive": "confirmed_scope",
+    "upstream_hls_1_4": "confirmed_scope",
+    "camera_2_0": "confirmed_scope",
+    "camera_v2_as_final": "scope_mismatch",
+    "pixel_site_pairs": "confirmed_scope",
+    "all_cameras_as_ref": "scope_mismatch",
+    "grid_instead_of_paired_support": "scope_mismatch",
+    "product_year_shift": "scope_mismatch",
+    "separate_roi": "confirmed_scope",
+    "separate_site": "unverified",
+    "exact_expanded_count": "unverified",
+    "exact_returned_accuracy": "confirmed_scope",
+    "true_rmse_below_unverified_threshold": "scope_mismatch",
+    "got_stated_publication_year": "unresolved_metadata",
+    "true_in_situ_event": "unverified"
+  },
+  "source_replay": {
+    "verified_hashes": 6,
+    "checks": [
+      "paper_product_grid_and_coverage",
+      "archive_accession_in_paper",
+      "paper_matched_pixels_sites",
+      "paper_thirty_unmatched",
+      "paper_matched_roi_defined",
+      "paper_roi_not_fusion_grid",
+      "paper_fig5_match_scope",
+      "paper_fig5_statistics",
+      "paper_derived_reference",
+      "figure_5_phase_scope",
+      "archive_guide_revision",
+      "archive_guide_product_version",
+      "archive_guide_hls_1_4",
+      "archive_guide_phenocam_2_0",
+      "archive_guide_footprint",
+      "archive_guide_derived_synthetic",
+      "alternate_document_unavailable",
+      "fixed_article_identity",
+      "fixed_article_date",
+      "fixed_archive_doi_and_version",
+      "registrar_release_year_fields",
+      "archive_observation_years"
+    ]
+  },
+  "observation_payload_and_model_recomputed": false
+}

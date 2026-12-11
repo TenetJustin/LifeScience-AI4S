@@ -1,0 +1,58 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "tasks": {
+    "14.01": "partial_bounded_coverage",
+    "14.05": "partial_bounded_observation_axis"
+  },
+  "formal_approval": false,
+  "authority": {
+    "id": "ANZSRC-FOR:310304",
+    "parent": "ANZSRC-FOR:3103",
+    "field_locator": "Table 3!C148:D148",
+    "group_scope_locator": "Table 4!B24,D24",
+    "external_relation": "related_for_witnessed_scope_only",
+    "distinct_field_definition_in_checked_row": false
+  },
+  "candidate_paths": {
+    "direct_community_results": ["A06.03.02", "E02.02.01.02"],
+    "distinct_abiotic_response_subject": ["A06.04.02", "E02.03.01.02"],
+    "distinct_agricultural_water_subject": ["A08.04.01", "E04.05.01.01"]
+  },
+  "scope_cases": [
+    {
+      "id": "lake_biotic_condition",
+      "source": "epa_report",
+      "release": "EPA 841-R-24-006",
+      "citation_year": 2024,
+      "survey_year": 2022,
+      "locator": "Key Findings on 2022 Condition > Biological Indicators > Benthic Macroinvertebrates; Physical Habitat",
+      "object": "公开报告中的湖泊底栖大型无脊椎动物群落状况结果",
+      "unit": "湖泊生态状态的报告汇总，物理生境另列",
+      "decision": "bounded_freshwater_community_status",
+      "forbidden_inferences": ["原表覆盖整个淡水生态学", "取得群落数据文件", "同一报告的全部物理生境结论均归群落", "确认了环境与生物之间因果关系"]
+    },
+    {
+      "id": "water_stress_resource_accounting",
+      "source": "unsd",
+      "release": "2024-07-29",
+      "locator": "pp. 1–2 / Indicator 6.4.2 / ER_H2O_STRESS",
+      "object": "淡水取用量相对可用淡水资源的压力指标",
+      "unit": "由取用量与可用资源量形成的比例，考虑环境流量要求",
+      "decision": "resource_accounting",
+      "forbidden_inferences": ["生态需水本身是实测群落状态", "存在特定农业生产结果", "已经核实指标实际统计值"]
+    }
+  ],
+  "fixtures": [
+    {"id": "direct_biotic_summary", "identified": true, "role": "biotic_community", "context": [], "expected": "bounded_freshwater_community_status"},
+    {"id": "biotic_with_habitat_context", "identified": true, "role": "biotic_community", "context": ["physical_habitat"], "expected": "bounded_freshwater_community_status"},
+    {"id": "standalone_habitat", "identified": true, "role": "physical_habitat", "context": [], "expected": "context_or_other_subject"},
+    {"id": "water_supply_environmental_flow", "identified": true, "role": "resource_ratio", "context": ["environmental_flow_requirement"], "expected": "resource_accounting"},
+    {"id": "water_supply_linked_community", "identified": true, "role": "resource_ratio", "context": ["linked_biotic_result"], "expected": "resource_accounting"},
+    {"id": "water_supply_has_agriculture_sector", "identified": true, "role": "resource_ratio", "context": ["agricultural_use_sector"], "expected": "resource_accounting"},
+    {"id": "title_water_quality_ambiguous", "identified": true, "role": "unspecified", "context": [], "expected": "pending_scientific_object"},
+    {"id": "unbound_report", "identified": false, "role": "biotic_community", "context": [], "expected": "pending_identity"},
+    {"id": "untargeted_mixed_report", "identified": true, "role": "mixed_unresolved", "context": [], "expected": "pending_scientific_object"},
+    {"id": "flow_requirement_only", "identified": true, "role": "environmental_flow_requirement", "context": [], "expected": "context_or_other_subject"},
+    {"id": "documented_environment_response", "identified": true, "role": "demonstrated_biotic_abiotic_relationship", "context": [], "expected": "context_or_other_subject"}
+  ]
+}

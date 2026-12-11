@@ -1,0 +1,253 @@
+{
+  "sources": [
+    {
+      "id": "ANAGE_RELEASE",
+      "requested_url": "https://genomics.senescence.info/species/",
+      "retrieved_utc": "2026-12-10T17:14:00.801294+00:00",
+      "http_status": 200,
+      "effective_url": "https://genomics.senescence.info/species/index.html",
+      "sha256": "833190daa11a177ef557c70c70a746eab797303f775e168f64ad1ca72f623d05",
+      "bytes": 21075,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": "Build 15；页面原日期 03/07/2023",
+      "locator": "页眉 Build 15；AnAge Database of Animal Ageing and Longevity",
+      "scope": "确认版本标签与寿命、老龄和生活史资料的统一整理。日期按原样保留。",
+      "used_for_adjudication": true,
+      "observed": {
+        "build": "15",
+        "date_literal": "03/07/2023"
+      }
+    },
+    {
+      "id": "ANAGE_DOWNLOAD_META",
+      "requested_url": "https://genomics.senescence.info/species/download.html",
+      "retrieved_utc": "2026-12-10T17:14:00.802135+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": null,
+      "locator": "尝试旧下载说明路径",
+      "scope": "HTTP 404，替换为作者实际链接的 AnAge 下载说明小节。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "ALERSTAM_PLOS",
+      "requested_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050197",
+      "retrieved_utc": "2026-12-10T17:14:00.803553+00:00",
+      "http_status": 200,
+      "effective_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050197",
+      "sha256": "90dff2a1b172597065d40ec26a4d2c7de0fa711eab0ca999309f4268d9a60740",
+      "bytes": 168504,
+      "content_type": "text/html;charset=UTF-8",
+      "publisher": "PLOS Biology",
+      "version_or_snapshot": "10.1371/journal.pbio.0050197",
+      "locator": "Abstract；Author Summary；Results",
+      "scope": "真实鸟类研究直接比较 138 个物种的飞行速度，验证跨物种比较不要求跨主要动物分界。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1371/journal.pbio.0050197",
+        "reported_number_of_species": 138
+      }
+    },
+    {
+      "id": "HIRT_PUBLISHER",
+      "requested_url": "https://www.nature.com/articles/s41559-017-0241-4",
+      "retrieved_utc": "2026-12-10T17:14:00.806891+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41559-017-0241-4?error=cookies_not_supported&code=0f9ebd12-744b-48af-b6a5-73d21c48317d",
+      "sha256": "df2421526d312397ac117876a8e19b837144945b61302af7002970f343108297",
+      "bytes": 328388,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "Nature Ecology & Evolution",
+      "version_or_snapshot": "10.1038/s41559-017-0241-4",
+      "locator": "Abstract 和原文标题",
+      "scope": "直接生物学比较目标是跨运动方式、生态系统和类群体量与最大速度定标。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1038/s41559-017-0241-4",
+        "reported_number_of_species": 474
+      }
+    },
+    {
+      "id": "ELTON_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1890/13-1917.1",
+      "retrieved_utc": "2026-12-10T17:14:00.809725+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1890/13-1917.1",
+      "sha256": "d756482465a7b2db14f23e3616041a66dbe756bc84eaf5116b4b8dfd2a560531",
+      "bytes": 5074,
+      "content_type": "application/json",
+      "publisher": "Crossref 出版方登记",
+      "version_or_snapshot": "10.1890/13-1917.1",
+      "locator": "message.DOI 和 title",
+      "scope": "原始出版主题明确为鸟与哺乳类物种性状。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "ELTON_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3306933",
+      "retrieved_utc": "2026-12-10T17:14:00.810312+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3306933",
+      "sha256": "76146d45a720acbaf4e3165ad272be7027166ab6887d72f9af2063fd8cfba9d4",
+      "bytes": 11302,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / Figshare",
+      "version_or_snapshot": "10.6084/m9.figshare.c.3306933",
+      "locator": "attributes.titles、types、descriptions",
+      "scope": "与 .v1 两条同名标识保留，分类结论只绑定选择的 .v1 记录。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.6084/m9.figshare.c.3306933",
+        "version_field": null,
+        "resource_type": "Collection",
+        "related_dois": [
+          "10.1890/13-1917.1"
+        ]
+      }
+    },
+    {
+      "id": "GBIF_BACKBONE_REGISTRY",
+      "requested_url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "retrieved_utc": "2026-12-10T17:14:00.811324+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "sha256": "ef96a938000873f2ce3fd7845f9f7ba7be12305342071b749baa273903794db7",
+      "bytes": 12987,
+      "content_type": "application/json",
+      "publisher": "GBIF",
+      "version_or_snapshot": "10.15468/39omei；公开登记快照",
+      "locator": "key、title、type 和 description",
+      "scope": "对象是整合不同来源的分类名称骨架，归类不同于动物功能。",
+      "used_for_adjudication": true,
+      "observed": {
+        "key": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+        "title": "GBIF Backbone Taxonomy",
+        "type": "CHECKLIST",
+        "doi": "10.15468/39omei"
+      }
+    },
+    {
+      "id": "ANAGE_DECLARED_DOWNLOAD",
+      "requested_url": "https://genomics.senescence.info/download.html",
+      "retrieved_utc": "2026-12-10T17:14:51.881335+00:00",
+      "http_status": 200,
+      "effective_url": "https://genomics.senescence.info/download.html",
+      "sha256": "b930df2a8b7f20fa3d6ab25eea60cca7a2b4d4587419e1eceda2f06bf082ee6a",
+      "bytes": 20224,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": "下载说明快照",
+      "locator": "AnAge 小节 #anage",
+      "scope": "发布方声明制表符分隔格式；仅核文档，无下载文件或内容哈希证据。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "ANAGE_TAXON_BROWSER",
+      "requested_url": "https://genomics.senescence.info/species/browser.php",
+      "retrieved_utc": "2026-12-10T17:14:51.882333+00:00",
+      "http_status": 200,
+      "effective_url": "https://genomics.senescence.info/species/browser.php",
+      "sha256": "ea6c17164a4f82d190cc9b2cef5f15b4d7dc3be7ceba0faaecf93b0b4367b436",
+      "bytes": 21762,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": "Build 15 公共类群浏览",
+      "locator": "All organisms / Animalia、其他界",
+      "scope": "同时覆盖动物和非动物条目。Animals 为明确定位的材料范围。",
+      "used_for_adjudication": true,
+      "observed": {
+        "listed_kingdoms": [
+          "Animalia",
+          "Plantae",
+          "Monera"
+        ],
+        "downloaded_records": false
+      }
+    },
+    {
+      "id": "ANAGE_INVERT_SAMPLE",
+      "requested_url": "https://genomics.senescence.info/species/entry.php?species=Apis_mellifera",
+      "retrieved_utc": "2026-12-10T17:14:51.882802+00:00",
+      "http_status": 200,
+      "effective_url": "https://genomics.senescence.info/species/entry.php?species=Apis_mellifera",
+      "sha256": "90d4044a45a3dabc18b91a6d8b686a19297c97620c81346dbd255e279d7dea90",
+      "bytes": 28478,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": "Build 15 线上动物条目快照",
+      "locator": "AnAge entry for Apis mellifera / Classification",
+      "scope": "原条目页眉为 Build 15，分类为节肢动物门昆虫纲。",
+      "used_for_adjudication": true,
+      "observed": {
+        "build": "15",
+        "date_literal": "03/07/2023",
+        "species": "Apis mellifera",
+        "phylum": "Arthropoda",
+        "taxonomic_class": "Insecta"
+      }
+    },
+    {
+      "id": "ANAGE_VERT_SAMPLE",
+      "requested_url": "https://genomics.senescence.info/species/entry.php?species=Parus_major",
+      "retrieved_utc": "2026-12-10T17:14:51.883516+00:00",
+      "http_status": 200,
+      "effective_url": "https://genomics.senescence.info/species/entry.php?species=Parus_major",
+      "sha256": "6cdab6cc39ef513791db816d430ddc3e81fd88746755a454c2ac4a9d5ff31d8e",
+      "bytes": 22760,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "HAGR / AnAge",
+      "version_or_snapshot": "Build 15 线上动物条目快照",
+      "locator": "AnAge entry for Parus major / Classification",
+      "scope": "原条目页眉为 Build 15，分类为脊索动物门鸟纲。",
+      "used_for_adjudication": true,
+      "observed": {
+        "build": "15",
+        "date_literal": "03/07/2023",
+        "species": "Parus major",
+        "phylum": "Chordata",
+        "taxonomic_class": "Aves"
+      }
+    },
+    {
+      "id": "ELTON_VERSIONED_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3306933.v1",
+      "retrieved_utc": "2026-12-10T17:14:51.883944+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3306933.v1",
+      "sha256": "db42b02fab83a5c19ff89c19d9f199aaef09729f482fbf45dd9faad8e8620929",
+      "bytes": 11611,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / Figshare",
+      "version_or_snapshot": "10.6084/m9.figshare.c.3306933.v1",
+      "locator": "attributes.types、descriptions、relatedIdentifiers、version",
+      "scope": "版本 DOI 后缀为 v1。资源类型 Collection，版本字段空；描述明确为鸟与哺乳类物种摄食性状编制。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.6084/m9.figshare.c.3306933.v1",
+        "version_field": null,
+        "resource_type": "Collection",
+        "related_dois": [
+          "10.1890/13-1917.1",
+          "10.6084/m9.figshare.c.3306933"
+        ]
+      }
+    },
+    {
+      "id": "ALERSTAM_DOI_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1371/journal.pbio.0050197",
+      "retrieved_utc": "2026-12-10T17:14:51.884962+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1371/journal.pbio.0050197",
+      "sha256": "4216163d3812b77c0aea1b4f0518166775926c59ce4a2f2e79be71a0e3cf5fbe",
+      "bytes": 11214,
+      "content_type": "application/json",
+      "publisher": "Crossref 出版方登记",
+      "version_or_snapshot": "10.1371/journal.pbio.0050197",
+      "locator": "message.DOI、message.title、message.type",
+      "scope": "出版身份。",
+      "used_for_adjudication": true
+    }
+  ]
+}

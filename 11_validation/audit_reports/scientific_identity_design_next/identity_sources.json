@@ -1,0 +1,153 @@
+{
+  "baseline": "a94b822d59341980d6df68a0920a4e8435254f30",
+  "sources": [
+    {
+      "id": "ncbi-human",
+      "request_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/9606",
+      "effective_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/9606",
+      "status": 200,
+      "checked_at": "2026-12-10T17:02:45+00:00",
+      "bytes": 959,
+      "sha256": "e0e6aeb784772f53058e57a7241c5dfdc917f513c75bbbe9d68559f2b315084d",
+      "error": null,
+      "external_retained_copy": "/workspace/LifeScience-AI4S/07_evidence/supplemental/scientific_identity_design_next/e0e6aeb784772f53058e57a7241c5dfdc917f513c75bbbe9d68559f2b315084d/ncbi-human.txt",
+      "role": "entity_identity_or_ontology_version"
+    },
+    {
+      "id": "hgnc-tp53",
+      "request_url": "https://rest.genenames.org/fetch/hgnc_id/HGNC:11998",
+      "effective_url": "https://rest.genenames.org/fetch/hgnc_id/HGNC:11998",
+      "status": 200,
+      "checked_at": "2026-12-10T17:02:45+00:00",
+      "bytes": 1519,
+      "sha256": "3a14dbb9a9b773576765554b74e33e514e6ccb7b4bab22f1ff3f1c9c734b22a5",
+      "error": null,
+      "external_retained_copy": "/workspace/LifeScience-AI4S/07_evidence/supplemental/scientific_identity_design_next/3a14dbb9a9b773576765554b74e33e514e6ccb7b4bab22f1ff3f1c9c734b22a5/hgnc-tp53.txt",
+      "role": "entity_identity_or_ontology_version"
+    },
+    {
+      "id": "uniprot-p04637",
+      "request_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP04637&fields=accession%2Cid%2Creviewed%2Cprotein_name%2Cgene_primary%2Corganism_id&format=tsv&size=1",
+      "effective_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP04637&fields=accession%2Cid%2Creviewed%2Cprotein_name%2Cgene_primary%2Corganism_id&format=tsv&size=1",
+      "status": 200,
+      "checked_at": "2026-12-10T17:02:45+00:00",
+      "bytes": 201,
+      "sha256": "e53143ed7cb8cb10a788f8b6aeeee447b7d9046b58d0612c1aad5e514662385c",
+      "error": null,
+      "external_retained_copy": "/workspace/LifeScience-AI4S/07_evidence/supplemental/scientific_identity_design_next/e53143ed7cb8cb10a788f8b6aeeee447b7d9046b58d0612c1aad5e514662385c/uniprot-p04637.txt",
+      "role": "entity_identity_or_ontology_version"
+    },
+    {
+      "id": "mondo-breast-cancer",
+      "request_url": "https://www.ebi.ac.uk/ols4/api/ontologies/mondo/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FMONDO_0007254",
+      "effective_url": "https://www.ebi.ac.uk/ols4/api/ontologies/mondo/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FMONDO_0007254",
+      "status": 200,
+      "checked_at": "2026-12-10T17:02:45+00:00",
+      "bytes": 9363,
+      "sha256": "ce1213c046ca085be1ec70ace55cfaba7d6c2a58995ca7694845bfaa992ade53",
+      "error": null,
+      "external_retained_copy": "/workspace/LifeScience-AI4S/07_evidence/supplemental/scientific_identity_design_next/ce1213c046ca085be1ec70ace55cfaba7d6c2a58995ca7694845bfaa992ade53/mondo-breast-cancer.txt",
+      "role": "entity_identity_or_ontology_version"
+    },
+    {
+      "id": "mondo-metadata",
+      "request_url": "https://www.ebi.ac.uk/ols4/api/ontologies/mondo",
+      "effective_url": "https://www.ebi.ac.uk/ols4/api/ontologies/mondo",
+      "status": 200,
+      "checked_at": "2026-12-10T17:02:45+00:00",
+      "bytes": 1900,
+      "sha256": "e752b4dbabfc1057469f9d442a64ede9831fafcb6b6efdc2dd1ecd61599b144e",
+      "error": null,
+      "external_retained_copy": "/workspace/LifeScience-AI4S/07_evidence/supplemental/scientific_identity_design_next/e752b4dbabfc1057469f9d442a64ede9831fafcb6b6efdc2dd1ecd61599b144e/mondo-metadata.txt",
+      "role": "entity_identity_or_ontology_version"
+    }
+  ],
+  "identities": [
+    {
+      "id": "entity-human",
+      "kind": "taxon",
+      "authority": "NCBI Taxonomy",
+      "scheme": "CURIE",
+      "value": "NCBITaxon:9606",
+      "label": "Homo sapiens",
+      "snapshot": "sha256:e0e6aeb784772f53058e57a7241c5dfdc917f513c75bbbe9d68559f2b315084d",
+      "source_record_state": "current_in_snapshot",
+      "source_ids": [
+        "ncbi-human"
+      ],
+      "observed": {
+        "name_rank": "SPECIES",
+        "other_name": "human"
+      }
+    },
+    {
+      "id": "entity-tp53-gene",
+      "kind": "gene",
+      "authority": "HGNC",
+      "scheme": "CURIE",
+      "value": "HGNC:11998",
+      "label": "TP53",
+      "snapshot": "sha256:3a14dbb9a9b773576765554b74e33e514e6ccb7b4bab22f1ff3f1c9c734b22a5",
+      "source_record_state": "current_in_snapshot",
+      "source_ids": [
+        "hgnc-tp53"
+      ],
+      "observed": {
+        "nomenclature_status": "Approved",
+        "date_modified": "2023-01-20T00:00:00Z",
+        "alias_symbol": [
+          "p53",
+          "LFS1"
+        ]
+      }
+    },
+    {
+      "id": "entity-p53-protein",
+      "kind": "protein",
+      "authority": "UniProtKB",
+      "scheme": "accession",
+      "value": "P04637",
+      "label": "P53_HUMAN",
+      "snapshot": "2026_04",
+      "source_record_state": "current_in_snapshot",
+      "source_ids": [
+        "uniprot-p04637"
+      ],
+      "observed": {
+        "reviewed": "reviewed",
+        "taxon_id": "9606",
+        "source_gene_label": "TP53"
+      }
+    },
+    {
+      "id": "entity-breast-cancer",
+      "kind": "disease",
+      "authority": "Mondo",
+      "scheme": "CURIE",
+      "value": "MONDO:0007254",
+      "label": "breast cancer",
+      "snapshot": "2026-12-01",
+      "source_record_state": "current_in_snapshot",
+      "source_ids": [
+        "mondo-breast-cancer",
+        "mondo-metadata"
+      ],
+      "observed": {
+        "is_obsolete": false,
+        "version_iri": "http://purl.obolibrary.org/obo/mondo/releases/2026-12-01/mondo-international.owl"
+      }
+    }
+  ],
+  "source_links": [
+    {
+      "from": "entity-tp53-gene",
+      "to": "entity-p53-protein",
+      "predicate": "authority_cross_reference",
+      "source_id": "hgnc-tp53",
+      "locator": "response.docs[0].uniprot_ids",
+      "equivalence_claim": false
+    }
+  ],
+  "sequence_payloads": 0,
+  "clinical_interpretations": 0
+}

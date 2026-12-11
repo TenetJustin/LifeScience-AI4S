@@ -1,0 +1,180 @@
+{
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "positive_engineering_scope_verified": false,
+  "asset_payloads_fetched": 0,
+  "nodes_reviewed": [
+    "E05.02",
+    "E05.03"
+  ],
+  "open_tracking_report": "02_taxonomy/science_review/level_two_open_boundary_third_pass_next/verification.json",
+  "historical_migration": {
+    "old_node_id": "E05.03.01.01",
+    "old_parent": "E05.03.01",
+    "action": "reparented",
+    "new_node_id": "E05.02.03",
+    "new_parent": "E05.02",
+    "formal_migration": false,
+    "from_version": "phase03-v1.0",
+    "to_version": "m1-draft.1"
+  },
+  "current_nodes": {
+    "E05.02": {
+      "parent_id": "E05",
+      "children": [
+        "E05.02.01",
+        "E05.02.02",
+        "E05.02.03"
+      ]
+    },
+    "E05.03": {
+      "parent_id": "E05",
+      "children": [
+        "E05.03.01",
+        "E05.03.02"
+      ]
+    },
+    "E05.02.03": {
+      "parent_id": "E05.02",
+      "children": []
+    },
+    "E05.03.01": {
+      "parent_id": "E05.03",
+      "children": [
+        "E05.03.01.02"
+      ]
+    },
+    "E05.03.01.02": {
+      "parent_id": "E05.03.01",
+      "children": []
+    },
+    "E05.03.02": {
+      "parent_id": "E05.03",
+      "children": []
+    }
+  },
+  "held_mapping_rows": {
+    "197": {
+      "row": 197,
+      "a": "A09.04.01",
+      "e": "E05.02.03",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "198": {
+      "row": 198,
+      "a": "A09.04.02",
+      "e": "E05.03.01.02",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "199": {
+      "row": 199,
+      "a": "A09.04.03",
+      "e": "E05.03.02",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "assessments": [
+    {
+      "node": "E05.02",
+      "source_ids": [
+        "OPENSTAX_AP2_NATURAL_ORGANIZATION",
+        "OPENSTAX_BIO2_NATURAL_PLANT_LEVELS",
+        "DATACITE_46_RELATION_DEFINITIONS",
+        "DATACITE_46_PART_SEMANTICS"
+      ],
+      "supported_condition": "把可独立标识并直接解释的细胞级对象，与细胞仅作为组织样本组成、上游来源或图注的情况分开。",
+      "direct_positive_verified": false,
+      "pending": "上述只是自然组织层级和资源身份判别。未核 E05.02 的实际独立正向发行、对象和主要交付，不能区分其完整子域。"
+    },
+    {
+      "node": "E05.03",
+      "source_ids": [
+        "OPENSTAX_AP2_NATURAL_ORGANIZATION",
+        "OPENSTAX_BIO2_NATURAL_PLANT_LEVELS",
+        "DATACITE_46_RELATION_DEFINITIONS",
+        "DATACITE_46_PART_SEMANTICS"
+      ],
+      "supported_condition": "区分多细胞组织整体观测与单元组成标签。同刊出现一项独立细胞说明不足以使该发布以多细胞组织为主要交付。",
+      "direct_positive_verified": false,
+      "pending": "已核旧冲突在 M1 树中的迁移。真实独立工程正例、界面/材料子域范围和组织支系单子叶的语义区别均未被这些原证证实。"
+    }
+  ],
+  "historical_natural_case": {
+    "path": "02_taxonomy/science_review/g2_batch51/review.json",
+    "id": "NATURAL_WOODY_LEAF_SHAPE_2024",
+    "role": "natural_organ_description_without_independent_cell_data",
+    "does_not_route_to_E05": true
+  },
+  "synthetic_fixtures": [
+    {
+      "id": "NATURAL_CELL_RECORD",
+      "role": "natural_cell",
+      "fixed": true,
+      "expected": "review_natural_cell_science"
+    },
+    {
+      "id": "NATURAL_TISSUE_RESULT",
+      "role": "natural_tissue",
+      "fixed": true,
+      "expected": "review_natural_tissue_science"
+    },
+    {
+      "id": "CELL_LABEL_IN_TISSUE_RESOURCE",
+      "role": "nested_label",
+      "fixed": true,
+      "expected": "hold_separate_cell_claim"
+    },
+    {
+      "id": "HAS_PART_METADATA_WITHOUT_MEASUREMENT_ROLE",
+      "role": "part_relation_only",
+      "fixed": true,
+      "expected": "retain_metadata_without_scientific_assignment"
+    },
+    {
+      "id": "INDEPENDENT_RECORD_FROM_SAME_REFERENCE",
+      "role": "resource_record_only",
+      "fixed": true,
+      "expected": "verify_primary_scientific_result"
+    },
+    {
+      "id": "ARTICLE_ABOUT_RESOURCE_WITHOUT_ACTUAL_FILE",
+      "role": "descriptive_doc",
+      "fixed": true,
+      "expected": "review_document_not_data_release"
+    },
+    {
+      "id": "MIXED_UNIT_WITH_NO_SEPARABLE_COMPONENT",
+      "role": "mixed_unbound",
+      "fixed": true,
+      "expected": "hold_primary_classification"
+    },
+    {
+      "id": "TITLE_WITH_NO_FIXED_ARTIFACT",
+      "role": "resource_record_only",
+      "fixed": false,
+      "expected": "hold_asset_identity"
+    }
+  ],
+  "proposal": {
+    "changes": [],
+    "scope_status": "safe_exclusions_and_structural_migration_only",
+    "pending_nodes": [
+      "E05.02",
+      "E05.03"
+    ]
+  },
+  "unresolved": [
+    "不能用自然解剖层级或资源包含关系证明任何 E05 子域的独立实际结果或性能。",
+    "E05.03.01 当前只有 E05.03.01.02 一条直接子路径，一级较宽范围及内部同义关系仍待科学证据。",
+    "E05.03.02 材料或界面主题与组织的层级含义并不由本批原证裁定。",
+    "原冲突的重新挂接可从历史版本与现树复跑。是否存在应随路径迁移的独立科学资产仍未核验。"
+  ]
+}

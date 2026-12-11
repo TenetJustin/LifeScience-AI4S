@@ -1,0 +1,118 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "capture_scope": "Public official observational metadata and published cross-domain modelling scope; no research payload.",
+  "sources": [
+    {
+      "source_id": "L4-2010-ORIGINAL-METADATA",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.774288?format=metadata_jsonld",
+      "effective_url": "https://doi.pangaea.de/10.1594/PANGAEA.774288?format=metadata_jsonld",
+      "retrieved_at": "2026-12-10T20:38:33+00:00",
+      "content_type": "application/ld+json; charset=UTF-8",
+      "status_code": 200,
+      "bytes": 12441,
+      "sha256": "1d78fc8e07f816993eea2357c674949447736ff2cd846f0d43b3098299c5c6c5",
+      "extension": "json",
+      "edition": "PANGAEA DOI 10.1594/PANGAEA.774288 official JSON-LD, published 2012-01-18, temporal scope 2010",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "L4-2010-ABUNDANCE-RECORD",
+      "url": "https://api.datacite.org/dois/10.1594/pangaea.774288",
+      "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.774288",
+      "retrieved_at": "2026-12-10T20:37:40+00:00",
+      "content_type": "application/json; charset=utf-8",
+      "status_code": 200,
+      "bytes": 14121,
+      "sha256": "e041d37e499d6660f65a25da88ecb0844de39f010176a2375ffeccdfaa98cf9b",
+      "extension": "json",
+      "edition": "DataCite DOI 10.1594/PANGAEA.774288 exact release metadata, publication year 2012, no numbered version declared",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "L4-COLLECTION-REGISTER",
+      "url": "https://api.datacite.org/dois/10.1594/pangaea.756537",
+      "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.756537",
+      "retrieved_at": "2026-12-10T20:38:32+00:00",
+      "content_type": "application/json; charset=utf-8",
+      "status_code": 200,
+      "bytes": 11409,
+      "sha256": "397e17e838819dd4a3258bde4c287c4aed61d3e4aefb8e327d5d2657c3ead963",
+      "extension": "json",
+      "edition": "DataCite DOI 10.1594/PANGAEA.756537 exact collection metadata, publication year 2012, observation scope 2007–2011",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "POLLINATION-HEALTH-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9749483/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9749483/",
+      "retrieved_at": "2026-12-10T20:37:02+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 309904,
+      "sha256": "1b4117007560641b2d5b7a6d2fd35a534804ec756b792854c855b130e627a96b",
+      "extension": "html",
+      "edition": "Environmental Health Perspectives 130 (2022), DOI 10.1289/EHP10947, public author article PMC9749483",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B54-L4-TIME-DEPTH",
+      "source_id": "L4-2010-ORIGINAL-METADATA",
+      "locator": "Dataset title, temporalCoverage, variableMeasured DATE/TIME and DEPTH, water",
+      "nearby_text": "DATE/TIME",
+      "verified_scope": "官方成员明示单站、2010 年覆盖与时点和水层字段。没有保存精确地点或科学观测值。"
+    },
+    {
+      "id": "B54-L4-MEASUREMENT",
+      "source_id": "L4-2010-ORIGINAL-METADATA",
+      "locator": "variableMeasured, Coccolithophoridae total and standard deviation",
+      "nearby_text": "Coccolithophoridae, total",
+      "verified_scope": "明示类群总量与离散度是不同变量，细胞数每毫升。元数据中物种具体归属为可能，核查时保留类群层级。"
+    },
+    {
+      "id": "B54-L4-REPEAT",
+      "source_id": "L4-COLLECTION-REGISTER",
+      "locator": "DataCite descriptions, TechnicalInfo, multi-year title",
+      "nearby_text": "Datasets contain depth profiles of the mean abundance of groups of plankton as cells per millilitre",
+      "verified_scope": "同站多年度分布集合实际元数据明示层深上的平均丰度与分母，具体缺失和逐时配对未核验。"
+    },
+    {
+      "id": "B54-L4-RELEASE",
+      "source_id": "L4-2010-ABUNDANCE-RECORD",
+      "locator": "DataCite relatedIdentifiers, rightsList, exact DOI",
+      "nearby_text": "IsPartOf",
+      "verified_scope": "2010 发布成员可回查其父集合。发布许可的索引独立保留，未通过许可判断代替科学核验。"
+    },
+    {
+      "id": "B54-NEXUS-YIELD",
+      "source_id": "POLLINATION-HEALTH-ORIGINAL",
+      "locator": "Author abstract and model discussion, yield-gap scope",
+      "nearby_text": "estimate current yield gaps",
+      "verified_scope": "同一研究建立授粉缺口和农业产量差距的模型角色；区分田间证据来源与情景输出。"
+    },
+    {
+      "id": "B54-NEXUS-HEALTH",
+      "source_id": "POLLINATION-HEALTH-ORIGINAL",
+      "locator": "Introduction, analytical links and endpoints",
+      "nearby_text": "dietary risk factors to health outcomes",
+      "verified_scope": "健康输出有不同的证据链及科学单位，连接到模型场景，不等同于真实个案观察。"
+    },
+    {
+      "id": "B54-NEXUS-GEO",
+      "source_id": "POLLINATION-HEALTH-ORIGINAL",
+      "locator": "Results, regional distribution and figures",
+      "nearby_text": "health burden from the pollinator deficit",
+      "verified_scope": "正文出示实际出版图和区域模型结果，未验证独立发布号或拆分后联合任务的可恢复性。"
+    }
+  ],
+  "identified_release": {
+    "demand_id": "DREQ-0626",
+    "release_doi": "10.1594/pangaea.774288",
+    "collection_doi": "10.1594/pangaea.756537",
+    "publication_date": "2012-01-18",
+    "numbered_version": null,
+    "scope": "benign coccolithophorid aggregate only",
+    "content_retrieved": false
+  }
+}

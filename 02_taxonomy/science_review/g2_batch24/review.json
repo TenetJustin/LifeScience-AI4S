@@ -1,0 +1,183 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "mapping": 90,
+  "issue_neighbor": "S17",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 90,
+    "a": "A06.03.02",
+    "e": "E02.02.01.02",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "共存物种组成、食物网及群落交互的结构和过程。",
+        "candidate_inclusion": "共存物种组成、食物网及群落交互的结构和过程。",
+        "candidate_exclusion": "以专门数据任务评分、经营性资源评估或生态物质通量为主体。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.03",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "共存物种组成、食物网及群落交互的结构和过程。",
+        "candidate_inclusion": "共存物种组成、食物网及群落交互的结构和过程。",
+        "candidate_exclusion": "人群临床终点、产业管理结果、只评估方法的比赛。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.02.01",
+        "E02.02",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "published_cases": [
+    {
+      "id": "BIOTIME_PINNED_ASSEMBLAGE",
+      "role": "assembled_community_time_series",
+      "doi": "10.5281/zenodo.15222193",
+      "versions": {
+        "product": "2.0",
+        "repository": "v4"
+      },
+      "concept_doi": "10.5281/zenodo.10932823",
+      "paper_doi": "10.1111/geb.70003",
+      "issued": "2025-04-15",
+      "paths": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "direct_interactions_verified": false,
+      "pollination_effect_verified": false,
+      "source_ids": [
+        "BIOTIME_V2_SPECIFIC",
+        "BIOTIME_V2_CONCEPT",
+        "BIOTIME_V2_ZENODO",
+        "BIOTIME_MATCHED_ARTICLE_QUERY"
+      ],
+      "limit": "固定发布可支持群落丰度构成和时间序列内容候选。跨研究采样范围与具体可比性待证，未从同时空记录推断互作。"
+    },
+    {
+      "id": "DOPI_HISTORICAL_V1",
+      "role": "heterogeneous_interaction_evidence_collection",
+      "doi": "10.5281/zenodo.15224385",
+      "versions": {
+        "published": "1.0"
+      },
+      "paper_doi": "10.1002/ecy.3801",
+      "issued": "2025-04-15",
+      "paths": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "direct_interactions_verified": false,
+      "pollination_effect_verified": false,
+      "source_ids": [
+        "DOPI_V1_SPECIFIC",
+        "DOPI_V1_ZENODO",
+        "DOPI_MATCHED_ARTICLE"
+      ],
+      "limit": "可按互作证据汇集候选。混合直接记录与花粉证据推断来源，不能给全部边统一赋直接观察标签。"
+    },
+    {
+      "id": "FLOWER_VISITOR_AND_POLLEN_LOAD_V4",
+      "role": "paired_network_evidence_modalities",
+      "doi": "10.5061/dryad.jwstqjqh1",
+      "versions": {
+        "published": "4"
+      },
+      "paper_doi": "10.1111/oik.10301",
+      "issued": "2024-01-30T00:00:00Z",
+      "paths": [
+        "A06.03.02",
+        "E02.02.01.02"
+      ],
+      "direct_interactions_verified": false,
+      "pollination_effect_verified": false,
+      "source_ids": [
+        "POLLEN_DRYAD_V4",
+        "POLLEN_DRYAD_REPO"
+      ],
+      "limit": "同一自然群落的两种独立证据可支持互作网络结果的研究角色。未逐条检查边和个体，不能把相同网络表达或携带花粉推成有效传粉。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "COMMUNITY_TIME_SERIES",
+      "deliverable": "community_structure",
+      "edge_basis": null,
+      "fixed_release": true,
+      "expected": "community_structure_only"
+    },
+    {
+      "id": "COLLOCATED_SPECIES_GRAPH",
+      "deliverable": "cooccurrence",
+      "edge_basis": null,
+      "fixed_release": true,
+      "expected": "cooccurrence_without_interaction_claim"
+    },
+    {
+      "id": "DOCUMENTED_FLOWER_VISIT",
+      "deliverable": "interaction",
+      "edge_basis": "direct_visit",
+      "fixed_release": true,
+      "expected": "direct_visit_edge_only"
+    },
+    {
+      "id": "CARRIED_POLLEN",
+      "deliverable": "interaction",
+      "edge_basis": "proxy",
+      "fixed_release": true,
+      "expected": "indirect_edge_evidence"
+    },
+    {
+      "id": "MODELED_EDGE",
+      "deliverable": "interaction",
+      "edge_basis": "model",
+      "fixed_release": true,
+      "expected": "modeled_edge"
+    },
+    {
+      "id": "UNKNOWN_EDGE_BASIS",
+      "deliverable": "interaction",
+      "edge_basis": null,
+      "fixed_release": true,
+      "expected": "hold_edge_provenance"
+    },
+    {
+      "id": "PER_SPECIES_POPULATION_SERIES",
+      "deliverable": "species_population",
+      "edge_basis": null,
+      "fixed_release": true,
+      "expected": "population_scope_separate"
+    },
+    {
+      "id": "UNFIXED_COLLECTIVE_DATASET",
+      "deliverable": "community_structure",
+      "edge_basis": null,
+      "fixed_release": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "open": [
+    "未逐记录查证长期样区、生态群落的跨期可比性及事件切分。群落趋势或状态转移不能由文件名或共享地点推出。",
+    "DoPI 与 Dryad 只核公开数据登记与作者科学描述，尚无边级的原值研究或有效传粉终点的核验。",
+    "第 90 条仅补安全发布范围条件，尚未完成全部两轨重叠证据、正式科学签核或跨轨转换。"
+  ]
+}

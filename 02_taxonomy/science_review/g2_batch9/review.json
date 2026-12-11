@@ -1,0 +1,130 @@
+{
+  "baseline": "631d8306ee64780125f63ae0546843b194df472c",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S18",
+  "recommended_resolution": "resolve_verified_release_and_component_identity_in_candidate_when_patch_applied",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "区分完整版本发行、已有官方定位的组件、另有标识的发行和无独立交付的局部筛选。",
+    "母包覆盖多个临床场景时按综合病历主归。组件的直接急诊或重症结果可按该场景标候选，但须记其所属的固定发行和组件定位。组件范围成立时仍不得自行生成独立数据集身份。",
+    "独立 ED 和 Demo 发行为各自的版本、身份和条款对象。可连接字段、等价结构或项目家族关系不能证明具体版本等价和权利复用。",
+    "若在局部范围、关联范围或字段来源上存在跨版，须按对应版本重新核验。概念 DOI 不能代替固定发行 DOI。"
+  ],
+  "candidate_mappings": [
+    {"row": 129, "pair": ["A07.07.02", "E03.03.01.02"], "status": "conditional_same_scope"},
+    {"row": 133, "pair": ["A07.08.03", "E03.03.02.03"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S18-MIMIC4-BASE-31",
+      "kind": "official_release",
+      "source_ids": ["MIMIC4_RELEASE31", "MIMIC4_31_DATACITE", "MIMIC4_HOSP_DOC"],
+      "identity": "10.13026/kpb9-mt58",
+      "version": "3.1",
+      "scope": "multi_setting_release",
+      "asset_relation": null,
+      "access_state": "credentialed_dua",
+      "project_license_label": "PhysioNet Credentialed Health Data License 1.5.0",
+      "primary_paths": ["A07.08.03", "E03.03.02.03"],
+      "disposition": "comprehensive_ehr_candidate",
+      "finding": "PhysioNet 固定发行说明 hosp 与 icu 来自不同临床场景系统。母包候选为综合病历，直接结果及访问政策均从版本页证实。"
+    },
+    {
+      "id": "S18-MIMIC4-ICU-COMPONENT-31",
+      "kind": "official_scope_component",
+      "source_ids": ["MIMIC4_RELEASE31", "MIMIC4_31_DATACITE", "MIMIC4_ICU_DOC"],
+      "identity": null,
+      "version": "3.1",
+      "scope": "official_scoped_component",
+      "asset_relation": {
+        "type": "component_of",
+        "target": "10.13026/kpb9-mt58",
+        "locator": "PhysioNet MIMIC-IV 3.1 Data Description / icu；MIT ICU 模块说明"
+      },
+      "access_state": "parent_release_controls_component_access",
+      "project_license_label": null,
+      "primary_paths": ["A07.07.02", "E03.03.01.02"],
+      "disposition": "icu_component_candidate_only",
+      "finding": "固定母版明确包含来自 ICU 临床系统的有界模块。申请直接目录得到 HTTP 403，采用母包证据和项目文档定位。组件有重症范围依据，未取得独立 DOI、访问凭证、载荷或单独文件版本。"
+    },
+    {
+      "id": "S18-MIMIC4-ED-22",
+      "kind": "official_release",
+      "source_ids": ["MIMIC4_ED_RELEASE22", "MIMIC4_ED22_DATACITE"],
+      "identity": "10.13026/5ntk-km72",
+      "version": "2.2",
+      "scope": "single_care_setting_release",
+      "asset_relation": null,
+      "access_state": "credentialed_dua",
+      "project_license_label": "PhysioNet Credentialed Health Data License 1.5.0",
+      "primary_paths": ["A07.07.02", "E03.03.01.02"],
+      "disposition": "emergency_release_candidate",
+      "finding": "官方独立发行围绕急诊就诊及记录。官方页指出可与 MIMIC-IV 其他资料按标识联用，尚未验证特定版本兼容和实际关联，故未据此标为 MIMIC-IV 3.1 的组成部分。"
+    },
+    {
+      "id": "S18-MIMIC4-DEMO-22",
+      "kind": "official_release",
+      "source_ids": ["MIMIC4_DEMO_RELEASE22", "MIMIC4_DEMO22_DATACITE"],
+      "identity": "10.13026/dp1f-ex47",
+      "version": "2.2",
+      "scope": "multi_setting_release",
+      "asset_relation": null,
+      "access_state": "open_under_stated_license",
+      "project_license_label": "Open Data Commons Open Database License v1.0",
+      "primary_paths": ["A07.08.03", "E03.03.02.03"],
+      "disposition": "comprehensive_ehr_candidate",
+      "finding": "作者说明 Demo 含 100 位患者的样本，范围覆盖住院与 ICU，并不包含自由文本临床记录。独立发行及开放条款均随其本身，不覆盖完整 MIMIC-IV 3.1。"
+    },
+    {
+      "id": "S18-MIMIC4-CONCEPT",
+      "kind": "concept_registration",
+      "source_ids": ["MIMIC4_MAIN_CONCEPT_DATACITE", "MIMIC4_31_DATACITE"],
+      "identity": "10.13026/07hj-2a80",
+      "version": null,
+      "scope": "concept_not_release",
+      "asset_relation": null,
+      "access_state": "verify_specific_release",
+      "project_license_label": null,
+      "primary_paths": [],
+      "disposition": "hold_concept_only",
+      "finding": "DataCite 概念 DOI 具有多个 HasVersion 关联。version 字段 latest 无法锁定一个具体研究发行，不能替代 DOI 10.13026/kpb9-mt58。"
+    },
+    {
+      "id": "S18-ADHOC-ICU-FILTER-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "version": null,
+      "scope": "unbound_filter",
+      "asset_relation": null,
+      "access_state": "not_assessed",
+      "project_license_label": null,
+      "primary_paths": [],
+      "disposition": "hold_unregistered_filter",
+      "finding": "本地筛选 ICU 行但无发行身份、固定母版和可复验的范围，不新增数据集或改母包类别。"
+    },
+    {
+      "id": "S18-CROSS-VERSION-PACKAGE-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "identity": null,
+      "version": null,
+      "scope": "unbound_version_mixture",
+      "asset_relation": null,
+      "access_state": "not_assessed",
+      "project_license_label": null,
+      "primary_paths": [],
+      "disposition": "hold_version_mixture",
+      "finding": "相近目录或字段拼接后，不能借用任一发布物的 DOI、字段定义或许可。需留出每份输入版本和单独派生范围。"
+    }
+  ],
+  "unresolved": [
+    "尚未核验受控发行的实际文件清单字段、载荷和医院或急诊组件之间的具体跨版关联。",
+    "本批裁决只支持上述署名范围、组件或登记。有其他授权条款和用途时需按实际发行另查。",
+    "既有批次保持历史研究状态。S18 拟议字段候选待主线采纳后可单独标明已处理的发行身份和场景范围子问题。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

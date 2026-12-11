@@ -1,0 +1,186 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "SEAFLUX_V20210403_REGISTRY",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "retrieved_utc": "2026-12-10T22:03:55.758326+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 16752,
+      "sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59",
+      "locator": "DataCite 发行版次、日期、输出与构成项说明",
+      "anchors": [
+        "version 2021.04.03: includes globally integrated fluxes",
+        "the sea-air CO2 flux for all spCO2 products",
+        "Units are listed in the metadata"
+      ],
+      "observed": {
+        "doi": "10.5281/zenodo.5482547",
+        "version": "2021.04.03",
+        "issued": "2021-07-07",
+        "role": "harmonized_total_net_interface_exchange_estimate",
+        "documented_output_separately_attributes_biology": false
+      }
+    },
+    {
+      "id": "SEAFLUX_PUBLISHER_PAPER",
+      "requested_url": "https://essd.copernicus.org/articles/13/4693/2021/",
+      "retrieved_utc": "2026-12-10T22:03:55.759259+00:00",
+      "http_status": 200,
+      "effective_url": "https://essd.copernicus.org/articles/13/4693/2021/",
+      "content_type": "text/html",
+      "bytes": 328034,
+      "sha256": "ea2b370a3960e2573815c1f6b725c0160e9bc6efb375013f44820498c1414173",
+      "locator": "Copernicus data availability 发行 DOI 与 citation_publication_date",
+      "anchors": [
+        "10.5281/zenodo.5482547",
+        "2021/10/15"
+      ],
+      "observed": {
+        "doi": "10.5194/essd-13-4693-2021",
+        "issued": "2021-10-15",
+        "released_asset_doi": "10.5281/zenodo.5482547"
+      }
+    },
+    {
+      "id": "LIGURIAN_PUBLISHER",
+      "requested_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1233845/full",
+      "retrieved_utc": "2026-12-10T22:03:55.762535+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1233845/full",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 1187121,
+      "sha256": "ea936c54406bf9ebc51c3ada553b4a551f3280904431e4cc393761b3a7a71ad1",
+      "locator": "Frontiers 题录与原摘要，分开记录观察、生产估计和界面通量预测",
+      "anchors": [
+        "2023/09/15",
+        "10.3389/fmars.2023.1233845",
+        "determining dissolved O2",
+        "DO balance approach provided an estimate of NCP fluxes",
+        "prediction of air-sea CO2 fluxes"
+      ],
+      "observed": {
+        "doi": "10.3389/fmars.2023.1233845",
+        "issued": "2023-09-15",
+        "components": [
+          "dissolved_oxygen_observation",
+          "net_community_oxygen_production_balance_estimate",
+          "predicted_air_sea_carbon_dioxide_net_flux"
+        ]
+      }
+    },
+    {
+      "id": "SOUTHERN_OCEAN_AUTHOR_DEPOSIT",
+      "requested_url": "https://api.archives-ouvertes.fr/search?q=doiId_s%3A%2210.1016%2Fj.jmarsys.2014.04.015%22&fl=title_s%2Cdocid%2Cabstract_s%2Curi_s%2CdoiId_s&rows=1",
+      "retrieved_utc": "2026-12-10T22:03:55.763438+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.archives-ouvertes.fr/search?q=doiId_s%3A%2210.1016%2Fj.jmarsys.2014.04.015%22&fl=title_s%2Cdocid%2Cabstract_s%2Curi_s%2CdoiId_s&rows=1",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 3000,
+      "sha256": "834f63f136f4e1ed6a38fdba78fc7c4244d60a9bece1905d53a610080591a9c4",
+      "locator": "HAL 作者归档的版本 URI、DOI 与同一原摘要的收支对象",
+      "anchors": [
+        "seasonal budget",
+        "quantifying the impacts of biology, physics and thermodynamical effect",
+        "derived from the daily change of DIC"
+      ],
+      "observed": {
+        "doi": "10.1016/j.jmarsys.2014.04.015",
+        "archive_version": "hal-01232526v1",
+        "role": "mixed_layer_dic_and_pco2_budget",
+        "estimated_components": [
+          "biology",
+          "physics",
+          "thermodynamic_effect"
+        ],
+        "linked_same_release_seaflux_partition": false
+      }
+    },
+    {
+      "id": "SOUTHERN_OCEAN_PUBLICATION_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1016/j.jmarsys.2014.04.015",
+      "retrieved_utc": "2026-12-10T22:03:55.766957+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1016/j.jmarsys.2014.04.015",
+      "content_type": "application/json",
+      "bytes": 19835,
+      "sha256": "86224f9a106e97f0078d62b0371746d6a126f94f771c12c2ae8b49bd7d4344ae",
+      "locator": "Crossref 期刊出版身份、DOI 和期次日期",
+      "anchors": [
+        "10.1016/j.jmarsys.2014.04.015",
+        "Roles of biological and physical processes"
+      ],
+      "observed": {
+        "doi": "10.1016/j.jmarsys.2014.04.015",
+        "issued": "2015-07",
+        "volume": "147"
+      }
+    },
+    {
+      "id": "INDIAN_OCEAN_DIRECT_PUBLISHER",
+      "requested_url": "https://link.springer.com/article/10.1007/s10872-007-0040-7",
+      "retrieved_utc": "2026-12-10T22:03:55.776001+00:00",
+      "http_status": 200,
+      "effective_url": "https://link.springer.com/article/10.1007/s10872-007-0040-7?error=cookies_not_supported&code=9b38f31f-4d4f-485e-a456-ff34951bb120",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 267641,
+      "sha256": "56a9826524f0b00dfde07a7d2f3c1c32639ccb17c11613a7c1febd1b3523b757",
+      "locator": "Springer 原摘要前句及出版 DOI",
+      "anchors": [
+        "Direct measurements of the air-sea CO2 flux",
+        "10.1007/s10872-007-0040-7",
+        "2007/06"
+      ],
+      "observed": {
+        "doi": "10.1007/s10872-007-0040-7",
+        "issued": "2007-06",
+        "role": "directly_observed_total_net_interface_exchange",
+        "separate_biological_flux_verified": false
+      }
+    },
+    {
+      "id": "INDIAN_OCEAN_DIRECT_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1007/s10872-007-0040-7",
+      "retrieved_utc": "2026-12-10T22:03:55.777201+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1007/s10872-007-0040-7",
+      "content_type": "application/json",
+      "bytes": 7590,
+      "sha256": "6e7f65c817ca6dc15eafe1e13aa1e0fdb77ee8424ac7a99cfd5e65faa2b7a093",
+      "locator": "Crossref 原论文 DOI、卷期、出版年月",
+      "anchors": [
+        "10.1007/s10872-007-0040-7",
+        "Air-sea CO2 flux"
+      ],
+      "observed": {
+        "doi": "10.1007/s10872-007-0040-7",
+        "issued": "2007-06",
+        "volume": "63",
+        "issue": "3"
+      }
+    }
+  ],
+  "blocked_access": [
+    {
+      "id": "SEAFLUX_ZENODO_API",
+      "requested_url": "https://zenodo.org/api/records/5482547",
+      "retrieved_utc": "2026-12-10T22:03:55.760119+00:00",
+      "http_status": 403,
+      "effective_url": "https://zenodo.org/api/records/5482547",
+      "error": "HTTP Error 403: Forbidden",
+      "fallback": "SEAFLUX_V20210403_REGISTRY"
+    },
+    {
+      "id": "LIGURIAN_PUBLICATION_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.3389/fmars.2023.1233845",
+      "retrieved_utc": "2026-12-10T22:03:55.761253+00:00",
+      "http_status": 429,
+      "effective_url": "https://api.crossref.org/works/10.3389/fmars.2023.1233845",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "LIGURIAN_PUBLISHER"
+    }
+  ]
+}

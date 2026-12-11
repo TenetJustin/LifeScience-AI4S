@@ -1,0 +1,151 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "nasa_v07_atbd",
+      "url": "https://gpm.nasa.gov/sites/default/files/2026-08/IMERG_V07_ATBD_final_260813.pdf",
+      "status": 200,
+      "bytes": 2128195,
+      "sha256": "61c979c239908ecbf6f1aa6f3001aa887aa861bc6a9e92118c14c09aa1dab9f5",
+      "observed_at": "2026-12-11T09:18:00+08:00",
+      "cache_name": "phase04_overlap_nasa_atbd.pdf"
+    },
+    {
+      "id": "nasa_v07_release",
+      "url": "https://gpm.nasa.gov/sites/default/files/2024-12/IMERG_V07_ReleaseNotes_241126.pdf",
+      "status": 200,
+      "bytes": 2216469,
+      "sha256": "f4ff5325ec4838c81ab2066770245b6af5fdb084156c983e691dff4e2b6a1091",
+      "observed_at": "2026-12-11T09:17:59+08:00",
+      "cache_name": "phase04_overlap_nasa_release.pdf"
+    },
+    {
+      "id": "noaa_cpc_readme",
+      "url": "https://ftp.cpc.ncep.noaa.gov/precip/CPC_UNI_PRCP/GAUGE_GLB/DOCU/PRCP_CU_GAUGE_V1.0GLB_0.50deg_README.txt",
+      "status": 200,
+      "bytes": 5479,
+      "sha256": "25805f396dce3ee073e77419a1203c8db896d88ea28fc8cf6ab532052b6e0e09",
+      "observed_at": "2026-12-11T09:18:11+08:00",
+      "cache_name": "phase04_overlap_cpc_readme_real.txt"
+    },
+    {
+      "id": "noaa_cpc_network",
+      "url": "https://ftp.cpc.ncep.noaa.gov/precip/CPC_UNI_PRCP/GAUGE_GLB/DOCU/Chen_et_al_2008_JGR_Gauge_Algo.pdf",
+      "status": 200,
+      "bytes": 25408395,
+      "sha256": "a91f057244c664fafc667ea5e7bc5dad27b5b811b372faedaa98346bfe870110",
+      "observed_at": "2026-12-11T09:18:44+08:00",
+      "cache_name": "phase04_overlap_cpc_article.pdf"
+    },
+    {
+      "id": "dwd_full",
+      "url": "https://api.datacite.org/dois/10.5676/DWD_GPCC/FD_M_V2022_100",
+      "status": 200,
+      "bytes": 12711,
+      "sha256": "fa76c7b07189fdeadef6b177a23d94f4ef8eebedb1a7bc7ab3b78dee9d574e3c",
+      "observed_at": "2026-12-11T09:18:40+08:00",
+      "cache_name": "phase04_overlap_dwd_full.json"
+    },
+    {
+      "id": "dwd_monitor",
+      "url": "https://api.datacite.org/dois/10.5676/DWD_GPCC/MP_M_V2022_100",
+      "status": 200,
+      "bytes": 8826,
+      "sha256": "9346825035cf3cbc1c07afcd638f5af8d5b6aed0fce08d1e50cbaf5a51ee2926",
+      "observed_at": "2026-12-11T09:17:27+08:00",
+      "cache_name": "phase04_overlap_dwd_monthly_doi.json"
+    },
+    {
+      "id": "v05_attempt",
+      "url": "https://gpm.nasa.gov/resources/documents/imerg-v05-technical-documentation",
+      "status": 404,
+      "bytes": 29503,
+      "sha256": "53cd5362f0ca4571c902e76db894f45717169baf4a58cf67dfb2ce3f27366af0",
+      "observed_at": "2026-12-11T09:18:40+08:00",
+      "cache_name": "phase04_overlap_nasa_v05.html"
+    }
+  ],
+  "inherited_source": {
+    "path": "11_validation/audit_reports/phase04_evaluation_scope_next/evidence.json",
+    "doi": "10.3390/w12010243",
+    "historical_variant": [
+      "IMERG",
+      "Late",
+      "V05",
+      "precipitationUncal"
+    ],
+    "reference": "NOAA CPC Global Daily Gauge Analysis"
+  },
+  "identities": {
+    "cpc_daily": {
+      "source": "NOAA CPC",
+      "frequency": "daily",
+      "grid_degrees": "0.5",
+      "historical_article_exact_archive_revision": null
+    },
+    "gpcc_full_monthly": {
+      "source": "DWD GPCC",
+      "version": "2022",
+      "frequency": "monthly",
+      "doi_example_1_degree": "10.5676/dwd_gpcc/fd_m_v2022_100",
+      "included_routes": [
+        "WMO GTS",
+        "historical sources"
+      ]
+    },
+    "gpcc_monitoring_monthly": {
+      "source": "DWD GPCC",
+      "version": "2022",
+      "frequency": "monthly",
+      "doi_example_1_degree": "10.5676/dwd_gpcc/mp_m_v2022_100",
+      "included_routes": [
+        "WMO GTS",
+        "SYNOP",
+        "CLIMAT"
+      ],
+      "nasa_names_cpc_synop_monthly_totals": true
+    }
+  },
+  "calibration_paths": {
+    "v05_late_precipitationUncal": {
+      "direct_gpcc_monthly_calibration": false,
+      "claim_basis": "prior official documentation and paper field"
+    },
+    "v07_late": {
+      "direct_gpcc_monthly_calibration": false,
+      "inherits_final_climatology": true
+    },
+    "v07_final_calibrated": {
+      "direct_gpcc_monthly_calibration": true,
+      "underlying_early_branch": "GPCC Full V2022",
+      "underlying_later_branch": "GPCC Monitoring V2022"
+    }
+  },
+  "nasa_document": {
+    "date": "2026-08-13",
+    "table2_full_period": [
+      "1998-01",
+      "2020-12"
+    ],
+    "table2_monitoring_start": "2021-01",
+    "section2_5_monitoring_start_text": "2020-present",
+    "boundary_conflict_unresolved": true,
+    "mapped_pages": {
+      "cover": 1,
+      "table_full": 9,
+      "table_monitor": 10,
+      "source_routes": 11,
+      "run_calibration": 15,
+      "run_table": 16
+    }
+  },
+  "dependence": {
+    "direct_cpc_daily_gridded_product_use_in_imerg_verified": false,
+    "cpc_organization_is_a_monitoring_monthly_input_contributor": true,
+    "cpc_and_gpcc_share_gts_source_channel": true,
+    "per_station_month_or_day_overlap_verified": false,
+    "shared_input_measurements_used_after_quality_selection_verified": false,
+    "common_grid_is_independence": false
+  }
+}

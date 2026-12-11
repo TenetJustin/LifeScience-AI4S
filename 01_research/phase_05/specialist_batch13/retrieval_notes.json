@@ -1,0 +1,115 @@
+[
+  {
+    "source_id": "ODS-CAL",
+    "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+    "retrieved_at": "2026-12-10T17:02:39+00:00",
+    "error": "The read operation timed out",
+    "result": "read_timeout_while_seeking_absorption_definition",
+    "substitute_anchor_ids": [
+      "MED-XYLOSE",
+      "NIDDK-BREATH"
+    ]
+  },
+  {
+    "source_id": "ABSORB-QUERY",
+    "url": "https://api.crossref.org/works?rows=5&query.bibliographic=fractional%20calcium%20absorption%20healthy%20women%20dual%20stable%20isotope%20calcium%20absorption%20absorption%20human%20trial",
+    "retrieved_at": "2026-12-10T17:03:20+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "http_429_prevented_primary_absorption_source_lookup",
+    "substitute_anchor_ids": [
+      "MED-XYLOSE",
+      "NIDDK-BREATH"
+    ]
+  },
+  {
+    "source_id": "BIOCYCLE",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2613969/",
+    "retrieved_at": "2026-12-10T17:02:39+00:00",
+    "status_code": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2613969/",
+    "content_type": "text/html",
+    "bytes": 171637,
+    "sha256": "81ad120b457f98fea049b71addd5f04573435e1972313a565dce7e4c5407e25d",
+    "extension": "html",
+    "actual_page_title": "Production of Nitric Oxide and Expression of Inducible Nitric Oxide Synthase in Ovarian Cystic Tumors - PMC",
+    "result": "unexpected_pmc_article",
+    "substitute_anchor_ids": [
+      "BIOCYCLE-AIM",
+      "BIOCYCLE-TIME"
+    ]
+  },
+  {
+    "source_id": "BIO-CYCLE-LIPID",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2819756/",
+    "retrieved_at": "2026-12-10T17:03:20+00:00",
+    "status_code": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2819756/",
+    "content_type": "text/html",
+    "bytes": 172245,
+    "sha256": "2ccb52474d001516a3b85e57c73a846de65daefac85ac182acb4dd7b5be36e83",
+    "extension": "html",
+    "actual_page_title": "Hormone regulation of microglial cell activation: relevance to multiple sclerosis - PMC",
+    "result": "unexpected_pmc_article",
+    "substitute_anchor_ids": [
+      "BIOCYCLE-AIM",
+      "BIOCYCLE-TIME"
+    ]
+  },
+  {
+    "source_id": "GOAL-BIO",
+    "url": "https://www.nichd.nih.gov/research/supported/biocycle",
+    "retrieved_at": "2026-12-10T17:03:20+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "BIOCYCLE-AIM",
+      "BIOCYCLE-TIME"
+    ]
+  },
+  {
+    "source_id": "BIOLINCC-BIO",
+    "url": "https://biolincc.nhlbi.nih.gov/studies/biocycle/",
+    "retrieved_at": "2026-12-10T17:03:20+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "BIOCYCLE-AIM",
+      "BIOCYCLE-TIME"
+    ]
+  },
+  {
+    "source_id": "HR-RECOVERY",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10536127/",
+    "retrieved_at": "2026-12-10T17:02:39+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/10536127/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "ba40b57ee5a829de4249822f748d72cb6be791e0c798ae0474b788509a293cc7",
+    "extension": "html",
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov",
+    "result": "http_203_verification_page",
+    "substitute_anchor_ids": [
+      "NIOSH-WORK-REC"
+    ]
+  },
+  {
+    "source_id": "HR-RECOVERY-XREF",
+    "url": "https://api.crossref.org/works/10.1056/NEJM199910283411804",
+    "retrieved_at": "2026-12-10T17:02:39+00:00",
+    "status_code": 200,
+    "effective_url": "https://api.crossref.org/works/10.1056/NEJM199910283411804",
+    "content_type": "application/json",
+    "bytes": 4872,
+    "sha256": "62263a75db8939ab83be00dfd7433a1544586dc96aeb292a7ec08a9714d42610",
+    "extension": "html",
+    "actual_page_title": "Heart-Rate Recovery Immediately after Exercise as a Predictor of Mortality",
+    "result": "title_and_identifier_available_but_no_primary_text_or_abstract",
+    "substitute_anchor_ids": [
+      "NIOSH-WORK-REC"
+    ]
+  }
+]

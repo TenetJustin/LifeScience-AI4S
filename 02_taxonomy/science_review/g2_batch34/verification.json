@@ -1,0 +1,25 @@
+{
+  "result": "passed_movement_event_and_aggregate_spatial_boundary_replay",
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "mapping_row": 62,
+  "relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_boundary_cases": 4,
+  "individual_trajectories_or_population_flow_independently_verified": 0,
+  "synthetic_fixtures": {
+    "FIXED_REPEATED_OBSERVATION_OF_ONE_ANIMAL": "row62_individual_motion_candidate",
+    "GROUP_LAUNCH_EVENT_WITHOUT_TRACKS": "row62_event_candidate_only",
+    "SOCIAL_CALLS_BEFORE_MOTION": "row64_separate_communication",
+    "AGGREGATED_SEASONAL_MAP": "spatial_context_without_individual_motion",
+    "PREDICTED_HABITAT_CONNECTIVITY": "model_only_without_tracked_movement",
+    "DOCUMENTED_DEMOGRAPHIC_MOVEMENT_RESULT": "row89_separate_population",
+    "VERSION_SCOPED_WITH_NO_EVENT_METADATA": "hold_movement_unit",
+    "MOVEMENT_OVERVIEW_WITH_NO_RELEASE": "hold_release"
+  },
+  "source_receipts": 12,
+  "used_source_receipts": 10,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

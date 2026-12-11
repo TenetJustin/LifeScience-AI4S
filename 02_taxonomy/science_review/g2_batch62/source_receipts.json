@@ -1,0 +1,156 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "sources": [
+    {
+      "id": "NEON_PRODUCT_SCHEMA",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10003.001",
+      "role": "publisher_product_definition",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:25:44+00:00",
+      "response_bytes": 82457,
+      "response_sha256": "dda59677409e2b1542313668dab996d06e3eaf69d3e71c8e625db22010a57df3",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "NEON_V2025_DOI_REGISTRY",
+      "url": "https://api.datacite.org/dois/10.48443/3nka-yg96",
+      "role": "data_doi_release_identity",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:26:23+00:00",
+      "response_bytes": 40983,
+      "response_sha256": "f157e0c476274dd7585483e12145cbde60c5594434a5197dd8cd9a32b1b37a1e",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "NEON_USER_GUIDE_VD",
+      "url": "https://data.neonscience.org/api/v0/documents/NEON_bird_userGuide_vD",
+      "role": "publisher_historical_reporting_guide",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:27:17+00:00",
+      "response_bytes": 557377,
+      "response_sha256": "4f262d946b51cee45f86fa2f084b7c833780c65c92ccd23e06f5159214076c84",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "NEON_USER_GUIDE_VG",
+      "url": "https://data.neonscience.org/api/v0/documents/NEON_bird_userGuide_vG",
+      "role": "publisher_later_reporting_guide",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:26:23+00:00",
+      "response_bytes": 559793,
+      "response_sha256": "cce347d4b507ae812929121fa2df4323841495d9337dc94d84dd8ac90d1a9a0c",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "GBIF_SURVEY_GUIDE",
+      "url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "role": "official_reporting_standard",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:25:45+00:00",
+      "response_bytes": 506397,
+      "response_sha256": "e24bc7a8bac1d727759195d5b6c203b0ba0e5d78dfa73a3ab7e3dc80c60f2a0c",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "GBIF_GUIDE_TAGS",
+      "url": "https://api.github.com/repos/gbif/doc-guide-publishing-survey-data/tags?per_page=6",
+      "role": "official_standard_git_tag",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:28:23+00:00",
+      "response_bytes": 1853,
+      "response_sha256": "251056d5faaf1bf8f76631d9565c1945929a8c5f2865ee6486ac4a32a9bf93ab",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    },
+    {
+      "id": "GBIF_GUIDE_RELEASES",
+      "url": "https://api.github.com/repos/gbif/doc-guide-publishing-survey-data/releases?per_page=6",
+      "role": "official_standard_release",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:28:23+00:00",
+      "response_bytes": 8719,
+      "response_sha256": "88d181d38c60539f58613023f0361ddd0d8d15388c3ad157c1b94a5ecb25d4b6",
+      "response_in_git": false,
+      "science_data_files_loaded": false
+    }
+  ],
+  "science_payloads_fetched": 0,
+  "document_version_pins": {
+    "NEON_USER_GUIDE_VD": {
+      "revision": "D",
+      "date": "2024-04-09",
+      "section": "3.7 Data Relationships"
+    },
+    "NEON_USER_GUIDE_VG": {
+      "revision": "G",
+      "date": "2026-03-23",
+      "section": "3.3 and 3.7"
+    },
+    "GBIF_SURVEY_GUIDE": {
+      "version": "v2.0",
+      "date": "2026-12-04",
+      "section": "7.3 Reporting absences or non-detections",
+      "git_commit": "d824bcb87278e2f8b2396cd44cc64127a59a6b1e"
+    }
+  },
+  "official_pdf_text_anchors": [
+    {
+      "source": "NEON_USER_GUIDE_VD",
+      "page": 9,
+      "display_line": 37,
+      "safe_phrase": "records from these two tables can be joined on eventID"
+    },
+    {
+      "source": "NEON_USER_GUIDE_VD",
+      "page": 9,
+      "display_line": 41,
+      "safe_phrase": "Duplicates and/or missing data may exist"
+    },
+    {
+      "source": "NEON_USER_GUIDE_VG",
+      "page": 8,
+      "display_line": 10,
+      "safe_phrase": "the field samplingImpractical was added"
+    },
+    {
+      "source": "NEON_USER_GUIDE_VG",
+      "page": 8,
+      "display_line": 11,
+      "safe_phrase": "a record when a point could not be sampled"
+    },
+    {
+      "source": "NEON_USER_GUIDE_VG",
+      "page": 10,
+      "display_line": 24,
+      "safe_phrase": "tables can be joined on eventID, plotID, and pointID"
+    },
+    {
+      "source": "NEON_USER_GUIDE_VG",
+      "page": 10,
+      "display_line": 27,
+      "safe_phrase": "Duplicates and/or missing data may exist"
+    }
+  ],
+  "other_attempts": [
+    {
+      "url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+      "status": "HTTP 403",
+      "alternative": "GBIF_SURVEY_GUIDE"
+    },
+    {
+      "url": "https://docs.gbif.org/guide-publishing-survey-data/2.0/en/",
+      "status": "HTTP 404",
+      "alternative": "GBIF_SURVEY_GUIDE plus official v2.0 Git tag"
+    },
+    {
+      "url": "https://data.neonscience.org/api/v0/documents/NEON_bird_userGuide_vE",
+      "status": "HTTP 200; revision E dated 2025-02-18 after release generation",
+      "used_for_release_schema": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "task": "04.14",
+  "fixtures": {
+    "reference_version_identity": "confirmed_scope",
+    "catalog_as_frozen_erd": "scope_mismatch",
+    "heldout_not_all_checklists": "confirmed_scope",
+    "full_sample_treated_as_validation": "scope_mismatch",
+    "area_occ_score": "confirmed_scope",
+    "restricted_occurrence_score": "confirmed_scope",
+    "roc_scope_swapped": "scope_mismatch",
+    "site_group_replay": "unverified",
+    "week_member_count": "unverified",
+    "standardized_breeding_trend": "confirmed_scope",
+    "nonbreeding_trend_as_comparator": "scope_mismatch",
+    "bbs_historical_cutoff": "unresolved_metadata",
+    "bbs_current_observation": "confirmed_scope",
+    "bbs_derived_archive_as_count": "scope_mismatch",
+    "current_archive_as_fink_member_data": "unsupported_scope",
+    "statistical_similarity_as_independent_members": "unverified"
+  },
+  "source_replay": {
+    "verified_hashes": 7,
+    "checks": [
+      "archive_identity",
+      "erd2016_and_years",
+      "erd2016_start_end",
+      "eligible_and_holdout",
+      "weekly_support",
+      "weekly_resampling",
+      "aoo_validated_accuracy",
+      "aoo_kappa",
+      "occurrence_conditioning",
+      "occurrence_validated_accuracy",
+      "occurrence_kappa",
+      "external_source_independence_as_reported",
+      "fig5_quant_scope",
+      "fig5_credible_interval",
+      "bbs_reference_different_end_year",
+      "ebird_current_product_documentation",
+      "doi_candidate_not_found",
+      "journal_doi_and_article",
+      "journal_publication_date",
+      "official_bbs_point_count_unit",
+      "observed_present_release_identity",
+      "analyzed_present_release_identity"
+    ]
+  },
+  "scientific_model_or_records_rerun": false
+}

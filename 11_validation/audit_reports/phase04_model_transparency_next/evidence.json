@@ -1,0 +1,395 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "task": "04.12",
+  "recommendation": "partial",
+  "scope": "公开地球观测、自然林分、天气与科研工作流原文。只取模型或出版的元数据、说明与公开评价汇总。",
+  "artifacts": {
+    "workflow": "11_validation/audit_reports/ai_developer_data_workflow_next/source_receipts.json",
+    "trees": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "weather": "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+    "agent": "11_validation/audit_reports/phase04_agent_methods_next/evaluation_records.json"
+  },
+  "original_receipts": {
+    "HLSL30-2.0": [
+      "workflow",
+      [
+        "used",
+        2
+      ],
+      "status",
+      "url",
+      "sha256"
+    ],
+    "TREES-VERSION": [
+      "trees",
+      [
+        "sources",
+        "TREES-VERSION"
+      ],
+      "http_status",
+      "url",
+      "source_sha256"
+    ],
+    "GENCAST-PUBLICATION": [
+      "weather",
+      [
+        "primary_sources",
+        "GENCAST"
+      ],
+      "http_status",
+      "official_url",
+      "sha256"
+    ],
+    "GENCAST-ERA5": [
+      "weather",
+      [
+        "primary_sources",
+        "ERA5"
+      ],
+      "http_status",
+      "official_url",
+      "sha256"
+    ],
+    "LLAMA-AUTHORS": [
+      "agent",
+      [
+        "sources",
+        "llama_article"
+      ],
+      "http_status",
+      "official_url",
+      "sha256"
+    ],
+    "LLAMA-META-CARD": [
+      "agent",
+      [
+        "sources",
+        "llama_card"
+      ],
+      "http_status",
+      "official_url",
+      "sha256"
+    ],
+    "SCIENCEAGENTBENCH": [
+      "agent",
+      [
+        "sources",
+        "sab"
+      ],
+      "http_status",
+      "official_url",
+      "sha256"
+    ]
+  },
+  "original_selectors": {
+    "P01": [
+      "workflow",
+      [
+        "used",
+        2,
+        "version"
+      ],
+      "HLSL30 collection version 2.0"
+    ],
+    "T01": [
+      "trees",
+      [
+        "research_records",
+        4,
+        "release_doi"
+      ],
+      "10.5281/zenodo.6780578"
+    ],
+    "T02": [
+      "trees",
+      [
+        "sources",
+        "TREES-VERSION",
+        "version"
+      ],
+      "1.0.1"
+    ],
+    "T03": [
+      "trees",
+      [
+        "sources",
+        "TREES-PAPER",
+        "locators",
+        "timing"
+      ],
+      "the timestamp of all the patches must fit the respective label year"
+    ],
+    "G01": [
+      "weather",
+      [
+        "requirements_by_task",
+        0,
+        "training_data_boundary"
+      ],
+      "1979–2018 重训，2019 测试"
+    ],
+    "G02": [
+      "weather",
+      [
+        "requirements_by_task",
+        0,
+        "validation_reference"
+      ],
+      "ERA5 参照和对照系统的 HRES-fc0 分析参考"
+    ],
+    "G03": [
+      "weather",
+      [
+        "primary_sources",
+        "GENCAST",
+        "locators",
+        "distribution_skill"
+      ],
+      "id=\"Sec6\""
+    ],
+    "L01": [
+      "agent",
+      [
+        "sources",
+        "llama_card",
+        "version"
+      ],
+      "e2e67cd8b0feca839666b7082dcc1c4fc0ae11e2"
+    ],
+    "L02": [
+      "agent",
+      [
+        "records",
+        3,
+        "documented_asset"
+      ],
+      "Meta Llama 3.1 70B Instruct"
+    ],
+    "L03": [
+      "agent",
+      [
+        "records",
+        3,
+        "training_data"
+      ],
+      "2023 年 12 月"
+    ],
+    "L04": [
+      "agent",
+      [
+        "records",
+        3,
+        "model_training_data_status"
+      ],
+      "source_categories_and_family_total_disclosed_full_manifest_not_verified"
+    ],
+    "L05": [
+      "agent",
+      [
+        "sources",
+        "sab",
+        "locators",
+        5
+      ],
+      "S4.T3"
+    ],
+    "L06": [
+      "agent",
+      [
+        "blocked_attempt",
+        "http_status"
+      ],
+      401
+    ]
+  },
+  "new_public_document_receipts": {
+    "PRITHVI-REG": {
+      "url": "https://huggingface.co/api/models/ibm-nasa-geospatial/Prithvi-EO-2.0-300M",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:11:50+08:00",
+      "format": "json",
+      "cache_name": "phase04_public_prithvi_registry.json",
+      "bytes": 1514,
+      "sha256": "f89ab853918ca282031d4b0ab85946a8b693b6601c4f26bd9c6c1ae5586117ea",
+      "fields": [
+        [
+          [
+            "id"
+          ],
+          "ibm-nasa-geospatial/Prithvi-EO-2.0-300M"
+        ],
+        [
+          [
+            "sha"
+          ],
+          "9eb1b1102806593963daa333bcc491b1c6f8562f"
+        ]
+      ]
+    },
+    "PRITHVI-PINNED-CARD": {
+      "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/raw/9eb1b1102806593963daa333bcc491b1c6f8562f/README.md",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:12:02+08:00",
+      "format": "text",
+      "cache_name": "phase04_public_prithvi_card.md",
+      "bytes": 7835,
+      "sha256": "0f85c7d59f91566bd7c8a11793ad0e4a342d22b88bd8d470a7a27c1f5ed53917",
+      "markers": [
+        "HLS V2 product (30m granularity) using 4.2M samples",
+        "Prithvi-EO-2.0-600M-TL outperforms the previous Prithvi-EO model by 8%"
+      ]
+    },
+    "PRITHVI-ABS": {
+      "url": "https://arxiv.org/abs/2412.02732",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:12:03+08:00",
+      "format": "html",
+      "cache_name": "phase04_public_prithvi_abs.html",
+      "bytes": 47646,
+      "sha256": "63221a4cd52606d32e046b9d7968890dd36592bda7a3a05a0917324034f507c6",
+      "markers": [
+        "last revised 6 Mar 2026 (this version, v3)",
+        "arXiv:2412.02732v3"
+      ]
+    },
+    "PRITHVI-PAPER-V3": {
+      "url": "https://arxiv.org/html/2412.02732v3",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:12:22+08:00",
+      "format": "html",
+      "cache_name": "phase04_public_prithvi_paper.html",
+      "bytes": 513402,
+      "sha256": "382607a8cabd9d726d9224deee2536fe9cbb30bcbf27cde640d45f740414b019",
+      "markers": [
+        "TABLE X : Weighted F1 score and standard deviation for the land cover classification task",
+        "1.0 72.7 (0.3) 74.5 (0.3) 76.0 (0.3) 76.1 (0.2)",
+        "Prithvi-EO- 2.0-300M Prithvi-EO- 2.0-600M 1.0 72.7 (0.3) 74.5 (0.3) 76.0 (0.3) 76.1 (0.2)"
+      ]
+    },
+    "TREES-PAPER-REPLAY": {
+      "url": "https://essd.copernicus.org/articles/15/681/2023/",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:12:23+08:00",
+      "format": "html",
+      "cache_name": "phase04_public_trees_paper.html",
+      "bytes": 327171,
+      "sha256": "e8b759d2638cf6463743f7366a4b9ca34a4c6318bc78c4bf17f24c85efecb50a",
+      "markers": [
+        "the timestamp of all the patches must fit the respective label year",
+        "the models trained using aerial data outperformed those trained with S2 by 17 % and 13 %, respectively",
+        "In terms of weighted F 1 and mAP"
+      ]
+    },
+    "GENCAST-PAPER-REPLAY": {
+      "url": "https://www.nature.com/articles/s41586-024-08252-9",
+      "status": 200,
+      "retrieval_mtime_beijing": "2026-12-11T06:12:36+08:00",
+      "format": "html",
+      "cache_name": "phase04_public_gencast_paper.html",
+      "bytes": 505913,
+      "sha256": "6ff5f443f02d17864253529c4372fc72514564a47dd3aafd74a3736c8aadbc2f",
+      "markers": [
+        "97.2% of our 1,320 variable, lead time and vertical level combinations",
+        "1,320 scorecard targets do not each represent independent forecast tasks"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "MT01",
+      "model": "IBM/NASA Prithvi-EO-2.0-300M",
+      "scope": "地表覆盖分类",
+      "card_status": "fixed_publisher_card_verified",
+      "card_identifier": "9eb1b1102806593963daa333bcc491b1c6f8562f",
+      "training_disclosure": "卡披露 NASA HLS V2、30 m 和 420 万样本；NASA HLSL30 2.0 是可定位上游集合之一，未核所有训练样本和集合成员。",
+      "author_evaluation": "arXiv v3 表 X 的 Sen4Map 地表覆盖分类，数据比例 1.0 时 300M 加权 F1 为 76.0（标准差 0.3）。固定 300M 卡中的 8% 概述指 600M-TL。",
+      "unknown": "确切训练文件、模型卡提交对应的实测模型制品、分割成员和独立训练重叠无证。",
+      "receipts": [
+        "PRITHVI-REG",
+        "PRITHVI-PINNED-CARD",
+        "PRITHVI-ABS",
+        "PRITHVI-PAPER-V3",
+        "HLSL30-2.0"
+      ],
+      "selectors": [
+        "P01"
+      ]
+    },
+    {
+      "id": "MT02",
+      "model": "TreeSatAI 论文比较的多个模型",
+      "scope": "自然树种和林分多标签分类",
+      "card_status": "no_standalone_card_verified_in_scope",
+      "card_identifier": null,
+      "training_disclosure": "论文登记航空与 S1／S2 输入和林业管理标签，图块时戳须符合标签年；数据归档 v1.0.1 可以独立定位。",
+      "author_evaluation": "对照 ResNet 与 MLP 的单源比较，作者称航空模型相对 S2 的 weighted F1 和 mAP 各高 17%、13%，保留作者比较口径。",
+      "unknown": "不从论文或数据归档推定某精确模型制品的公开卡、训练实际发行、成员、测试独立性或推断制品。",
+      "receipts": [
+        "TREES-PAPER-REPLAY",
+        "TREES-VERSION"
+      ],
+      "selectors": [
+        "T01",
+        "T02",
+        "T03"
+      ]
+    },
+    {
+      "id": "MT03",
+      "model": "GenCast（Nature 版本）",
+      "scope": "非生物集合天气预报",
+      "card_status": "no_standalone_card_verified_in_scope",
+      "card_identifier": null,
+      "training_disclosure": "ERA5 开发训练 1979–2017，开发验证 2018；冻结后 1979–2018 重训，2019 测试。",
+      "author_evaluation": "论文报告相对 ENS，在 1,320 项变量、提前期及垂直层组合中有 97.2% 表现显著更好。这些组合彼此存在依赖，不是 1,320 项独立观察。ERA5 和 HRES-fc0 是声明的分析参照。",
+      "unknown": "固定模型卡与参数发行绑定、精确 ERA5 快照与训练成员、同一时间的独立实测参照以及项目复算待证。",
+      "receipts": [
+        "GENCAST-PAPER-REPLAY",
+        "GENCAST-PUBLICATION",
+        "GENCAST-ERA5"
+      ],
+      "selectors": [
+        "G01",
+        "G02",
+        "G03"
+      ]
+    },
+    {
+      "id": "MT04",
+      "model": "Meta Llama 3.1 70B Instruct",
+      "scope": "普通科研代码评测的通用基线，限公开论文汇总",
+      "card_status": "fixed_publisher_family_card_verified",
+      "card_identifier": "e2e67cd8b0feca839666b7082dcc1c4fc0ae11e2",
+      "training_disclosure": "系列模型卡披露约 15 万亿 token 以及预训练截止 2023 年 12 月，并描述微调材料大类。",
+      "author_evaluation": "ScienceAgentBench 原文 §§3–4、表 3 定位该模型的作者外部比较；按程序有效执行、任务成功及同一工具设置解释，未复制具体任务或重新评分。",
+      "unknown": "精确训练成员、语料和评测任务重叠、确切评测权重、独立实跑及授权待证。",
+      "receipts": [
+        "LLAMA-META-CARD",
+        "LLAMA-AUTHORS",
+        "SCIENCEAGENTBENCH"
+      ],
+      "selectors": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06"
+      ]
+    }
+  ],
+  "retrieval_notes": {
+    "gen_cast_redirect_initial_http": 303,
+    "gen_cast_final_http": 200,
+    "llama_original_host_historical_status": 401,
+    "llama_alternative": "沿用 Meta 出版者公开代码仓库固定提交的内容回执，不重复请求受限镜像。"
+  },
+  "counts": {
+    "scientific_assets_downloaded": 0,
+    "model_payloads_downloaded": 0,
+    "model_runs": 0,
+    "actual_results_recomputed": 0,
+    "full_manifests_verified": 0,
+    "gates_approved": 0
+  }
+}

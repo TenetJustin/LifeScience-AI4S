@@ -1,0 +1,158 @@
+{
+  "W52-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.3389/fanim.2026.1807554",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 18415,
+    "metadata_sha256": "313b39d589cc0ab7bf7b577557243082cdeea80f84f36d37e53c6acfce3fdc68",
+    "observed": {
+      "DOI": "10.3389/fanim.2026.1807554",
+      "title": [
+        "Assessing long-term changes in group-level qualitative behavioural assessment in housed dairy cattle: a longitudinal study"
+      ],
+      "type": "journal-article",
+      "container-title": [
+        "Frontiers in Animal Science"
+      ],
+      "publisher": "Frontiers Media SA",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            17
+          ]
+        ]
+      },
+      "volume": "7",
+      "article-number": "1807554",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2026-04-17T00:00:00Z",
+            "timestamp": 1776384000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "resource": {
+        "primary": {
+          "URL": "https://www.frontiersin.org/articles/10.3389/fanim.2026.1807554/full"
+        }
+      },
+      "relation": {},
+      "update-to": null,
+      "updated-by": null
+    }
+  },
+  "W52-RESOLVER": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.3389/fanim.2026.1807554",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 302,
+    "location": "https://www.frontiersin.org/articles/10.3389/fanim.2026.1807554/full",
+    "server": "envoy",
+    "retry_after": null
+  },
+  "W52-ABSTRACT": {
+    "method": "HEAD",
+    "url": "https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2026.1807554/abstract",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 301,
+    "location": "/journals/animal-science/articles/10.3389/fanim.2026.1807554/full",
+    "server": "envoy",
+    "retry_after": null
+  },
+  "W52-FULL": {
+    "method": "HEAD",
+    "url": "https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2026.1807554/full",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "W52-PUBLISHER-POLICY": {
+    "method": "GET",
+    "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 412508,
+    "metadata_sha256": "60bd913c69cc25c27b9a60558311fcb38eb7e24eb74cd7bf7c2458f4c121cc92",
+    "observed": {
+      "article_cc_by": true,
+      "data_availability_statements_required": true,
+      "examples_contained_article": true,
+      "examples_restrictions": true,
+      "persistent_identifier_discussed": true
+    }
+  },
+  "W52-EUROPE-PMC": {
+    "method": "GET",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3389%2Ffanim.2026.1807554%22&format=json&resultType=lite&pageSize=4",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": null,
+    "error": "The read operation timed out"
+  },
+  "W52-DATACITE-BARE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.3389%2Ffanim.2026.1807554%22&page%5Bsize%5D=8",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 205,
+    "metadata_sha256": "58d8bb85d826ad63f47dd241cfb75320b32db4aa779eeed458e7e48a57096f3a",
+    "observed": {
+      "query": "relatedIdentifiers.relatedIdentifier:\"10.3389/fanim.2026.1807554\"",
+      "hits": 0,
+      "items": []
+    }
+  },
+  "W52-DATACITE-URL": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%22https%3A%2F%2Fdoi.org%2F10.3389%2Ffanim.2026.1807554%22&page%5Bsize%5D=8",
+    "retrieved_at": "2026-12-11T08:39:42+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 229,
+    "metadata_sha256": "c35e3693aef71d3949df5eb02e3c6caaee9dcc60608143596b52479033117f2c",
+    "observed": {
+      "query": "relatedIdentifiers.relatedIdentifier:\"https://doi.org/10.3389/fanim.2026.1807554\"",
+      "hits": 0,
+      "items": []
+    }
+  },
+  "W52-DATACITE-TITLE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%22Assessing+long-term+changes+in+group-level+qualitative+behavioural+assessment+in+housed+dairy+cattle%22&page%5Bsize%5D=8",
+    "retrieved_at": "2026-12-11T08:39:43+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 253,
+    "metadata_sha256": "2d9ccf0f931cb26340407ce015359949d9c43d35fa4a52ee4e279b85e8f5f768",
+    "observed": {
+      "query": "titles.title:\"Assessing long-term changes in group-level qualitative behavioural assessment in housed dairy cattle\"",
+      "hits": 0,
+      "items": []
+    }
+  }
+}

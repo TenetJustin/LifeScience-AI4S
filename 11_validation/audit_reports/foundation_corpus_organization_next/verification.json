@@ -1,0 +1,139 @@
+{
+  "official_receipts": 7,
+  "synthetic_cases": 12,
+  "results": {
+    "bounded_mixed_manifest": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "mirror_crosses_source_family": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "same_source_family_crosses_partition"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "mirror_renamed_same_bytes": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "same_bytes_cross_partition"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "tile_rights_from_another_collection": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "unresolved_rights_for_role_and_release"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "file_not_acquired_and_no_digest": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "unresolved_family_or_digest"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "generated_output_without_lineage": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "generation_provenance_unresolved"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "record_unknown_sensor_support": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "observation_support_unresolved"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "no_model_training_source_disclosure": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "heldout_prior_exposure_unresolved"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "publication_excludes_training": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "role_excluded_by_source_terms"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "no_independent_heldout_inventory": {
+      "counts_by_role": {
+        "heldout_evaluation": 0,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "training_or_heldout_inventory_missing"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "unknown_component": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "unresolved_fixed_source_or_unit",
+        "unresolved_rights_for_role_and_release"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    },
+    "duplicate_record_id": {
+      "counts_by_role": {
+        "heldout_evaluation": 1,
+        "training": 2,
+        "validation": 0
+      },
+      "findings": [
+        "missing_or_duplicate_record_identity"
+      ],
+      "actual_corpus_admission_or_model_access": false
+    }
+  },
+  "released_real_corpora": 0,
+  "training_runs": 0
+}

@@ -1,0 +1,158 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "task": "04.14",
+  "recommendation": "partial",
+  "scope": "既有气象、宏观生态、普通临床聚合评价及公开文献核审研究的实际数据角色。",
+  "role_value_format": ["value", "evidence_status", "source_ids"],
+  "evidence_statuses": ["published_document_role", "author_reported_result", "official_id_or_availability"],
+  "fields": [
+    "direct_observation_role", "training_family", "exact_training_release",
+    "verified_training_membership", "test_window", "evaluation_reference",
+    "train_test_source_relation", "independent_reference_verified",
+    "inference_product"
+  ],
+  "artifacts": {
+    "generation": "11_validation/audit_reports/generative_science_data_next/generation_data_evidence.json",
+    "climate_facts": "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+    "worldcover_identity": "11_validation/audit_reports/dataset_identity_review_next/source_receipts.json",
+    "worldcover_reference": "11_validation/asset_pilot_precheck_next/reference_review.json",
+    "multimodal": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "clinical": "11_validation/audit_reports/phase04_development_next/evidence.json",
+    "knowledge": "11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json",
+    "mapping": "11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json"
+  },
+  "witnesses": {
+    "GENCAST-DATA": ["generation", ["primary_sources", "GENCAST", "locators", "data"], "id=\"Sec22\""],
+    "GENCAST-TIME": ["generation", ["requirements_by_task", 0, "training_data_boundary"], "2019 测试"],
+    "GENCAST-ESTIMATES": ["generation", ["requirements_by_task", 0, "target"], "集合轨迹为模型生成样本"],
+    "GENCAST-REFERENCE": ["generation", ["requirements_by_task", 0, "validation_reference"], "HRES-fc0"],
+    "ERA5": ["generation", ["primary_sources", "ERA5", "locators", "assimilation"], "called data assimilation"],
+    "WC-MAP": ["climate_facts", ["claims", 2, "statement"], "来自模型分类预测"],
+    "WC-ID": ["worldcover_identity", ["sources", 16, "observed", "doi"], "10.5281/zenodo.7254221"],
+    "WC-LAYER": ["worldcover_reference", ["candidate", "role"], "external_reference"],
+    "WC-ACCESS": ["worldcover_reference", ["candidate", "distribution", "access"], "not_public_per_publisher"],
+    "WC-UNIT": ["worldcover_reference", ["tile"], "N00E006"],
+    "TREE-UNIT": ["multimodal", ["research_records", 4, "unit_and_relation"], "航空、雷达及光学传感器"],
+    "TREE-YEAR": ["multimodal", ["sources", "TREES-PAPER", "locators", "timing"], "fit the respective label year"],
+    "TREE-DATA": ["multimodal", ["research_records", 4, "release_doi"], "10.5281/zenodo.6780578"],
+    "TREE-COMPARISON": ["multimodal", ["sources", "TREES-PAPER", "locators", "compare"], "uni-sensor and multi-sensor"],
+    "ZECH-OBSERVATION": ["clinical", ["current_acquisition", "locators", 1, 1], "A total of 158,323 chest radiographs"],
+    "ZECH-OUTSIDE": ["clinical", ["milestones", 0, "result"], "外部 IU 队列为 0.815"],
+    "ZECH-LIMIT": ["clinical", ["milestones", 0, "limit"], "未验证真实临床部署"],
+    "BIOVILT-TASK": ["multimodal", ["research_records", 3, "unit_and_relation"], "当前图像和报告"],
+    "BIOVILT-RELEASE-LIMIT": ["multimodal", ["research_records", 3, "reject"], "论文 MIMIC-CXR v2 的引用不据此精确绑定当前目录 v2.1.0"],
+    "MIMIC-CATALOG": ["multimodal", ["sources", "MIMIC-CXR", "version"], "2.1.0"],
+    "SCIFACT-LABEL": ["knowledge", ["primary_sources", "SCIFACT", "locators", "label", "search_term"], "Label prediction"],
+    "SCIFACT-OPEN-POOL": ["knowledge", ["primary_sources", "SCIFACT-OPEN", "locators", "pooling", "search_term"], "Pooling for evidence collection"],
+    "SCIFACT-INSUFFICIENT": ["knowledge", ["primary_sources", "SCIFACT-OPEN", "locators", "nei", "search_term"], "Not Enough Info"]
+  },
+  "cases": [
+    {
+      "id": "R01", "framework": "GenCast", "fixed_publication": "10.1038/s41586-024-08252-9",
+      "domain": "weather", "question": "给定气象分析状态时，后续集合预测的概率分布表现如何？",
+      "existing_mapping": null,
+      "values": {
+        "direct_observation_role": null,
+        "training_family": ["作者披露使用 ERA5 再分析，冻结设定后用 1979–2018 年重训。", "author_reported_result", ["GENCAST-DATA", "GENCAST-TIME", "ERA5"]],
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": [2019, "author_reported_result", ["GENCAST-TIME"]],
+        "evaluation_reference": ["作者使用 ERA5，对照另用 HRES-fc0 分析参考。", "published_document_role", ["GENCAST-REFERENCE"]],
+        "train_test_source_relation": ["训练和一项评估同属 ERA5 来源族，具不同时间分区；分析产品不自动继承实测身份。", "published_document_role", ["GENCAST-TIME", "GENCAST-REFERENCE", "ERA5"]],
+        "independent_reference_verified": null,
+        "inference_product": ["给定条件的生成天气集合轨迹。", "published_document_role", ["GENCAST-ESTIMATES"]]
+      },
+      "missing_reason": "缺模型运行对应的原始观测成员、精确输入快照、成员列表及独立现场参照检查。作者报告的测试年不等于现场测量年份覆盖。"
+    },
+    {
+      "id": "R02", "framework": "ESA WorldCover v200", "fixed_publication": "10.5281/zenodo.7254221",
+      "domain": "ecology", "question": "固定图幅的模型地表类图能否由独立参考核验？",
+      "existing_mapping": null,
+      "values": {
+        "direct_observation_role": null,
+        "training_family": null,
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": null,
+        "evaluation_reference": ["作者公开验证方法提供区域抽样和参照角色，固定图幅 N00E006 的参照不公开且未绑定到实际发布。", "official_id_or_availability", ["WC-LAYER", "WC-ACCESS", "WC-UNIT"]],
+        "train_test_source_relation": null,
+        "independent_reference_verified": null,
+        "inference_product": ["v200 Map 为模型分类预测组件。", "official_id_or_availability", ["WC-MAP", "WC-ID"]]
+      },
+      "missing_reason": "固定分片的观察参照、时间、样本标签、训练与参照交集均待证。参考年份 2021 单列为产品题录，未作为已核测试时间。"
+    },
+    {
+      "id": "R03", "framework": "TreeSatAI 多传感器模型对照", "fixed_publication": "10.5194/essd-15-681-2023",
+      "domain": "ecology", "question": "同一林分空间片的多源观察如何支撑林分类型模型比较？",
+      "existing_mapping": "P04-MAP-04",
+      "values": {
+        "direct_observation_role": ["已发表的输入角色包括航空、雷达及光学传感器观察。实际图块及同单位成员未读取。", "published_document_role", ["TREE-UNIT"]],
+        "training_family": null,
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": null,
+        "evaluation_reference": ["林业资料标签按声明的林分及标签年份关联，具体试验成员待证。", "published_document_role", ["TREE-UNIT", "TREE-YEAR"]],
+        "train_test_source_relation": null,
+        "independent_reference_verified": null,
+        "inference_product": null
+      },
+      "documented_task_output": ["论文的比较任务包含单传感器与多传感器模型的林分分类。", "published_document_role", ["TREE-UNIT", "TREE-COMPARISON"]],
+      "known_related_release": ["TreeSatAI v1.0.1，10.5281/zenodo.6780578", "official_id_or_availability", ["TREE-DATA"]],
+      "missing_reason": "已核资源发行及年份匹配规则，未证模型所用的同版文件、同林分训练与测试分组或确切评价时间。"
+    },
+    {
+      "id": "R04", "framework": "Zech 等横断面胸部影像研究", "fixed_publication": "10.1371/journal.pmed.1002683",
+      "domain": "clinical_aggregate", "question": "同一模型在作者横断面研究的内部与外部机构测试中是否有不同表现？",
+      "existing_mapping": null,
+      "values": {
+        "direct_observation_role": ["作者摘要报告来自三机构的 158,323 张胸部影像。项目核验仅到聚合报告。", "author_reported_result", ["ZECH-OBSERVATION"]],
+        "training_family": ["作者报告的联合训练设置，实际集合成员未获核。", "author_reported_result", ["ZECH-OUTSIDE"]],
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": null,
+        "evaluation_reference": ["作者报告的内部与外部机构测试，局部统计终点为 AUC。", "author_reported_result", ["ZECH-OUTSIDE"]],
+        "train_test_source_relation": ["作者设有外部 IU 机构对照，未查证患者重合与标注独立性。", "author_reported_result", ["ZECH-OUTSIDE", "ZECH-LIMIT"]],
+        "independent_reference_verified": null,
+        "inference_product": null
+      },
+      "known_evaluation_summary": ["作者报告模型内部评测 AUC 0.931、外部 IU 0.815。数值为聚合模型评价。", "author_reported_result", ["ZECH-OUTSIDE"]],
+      "missing_reason": "未取得研究实际训练发行、明确测试窗口、成员级交集或前瞻临床证据。论文发表年不填作测试年。"
+    },
+    {
+      "id": "R05", "framework": "BioViL-T", "fixed_publication": "arXiv:2301.04558v2",
+      "domain": "clinical_aggregate", "question": "对照当前检查和历史检查时，图文任务如何区分各自输入和输出？",
+      "existing_mapping": "P04-MAP-02",
+      "values": {
+        "direct_observation_role": ["通常以当前临床图像配同次报告，另可有历史影像。仅论文及题录层面，未查个体数据。", "published_document_role", ["BIOVILT-TASK"]],
+        "training_family": ["作者披露 MIMIC-CXR v2 家族。", "published_document_role", ["BIOVILT-RELEASE-LIMIT"]],
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": null,
+        "evaluation_reference": null,
+        "train_test_source_relation": null,
+        "independent_reference_verified": null,
+        "inference_product": ["作者定义的生成报告、已有报告检索结果和变化判断输出各有含义。", "published_document_role", ["BIOVILT-TASK"]]
+      },
+      "known_related_release": ["PhysioNet 公开题录 MIMIC-CXR v2.1.0", "official_id_or_availability", ["MIMIC-CATALOG"]],
+      "missing_reason": "已有资料无法把研究运行精确绑定到现行题录、评测的版次或成员。患者与检查两层键、时间和同源关系仍待核。"
+    },
+    {
+      "id": "R06", "framework": "VERISCI 与 SciFact-Open 文献核审案例", "fixed_publication": "2022.findings-emnlp.347",
+      "domain": "literature", "question": "检索到的片段在给定语境内支持、反驳或缺证的证据角色是什么？",
+      "existing_mapping": "P04-MAP-07",
+      "values": {
+        "direct_observation_role": null,
+        "training_family": null,
+        "exact_training_release": null,
+        "verified_training_membership": null,
+        "test_window": null,
+        "evaluation_reference": ["仅按作者说明使用开放语料候选池的证据标注并记录信息不足。", "published_document_role", ["SCIFACT-OPEN-POOL", "SCIFACT-INSUFFICIENT"]],
+        "train_test_source_relation": null,
+        "independent_reference_verified": null,
+        "inference_product": ["模型对限定主张及证据的检索、定位和标签推断。", "published_document_role", ["SCIFACT-LABEL", "SCIFACT-INSUFFICIENT"]]
+      },
+      "missing_reason": "模型训练成员、准确发布时间窗口与评价内容接触情况未核。文献证据及模型标签的个体结论不能替代原科学观测。"
+    }
+  ],
+  "scope_counts": {"new_network_requests": 0, "new_empirical_examples": 0, "payloads_read": 0, "model_runs": 0, "admissions": 0}
+}

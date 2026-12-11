@@ -1,0 +1,26 @@
+{
+  "result": "passed_reproductive_specialty_and_prevalence_boundary_replay",
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "mapping_row": 121,
+  "relation": "conditional_same_scope",
+  "new_candidate_fields": 1,
+  "unchanged_parent_field_dependencies": 6,
+  "cases": 4,
+  "fixed_publications": 3,
+  "program_only": 1,
+  "source_receipts": 6,
+  "recorded_publisher_access_failures": 1,
+  "synthetic_fixtures": {
+    "DISEASE_COHORT_AGE_ELIGIBILITY": "row121_specialty_even_without_age_specific_question",
+    "GENERIC_ORGAN_ON_SAME_AGE_FRAME": "keep_organ_path",
+    "REPRODUCTIVE_POPULATION_PREVALENCE": "row151_primary_row121_reference",
+    "GESTATIONAL_OUTCOME": "row121_maternal_scope",
+    "NATURAL_DEVELOPMENT_IN_SAME_LIFE_STAGE": "no_121_medical_path",
+    "COEQUAL_NONSPLITTABLE_PREVALENCE_AND_SEVERITY": "hold_primary_classification",
+    "GENERAL_PROGRAM_WITH_REPRODUCTIVE_TERMS": "hold_release_identity"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}

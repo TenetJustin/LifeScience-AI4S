@@ -1,0 +1,43 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 151,
+      "field": "scope_condition",
+      "before": "人群发生分布及分母；个体病历与监测/传播过程分开。",
+      "after": "按实际出版界定人群分母、参考地域和期别、病种及计量事件。期间新诊断、固定时点有诊断史的生存人数，以及基于机构注册名单的记录患病率分别保存，原发诊断计数与去重人数分别标记。保留人口基数和版本、分层、观察日期及修订出处。人口分母修订须与疾病发生变化分别核验。单独护理事件、同一发行内的服务考核、个体病历及仅以疾病命名的目录另审。两轨的本次共同候选范围限于这些口径可比且科学目标为非感染性人群疾病分布的汇总指标，不授权自动跨轨转换。"
+    }
+  ],
+  "baseline_leaf_values": {
+    "A07.09.01": {
+      "candidate_definition": "以人群为分母的疾病发生、分布和变化。",
+      "candidate_inclusion": "以人群为分母的疾病发生、分布和变化。",
+      "candidate_exclusion": "个体临床、非人动物疫病、环境本身的自然研究。"
+    },
+    "E03.05.01.01": {
+      "candidate_definition": "以人群为分母的疾病发生、分布和变化。",
+      "candidate_inclusion": "以人群为分母的疾病发生、分布和变化。",
+      "candidate_exclusion": "自然种群生态、单次临床病例过程或一般动物疫病。"
+    }
+  },
+  "unchanged_neighbors": [
+    107,
+    136,
+    152,
+    153
+  ],
+  "reuse_cases": [
+    {
+      "batch": 10,
+      "id": "S05-HCAP-ALL-CAUSE-COGNITIVE-PREVALENCE",
+      "mapping_scope": "population_estimate"
+    },
+    {
+      "batch": 35,
+      "id": "NHS_HES_INPATIENT_ACTIVITY_2023_24",
+      "mapping_scope": "service_activity"
+    }
+  ]
+}

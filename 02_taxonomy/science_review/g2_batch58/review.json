@@ -1,0 +1,215 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "g2": "open",
+  "candidate_version": "m1-draft.1",
+  "tree": "02_taxonomy/m1/candidate_nodes.json",
+  "pinned_nodes": {
+    "A06.04": {
+      "parent": "A06",
+      "scope_sha256": "1f99e5be6876a4905cbd9280c0730b2d82ef27dff5501fe347b8a7163c9b5faf"
+    },
+    "A06.04.02": {
+      "parent": "A06.04",
+      "scope_sha256": "bbc6be28580c4126d9f4ca306d7f1a850bf7690613a2bde127e9a8b7c7bad420"
+    },
+    "A06.04.04": {
+      "parent": "A06.04",
+      "scope_sha256": "2489e2403faafa7f45033b71f9ece7b5983e07463b44b8779465b98e62405b43"
+    },
+    "A08.08": {
+      "parent": "A08",
+      "scope_sha256": "1a25c46d00f74149dfee78ca9d6e8b87f1bf644e3489b8bc22a32b0e1b59c6d3"
+    },
+    "A08.08.02": {
+      "parent": "A08.08",
+      "scope_sha256": "acc46462cd6c845040a03621bcacd18239436cedece879330e10f5f5b9df8335"
+    },
+    "E02.03": {
+      "parent": "E02",
+      "scope_sha256": "3aa65d0020286ea1aa239b57c71c47a076aec71f1a310a988d19a554914761d0"
+    },
+    "E02.03.01": {
+      "parent": "E02.03",
+      "scope_sha256": "830de03f2aee25392a5d1c6158b7ff4ebe62e1ec30cecf72dd46fc2f3de6d96c"
+    },
+    "E02.03.01.02": {
+      "parent": "E02.03.01",
+      "scope_sha256": "cef0ca2d41c58d44ffcb8580e1da378f459bc53174007cae7b9196ecd6936a0a"
+    },
+    "E02.03.01.04": {
+      "parent": "E02.03.01",
+      "scope_sha256": "853f160b70aa1633990a191ce06fd9b5edb6770b29c2ad704cf0409b259ead16"
+    },
+    "E04.03.03": {
+      "parent": "E04.03",
+      "scope_sha256": "a3db67552f29c171e7486fe052e54461bb2b1fab6404c8475e5c4ff19fed4fa5"
+    },
+    "E04.03.03.01": {
+      "parent": "E04.03.03",
+      "scope_sha256": "1d1486fc15b589d1132aaf9229bec81be2e6e015752c38158b1c76432ea05492"
+    }
+  },
+  "mappings": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "pinned_mappings": {
+    "98": {
+      "a": "A06.04.04",
+      "e": "E02.03.01.04",
+      "proposed_relation": "conditional_same_scope",
+      "scope_condition": "景观/空间配置与生态过程；单独遥感物理图像及单物种分布主结果区别。",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "171": {
+      "a": "A08.08.02",
+      "e": "E04.03.03.01",
+      "proposed_relation": "conditional_same_scope",
+      "scope_condition": "林木营养生长及森林生产；森林自然通量和育种另编。",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "pinned_comparator_sources": {
+    "11_validation/audit_reports/discipline_forest_environment_next/review.json": "3f156c6ea1caab6bffe1eb452a9d30d429556bc0a537e6cc7a528e641e041187",
+    "02_taxonomy/science_review/g2_batch49/review.json": "02dbb56ba8d91151ae109c0b4c0dad69003ef3e1b52616ded6fa0c125a555e68",
+    "02_taxonomy/science_review/g2_batch41/review.json": "efaafe8f053c2ad882e1ccc40dadc6e1e6f772d15b852e380b52e0baac2a4f38"
+  },
+  "publication_cases": [
+    {
+      "id": "ADJACENT_STAND_STRUCTURE",
+      "doi": "10.5424/fs/2011201-10243",
+      "source_ids": [
+        "BEECH_LONG_CROSSREF"
+      ],
+      "published_deliverable": "research_article_stand_structure_and_spatial_patterns",
+      "observable_scope": "对已有不同经营历史的相邻林分做结构、空间格局及树种多样性比较。",
+      "management_relation": "经营历史为分组或解释背景，直接结果是既有林分结构。",
+      "classification": "ecology_parent_scope_leaf_pending",
+      "ecology_parent_paths": [
+        "A06.04",
+        "E02.03.01"
+      ],
+      "false_inferences": [
+        "林分空间结构可直接外推为景观尺度",
+        "５０年发展史等于逐次测得的生长时间序列",
+        "经营历史等于经营绩效",
+        "出版摘要能证独立数据发行"
+      ],
+      "validated_production_performance": false,
+      "validated_landscape_scale": false,
+      "verified_dataset": false
+    },
+    {
+      "id": "UNDERSTORY_RESPONSE",
+      "doi": "10.1002/eap.2531",
+      "source_ids": [
+        "WILEY_TEMPERATE_CROSSREF",
+        "HAL_NOSTRUCT_SCOPE"
+      ],
+      "published_deliverable": "research_article_forest_structure_and_understory_correlative_analysis",
+      "observable_scope": "既有经营状态下，林分结构与林下植物丰度、物种丰富度和多样性的统计联系。",
+      "management_relation": "摘要明确使用相关框架。林分结构和管理终止为解释量，论文所核主结果是林下群落响应。",
+      "classification": "ecological_response_association_candidate",
+      "ecology_candidate_paths": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "false_inferences": [
+        "相关模型即证明措施因果效果",
+        "由林下生态表现可推出林木生产或经营优化结果",
+        "机构入库记录是独立科学数据"
+      ],
+      "validated_production_performance": false,
+      "validated_landscape_scale": false,
+      "verified_dataset": false
+    }
+  ],
+  "existing_role_comparators": {
+    "production": "第41/49批已定位原木供给统计。可核林业生产主题候选，不自动构成优化成效。",
+    "governance": "14.02 固定联合国计划覆盖/认证口径只证明治理范围。",
+    "not_default_routes": {
+      "forest_production": [
+        "A08.08.02",
+        "E04.03.03.01"
+      ],
+      "landscape_patterns": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ]
+    }
+  },
+  "routing_clarifications": [
+    "已观察到结构、林下组成或状态的出版物，按所报生态问题审查。管理历史往往只界定样本分组。显式分析结构与生物响应时，可以支持局部生态候选。",
+    "空间统计术语和相邻林分的比较不能自动证明景观尺度。只有出版物直接定位到景观空间配置或景观过程的主要结果，才审景观叶。",
+    "区别林业生产输出、管理评价和计划覆盖。经营绩效需定位到对应生产或管理结果，树木大小的分布状态不等于独立生长率。",
+    "同刊多项结果按实际交付主对象复核。只有可独立定位的组件可分开审查；范围相近和得出同一候选均不支持自动跨轨转换。"
+  ],
+  "scope_pending": [
+    "没有新的正向林业经营绩效证据",
+    "管理因果贡献未证",
+    "林分观测不能证明景观尺度",
+    "未核独立数据产品与全学科范围"
+  ],
+  "synthetic_cases": [
+    {
+      "case": "observed_stand_structure",
+      "role": "stand_state",
+      "bound_scale": "stand",
+      "production_result": false,
+      "expected": "ecology_parent_pending_leaf"
+    },
+    {
+      "case": "stand_comparison_with_map",
+      "role": "stand_state",
+      "bound_scale": "unknown",
+      "production_result": false,
+      "expected": "ecology_parent_pending_leaf"
+    },
+    {
+      "case": "direct_landscape_structure",
+      "role": "stand_state",
+      "bound_scale": "landscape",
+      "production_result": false,
+      "expected": "review_landscape_scope"
+    },
+    {
+      "case": "understory_model_association",
+      "role": "ecological_response",
+      "bound_scale": "stand",
+      "production_result": false,
+      "expected": "review_ecological_response"
+    },
+    {
+      "case": "produced_forest_output",
+      "role": "production",
+      "bound_scale": "mass_released",
+      "production_result": true,
+      "expected": "review_forest_production"
+    },
+    {
+      "case": "forest_growth_claim_not_supported",
+      "role": "production",
+      "bound_scale": "stand",
+      "production_result": false,
+      "expected": "hold_production_claim"
+    },
+    {
+      "case": "certified_area",
+      "role": "governance",
+      "bound_scale": "regional",
+      "production_result": false,
+      "expected": "governance_record_only"
+    },
+    {
+      "case": "multi_purpose_no_priority",
+      "role": "mixed",
+      "bound_scale": "unknown",
+      "production_result": false,
+      "expected": "hold_primary_scope"
+    }
+  ],
+  "mapping_edits": 0,
+  "candidate_field_edits": 0,
+  "asset_payloads_fetched": 0,
+  "formal_node_closures": 0,
+  "formal_acceptance": false
+}

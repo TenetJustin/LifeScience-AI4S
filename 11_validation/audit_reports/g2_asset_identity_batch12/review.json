@@ -1,0 +1,52 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "8a3453d30487912f45d4e1ba0f68fdd4d4bcc3a0",
+  "scope": "public_source_metadata_and_headers",
+  "cases": {
+    "FAOSTAT-FO": {
+      "prior_case": "S17-FAO-ROUNDWOOD-PRODUCTION",
+      "publisher": "FAO Forestry Division",
+      "database_domain": "FO",
+      "title": "Forestry: Forestry Production and Trade",
+      "statistical_reference_year_for_reviewed_summary": 2024,
+      "catalogue_update": "2026-01-09T00:00:00",
+      "registered_rows": 2457869,
+      "publication_edition_id": null,
+      "distribution_url": "https://bulks-faostat.fao.org/production/Forestry_E_All_Data_(Normalized).zip",
+      "head_bytes": 18122620,
+      "published_checksum_verified": false,
+      "scientific_unit": "森林产品统计，包括原木、锯材、纸浆等的生产和贸易，涉及产品、地区、年份与指标组合。",
+      "identified_request_scope": "原木生产是该域的组件。评估的 2024 公布统计值、整个滚动下载物和可独立交付的主项筛选分别登记。",
+      "exact_roundwood_production_subasset": null,
+      "default_statistical_terms": "CC BY 4.0 with FAO additional terms and third-party exceptions",
+      "selected_row_reuse_verified": false,
+      "candidate_roundwood_a": "A08.08.02",
+      "candidate_roundwood_e": "E04.03.03.01"
+    },
+    "EltonTraits-1.0": {
+      "prior_case": "S04-ELTONTRAITS-VERTEBRATE-COMPILATION",
+      "primary_publication_doi": "10.1890/13-1917.1",
+      "collection_doi": "10.6084/m9.figshare.c.3306933.v1",
+      "collection_licence_uri": "http://creativecommons.org/licenses/by/3.0/us",
+      "collection_version": 1,
+      "data_item_doi": "10.6084/m9.figshare.3559887.v1",
+      "data_item_version": 1,
+      "data_item_licence": "CC0-1.0",
+      "scientific_unit": "鸟和哺乳动物的物种级摄食、活动与体量性状汇编。保留文献汇编来源与按分类插补的值。",
+      "named_scientific_components": [
+        {"file":"BirdFuncDat.txt","id":5631081,"bytes":2199507,"registered_md5":"d6197b2cd90ca3ece0a7393abbf8b7fc"},
+        {"file":"MamFuncDat.txt","id":5631084,"bytes":579107,"registered_md5":"59c3eee29d3ed0a33a002975a5a8cc75"},
+        {"file":"BirdFuncDatSources.txt","id":5631087,"bytes":7667,"registered_md5":"e4793ab8baa813bba7d168a3d2d6b6a7"},
+        {"file":"MamFuncDatSources.txt","id":5631090,"bytes":31927,"registered_md5":"0c67fa8bf6b6ccb7a38fc5229f84508b"}
+      ],
+      "direct_download": "两个性状表的精确文件端点返回 HTTP 302。没有追随跳转，未请求科学文件。",
+      "payload_hash_verified": false,
+      "animalia_broad_invertebrate_coverage": false,
+      "candidate_a": "A05.02.01",
+      "candidate_e": "E01.07.04.01"
+    }
+  },
+  "payload_downloaded": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

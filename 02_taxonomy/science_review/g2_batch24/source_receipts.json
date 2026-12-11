@@ -1,0 +1,206 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "BIOTIME_V2_SPECIFIC",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+      "retrieved_utc": "2026-12-10T19:26:44.161616+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+      "bytes": 6352,
+      "sha256": "32c6fd1fea1e868e6989a19a661be9d28466ef652db786956de5cdd0650715f4",
+      "content_type": "application/json; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "DataCite 版本 DOI 的正文描述、发行日期及 IsVersionOf",
+      "observed": {
+        "doi": "10.5281/zenodo.15222193",
+        "structured_version": null,
+        "issued": "2025-04-15",
+        "concept_doi": "10.5281/zenodo.10932823",
+        "scope": "发布者描述群落样本事件中的物种丰度估计及时间序列。该数据没有依据共现声明直接互作。"
+      }
+    },
+    {
+      "id": "BIOTIME_V2_CONCEPT",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.10932823",
+      "retrieved_utc": "2026-12-10T19:26:44.162475+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.10932823",
+      "bytes": 6946,
+      "sha256": "2b630be88dd9d47153849c23584b1cc34345ef9c2f60c306b08817eb8fed63c5",
+      "content_type": "application/json; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "DataCite 概念 DOI 的 HasVersion 记录",
+      "observed": {
+        "doi": "10.5281/zenodo.10932823",
+        "versions": [
+          "10.5281/zenodo.10932824",
+          "10.5281/zenodo.14513937",
+          "10.5281/zenodo.14514183",
+          "10.5281/zenodo.15222193"
+        ],
+        "scope": "概念记录汇总多个发行，具体检查绑定版本 DOI。"
+      }
+    },
+    {
+      "id": "BIOTIME_V2_ZENODO",
+      "requested_url": "https://zenodo.org/records/15222193",
+      "retrieved_utc": "2026-12-10T19:26:44.163022+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/15222193",
+      "bytes": 75935,
+      "sha256": "189509cbfae7aed8ec0f7fa579ff137d5917dc73e7dc60685372b356f031a91e",
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "Zenodo 直接发行头部与描述",
+      "observed": {
+        "doi": "10.5281/zenodo.15222193",
+        "repository_revision": "v4",
+        "product_version": "2.0",
+        "issued": "2025-04-15",
+        "anchors": [
+          "Published April 15, 2025 | Version v4",
+          "abundance estimates for species in sample events of ecological assemblages through time"
+        ],
+        "scope": "核实产品名 BioTIME 2.0 与仓储修订 v4。两条值描述不同层级。"
+      }
+    },
+    {
+      "id": "DOPI_V1_SPECIFIC",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+      "retrieved_utc": "2026-12-10T19:26:44.163740+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+      "bytes": 24328,
+      "sha256": "17ab2cb29ac5ed1daf274ee660994bd853c5942261d5bc335b2f9155ced621a1",
+      "content_type": "application/json; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "DataCite DOI version、发行日期和摘要",
+      "observed": {
+        "doi": "10.5281/zenodo.15224385",
+        "version": "1.0",
+        "issued": "2025-04-15",
+        "legacy_available_label": "2019",
+        "concept_doi": "10.5281/zenodo.15224384",
+        "evidence_types": [
+          "direct_visit_observation",
+          "inference_from_pollen_analysis"
+        ],
+        "scope": "作者区分直接观察与间接证据。数据库题名不意味着每条记录的科学证据相同。"
+      }
+    },
+    {
+      "id": "DOPI_V1_ZENODO",
+      "requested_url": "https://zenodo.org/records/15224385",
+      "retrieved_utc": "2026-12-10T19:26:44.167402+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/15224385",
+      "bytes": 148758,
+      "sha256": "64c4a93ea4ece44e0d8333aa402e71285a0aa19c8311ff423634316a790beb13",
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "Zenodo 指定版本展示与描述",
+      "observed": {
+        "doi": "10.5281/zenodo.15224385",
+        "version": "1.0",
+        "issued": "2025-04-15",
+        "anchors": [
+          "Published April 15, 2025 | Version 1.0",
+          "Both direct observations and inferred observations via pollen analysis"
+        ],
+        "scope": "固定该历史版本，站页说明另有后续记录。"
+      }
+    },
+    {
+      "id": "POLLEN_DRYAD_V4",
+      "requested_url": "https://api.datacite.org/dois/10.5061/dryad.jwstqjqh1",
+      "retrieved_utc": "2026-12-10T19:26:44.169865+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.jwstqjqh1",
+      "bytes": 19592,
+      "sha256": "3903c1aea7682f43188db86c8f8bd178a3aad7cb0ebd5e1ca0893f7aa2f85f7b",
+      "content_type": "application/json; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "DataCite Dryad 记录的版本、日期、摘要和关联论文 DOI",
+      "observed": {
+        "doi": "10.5061/dryad.jwstqjqh1",
+        "version": "4",
+        "issued": "2024-01-30T00:00:00Z",
+        "article_doi": "10.1111/oik.10301",
+        "scope": "发布者设置同一自然群落的访花和昆虫携带花粉两条测量通道，比较两通道形成的网络。"
+      }
+    },
+    {
+      "id": "POLLEN_DRYAD_REPO",
+      "requested_url": "https://datadryad.org/dataset/doi:10.5061/dryad.jwstqjqh1",
+      "retrieved_utc": "2026-12-10T19:26:44.170459+00:00",
+      "http_status": 200,
+      "effective_url": "https://datadryad.org/dataset/doi:10.5061/dryad.jwstqjqh1",
+      "bytes": 41777,
+      "sha256": "af1c5d8ca2209f4e186bcb388546512b43ccdb72cc0d508d4a34c6532840828a",
+      "content_type": "text/html; charset=utf-8",
+      "used_for_adjudication": true,
+      "locator": "Dryad 作者原记录摘要中的两种证据与互补用途",
+      "observed": {
+        "anchors": [
+          "observations of visits by pollinators",
+          "observations of pollen loads carried by insects"
+        ],
+        "scope": "直接访花与携花粉证据并行，不能由关联或携带证据直接推出有效传粉。"
+      }
+    },
+    {
+      "id": "DOPI_MATCHED_ARTICLE",
+      "requested_url": "https://api.crossref.org/works/10.1002/ecy.3801",
+      "retrieved_utc": "2026-12-10T19:27:02.738220+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1002/ecy.3801",
+      "bytes": 6289,
+      "sha256": "f1d09bb9fe154f7708a82c81a9f7c40bfcad0d57baa9d4b971fdac8e8caeec7c",
+      "content_type": "application/json",
+      "used_for_adjudication": true,
+      "locator": "Crossref 对 DoPI 原文章 DOI 的准确题名查询",
+      "observed": {
+        "doi": "10.1002/ecy.3801",
+        "title": "DoPI: The Database of Pollinator Interactions",
+        "scope": "区分原文章和可定位数据库。"
+      }
+    },
+    {
+      "id": "BIOTIME_MATCHED_ARTICLE_QUERY",
+      "requested_url": "https://api.crossref.org/works?query.title=BioTIME%202.0%3A%20expanding%20and%20improving%20a%20database%20of%20biodiversity%20time%20series&rows=3",
+      "retrieved_utc": "2026-12-10T19:27:02.739070+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works?query.title=BioTIME%202.0%3A%20expanding%20and%20improving%20a%20database%20of%20biodiversity%20time%20series&rows=3",
+      "bytes": 340532,
+      "sha256": "48251a029256fcbf1f9c344ef3c94598613bc284b975205a1c5dfba1addbe2dd",
+      "content_type": "application/json",
+      "used_for_adjudication": true,
+      "locator": "Crossref 书目查证返回同名文章的 DOI 和题名",
+      "observed": {
+        "doi": "10.1111/geb.70003",
+        "title": "BioTIME 2.0: Expanding and Improving a Database of Biodiversity Time Series",
+        "scope": "发表文章为分类解释来源，文章 DOI 与 Zenodo 数据发行分开。"
+      }
+    }
+  ],
+  "rejected_candidate": {
+    "id": "DOPI_ARTICLE",
+    "requested_url": "https://api.crossref.org/works/10.1111/1365-2664.14047",
+    "retrieved_utc": "2026-12-10T19:26:23.926582+00:00",
+    "http_status": 200,
+    "effective_url": "https://api.crossref.org/works/10.1111/1365-2664.14047",
+    "bytes": 12226,
+    "sha256": "d6db5141d5f4b7c46560cabe3464f92c23ee9e7c112e548ecb905f27aa5a5526",
+    "content_type": "application/json",
+    "used_for_adjudication": false,
+    "observed_doi": "10.1111/1365-2664.14047",
+    "observed_title": "Exploring a natural baseline for large‐herbivore biomass in ecological restoration",
+    "reason": "Crossref 标题与 DoPI 不同，弃用候选 DOI。"
+  },
+  "limitations": [
+    "未取实际文件，样本与边的具体可比性、输入过滤和字段值未核。",
+    "候选 DOI 10.1111/1365-2664.14047 的 Crossref 标题为其他论文，已弃用。正确的 DoPI 文章 DOI 来自数据注册反查。"
+  ]
+}

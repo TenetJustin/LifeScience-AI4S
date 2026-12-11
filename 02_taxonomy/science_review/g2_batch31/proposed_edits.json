@@ -1,0 +1,36 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 95,
+      "field": "scope_condition",
+      "before": "生态系统能量和物质循环；储量、通量与模拟来源分字段。",
+      "after": "以固定交付的生态系统能量或物质循环的生物过程及贡献为主结果。物理量语义区分浓度、体积积分储量、储量增减、跨边界交换及过程率，并记录净通量或总通量口径。证据来源另记实测、反演、统计估计及模型。代谢模型的生态过程结果与水质原观察的交付分开。海气净交换不能直接拆出生物过程；物理热含量变化也不代替边界通量。主问题若是可复查的生物对环境响应，单独对照第96条。模型输入并列不能自动证成实测过程或环境归因。保留局部条件，禁止自动跨轨转换。"
+    }
+  ],
+  "baseline_leaf_values": {
+    "A06.04.01": {
+      "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "E02.03.01.01": {
+      "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    }
+  },
+  "neighbors_untouched": [
+    90,
+    96,
+    98,
+    99,
+    100
+  ],
+  "earlier_safe_scope": {
+    "forest_batch": 7,
+    "environment_batch": 25
+  }
+}

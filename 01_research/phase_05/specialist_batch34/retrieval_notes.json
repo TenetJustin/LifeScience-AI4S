@@ -1,0 +1,194 @@
+[
+  {
+    "source_id": "CROSSREF-RADAR-RUNOFF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=radar+rainfall+uncertainty+propagation+to+streamflow+ensemble+comparison+observations+hydrology+and+earth+system+sciences&rows=7&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=radar+rainfall+uncertainty+propagation+to+streamflow+ensemble+comparison+observations+hydrology+and+earth+system+sciences&rows=7&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1636,
+    "diagnostic": "",
+    "result": "定向书目结果提供候选 DOI，实际以公开全文及分组结果为证。",
+    "substitute_anchor_ids": [
+      "HESS-INTERFACE-ERROR"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-PRECIPITATION",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=uncertainty+propagation+precipitation+to+runoff+observed+streamflow+rain+gauge+radar+hydrology&rows=7&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=uncertainty+propagation+precipitation+to+runoff+observed+streamflow+rain+gauge+radar+hydrology&rows=7&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1704,
+    "diagnostic": "",
+    "result": "定向书目检得多种同类原研究，采用可核同一研究接口对照及实测出处的 HESS 论文。",
+    "substitute_anchor_ids": [
+      "HESS-VALIDATION-TABLE"
+    ]
+  },
+  {
+    "source_id": "CROSSREF-FOOD-NONMICROBIAL",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=dietary+exposure+food+questionnaire+prospective+dietary+source+exposure+endpoint+acrylamide+cohort+dietary+questionnaires+food&rows=7&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=dietary+exposure+food+questionnaire+prospective+dietary+source+exposure+endpoint+acrylamide+cohort+dietary+questionnaires+food&rows=7&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1608,
+    "diagnostic": "",
+    "result": "定向书目线索涉及不同证据层，未把书目或一般风险介绍列作实际同对象随访资料。",
+    "substitute_anchor_ids": [
+      "JPHC-FOOD-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "OPENALEX-RUNOFF",
+    "request_url": "https://api.openalex.org/works?search=error+propagation+radar+rainfall+estimates+through+distributed+hydrologic+model+streamflow+observations&per_page=5&select=id%2Cdoi%2Cdisplay_name",
+    "effective_url": "https://api.openalex.org/works?search=error+propagation+radar+rainfall+estimates+through+distributed+hydrologic+model+streamflow+observations&per_page=5&select=id%2Cdoi%2Cdisplay_name",
+    "http_status": 429,
+    "bytes": 826,
+    "diagnostic": "",
+    "result": "限定书目请求返回 HTTP 429，未继续该入口。",
+    "substitute_anchor_ids": [
+      "HESS-INTERFACE-ERROR"
+    ]
+  },
+  {
+    "source_id": "HESS-PROPAGATION",
+    "request_url": "https://hess.copernicus.org/articles/17/1445/2013/",
+    "effective_url": "https://hess.copernicus.org/articles/17/1445/2013/",
+    "http_status": 200,
+    "bytes": 125067,
+    "diagnostic": "",
+    "result": "同 DOI 的出版 HTML 可读，以 PDF 的固定页码和图表定位为主，只计同一来源。",
+    "substitute_anchor_ids": [
+      "HESS-VALIDATION-TABLE"
+    ]
+  },
+  {
+    "source_id": "HESS-UNCERTAINTY-EDU",
+    "request_url": "https://hess.copernicus.org/articles/17/445/2013/",
+    "effective_url": "https://hess.copernicus.org/articles/17/445/2013/",
+    "http_status": 200,
+    "bytes": 122322,
+    "diagnostic": "",
+    "result": "公开教学原文可读，采用同研究中直接包含自然水文入口及独立出口观测的原件。",
+    "substitute_anchor_ids": [
+      "HESS-OUTLET-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "HESS-GAUGE-UNCERTAINTY",
+    "request_url": "https://hess.copernicus.org/articles/17/2195/2013/",
+    "effective_url": "https://hess.copernicus.org/articles/17/2195/2013/",
+    "http_status": 200,
+    "bytes": 131111,
+    "diagnostic": "",
+    "result": "上游雨量误差研究可读，不据此认定与另一论文的下游输出形成同案配对。",
+    "substitute_anchor_ids": [
+      "HESS-FIELD-REFERENCES"
+    ]
+  },
+  {
+    "source_id": "HESS-HYDROLOGIC-FORECAST",
+    "request_url": "https://hess.copernicus.org/articles/13/293/2009/",
+    "effective_url": "https://hess.copernicus.org/articles/13/293/2009/",
+    "http_status": 200,
+    "bytes": 120414,
+    "diagnostic": "",
+    "result": "另有原研究可读，本批采用带同研究误差分布及验证表的公开论文。",
+    "substitute_anchor_ids": [
+      "HESS-INTERFACE-ERROR"
+    ]
+  },
+  {
+    "source_id": "RADAR-UNCERTAINTY-FULL",
+    "request_url": "https://doi.org/10.1016/j.jhydrol.2004.03.036",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022169404002458",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "网络连接出版者时返回 403，未取得原正文。",
+    "substitute_anchor_ids": [
+      "HESS-INTERFACE-ERROR"
+    ]
+  },
+  {
+    "source_id": "HYDROLOGY-PRECIPITATION",
+    "request_url": "https://doi.org/10.3390/hydrology8010029",
+    "effective_url": "https://www.mdpi.com/2306-5338/8/1/29",
+    "http_status": 200,
+    "bytes": 442130,
+    "diagnostic": "",
+    "result": "另一降雨径流研究可读，未用于推认本研究的尺度或误差范围。",
+    "substitute_anchor_ids": [
+      "HESS-FIELD-REFERENCES"
+    ]
+  },
+  {
+    "source_id": "FOOD-COHORT-PUBMED",
+    "request_url": "https://pubmed.ncbi.nlm.nih.gov/18006919/",
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/18006919/",
+    "http_status": 203,
+    "bytes": 5590,
+    "diagnostic": "",
+    "result": "PubMed 请求返回 HTTP 203，未将响应视为已读目标研究。",
+    "substitute_anchor_ids": [
+      "JPHC-REGISTRY-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FOOD-COHORT-PUBLISHER",
+    "request_url": "https://doi.org/10.1158/1055-9965.EPI-07-0581",
+    "effective_url": "https://aacrjournals.org/cebp/article/16/11/2304/277087/A-Prospective-Study-of-Dietary-Acrylamide-Intake",
+    "http_status": 403,
+    "bytes": 6094,
+    "diagnostic": "",
+    "result": "最初队列研究 DOI 转出版方 HTTP 403。",
+    "substitute_anchor_ids": [
+      "JPHC-FOLLOWUP"
+    ]
+  },
+  {
+    "source_id": "FOOD-COHORT-METADATA",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1158%2F1055-9965.EPI-07-0581&format=json&resultType=core&pageSize=3",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1158%2F1055-9965.EPI-07-0581&format=json&resultType=core&pageSize=3",
+    "http_status": 200,
+    "bytes": 6859,
+    "diagnostic": "",
+    "result": "同一候选的 Europe PMC 书目可读，未取得公开全文，改用确有全文的另一独立原研究。",
+    "substitute_anchor_ids": [
+      "JPHC-MODELLED-INTAKE"
+    ]
+  },
+  {
+    "source_id": "FOOD-COHORT-OPEN-META",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aacrylamide+AND+TITLE_ABS%3Aprospective+AND+TITLE_ABS%3Acohort+AND+TITLE_ABS%3Adietary+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aacrylamide+AND+TITLE_ABS%3Aprospective+AND+TITLE_ABS%3Acohort+AND+TITLE_ABS%3Adietary+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "http_status": 200,
+    "bytes": 4398,
+    "diagnostic": "",
+    "result": "定向书目定位开放原始队列论文，未将检索命中当实证。",
+    "substitute_anchor_ids": [
+      "JPHC-FOOD-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "FOOD-JPHC-PUBLISHER",
+    "request_url": "https://doi.org/10.1111/cas.13496",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1111/cas.13496",
+    "http_status": 403,
+    "bytes": 5861,
+    "diagnostic": "",
+    "result": "同一 JPHC 论文 DOI 的出版方跳转返回 HTTP 403，通过 PMC 阅读公开正式期刊原文。",
+    "substitute_anchor_ids": [
+      "JPHC-REGISTRY-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FOOD-FRACTURE-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9637630/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9637630/",
+    "http_status": 200,
+    "bytes": 198543,
+    "diagnostic": "",
+    "result": "另一公开队列论文可读，本批独立结局出处采用 JPHC，未混配不同研究对象。",
+    "substitute_anchor_ids": [
+      "JPHC-REGISTRY-OUTCOME"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "scope": "synthetic release labels, frames and record tokens only",
+  "defaults": {
+    "relationship": "study_description",
+    "left_release": "SYN-R1",
+    "right_release": "SYN-R1",
+    "both_endpoints_located": true,
+    "binding_evidence": true,
+    "same_object": true,
+    "same_event": true,
+    "window_status": "aligned",
+    "frame_status": "not_applicable",
+    "same_archive": false,
+    "same_paper": false,
+    "independent_reference": null,
+    "reference_is_derived": false
+  },
+  "cases": [
+    {"id": "PAIR-01", "change": {}, "expected": "candidate_study_link"},
+    {"id": "PAIR-02", "change": {"same_event": false}, "expected": "event_scope_mismatch"},
+    {"id": "PAIR-03", "change": {"left_release": null, "right_release": null, "same_paper": true}, "expected": "bibliographic_association"},
+    {"id": "PAIR-04", "change": {"same_archive": true, "both_endpoints_located": false, "binding_evidence": false}, "expected": "described_combination"},
+    {"id": "PAIR-05", "change": {"right_release": "SYN-R2"}, "expected": "release_scope_mismatch"},
+    {"id": "PAIR-06", "change": {"same_object": false}, "expected": "object_scope_mismatch"},
+    {"id": "PAIR-07", "change": {"relationship": "spatial_observation", "frame_status": "different"}, "expected": "reference_frame_mismatch"},
+    {"id": "PAIR-08", "change": {"relationship": "spatial_observation", "frame_status": "unknown"}, "expected": "reference_frame_pending"},
+    {"id": "PAIR-09", "change": {"relationship": "spatial_observation", "frame_status": "compatible", "window_status": "disjoint"}, "expected": "observation_window_mismatch"},
+    {"id": "PAIR-10", "change": {"relationship": "spatial_observation", "frame_status": "compatible", "window_status": "unknown"}, "expected": "observation_window_pending"},
+    {"id": "PAIR-11", "change": {"relationship": "spatial_observation", "frame_status": "compatible"}, "expected": "candidate_registered_observation"},
+    {"id": "PAIR-12", "change": {"relationship": "annual_patch_alignment", "frame_status": "compatible", "same_event": false}, "expected": "candidate_annual_window_link"},
+    {"id": "PAIR-13", "change": {"relationship": "historical_context", "same_event": false, "window_status": "earlier"}, "expected": "bounded_historical_context"},
+    {"id": "PAIR-14", "change": {"relationship": "independent_evaluation", "reference_is_derived": true}, "expected": "preserve_derived_reference"},
+    {"id": "PAIR-15", "change": {"relationship": "independent_evaluation", "independent_reference": null}, "expected": "reference_independence_pending"},
+    {"id": "PAIR-16", "change": {"relationship": "independent_evaluation", "independent_reference": true}, "expected": "candidate_independent_reference"},
+    {"id": "PAIR-17", "change": {"binding_evidence": false, "same_paper": true}, "expected": "bibliographic_association"},
+    {"id": "PAIR-18", "change": {"left_release": "SYN-SOURCE-A/R1", "right_release": "SYN-SOURCE-B/R1"}, "expected": "release_scope_mismatch"}
+  ],
+  "directional_edges": [
+    ["SYN-DESC-A", "SYN-OBS-A"],
+    ["SYN-DESC-A", "SYN-OBS-B"],
+    ["SYN-DESC-A", "SYN-OBS-A"],
+    ["SYN-DESC-A", "SYN-OBS-C"],
+    ["SYN-DESC-B", "SYN-OBS-C"]
+  ],
+  "expected_edge_counts": {"valid_distinct_edges": 2, "duplicate_rows": 1, "conflicting_rows": 2}
+}

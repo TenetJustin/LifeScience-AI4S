@@ -1,0 +1,143 @@
+{
+  "base": "397589817c8200f403ae444841b4043424b30d31",
+  "candidate_tree_version": "m1-draft.1",
+  "candidate_tree_sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+  "status": "candidate_only",
+  "gate": "G2_open",
+  "formal_codes_assigned": 0,
+  "automatic_cross_track_conversion": false,
+  "nodes": [
+    {
+      "node_id": "A06.04.01",
+      "previous": {
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "family_boundary": "环境因素为测量协变量不自动决定主归属；端点须落在生态系统。"
+      },
+      "proposed": {
+        "candidate_inclusion": "生态系统内的能量、物质与元素循环过程。可独立编目的森林尺度碳通量或生态交换列入，分别注明直接观测、质量处理或模型估计。",
+        "family_boundary": "以生态过程作为主要交付。森林经营地点或背景可保留参见。单时点生物量密度、蓄积量、生产统计均不能据其本身判为通量，空间格局等主归另核。"
+      },
+      "mapping_row": 95,
+      "source_batch": "g2_batch7",
+      "supporting_cases": [
+        "S17-AMERIFLUX-US-HA1",
+        "S17-MANAGED-SITE-FLUX-FIXTURE"
+      ],
+      "contrast_cases": [
+        "S17-GEDI-L4B-BIOMASS",
+        "S17-FOREST-GROWING-STOCK-FIXTURE",
+        "S17-FAO-ROUNDWOOD-PRODUCTION"
+      ]
+    },
+    {
+      "node_id": "E02.03.01.01",
+      "previous": {
+        "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+        "family_boundary": "林草、环境工程和自然生态冲突用管理目标和发布边界区分。"
+      },
+      "proposed": {
+        "candidate_inclusion": "生态系统内的能量、物质与元素循环过程。可独立编目的森林尺度碳通量或生态交换列入，分别注明直接观测、质量处理或模型估计。",
+        "family_boundary": "以生态过程作为主要交付。森林经营地点或背景可保留参见。单时点生物量密度、蓄积量、生产统计均不能据其本身判为通量，空间格局等主归另核。"
+      },
+      "mapping_row": 95,
+      "source_batch": "g2_batch7",
+      "supporting_cases": [
+        "S17-AMERIFLUX-US-HA1",
+        "S17-MANAGED-SITE-FLUX-FIXTURE"
+      ],
+      "contrast_cases": [
+        "S17-GEDI-L4B-BIOMASS",
+        "S17-FOREST-GROWING-STOCK-FIXTURE",
+        "S17-FAO-ROUNDWOOD-PRODUCTION"
+      ]
+    },
+    {
+      "node_id": "A08.08.02",
+      "previous": {
+        "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+        "family_boundary": "森林国别报告常覆盖管理和碳指标；群落或碳独立资产另归。"
+      },
+      "proposed": {
+        "candidate_inclusion": "林木生长、营养过程及面向森林生产的管理。收录直接交付的原木生产统计、生产用途指定指标，以及明确面向林木生产的生长或营养观测。",
+        "family_boundary": "以林木原料产出、生产用途或林木生长和营养为科学交付。仅有下游加工品贸易或生态碳交换时分别判断。森林综合评估未分出主要交付时保留待核。"
+      },
+      "mapping_row": 171,
+      "source_batch": "g2_batch7",
+      "supporting_cases": [
+        "S17-FAO-ROUNDWOOD-PRODUCTION",
+        "S17-FAO-FRA-2025-DESIGNATED-PRODUCTION"
+      ],
+      "contrast_cases": [
+        "S17-FAO-PROCESSED-TRADE",
+        "S17-FAO-FRA-2025-MIXED",
+        "S17-AMERIFLUX-US-HA1"
+      ]
+    },
+    {
+      "node_id": "E04.03.03.01",
+      "previous": {
+        "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+        "family_boundary": "渔业种群评估可与 E02 相关，管理目的要靠元数据证明。"
+      },
+      "proposed": {
+        "candidate_inclusion": "林木生长、营养过程及面向森林生产的管理。收录直接交付的原木生产统计、生产用途指定指标，以及明确面向林木生产的生长或营养观测。",
+        "family_boundary": "以林木原料产出、生产用途或林木生长和营养为科学交付。仅有下游加工品贸易或生态碳交换时分别判断。森林综合评估未分出主要交付时保留待核。"
+      },
+      "mapping_row": 171,
+      "source_batch": "g2_batch7",
+      "supporting_cases": [
+        "S17-FAO-ROUNDWOOD-PRODUCTION",
+        "S17-FAO-FRA-2025-DESIGNATED-PRODUCTION"
+      ],
+      "contrast_cases": [
+        "S17-FAO-PROCESSED-TRADE",
+        "S17-FAO-FRA-2025-MIXED",
+        "S17-AMERIFLUX-US-HA1"
+      ]
+    },
+    {
+      "node_id": "A07.09.03",
+      "previous": {
+        "candidate_inclusion": "环境、行为或职业暴露与人群健康结果的关系。",
+        "family_boundary": "样本具有居民身份不等于人群研究；要求可解释的人群指标或干预。"
+      },
+      "proposed": {
+        "candidate_inclusion": "环境、行为或职业暴露与人群健康结果的关系。收录可定位人群、比较范围和直接交付结局的暴露观测关联或暴露情景估算，保留实测与模型来源。",
+        "family_boundary": "人群暴露与健康结局是科学交付时采用本路径。独立环境记录另判，实际预防或治理措施的直接效果须与预防干预近邻复判。One Health 标签另需跨领域问题和可追溯科学联系。"
+      },
+      "mapping_row": 153,
+      "source_batch": "g2_batch6",
+      "supporting_cases": [
+        "OH-EU-URBAN-TREES-HEALTH",
+        "OH-EU-2022-TEMPERATURE-MORTALITY"
+      ],
+      "contrast_cases": [
+        "OH-NYC-TREE-CENSUS-2015",
+        "OH-SAME-PORTAL-NO-ANALYSIS",
+        "OH-INSEPARABLE-BALANCED"
+      ]
+    },
+    {
+      "node_id": "E03.05.02.01",
+      "previous": {
+        "candidate_inclusion": "环境、行为或职业暴露与人群健康结果的关系。",
+        "family_boundary": "可计算的人群或公共卫生干预结果为主要轴。"
+      },
+      "proposed": {
+        "candidate_inclusion": "环境、行为或职业暴露与人群健康结果的关系。收录可定位人群、比较范围和直接交付结局的暴露观测关联或暴露情景估算，保留实测与模型来源。",
+        "family_boundary": "人群暴露与健康结局是科学交付时采用本路径。独立环境记录另判，实际预防或治理措施的直接效果须与预防干预近邻复判。One Health 标签另需跨领域问题和可追溯科学联系。"
+      },
+      "mapping_row": 153,
+      "source_batch": "g2_batch6",
+      "supporting_cases": [
+        "OH-EU-URBAN-TREES-HEALTH",
+        "OH-EU-2022-TEMPERATURE-MORTALITY"
+      ],
+      "contrast_cases": [
+        "OH-NYC-TREE-CENSUS-2015",
+        "OH-SAME-PORTAL-NO-ANALYSIS",
+        "OH-INSEPARABLE-BALANCED"
+      ]
+    }
+  ]
+}

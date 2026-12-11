@@ -1,0 +1,154 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "sources": [
+    {
+      "source_id": "HUMAN-HB-ENTRY",
+      "url": "https://data.rcsb.org/rest/v1/core/entry/2hhb",
+      "retrieved_at": "2026-12-11T07:20:55+08:00",
+      "status_code": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/entry/2hhb",
+      "content_type": "application/json",
+      "bytes": 21782,
+      "sha256": "c84bec0a08f32ecb881b802722d2cf1734a06acbfadcbcb8e7afe6029cb9eb9f",
+      "extension": "html",
+      "publisher": "RCSB PDB",
+      "edition": "2HHB model metadata, revision 2.3",
+      "publication_date": "2026-08-12（修订）"
+    },
+    {
+      "source_id": "HUMAN-HB-ASSEMBLY",
+      "url": "https://data.rcsb.org/rest/v1/core/assembly/2hhb/1",
+      "retrieved_at": "2026-12-11T07:20:55+08:00",
+      "status_code": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/assembly/2hhb/1",
+      "content_type": "application/json",
+      "bytes": 4388,
+      "sha256": "0dc53d308279fb788dff664acb0a0dc764b371c3b88ac75833695264cf016182",
+      "extension": "html",
+      "publisher": "RCSB PDB",
+      "edition": "2HHB biological assembly 1, sampled with entry record",
+      "publication_date": null
+    },
+    {
+      "source_id": "NATIVE-HB-ABSTRACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1255%2Fejms.1340&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T07:22:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1255%2Fejms.1340&format=json&resultType=core",
+      "content_type": "application/json",
+      "bytes": 7102,
+      "sha256": "e4ce53fcd62e476e2ef53fb5f42f768d5236f84adfe9109bc49f5de17c078123",
+      "extension": "html",
+      "publisher": "European Journal of Mass Spectrometry / Europe PMC 出版者摘要",
+      "edition": "10.1255/ejms.1340 / PMID and DOI indexed abstract",
+      "publication_date": "2015（出版）"
+    },
+    {
+      "source_id": "AVIDIN-ENTRY",
+      "url": "https://data.rcsb.org/rest/v1/core/entry/1avd",
+      "retrieved_at": "2026-12-11T07:23:58+08:00",
+      "status_code": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/entry/1avd",
+      "content_type": "application/json",
+      "bytes": 13103,
+      "sha256": "e9d470f00489b9d1ced1647f0aca636ebe29d89e3caef1a2adbc700b4b68415a",
+      "extension": "html",
+      "publisher": "RCSB PDB",
+      "edition": "1AVD model metadata, revision 1.4",
+      "publication_date": "2024-10-16（修订）"
+    },
+    {
+      "source_id": "AVIDIN-ASSEMBLY",
+      "url": "https://data.rcsb.org/rest/v1/core/assembly/1avd/1",
+      "retrieved_at": "2026-12-11T07:23:58+08:00",
+      "status_code": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/assembly/1avd/1",
+      "content_type": "application/json",
+      "bytes": 3800,
+      "sha256": "2fb151b57cdf5beb470dee81315acce59bc1cfac79ed92b9a480eec8e42fa286",
+      "extension": "html",
+      "publisher": "RCSB PDB",
+      "edition": "1AVD biological assembly 1",
+      "publication_date": null
+    },
+    {
+      "source_id": "AVIDIN-VALIDATION",
+      "url": "https://www.ebi.ac.uk/pdbe/api/validation/summary_quality_scores/entry/1avd",
+      "retrieved_at": "2026-12-11T07:23:58+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/pdbe/api/validation/summary_quality_scores/entry/1avd",
+      "content_type": "application/json",
+      "bytes": 109,
+      "sha256": "7da21313c9799dbf8c6a7b51297fece4862c6a60f7bc08469c52c1682e064c34",
+      "extension": "html",
+      "publisher": "PDBe / European Bioinformatics Institute",
+      "edition": "1AVD validation summary API; source does not expose summary version",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B87-HB-RECORD",
+      "source_id": "HUMAN-HB-ENTRY",
+      "locator": "struct and rcsb_accession_info",
+      "nearby_text": "2HHB, model revision 2.3",
+      "interpretation": "记录人体脱氧血红蛋白的自然复合物档案。本次仅核版本和观察类型，没有读取结构坐标或实验数据。"
+    },
+    {
+      "id": "B87-HB-STOICH",
+      "source_id": "HUMAN-HB-ASSEMBLY",
+      "locator": "assembly 1 / pdbx_struct_assembly and Global Symmetry",
+      "nearby_text": "tetrameric / Global Symmetry stoichiometry A2B2",
+      "interpretation": "官方把四聚体化学计量归在该候选组装。仅使用 Global Symmetry 对象的计量，另列伪对称资料不可代换。"
+    },
+    {
+      "id": "B87-HB-PROVENANCE",
+      "source_id": "HUMAN-HB-ASSEMBLY",
+      "locator": "pdbx_struct_assembly.rcsb_details",
+      "nearby_text": "author_and_software_defined_assembly",
+      "interpretation": "该组装是作者及计算整理的归档注释，有实测结构支撑但并非独立动力学实测。"
+    },
+    {
+      "id": "B87-HB-OBSERVED",
+      "source_id": "NATIVE-HB-ABSTRACT",
+      "locator": "Publisher abstract / observed intact complex",
+      "nearby_text": "intact Hb complex",
+      "interpretation": "独立原始研究实读摘要明确分析完整复合物。此处引用观察对象，不涉及操作且不当作2HHB同标本。"
+    },
+    {
+      "id": "B87-HB-NATIVE-STATE",
+      "source_id": "NATIVE-HB-ABSTRACT",
+      "locator": "Publisher abstract / referenced tetrameric state",
+      "nearby_text": "Hb tetramer",
+      "interpretation": "摘要确有四体观察角色。从独立论文不能推出该溶液观察与归档晶体的样本、环境或状态定义相同。"
+    },
+    {
+      "id": "B87-AV-ARCHIVE",
+      "source_id": "AVIDIN-ENTRY",
+      "locator": "struct and rcsb_accession_info",
+      "nearby_text": "1AVD model revision 1.4; released experimental data: Y",
+      "interpretation": "天然蛋清复合物的原结构身份及实验证据发行状态可从官方档案回查。没有读取数据文件。"
+    },
+    {
+      "id": "B87-AV-ASSEMBLY",
+      "source_id": "AVIDIN-ASSEMBLY",
+      "locator": "pdbx_struct_assembly.1",
+      "nearby_text": "tetrameric",
+      "interpretation": "发布有一个明确的四聚体组装候选，并使用同一结构编号关联。归档注释不等同独立验证组装稳定性。"
+    },
+    {
+      "id": "B87-AV-REPORT",
+      "source_id": "AVIDIN-ENTRY",
+      "locator": "pdbx_vrpt_summary.report_creation_date",
+      "nearby_text": "report_creation_date 2026-03-09",
+      "interpretation": "档案内报告生成时间晚于所读模型修订时间，能按版本及生成事件分档。不声称独立汇总 API 自有版次。"
+    },
+    {
+      "id": "B87-AV-VALIDATION",
+      "source_id": "AVIDIN-VALIDATION",
+      "locator": "PDBe validation summary / top level accession 1avd",
+      "nearby_text": "geometry_quality; data_quality; experiment_data_available",
+      "interpretation": "独立归档接口显示有几何和数据质量字段以及实验资料状态。未摘取实际打分或推断复合组装本身置信度。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "policy_version": "11.14-0.1.0-draft",
+  "baseline": "8a3453d30487912f45d4e1ba0f68fdd4d4bcc3a0",
+  "scope": "synthetic_local_metadata_only",
+  "severity": {"pass": "info", "fail": "error", "unknown": "review", "not_applicable": "info"},
+  "required_checks": {
+    "records": {"metric": "P11-Q02/Q03", "rule_version": "11.04@8a3453d", "receipt_producer": "../record_quality_design_next/verify.py"},
+    "files": {"metric": "P11-Q01", "rule_version": "11.10@8a3453d", "receipt_producer": "../file_integrity_design_next/verify.py"},
+    "version": {"metric": "P11-Q08-version", "rule_version": "11.11@8a3453d", "receipt_producer": "../release_delta_design_next/verify.py"},
+    "lifecycle": {"metric": "P11-Q08-lifecycle", "rule_version": "11.12@8a3453d", "receipt_producer": "../withdrawal_correction_design_next/verify.py"}
+  },
+  "record_findings": {
+    "fail": ["invalid_numeric", "nonfinite_numeric", "same_row_repeated_in_key_scope", "same_key_conflicting_rows"],
+    "unknown": ["missing_field", "null_explicit", "unknown_value", "empty_token", "unit_missing_or_mismatch", "outside_declared_review_range", "key_incomplete"],
+    "not_applicable": ["not_applicable"]
+  },
+  "file_failures": ["byte_or_digest_mismatch", "invalid_expected_digest_or_length"],
+  "version_failures": ["asset_mismatch", "target_release_mismatch", "base_manifest_mismatch", "target_manifest_mismatch", "mutated_release_identity", "delta_operations_mismatch", "replayed_manifest_mismatch"],
+  "lifecycle_failures": ["block_affected_payload_and_retain_tombstone", "hold_affected_payload_pending_versioned_correction", "hold_scientific_assertion", "hold_payload_use", "hold_recompute"],
+  "method_sources": ["W3C-DQV", "W3C-PROVO"]
+}

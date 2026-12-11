@@ -1,0 +1,28 @@
+{
+  "result": "passed_bounded_group_event_and_individual_motion_replay",
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "mapping_row": 62,
+  "new_publication_cases": 3,
+  "earlier_cases_replayed": 4,
+  "paired_candidate_node_fields": 9,
+  "mapping_scope_fields": 1,
+  "fresh_source_receipts": 4,
+  "synthetic_fixtures": {
+    "DISCRETE_GROUP_EVENT_WITHOUT_MEMBER_IDS": "row62_group_event_candidate",
+    "REPEATED_POSITION_WITH_SAME_INDIVIDUAL": "row62_individual_track_candidate",
+    "REPEATED_POSITION_WITH_UNLINKABLE_IDENTITIES": "hold_trajectory_identity",
+    "GROUP_LABEL_WITHOUT_BOUNDED_ACTION": "hold_action_boundary",
+    "TWO_DOCUMENTED_LEVELS_IN_SAME_RELEASE": "row62_retain_two_observation_units",
+    "TWO_REQUESTED_LEVELS_ONLY_GROUP_EVENT_DOCUMENTED": "row62_group_event_candidate",
+    "TWO_EVENTS_WITHOUT_SHARED_GROUP_IDENTITY": "hold_group_continuity_keep_events",
+    "DIRECTION_SIGNAL_PRIMARY_SAME_GROUP": "row64_primary",
+    "CHOICE_RULE_PRIMARY_SAME_GROUP": "row63_primary",
+    "SEASONAL_RANGE_GEOGRAPHY": "evaluate_spatial_neighbors_no_trajectory",
+    "POPULATION_PROCESS_BY_DEFINED_FRAME": "row89_population_scope",
+    "TITLE_GROUP_FLIGHT_WITHOUT_BOUND_RELEASE": "hold_release"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}

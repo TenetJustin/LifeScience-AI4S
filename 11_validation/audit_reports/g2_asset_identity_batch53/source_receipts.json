@@ -1,0 +1,103 @@
+{
+  "B53-USGS": {
+    "method": "GET",
+    "url": "https://www.usgs.gov/data/north-american-breeding-bird-survey-analysis-results-1966-2024",
+    "retrieved_at": "2026-12-11T08:46:55+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 123108,
+    "metadata_sha256": "3e8d3a847039e481e86c3c0ab2423ce61fb471d8caf92225d18b08470b2e42fa",
+    "observed": {
+      "edition_date": "2025-12-08",
+      "analysis_year_span": [
+        1966,
+        2024
+      ],
+      "citation_year": 2025,
+      "links_analysis_doi": true,
+      "links_survey_input_doi": true,
+      "states_population_change_and_abundance_estimates": true,
+      "states_estimated_from_bbs_data": true
+    }
+  },
+  "B53-DATACITE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5066/p13nu2pr",
+    "retrieved_at": "2026-12-11T08:46:55+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 11275,
+    "metadata_sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea",
+    "observed": {
+      "doi": "10.5066/p13nu2pr",
+      "titles": [
+        {
+          "title": "The North American Breeding Bird Survey, Analysis Results 1966 - 2024"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "publisher": "U.S. Geological Survey",
+      "version": null,
+      "dates": [],
+      "publicationYear": 2025,
+      "registered": "2026-02-03T15:00:11.000Z",
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsCitedBy",
+          "relatedIdentifier": "https://doi.org/10.5066/P14SNUV4",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "url": "https://www.sciencebase.gov/catalog/item/692f0fa7d4be026ff273a98e",
+      "formats": [
+        "xml",
+        "csv"
+      ]
+    }
+  },
+  "B53-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.5066/p13nu2pr",
+    "retrieved_at": "2026-12-11T08:46:55+08:00",
+    "followed_redirect": false,
+    "status": 302,
+    "location": "https://www.sciencebase.gov/catalog/item/692f0fa7d4be026ff273a98e",
+    "server": "envoy"
+  },
+  "B53-SCIENCEBASE": {
+    "method": "HEAD",
+    "url": "https://www.sciencebase.gov/catalog/item/692f0fa7d4be026ff273a98e",
+    "retrieved_at": "2026-12-11T08:46:55+08:00",
+    "followed_redirect": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  },
+  "B53-SCIENCEBASE-JSON": {
+    "method": "GET",
+    "url": "https://www.sciencebase.gov/catalog/item/692f0fa7d4be026ff273a98e?format=json",
+    "retrieved_at": "2026-12-11T08:46:55+08:00",
+    "followed_redirect": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  }
+}

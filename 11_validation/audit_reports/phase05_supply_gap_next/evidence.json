@@ -1,0 +1,123 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "task": "05.17",
+  "recommendation": "partial",
+  "scope": "固定项目候选、生态和普通医学汇总的公开资料回执。只登记五个已知用途的供给证据缺口。",
+  "artifacts": {
+    "coverage": "11_validation/audit_reports/g2_scope_coverage_batch59.json",
+    "pairing": "11_validation/audit_reports/phase05_pairing_scope_next/evidence.json",
+    "reference": "11_validation/asset_pilot_precheck_next/reference_review.json",
+    "reference_checks": "11_validation/asset_pilot_precheck_next/check_result.json",
+    "asset_identity": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+    "salish": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+    "hrs": "11_validation/audit_reports/g2_asset_identity_batch17/review.json"
+  },
+  "evidence_classes": {
+    "project_registration_gap": "限固定项目候选审查域，已有需求/题录但缺项目验证的对应记录。",
+    "publisher_access_restriction": "发行方政策明示不公开，或给定入口和访问条件下实际被拒；各自保留证明范围。",
+    "evidence_granularity_gap": "已知公开结果的单位、字段或配对证据不足以支持请求的用途。",
+    "version_identity_gap": "提及或描述确有历史研究材料，但无法定位该用途所需的历史发行。",
+    "systematically_supported_public_immaturity": "只对预先限定且完成抽查的范围，按一致的成熟度条件和原始记录得出的判断。"
+  },
+  "locators": {
+    "DREQ-SUPPLEMENT": ["coverage", ["supplemental_scopes_verified_by_adjudications"], 249],
+    "DREQ-SCOPE-LEFT": ["coverage", ["scopes_requiring_supplement"], 200],
+    "PAIR-DOC": ["pairing", ["observed_documentary_cases", 0, "documentary_relation"], "同一检查的一份报告"],
+    "PAIR-PENDING": ["pairing", ["observed_documentary_cases", 0, "record_level_link_verified"], null],
+    "PAIR-COUNT": ["pairing", ["scope_counts", "actual_record_links_verified"], 0],
+    "WC-ACCESS": ["reference", ["candidate", "distribution", "access"], "not_public_per_publisher"],
+    "WC-LOCATION": ["reference", ["candidate", "distribution", "exact_asset_locator"], null],
+    "WC-ELIGIBILITY": ["reference_checks", ["eligible_for_review"], false],
+    "NEON-FIRST": ["asset_identity", ["neon", "release_records", 0, "head"], 403],
+    "NEON-SECOND": ["asset_identity", ["neon", "release_records", 1, "head"], 403],
+    "NEON-RIGHTS": ["asset_identity", ["neon", "access_terms_resolution"], "requires login and attribution for new downloads"],
+    "SALISH-ID": ["salish", ["salish", "archive_doi"], "10.5281/zenodo.14537845"],
+    "SALISH-AUTHOR-DATA": ["salish", ["salish", "article_declares_exact_archive"], true],
+    "SALISH-UNIT": ["salish", ["salish", "paired_values_or_causal_recovery_verified"], false],
+    "HRS-WAVE": ["hrs", ["historical_analysis_input", "provider_confirmed_wave"], 2016],
+    "HRS-HISTORY": ["hrs", ["historical_analysis_input", "exact_release_id"], null],
+    "HRS-LATER": ["hrs", ["later_2024_published_release", "identical_to_historical_input"], false],
+    "HRS-REPRO": ["hrs", ["later_2024_published_release", "independently_recomputed"], false]
+  },
+  "cases": [
+    {
+      "id": "G01",
+      "dreq_id": "DREQ-0340",
+      "gap_class": "project_registration_gap",
+      "bounded_target": "项目 05.06 审查中，验证过的固定版检查级图文关系。",
+      "research_value": "检查报告在图文检索、内容归因和符合任务定义的问答中的可核作用。",
+      "existing_supply": "发布方公开目录 2.1.0 描述一次检查可关联一份报告及多个影像组件。",
+      "actual_gap": "项目 05.06 的固定审查范围未确认该发行内的记录级配对边。",
+      "next_proof": "用发布方可公开说明的同发行匹配规则、聚合计数及独立性证明进行复核；项目只保留获准的汇总。",
+      "status": "pending_project_pair_record",
+      "maturity": null,
+      "evidence": ["PAIR-DOC", "PAIR-PENDING", "PAIR-COUNT"]
+    },
+    {
+      "id": "G02",
+      "dreq_id": "DREQ-0534",
+      "gap_class": "publisher_access_restriction",
+      "bounded_target": "ESA WorldCover v200 已核固定分片与报告所述独立验证样本。",
+      "research_value": "让地表覆盖预测能用固定范围内的独立观察对照。",
+      "existing_supply": "地图有固定发布。发布方公布验证方法及区域或全球汇总。",
+      "actual_gap": "报告明示所用验证数据不公开，固定分片缺相应可回查参考成员和存放定位。",
+      "next_proof": "可合法使用的独立参照需具固定版、时空范围、独立性和引用信息。",
+      "status": "explicit_nonpublic_reference",
+      "maturity": null,
+      "evidence": ["WC-ACCESS", "WC-LOCATION", "WC-ELIGIBILITY"]
+    },
+    {
+      "id": "G03",
+      "dreq_id": null,
+      "gap_class": "publisher_access_restriction",
+      "bounded_target": "NEON DP1.10058.001 的 2025 和 2026 两项固定发行的匿名文件目录及当前副本权利。",
+      "research_value": "林下或样方观测研究需要固定版分发清单和可追溯用途，供重复环境汇总与跨时段验证。",
+      "existing_supply": "两个发行 DOI 及公开产品说明已核，发行清单的两次匿名 HEAD 均返回 403。",
+      "actual_gap": "匿名文件目录没有实际取得。登记的开放声明与发布者当前取得和署名条件须分别核对。",
+      "next_proof": "按该发行的获准入口取得文件清单，核对实际副本版本、发布时间、权利要求及所需的样方层次。",
+      "status": "anonymous_route_restricted",
+      "maturity": null,
+      "evidence": ["NEON-FIRST", "NEON-SECOND", "NEON-RIGHTS"]
+    },
+    {
+      "id": "G04",
+      "dreq_id": "DREQ-0242",
+      "gap_class": "evidence_granularity_gap",
+      "bounded_target": "Salish Sea v1 的生态观察–物理温度的记录级配对。",
+      "research_value": "以共同样点及时间防止把同归档的不同统计量当成已证配对。",
+      "existing_supply": "论文直接给出明确归档 DOI。发布目录可定位自然观察模块及报告的 CoralTemp 温度来源。",
+      "actual_gap": "已审公开说明及目录只验证共同归档，目标用途仍缺可核的逐单位配对、时间覆盖和分母。",
+      "next_proof": "以同版本记录键连接对象及观察窗，分别保存两个端点、研究范围、缺失和推断角色。",
+      "status": "record_granularity_unverified",
+      "maturity": null,
+      "evidence": ["SALISH-ID", "SALISH-AUTHOR-DATA", "SALISH-UNIT"]
+    },
+    {
+      "id": "G05",
+      "dreq_id": null,
+      "gap_class": "version_identity_gap",
+      "bounded_target": "复核 2022 年 HRS-HCAP 人群汇总统计时所用的 2016 波次早期发行。",
+      "research_value": "检验发布版与权重口径改变是否影响 人群汇总层的跨期比较。",
+      "existing_supply": "公开原论文及发布方勘误确认波次和早期版。后发资料另有发布和修订。",
+      "actual_gap": "逐次分析对应的历史发行标识仍空缺。后发 2024 版经发布方说明，与原分析输入有差别。",
+      "next_proof": "发布方明确原队列发行和适用权重，提供可访问的可重现聚合材料及确切许可。",
+      "status": "historical_release_unresolved",
+      "maturity": null,
+      "evidence": ["HRS-WAVE", "HRS-HISTORY", "HRS-LATER", "HRS-REPRO"]
+    }
+  ],
+  "maturity_requirements": [
+    "predeclared_bounded_scope",
+    "reproducible_catalogue_coverage_and_search",
+    "explicit_comparability_and_maturity_criteria",
+    "independently_checked_versioned_releases",
+    "documented_empirical_shortfall_and_exceptions"
+  ],
+  "scope_counts": {
+    "real_case_maturity_findings": 0,
+    "global_nonexistence_claims": 0,
+    "new_network_requests": 0,
+    "scientific_payloads_read": 0,
+    "formal_admissions": 0
+  }
+}

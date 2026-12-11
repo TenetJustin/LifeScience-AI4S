@@ -1,0 +1,468 @@
+{
+  "baseline": "db01baf63706ad4f15d064243b1edd306586d7ed",
+  "captured_at": "2026-12-11T07:14:30+08:00",
+  "redirects_followed": false,
+  "science_payload_requests": 0,
+  "sources": [
+    {
+      "id": "EDR3_RELEASE",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia/early-data-release-3",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia/early-data-release-3",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "136542",
+        "Last-Modified": null,
+        "ETag": "\"f12d2576\"",
+        "Location": null
+      },
+      "metadata_sha256": "1ee4affb2c5864ce54d16421c8fb9332d442f36dddba42817b62c745bdf7ecd1",
+      "metadata_bytes": 136542,
+      "observed": {
+        "anchors": {
+          "edr3_identity": true,
+          "release_date": true
+        }
+      }
+    },
+    {
+      "id": "DR3_RELEASE",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr3",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia/dr3",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "111191",
+        "Last-Modified": null,
+        "ETag": "\"950cace7\"",
+        "Location": null
+      },
+      "metadata_sha256": "2fe00e00c5d562872266e1eb973de908f649dcf0f4c91b6d26875900be45c74e",
+      "metadata_bytes": 111191,
+      "observed": {
+        "anchors": {
+          "release_date": true,
+          "compared_early_base": true,
+          "shared_calibration_scope": true,
+          "g_band_corrected": true,
+          "adds_spectra": true,
+          "adds_variability": true
+        }
+      }
+    },
+    {
+      "id": "ESA_DATA_LICENSE",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia-users/license",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia-users/license",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "70916",
+        "Last-Modified": null,
+        "ETag": "\"5fbf4dfe\"",
+        "Location": null
+      },
+      "metadata_sha256": "618e8f1f5146627f4c395513b46fd70ff3703fdea732047b2d448955c8dce7d7",
+      "metadata_bytes": 70916,
+      "observed": {
+        "anchors": {
+          "scope": true
+        }
+      }
+    },
+    {
+      "id": "ESA_ARCHIVE_TERMS",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/esdc/terms-and-conditions",
+      "effective_url": "https://www.cosmos.esa.int/web/esdc/terms-and-conditions",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "98694",
+        "Last-Modified": null,
+        "ETag": "\"f5d3dd10\"",
+        "Location": null
+      },
+      "metadata_sha256": "061b0402ec9431d3f922c069e9d7b99f5f70b12127fca7fd136d07c30b2fe0b3",
+      "metadata_bytes": 98694,
+      "observed": {
+        "anchors": {
+          "noncommercial_archive_terms": true,
+          "commercial_prior_authorisation": true
+        }
+      }
+    },
+    {
+      "id": "EDR3_PAPERS",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia/edr3-papers",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia/edr3-papers",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "87271",
+        "Last-Modified": null,
+        "ETag": "\"6b906cb6\"",
+        "Location": null
+      },
+      "metadata_sha256": "e54191d46c31c7c989548f417969ea7fd6ed05851a17d011a9138e985b5c1883",
+      "metadata_bytes": 87271,
+      "observed": {
+        "officially_links_journal": true,
+        "officially_links_corrigendum": true
+      }
+    },
+    {
+      "id": "DR3_PAPERS",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr3-papers",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia/dr3-papers",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "109734",
+        "Last-Modified": null,
+        "ETag": "\"dd2b472d\"",
+        "Location": null
+      },
+      "metadata_sha256": "0c9493147d51b2bf24064ce5bc9534987934f5ba56b3332ab655d74d3848b805",
+      "metadata_bytes": 109734,
+      "observed": {
+        "officially_links_journal": true
+      }
+    },
+    {
+      "id": "ESA_CREDITS",
+      "method": "GET",
+      "url": "https://www.cosmos.esa.int/web/gaia-users/credits",
+      "effective_url": "https://www.cosmos.esa.int/web/gaia-users/credits",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8",
+        "Content-Length": "79808",
+        "Last-Modified": null,
+        "ETag": "\"2febe8da\"",
+        "Location": null
+      },
+      "metadata_sha256": "edca50decb901affa7025e4662b140bc3d6a43cb5ee3c1eb7fe58bf72b4ea5a2",
+      "metadata_bytes": 79808,
+      "observed": {
+        "links_both_native_doi_entries": true
+      }
+    },
+    {
+      "id": "EDR3_JOURNAL",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1051/0004-6361/202039657",
+      "effective_url": "https://api.crossref.org/works/10.1051/0004-6361/202039657",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "7d6af7508bd72aaee6a74ad7132c355ea6ab99d8558482935a2eaf20bc96ad07",
+      "metadata_bytes": 70807,
+      "observed": {
+        "DOI": "10.1051/0004-6361/202039657",
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              28
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  4,
+                  28
+                ]
+              ],
+              "date-time": "2021-04-28T00:00:00Z",
+              "timestamp": 1619568000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.edpsciences.org/en/authors/copyright-and-licensing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DR3_JOURNAL",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1051/0004-6361/202243940",
+      "effective_url": "https://api.crossref.org/works/10.1051/0004-6361/202243940",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_sha256": "03be361c37d99c391cb4817903cd3d9a3d9f1b4e9a8a0c399b1105443c2a6499",
+      "metadata_bytes": 109169,
+      "observed": {
+        "DOI": "10.1051/0004-6361/202243940",
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2023,
+              6,
+              16
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  6,
+                  16
+                ]
+              ],
+              "date-time": "2023-06-16T00:00:00Z",
+              "timestamp": 1686873600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 15,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EDR3_UBFC_REGISTRY",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.25666/dataosu-2021-09-09",
+      "effective_url": "https://api.datacite.org/dois/10.25666/dataosu-2021-09-09",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"4a3cdfc6bc40ee0952ba2c89cc1ac272\"",
+        "Location": null
+      },
+      "metadata_sha256": "4a3cdfc6bc40ee0952ba2c89cc1ac272b79709265d4f6ed1c8586f79e8a14ceb",
+      "metadata_bytes": 21675,
+      "observed": {
+        "doi": "10.25666/dataosu-2021-09-09",
+        "version": "Gaia EDR3",
+        "rightsList": [
+          {
+            "rights": "available"
+          },
+          {
+            "rights": "Creative Commons Attribution 3.0 Unported",
+            "rightsUri": "https://creativecommons.org/licenses/by/3.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-3.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1051/0004-6361/201629272",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1051/0004-6361/202039657e",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://search-data.ubfc.fr/coll/24",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsNewVersionOf",
+            "relatedIdentifier": "10.25666/dataosu-2018-06-25",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPreviousVersionOf",
+            "relatedIdentifier": "10.25666/dataubfc-2022-10-26",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "publisher": "European Space Agency",
+        "url": "https://search-data.ubfc.fr/FR-18008901306731-2021-09-09_Gaia-early-Data-Release-3.html",
+        "issued": "2020-12-03"
+      }
+    },
+    {
+      "id": "DR3_UBFC_REGISTRY",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.25666/dataubfc-2022-10-26",
+      "effective_url": "https://api.datacite.org/dois/10.25666/dataubfc-2022-10-26",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": "W/\"0011381e5b71caf5ed5f4fd056696523\"",
+        "Location": null
+      },
+      "metadata_sha256": "0011381e5b71caf5ed5f4fd056696523ef993c612832c910936bab1bb3e6677c",
+      "metadata_bytes": 24941,
+      "observed": {
+        "doi": "10.25666/dataubfc-2022-10-26",
+        "version": "Gaia DR3",
+        "rightsList": [
+          {
+            "rights": "available"
+          },
+          {
+            "rights": "Creative Commons Attribution 3.0 Unported",
+            "rightsUri": "https://creativecommons.org/licenses/by/3.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-3.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1051/0004-6361/201629272",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1051/0004-6361/202243940",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://search-data.ubfc.fr/coll/24",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsNewVersionOf",
+            "relatedIdentifier": "10.25666/dataosu-2021-09-09",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "publisher": "European Space Agency",
+        "url": "https://search-data.ubfc.fr/FR-13002091000019-2022-10-26_Gaia-Data-Release-3.html",
+        "issued": "2022-06-13"
+      }
+    },
+    {
+      "id": "EDR3_DOCUMENTATION_HEAD",
+      "method": "HEAD",
+      "url": "https://gea.esac.esa.int/archive/documentation/GEDR3/",
+      "effective_url": "https://gea.esac.esa.int/archive/documentation/GEDR3/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "DR3_DOCUMENTATION_HEAD",
+      "method": "HEAD",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR3/",
+      "effective_url": "https://gea.esac.esa.int/archive/documentation/GDR3/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "EDR3_ESA_DOI_ENTRY",
+      "method": "HEAD",
+      "url": "https://archives.esac.esa.int/doi/html/data/astronomy/gaia/EDR3.html",
+      "effective_url": "https://archives.esac.esa.int/doi/html/data/astronomy/gaia/EDR3.html",
+      "status": 301,
+      "headers": {
+        "Content-Type": "text/html; charset=iso-8859-1",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "http://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/EDR3.html"
+      }
+    },
+    {
+      "id": "DR3_ESA_DOI_ENTRY",
+      "method": "HEAD",
+      "url": "https://archives.esac.esa.int/doi/html/data/astronomy/gaia/DR3.html",
+      "effective_url": "https://archives.esac.esa.int/doi/html/data/astronomy/gaia/DR3.html",
+      "status": 301,
+      "headers": {
+        "Content-Type": "text/html; charset=iso-8859-1",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "http://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/DR3.html"
+      }
+    },
+    {
+      "id": "EDR3_ESA_DOI_HTTPS_DIAGNOSTIC",
+      "method": "HEAD",
+      "url": "https://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/EDR3.html",
+      "effective_url": "https://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/EDR3.html",
+      "status": 302,
+      "headers": {
+        "Content-Type": null,
+        "Content-Length": "0",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "http://esdcdoi.esac.esa.int/downtime_page.html"
+      }
+    },
+    {
+      "id": "DR3_ESA_DOI_HTTPS_DIAGNOSTIC",
+      "method": "HEAD",
+      "url": "https://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/DR3.html",
+      "effective_url": "https://esdcdoi.esac.esa.int/doi/html/data/astronomy/gaia/DR3.html",
+      "status": 302,
+      "headers": {
+        "Content-Type": null,
+        "Content-Length": "0",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": "http://esdcdoi.esac.esa.int/downtime_page.html"
+      }
+    },
+    {
+      "id": "UNVERIFIED_DR3_DOI_CLAIM",
+      "method": "HEAD",
+      "url": "https://api.datacite.org/dois/10.5270/esa-1ug3epy",
+      "effective_url": "https://api.datacite.org/dois/10.5270/esa-1ug3epy",
+      "status": 404,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    }
+  ]
+}

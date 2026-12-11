@@ -1,0 +1,86 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "status": "scoped_regression_verified",
+  "source_receipts_sha256": "eabfedc4653a2644dfb7df9a56db0f776012f940b0de27ddd9083233543d0d92",
+  "legacy_group_only_actual_receipt": {
+    "official": 283,
+    "candidates": 8,
+    "unmaterialized_rows": 3
+  },
+  "actual_field_constraints_missing_from_legacy_csv": {
+    "410103->1.5": {
+      "decision": "official_field_exclusion",
+      "locators": [
+        "B53",
+        "F53"
+      ]
+    },
+    "410103->5.7": {
+      "decision": "official_field_inclusion",
+      "locators": [
+        "B255",
+        "E255"
+      ]
+    },
+    "450901->1.5": {
+      "decision": "official_field_exclusion",
+      "locators": [
+        "B53",
+        "F56"
+      ]
+    },
+    "450901->4.1": {
+      "decision": "official_field_inclusion",
+      "locators": [
+        "B168",
+        "E169"
+      ]
+    },
+    "410401->1.5": {
+      "decision": "official_field_exclusion",
+      "locators": [
+        "B53",
+        "F54"
+      ]
+    },
+    "410401->1.6": {
+      "decision": "official_field_inclusion",
+      "locators": [
+        "B71",
+        "E71"
+      ]
+    }
+  },
+  "hypothetical_unconditional_group_inheritance_conflicts": [
+    "410103->1.5",
+    "450901->1.5",
+    "410401->1.5"
+  ],
+  "downstream_auto_promotion": "not_observed_in_scoped_inspection",
+  "fixture_decisions": {
+    "group_partial_preserved": "supported_partial_group_only",
+    "group_partial_promoted_to_full": "blocked_partial_group_promotion",
+    "group_partial_promoted_to_equivalence": "blocked_partial_group_promotion",
+    "climate_adaptation_exclusion": "supported_field_exclusion",
+    "climate_adaptation_wrong_inherited_inclusion": "blocked_explicit_exclusion",
+    "climate_adaptation_inclusion": "supported_field_inclusion",
+    "wrong_parent_locator_for_field": "blocked_field_evidence_locator",
+    "forest_agriculture_exclusion": "supported_field_exclusion",
+    "forest_agriculture_inclusion": "supported_field_inclusion",
+    "forest_agriculture_not_group_equivalent": "blocked_field_scope_promotion",
+    "known_prior_conservation_exclusion": "supported_field_exclusion",
+    "known_prior_conservation_inclusion": "supported_field_inclusion",
+    "same_row_wrong_group_3101": "pending_no_scoped_evidence",
+    "unreviewed_other_field_under_parent": "pending_no_scoped_evidence",
+    "different_ford_release": "blocked_version_evidence",
+    "confusing_workbook_and_current_version": "blocked_version_evidence",
+    "reverse_lookup": "pending_no_scoped_evidence",
+    "project_node_has_no_automatic_derivation": "pending_no_scoped_evidence"
+  },
+  "cli_exit_codes": {
+    "climate_adaptation_exclusion": 0,
+    "climate_adaptation_wrong_inherited_inclusion": 1
+  },
+  "task_01_11": "partial",
+  "formal_approval": false
+}

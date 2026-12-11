@@ -1,0 +1,78 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "task": "M1-SCI-03",
+  "mapping_index": 98,
+  "flii": {
+    "title": "Forest Landscape Integrity Index",
+    "scientific_role": "Spatially modeled forest integrity index informed by pressure and connectivity, including inferred quantities",
+    "publication_doi": "10.1038/s41467-020-19493-3",
+    "publication_date": "2020-12-08",
+    "correction_doi": "10.1038/s41467-021-20999-7",
+    "correction_scope": "Table 2 forest area for protected area category II",
+    "author_distribution": {
+      "url": "https://www.forestlandscapeintegrity.com/download-data",
+      "public_form_preview": true,
+      "submission_required_to_reveal_download": true,
+      "original_raster_version": null,
+      "original_raster_licence": null,
+      "original_raster_file_manifest": null,
+      "source_receipt_ids": ["FLII_AUTHOR", "FLII_FORM", "FLII_PAPER", "GFW_PATH"]
+    },
+    "visualization_service": {
+      "arcgis_item_id": "e2731a0273024529be24e68c9a1ba6da",
+      "map_server_url": "https://tiles.arcgis.com/tiles/SYpad0iYlEFm2dV1/arcgis/rest/services/Forest_Landscape_Integrity_Index/MapServer",
+      "arcgis_item_access": "public",
+      "service_access_field": "SECURE",
+      "capabilities": ["Map", "TilesOnly", "Tilemap"],
+      "export_tiles_allowed": false,
+      "service_license_declared": null,
+      "layer_name": "flii_earth_20220113.tif",
+      "layer_name_is_original_raster_release_version": false,
+      "service_reports_publication_link": true,
+      "service_tiles_access_tested": false,
+      "source_receipt_ids": ["MAP_ITEM", "MAP_SERVICE", "MAP_LAYER"]
+    }
+  },
+  "fragmentation": {
+    "title": "Global forest fragmentation change from 2000 to 2020",
+    "scientific_role": "Landscape structural index rasters representing 2000 and 2020; code is a separately listed companion file",
+    "version_doi": "10.6084/m9.figshare.22951232.v1",
+    "figshare_version": 1,
+    "figshare_issued": "2023-06-12T01:57:51Z",
+    "dataset_manifest": [
+      {"file_id": 40688258, "name": "FFI2000.tif", "bytes": 115848240, "figshare_md5": "b95c43c636573f7394f3282a830a37c3", "head_redirect_status": 302, "redirect_target_head_status": 403},
+      {"file_id": 40688306, "name": "FFI2020.tif", "bytes": 115848238, "figshare_md5": "2c4b713d218caf229fe4733c23baa281", "head_redirect_status": 302, "redirect_target_head_status": 403},
+      {"file_id": 40692662, "name": "Calculate landscape pattern index.R", "bytes": 961, "figshare_md5": "1e509fb827c0fd9750a2f6ed8f12f660", "head_redirect_status": 302, "redirect_target_head_status": 403}
+    ],
+    "figshare_version_api_licence": null,
+    "datacite_declared_rights": "cc-by-4.0",
+    "file_level_reuse_terms_verified": false,
+    "exploratory_head": {
+      "file_id": 40688258,
+      "observed_response_date_utc": "2026-12-10T19:05:18+00:00",
+      "redirect_target_status": 200,
+      "content_length": 115848240,
+      "etag": "b95c43c636573f7394f3282a830a37c3",
+      "status_in_fixed_replay": 403,
+      "payload_bytes_read": 0
+    },
+    "companion_article": {
+      "doi": "10.1038/s41467-023-39221-x",
+      "issued": "2023-07-11",
+      "matching_title_and_full_author_list": true,
+      "paper_links_figshare_alias": "https://figshare.com/s/21dbf1f50250aeb7f5a0",
+      "paper_alias_http_status": 403,
+      "paper_formally_identifies_exact_v1": false,
+      "connection": "Publisher points to a Figshare share locator for data and code; matching title, author order and code purpose corroborate the research relationship, while the share alias could not be resolved to the exact version DOI"
+    },
+    "source_receipt_ids": ["FIG_VERSION", "FIG_DATACITE", "FIG_PUBLIC", "FIG_PAPER", "FIG_PAPER_CROSSREF", "FIG_PAPER_SHARE", "FIG_OBJECT_40688258", "FIG_OBJECT_40688306", "FIG_OBJECT_40692662"]
+  },
+  "conclusion": {
+    "mapping_status": "same_local_conditions_candidate",
+    "g2": "open",
+    "dataset_payload_downloads": 0,
+    "form_submissions": 0,
+    "asset_admission": false,
+    "limits": ["Original FLII raster distribution is still behind a form; map layer name and correction do not determine raster version", "Map item metadata is public; the service declares tiles only and disallows tile export; tile access and rights are unverified", "Figshare archived bytes, checksums and source papers are metadata only; local file integrity was not measured", "Figshare public version and article share web endpoints returned 403; three public download redirects were emitted but their storage HEADs returned 403 in the fixed replay", "Scientific classification evidence treats both products as spatial structural indices, distinct from field observations and conservation outcomes"]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "sources": [
+    {
+      "source_id": "RETINA-DM-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8496411/",
+      "retrieved_at": "2026-12-10T20:00:48+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8496411/",
+      "content_type": "text/html",
+      "bytes": 204793,
+      "sha256": "a135f893e7f3d724bc676dd050593d1eb27a771e11aa573aebf89b3faaf10ea3",
+      "extension": "html",
+      "publisher": "ARVO",
+      "edition": "Investigative Ophthalmology & Visual Science 62(13):1, 2021-10-04, doi:10.1167/iovs.62.13.1",
+      "access_scope": "通过 PMC 实际取得公开原文 HTML。仅核对汇总范围和定位。"
+    },
+    {
+      "source_id": "RETINA-AMD-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11812613/",
+      "retrieved_at": "2026-12-10T20:00:48+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11812613/",
+      "content_type": "text/html",
+      "bytes": 238464,
+      "sha256": "f321108aac68f5f0bf0934a5d1b1c2b0b9124cc114b70fd5d489eaf45c75277e",
+      "extension": "html",
+      "publisher": "ARVO",
+      "edition": "Investigative Ophthalmology & Visual Science 66(2):27, 2025-02-10, doi:10.1167/iovs.66.2.27",
+      "access_scope": "通过 PMC 实际取得公开原文 HTML。仅核对汇总范围和定位。"
+    },
+    {
+      "source_id": "FETAL-OUTPUT-RETRY",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=EXT_ID%3A3618493",
+      "retrieved_at": "2026-12-10T20:00:48+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&resultType=core&query=EXT_ID%3A3618493",
+      "content_type": "application/json",
+      "bytes": 4543,
+      "sha256": "cff2674335c8ca32bb3adefdee37c6e8b02c40e984710f8debe54317a423cd22",
+      "extension": "html",
+      "publisher": "Elsevier",
+      "edition": "The American Journal of Cardiology 60(4), 1987-08-01, doi:10.1016/0002-9149(87)90238-4",
+      "access_scope": "Europe PMC 实际获取已发表的原论文摘要。出版方原文没有获得。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "DM-STRUCTURE",
+      "source_id": "RETINA-DM-PMC",
+      "locator": "Abstract / Methods, independent structure measurements",
+      "nearby_text": "density was manually assessed in AO-OCT en face images",
+      "interpretation": "局部结构细胞类别的密度和形态观察来自影像。"
+    },
+    {
+      "id": "DM-FUNCTION",
+      "source_id": "RETINA-DM-PMC",
+      "locator": "Abstract / Methods, aligned regional sensitivity",
+      "nearby_text": "fundus-controlled microperimetry in corresponding areas",
+      "interpretation": "功能端由独立微视野测试获得，方法明确是在对应眼内区域。"
+    },
+    {
+      "id": "DM-DESIGN",
+      "source_id": "RETINA-DM-PMC",
+      "locator": "Abstract / Methods, observational design",
+      "nearby_text": "cross-sectional, observational study",
+      "interpretation": "仅核实观察配对和横截面范围，不能以配对确认时间上的同细胞变化。"
+    },
+    {
+      "id": "AMD-STRUCTURE",
+      "source_id": "RETINA-AMD-PMC",
+      "locator": "Abstract / Methods, structural photoreceptor examination",
+      "nearby_text": "Photoreceptor structure was assessed with AOSLO",
+      "interpretation": "形态观察和敏感度数据具有不同的来源。"
+    },
+    {
+      "id": "AMD-LOCAL-THRESHOLD",
+      "source_id": "RETINA-AMD-PMC",
+      "locator": "Methods / Assessing the Local Retinal Light Sensitivity",
+      "nearby_text": "Local retinal sensitivity was calculated by averaging the data from the included testing points",
+      "interpretation": "区域功能来自局部测试，不代表逐细胞信号。"
+    },
+    {
+      "id": "AMD-SAME-EYE",
+      "source_id": "RETINA-AMD-PMC",
+      "locator": "Abstract / Methods, within-eye matching",
+      "nearby_text": "similar SDD/drusen load in the same eye",
+      "interpretation": "同眼对照的空间关系可追查，比较双方保留各自区域和组织证据。"
+    },
+    {
+      "id": "FETAL-SERIAL",
+      "source_id": "FETAL-OUTPUT-RETRY",
+      "locator": "Publisher abstract, serial cohort design",
+      "nearby_text": "Serial 2-D echo Doppler studies were performed",
+      "interpretation": "可追查至明确胎儿检查，不把多时间点报告均值代替个体检查。"
+    },
+    {
+      "id": "FETAL-VELOCITY",
+      "source_id": "FETAL-OUTPUT-RETRY",
+      "locator": "Publisher abstract, direct functional modality",
+      "nearby_text": "Measurement of blood flow velocities through mitral and tricuspid valve orifices",
+      "interpretation": "二尖瓣或三尖瓣的血流速度是独立于几何读数的动态信号。"
+    },
+    {
+      "id": "FETAL-ORIFICE",
+      "source_id": "FETAL-OUTPUT-RETRY",
+      "locator": "Publisher abstract, structural modality and shared four-chamber examination",
+      "nearby_text": "measurement of the diameter of these valve orifices",
+      "interpretation": "同时定位房室瓣口结构直径和速度同一对象关系。"
+    },
+    {
+      "id": "FETAL-PAIR-REFERENCE",
+      "source_id": "FETAL-OUTPUT-RETRY",
+      "locator": "Publisher abstract, paired analysis and separate calculation",
+      "nearby_text": "calculated right and left ventricular output",
+      "interpretation": "两个功能术语应分列证据角色。计算的心输出量不同于直接测得的流速。"
+    }
+  ]
+}

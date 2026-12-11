@@ -1,0 +1,47 @@
+[
+  {
+    "source_id": "FAO-DADIS-2026-DOI-CROSSREF",
+    "url": "https://api.crossref.org/works/10.4060/ce1156en",
+    "retrieved_at": "2026-12-11T00:24:31+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "尝试以 FAO 出版编号推查 DOI，接口 404。采用正式出版 Handle，未将编号当作 DOI。",
+    "substitute_anchor_ids": [
+      "B100-FAO-2026-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "DAIRY-CANADA-HERD-DOCUMENT",
+    "url": "https://agriculture.canada.ca/en/sector/animal-industry/canadian-dairy-information-centre/dairy-statistics-and-market-information/farm-statistics/dairy-herd-improvement",
+    "retrieved_at": "2026-12-11T00:23:10+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "早期候选入口返回 404，使用农业部导航确认正式省级统计产品。",
+    "substitute_anchor_ids": [
+      "B100-CA-REPORT-INDEX",
+      "B100-CA-D081-UNIT"
+    ]
+  },
+  {
+    "source_id": "USDA-NASS-MILK-STAT",
+    "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Milk_Production/",
+    "retrieved_at": "2026-12-11T00:23:10+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "候选调查说明路径 404，改查 USDA NASS 官方刊物档目。",
+    "substitute_anchor_ids": [
+      "B100-USDA-STATISTIC-UNIT"
+    ]
+  },
+  {
+    "source_id": "RANGELANDS-CGIAR-PUBLISHED-REPO",
+    "url": "https://cgspace.cgiar.org/handle/10568/113560",
+    "retrieved_at": "2026-12-11T00:25:00+00:00",
+    "http_status": 200,
+    "diagnostic": "",
+    "result": "这个最初候选 Handle 返回 HTTP 200，但正文属于另一书目记录。正式 ILRI 发行页提供正确固定 Handle。",
+    "substitute_anchor_ids": [
+      "B100-ATLAS-2021-ID"
+    ]
+  }
+]

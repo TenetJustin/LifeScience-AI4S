@@ -1,0 +1,114 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "task": "05.10",
+  "scope": "five_existing_safe_evidence_groups_from_publisher_metadata_and_review_receipts",
+  "g2": "open",
+  "formal_admissions": 0,
+  "evidence_groups": 5,
+  "verified_typed_relations": 11,
+  "case_reviews_of_same_salish_release": [
+    "SALISH_V1_STUDY_AND_RECOVERY",
+    "SALISH_V1_OVERLAP"
+  ],
+  "real_record_level_joins_verified_this_review": 0,
+  "candidate_dreq_scope_relations": [
+    "DREQ-0019",
+    "DREQ-0409"
+  ],
+  "synthetic_controls_passed": [
+    "same_paper_or_collection_with_no_record_join",
+    "same_labels_from_incompatible_observation_units",
+    "same_unit_but_different_release",
+    "synthetic_same_release_unit_and_verified_record_join"
+  ],
+  "source_inputs_sha256": {
+    "02_taxonomy/science_review/g2_batch25/review.json": "620f08ea61422c5435a5ee90d80e734545b1982544a4356d5a51c78860c42656",
+    "02_taxonomy/science_review/g2_batch26/review.json": "9fd89b5abf3728b850a4f4fa4f9eef0e80d89107e9aa17da357c21d32f59e502",
+    "11_validation/audit_reports/g2_asset_identity_batch26/review.json": "998935ad99bd1b76e5503f8b1f16c294d2d4499b18c1700c2dba880f85068011",
+    "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json": "d480dc986f5809624a8460fb41f69a8d1d47acfe90e185edcc0a4d49cc573a30",
+    "11_validation/audit_reports/g2_asset_identity_batch28/review.json": "e0ffcef9c9c2a368814f4d5483071b43e2f6b13e2f04bb759431a1de6ad6e840",
+    "11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json": "92cdefa7e4d53969a050c8c9a7207db7a821e4da7c7f0c9d7af4bf656764588f",
+    "01_research/phase_05/specialist_batch48/evidence_receipts.json": "7b6f203aa6f56b910a9f93245dea35cff761c60b6c484cc57b02f8882c497089",
+    "01_research/phase_05/specialist_batch58/evidence_receipts.json": "8a390bc9bead790c892798a82e8f07f03c9118d67714f00700d6a51bab89ec51",
+    "TASK_TRACKER.json": "246e73312c30fbfc46f413ed43287dd743139e2984aa3584899591fc16378b97"
+  },
+  "relations": [
+    {
+      "from": "SALISH_V1_STUDY_AND_RECOVERY",
+      "relation": "reviews_release",
+      "to": "10.5281/zenodo.14537845",
+      "evidence_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "source_locator": "SALISH_V1_STUDY_AND_RECOVERY"
+    },
+    {
+      "from": "SALISH_V1_OVERLAP",
+      "relation": "reviews_release",
+      "to": "10.5281/zenodo.14537845",
+      "evidence_path": "02_taxonomy/science_review/g2_batch26/review.json",
+      "source_locator": "SALISH_V1_OVERLAP"
+    },
+    {
+      "from": "10.1594/pangaea.898616",
+      "relation": "IsSupplementTo",
+      "to": "10.5194/essd-12-119-2020",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_locator": "PANGAEA_COLLECTION"
+    },
+    {
+      "from": "10.1594/pangaea.898389",
+      "relation": "IsPartOf",
+      "to": "10.1594/pangaea.898616",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_locator": "COUNTS_DOI"
+    },
+    {
+      "from": "10.1594/pangaea.898397",
+      "relation": "IsPartOf",
+      "to": "10.1594/pangaea.898616",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_locator": "PERCENTAGES_DOI"
+    },
+    {
+      "from": "10.1594/pangaea.909360",
+      "relation": "IsPartOf",
+      "to": "10.1594/pangaea.898616",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+      "source_locator": "DATING_DOI"
+    },
+    {
+      "from": "10.5066/f70864kx",
+      "relation": "IsCitedBy",
+      "to": "10.1038/sdata.2018.292",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json",
+      "source_locator": "USGS_DOI"
+    },
+    {
+      "from": "10.1038/sdata.2018.292",
+      "relation": "References",
+      "to": "10.5066/f70864kx",
+      "evidence_path": "11_validation/audit_reports/g2_asset_identity_batch28/source_receipts.json",
+      "source_locator": "USGS_ARTICLE_CROSSREF"
+    },
+    {
+      "from": "10.1371/journal.pone.0332925.s001",
+      "relation": "publisher_supporting_file_for",
+      "to": "10.1371/journal.pone.0332925",
+      "evidence_path": "01_research/phase_05/specialist_batch48/evidence_receipts.json",
+      "source_locator": "SNAP-BEAN-S1-VERSION-ONE"
+    },
+    {
+      "from": "10.1371/journal.pone.0332925.s001",
+      "relation": "supports_candidate_scope",
+      "to": "DREQ-0409",
+      "evidence_path": "01_research/phase_05/specialist_batch48/evidence_receipts.json",
+      "source_locator": "asset_manifests"
+    },
+    {
+      "from": "10.5061/dryad.79cnp5jcc",
+      "relation": "supports_candidate_scope",
+      "to": "DREQ-0019",
+      "evidence_path": "01_research/phase_05/specialist_batch58/evidence_receipts.json",
+      "source_locator": "identified_releases/version 3"
+    }
+  ]
+}

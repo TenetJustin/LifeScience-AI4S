@@ -1,0 +1,100 @@
+{
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "task_id": "01.13",
+  "depends_on": "01.12",
+  "upstream_acceptance_report": "../classification_comparison_next/verification.json",
+  "status": "recommended_research_acceptance",
+  "g1": "approved_dual_track",
+  "g2": "open",
+  "principles": [
+    {
+      "id": "PRINCIPLE-01",
+      "title": "每轨单独确定主分类并保留有类型的参见",
+      "authorities": [
+        {"id": "GB-ONLINE", "locator": "印刷页 2，§5.8 交叉学科赋码与参见"},
+        {"id": "M1-SKOS-W3C", "locator": "§10 Mapping Properties"}
+      ],
+      "borrow": "同一已验证资产和分类版本每轨至多有一条正式主路径。竞争、历史和参见分别记录。有独立证据时可在两轨各自给主路径。",
+      "suspend": "科学竞争尚未裁决或准确版本无法确定时，保留候选记录。禁止继承其它轨主类或用第二个同轨正式主类容纳冲突。",
+      "counterexample": "同轨注册两个不同但各自存在的正式代码仍违反唯一主分类约束。可同时保存 A 与 E 各一个证据支持的主分类。",
+      "checks": [
+        {"file": "11_validation/audit_reports/g2_batch1/phase07_recheck.json", "collection": "classification_cases", "key": "case_id", "value": "one-primary-per-track", "expect": {"passed": true}},
+        {"file": "11_validation/audit_reports/g2_batch1/phase07_recheck.json", "collection": "classification_cases", "key": "case_id", "value": "two-primary-values-in-same-track", "expect": {"passed": true, "actual": ["schema"]}}
+      ]
+    },
+    {
+      "id": "PRINCIPLE-02",
+      "title": "依据有效祖先范围判定跨轨映射和分类粒度",
+      "authorities": [
+        {"id": "FORD-2015", "locator": "§§2.42–2.45 主题内容与分类目的及表 2.2"},
+        {"id": "M1-SKOS-W3C", "locator": "§10 方向映射及 exactMatch 的传递性"}
+      ],
+      "borrow": "先以内容、研究对象、方法或应用描述两端有效范围，再核查祖先限定、包含边界和两端近邻。分别登记有方向的包含、部分重叠、相关、待证和证据支持的等价。",
+      "suspend": "叶名相同、同一外部代码或共同正例只提示复核。两端的纳排若未同时成立，避免声明等价或自动换号。",
+      "counterexample": "遗传与细胞资料在 A 可跨 A01/A03，在 E 可同属 E01。跨一级是各轨自己的判据，三个综合辅助类可有重叠而不能按名称自动互换。",
+      "checks": [
+        {"file": "02_taxonomy/science_review/g2_batch1/adjudications.json", "collection": "cases", "key": "id", "value": "G2-B1-08", "expect": {"result": "scope_rule_adjudicated"}},
+        {"file": "02_taxonomy/science_review/g2_batch3/tissue_dynamics.json", "collection": "rules", "key": "legacy_crosswalk_row", "value": 44, "expect": {"relationship_state": "held"}}
+      ]
+    },
+    {
+      "id": "PRINCIPLE-03",
+      "title": "来源索引与可独立编目的交付物各自判定",
+      "authorities": [
+        {"id": "WOS-CATEGORIES", "locator": "文章 27505726032017 开头的 source publication 赋类说明"},
+        {"id": "ASJC-PUBLISHER-OVERVIEW", "locator": "官方支持页首段 Serial titles are classified"}
+      ],
+      "borrow": "区分载体、来源出版物和实际研究资产。按可追溯发布身份与直接产出的科学问题或评测任务选择候选。对科学观测输入、基准包和评测执行日志用来源关系链接。",
+      "suspend": "题名、期刊类别、比赛主题或数据入口只能提供线索。缺少独立发布身份时不创建观测资产，缺少真实运行记录时不声明工具调用。",
+      "counterexample": "GeoLifeCLEF 竞赛交付评价物种分布预测，候选主归评测；独立发布的物种出现记录才有自身生态归属。LAB-Bench 题录支持科研任务能力评测，对实际运行轨迹的存在没有直接证据。",
+      "checks": [
+        {"file": "02_taxonomy/phase_03/review/stress_cases.json", "collection": "cases", "key": "case_id", "value": "P03-18", "expect": {"primary_a": "A10.04.02", "primary_e": "E06.03.01.02", "review_status": "revision_proposed"}},
+        {"file": "02_taxonomy/phase_03/review/stress_cases.json", "collection": "cases", "key": "case_id", "value": "P03-20", "expect": {"primary_a": "A10.05.01", "primary_e": "E06.03.02.01", "review_status": "revision_proposed"}}
+      ]
+    },
+    {
+      "id": "PRINCIPLE-04",
+      "title": "把机构组织、学位目录及交叉研究主题建成独立关系",
+      "authorities": [
+        {"id": "MOE-PDF-HUDONG", "locator": "2022 目录《说明》第一和第三项"},
+        {"id": "CAMBRIDGE-THEMES", "locator": "Research Themes / Overarching Aims"}
+      ],
+      "borrow": "记录组织、培养路径和交叉主题身份，由明确语义建立跨机构与科学方向的关联。向下细分时要求至少有可重复区分的科学边界及近邻反例。",
+      "suspend": "组织目录的行政上下级、栏目并列和共同设施不能直接当作科学包含关系。统计单位或研究组织调整不能自动改变 A/E 科学类。",
+      "counterexample": "S09 的细胞组件依附整体交付，不能因出现细胞就建立新的独立资产。已迁出的独立细胞候选与整体构建体之间仍须验证观察单位；一个父类只剩近同范围的唯一子类时先保留修订问题。",
+      "checks": [
+        {"file": "02_taxonomy/science_review/g2_batch4/review.json", "collection": "issues", "key": "reference", "value": "S09", "expect": {"decision": "retain_candidate_reparent", "legacy_path": "E05.03.01.01", "candidate_path": "E05.02.03"}},
+        {"file": "02_taxonomy/science_review/g2_batch4/review.json", "collection": "cases", "key": "id", "value": "S09-CELL-COMPONENT-FIXTURE", "expect": {"independent_scope": false, "expected_route": ["hold_for_asset_boundary"]}}
+      ]
+    },
+    {
+      "id": "PRINCIPLE-05",
+      "title": "按直接科学问题及证据类型保留纯观测、推断和干预边界",
+      "authorities": [
+        {"id": "FORD-2015", "locator": "§2.43 研究对象、方法及应用范围"},
+        {"id": "FACTORIAL_NIST", "locator": "NIST/SEMATECH e-Handbook §5.3.3.3.2 Replication"}
+      ],
+      "borrow": "以直接研究对象、观察设计和可解释的单位作为候选依据。版本固定后分别记录直接实测、阶段横断面、模型推断与计划干预。",
+      "suspend": "多个模态、多个时间点或某篇论文的宽泛学科标签不能单独证明同对象动态。标为推断的结果需记录其依据，缺少真实正反例时保留条件关系。",
+      "counterexample": "E-MTAB-6967 的多发育阶段采样对应不同全胚样本，单细胞测量分辨率不能证明同一细胞随时间复测。HEST-1k 的图像和表达配对不足以证明时序。",
+      "checks": [
+        {"file": "02_taxonomy/science_review/g2_batch5/review.json", "collection": "cases", "key": "id", "value": "S16-EMBRYO-STAGES", "expect": {"expected_outcome": "outside_cell_scope"}},
+        {"file": "02_taxonomy/science_review/g2_batch5/review.json", "collection": "cases", "key": "id", "value": "S16-UNSUPPORTED-PSEUDOTIME-FIXTURE", "expect": {"expected_outcome": "hold_inference_evidence"}}
+      ]
+    },
+    {
+      "id": "PRINCIPLE-06",
+      "title": "分别登记原始资产身份、版本、候选分类及迁移",
+      "authorities": [
+        {"id": "W3C-DCAT3", "locator": "DCAT 3 Dataset、Distribution、Dataset Series、Versioning"}
+      ],
+      "borrow": "分别保存集合标识、固定资产版本、分发身份、来源关系和分类树版本。使用有效期及迁移理由连接分类旧路径和新路径。",
+      "suspend": "发布 DOI、集合 DOI、网页日期和记录修订号各存原字段，未知发布版本留空。候选节点迁移可帮助科学审查，正式发布的迁移需按注册表核验。",
+      "counterexample": "DataCite 与 Zenodo 可确认四腔心脏网格登记对象和关系，显式版本字段为空，不能按题名、版本 DOI 或仓储修订内部编号填入 v2。",
+      "checks": [
+        {"file": "02_taxonomy/science_review/g2_batch1/adjudications.json", "collection": "cases", "key": "id", "value": "G2-B1-03", "expect": {"result": "asset_version_open"}},
+        {"file": "11_validation/audit_reports/g2_batch1/phase07_recheck.json", "collection": "classification_cases", "key": "case_id", "value": "wrong-version", "expect": {"passed": true, "actual": ["classification_version"]}}
+      ]
+    }
+  ]
+}

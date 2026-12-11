@@ -1,0 +1,97 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "rejected_or_blocked_attempts": [
+    {
+      "reason": "HTTP 200 carried Incapsula challenge without report content",
+      "cache_key": "release",
+      "effective_url": "https://oehha.ca.gov/calenviroscreen/report/calenviroscreen-40",
+      "status_code": 200,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:08:47+00:00",
+      "bytes": 949,
+      "sha256": "443d626e37622c004578bf6c8f36ece5c236e25e7aa4630e4ad5349907d15087"
+    },
+    {
+      "reason": "HTTP 200 carried Incapsula challenge without scoring page text",
+      "cache_key": "score",
+      "effective_url": "https://oehha.ca.gov/calenviroscreen/scoring-model",
+      "status_code": 200,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:08:47+00:00",
+      "bytes": 951,
+      "sha256": "c8143157f1941a3f85a6af70eef8324257005f64f0876bfaa5a22aa6103ce9aa"
+    },
+    {
+      "reason": "HTTP 200 carried Incapsula challenge without indicator text",
+      "cache_key": "asthma",
+      "effective_url": "https://oehha.ca.gov/calenviroscreen/indicator/asthma",
+      "status_code": 200,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:08:47+00:00",
+      "bytes": 960,
+      "sha256": "db8395ecb2e59bf99277a61c881d04873f8cb53d02a2a1dd8afc80046b65082e"
+    },
+    {
+      "reason": "HTTP 200 carried Incapsula challenge without indicator text",
+      "cache_key": "air",
+      "effective_url": "https://oehha.ca.gov/calenviroscreen/indicator/air-quality-pm25",
+      "status_code": 200,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:08:47+00:00",
+      "bytes": 951,
+      "sha256": "6647b3b11bc136efbf5068cd07dfdebbbea75e35b4918157d158735d8752989c"
+    },
+    {
+      "reason": "curl code 47 after repeated redirects, final status HTTP 302",
+      "cache_key": "state-link",
+      "effective_url": "https://calepa.ca.gov/envjustice/ces/",
+      "status_code": 302,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:08:56+00:00",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "reason": "Europe PMC full-text XML returned HTTP 503",
+      "cache_key": "la-original",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13238009/fullTextXML",
+      "status_code": 503,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:10:03+00:00",
+      "bytes": 190,
+      "sha256": "b429e25e7813a9e2b90dcec11d9cb5287751246128dd6c76a7349774829c5554"
+    },
+    {
+      "reason": "Europe PMC MED-path XML returned HTTP 503",
+      "cache_key": "la-by-med",
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/42021302/fullTextXML",
+      "status_code": 503,
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-11T02:10:03+00:00",
+      "bytes": 190,
+      "sha256": "b429e25e7813a9e2b90dcec11d9cb5287751246128dd6c76a7349774829c5554"
+    },
+    {
+      "reason": "Title/owner discovery query returned zero hits and was replaced by a less restrictive title query",
+      "cache_key": "gis-search",
+      "effective_url": "https://www.arcgis.com/sharing/rest/search?f=json&q=title%3A%22CalEnviroScreen%204.0%22%20AND%20owner%3ACalEPA&num=8",
+      "status_code": 200,
+      "content_type": "application/json;charset=utf-8",
+      "retrieved_at": "2026-12-11T02:08:48+00:00",
+      "bytes": 57,
+      "sha256": "9253e93f61639da207081e9e851f81c711f51e698e70a0ab1a293e5f9068604a"
+    }
+  ],
+  "unadopted_public_lookups": [
+    "California portal HTML mirrors package API",
+    "ArcGIS title search led to pinned item",
+    "Winter 2025 neighborhood index original and exploratory literature lookup were reviewed only for discovery",
+    "Publisher HTML via DOI contained article, PMC and PubMed copies used for fixed anchors"
+  ],
+  "actual_limitations": [
+    "无真实资产行，不检验键唯一性、分母逐行一致性或数据版本回放。",
+    "当前用途验证是独立后续研究，没有对原产品共同评分用途开展同任务分拆对照。",
+    "纯环境变量作为健康模型协变量，不能单凭字段推定存在一个独立生态系统科学观察层。"
+  ],
+  "payload_retrieved": false
+}

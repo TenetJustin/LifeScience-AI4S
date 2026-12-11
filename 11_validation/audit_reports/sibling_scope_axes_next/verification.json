@@ -1,0 +1,57 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "task": "14.05",
+  "status": "partial_checks_reproduced",
+  "g2": "open",
+  "groups": {
+    "A14.01": {
+      "children_checked": 3,
+      "same_structural_axis_label": true,
+      "pending_sibling": "A14.01.03"
+    },
+    "E04.06.01": {
+      "children_checked": 3,
+      "same_structural_axis_label": true,
+      "pending_sibling": "E04.06.01.03"
+    }
+  },
+  "new_source_statuses": {
+    "CDC-DR1TOT": 200,
+    "USDA-WWEIA-TABLES": 200,
+    "FDA-FOOD-CLAIMS": 200,
+    "ISO-SENSORY-LANDING": 403
+  },
+  "public_cases": {
+    "SR_LEGACY_2018_04": "composition_candidate",
+    "APPLE_GRADES_REFERENCE": "reference_only",
+    "FDA_LABEL_SCOPE": "reference_only",
+    "FDA_CLAIM_ROLE_GUIDANCE": "reference_only",
+    "CDC_NHANES_P_DR1TOT": "outside_sibling_group",
+    "USDA_NUTRIENT_INTAKE_TABLES": "outside_sibling_group"
+  },
+  "synthetic_cases": {
+    "S01": "composition_candidate",
+    "S02": "quality_candidate",
+    "S03": "quality_candidate",
+    "S04": "unit_role_conflict",
+    "S05": "outside_sibling_group",
+    "S06": "reference_only",
+    "S07": "sibling_boundary_pending",
+    "S08": "composition_candidate",
+    "S09": "competition_pending",
+    "S10": "identity_pending",
+    "S11": "unit_pending",
+    "S12": "competition_pending",
+    "S13": "quality_candidate",
+    "S14": "purpose_pending",
+    "S15": "outside_sibling_group",
+    "S16": "unit_role_conflict",
+    "S17": "sibling_boundary_pending"
+  },
+  "checked_output_order_invariance": true,
+  "public_quality_observation_instances_approved": 0,
+  "sibling_03_boundary_resolved": false,
+  "tree_or_mapping_applied": false,
+  "data_payloads_accessed": 0,
+  "network_calls_during_replay": 0
+}

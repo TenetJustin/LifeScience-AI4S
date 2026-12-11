@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>交互研究成果 · LifeScience-AI4S</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.65 system-ui, sans-serif; color: #192e2a; background: #f6f7f2; }
+    body { margin: 0; }
+    main { max-width: 57rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 4.25rem); }
+    .project { color: #365d4e; font-weight: 650; margin: 0; }
+    h1 { font-size: clamp(1.9rem, 5vw, 3.25rem); line-height: 1.16; margin: .35rem 0 .6rem; }
+    h2 { font-size: 1.32rem; line-height: 1.25; margin: 0 0 .65rem; }
+    .tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.75rem 0; }
+    article { background: #fff; padding: 1.25rem; border: 1px solid #c2d2c5; border-radius: .65rem; }
+    article p { margin: 0 0 1rem; }
+    .scope { font-size: .94rem; color: #405b50; }
+    a { color: #185849; text-decoration-thickness: .09em; text-underline-offset: .2em; }
+    .launch { display: inline-flex; padding: .55rem .85rem; border-radius: .4rem; color: #fff; background: #185849; }
+    a:focus-visible { outline: 3px solid #9c4221; outline-offset: 4px; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; padding-inline-start: 0; list-style: none; }
+    @media (max-width: 38rem) { .tools { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="project">LifeScience-AI4S</p>
+    <h1>交互研究成果</h1>
+    <section class="tools" aria-label="研究工具">
+      <article>
+        <h2>双轨分类树</h2>
+        <p class="scope">Phase 03 V1.0 研究基线与独立审查记录</p>
+        <p>切换 A/E 两轨，查找节点，查看定义、证据锚点和跨轨关系。</p>
+        <a class="launch" href="../../10_prototype/taxonomy_explorer/index.html">打开双轨分类树</a>
+      </article>
+      <article>
+        <h2>科学数据目录</h2>
+        <p class="scope">研究原型 · 合成元数据</p>
+        <p>按学科、关键词、格式或发行检索，查看题录关系和字段证据。</p>
+        <a class="launch" href="../../10_prototype/dataset_catalog/index.html">打开科学数据目录</a>
+      </article>
+    </section>
+    <nav aria-label="复跑与验收">
+      <h2>复跑与验收</h2>
+      <ul>
+        <li><a href="README.md">本地运行说明</a></li>
+        <li><a href="../../PROJECT_STATUS.md">项目状态</a></li>
+        <li><a href="../../11_validation/audit_reports/taxonomy_topology_audit_next/README.md">树拓扑核验</a></li>
+        <li><a href="../../11_validation/audit_reports/dataset_catalog_prototype_next/README.md">目录原型核验</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

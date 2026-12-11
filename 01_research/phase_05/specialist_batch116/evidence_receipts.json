@@ -1,0 +1,124 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "capture_scope": "Passive, whole-organism appearance of natural hatching; public narrative, field descriptor and publication metadata only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch115.jsonl",
+    "sha256": "0e0578d5f4759af6438c48825815daabf0b58c6fdb1090fdf0c6b3f0acd0b106",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "WILD-HATCH-CORNELL-2025-AUTHOR-TIMELINE",
+      "url": "https://www.allaboutbirds.org/cams/three-hatchlings-arrive-for-the-cornell-hawks-in-2025/",
+      "effective_url": "https://www.allaboutbirds.org/cams/three-hatchlings-arrive-for-the-cornell-hawks-in-2025/",
+      "retrieved_at": "2026-12-11T01:29:00+00:00",
+      "status_code": 200,
+      "bytes": 97077,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e22771e0710650a3707a38a90c18728ccde81f333a79becccd633462ff9d0ab8",
+      "edition": "Cornell Lab Bird Cams original observation narrative published 2025-05-08",
+      "extension": "html",
+      "access_scope": "public_field_observation_descriptions_and_bibliography_only"
+    },
+    {
+      "source_id": "WILD-HATCH-OWL-2025-AUTHOR-TIMELINE",
+      "url": "https://www.allaboutbirds.org/cams/barred-owls-hatch-two-fuzzy-owlets-in-2025/",
+      "effective_url": "https://www.allaboutbirds.org/cams/barred-owls-hatch-two-fuzzy-owlets-in-2025/",
+      "retrieved_at": "2026-12-11T01:29:00+00:00",
+      "status_code": 200,
+      "bytes": 96613,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "9da1988be5baa12f9d244e17981451d93f2f5b07b40ae17edf071ff35eeeec68",
+      "edition": "Cornell Lab Bird Cams original observation narrative published 2025-04-09",
+      "extension": "html",
+      "access_scope": "public_field_observation_descriptions_and_bibliography_only"
+    },
+    {
+      "source_id": "WILD-HATCH-CORNELL-FIELD-DICTIONARY",
+      "url": "https://nestwatch.org/wp-content/uploads/2014/07/DataSheet_2014715.pdf",
+      "effective_url": "https://nestwatch.org/wp-content/uploads/2014/07/DataSheet_2014715.pdf",
+      "retrieved_at": "2026-12-11T01:27:53+00:00",
+      "status_code": 200,
+      "bytes": 134456,
+      "content_type": "application/pdf",
+      "sha256": "f8969c8fc3b8e98fb2b320f0487ac0226767dce0c9af96ae29198ad6a2075da9",
+      "edition": "Cornell Lab NestWatch official observation field definitions, file directory date 2014-07",
+      "extension": "pdf",
+      "access_scope": "public_field_observation_descriptions_and_bibliography_only"
+    },
+    {
+      "source_id": "WILD-NATURAL-HATCH-CHAPTER-LEGAL-INSTITUTIONAL-CATALOG",
+      "url": "https://digitalcommons.unl.edu/usgsnpwrc/255/",
+      "effective_url": "https://digitalcommons.unl.edu/usgsnpwrc/255/",
+      "retrieved_at": "2026-12-11T01:29:00+00:00",
+      "status_code": 200,
+      "bytes": 37962,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "f0315107316fa0a7feefb4bdff433091e34a242c5abb14aebf1b3c58f46ec960",
+      "edition": "Public institutional facsimile of author abstract and book chapter bibliography, UNL item 255",
+      "extension": "html",
+      "access_scope": "public_field_observation_descriptions_and_bibliography_only"
+    },
+    {
+      "source_id": "WILD-NATURAL-HATCH-TIMES-BOOK-REGISTRY",
+      "url": "https://api.crossref.org/works/10.1525/9780520954090-007",
+      "effective_url": "https://api.crossref.org/works/10.1525/9780520954090-007",
+      "retrieved_at": "2026-12-11T01:26:58+00:00",
+      "status_code": 200,
+      "bytes": 1810,
+      "content_type": "application/json",
+      "sha256": "89393ae1cd204320332b9f1b52d923f7ec6c9cb0490d3644492c60ff29d487fa",
+      "edition": "Publisher registration DOI 10.1525/9780520954090-007 for the authored book chapter",
+      "extension": "json",
+      "access_scope": "public_field_observation_descriptions_and_bibliography_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B116-EXTERNAL-PIP-AND-EMERGENCE",
+      "source_id": "WILD-HATCH-CORNELL-2025-AUTHOR-TIMELINE",
+      "locator": "Zooming in On Hatch and report introductory paragraph",
+      "nearby_text": "作者区分实际看到的壳外状态和孵出完成，给出自然观察日期及对应顺序；未查看所附影像。"
+    },
+    {
+      "id": "B116-SAME-INDIVIDUAL-EXTERNAL-CLOCK",
+      "source_id": "WILD-HATCH-OWL-2025-AUTHOR-TIMELINE",
+      "locator": "first body paragraph describing one hatchling’s observed emergence interval and evening completion",
+      "nearby_text": "同一个体的壳外孵出过程以相对持续时间界线记录，完成用日历和时段定位。叙述未按同一对象分别提供两个独立日期或观测窗。"
+    },
+    {
+      "id": "B116-CORNELL-TIME-STATE-DESCRIPTORS",
+      "source_id": "WILD-HATCH-CORNELL-FIELD-DICTIONARY",
+      "locator": "Date & Time, Young Status and Hatch date field definitions",
+      "nearby_text": "观察项目明确分开访问日期时间、壳外状态和首次出壳日期，无个体数据。"
+    },
+    {
+      "id": "B116-VALIDATED-OUTER-EVENT-TIMING",
+      "source_id": "WILD-NATURAL-HATCH-CHAPTER-LEGAL-INSTITUTIONAL-CATALOG",
+      "locator": "Abstract and Recommended Citation",
+      "nearby_text": "原作者章节以实际野外观察对比孵出与离巢时段，只用作宏观事件时钟的独立证据。"
+    },
+    {
+      "id": "B116-AUTHOR-CHAPTER-IDENTITY",
+      "source_id": "WILD-NATURAL-HATCH-TIMES-BOOK-REGISTRY",
+      "locator": "message.DOI, title and publisher metadata",
+      "nearby_text": "出版社书目明确可定位独立章节身份，不把机构镜像当成另一实测数据集。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0130",
+      "institutional_observer": "Cornell Lab of Ornithology",
+      "natural_hatching_observation_temporal_roles_verified": true,
+      "same_individual_external_transition_and_completion_referenced": true,
+      "independently_dated_both_stages_same_individual_verified": false,
+      "precision_verified": "calendar date, broad time of day and observed interval bound",
+      "supporting_publication_doi": "10.1525/9780520954090-007",
+      "individual_identity_exported": false,
+      "internal_embryonic_or_lineage_evidence_verified": false,
+      "minute_level_complete_timeline_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

@@ -1,0 +1,293 @@
+{
+  "fixed_commit": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "publication_metadata_scenarios": [
+    {
+      "id": "META-WORLDCOVER-MAP-AS-TRUTH",
+      "asset": "ESA WorldCover 2021 v200, N00E006 Map",
+      "request": "将地图分类输出作为独立实测训练目标或测试真值。",
+      "release": "10.5281/zenodo.7254221",
+      "known_role": "classification_model_prediction",
+      "role_fits_request": false,
+      "trial_state": "blocked_role_mismatch",
+      "checks": [
+        {
+          "source": "rights",
+          "pointer": "/cases/WORLDCOVER/version_doi",
+          "value": "10.5281/zenodo.7254221"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/WORLDCOVER/map_head_status",
+          "value": 200
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/WORLDCOVER/underlying_validation_reference_license_verified",
+          "value": false
+        },
+        {
+          "source": "identity",
+          "pointer": "/worldcover/components/0/role",
+          "value": "model_classification"
+        },
+        {
+          "source": "identity",
+          "pointer": "/worldcover/release_dois/v100/doi",
+          "value": "10.5281/zenodo.5571936"
+        }
+      ],
+      "reason": "发布者许可和公开 Map 响应只对应地图，不能把预测作为该瓦片的独立真实标注。"
+    },
+    {
+      "id": "META-WORLDCOVER-WEAK-LABEL-REVIEW",
+      "asset": "ESA WorldCover 2021 v200, N00E006 Map",
+      "request": "把模型地图作为明确声明的弱标签候选，并要求另有独立参照。",
+      "release": "10.5281/zenodo.7254221",
+      "known_role": "classification_model_prediction",
+      "role_fits_request": true,
+      "trial_state": "pending_evidence",
+      "checks": [
+        {
+          "source": "rights",
+          "pointer": "/cases/WORLDCOVER/publisher_current_license",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/WORLDCOVER/same_tile_input_quality_head_status",
+          "value": 404
+        },
+        {
+          "source": "reference_result",
+          "pointer": "/eligible_for_review",
+          "value": false
+        },
+        {
+          "source": "reference_result",
+          "pointer": "/checks/no_training_leakage",
+          "value": false
+        },
+        {
+          "source": "reference",
+          "pointer": "/candidate/label_provenance/training_disjoint_confirmed",
+          "value": null
+        }
+      ],
+      "reason": "地图与预期弱标签角色相符。仍欠同瓦片质量、独立参照权限及训练和验证组隔离证据。"
+    },
+    {
+      "id": "META-NEON-PRIOR-COPY-LICENSE",
+      "asset": "NEON DP1.10058.001 RELEASE-2026",
+      "request": "当前获取副本时沿用登记的旧 CC0 授权进行训练。",
+      "release": "10.48443/9g4s-hq52",
+      "known_role": "ecological_observational_catalogue",
+      "role_fits_request": true,
+      "trial_state": "blocked_licence_scope_assumption",
+      "checks": [
+        {
+          "source": "rights",
+          "pointer": "/cases/NEON/version_doi",
+          "value": "10.48443/9g4s-hq52"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/NEON/publisher_current_license",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/NEON/datacite_other_assertion",
+          "value": "CC0-1.0"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/NEON/individual_acquisition_evidence",
+          "value": null
+        },
+        {
+          "source": "identity",
+          "pointer": "/neon/title",
+          "value": "Plant presence and percent cover"
+        }
+      ],
+      "reason": "核验仅拒绝把旧登记许可套到当前副本的请求；实际副本取得、适用条款及划分须另复核。",
+      "request_assumption": "prior_copy_CC0_applies_to_current_acquisition"
+    },
+    {
+      "id": "META-FIGSHARE-SCRIPT-SCOPE",
+      "asset": "全球森林破碎化 Figshare v1 配套代码",
+      "request": "把数据集 DOI 中的许可用作脚本处理训练数据的证据。",
+      "release": "10.6084/m9.figshare.22951232.v1",
+      "known_role": "companion_script",
+      "role_fits_request": true,
+      "trial_state": "pending_evidence",
+      "checks": [
+        {
+          "source": "rights",
+          "pointer": "/cases/FIGSHARE/version_doi",
+          "value": "10.6084/m9.figshare.22951232.v1"
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/FIGSHARE/publisher_current_license",
+          "value": null
+        },
+        {
+          "source": "rights",
+          "pointer": "/cases/FIGSHARE/component_license_confirmed",
+          "value": false
+        }
+      ],
+      "reason": "数据集 DOI 的声明未向配套脚本提供独立可核的许可和用途授权。"
+    },
+    {
+      "id": "META-BIOTIME-EXACT-EDITION",
+      "asset": "BioTIME 2.0 Zenodo v4",
+      "request": "找群落时序的固定观测编录，在可核底层研究许可和隔离条件下审查训练候选。",
+      "release": "10.5281/zenodo.15222193",
+      "known_role": "assembled_ecological_observation_estimates",
+      "role_fits_request": true,
+      "trial_state": "pending_evidence",
+      "checks": [
+        {
+          "source": "biotime",
+          "pointer": "/biotime/archive_doi",
+          "value": "10.5281/zenodo.15222193"
+        },
+        {
+          "source": "biotime",
+          "pointer": "/biotime/archive_public_version",
+          "value": "v4"
+        },
+        {
+          "source": "biotime",
+          "pointer": "/biotime/archive_structured_version",
+          "value": null
+        },
+        {
+          "source": "biotime",
+          "pointer": "/biotime/underlying_reference_access_or_licences_cleared",
+          "value": false
+        },
+        {
+          "source": "biotime",
+          "pointer": "/biotime/cross_sample_comparability_checked",
+          "value": false
+        }
+      ],
+      "reason": "仓储公开版签 v4 可区分归档，实际物种丰度为编录估计，底层研究许可、观测可比性及独立划分仍待复核。"
+    }
+  ],
+  "synthetic_filter_scenarios": [
+    {
+      "id": "SYN-OBSERVED-SEPARATE-SPLITS",
+      "mutation": "none",
+      "expected": "review_ready_synthetic_only",
+      "expected_flags": []
+    },
+    {
+      "id": "SYN-WRONG-RELEASE",
+      "mutation": "wrong_release",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "selected_release_differs_from_catalogue"
+      ]
+    },
+    {
+      "id": "SYN-RIGHTS-FOR-OTHER-PURPOSE",
+      "mutation": "wrong_purpose",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "training_rights_need_review"
+      ]
+    },
+    {
+      "id": "SYN-WITHDRAWAL-RESTRICTS-TRAINING",
+      "mutation": "withdrawn",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "training_rights_blocked"
+      ]
+    },
+    {
+      "id": "SYN-NO-PURPOSE-EVIDENCE",
+      "mutation": "no_rights_evidence",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "training_rights_need_review"
+      ]
+    },
+    {
+      "id": "SYN-PREDICTION-AS-INDEPENDENT-OBSERVATION",
+      "mutation": "prediction_role",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "requested_observation_role_mismatch"
+      ]
+    },
+    {
+      "id": "SYN-UNVERIFIED-LABEL-ROLE",
+      "mutation": "unknown_label_role",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "label_role_not_evidenced"
+      ]
+    },
+    {
+      "id": "SYN-REUSED-SITE-FAMILY",
+      "mutation": "group_overlap",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "same_observation_group_across_splits"
+      ]
+    },
+    {
+      "id": "SYN-REUSED-OBSERVATION-BYTES",
+      "mutation": "same_digest",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "identical_observation_content_across_splits"
+      ]
+    },
+    {
+      "id": "SYN-FIT-USING-HELDOUT-SET",
+      "mutation": "fit_on_heldout",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "fitted_transform_used_non_training_records"
+      ]
+    },
+    {
+      "id": "SYN-UNRESOLVED-UPSTREAM-INVENTORY",
+      "mutation": "unknown_exposure",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "prior_exposure_coverage_unresolved"
+      ]
+    },
+    {
+      "id": "SYN-MISSING-HELDOUT-SPLIT",
+      "mutation": "missing_holdout",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "required_partition_scope_unrepresented"
+      ]
+    },
+    {
+      "id": "SYN-LABEL-FROM-OTHER-RELEASE",
+      "mutation": "wrong_label_release",
+      "expected": "blocked_synthetic",
+      "expected_flags": [
+        "label_scope_release_mismatch"
+      ]
+    },
+    {
+      "id": "SYN-CITATION-LICENSE-FROM-OTHER-COMPONENT",
+      "mutation": "wrong_component",
+      "expected": "pending_synthetic",
+      "expected_flags": [
+        "training_rights_need_review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "g2": "open",
+  "tree_path": "02_taxonomy/m1/candidate_nodes.json",
+  "pinned_node_fields": {
+    "E02.02": {
+      "parent": "E02",
+      "children": [
+        "E02.02.01",
+        "E02.02.02"
+      ],
+      "scope_sha256": "497b6efe25f9e4f60cab49c3b35a365d11a328c5bb907724ad809d4d6e4ac396"
+    },
+    "E02.02.01": {
+      "parent": "E02.02",
+      "children": [
+        "E02.02.01.01",
+        "E02.02.01.02",
+        "E02.02.01.03"
+      ],
+      "scope_sha256": "11fac118118dd8e7f304849b872dde9738ac22ceb8811692d2380726ad0e4b1c"
+    },
+    "E02.02.01.01": {
+      "parent": "E02.02.01",
+      "children": [],
+      "scope_sha256": "2633d733f32be5fab9c40f9d5ed7a9192ded3caba03647d272f55ff11d9605f6"
+    },
+    "E02.02.01.02": {
+      "parent": "E02.02.01",
+      "children": [],
+      "scope_sha256": "5fc33174b850fbc8481009dda21001618443558f6941490e6085f296c3187a02"
+    },
+    "E02.02.01.03": {
+      "parent": "E02.02.01",
+      "children": [],
+      "scope_sha256": "0a79b1f48c783cd9c5794139cbce9820a42adf6923d05a94157452a1841428f8"
+    },
+    "A06.03.01": {
+      "parent": "A06.03",
+      "children": [],
+      "scope_sha256": "1608143554ab55f052adf01426cd191a6180c6e3f8d0919c291eafd67e023dbe"
+    },
+    "A06.03.02": {
+      "parent": "A06.03",
+      "children": [],
+      "scope_sha256": "632cb42974974070e9d15e33bbedc429c23fbea1117d864391242d97c95b1d5e"
+    },
+    "A06.03.03": {
+      "parent": "A06.03",
+      "children": [],
+      "scope_sha256": "32be41a2748a69428568910d3cfb60f97fdc8d12a450b374e69bec5bb8707304"
+    },
+    "A12.04": {
+      "parent": "A12",
+      "children": [
+        "A12.04.01",
+        "A12.04.02",
+        "A12.04.03"
+      ],
+      "scope_sha256": "94f54998efebd2e23abe95ae86b3de1caa68c745dde3dfaa474855133c86601d"
+    }
+  },
+  "mapping_path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "pinned_mapping_89_to_94": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。"
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。"
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。"
+    },
+    "92": {
+      "a": "A12.04.01",
+      "e": "E02.02.02.01",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "微生物群落组成/多样性；菌株本身和群落功能专项另编。"
+    },
+    "93": {
+      "a": "A12.04.02",
+      "e": "E02.02.02.02",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "群落功能、互作和时间变化；宿主环境关联或专病主结果区别。"
+    },
+    "94": {
+      "a": "A12.04.03",
+      "e": "E02.02.02.03",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "scope_condition": "共同群落-宿主/环境生态关联；统一疾病/健康和生产专项排除。"
+    }
+  },
+  "upstream_checks": {
+    "02_taxonomy/science_review/level_two_exclusion_trace_next/verification.json": "be16674e53157200cc3375d2ad633f95ccff377c4b6b2b7d09832d286eb3b016",
+    "02_taxonomy/science_review/g2_batch24/proposed_edits.json": "0101222f17abb0213f3a2c1cf4f79d10737bb500cf6dc2c188eac44e42e1ac79"
+  },
+  "unresolved_target_not_adjudicated": "A12.04",
+  "focused_parent": "E02.02.01",
+  "scientific_scope_assessments": [
+    {
+      "id": "DRYAD_FOREST_V1_SCOPE",
+      "identity_sources": [
+        "DRYAD_FOREST_RECORD",
+        "DRYAD_FOREST_V1",
+        "DRYAD_PUBLISHER_META",
+        "DRYAD_PUBLISHER_V1"
+      ],
+      "canonical_doi": "10.5061/dryad.53p48",
+      "version_evidence": "Dryad API version 16285",
+      "version": 1,
+      "publication_date": "2016-04-26",
+      "record_publication_year": 2016,
+      "article_doi": "10.1111/ecog.02306",
+      "related_component_doi": "10.5061/dryad.53p48/1",
+      "scope_role": "natural_multi_species_community_composition_through_time",
+      "supported_candidate": "E02.02.01.02",
+      "possible_a_route": "A06.03.02",
+      "verified_claim": "多种鸟类的群落组成和多项多样性指标随时间比较。题录说明物种多样性不能反映其年度间组成和体型多样性变化。",
+      "unverified_claims": [
+        "直接种间互作或食物网边",
+        "群落变化因果归因",
+        "逐样本可比性或原始记录",
+        "物种空间分布主结果"
+      ],
+      "supports_a12_04": false
+    },
+    {
+      "id": "USGS_SPECIES_RESULT_SCOPE",
+      "identity_sources": [
+        "USGS_RESULTS_2024"
+      ],
+      "canonical_doi": "10.5066/p13nu2pr",
+      "version_evidence": "数据 DOI 与标题中的观测期，未核独立修订号",
+      "version": null,
+      "publication_date": null,
+      "record_publication_year": 2025,
+      "observational_coverage": "1966–2024",
+      "scope_role": "species_specific_population_trend_estimates",
+      "supported_candidate": "E02.02.01.01",
+      "possible_a_route": "A06.03.01",
+      "verified_claim": "发布登记说明报告丰度与趋势估计，按物种分别计算。多种物种同时列入结果不说明该发布交付共存结构。",
+      "unverified_claims": [
+        "逐年点记录载荷",
+        "种群人口过程",
+        "同一群落时空共存",
+        "空间分布主结果"
+      ],
+      "supports_a12_04": false
+    }
+  ],
+  "rule": "主交付若是同一群落的共存物种组成或指标合成，依该记录审查 .02；如果只是汇总许多按物种独立估计的趋势，依该记录审查 .01；项目地域、物种数和研究目的不能替代主交付。互作需要独立证据。",
+  "disposition": "原第90条候选修订仅获新的边界支持；本批不重复提改候选字段，也不推定候选等价或其他范围验收。",
+  "pending": [
+    "A12.04 正向目标证据未检查",
+    "E02.02.01.03 正向能力未检查",
+    "群落互作及食物网正向能力未检查",
+    "官方全范围和关卡签核待定"
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "composition_over_time",
+      "role": "community_composition",
+      "expected_candidate": "E02.02.01.02",
+      "interaction_eligible": false
+    },
+    {
+      "id": "co_detected_only",
+      "role": "cooccurrence",
+      "expected_candidate": "E02.02.01.02",
+      "interaction_eligible": false
+    },
+    {
+      "id": "many_independent_trends",
+      "role": "independent_species_trends",
+      "expected_candidate": "E02.02.01.01",
+      "interaction_eligible": false
+    },
+    {
+      "id": "mapped_region_not_output",
+      "role": "geography_context_only",
+      "expected_candidate": null,
+      "interaction_eligible": false
+    },
+    {
+      "id": "known_but_unspecified",
+      "role": "unresolved_primary_output",
+      "expected_candidate": null,
+      "interaction_eligible": false
+    },
+    {
+      "id": "methods_score_only",
+      "role": "performance_only",
+      "expected_candidate": null,
+      "interaction_eligible": false
+    }
+  ],
+  "scientific_payloads_fetched": 0,
+  "taxonomy_field_edits": 0,
+  "mapping_edits": 0,
+  "formal_node_closures": 0,
+  "full_scope_approved": false,
+  "automatic_conversion": false
+}

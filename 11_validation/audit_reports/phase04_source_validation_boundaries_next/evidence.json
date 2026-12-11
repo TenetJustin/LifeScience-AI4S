@@ -1,0 +1,112 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "task": "04.15",
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.698876/full",
+      "status": 200,
+      "bytes": 1533517,
+      "sha256": "eb106c2056ce00948bbebfa65c82fcbf9761be22b2cfd694504270c06ff081ac",
+      "observed_at": "2026-12-11T08:53:19+08:00",
+      "cache_name": "phase04_boundaries_glorys_paper.html"
+    },
+    {
+      "id": "paper_registry",
+      "url": "https://api.crossref.org/works/10.3389/feart.2021.698876",
+      "status": 200,
+      "bytes": 38994,
+      "sha256": "3c83443e135e22d050d3e375df9a5dd316f89203276d97a40fbd3aefd0578769",
+      "observed_at": "2026-12-11T08:53:19+08:00",
+      "cache_name": "phase04_boundaries_glorys_registry.json"
+    },
+    {
+      "id": "product_catalog",
+      "url": "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description",
+      "status": 200,
+      "bytes": 212013,
+      "sha256": "3f680254abb3af36d526b0effba7969abf3a06d2fcdfcf1d326c121f08a0eb10",
+      "observed_at": "2026-12-11T08:53:19+08:00",
+      "cache_name": "phase04_boundaries_glorys_copernicus.html"
+    },
+    {
+      "id": "product_registry",
+      "url": "https://api.datacite.org/dois/10.48670/moi-00021",
+      "status": 200,
+      "bytes": 12528,
+      "sha256": "e534f7510a61bd4d6237072150b0c82fa2d1c8103e0ff686eaafc0ca5f39af7d",
+      "observed_at": "2026-12-11T08:53:49+08:00",
+      "cache_name": "phase04_boundaries_glorys_datacite.json"
+    },
+    {
+      "id": "quality_document",
+      "url": "https://documentation.marine.copernicus.eu/QUID/CMEMS-GLO-QUID-001-030.pdf",
+      "status": 200,
+      "bytes": 7991005,
+      "sha256": "5ca247ebf408e854fc74c90ea7b07d7ab38562c19760c20c4ffe28b332ac2e43",
+      "observed_at": "2026-12-11T08:53:52+08:00",
+      "cache_name": "phase04_boundaries_glorys_quid.pdf"
+    }
+  ],
+  "paper": {
+    "doi": "10.3389/feart.2021.698876",
+    "date": "2021-07-21",
+    "article": "698876",
+    "study_evaluation_window": [
+      1993,
+      2016
+    ]
+  },
+  "product": {
+    "doi": "10.48670/moi-00021",
+    "catalog_id": "GLOBAL_MULTIYEAR_PHY_001_030",
+    "system_label": "GLORYS12V1",
+    "registry_version_label": null,
+    "quality_document_id": "CMEMS-GLO-QUID-001-030",
+    "quality_document_issue": "1.7",
+    "quality_document_change_date": "2026-06-26",
+    "era_interim_through": "2018-12",
+    "era5_since": "2019-01",
+    "historical_product_bytes_match_current_asset": null
+  },
+  "roles": {
+    "sea_level_anomaly": "assimilated altimeter measurement-derived input",
+    "sea_surface_temperature": "assimilated satellite measurement-derived input",
+    "sea_ice_concentration": "assimilated observation-derived input",
+    "argo_temperature_salinity": "assimilated in-situ vertical-profile input",
+    "drifter_current": {
+      "role": "non-assimilated current reference",
+      "support_depth_m": 15,
+      "window": [
+        2003,
+        2016
+      ],
+      "paper_mode": "qualitative",
+      "whole_product_validation": false
+    },
+    "argo_drift": {
+      "role": "float drift-derived current estimate at parking depth",
+      "support_depth_m": 900,
+      "window": [
+        2003,
+        2016
+      ],
+      "profile_delivered_data_disjointness_verified": false
+    },
+    "catalog_product": "retrospective assimilative reanalysis estimate"
+  },
+  "metrics": {
+    "analysis": {
+      "quantity": "sea level",
+      "comparison": "altimetry",
+      "window": [
+        1993,
+        2016
+      ],
+      "rmsd_cm": "5.5",
+      "quality_document_page": 8
+    },
+    "operations_forecast_skill_verified": false,
+    "independent_reproduction_verified": false
+  }
+}

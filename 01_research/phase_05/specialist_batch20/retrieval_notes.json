@@ -1,0 +1,230 @@
+[
+  {
+    "source_id": "NIST-CAL",
+    "request_url": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3.htm",
+    "effective_url": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3.htm",
+    "http_status": 200,
+    "bytes": 6039,
+    "diagnostic": "",
+    "result": "校准章节总览已读，改引 2.3.6 仪器校准量程章节。",
+    "substitute_anchor_ids": [
+      "NIST-CAL-CURVE"
+    ]
+  },
+  {
+    "source_id": "NIST-STRD-BG",
+    "request_url": "https://www.itl.nist.gov/div898/strd/univ/background.html",
+    "effective_url": "https://www.nist.gov/itl",
+    "http_status": 200,
+    "bytes": 101582,
+    "diagnostic": "",
+    "result": "请求的详情路径转入 NIST 通用 ITL 网站，未提供试例参考值说明。",
+    "substitute_anchor_ids": [
+      "STRD-NUMERIC-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "NSW-NBER",
+    "request_url": "https://www.nber.org/papers/w5241",
+    "effective_url": "https://www.nber.org/maintenance.html",
+    "http_status": 200,
+    "bytes": 7155,
+    "diagnostic": "",
+    "result": "HTTP 200 实际为 NBER 服务不可用提示。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "NSW-AUTHOR",
+    "request_url": "https://users.nber.org/~rdehejia/nswdata.html",
+    "effective_url": "https://users.nber.org/~rdehejia/nswdata.html",
+    "http_status": 503,
+    "bytes": 91,
+    "diagnostic": "",
+    "result": "作者过去的 NBER 托管路径返回 HTTP 503。",
+    "substitute_anchor_ids": [
+      "NSW-NONEXPERIMENTAL"
+    ]
+  },
+  {
+    "source_id": "HPL-ALGORITHM",
+    "request_url": "https://www.netlib.org/benchmark/hpl/algorithm.html",
+    "effective_url": "https://netlib.org/benchmark/hpl/algorithm.html",
+    "http_status": 200,
+    "bytes": 14327,
+    "diagnostic": "",
+    "result": "算法介绍可读，本批改引有计时与精度边界的主页和测试说明。",
+    "substitute_anchor_ids": [
+      "HPL-TIMING"
+    ]
+  },
+  {
+    "source_id": "CONLL-2003",
+    "request_url": "https://aclanthology.org/W03-0419/",
+    "effective_url": "https://aclanthology.org/W03-0419/",
+    "http_status": 200,
+    "bytes": 32916,
+    "diagnostic": "",
+    "result": "ACL 出版索引已读，改引官方全文的测试单位说明。",
+    "substitute_anchor_ids": [
+      "CONLL-TASK"
+    ]
+  },
+  {
+    "source_id": "FRICTIONLESS-REPORT",
+    "request_url": "https://framework.frictionlessdata.io/docs/framework/report.html",
+    "effective_url": "https://framework.frictionlessdata.io/docs/framework/report.html",
+    "http_status": 200,
+    "bytes": 401107,
+    "diagnostic": "",
+    "result": "工具报告类文档可读，本批采用表规范记录字段约束语义。",
+    "substitute_anchor_ids": [
+      "FRICTIONLESS-CONSTRAINT"
+    ]
+  },
+  {
+    "source_id": "NIST-STRD-GENERAL",
+    "request_url": "https://www.itl.nist.gov/div898/strd/general/bkground.html",
+    "effective_url": "https://www.itl.nist.gov/div898/strd/general/bkground.html",
+    "http_status": 200,
+    "bytes": 3599,
+    "diagnostic": "",
+    "result": "NIST StRD 档案总入口可读，改引明确区分来源的单变量标准表和其说明。",
+    "substitute_anchor_ids": [
+      "STRD-NUMERIC-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "NIST-STRD-WIND",
+    "request_url": "https://www.itl.nist.gov/div898/strd/univ/keywest.html",
+    "effective_url": "https://www.nist.gov/itl",
+    "http_status": 200,
+    "bytes": 101582,
+    "diagnostic": "",
+    "result": "访问路径转入 NIST 通用 ITL 网站，未返回设想条目。",
+    "substitute_anchor_ids": [
+      "STRD-REAL-SOURCE"
+    ]
+  },
+  {
+    "source_id": "NIST-CAL-LINEAR",
+    "request_url": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc351.htm",
+    "effective_url": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc351.htm",
+    "http_status": 200,
+    "bytes": 6732,
+    "diagnostic": "",
+    "result": "该路径对应精度控制章节，采用 2.3.6 核对仪器量程。",
+    "substitute_anchor_ids": [
+      "NIST-CAL-CURVE"
+    ]
+  },
+  {
+    "source_id": "NSW-NBER-PDF",
+    "request_url": "https://www.nber.org/system/files/working_papers/w5241/w5241.pdf",
+    "effective_url": "https://www.nber.org/maintenance.html",
+    "http_status": 200,
+    "bytes": 7155,
+    "diagnostic": "",
+    "result": "HTTP 200 实际为与 NBER 项目页同样的服务不可用提示，无 PDF。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "NSW-JASA",
+    "request_url": "https://doi.org/10.1080/01621459.1999.10473858",
+    "effective_url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1999.10473858",
+    "http_status": 403,
+    "bytes": 5920,
+    "diagnostic": "",
+    "result": "期刊正文 DOI 跳转返回 HTTP 403。",
+    "substitute_anchor_ids": [
+      "NSW-NONEXPERIMENTAL"
+    ]
+  },
+  {
+    "source_id": "NSW-LALONDE",
+    "request_url": "https://www.jstor.org/stable/1806062",
+    "effective_url": "https://www.jstor.org/stable/1806062",
+    "http_status": 200,
+    "bytes": 3038,
+    "diagnostic": "",
+    "result": "HTTP 200 实为 Client Challenge，未读取 JSTOR 原文。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "NSW-MDRC",
+    "request_url": "https://www.mdrc.org/work/projects/national-supported-work-demonstration",
+    "effective_url": "https://www.mdrc.org/work/projects/national-supported-work-demonstration",
+    "http_status": 200,
+    "bytes": 49989,
+    "diagnostic": "",
+    "result": "猜测的旧项目路径返回项目列表，改用实际报告发布文件。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "NSW-IZA",
+    "request_url": "https://docs.iza.org/dp231.pdf",
+    "effective_url": "https://docs.iza.org/dp231.pdf",
+    "http_status": 200,
+    "bytes": 463522,
+    "diagnostic": "",
+    "result": "PDF 可读，题为与本评测无关的论文，不能支持 NSW 研究结论。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "HPL-TUNING",
+    "request_url": "https://www.netlib.org/benchmark/hpl/tuning.html",
+    "effective_url": "https://netlib.org/benchmark/hpl/tuning.html",
+    "http_status": 200,
+    "bytes": 18555,
+    "diagnostic": "",
+    "result": "工具参数页可读，未采用运行步骤，改引独立测试说明。",
+    "substitute_anchor_ids": [
+      "HPL-RESIDUAL"
+    ]
+  },
+  {
+    "source_id": "NSW-MATCHIT",
+    "request_url": "https://kosukeimai.github.io/MatchIt/reference/lalonde.html",
+    "effective_url": "https://kosukeimai.github.io/MatchIt/reference/lalonde.html",
+    "http_status": 200,
+    "bytes": 8943,
+    "diagnostic": "",
+    "result": "软件自有文档可读，采用 CRAN 发布记录的明确来源说明。",
+    "substitute_anchor_ids": [
+      "NSW-NONEXPERIMENTAL"
+    ]
+  },
+  {
+    "source_id": "NSW-MDRC-40",
+    "request_url": "https://www.mdrc.org/publication/summary-and-findings-national-supported-work-demonstration",
+    "effective_url": "https://www.mdrc.org/work/publications/summary-and-findings-national-supported-work-demonstration",
+    "http_status": 200,
+    "bytes": 67583,
+    "diagnostic": "",
+    "result": "MDRC 1980 发布页可读，改用正式报告 PDF 自带文本层的正文。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  },
+  {
+    "source_id": "JPAL-DESIGN",
+    "request_url": "https://www.povertyactionlab.org/resource/introduction-randomized-evaluations",
+    "effective_url": "https://www.povertyactionlab.org/resource/introduction-randomized-evaluations",
+    "http_status": 200,
+    "bytes": 180645,
+    "diagnostic": "",
+    "result": "J-PAL 随机评估通用说明可读，改引项目本身的报告。",
+    "substitute_anchor_ids": [
+      "NSW-RANDOMIZED"
+    ]
+  }
+]

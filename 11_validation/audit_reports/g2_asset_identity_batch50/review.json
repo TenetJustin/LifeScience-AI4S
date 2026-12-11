@@ -1,0 +1,63 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "case_id": "P03-18",
+  "adjudication_id": "G2-B1-05",
+  "prior_review": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+  "organizer_publication": {
+    "edition": "GeoLifeCLEF 2024",
+    "role": "organizer_conference_overview",
+    "ceur_volume": "3740",
+    "ceur_component": "paper-186.pdf",
+    "hal_versioned_id": "hal-04720817v1",
+    "published_date": "2024-09-09",
+    "hal_released_date": "2024-10-04",
+    "rights": "CC BY 4.0",
+    "rights_scope": "conference_paper",
+    "mirror_file_equivalence_verified": false,
+    "licenses_competition_or_source_records": false,
+    "evidence": ["G50-CEUR", "G50-PAPER-HEAD", "G50-HAL"]
+  },
+  "roles": {
+    "competition": "prediction_model_evaluation_release",
+    "presence_only_training": "derived_competition_training_from_multiple_gbif_sources",
+    "presence_absence_surveys": "distinct_competition_training_and_evaluation_role",
+    "environmental_components": "predictor_inputs",
+    "download_citation_for_exact_constituent_records": null,
+    "standalone_occurrence_release": null,
+    "competition_dataset_terms_verified": false,
+    "source_record_licences_verified": false,
+    "prior_toolkit_mit_covers_data": false,
+    "evidence": ["G50-ORGANIZER", "G50-GBIF-CATALOGUE", "G50-GBIF-TERMS", "G50-COMPETITION-API"]
+  },
+  "registry_check": {
+    "datacite_title_search_hits": 1,
+    "datacite_hit": "10.48550/arxiv.2407.06326",
+    "datacite_hit_role": "competition_participant_preprint",
+    "gbif_title_catalogue_hits": 0,
+    "gbif_terms_status": 403,
+    "competition_api_head_status": 404,
+    "prior_competition_api_get_status": 401,
+    "absence_from_other_catalogues_inferred": false
+  },
+  "candidate_classification": {
+    "competition_a": "A10.04.02",
+    "competition_e": "E06.03.01.02",
+    "standalone_occurrence_a": "A06.03.03",
+    "standalone_occurrence_e": "E02.02.01.03",
+    "historical_mapping_changed": false
+  },
+  "open_requirements": [
+    "取得赛方明确引用、可固定到实际训练条目的 GBIF 下载 DOI 或与之等效的来源清单及声明版本。",
+    "取得赛事数据与各来源记录适用的权利原证，并审核目标用途、再分发和训练权限。",
+    "独立生态观测发布应单独登记科学对象、版本和可追溯的赛事血缘。"
+  ],
+  "limits": {
+    "article_body_requested": false,
+    "scientific_payload_downloaded": false,
+    "locations_or_personal_data_saved": false,
+    "account_or_form_used": false,
+    "formal_admission": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

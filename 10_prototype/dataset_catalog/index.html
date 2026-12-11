@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>科学数据目录 · LifeScience-AI4S</title>
+  <link rel="stylesheet" href="./catalog.css">
+  <script type="module" src="./catalog.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog-main">跳至检索结果</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <div>
+        <p class="brand">LifeScience-AI4S</p>
+        <h1>科学数据目录</h1>
+      </div>
+      <div class="tools">
+        <button id="import-button" class="button secondary" type="button" disabled>导入目录</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+        <button id="export-button" class="button primary" type="button" disabled>导出目录</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <p class="snapshot"><strong>研究原型 · 合成元数据</strong><span id="snapshot-name">正在加载目录</span></p>
+    <p id="status" class="status" role="status"></p>
+
+    <div class="workspace">
+      <aside class="side" aria-labelledby="classification-title">
+        <h2 id="classification-title">分类视图</h2>
+        <fieldset id="modes" class="modes" disabled>
+          <legend class="visually-hidden">选择分类视图</legend>
+          <label><input type="radio" name="mode" value="A" checked><span>A 轨</span></label>
+          <label><input type="radio" name="mode" value="E"><span>E 轨</span></label>
+          <label><input type="radio" name="mode" value="metadata"><span>全部题录</span></label>
+        </fieldset>
+        <p id="track-information" class="muted"></p>
+        <nav id="taxonomy" aria-label="分类树"></nav>
+      </aside>
+
+      <main id="catalog-main" class="main" tabindex="-1">
+        <form id="filters" class="filters" aria-label="目录检索">
+          <div class="search-field">
+            <label for="query">关键词或索书号</label>
+            <input id="query" type="search" placeholder="输入名称、记录标识或示例索书号" autocomplete="off" disabled>
+          </div>
+          <div class="facet-fields">
+            <label for="format">数据格式
+              <select id="format" disabled><option value="">全部格式</option></select>
+            </label>
+            <label for="release">发行版本
+              <select id="release" disabled><option value="">全部版本</option></select>
+            </label>
+            <button id="reset-filters" type="button" class="button secondary" disabled>清除筛选</button>
+          </div>
+        </form>
+        <div class="result-heading">
+          <h2>检索结果</h2>
+          <p id="count" aria-live="polite">正在加载</p>
+        </div>
+        <ul id="results" class="results" aria-label="可见目录记录"></ul>
+        <div id="empty" class="empty" hidden>
+          <strong>未找到符合条件的题录</strong>
+          <p>可清除筛选或切换到全部题录。</p>
+        </div>
+      </main>
+
+      <aside class="detail" id="detail" aria-labelledby="detail-heading">
+        <h2 id="detail-heading" tabindex="-1">题录详情</h2>
+        <div id="detail-content">
+          <p class="muted">从检索结果选择一条题录，查看版本、证据和关联。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

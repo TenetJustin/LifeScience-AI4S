@@ -1,0 +1,247 @@
+{
+  "master_task": "13.08",
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "review_recommendation": "completed_for_standalone_design",
+  "sources": {
+    "ZT": {
+      "version": "NIST SP 800-207 (2020)",
+      "official_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "http_status": 200,
+      "locators": [
+        {
+          "pdf_page": 4,
+          "needle": "no implicit trust granted to assets"
+        },
+        {
+          "pdf_page": 15,
+          "needle": "per-session basis"
+        },
+        {
+          "pdf_page": 15,
+          "needle": "dynamic policy"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 966908,
+      "sha256": "0290d6ece24874287316f4bf430fef770aa4ec08a2227c8f2c1e5b2ff975e03d"
+    },
+    "AUDIT": {
+      "version": "NIST SP 800-53 Rev. 5",
+      "official_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "http_status": 200,
+      "locators": [
+        {
+          "pdf_page": 63,
+          "needle": "LEAST PRIVILEGE"
+        },
+        {
+          "pdf_page": 94,
+          "needle": "CONTENT OF AUDIT RECORDS"
+        },
+        {
+          "pdf_page": 101,
+          "needle": "PROTECTION OF AUDIT INFORMATION"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:45:13+08:00",
+      "bytes": 6073678,
+      "sha256": "fc63bcd61715d0181dd8e85998b1e6201ae3515fc6626102101cab1841e11ec6"
+    },
+    "SCOPE": {
+      "version": "IETF RFC 6749 (2012)",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc6749.html",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"section-3.3\""
+        },
+        {
+          "needle": "Access Token Scope"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 201745,
+      "sha256": "535362fa3b4ca668d4734c244c6ed8c811f2ccd7ea1612a4201e5d8922a74b4e"
+    },
+    "RESOURCE": {
+      "version": "IETF RFC 8707 (2020)",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc8707.html",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"section-2\""
+        },
+        {
+          "needle": "restrict the intended audience"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 71302,
+      "sha256": "d085d9b8e5665995a3c9702ffb1458ac93c51855624f1109e2c81e467f3e82dd"
+    },
+    "READ": {
+      "version": "IETF RFC 9110 (2022)",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"section-9.2.1\""
+        },
+        {
+          "needle": "id=\"name-safe-methods\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 1187554,
+      "sha256": "d431760660ea44e130f6e919dab216df2d0b3a490567a98089267523368fe1e5"
+    },
+    "ODRL": {
+      "version": "W3C ODRL Information Model 2.2 Recommendation (2018)",
+      "official_url": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"policy\""
+        },
+        {
+          "needle": "id=\"constraint\""
+        },
+        {
+          "needle": "id=\"permission\""
+        },
+        {
+          "needle": "id=\"prohibition\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 181875,
+      "sha256": "af187a2c26b2429a579039403f34d9a5d5f29a1e01019662043068fa1ca2beaa"
+    },
+    "PROV": {
+      "version": "W3C PROV-O Recommendation (2013)",
+      "official_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"Activity\""
+        },
+        {
+          "needle": "id=\"used\""
+        },
+        {
+          "needle": "id=\"wasDerivedFrom\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:44:43+08:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555"
+    }
+  },
+  "inherits": {
+    "12.08": {
+      "path": "../scientific_agent_data_next/record_policy.json",
+      "sha256": "d405e65e9753150840b5b0f75203a634fe63f09e79c4133039c106baf774f0f2",
+      "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4"
+    },
+    "13.06": {
+      "path": "../scientific_entity_relationship_next/model.json",
+      "sha256": "5888ece2822f97c7e7289ededde309b1ed3c3764313b5571fb27c2e42498baad",
+      "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810"
+    },
+    "13.07": {
+      "path": "../cross_domain_modal_linkage_next/relation_design.json",
+      "sha256": "e2710c986fc31412027401a9dc20b69da34fbd19a72ba71c08cd1372b3b50fe3",
+      "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810"
+    }
+  },
+  "scope": "只读非敏感科研题录与获准的不可变公开证据快照，评估合成，不连接实际权限服务或发布接口。",
+  "operations": [
+    {
+      "name": "list_catalogue",
+      "resource_kind": "catalogue_snapshot",
+      "response_fields": [
+        "record_id",
+        "public_title",
+        "release_id"
+      ],
+      "purpose": "获准的题录检索，合成夹具仅演示单记录投影和授权边界，实际分页和排序待实现。"
+    },
+    {
+      "name": "read_record",
+      "resource_kind": "catalogue_snapshot",
+      "response_fields": [
+        "record_id",
+        "public_title",
+        "release_id",
+        "source_locator"
+      ],
+      "purpose": "加载固定版本的可公开题录。"
+    },
+    {
+      "name": "read_excerpt",
+      "resource_kind": "evidence_snapshot",
+      "response_fields": [
+        "evidence_id",
+        "release_id",
+        "source_locator",
+        "approved_excerpt"
+      ],
+      "purpose": "在同版、同用途和单独有权使用时读取与目标匹配的已核公开片段。"
+    }
+  ],
+  "policy_inputs": {
+    "trusted_session_fields": [
+      "actor_ref",
+      "workspace_ref",
+      "authorized_resource_service",
+      "verified_session"
+    ],
+    "request_fields": [
+      "operation",
+      "resource_id",
+      "release_id",
+      "purpose"
+    ],
+    "trusted_decision_fields": [
+      "policy_ref",
+      "decision_state",
+      "actor_ref",
+      "workspace_ref",
+      "service_ref",
+      "operation",
+      "target_kind",
+      "resource_id",
+      "release_id",
+      "purpose",
+      "valid_from",
+      "expires_before"
+    ],
+    "trusted_record_fields": [
+      "resource_id",
+      "release_id",
+      "workspace_ref",
+      "kind",
+      "approved_non_sensitive",
+      "release_status",
+      "rights_for_operation",
+      "authorized_projection"
+    ],
+    "record_source_role": "题录或快照内容既不形成授权，也不触发额外行为。绑定判断使用可信、可撤销的决定记录。"
+  },
+  "decision_boundaries": {
+    "identity_and_authority": "角色或工作区身份不足以推出资源权限。会话、服务、动作、任务用途、对象与版本须独立匹配。",
+    "policy_and_time": "缺失、冲突、撤销或过期决定不开放相应记录。截止时间采用本设计的半开区间；使用方必须确认来源的时点语义。",
+    "scientific_abstention": "无获准同版片段、来源撤回未处置、语境不足或独立证据未验证时，回答停留在有来源的题录陈述或弃答。",
+    "minimum_disclosure": "响应由固定字段投影与用途决定共同收窄，缺字段不借相邻版填补。未授权、未知存在和记录版本不符对外统一回应，不暴露内部判定细节。",
+    "audit": "内部审计保留已脱敏责任标识、工作区、判定时点、动作、资源/版次的安全指针、用途、出参字段名、决定引用和结果原因。不保存正文片段、用户查询、凭据或令牌。审计读取独立授权，期限依项目政策核验。"
+  },
+  "verification": {
+    "official_http_200": 7,
+    "locators_verified": 19,
+    "actual_requests_to_data_services": 0,
+    "actual_permissions_modified": 0,
+    "active_endpoints": 0,
+    "payloads_accessed": 0,
+    "operational_or_gate_signoff": false
+  }
+}

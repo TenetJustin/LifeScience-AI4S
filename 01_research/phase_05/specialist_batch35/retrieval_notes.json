@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "PUP-GROWTH",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22food%20intake%22%20AND%20TITLE_ABS%3Apuppies%20AND%20TITLE_ABS%3Alongitudinal%20AND%20TITLE_ABS%3A%22body%20weight%22",
+    "retrieved_at": "2026-12-10T18:56:06+00:00",
+    "error": "The read operation timed out",
+    "result": "索引读取超时。使用正式发表的两篇幼犬研究核对实际摄入和看得见的时间边界。",
+    "substitute_anchor_ids": [
+      "NORFOLK-WEIGHT",
+      "YORK-PRIOR-INTAKE"
+    ]
+  },
+  {
+    "source_id": "PET-NUTR-LINK",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22food%20intake%22%20AND%20TITLE_ABS%3A%22diet%20composition%22%20AND%20TITLE_ABS%3A%28cats%20OR%20dogs%29%20AND%20TITLE_ABS%3Aobservational",
+    "retrieved_at": "2026-12-10T18:56:06+00:00",
+    "error": "The read operation timed out",
+    "result": "索引读取超时。原文正式日粮和摄入表述支持日粮身份级关联。",
+    "substitute_anchor_ids": [
+      "NORFOLK-DIET",
+      "NORFOLK-ACTUAL"
+    ]
+  },
+  {
+    "source_id": "HORSE-GUT-QUERY",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22intestinal%20motility%22%20AND%20TITLE_ABS%3Ahorses%20AND%20TITLE_ABS%3Aultrasonography%20AND%20TITLE_ABS%3Ahealthy",
+    "retrieved_at": "2026-12-10T18:56:49+00:00",
+    "error": "The read operation timed out",
+    "result": "消化生理的首次索引请求超时。替代索引仅定位运动性相关条目。实际采用的原文支持营养状态与代谢，消化率未核。",
+    "substitute_anchor_ids": [
+      "HORSE-MORPH-SCOPE",
+      "DAIRY-METABOLITES"
+    ]
+  }
+]

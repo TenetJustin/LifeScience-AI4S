@@ -1,0 +1,27 @@
+[
+  {
+    "source_id": "MARATHON-OBS",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22marathon%22%20AND%20TITLE_ABS%3A%22leukocyte%22%20AND%20%28TITLE_ABS%3A%22baseline%22%20OR%20TITLE_ABS%3A%22recovery%22%29",
+    "retrieved_at": "2026-12-11T08:03:59+08:00",
+    "error": "The read operation timed out",
+    "result": "限定自然赛事检索读取超时，未据此断定文献是否存在。",
+    "substitute_anchor_ids": [
+      "B97-RCV-SCOPE"
+    ]
+  },
+  {
+    "source_id": "DAILY-IMMUNE-BASELINE",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22recovered%20to%20individual%20baseline%22%20AND%20%28TITLE_ABS%3A%22exercise%22%20OR%20TITLE_ABS%3A%22marathon%22%29",
+    "retrieved_at": "2026-12-11T08:04:17+08:00",
+    "status_code": 200,
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22recovered%20to%20individual%20baseline%22%20AND%20%28TITLE_ABS%3A%22exercise%22%20OR%20TITLE_ABS%3A%22marathon%22%29",
+    "content_type": "application/json",
+    "bytes": 263,
+    "sha256": "3c8d6b1e2437e7017c333ecba4aaaf338d5e045934be255a669cc23519c9de6b",
+    "error": "HTTP 200，Europe PMC hitCount=0",
+    "result": "定向短语检索没有结果。该结果仅反映所用检索式，未作系统性否定结论。",
+    "substitute_anchor_ids": [
+      "B97-RCV-BOUNDARY"
+    ]
+  }
+]

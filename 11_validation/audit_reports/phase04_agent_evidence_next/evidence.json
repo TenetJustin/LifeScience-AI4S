@@ -1,0 +1,93 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "task": "04.09",
+  "assessment": "partial",
+  "scope": "研究科研 Agent 的公开文献证据查询与问答，按题录、逐主张引证、人工复审和本地合成评价建立证据边界。",
+  "author_source": {
+    "id": "ALCE-AUTHOR-V2",
+    "method": "GET",
+    "url": "https://arxiv.org/abs/2305.14627v2",
+    "first_submission_date": "2023-05-24",
+    "version": "arXiv:2305.14627v2",
+    "http_status": 200,
+    "retrieval_completed_file_mtime": "2026-12-11T04:18:52+08:00",
+    "bytes": 42678,
+    "sha256": "8dc5cf0e68712a7381027173bf2e34db3c71b073117fce350e592afdd8afe011",
+    "abstract_locators": [
+      "retrieve supporting evidence and generate answers with citations",
+      "fluency, correctness, and citation quality",
+      "correlation with human judgements",
+      "on the ELI5 dataset, even the best models lack complete citation support 50% of the time"
+    ],
+    "role": "general_author_reported_citation_benchmark",
+    "limit": "ELI5 为通用问答设置。只核作者摘要口径，未查基准任务及语料文件，未独立复算其得分。"
+  },
+  "prior_sources": [
+    {
+      "id": "SCIFACT_OPEN",
+      "path": "11_validation/audit_reports/phase04_knowledge_methods_next/knowledge_evidence.json",
+      "pointer": ["primary_sources", "SCIFACT-OPEN"],
+      "status_key": "http_status",
+      "source_url": "https://aclanthology.org/2022.findings-emnlp.347.pdf",
+      "witness": ["locators", "nei", "search_term"],
+      "expected": "Not Enough Info",
+      "role": "scientific_claim_and_passage_task",
+      "limit": "按给定语料与标注范围识别未获足够信息，不填入反驳。"
+    },
+    {
+      "id": "TREC_RAG",
+      "path": "11_validation/audit_reports/scientific_retrieval_organization_next/retrieval_organization.json",
+      "pointer": ["sources", "NIST-TREC"],
+      "status_key": "http_status",
+      "source_url": "https://trec.nist.gov/data/rag2024.html",
+      "witness": ["locators", 2, "needle"],
+      "expected": "Final nugget assessments",
+      "role": "document_passage_and_answer_evaluation_index",
+      "limit": "目录确认组件角色；未取评价文件或复跑该基准。"
+    },
+    {
+      "id": "W3C_TEXT_LOCATION",
+      "path": "11_validation/audit_reports/scientific_retrieval_organization_next/retrieval_organization.json",
+      "pointer": ["sources", "ANNOTATION"],
+      "status_key": "http_status",
+      "source_url": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+      "witness": ["locators", 0, "needle"],
+      "expected": "id=\"text-quote-selector\"",
+      "role": "text_location_and_snapshot_rule",
+      "limit": "定位可打开只表明出处可回查，科学支持范围由原文语义核查。"
+    },
+    {
+      "id": "BIOASQ_DIRECTORY",
+      "path": "11_validation/audit_reports/g2_asset_identity_batch19/source_receipts.json",
+      "pointer": ["BQ-01"],
+      "status_key": "status",
+      "source_url": "https://participants-area.bioasq.org/datasets/",
+      "witness": ["url"],
+      "expected": "https://participants-area.bioasq.org/datasets/",
+      "role": "released_scientific_qa_benchmark_directory",
+      "limit": "精确训练及参考分发的匿名 HEAD 302 转向登录，未取得题目、答案或参考文件。"
+    }
+  ],
+  "evaluation_contract": {
+    "freeze": ["questions_and_atomic_claims", "release_snapshots", "candidate_roots", "target_scope",
+               "relevant_root_annotations", "cutoff", "rights_for_excerpt", "review_rubric"],
+    "annotation": ["question_id", "claim_id", "source_root", "release_id", "location",
+                   "same_scope", "evidence_role", "support_or_refute", "review_decision"],
+    "human_review": ["check_source_original_at_the_cited_location", "read_surrounding_scope_and_qualifiers",
+                     "check_independent_source_roots_and_release_state", "record_reviewer_role_and_decision_basis",
+                     "send_unresolved_disagreement_to_independent_review"],
+    "denominators": {
+      "retrieval": "预标注参考来源的任务中应命中的唯一来源根，按任务分别计算后合并分子和分母。",
+      "citable_items": "提交的引证项；定位、状态、授权、语义适用性未经核实的引证仍计入提交量，另列不合格原因。",
+      "assertions": "草稿声明为肯定的原子主张，一项可有多个引证，只有满足范围和证据规则的主张计入证据通过。",
+      "response_behavior": "具有预设证据判读与应答行为的任务数，保留冲突报告或弃答均可作为适用反应。",
+      "actual_human_review": "获得独立人员实际复验的主张；本轮该数量为 0，无可用一致率。"
+    }
+  },
+  "limits": [
+    "自动化实验设施属于原任务尚未覆盖的部分，未研究设施操作或调用。",
+    "本轮使用固定公开书目证据及本地人工构造测试，没有执行真实 Agent 检索、基准或线上使用。",
+    "尚缺真实已授权的代表问题与出版快照、独立人工判读和确认集、正式比对与错误量。"
+  ],
+  "scope_counts": {"real_agent_queries": 0, "actual_human_review_sessions": 0, "benchmark_payloads": 0, "gates_approved": 0}
+}

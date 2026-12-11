@@ -1,0 +1,25 @@
+{
+  "result": "passed_S07_research_benchmark_and_evidence_scope_replay",
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "scope_candidate_fields": 1,
+  "existing_cases_replayed": 2,
+  "new_reference_cases": 5,
+  "source_receipts": 7,
+  "recorded_access_failures": 1,
+  "synthetic_fixtures": {
+    "RESEARCH_TASK_RELEASE_WITH_LIFE_DOMAIN": "row218_task_layers_separate",
+    "RESEARCH_TASK_WITHOUT_BOUND_LIFE_DOMAIN": "external_research_analogy",
+    "LITERATURE_QUESTION_WITHOUT_RUNNING_TOOLS": "row218_task_layers_separate",
+    "STANDARD_LIFE_PREDICTION_BENCHMARK": "row216_independent_prediction",
+    "GENERAL_PHYSICAL_QUESTION_BANK": "external_general_benchmark",
+    "CITATION_INDEX_RECORDS": "retain_index_role",
+    "DOCUMENT_SOURCE_RECORD": "retain_source_document",
+    "DATA_DESCRIBED_IN_SOURCE_PAPER": "retain_science_release_identity",
+    "PUBLISHER_LABEL_WITHOUT_PACKAGE_ID": "hold_fixed_release",
+    "SCORE_WITHOUT_EXECUTION_LOG": "score_claim_only_run_unverified"
+  },
+  "asset_payloads_fetched": 0,
+  "verified_runtime_logs": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

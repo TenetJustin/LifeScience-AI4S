@@ -1,0 +1,61 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "631d8306ee64780125f63ae0546843b194df472c",
+  "scope": "publisher_metadata_and_public_study_catalogue_documentation",
+  "cases": {
+    "GEDI_L4B": {
+      "prior_case": "S17 forest ecology near-neighbor, SCI-02 candidate mappings 95 and 171",
+      "scientific_unit": "1 km × 1 km 网格上的地上生物量密度的模型统计推断及均值标准误，源于抽样观测和 L4A 模型预测。",
+      "candidate_boundary": "暂留空间生态参见。即使有两个发行的统计估计，也不能直接作为单位时间的碳交换、森林木材产量或同口径的时序变化。",
+      "versions": {
+        "2": {
+          "doi": "10.3334/ORNLDAAC/2017",
+          "collection_concept_id": "C3495301474-ORNL_CLOUD",
+          "observation_period": "2019-04-18/2021-08-04",
+          "repository_release_date": "2022-03-29",
+          "payload_access": "restricted_by_ORNL_exact_record"
+        },
+        "2.1": {
+          "doi": "10.3334/ORNLDAAC/2299",
+          "collection_concept_id": "C2792577683-ORNL_CLOUD",
+          "observation_period": "2019-04-18/2023-03-16",
+          "repository_release_date": "2023-10-29",
+          "registered_granules": 10,
+          "selected_granule_concept_ids": ["G2792578595-ORNL_CLOUD", "G2792578596-ORNL_CLOUD"],
+          "selected_granule_roles": ["standard_error", "aboveground_biomass_density"],
+          "payload_access": "CMR lists protected storage, not tested for payload",
+          "item_reuse_license": null
+        }
+      },
+      "registered_checksum_is_payload_verification": false,
+      "required_before_use": "核实正式许可和当前访问条件；获准取件后核对文件散列、标记、空间覆盖、单位和时间窗。"
+    },
+    "SPRINT": {
+      "prior_case": "S06 人群入组与生命周期医学边界",
+      "repository_accession": "HLB02021925a",
+      "trial_registration": "NCT01206062",
+      "repository_dataset_update": "2025-12-18",
+      "repository_catalogue_update": "2020-07-22",
+      "historic_document_release": "2017",
+      "historic_document_updated": "2020-07-14",
+      "current_package_version": null,
+      "observed_clinical_scope": "随机降压治疗目标比较，以心肌梗死、其他急性冠脉综合征、卒中、心衰和心血管死亡为复合结局。",
+      "candidate_primary_a": "A07.04.01",
+      "candidate_primary_e": "E03.02.01.01",
+      "guided_component_examples": {
+        "primarysurv": "报告主要结局的裁定事件",
+        "primaryall": "包含裁定主要结局事件的结果文件",
+        "mri_total_base": "MIND MRI 基线衍生测量"
+      },
+      "age_75_plus_standalone_release": null,
+      "pop_or_mind_standalone_current_registration": null,
+      "commercial_restriction_catalogue_field": "No",
+      "data_access": "BioLINCC 登录后申请，需研究方案、适用机构审查材料和签署 RMDA，批准后发放",
+      "project_specific_reuse_permission": null,
+      "required_before_use": "取得 BioLINCC 精确的批准发放版本、各模块清单和用途条件，将 75 岁及以上的筛选规则及其来源作为独立衍生证据审查。"
+    }
+  },
+  "data_payload_requested": false,
+  "formal_admission": false,
+  "gate_approved": false
+}

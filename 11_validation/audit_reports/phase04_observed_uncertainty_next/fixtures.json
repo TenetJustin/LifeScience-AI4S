@@ -1,0 +1,135 @@
+[
+  {
+    "id": "satellite_input_role",
+    "claim": "ground_reference",
+    "value": "satellite_soil_moisture",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "ground_intrinsic_reference",
+    "claim": "ground_reference",
+    "value": "ground_soil_moisture",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "tower_measurement_reference",
+    "claim": "ground_reference",
+    "value": "tower_flux",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "surface_complete_r",
+    "claim": "v3a_surface",
+    "value": [
+      "complete",
+      1119,
+      "0.64",
+      "0.61"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "surface_common_r",
+    "claim": "v3a_surface",
+    "value": [
+      "common",
+      777,
+      "0.67",
+      "0.62"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "surface_cross_sample",
+    "claim": "v3a_surface",
+    "value": [
+      "common",
+      1119,
+      "0.64",
+      "0.61"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "deep_soil_matched",
+    "claim": "v3a_deep",
+    "value": [
+      "common",
+      746,
+      "0.51",
+      "0.44"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "r_as_r2",
+    "claim": "v3a_deep",
+    "value": [
+      "common",
+      746,
+      "0.2601",
+      "0.44"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "sensor_count_as_unique_site",
+    "claim": "unique_sites",
+    "value": 2325,
+    "expected": "unverified"
+  },
+  {
+    "id": "anomaly_common_v3a",
+    "claim": "anomaly",
+    "value": [
+      "v3a",
+      2004,
+      2015,
+      455,
+      "0.55"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "anomaly_common_v3c",
+    "claim": "anomaly",
+    "value": [
+      "v3c",
+      2004,
+      2015,
+      455,
+      "0.55"
+    ],
+    "expected": "not_evaluated"
+  },
+  {
+    "id": "evaporation_common",
+    "claim": "evap_ubrmsd",
+    "value": [
+      41,
+      "0.71"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "complete_evap_count_as_overlap",
+    "claim": "evap_ubrmsd",
+    "value": [
+      91,
+      "0.71"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "assume_observation_disjointness",
+    "claim": "member_independence",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "assume_current_v3",
+    "claim": "current_archive",
+    "value": true,
+    "expected": "unverified"
+  }
+]

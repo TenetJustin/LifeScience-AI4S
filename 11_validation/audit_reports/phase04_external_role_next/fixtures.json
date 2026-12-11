@@ -1,0 +1,110 @@
+[
+  {
+    "id": "train_target",
+    "claim": "targets",
+    "value": "GRDC streamflow measurements",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "estimated_precipitation",
+    "claim": "model_input",
+    "value": "NASA IMERG satellite-based precipitation estimate",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "baselines_as_observation",
+    "claim": "observation_reference",
+    "value": "GloFAS v4",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "baseline_as_baseline",
+    "claim": "comparison_model",
+    "value": "GloFAS v4",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "author_group_holdout",
+    "claim": "grouped_oos",
+    "value": [
+      "terminal_watershed_groups",
+      8
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "wrong_folds",
+    "claim": "grouped_oos",
+    "value": [
+      "terminal_watershed_groups",
+      10
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "same_study_replicates",
+    "claim": "third_party_replication",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "heldout_f1_scope",
+    "claim": "main_f1",
+    "value": [
+      2,
+      5,
+      0,
+      2162,
+      "0.98"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "invented_group_f1",
+    "claim": "grouped_f1",
+    "value": [
+      2,
+      5,
+      0,
+      2162,
+      "0.98"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "non_rejection_as_equivalence",
+    "claim": "equivalent",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "caption_value_as_canonical",
+    "claim": "cleaned_training_gauge_count",
+    "value": 5860,
+    "expected": "unresolved_conflict"
+  },
+  {
+    "id": "methods_value_as_canonical",
+    "claim": "cleaned_training_gauge_count",
+    "value": 5680,
+    "expected": "unresolved_conflict"
+  },
+  {
+    "id": "working_release",
+    "claim": "archive_version",
+    "value": "10.5281/zenodo.10397664",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "concept_replaced_release",
+    "claim": "archive_version",
+    "value": "10.5281/zenodo.8139379",
+    "expected": "wrong_object"
+  },
+  {
+    "id": "artifact_license_transfers_to_inputs",
+    "claim": "input_license",
+    "value": "cc-by-4.0",
+    "expected": "unverified"
+  }
+]

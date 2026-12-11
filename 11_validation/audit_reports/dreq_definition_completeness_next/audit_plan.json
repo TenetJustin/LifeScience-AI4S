@@ -1,0 +1,41 @@
+{
+  "task": "14.09",
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "through_batch": 41,
+  "scope": "Structural and pointer audit of the existing 698 candidate DREQ rows. Only three safe scientific-method and ordinary natural-observation examples receive manual evidence review.",
+  "source_layers": {
+    "original": "01_research/phase_07a/upstream/phase05_v0.2/phase05_batch02/data_demand_registry_v0.2.csv",
+    "migration": "01_research/phase_05/m1/demand_registry_m1.jsonl",
+    "item_level_study": "01_research/phase_05/specialist/registry.jsonl",
+    "scope_checkpoint": "11_validation/audit_reports/g2_scope_coverage_batch41.json"
+  },
+  "expected_candidate_rows": 698,
+  "required_item_level_fields": ["definition", "observation_unit", "required_scientific_context", "inclusion_scope", "exclusion_scope"],
+  "required_migration_fields": ["definition", "observation_unit", "inclusion", "exclusion", "ai_use"],
+  "literal_placeholder_values": ["tbd", "todo", "unknown", "n/a", "待补", "待证", "待定", "未定义", "暂无"],
+  "copy_policy": "The whole-register audit emits no descriptions, names, study details or semantic edges. It uses opaque DREQ IDs internally, structural fields, categorical status and aggregate counts of exact duplicate text digests. It never infers broad scientific equivalence from equality or absence of equal text.",
+  "safe_manual_samples": [
+    {
+      "demand_id": "DREQ-0558", "topic_zh": "词表概念和层级关系",
+      "prior_batch": 18, "latest_batch": 18, "expected_scope_state": "focused_scope_candidate",
+      "specific_scope_supported": true, "formal_admission": false,
+      "source_id": "W3C-SKOS-B18", "source_anchors": ["SKOS-SCHEME", "SKOS-TRANSITIVE"],
+      "review_zh": "可回查概念方案与直接、推导层级。观测单位是版本化概念或单条关系。记录可作语义关系候选，跨方案等价需要另证。"
+    },
+    {
+      "demand_id": "DREQ-0188", "topic_zh": "自然观察中的同叶对应",
+      "prior_batch": 37, "latest_batch": 40, "expected_scope_state": "focused_scope_candidate",
+      "specific_scope_supported": true, "formal_admission": false,
+      "source_id": "LIGHT-MANGROVE-PDF", "source_anchors": ["MANGROVE-SAME-READING", "MANGROVE-SAME-LEAF", "MANGROVE-POINTS-AGGREGATED"],
+      "review_zh": "第37批尚缺同对象对应。第40批原文定位支持同叶同次观察，图表仍属报告汇总。完整单叶数据和独立交付边界仍待核。"
+    },
+    {
+      "demand_id": "DREQ-0538", "topic_zh": "跨尺度误差传播",
+      "prior_batch": 24, "latest_batch": 24, "expected_scope_state": "limited_evidence_pending",
+      "specific_scope_supported": false, "formal_admission": false,
+      "source_id": "GUM-PROPAGATION", "source_anchors": ["GUM-INPUT-CORRELATION"],
+      "review_zh": "指南原文可定位，支持按输入相关性界定不确定度的登记原则；仍需同一发布资产内跨接口实际误差和独立对照。"
+    }
+  ],
+  "formal_disposition": {"engineering_structure": "audited", "scientific_completeness": "partial", "formal_admissions": 0, "g2": "open"}
+}

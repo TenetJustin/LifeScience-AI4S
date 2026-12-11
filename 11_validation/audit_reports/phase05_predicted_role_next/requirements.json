@@ -1,0 +1,121 @@
+{
+  "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "task": "05.07",
+  "recommendation": "partial",
+  "scope": "已核的宏观气象模拟、非生物地理分析和自然生态关联或派生输出。",
+  "artifacts": {
+    "simulation": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+    "roles": "11_validation/audit_reports/phase04_model_data_role_next/matrix.json",
+    "geographic": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+    "biosphere": "11_validation/audit_reports/g2_asset_identity_batch9/review.json",
+    "negative": "11_validation/audit_reports/phase05_negative_evidence_next/verification.json"
+  },
+  "source_locators": {
+    "SCENARIO": ["simulation", ["findings", 4, "content_scope"], "情景对照"],
+    "SCENARIO-ISSUE": ["simulation", ["sources", "SCENARIOMIP", "version"], "10.5194/gmd-9-3461-2016"],
+    "NEURAL-BASELINE": ["simulation", ["findings", 3, "author_stability_case", "experiment"], "AMIP-like historical 40-year experiment"],
+    "NEURAL-STABLE": ["simulation", ["findings", 3, "author_stability_case", "stable_throughout"], 22],
+    "NEURAL-TOTAL": ["simulation", ["findings", 3, "author_stability_case", "total_runs"], 37],
+    "GENCAST-TRAIN": ["roles", ["cases", 0, "values", "training_family", 0], "1979–2018"],
+    "GENCAST-TEST": ["roles", ["cases", 0, "values", "test_window", 0], 2019],
+    "GENCAST-ANALYSIS": ["roles", ["cases", 0, "values", "evaluation_reference", 0], "HRES-fc0"],
+    "OISST-DATE": ["geographic", ["noaa_oisst", "daily_file", "encoded_date"], "2021-01-01"],
+    "OISST-METHOD": ["geographic", ["noaa_oisst", "scientific_role"], "Gridded physical environmental estimate"],
+    "OISST-BYTES": ["geographic", ["noaa_oisst", "daily_file", "verified_payload_digest"], null],
+    "SALISH-INPUT": ["geographic", ["salish", "temperature_input"], "NOAA CoralTemp v3.1"],
+    "SALISH-PAIR": ["geographic", ["salish", "paired_values_or_causal_recovery_verified"], false],
+    "SALISH-VERSION": ["geographic", ["salish", "archive_doi"], "10.5281/zenodo.14537845"],
+    "GEDI-OUTPUT": ["biosphere", ["cases", "GEDI_L4B", "scientific_unit"], "模型统计推断及均值标准误"],
+    "GEDI-WINDOW-2": ["biosphere", ["cases", "GEDI_L4B", "versions", "2", "observation_period"], "2019-04-18/2021-08-04"],
+    "GEDI-WINDOW-21": ["biosphere", ["cases", "GEDI_L4B", "versions", "2.1", "observation_period"], "2019-04-18/2023-03-16"]
+  },
+  "role_requirements": {
+    "conditional_projection": ["同问题下比较的情景与基准", "模型及输入发行", "假设适用期、运行成员与目标输出", "独立评价及角色"],
+    "historical_process_simulation": ["历史基准、模型与输入版次", "运行粒度和稳定性定义", "实际成功、失败与无记录的分母", "与原观察的可追溯对照"],
+    "conditional_forecast": ["模型和输入数据版次", "初始化、信息可得时点与目标有效期", "提前量和撇开开发的测试窗口", "评价参照生成方式及来源依赖"],
+    "interpolated_analysis": ["产品发布、方法角色及数据日期", "分发记录和实际文件完整性", "输入覆盖及原始观测关系"],
+    "observed_series_with_estimated_input": ["每个组件的科学身份、时期和上游版本", "实际同站同窗配对及遗漏", "有范围的分析结果"],
+    "derived_spatial_estimate": ["抽样来源和估算层发布", "支持域、原始观测窗口", "同版估计与不确定性组件", "独立观测配对"]
+  },
+  "evidentiary_use": {
+    "conditional_projection": "design_only",
+    "historical_process_simulation": "derived_only",
+    "conditional_forecast": "derived_only",
+    "interpolated_analysis": "derived_only",
+    "observed_series_with_estimated_input": "components_require_separate_review",
+    "derived_spatial_estimate": "derived_only"
+  },
+  "cases": [
+    {
+      "id": "R01", "role": "conditional_projection", "name": "CMIP6 ScenarioMIP 已发表设计",
+      "release_or_publication": "10.5194/gmd-9-3461-2016",
+      "documented_baseline": "设计允许比较有明示外部假设的基准与替代情景。",
+      "time_roles": {"predicted_window": null, "evaluation_window": null, "documented_duration_years": null},
+      "input_or_upstream": null,
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "假设条件下的情景输出类型，由实际运行发行确定。",
+      "evidence": ["SCENARIO", "SCENARIO-ISSUE"],
+      "missing": "设计原文没有本批可定位的具体运行、基准成员、独立验证或已发出无条件预测。"
+    },
+    {
+      "id": "R02", "role": "historical_process_simulation", "name": "NeuralGCM 已报告历史条件模拟",
+      "release_or_publication": "arXiv:2311.07222v3",
+      "documented_baseline": "作者指定的 AMIP-like 历史条件试验。",
+      "time_roles": {"predicted_window": null, "evaluation_window": null, "documented_duration_years": 40},
+      "input_or_upstream": "作者说明指定海面输入的历史设置；实际同版输入清单待证。",
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "历史模拟的稳定性统计为作者报告的 22/37 次运行全程稳定。",
+      "evidence": ["NEURAL-BASELINE", "NEURAL-STABLE", "NEURAL-TOTAL"],
+      "missing": "保留原 37 次运行分母；其余运行的逐次完成、失败及崩溃等状态不能由 22/37 分解。"
+    },
+    {
+      "id": "R03", "role": "conditional_forecast", "name": "GenCast 集合天气预测",
+      "release_or_publication": "10.1038/s41586-024-08252-9",
+      "documented_baseline": "作者报告相对对应分析参考的预测评价。",
+      "time_roles": {"predicted_window": null, "evaluation_window": 2019, "documented_duration_years": null},
+      "input_or_upstream": "作者披露 ERA5 再分析，冻结选择后用 1979–2018 年重训。评估参照有 ERA5 与 HRES-fc0，来源族分别保全。",
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "给定条件的天气集合轨迹。",
+      "evidence": ["GENCAST-TRAIN", "GENCAST-TEST", "GENCAST-ANALYSIS"],
+      "missing": "2019 为测试年，未知当前项目可复用运行的初始化、提前量、目标窗、数据实际可得时间及独立参照。"
+    },
+    {
+      "id": "R04", "role": "interpolated_analysis", "name": "NOAA OISST 2.1 日网格海表温度",
+      "release_or_publication": "10.25921/RE9P-PT57",
+      "documented_baseline": null,
+      "time_roles": {"analysis_date": "2021-01-01", "predicted_window": null, "evaluation_window": null, "documented_duration_years": null},
+      "input_or_upstream": "公开产品说明的插值日网格，HEAD 对应精确日期分片。",
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "插值物理状态估计，可作为另立研究的环境输入。",
+      "evidence": ["OISST-DATE", "OISST-METHOD", "OISST-BYTES"],
+      "missing": "分片日期和分发头可定位，文件内容、实际摘要和正式用途未核；分片日期不填为预测期。"
+    },
+    {
+      "id": "R05", "role": "observed_series_with_estimated_input", "name": "Salish 自然海藻冠层观察归档",
+      "release_or_publication": "10.5281/zenodo.14537845",
+      "documented_baseline": null,
+      "time_roles": {"predicted_window": null, "evaluation_window": null, "documented_duration_years": null},
+      "input_or_upstream": "作者明确物理温度使用 NOAA CoralTemp v3.1；同发行另有冠层及床面积观察组件。",
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "温度指标及自然观察的研究关联，由原论文讨论。",
+      "evidence": ["SALISH-INPUT", "SALISH-PAIR", "SALISH-VERSION", "OISST-METHOD"],
+      "missing": "同包仅说明文件归档，未证逐单位配对、实际脚本提交或因果。OISST 不能填为该研究输入。"
+    },
+    {
+      "id": "R06", "role": "derived_spatial_estimate", "name": "GEDI L4B 地上生物量密度统计估计",
+      "release_or_publication": "10.3334/ORNLDAAC/2299",
+      "documented_baseline": null,
+      "time_roles": {"input_observation_windows": ["2019-04-18/2021-08-04", "2019-04-18/2023-03-16"], "predicted_window": null, "evaluation_window": null, "documented_duration_years": null},
+      "input_or_upstream": "抽样观测和 L4A 模型输入的来源角色。",
+      "actual_run_binding": null, "verified_independent_reference": null,
+      "derived_result": "网格密度估计和均值标准误两个统计组件。",
+      "evidence": ["GEDI-OUTPUT", "GEDI-WINDOW-2", "GEDI-WINDOW-21"],
+      "missing": "两个版本的输入观察期起点相同、截止日不同。产品差分、碳通量、样本级独立参照和载荷完整性均另核。"
+    }
+  ],
+  "existing_candidate_requirements": {
+    "DREQ-0242": "保留生态过程观测与模型情景不同观察单位，正式拆分待既有候选审查。",
+    "DREQ-0534": "模拟预测与独立观测对照仅在实际配对和独立参考证据后再审准入。"
+  },
+  "scoped_counts": {"new_network_requests": 0, "scientific_payloads_read": 0, "actual_model_executions": 0, "formal_admissions": 0}
+}

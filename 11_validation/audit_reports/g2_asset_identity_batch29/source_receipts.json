@@ -1,0 +1,811 @@
+{
+  "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "research_payload_requests": 0,
+  "station_coordinate_records_retained": 0,
+  "sources": [
+    {
+      "id": "SEA_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/5482547",
+      "retrieved_utc": "2026-12-10T21:04:48.851497+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "12096",
+        "ETag": "\"9\""
+      },
+      "metadata_bytes": 12096,
+      "metadata_sha256": "f2bed59abfec41ad5f24adbded867a1e751d8e67dbb7a84de48819a108ca39af",
+      "observed": {
+        "doi": "10.5281/zenodo.5482547",
+        "concept_doi": "10.5281/zenodo.4133802",
+        "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+        "version": "2021.04.03",
+        "issued": "2021-07-07",
+        "license": "cc-by-4.0",
+        "inventory": [
+          {
+            "name": "SeaFlux_v2021.04_fgco2_all_winds_products.nc",
+            "size_bytes": 1512922026,
+            "archive_md5": "md5:91d68a18f267efc7d9503b60d683f166",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_all_winds_products.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_solWeis74_1982-2020.nc",
+            "size_bytes": 53439226,
+            "archive_md5": "md5:a9b08ded49839735ede0db9b9f547b9c",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_solWeis74_1982-2020.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_pco2atm_1982-2020.nc",
+            "size_bytes": 45684597,
+            "archive_md5": "md5:e24138c8f17eaa02eaccc1638c535e22",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_pco2atm_1982-2020.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc",
+            "size_bytes": 308980971,
+            "archive_md5": "md5:c2907cd28da6faf44c2488f72c952029",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_fgco2_global.nc",
+            "size_bytes": 55832,
+            "archive_md5": "md5:16a773bf5e936be7f9c77bb6f6602fab",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_global.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_ice_1982-2020.nc",
+            "size_bytes": 9478831,
+            "archive_md5": "md5:5c74513bacac131fff15697241fda779",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_ice_1982-2020.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_area_ocean.nc",
+            "size_bytes": 273527,
+            "archive_md5": "md5:14a6e19bb02079578dc4543bbe82848b",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_area_ocean.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc",
+            "size_bytes": 215151856,
+            "archive_md5": "md5:8e336ba5ad98f0616a83a5048b914d4a",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc/content"
+          },
+          {
+            "name": "SeaFlux_v2021.04_spco2_filler_1990-2019.nc",
+            "size_bytes": 93329066,
+            "archive_md5": "md5:4f077dd19dd1b14935960080ec66a97c",
+            "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_spco2_filler_1990-2019.nc/content"
+          }
+        ],
+        "authors_public_anchors": [
+          "Fluxes calculated using the standardized approach",
+          "globally integrated sea-air CO2 fluxes",
+          "the sea-air CO2 flux for all spCO2 products",
+          "spco2_SOCOM_unfilled",
+          "downloaded from various sources"
+        ]
+      }
+    },
+    {
+      "id": "SEA_NATIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/records/5482547",
+      "retrieved_utc": "2026-12-10T21:04:48.852082+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "163092"
+      },
+      "metadata_bytes": 163092,
+      "metadata_sha256": "1840a92453440ad748410bcbfb03420180e9b78d785d01c04e068b06e8b58f74",
+      "observed": {
+        "publication_label": "Published July 7, 2021 | Version 2021.04.03",
+        "version": "2021.04.03"
+      }
+    },
+    {
+      "id": "SEA_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/5482547/versions",
+      "retrieved_utc": "2026-12-10T21:04:48.852770+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "110082"
+      },
+      "metadata_bytes": 110082,
+      "metadata_sha256": "73f3725ace130db3056d60713dfd35d060382fcda8a6d5bc2d1909c4f684d669",
+      "observed": {
+        "series": [
+          {
+            "doi": "10.5281/zenodo.8280457",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux v2023: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2023.02",
+            "issued": "2023-06-30",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.8099928",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux v2023: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2023.01",
+            "issued": "2023-06-30",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.5482547",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04.03",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.5148795",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04.03",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.5148532",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04.02",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.5148460",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux data set: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.5078404",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: Air-sea CO2 fluxes for surface pCO2 data products using a standardised approach",
+            "version": "2021.03",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.4664653",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux data set: Air-sea CO2 fluxes for surface pCO2 data products using a standardised approach",
+            "version": "2021.01b",
+            "issued": "2021-04-06",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.4430469",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux data set: Air-sea CO2 fluxes for surface pCO2 data products using a standardised approach",
+            "version": "2021.01",
+            "issued": "2021-01-10",
+            "license": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.4279384",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "Air-sea CO2 fluxes for surface pCO2 data products using standardised approach",
+            "version": null,
+            "issued": "2020-11-18",
+            "license": null
+          },
+          {
+            "doi": "10.5281/zenodo.4133803",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "Air-sea CO2 fluxes for surface pCO2 data products using standardised approach",
+            "version": null,
+            "issued": "2020-10-26",
+            "license": null
+          }
+        ],
+        "same_label_releases": [
+          {
+            "doi": "10.5281/zenodo.5482547",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04.03",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0",
+            "inventory": [
+              {
+                "name": "SeaFlux_v2021.04_fgco2_all_winds_products.nc",
+                "size_bytes": 1512922026,
+                "archive_md5": "md5:91d68a18f267efc7d9503b60d683f166",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_all_winds_products.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_solWeis74_1982-2020.nc",
+                "size_bytes": 53439226,
+                "archive_md5": "md5:a9b08ded49839735ede0db9b9f547b9c",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_solWeis74_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_pco2atm_1982-2020.nc",
+                "size_bytes": 45684597,
+                "archive_md5": "md5:e24138c8f17eaa02eaccc1638c535e22",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_pco2atm_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc",
+                "size_bytes": 308980971,
+                "archive_md5": "md5:c2907cd28da6faf44c2488f72c952029",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_fgco2_global.nc",
+                "size_bytes": 55832,
+                "archive_md5": "md5:16a773bf5e936be7f9c77bb6f6602fab",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_global.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_ice_1982-2020.nc",
+                "size_bytes": 9478831,
+                "archive_md5": "md5:5c74513bacac131fff15697241fda779",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_ice_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_area_ocean.nc",
+                "size_bytes": 273527,
+                "archive_md5": "md5:14a6e19bb02079578dc4543bbe82848b",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_area_ocean.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc",
+                "size_bytes": 215151856,
+                "archive_md5": "md5:8e336ba5ad98f0616a83a5048b914d4a",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_spco2_filler_1990-2019.nc",
+                "size_bytes": 93329066,
+                "archive_md5": "md5:4f077dd19dd1b14935960080ec66a97c",
+                "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_spco2_filler_1990-2019.nc/content"
+              }
+            ]
+          },
+          {
+            "doi": "10.5281/zenodo.5148795",
+            "concept_doi": "10.5281/zenodo.4133802",
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach",
+            "version": "2021.04.03",
+            "issued": "2021-07-07",
+            "license": "cc-by-4.0",
+            "inventory": [
+              {
+                "name": "SeaFlux_v2021.04_pco2atm_1982-2020.nc",
+                "size_bytes": 45684597,
+                "archive_md5": "md5:e24138c8f17eaa02eaccc1638c535e22",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_pco2atm_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_fgco2_all_winds_products.nc",
+                "size_bytes": 1512921759,
+                "archive_md5": "md5:42531c59633f5389dcac97cb7ed24a75",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_fgco2_all_winds_products.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_ice_1982-2020.nc",
+                "size_bytes": 9478831,
+                "archive_md5": "md5:5c74513bacac131fff15697241fda779",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_ice_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc",
+                "size_bytes": 215151856,
+                "archive_md5": "md5:8e336ba5ad98f0616a83a5048b914d4a",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_solWeis74_1982-2020.nc",
+                "size_bytes": 53439226,
+                "archive_md5": "md5:a9b08ded49839735ede0db9b9f547b9c",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_solWeis74_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_area_ocean.nc",
+                "size_bytes": 273527,
+                "archive_md5": "md5:14a6e19bb02079578dc4543bbe82848b",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_area_ocean.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc",
+                "size_bytes": 308980971,
+                "archive_md5": "md5:c2907cd28da6faf44c2488f72c952029",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_kw_quadratic_scaled_1982-2020.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_spco2_filler_1990-2019.nc",
+                "size_bytes": 93329066,
+                "archive_md5": "md5:4f077dd19dd1b14935960080ec66a97c",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_spco2_filler_1990-2019.nc/content"
+              },
+              {
+                "name": "SeaFlux_v2021.04_fgco2_global.nc",
+                "size_bytes": 55832,
+                "archive_md5": "md5:16a773bf5e936be7f9c77bb6f6602fab",
+                "url": "https://zenodo.org/api/records/5148795/files/SeaFlux_v2021.04_fgco2_global.nc/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "SEA_RELEASE_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "retrieved_utc": "2026-12-10T21:04:48.853218+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"16cb38bea4f0da5bbff62ecbd95d0c00\""
+      },
+      "metadata_bytes": 16752,
+      "metadata_sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59",
+      "observed": {
+        "doi": "10.5281/zenodo.5482547",
+        "titles": [
+          {
+            "title": "SeaFlux: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach"
+          }
+        ],
+        "version": "2021.04.03",
+        "url": "https://zenodo.org/record/5482547",
+        "dates": [
+          {
+            "date": "2021-07-07",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.5194/essd-2021-16",
+            "resourceTypeGeneral": "JournalArticle",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.4133802",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "SEA_CONCEPT_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.4133802",
+      "retrieved_utc": "2026-12-10T21:04:48.853791+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"c3235cfe6d4f97a90cc5f2911f8296b8\""
+      },
+      "metadata_bytes": 27136,
+      "metadata_sha256": "c3235cfe6d4f97a90cc5f2911f8296b87fe2e03b5f1721f26fa4161c8892afa9",
+      "observed": {
+        "doi": "10.5281/zenodo.4133802",
+        "titles": [
+          {
+            "title": "SeaFlux v2023: harmonised sea-air CO2 fluxes from surface pCO2 data products using a standardised approach"
+          }
+        ],
+        "version": "2023.02",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.4133802",
+        "dates": [
+          {
+            "date": "2023-06-30",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.5194/essd-13-4693-2021",
+            "resourceTypeGeneral": "JournalArticle",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.8099928",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.4133803",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5148532",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5148460",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.4279384",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5078404",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5148795",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.4664653",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.8280457",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.4430469",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5482547",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "SEA_ARTICLE_DOI",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.5194/essd-13-4693-2021",
+      "retrieved_utc": "2026-12-10T21:04:48.855022+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 35498,
+      "metadata_sha256": "8689a338137dd48b9c8988e663cb7ef63562e9bd9f035b9a4982775f4dc761cb",
+      "observed": {
+        "DOI": "10.5194/essd-13-4693-2021",
+        "title": [
+          "SeaFlux: harmonization of air–sea CO\n                    <sub>2</sub>\n                    fluxes from surface\n                    <i>p</i>\n                    CO\n                    <sub>2</sub>\n                    data products using a standardized approach"
+        ],
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              10,
+              15
+            ]
+          ]
+        },
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16",
+              "asserted-by": "object"
+            }
+          ],
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC1",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC1",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC2",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC2",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC3",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC3",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC2",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC3",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-RC1",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC3",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC1",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5194/essd-2021-16-AC2",
+              "asserted-by": "object"
+            }
+          ],
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "10.5281/zenodo.5482547",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1175/1520-0442(2002)015<1609:AIISAS>2.0.CO;2",
+              "asserted-by": "subject"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SEA_AUTHOR_RECORD",
+      "method": "GET",
+      "url": "https://essd.copernicus.org/articles/13/4693/2021/",
+      "retrieved_utc": "2026-12-10T21:04:48.858983+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html"
+      },
+      "metadata_bytes": 328034,
+      "metadata_sha256": "ea2b370a3960e2573815c1f6b725c0160e9bc6efb375013f44820498c1414173",
+      "observed": {
+        "author_archive_link_seen": true
+      }
+    },
+    {
+      "id": "NOAA_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.7289/V53F4MVP",
+      "retrieved_utc": "2026-12-10T21:04:48.863242+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"0d88945e2a4546d45c84a5ae83419e01\""
+      },
+      "metadata_bytes": 13053,
+      "metadata_sha256": "0d88945e2a4546d45c84a5ae83419e0157be6215ebae4d49c649a429e7393ce7",
+      "observed": {
+        "doi": "10.7289/v53f4mvp",
+        "titles": [
+          {
+            "title": "NCEI ocean heat content, temperature anomalies, salinity anomalies, thermosteric sea level anomalies, halosteric sea level anomalies, and total steric sea level anomalies from 1955 to present calculated from in situ oceanographic subsurface profile data (NCEI Accession 0164586)"
+          }
+        ],
+        "version": null,
+        "url": "https://www.ncei.noaa.gov/archive/accession/0164586",
+        "dates": [],
+        "rightsList": [],
+        "relatedIdentifiers": [],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "NOAA_OWNER",
+      "method": "GET",
+      "url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.nodc:0164586/html",
+      "retrieved_utc": "2026-12-10T21:04:49.160058+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8"
+      },
+      "metadata_bytes": 113329,
+      "metadata_sha256": "3298643e291e71c0048b10c12a7b75643b04e9917c73f13efba89dece6b7045a",
+      "observed": {
+        "anchors": [
+          "calculated from in situ oceanographic subsurface profile data",
+          "Use Constraints Cite as",
+          "[indicate subset used]",
+          "Accessed [date]",
+          "Use liability: NOAA and NCEI cannot provide any warranty"
+        ],
+        "official_https_directory_link": true
+      }
+    },
+    {
+      "id": "NOAA_LANDING",
+      "method": "GET",
+      "url": "https://www.ncei.noaa.gov/archive/accession/0164586",
+      "retrieved_utc": "2026-12-10T21:04:49.163877+00:00",
+      "status": 301,
+      "redirect_target_host_and_path": [
+        "www.ncei.noaa.gov",
+        "/access/metadata/landing-page/bin/iso"
+      ]
+    },
+    {
+      "id": "NOAA_ROOT_INDEX",
+      "method": "GET",
+      "url": "https://www.ncei.noaa.gov/data/oceans/ncei/archive/data/0164586/",
+      "retrieved_utc": "2026-12-10T21:04:49.217662+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8"
+      },
+      "metadata_bytes": 2416,
+      "metadata_sha256": "3885be9124e03c6c4adaae085362cded539bdc37ae430442dd6a1099ad1c4ae0",
+      "observed": {
+        "derived_path_present": true
+      }
+    },
+    {
+      "id": "NOAA_DERIVED_INDEX",
+      "method": "GET",
+      "url": "https://www.ncei.noaa.gov/data/oceans/ncei/archive/data/0164586/derived/",
+      "retrieved_utc": "2026-12-10T21:04:49.430945+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8"
+      },
+      "metadata_bytes": 12776,
+      "metadata_sha256": "0338bea5d221ea3258c1cda969e33464c19ba4349c58c47438386794aad1a3ec",
+      "observed": {
+        "selected_filenames": [
+          "heat_content_anomaly_0-2000_yearly.nc",
+          "mean_temperature_anomaly_0-2000_yearly.nc"
+        ]
+      }
+    },
+    {
+      "id": "SEA_GLOBAL_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_global.nc/content",
+      "retrieved_utc": "2026-12-10T21:04:49.563031+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "55832",
+        "Content-Disposition": "attachment; filename=SeaFlux_v2021.04_fgco2_global.nc",
+        "Last-Modified": "Thu, 23 Apr 2026 16:37:40 GMT"
+      }
+    },
+    {
+      "id": "SEA_GRID_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_fgco2_all_winds_products.nc/content",
+      "retrieved_utc": "2026-12-10T21:04:49.647763+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "1512922026",
+        "Content-Disposition": "attachment; filename=SeaFlux_v2021.04_fgco2_all_winds_products.nc",
+        "Last-Modified": "Fri, 30 Jan 2026 04:46:18 GMT"
+      }
+    },
+    {
+      "id": "SEA_STATE_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/5482547/files/SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc/content",
+      "retrieved_utc": "2026-12-10T21:04:49.676688+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "215151856",
+        "Content-Disposition": "attachment; filename=SeaFlux_v2021.04_spco2_SOCOM_unfilled_1982-2019.nc",
+        "Last-Modified": "Sat, 18 Jul 2026 23:21:42 GMT"
+      }
+    },
+    {
+      "id": "NOAA_HEAT_HEAD",
+      "method": "HEAD",
+      "url": "https://www.ncei.noaa.gov/data/oceans/ncei/archive/data/0164586/derived/heat_content_anomaly_0-2000_yearly.nc",
+      "retrieved_utc": "2026-12-10T21:04:49.912566+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/x-netcdf",
+        "Content-Length": "5752131",
+        "Last-Modified": "Tue, 13 Jan 2026 13:24:17 GMT",
+        "ETag": "\"57c543-64844e892aa59\""
+      }
+    },
+    {
+      "id": "NOAA_TEMPERATURE_HEAD",
+      "method": "HEAD",
+      "url": "https://www.ncei.noaa.gov/data/oceans/ncei/archive/data/0164586/derived/mean_temperature_anomaly_0-2000_yearly.nc",
+      "retrieved_utc": "2026-12-10T21:04:50.038236+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/x-netcdf",
+        "Content-Length": "5752282",
+        "Last-Modified": "Tue, 13 Jan 2026 13:36:09 GMT",
+        "ETag": "\"57c5da-648451300a6eb\""
+      }
+    }
+  ]
+}

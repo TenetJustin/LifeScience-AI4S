@@ -1,0 +1,82 @@
+{
+  "result": "passed_independent_bounded_event_linked_individual_count_assessment",
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "dreq": "DREQ-0234",
+  "mapping_row": 90,
+  "official_normative_responses": 3,
+  "locked_prior_evidence": 6,
+  "scientific_reviewer_dispositions": {
+    "support": [
+      "release_event_occurrence_scope",
+      "source_declared_individual_count",
+      "independent_scientific_observation_unit",
+      "row90_shared_assemblage_core"
+    ],
+    "hold": [
+      "actual_release_schema_and_completion",
+      "event_taxon_rollup",
+      "negative_scope_denominator",
+      "matrix_and_temporal_comparability"
+    ],
+    "exclude": [
+      "occurrence_or_subtype_without_assemblage",
+      "non_count_or_separate_trends",
+      "automatic_mapping_or_interaction"
+    ]
+  },
+  "scientifically_separable_from_cross_event_matrix": true,
+  "row90_conditional_common_assemblage_scope_supported": true,
+  "release_specific_matrix_and_missingness_verified": false,
+  "fixtures": {
+    "published_group_of_individuals_in_single_row": {
+      "row_or_scope": "support_row90_common_assembly_scope",
+      "individual_count": "support_occurrence_individual_count"
+    },
+    "one_taxon_in_documented_multitaxon_frame": {
+      "row_or_scope": "support_row90_common_assembly_scope",
+      "individual_count": "support_occurrence_individual_count"
+    },
+    "single_species_scope_only": {
+      "row_or_scope": "exclude_row90_assembly_only",
+      "individual_count": "support_occurrence_individual_count"
+    },
+    "same_site_no_event_key": {
+      "row_or_scope": "hold_event_identity",
+      "individual_count": "hold_direct_count"
+    },
+    "quantity_without_individual_unit": {
+      "row_or_scope": "hold_count_unit",
+      "individual_count": "hold_direct_count"
+    },
+    "density_or_modeled_value": {
+      "row_or_scope": "exclude_direct_count_and_row90_basis",
+      "individual_count": "exclude_direct_count"
+    },
+    "repeated_same_taxon_rows_unknown_disjointness": {
+      "row_or_scope": "hold_event_taxon_rollup",
+      "individual_count": "support_occurrence_individual_count"
+    },
+    "published_disjoint_aggregate_rule": {
+      "row_or_scope": "support_row90_common_assembly_scope",
+      "individual_count": "support_occurrence_individual_count"
+    },
+    "supersession_unknown_at_occurrence": {
+      "row_or_scope": "hold_record_or_taxon_identity",
+      "individual_count": "hold_direct_count"
+    },
+    "cancelled_or_unknown_event": {
+      "row_or_scope": "hold_event_completion",
+      "individual_count": "hold_direct_count"
+    },
+    "taxon_identity_unresolved": {
+      "row_or_scope": "hold_record_or_taxon_identity",
+      "individual_count": "hold_direct_count"
+    },
+    "unresolved_release": {
+      "row_or_scope": "hold_release_identity",
+      "individual_count": "hold_direct_count"
+    }
+  },
+  "formal_admissions": 0,
+  "g2": "open"
+}

@@ -1,0 +1,208 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "mapping_row": 136,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 136,
+    "a": "A07.10.03",
+    "e": "E03.03.03.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "服务使用、可及性和健康结局；无科学健康问题行政数据另编。",
+    "source_comment": 7588314363,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "医疗服务可及性、质量、使用和健康结局。",
+        "candidate_inclusion": "医疗服务可及性、质量、使用和健康结局。",
+        "candidate_exclusion": "自然生理、药物机制和行政管理本身。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A07.10",
+        "A07",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "医疗服务可及性、质量、使用和健康结局。",
+        "candidate_inclusion": "医疗服务可及性、质量、使用和健康结局。",
+        "candidate_exclusion": "专病科学机制，工具性能和通用构件工程。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E03.03.03",
+        "E03.03",
+        "E03",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "NHS_HES_INPATIENT_ACTIVITY_2023_24",
+      "role": "service_activity_statistical_release",
+      "identity": "NHS England Hospital Admitted Patient Care Activity, 2023-24",
+      "release_label": "2023–24",
+      "stable_doi": null,
+      "date": "2024-09-26",
+      "output_unit": "episodes_not_unique_patients",
+      "paths": [
+        "A07.10.03",
+        "E03.03.03.03"
+      ],
+      "source_ids": [
+        "NHS_APC_ACT_2023_24",
+        "NHS_APC_METHOD"
+      ],
+      "fixed_publication": true,
+      "verified_service_effect": false,
+      "limit": "服务利用汇总可支持局部候选。行政底层不是禁止理由；患者人数、住民发病率及医疗效果均未由事件计数直接核证。"
+    },
+    {
+      "id": "NHIS_FAMILY_UNMET_COST_2013_2018",
+      "role": "fixed_family_access_survey_aggregation",
+      "identity": "NHIS QuickStats families not getting needed care due to cost",
+      "release_label": "2013 and 2018 survey years",
+      "stable_doi": "10.15585/mmwr.mm6923a4",
+      "date": "2020-06-12",
+      "output_unit": "family_survey_response",
+      "paths": [
+        "A07.10.03",
+        "E03.03.03.03"
+      ],
+      "source_ids": [
+        "NCHS_FAMILY_ACCESS_2013_2018_PUBLISHER",
+        "NCHS_FAMILY_ACCESS_2013_2018_DOI"
+      ],
+      "fixed_publication": true,
+      "verified_service_effect": false,
+      "limit": "公开聚合的家庭层回答及费用可及性端点存在。未把家庭调查转为个人、服务事件、同一家庭随访或结果因果。"
+    },
+    {
+      "id": "DQS_DELAY_COST_TOPIC",
+      "role": "registered_delay_topic_release_unavailable",
+      "identity": "DQS delayed care due to cost",
+      "stable_doi": "10.15620/nchs/2025ccc36604",
+      "output_unit": null,
+      "paths": [],
+      "source_ids": [
+        "NCHS_DELAYED_CARE_DOI"
+      ],
+      "fixed_publication": false,
+      "verified_service_effect": false,
+      "limit": "登记题名明确成年人延迟。原路径不可达，无固定导出或口径证实。"
+    },
+    {
+      "id": "DQS_NONRECEIPT_COST_TOPIC",
+      "role": "registered_nonreceipt_topic_release_unavailable",
+      "identity": "DQS not getting needed care due to cost",
+      "stable_doi": "10.15620/nchs/2025a8df4bef",
+      "output_unit": null,
+      "paths": [],
+      "source_ids": [
+        "NCHS_UNMET_CARE_DOI"
+      ],
+      "fixed_publication": false,
+      "verified_service_effect": false,
+      "limit": "未获得照护不自动等价于延迟。未将主题登记当成已取固定汇总或与我们已核家庭公布同分母。"
+    },
+    {
+      "id": "ONS_REGISTERED_DEATHS_2023",
+      "role": "population_mortality_event_and_rate_release",
+      "identity": "ONS Deaths registered in England and Wales: 2023",
+      "release_label": "2023",
+      "stable_doi": null,
+      "date": "2024-10-10",
+      "output_unit": "registered_death_population_rate",
+      "paths": [],
+      "source_ids": [
+        "ONS_DEATHS_2023",
+        "ONS_2023_DEATHS_EDITION"
+      ],
+      "fixed_publication": true,
+      "verified_service_effect": false,
+      "limit": "一般人群死亡统计不是服务成效。登记时间与死亡发生时间也应区分。独立死因专题可测试151局部范围，全死因整体不强配。公报日期与版次文件目录页显示日期分别证实。"
+    },
+    {
+      "id": "ONS_AVOIDABLE_MORTALITY_2023",
+      "role": "published_population_indicator_with_health_service_relevance",
+      "identity": "ONS Avoidable mortality in England and Wales: 2023",
+      "release_label": "2023",
+      "stable_doi": null,
+      "date": "2025-04-28",
+      "output_unit": "classified_causes_and_population_rates",
+      "paths": [],
+      "source_ids": [
+        "ONS_AVOIDABLE_MORTALITY_2023",
+        "ONS_2023_AVOIDABLE_EDITION"
+      ],
+      "fixed_publication": true,
+      "verified_service_effect": false,
+      "limit": "标准定义的可治疗/可预防死因归组不是逐次医疗服务结局。政策用途可参见。若另有已链接的服务比较研究，单独审其成效口径。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "EPISODE_COUNTS_SERVICE_USE",
+      "role": "service_episode_counts",
+      "fixed": true,
+      "expected": "row136_use_with_event_denominator"
+    },
+    {
+      "id": "SAME_PATIENT_WITH_SEVERAL_EPISODES",
+      "role": "episodes_without_person_linkage",
+      "fixed": true,
+      "expected": "no_unique_person_or_disease_rate"
+    },
+    {
+      "id": "FAMILY_REPORTED_ACCESS_BARRIER",
+      "role": "family_access_report",
+      "fixed": true,
+      "expected": "row136_access_family_only"
+    },
+    {
+      "id": "DELAYS_AND_NONRECEIPT",
+      "role": "distinct_self_report_outcomes",
+      "fixed": true,
+      "expected": "keep_access_outcomes_distinct"
+    },
+    {
+      "id": "POPULATION_CAUSE_SPECIFIC_COUNT_AND_DENOM",
+      "role": "cause_specific_population_rate",
+      "fixed": true,
+      "expected": "row151_local_population_candidate"
+    },
+    {
+      "id": "AVOIDABLE_MORTALITY_NOT_LINKED_TO_SERVICES",
+      "role": "population_indicator_only",
+      "fixed": true,
+      "expected": "hold_service_effect_ascription"
+    },
+    {
+      "id": "DOCUMENTED_SERVICE_LINKED_OUTCOME",
+      "role": "service_linked_outcomes",
+      "fixed": true,
+      "expected": "row136_outcome_candidate_without_causal_upgrade"
+    },
+    {
+      "id": "ISSUED_DOI_ROUTE_UNAVAILABLE",
+      "role": "family_access_report",
+      "fixed": false,
+      "expected": "hold_specific_release"
+    }
+  ],
+  "open": [
+    "未核实际统计数据、患者层级和去重规则、住民分母原值或一项具体医疗效果。",
+    "DQS 主题 DOI 确认注册与研究对象，目标页访问失败，固定导出及对应参考期留空。",
+    "英国和美国案例只比较统计学单位与科学范围；不作跨国或跨时期数字比较，也不按此认定健康公平性。"
+  ]
+}

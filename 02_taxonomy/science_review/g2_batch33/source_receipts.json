@@ -1,0 +1,159 @@
+{
+  "baseline": "6a01d284fbcc287932370aaa5b96f341f60da774",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "NESTWATCH_SENSORY_PAPER_CANDIDATE",
+      "requested_url": "https://api.crossref.org/works/10.1038/s41586-020-2903-7",
+      "retrieved_utc": "2026-12-10T20:59:56.915982+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1038/s41586-020-2903-7",
+      "bytes": 28334,
+      "sha256": "53a76fd908af5ef7d237a83b2c3b656b06cf86525e77538baa5dff0eb76f9721",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 作者论文书目及原 DOI",
+      "observed": {
+        "doi": "10.1038/s41586-020-2903-7",
+        "scope": "科学论文的标题与数据标题对合，不把论文 DOI 当成独立数据发版。"
+      }
+    },
+    {
+      "id": "FALCHI_ATLAS_DATA_CANDIDATE",
+      "requested_url": "https://api.datacite.org/dois/10.5880/GFZ.1.4.2016.001",
+      "retrieved_utc": "2026-12-10T20:59:56.917066+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5880/GFZ.1.4.2016.001",
+      "bytes": 28434,
+      "sha256": "5adfdb766447b3e6d9d62267180bea59b86a89e21456fa4dde29651ab1a38290",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "GFZ 数据 DOI 的版本、日期字段及直接物理结果",
+      "observed": {
+        "doi": "10.5880/gfz.1.4.2016.001",
+        "version": "1.1",
+        "registry_issued": "2016-01-01",
+        "registry_record_created": "2026-05-29",
+        "registry_record_updated": "2026-10-23",
+        "output_role": "modeled_night_sky_radiance",
+        "scope": "发布者介绍产物为模拟夜空亮度地图，未直接交付生态受体结局。原出版日与后补书目记录日期分别保存。"
+      }
+    },
+    {
+      "id": "FALCHI_ARTICLE",
+      "requested_url": "https://api.crossref.org/works/10.1126/sciadv.1600377",
+      "retrieved_utc": "2026-12-10T20:59:56.917479+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1126/sciadv.1600377",
+      "bytes": 24070,
+      "sha256": "fe13e02f7e8dd5b6efc1e28df1e158d836cc6f4df75e06d8f25ac576de94ca21",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 作者文章标题及单独 DOI",
+      "observed": {
+        "doi": "10.1126/sciadv.1600377",
+        "scope": "研究文章的 DOI 与 GFZ 光环境资料不同，文章题名指认环境主对象。"
+      }
+    },
+    {
+      "id": "NESTWATCH_SENSORY_DRYAD_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5061/dryad.dbrv15dzc",
+      "retrieved_utc": "2026-12-10T21:00:27.698032+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5061/dryad.dbrv15dzc",
+      "bytes": 43274,
+      "sha256": "5fb2845e663387b18448e9ba6b1e83cb02d76939b7e3ecce0d23920384be9f07",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "Dryad 的 DataCite DOI、版本号与作者描述",
+      "observed": {
+        "doi": "10.5061/dryad.dbrv15dzc",
+        "version": "9",
+        "issued": "2020-11-20T00:00:00Z",
+        "source_article_doi": "10.1038/s41586-020-2903-7",
+        "scope": "独立数据归档被作者论文引用，主交付为鸟类观测的繁殖时序等结果与既有声光数据的关联研究。未核行级配对、数值或毒理因果。"
+      }
+    },
+    {
+      "id": "NESTWATCH_SENSORY_DRYAD_NATIVE",
+      "requested_url": "https://datadryad.org/dataset/doi:10.5061/dryad.dbrv15dzc",
+      "retrieved_utc": "2026-12-10T21:00:27.698893+00:00",
+      "http_status": 200,
+      "effective_url": "https://datadryad.org/dataset/doi:10.5061/dryad.dbrv15dzc",
+      "bytes": 58822,
+      "sha256": "acba0c47d5af7f214b6b2060016be1d7565ec467be86449250a6585fbfbea3db",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Dryad 数据归档题名与科学内容说明",
+      "observed": {
+        "doi": "10.5061/dryad.dbrv15dzc",
+        "scope": "发布者归档与作者论文互相指向，未请求载荷及任何具体地点。"
+      }
+    },
+    {
+      "id": "NESTWATCH_SENSORY_NATIVE_PAPER",
+      "requested_url": "https://www.nature.com/articles/s41586-020-2903-7",
+      "retrieved_utc": "2026-12-10T21:00:27.699401+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41586-020-2903-7?error=cookies_not_supported&code=5111b768-e488-498e-875f-9cad9078cc2c",
+      "bytes": 400754,
+      "sha256": "8e4d7b97c0321b043e9d231d6a77da96495cb75e917a5be249ea629b3315cb29",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Nature 题录摘要及 Data Availability",
+      "observed": {
+        "doi": "10.1038/s41586-020-2903-7",
+        "data_doi": "10.5061/dryad.dbrv15dzc",
+        "evidence_role": "paired_citizen_science_and_existing_exposure_data",
+        "scope": "作者明确提出使用已存在的公众科学观测，并配对环境声与夜光资料。题录不验证实际样点配对、操作干预、效应估计或因果。"
+      }
+    },
+    {
+      "id": "FALCHI_ATLAS_NATIVE",
+      "requested_url": "https://dataservices.gfz.de/10.5880/gfz.1.4.2016.001/supplement-to-the-new-world-atlas-of-artificial",
+      "retrieved_utc": "2026-12-10T21:00:27.699893+00:00",
+      "http_status": 200,
+      "effective_url": "https://dataservices.gfz.de/10.5880/gfz.1.4.2016.001/supplement-to-the-new-world-atlas-of-artificial",
+      "bytes": 60471,
+      "sha256": "09ac61ed0aa22cd1f351eef985af31f0c48c50a204b05815b0ab8fb200617653",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "GFZ 数据服务原版说明与标题",
+      "observed": {
+        "doi": "10.5880/gfz.1.4.2016.001",
+        "scope": "发布者确认这一补充档案是物理光环境输出。只查题录，未取得图格。"
+      }
+    },
+    {
+      "id": "NPS_SOUND_MODEL_NATIVE",
+      "requested_url": "https://irma.nps.gov/DataStore/Reference/Profile/2217356",
+      "retrieved_utc": "2026-12-10T21:01:19.952527+00:00",
+      "http_status": 200,
+      "effective_url": "https://irma.nps.gov/DataStore/Reference/Profile/2217356",
+      "bytes": 145497,
+      "sha256": "e4b6b57722f5e99019cdef6243239d2c0c7f3248772764407e500393a1ecfe4e",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "美国国家公园管理局资料页 Reference Profile 2217356",
+      "observed": {
+        "reference_profile": "2217356",
+        "doi": null,
+        "version": null,
+        "output_role": "physical_acoustic_model_description",
+        "scope": "公开项目描述识别声环境空间模型，不是已核的数据切片、生态观测或正式生物结论。"
+      }
+    },
+    {
+      "id": "NPS_SOUND_MODEL_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.57830/2217356",
+      "retrieved_utc": "2026-12-10T21:01:19.953462+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际访问或替代证据",
+      "observed": {
+        "scope": "候选 DOI 的 DataCite 检索返回 404。以作者引用的 NPS Reference Profile 作为描述证据，不主张已找到固定版的噪声数据产品。"
+      }
+    }
+  ]
+}

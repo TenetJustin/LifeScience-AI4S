@@ -1,0 +1,76 @@
+{
+  "scope": "fictional catalogue and documentary evidence tests only",
+  "cases": [
+    {
+      "id": "SYN-01", "kind": "project_registration",
+      "evidence": {"project_review_fixed": true, "absent_verified_link": true, "catalogue_description_present": true},
+      "expected": "project_registration_gap"
+    },
+    {
+      "id": "SYN-02", "kind": "project_registration",
+      "evidence": {"absent_verified_link": true},
+      "expected": "pending"
+    },
+    {
+      "id": "SYN-03", "kind": "public_access",
+      "evidence": {"identified_release": true, "publisher_declares_nonpublic": true},
+      "expected": "documented_nonpublic_component"
+    },
+    {
+      "id": "SYN-04", "kind": "public_access",
+      "evidence": {"identified_release": true, "tested_anonymous_status": 403},
+      "expected": "anonymous_route_restricted"
+    },
+    {
+      "id": "SYN-05", "kind": "public_access",
+      "evidence": {"identified_release": true, "tested_anonymous_status": 404},
+      "expected": "access_location_pending"
+    },
+    {
+      "id": "SYN-06", "kind": "granularity",
+      "evidence": {"identified_release": true, "component_description": true, "required_observation_edges_verified": false},
+      "expected": "granularity_pending"
+    },
+    {
+      "id": "SYN-07", "kind": "version",
+      "evidence": {"historical_supply_documented": true, "historical_release_bound": false, "later_release_available": true},
+      "expected": "historical_version_pending"
+    },
+    {
+      "id": "SYN-08", "kind": "maturity",
+      "evidence": {"predeclared_bounded_scope": true, "reproducible_catalogue_coverage_and_search": false,
+                   "explicit_comparability_and_maturity_criteria": true, "independently_checked_versioned_releases": false,
+                   "documented_empirical_shortfall_and_exceptions": false},
+      "expected": "maturity_evidence_pending"
+    },
+    {
+      "id": "SYN-09", "kind": "maturity",
+      "evidence": {"predeclared_bounded_scope": true, "reproducible_catalogue_coverage_and_search": true,
+                   "explicit_comparability_and_maturity_criteria": true, "independently_checked_versioned_releases": true,
+                   "documented_empirical_shortfall_and_exceptions": true, "assessed_releases": 0,
+                   "matching_mature_releases": 0},
+      "expected": "maturity_evidence_pending"
+    },
+    {
+      "id": "SYN-10", "kind": "maturity",
+      "evidence": {"predeclared_bounded_scope": true, "reproducible_catalogue_coverage_and_search": true,
+                   "explicit_comparability_and_maturity_criteria": true, "independently_checked_versioned_releases": true,
+                   "documented_empirical_shortfall_and_exceptions": true, "assessed_releases": 4,
+                   "matching_mature_releases": 0},
+      "expected": "no_mature_release_in_evaluated_scope"
+    },
+    {
+      "id": "SYN-11", "kind": "maturity",
+      "evidence": {"predeclared_bounded_scope": true, "reproducible_catalogue_coverage_and_search": true,
+                   "explicit_comparability_and_maturity_criteria": true, "independently_checked_versioned_releases": true,
+                   "documented_empirical_shortfall_and_exceptions": true, "assessed_releases": 4,
+                   "matching_mature_releases": 1},
+      "expected": "qualifying_release_in_scope"
+    },
+    {
+      "id": "SYN-12", "kind": "global_absence",
+      "evidence": {"catalogue_search_empty": true, "tested_anonymous_status": 403},
+      "expected": "global_inference_not_supported"
+    }
+  ]
+}

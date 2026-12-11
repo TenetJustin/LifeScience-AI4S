@@ -1,0 +1,268 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "baseline_mapping": {
+    "row": 226,
+    "a": "A00.01.03",
+    "e": "E00.01.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "PO",
+    "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+    "source_comment": 7588315569,
+    "supplemental_comment": 7588419648,
+    "proposed_relation": "overlap_candidate",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+        "candidate_inclusion": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+        "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A00.01",
+        "A00",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+        "candidate_inclusion": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+        "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E00.01",
+        "E00",
+        "E-ROOT"
+      ]
+    }
+  },
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "cases": [
+    {
+      "id": "IPBES_NEXUS_V5",
+      "role": "joint_evidence_synthesis_report",
+      "identity": "IPBES Nexus Assessment: Summary for Policymakers",
+      "version": {
+        "doi": "10.5281/zenodo.15673657",
+        "version": "v5",
+        "issued": "2025-06-16"
+      },
+      "other_versions": [
+        {
+          "doi": "10.5281/zenodo.13850290",
+          "version": "v1",
+          "issued": "2024-12-16"
+        }
+      ],
+      "concept_doi": "10.5281/zenodo.13850289",
+      "sources": [
+        "IPBES_VERSION_NATIVE",
+        "IPBES_PREVIOUS_NATIVE",
+        "IPBES_SPECIFIC",
+        "IPBES_CONCEPT"
+      ],
+      "disposition": "interdisciplinary_scope_confirmed_track_adjudication_pending",
+      "track_scope": {
+        "A": {
+          "candidate_roles": {
+            "A06": "生物多样性及有直接生物作用的水与生态关系",
+            "A07": "健康若能定位为人类健康结果",
+            "A08": "食品相关结论若落在农业生产与资源",
+            "A14": "食品相关结论若落在食品性质"
+          },
+          "verified_qualifying_roots": null,
+          "conclusion_evidence_trace": null,
+          "division_recovery_result": null
+        },
+        "E": {
+          "candidate_roles": {
+            "E02": "生物多样性及有直接生物作用的水与生态关系",
+            "E03": "健康若能定位为人类健康结果",
+            "E04": "食品相关结论若落在农业与食品科学"
+          },
+          "verified_qualifying_roots": null,
+          "conclusion_evidence_trace": null,
+          "division_recovery_result": null
+        }
+      },
+      "limit": "联合覆盖主题与具体报告已核。需在报告正文逐条定位综合结论、证据与适用范围，分轨确认涉及科学一级领域，并核查拆分能否重建综合结果。"
+    },
+    {
+      "id": "NAP_DRI_ENERGY",
+      "role": "thematic_expert_consensus_synthesis",
+      "identity": "Dietary Reference Intakes for Energy",
+      "version": {
+        "doi": "10.17226/26818",
+        "year": 2023,
+        "number": null
+      },
+      "sources": [
+        "NAP_DRI_CATALOGUE",
+        "NAP_DRI_DOI"
+      ],
+      "disposition": "specialized_scientific_center",
+      "limit": "固定公开专家报告，为能量参考量提供专业知识。人群跨度与使用不同学科证据的可能性并不能自动证明主内容跨两个一级。"
+    },
+    {
+      "id": "CHINA_CHECKLIST_2023",
+      "role": "specialized_taxonomic_reference",
+      "identity": "Catalogue of Life China 2023 Annual Checklist",
+      "version": {
+        "doi": "10.15468/ae6ush",
+        "version": "1.1"
+      },
+      "separate_registration": {
+        "doi": "10.48580/dfvgk.v34",
+        "version": "2024-02-21"
+      },
+      "sources": [
+        "COL_GBIF_RECORD",
+        "COL_VERSIONED"
+      ],
+      "disposition": "specialized_taxonomic_scope",
+      "limit": "已固定 GBIF 版次与另一仓储的登记。结构化名字和分类关系交付属于物种名录专业范围。不同仓储版本号不可互用。"
+    },
+    {
+      "id": "CENTRAL_INDEX",
+      "role": "bibliographic_index",
+      "identity": "Cochrane Central Register of Controlled Trials (CENTRAL)",
+      "version": null,
+      "sources": [
+        "CENTRAL_OWNER"
+      ],
+      "disposition": "index_role",
+      "limit": "发布者明确数据库的书目索引对象。索引记录不能代替针对这些记录形成的综合科学判断。"
+    },
+    {
+      "id": "OPENBIODIV_GRAPH",
+      "role": "facts_graph_described_by_publication",
+      "identity": "OpenBiodiv Biodiversity Knowledge Graph",
+      "version": null,
+      "evidence_doi": "10.3897/bdj.9.e67671",
+      "sources": [
+        "OPENBIODIV_PUBLISHER"
+      ],
+      "disposition": "facts_graph_neighbor_separate_deliverable",
+      "limit": "与批 17 同一论文仅作第 224 条邻接边界回看。已识别事实图谱交付的主题，不推定某次发行或专家综合结论。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "A_SEPARATES_AGRICULTURE_AND_FOOD",
+      "scope": {
+        "A": [
+          "A08",
+          "A14"
+        ],
+        "E": [
+          "E04"
+        ]
+      },
+      "release_verified": true,
+      "synthesis_deliverable": true,
+      "claims_and_traceable_evidence": true,
+      "restorable_after_split": false,
+      "expected": {
+        "A": true,
+        "E": false
+      }
+    },
+    {
+      "id": "BOTH_TRACKS_JOINT_CONCLUSION",
+      "scope": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "release_verified": true,
+      "synthesis_deliverable": true,
+      "claims_and_traceable_evidence": true,
+      "restorable_after_split": false,
+      "expected": {
+        "A": true,
+        "E": true
+      }
+    },
+    {
+      "id": "CROSS_REFERENCES_RESTORE_CONCLUSION",
+      "scope": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "release_verified": true,
+      "synthesis_deliverable": true,
+      "claims_and_traceable_evidence": true,
+      "restorable_after_split": true,
+      "expected": {
+        "A": false,
+        "E": false
+      }
+    },
+    {
+      "id": "CO_CATALOGUED_MATERIALS",
+      "scope": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "release_verified": true,
+      "synthesis_deliverable": false,
+      "claims_and_traceable_evidence": true,
+      "restorable_after_split": false,
+      "expected": {
+        "A": false,
+        "E": false
+      }
+    },
+    {
+      "id": "CROSS_TOPIC_STATEMENTS_WITHOUT_LOCATORS",
+      "scope": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "release_verified": true,
+      "synthesis_deliverable": true,
+      "claims_and_traceable_evidence": false,
+      "restorable_after_split": false,
+      "expected": {
+        "A": false,
+        "E": false
+      }
+    }
+  ],
+  "unknowns": [
+    "IPBES 的多主题范围支持候选，但缺逐断言证据类型与溯源、分轨一级覆盖及原结构拆分对照。",
+    "尚未核实有具体出版物分别证明两轨同时成立与单轨成立。合成反例不能转为经验验证。",
+    "两个旧节点的专题或主问题排除用语继续保留。是否排除仅覆盖单一级主题的综合，应和同层三个节点的案例联审。"
+  ]
+}

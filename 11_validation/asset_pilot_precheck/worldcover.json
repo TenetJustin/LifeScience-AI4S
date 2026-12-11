@@ -1,0 +1,52 @@
+{
+  "baseline": "caaa3510aca294a5894c30458e582e1252cbe34b",
+  "case_id": "P08A-09",
+  "title": "ESA WorldCover 10 m 2021 v200",
+  "doi": "10.5281/zenodo.7254221",
+  "zenodo_record_id": 7254221,
+  "release": "v200",
+  "reference_year": 2021,
+  "issued": "2022-10-28",
+  "license": "CC-BY-4.0",
+  "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+  "source_obligations": [
+    "按发布者要求署名并引用数据与说明文章",
+    "保留许可证链接并标明修改"
+  ],
+  "previous_receipts": {
+    "path": "11_validation/asset_review_batch2/source_receipts.json",
+    "registry": ["WC-01", "WC-02", "WC-03", "WC-07"],
+    "layer_roles": "WC-05",
+    "object_listing": "WC-04",
+    "object_head": "WC-06"
+  },
+  "object": {
+    "tile": "N00E006",
+    "role": "Map",
+    "key": "v200/2021/map/ESA_WorldCover_10m_2021_v200_N00E006_Map.tif",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N00E006_Map.tif",
+    "header_bytes": 2552807,
+    "header_etag": "\"538b1565852adffcaa05809eadc682e1\"",
+    "expected_crs_from_manual": "EPSG:4326"
+  },
+  "expected_components": {
+    "Map": "model_classification",
+    "InputQuality": "input_quality_metadata",
+    "independent_reference": "external_ground_reference"
+  },
+  "observed_components": {
+    "Map": "header_only",
+    "InputQuality": "documented_only",
+    "independent_reference": "not_identified"
+  },
+  "ground_truth_for_current_candidate": null,
+  "deferred_checks": [
+    {"gate_test":"G3-01","check":"获准后取得固定 TIFF，核对实际字节数、SHA-256 和已冻结分片；同时满足全试点的跨资产取样要求。"},
+    {"gate_test":"G3-03","check":"核对数据本身的来源与衍生关系。地图预测、独立参照和输入质量层始终分别登记。"},
+    {"gate_test":"G3-05","check":"核实 CRS、范围、NoData、类别码和值域，并与手册表 3 和冻结的专业字段口径对照。"},
+    {"gate_test":"G3-06","check":"获准后保存取得日期、实际文件散列、署名文本与转化出处。HTTP 对象头和 ETag 留作来源凭证。"},
+    {"gate_test":"G3-08","check":"先确定独立真值来源及适用区域、时间和标签语义，再复核用途、抽样及泄漏条件。"}
+  ],
+  "payload_fetched": false,
+  "g3_accepted": false
+}

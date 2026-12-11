@@ -1,0 +1,46 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "candidate_version": "m1-draft.1",
+  "status": "review_only",
+  "nodes": {
+    "A07": {
+      "candidate_inclusion": "以人类疾病机制、健康状态、诊疗和康复结果、照护活动及人群健康指标为直接科学交付。按实际对象、结果及观察单位选择专科、服务或人群分支。临床疗效或健康结局可保留具体药物作为输入和出处。",
+      "candidate_exclusion": "一般生命机制、正常整体生理和直接自然行为按其实际内容走相邻学科。以治疗物质本身为主的药学资产走 A13 候选，以工具性能或独立评测任务为主的资产走 A10 候选。动物临床、非人野外观察与环境测量分别按实际对象登记，有人类健康直接结果或明确关系时再按人群健康证据审查。"
+    },
+    "E03": {
+      "candidate_inclusion": "以人类健康与疾病机制、临床诊疗与照护、治疗物质或人群健康为主要成果。直接临床结局、医疗服务和人群分布各保留自己的观察单位和分母。以人类治疗用途为主要交付的药学研究保留 E03.04 候选。",
+      "candidate_exclusion": "无明确人类临床健康问题的一般生命机制和自然功能走 E01 候选；自然种群、群落及环境过程走 E02 候选。研究工具表现、独立基准评测和方法有效性走 E06 候选，通用装置性能或无医学主题的工业制造按实际工程路径复核。资料同时涉及多个角色时以已核实的独立交付或主要科学结果判断。"
+    }
+  },
+  "observed_documents": [
+    {"id":"normal_resting_physiology", "evidence":"FANTASIA-1.0.0", "role":"bounded_public_release_scope", "finding":"正式版本描述筛选健康的研究对象与记录主目的，支持一般正常心肺生理和年龄比较。以研究问题与实际交付判断，健康标签单独不决定归属。"},
+    {"id":"reported_population_estimate", "evidence":"WHO-INFERTILITY-ESTIMATE", "role":"published_population_estimates", "finding":"出版明确以全球与区域不孕患病估计为成果。临床主题参见与人群主要交付分别登记。"},
+    {"id":"drug_classification_reference", "evidence":"WHO-ATC", "role":"authority_context_only", "finding":"ATC 对活性物质分组，提供对象分类参照。A13 与 E03.04 的边界依候选学科及实际药学成果。ATC 分类页面没有患者结果或本项目主分类依据。"},
+    {"id":"standalone_benchmark", "evidence":"MEDMNIST-V2-ORIGINAL", "role":"published_research_benchmark", "finding":"正式论文给出成像基准和用途限制。评估方法成绩与单独发行的临床观测各依实际交付判断。"}
+  ],
+  "inherited": [
+    {"path":"02_taxonomy/science_review/g2_batch37/source_receipts.json", "anchors":["ENDOMETRIOSIS_AUTHOR_ABSTRACT","WHO_PREVALENCE_1990_2021"], "role":"patient_clinical_outcomes_vs_population_estimation"},
+    {"path":"02_taxonomy/science_review/g2_batch35/source_receipts.json", "anchors":["NHS_APC_ACT_2023_24","ONS_DEATHS_2023"], "role":"care_episodes_vs_population_mortality"},
+    {"path":"02_taxonomy/science_review/g2_batch39/verification.json", "anchors":[], "role":"biological_process_and_water_observations_separate_from_human_outcomes"}
+  ],
+  "external_context_codes": [
+    {"id":"OECD-FORD:3.2","label":"Clinical medicine"},
+    {"id":"OECD-FORD:3.3","label":"Health sciences"},
+    {"id":"ANZSRC-FOR:4202","label":"Epidemiology"},
+    {"id":"ANZSRC-FOR:4203","label":"Health services and systems"},
+    {"id":"ANZSRC-FOR:4206","label":"Public health"}
+  ],
+  "hypothetical_cases": [
+    {"id":"direct_specialty_clinical_result","role":"patient_health_outcome","expected":{"A":"A07","E":"E03"}},
+    {"id":"population_prevalence_research","role":"human_population_indicator","expected":{"A":"A07","E":"E03"}},
+    {"id":"actual_human_care_utilization","role":"human_service_output","expected":{"A":"A07","E":"E03"}},
+    {"id":"healthy_normal_function","role":"nonclinical_natural_function","expected":{"A":"A04","E":"E01"}},
+    {"id":"treatment_substance_only","role":"therapeutic_substance_output","expected":{"A":"A13","E":"E03"}},
+    {"id":"method_performance","role":"standalone_method_evaluation","expected":{"A":"A10","E":"E06"}},
+    {"id":"natural_environment_observations_only","role":"ecosystem_measurement","expected":{"A":"A06","E":"E02"}},
+    {"id":"environmental_exposure_linked_to_human_endpoint","role":"human_population_indicator","expected":{"A":"A07","E":"E03"}},
+    {"id":"discordant_mixed_supplement","role":"unknown_or_multiple_primary_outputs","expected":{"A":null,"E":null}},
+    {"id":"clinical_source_title_only","role":"unknown_or_multiple_primary_outputs","expected":{"A":null,"E":null}}
+  ],
+  "limits": {"g2":"open","formal_changes":0,"automatic_conversion":false,"independent_check_of_full_specialty_coverage":false}
+}

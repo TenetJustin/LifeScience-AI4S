@@ -1,0 +1,180 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "mapping": 85,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 85,
+    "a": "A06.02.01",
+    "e": "E02.01.02.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "起源、化石和地质时间生物历史；现代物种静态清查另编。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "生命早期起源、灭绝类群、化石和地质时间中的生物历史。",
+        "candidate_inclusion": "生命早期起源、灭绝类群、化石和地质时间中的生物历史。",
+        "candidate_exclusion": "单属性遗传效应、系统树的纯识别或专项育种生产。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.02",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "生命早期起源、灭绝类群、化石和地质时间中的生物历史。",
+        "candidate_inclusion": "生命早期起源、灭绝类群、化石和地质时间中的生物历史。",
+        "candidate_exclusion": "以人工育种或药物研究为主、图像识别方法的独立成绩。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.01.02",
+        "E02.01",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "NEOGENE_FOSSIL_OCCURRENCES_V1",
+      "role": "age_referenced_fossil_occurrences",
+      "doi": "10.5281/zenodo.24168231",
+      "version": "1.0",
+      "paths": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "source_ids": [
+        "FOSSIL_ARCHIVE_DOI",
+        "FOSSIL_ARCHIVE_NATIVE"
+      ],
+      "limit": "确认具体发表版与化石出现记录；年代窗含估计上下限。未复验标本、年龄约束或从资料推出生命起源。"
+    },
+    {
+      "id": "PANGAEA_FOSSIL_POLLEN_COUNTS",
+      "role": "harmonized_fossil_taxon_counts",
+      "doi": "10.1594/pangaea.898389",
+      "version": null,
+      "paths": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "source_ids": [
+        "POLLEN_COUNTS_DOI"
+      ],
+      "limit": "支持地质时期的群落记录范围。作者公布的是经统一分类口径整理的计数；采集时序与地质年龄尺度分开。"
+    },
+    {
+      "id": "PANGAEA_FOSSIL_POLLEN_PERCENTAGES",
+      "role": "derived_fossil_relative_composition",
+      "doi": "10.1594/pangaea.898397",
+      "version": null,
+      "paths": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "source_ids": [
+        "POLLEN_PERCENTAGES_DOI"
+      ],
+      "limit": "为相对组成另有固定 DOI。科学主题可同，但不能把相对值当绝对计数，也未见足以还原原始值的行级信息。"
+    },
+    {
+      "id": "PANGAEA_POLLEN_DATING",
+      "role": "chronology_only_companion",
+      "doi": "10.1594/pangaea.909360",
+      "version": null,
+      "paths": [],
+      "source_ids": [
+        "POLLEN_DATING_DOI"
+      ],
+      "limit": "同一计划的独立年代支持文件。作为古生物观测的参见，不能依赖共享样本自动获得该归属。"
+    },
+    {
+      "id": "NOAA_TEMPERATURE_12K_ARCHIVE",
+      "role": "paleoclimate_proxy_research_output",
+      "doi": "10.25921/4ry2-g808",
+      "version": null,
+      "paths": [],
+      "source_ids": [
+        "PALEOTEMP_DATA_CANDIDATE",
+        "PALEOTEMP_PAPER"
+      ],
+      "limit": "主交付为气候代用指标。题录所指全新世温度范围不证明古生物出现，也不证明古记录地理范围。"
+    },
+    {
+      "id": "EXTANT_RELATIVES_OCCURRENCE_INPUT",
+      "role": "modern_occurrence_proxy_for_paleo_models",
+      "doi": "10.15468/dd.6c5fkx",
+      "version": null,
+      "paths": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "source_ids": [
+        "MODERN_RELATIVES_DOI"
+      ],
+      "limit": "以现代近缘植物地理出现支持古生物假设。该科学用途不使现代记录变成化石，也未核或引用其具体位置。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FOSSIL_AND_ESTIMATED_AGE_RANGE",
+      "role": "fossil_occurrence",
+      "fixed": true,
+      "expected": "local_paleobiology_candidate"
+    },
+    {
+      "id": "FOSSIL_COUNTS_HARMONIZED",
+      "role": "fossil_counts",
+      "fixed": true,
+      "expected": "local_paleobiology_candidate"
+    },
+    {
+      "id": "PERCENT_NOT_ABSOLUTE_COUNTS",
+      "role": "fossil_relative_values",
+      "fixed": true,
+      "expected": "local_paleobiology_relative_only"
+    },
+    {
+      "id": "DATED_SAMPLES_NO_BIOTIC_RESULT",
+      "role": "chronology_support",
+      "fixed": true,
+      "expected": "independent_chronology_context"
+    },
+    {
+      "id": "COMMON_CORE_WITH_TEMPERATURE_ONLY",
+      "role": "physical_paleoclimate",
+      "fixed": true,
+      "expected": "independent_paleoclimate_context"
+    },
+    {
+      "id": "MODERN_ANALOGUE_FOR_FOSSIL_MODEL",
+      "role": "modern_occurrence",
+      "fixed": true,
+      "expected": "independent_modern_distribution"
+    },
+    {
+      "id": "FOSSIL_NAME_IN_UNVERSIONED_OVERVIEW",
+      "role": "fossil_occurrence",
+      "fixed": false,
+      "expected": "hold_release_unverified"
+    }
+  ],
+  "open": [
+    "未核单条化石和年龄值、样本对照及年代分辨率、古生物模型与输入的实际对应。",
+    "没有能够从本批记录核实生命早期起源的病例；化石出现不直接证明起源及系统树因果。",
+    "近代采集日期、地质年龄及出版日期只按原登记保存，未补推版本或具体地点。"
+  ]
+}

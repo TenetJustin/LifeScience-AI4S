@@ -1,0 +1,212 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "mapping": 91,
+  "issue_neighbor": "S17",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "original_mapping": {
+    "row": 91,
+    "a": "A06.03.03",
+    "e": "E02.02.01.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "物种空间出现、分布范围和生物地理格局。",
+        "candidate_inclusion": "物种空间出现、分布范围和生物地理格局。",
+        "candidate_exclusion": "以专门数据任务评分、经营性资源评估或生态物质通量为主体。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.03",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "物种空间出现、分布范围和生物地理格局。",
+        "candidate_inclusion": "物种空间出现、分布范围和生物地理格局。",
+        "candidate_exclusion": "人群临床终点、产业管理结果、只评估方法的比赛。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.02.01",
+        "E02.02",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "NEON_COUNTS_RELEASE_2025",
+      "role": "fixed_observed_survey_release",
+      "doi": "10.48443/3nka-yg96",
+      "version": "RELEASE-2025",
+      "provenance": "observed_individual_detection",
+      "paths": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "basis": "具体版本的地点评估中，具有真实观察、物种和空间单位。只支持观察到的空间出现组件；整库分析还可支撑丰度或其他主题。",
+      "event_non_detection_verified": false,
+      "source_ids": [
+        "NEON_BIRDS_2025",
+        "NEON_BIRDS_API"
+      ]
+    },
+    {
+      "id": "NEON_GBIF_EVENT_PUBLICATION",
+      "role": "registered_sampling_event_export",
+      "doi": "10.15468/3vd2zk",
+      "version": null,
+      "provenance": "published_event_metadata",
+      "paths": [],
+      "basis": "GBIF 归档身份独立。明示调查事件类型，但未核其行级覆盖及与原 RELEASE-2025 的对应关系。",
+      "event_non_detection_verified": false,
+      "source_ids": [
+        "NEON_GBIF_RECORD",
+        "NEON_GBIF_DOI"
+      ]
+    },
+    {
+      "id": "BBS_2025_RAW",
+      "role": "fixed_historical_count_release",
+      "doi": "10.5066/p14snuv4",
+      "version": null,
+      "release_label": "2025 Release",
+      "published_year": 2025,
+      "provenance": "reported_point_counts",
+      "paths": [],
+      "basis": "原项目直接交付自然鸟类的点计数记录。只有固定事件所属物种的观察组件时才能给出现候选；整库主用途与丰度相邻，本轮未做逐事件的数据核验。",
+      "event_non_detection_verified": false,
+      "source_ids": [
+        "USGS_BBS_DATA_2025"
+      ]
+    },
+    {
+      "id": "BBS_2025_ANALYSIS",
+      "role": "independent_population_analysis",
+      "doi": "10.5066/p13nu2pr",
+      "version": null,
+      "provenance": "estimated_population_change_and_abundance_index",
+      "paths": [
+        "A06.03.01",
+        "E02.02.01.01"
+      ],
+      "basis": "发布描述的主对象为种群趋势和丰度指数。用于研究同一物种不使估计趋势表成为地面出现或未检出资料。",
+      "event_non_detection_verified": false,
+      "source_ids": [
+        "USGS_BBS_ANALYSIS_2025"
+      ]
+    },
+    {
+      "id": "EBIRD_OBSERVATIONAL_EXPORT",
+      "role": "observation_database_identity_only",
+      "doi": "10.15468/aomfnb",
+      "version": null,
+      "provenance": "institutional_occurrence_registration",
+      "paths": [],
+      "basis": "eBird 观测汇编的注册身份可证。未核完整调查清单及展示地图背后的特定发布日期，不能推出未出现。",
+      "event_non_detection_verified": false,
+      "source_ids": [
+        "EBIRD_GBIF_DOI"
+      ]
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "DETECTED_DURING_LOCATED_EVENT",
+      "kind": "survey",
+      "reported": "detected",
+      "surveyed": true,
+      "in_taxonomic_scope": true,
+      "complete_reporting": null,
+      "expected": "observed_presence_candidate"
+    },
+    {
+      "id": "QUALIFIED_REPORTED_NOT_DETECTED",
+      "kind": "survey",
+      "reported": "not_detected",
+      "surveyed": true,
+      "in_taxonomic_scope": true,
+      "complete_reporting": true,
+      "expected": "within_event_non_detection"
+    },
+    {
+      "id": "EMPTY_ROW_WITHOUT_VISIT",
+      "kind": "survey",
+      "reported": null,
+      "surveyed": false,
+      "in_taxonomic_scope": null,
+      "complete_reporting": null,
+      "expected": "not_surveyed"
+    },
+    {
+      "id": "BLANK_WITH_UNCERTAIN_VISIT",
+      "kind": "survey",
+      "reported": null,
+      "surveyed": null,
+      "in_taxonomic_scope": null,
+      "complete_reporting": null,
+      "expected": "survey_coverage_unknown"
+    },
+    {
+      "id": "TARGET_OUTSIDE_SURVEY_SCOPE",
+      "kind": "survey",
+      "reported": "not_detected",
+      "surveyed": true,
+      "in_taxonomic_scope": false,
+      "complete_reporting": true,
+      "expected": "survey_scope_insufficient"
+    },
+    {
+      "id": "EMPTY_ROW_DESPITE_DOCUMENTED_VISIT",
+      "kind": "survey",
+      "reported": null,
+      "surveyed": true,
+      "in_taxonomic_scope": true,
+      "complete_reporting": false,
+      "expected": "not_reported_or_unknown"
+    },
+    {
+      "id": "GAP_PREDICTION_NOT_FIELD_PRESENCE",
+      "kind": "model",
+      "reported": "detected",
+      "surveyed": null,
+      "in_taxonomic_scope": null,
+      "complete_reporting": null,
+      "expected": "predicted_distribution_only"
+    },
+    {
+      "id": "COMPETITION_METRIC",
+      "kind": "benchmark",
+      "reported": null,
+      "surveyed": null,
+      "in_taxonomic_scope": null,
+      "complete_reporting": null,
+      "expected": "separate_evaluation_asset"
+    }
+  ],
+  "cross_references": {
+    "prediction_batch": 21,
+    "prediction_case_id": "GAP_HABITAT_CONUS_2001",
+    "trend_mapping": 89,
+    "scope_standard_source": "GBIF_SAMPLING_GUIDE_ALT"
+  },
+  "unresolved": [
+    "未下载任何观测数据。字段级的零值、未检出、空行覆盖和具体数据质控尚未核。",
+    "GBIF NEON 副本与 NEON RELEASE-2025 的记录级同一或版本对应待证。",
+    "eBird 的完整事件清单、导出缺失语义和模型地图版次未核。"
+  ]
+}

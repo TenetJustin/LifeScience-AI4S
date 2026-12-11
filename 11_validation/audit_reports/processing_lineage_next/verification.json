@@ -1,0 +1,33 @@
+{
+  "fixture_derived_values": {
+    "normalized_celsius": [
+      "10.00",
+      "12.00"
+    ],
+    "mean_celsius": "11.00"
+  },
+  "raw_observations_for_derived": {
+    "normalized-1": [
+      "raw-1"
+    ],
+    "normalized-2": [
+      "raw-2"
+    ],
+    "summary": [
+      "raw-1",
+      "raw-2"
+    ]
+  },
+  "rejected_cases": {
+    "same_bytes_wrong_release": "source identity or digest not corroborated",
+    "wrong_source_locator": "source identity or digest not corroborated",
+    "wrong_source_digest": "source identity or digest not corroborated",
+    "unbound_input": "unresolved input entity",
+    "cyclic_chain": "cyclic provenance",
+    "two_producers": "invalid or ambiguous output producer",
+    "missing_configuration": "unbound activity context",
+    "unpublished_derived_node": "derived entity has no producer"
+  },
+  "real_science_assets_read": 0,
+  "real_uses_or_admissions_approved": 0
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "source_id": "PELAGIC-SAMPLE-REPEATS-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=Marthas+Vineyard+time+series+phytoplankton+community+structure+Imaging+FlowCytobot+seasonal+diatoms&rows=5&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Marthas+Vineyard+time+series+phytoplankton+community+structure+Imaging+FlowCytobot+seasonal+diatoms&rows=5&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 656,
+    "diagnostic": "",
+    "result": "限定题录查询未定位实际候选观测记录。",
+    "substitute_anchor_ids": [
+      "B54-L4-TIME-DEPTH"
+    ]
+  },
+  {
+    "source_id": "PELA-ALOHA-REPEATS-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=Station+ALOHA+phytoplankton+picoeukaryotes+flow+cytometry+time+series+abundance&rows=5&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Station+ALOHA+phytoplankton+picoeukaryotes+flow+cytometry+time+series+abundance&rows=5&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 684,
+    "diagnostic": "",
+    "result": "题录主要命中仪器或方法线索，无明确同站完整原始数据说明。",
+    "substitute_anchor_ids": [
+      "B54-L4-TIME-DEPTH"
+    ]
+  },
+  {
+    "source_id": "POLLINATION-HEALTH-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1289%2FEHP10947%22%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%2210.1289%2FEHP10947%22%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 254,
+    "diagnostic": "",
+    "result": "精确 DOI 查询命中正确 PMC 记录，论证来自实际已读原文。",
+    "substitute_anchor_ids": [
+      "B54-NEXUS-YIELD"
+    ]
+  },
+  {
+    "source_id": "POLLINATION-HEALTH-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.1289/EHP10947",
+    "effective_url": "https://api.crossref.org/works/10.1289/EHP10947",
+    "http_status": 200,
+    "bytes": 14916,
+    "diagnostic": "",
+    "result": "注册书目核题名与标识，健康及地理内容以原文为准。",
+    "substitute_anchor_ids": [
+      "B54-NEXUS-HEALTH"
+    ]
+  },
+  {
+    "source_id": "L4-SPECIFIC-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.1093/plankt/fbp127",
+    "effective_url": "https://api.crossref.org/works/10.1093/plankt/fbp127",
+    "http_status": 200,
+    "bytes": 8686,
+    "diagnostic": "",
+    "result": "已定位候选论文书目，无作者摘要与具体发行成员。",
+    "substitute_anchor_ids": [
+      "B54-L4-RELEASE"
+    ]
+  },
+  {
+    "source_id": "L4-FIXED-ARCHIVE-SEARCH",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%22L4%22+AND+titles.title%3A%22phytoplankton%22&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%22L4%22+AND+titles.title%3A%22phytoplankton%22&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 21423,
+    "diagnostic": "",
+    "result": "有限注册查询定位具体成员和父级，之后分别核正式记录。",
+    "substitute_anchor_ids": [
+      "B54-L4-RELEASE"
+    ]
+  },
+  {
+    "source_id": "HELGOLAND-TIME-REPEAT-PRIMARY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22Helgoland+Roads%22%5BTitle%5D%29+AND+%28phytoplankton+OR+time-series%29&retmode=json&retmax=5",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22Helgoland+Roads%22%5BTitle%5D%29+AND+%28phytoplankton+OR+time-series%29&retmode=json&retmax=5",
+    "http_status": 200,
+    "bytes": 1017,
+    "diagnostic": "",
+    "result": "备选论文索引不证明同口径重复观察，不进入实验或遗传研究方向。",
+    "substitute_anchor_ids": [
+      "B54-L4-REPEAT"
+    ]
+  },
+  {
+    "source_id": "HELGOLAND-SERIES-FIXED-SEARCH",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%22Helgoland+Roads%22+AND+titles.title%3A%22phytoplankton%22&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%22Helgoland+Roads%22+AND+titles.title%3A%22phytoplankton%22&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 46852,
+    "diagnostic": "",
+    "result": "备选站点索引列多个年度记录。其特定成员另显示访问限制，未取载荷。",
+    "substitute_anchor_ids": [
+      "B54-L4-REPEAT"
+    ]
+  },
+  {
+    "source_id": "HELGOLAND-PRIMARY-IDS-SUMMARY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=7307782,7252501,2546654&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=7307782,7252501,2546654&retmode=json",
+    "http_status": 200,
+    "bytes": 2737,
+    "diagnostic": "",
+    "result": "只检查具体题录，筛掉方法方向及不符观察边界的结果。",
+    "substitute_anchor_ids": [
+      "B54-L4-REPEAT"
+    ]
+  },
+  {
+    "source_id": "HELGOLAND-2015-ABUNDANCE-RECORD",
+    "request_url": "https://api.datacite.org/dois/10.1594/pangaea.862906",
+    "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.862906",
+    "http_status": 200,
+    "bytes": 40262,
+    "diagnostic": "",
+    "result": "原注册确证特定成员，但标注访问限制及许可需询问。未尝试取得科学载荷。",
+    "substitute_anchor_ids": [
+      "B54-L4-RELEASE"
+    ]
+  },
+  {
+    "source_id": "L4-DOI-ARTICLE",
+    "request_url": "https://doi.org/10.1093/plankt/fbp127",
+    "effective_url": "https://academic.oup.com/plankt/article-lookup/doi/10.1093/plankt/fbp127",
+    "http_status": 403,
+    "bytes": 5951,
+    "diagnostic": "",
+    "result": "出版官网返回 403，未读其论文全文。本批的时间和颗粒度来自独立正式数据元数据。",
+    "substitute_anchor_ids": [
+      "B54-L4-TIME-DEPTH"
+    ]
+  },
+  {
+    "source_id": "L4-WIDDICOMBE-INSTITUTIONAL",
+    "request_url": "https://plymsea.ac.uk/id/eprint/5697/",
+    "effective_url": "https://plymsea.ac.uk/id/eprint/5697/",
+    "http_status": 200,
+    "bytes": 212836,
+    "diagnostic": "",
+    "result": "院校备选返回电子档案门户而非准确论文版本，未采用。",
+    "substitute_anchor_ids": [
+      "B54-L4-TIME-DEPTH"
+    ]
+  },
+  {
+    "source_id": "HELGOLAND-ROAD-PUBLIC-DATA-RECORD",
+    "request_url": "https://api.datacite.org/dois/10.1594/pangaea.960407",
+    "effective_url": "https://api.datacite.org/dois/10.1594/pangaea.960407",
+    "http_status": 404,
+    "bytes": 87,
+    "diagnostic": "",
+    "result": "候选父级精确 DOI 注册查询返回 404，未认定有可访问父级原件。",
+    "substitute_anchor_ids": [
+      "B54-L4-RELEASE"
+    ]
+  },
+  {
+    "source_id": "L4-PICOEUKARYOTE-EPMC-CORE",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Western+English+Channel%22+AND+%28TITLE_ABS%3Apicoeukaryotes+OR+TITLE_ABS%3Acoccolithophores%29+AND+TITLE_ABS%3Aseasonal&format=json&resultType=core&pageSize=3",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Western+English+Channel%22+AND+%28TITLE_ABS%3Apicoeukaryotes+OR+TITLE_ABS%3Acoccolithophores%29+AND+TITLE_ABS%3Aseasonal&format=json&resultType=core&pageSize=3",
+    "http_status": 200,
+    "bytes": 16444,
+    "diagnostic": "",
+    "result": "备用题录不能提供类群实测的固定发布成员，不读取不合范围的实验或序列资料。",
+    "substitute_anchor_ids": [
+      "B54-L4-MEASUREMENT"
+    ]
+  },
+  {
+    "source_id": "L4-COOCCURRENCE-EPMC",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Western+English+Channel%22+AND+%28phytoplankton+OR+protist%29+AND+%28%22co-occurrence%22+OR+%22association+network%22%29&format=json&pageSize=4",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Western+English+Channel%22+AND+%28phytoplankton+OR+protist%29+AND+%28%22co-occurrence%22+OR+%22association+network%22%29&format=json&pageSize=4",
+    "http_status": 200,
+    "bytes": 2011,
+    "diagnostic": "",
+    "result": "限定查询未提供本范围非致病的独立共现证据，不另计互作。",
+    "substitute_anchor_ids": [
+      "B54-L4-MEASUREMENT"
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "source_id": "FINCH-ORIGINAL",
+    "url": "https://api.crossref.org/works/10.1111/j.1420-9101.2004.00785.x",
+    "retrieved_at": "2026-12-10T18:24:24+00:00",
+    "status_code": 200,
+    "effective_url": "https://api.crossref.org/works/10.1111/j.1420-9101.2004.00785.x",
+    "content_type": "application/json",
+    "bytes": 11320,
+    "sha256": "e3b761fe2ed0ecea21c5e4e38dab669cd4ad7108f50bef71898686b0d1ce8bc1",
+    "extension": "html",
+    "error": "返回的是其他论文，题名和 DOI 与目标鸟类形态研究不符。",
+    "result": "http_ok_non_target_article",
+    "substitute_anchor_ids": [
+      "FINCH-FUNCTION",
+      "FINCH-MORPH"
+    ]
+  },
+  {
+    "source_id": "IRIS-CKD",
+    "url": "https://www.iris-kidney.com/guidelines/staging.html",
+    "retrieved_at": "2026-12-10T18:24:24+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_replaced_with_original_veterinary_paper",
+    "substitute_anchor_ids": [
+      "CAT-RENAL-ROLE",
+      "SDMA-SPECIES"
+    ]
+  },
+  {
+    "source_id": "IRIS-CKD-PDF",
+    "url": "https://www.iris-kidney.com/pdf/IRIS_Staging_of_CKD_2023.pdf",
+    "retrieved_at": "2026-12-10T18:24:24+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_replaced_with_original_veterinary_paper",
+    "substitute_anchor_ids": [
+      "CAT-RENAL-ROLE",
+      "SDMA-SPECIES"
+    ]
+  },
+  {
+    "source_id": "IRIS-STAGING",
+    "url": "https://www.iris-kidney.com/iris-staging-of-ckd",
+    "retrieved_at": "2026-12-10T18:25:16+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.iris-kidney.com/iris-staging-of-ckd",
+    "content_type": "text/html",
+    "bytes": 178017,
+    "sha256": "e9776bb1797c7154c8106234450bd0a127985793ee736d3c13bd82d32a6d15b7",
+    "extension": "html",
+    "error": "实际返回站点导航与页眉页脚，未出现可核查的正式分期正文。",
+    "result": "http_ok_navigation_without_verifiable_body",
+    "substitute_anchor_ids": [
+      "CAT-RENAL-ROLE",
+      "SDMA-SPECIES"
+    ]
+  },
+  {
+    "source_id": "DICOM-VET",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.1.1.html",
+    "retrieved_at": "2026-12-10T18:24:24+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_resolved_to_original_data_dictionary",
+    "substitute_anchor_ids": [
+      "DICOM-SPECIES",
+      "DICOM-SERIES"
+    ]
+  },
+  {
+    "source_id": "DICOM-VET-CHAPTER",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.1.html",
+    "retrieved_at": "2026-12-10T18:25:16+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_resolved_to_original_data_dictionary",
+    "substitute_anchor_ids": [
+      "DICOM-SPECIES",
+      "DICOM-SERIES"
+    ]
+  },
+  {
+    "source_id": "CAT-IMAGING-SEARCH",
+    "url": "https://api.crossref.org/works?rows=5&query.bibliographic=ultrasonographic%20findings%20clinicopathological%20manifestations%20chronic%20kidney%20disease%20cats%20renal%20ultrasound%20animal%20noninfectious",
+    "retrieved_at": "2026-12-10T18:24:25+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "http_429_original_metadata_reached_on_other_official_route",
+    "substitute_anchor_ids": [
+      "CAT-US-ROLE"
+    ]
+  },
+  {
+    "source_id": "DOG-SURVEY",
+    "url": "https://dogagingproject.org/health-and-life-experience-survey",
+    "retrieved_at": "2026-12-10T18:25:16+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_replaced_with_original_longitudinal_study",
+    "substitute_anchor_ids": [
+      "DOG-LONG",
+      "DOG-PROFILE"
+    ]
+  }
+]

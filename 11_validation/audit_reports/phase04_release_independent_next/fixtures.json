@@ -1,0 +1,118 @@
+[
+  {
+    "id": "gpp_proxy",
+    "claim": "gpp_proxy",
+    "value": "GOME-2 SIF",
+    "expected": "confirmed_role"
+  },
+  {
+    "id": "gpp_absolute",
+    "claim": "gpp_absolute_truth",
+    "value": true,
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "sif_trend",
+    "claim": "sif_iav",
+    "value": true,
+    "expected": "unsupported"
+  },
+  {
+    "id": "seasonal_comparison",
+    "claim": "seasonal_result",
+    "value": [
+      "0.75",
+      2008,
+      2010,
+      1
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "wrong_seasonal_period",
+    "claim": "seasonal_result",
+    "value": [
+      "0.75",
+      2001,
+      2010,
+      1
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "anomaly_correlation",
+    "claim": "annual_result",
+    "value": [
+      "0.87",
+      2001,
+      2010,
+      "RS + METEO"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "anomaly_amplitude",
+    "claim": "anomaly_amplitude",
+    "value": true,
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "inversion_as_direct_truth",
+    "claim": "inversion_as_observed_nee",
+    "value": true,
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "pinned_followup_input",
+    "claim": "later_release",
+    "value": [
+      "1",
+      "RS_V006",
+      "NEE"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "pinned_as_derived",
+    "claim": "later_release",
+    "value": [
+      "1",
+      "RS_V006",
+      "NBP"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "model_plus_fire_comparison",
+    "claim": "later_reference",
+    "value": [
+      "GFED fire CO2 emissions",
+      "NBP estimate"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "pure_independent_replication",
+    "claim": "external_replication",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "publisher_archive_as_success",
+    "claim": "actual_download",
+    "value": true,
+    "expected": "access_blocked"
+  },
+  {
+    "id": "complete_training_manifest",
+    "claim": "training_members",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "followup_as_correction",
+    "claim": "later_is_formal_correction",
+    "value": true,
+    "expected": "object_mismatch"
+  }
+]

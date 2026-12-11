@@ -1,0 +1,130 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "capture_scope": "Natural no-intervention environmental carbonate study documentation. Observable roles and time-window labels only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch119.jsonl",
+    "sha256": "17d34098fcb85a26fac0d2e73f8d5a1c10996d55657cff5a16ecca8448bab1ed",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-AUTHOR-PAPER",
+      "url": "https://ora.ox.ac.uk/objects/uuid:66730410-5fd0-44bc-983d-f553ee3f16a8/files/md9b7f53b56c582483cdd645ab4e1fb75",
+      "effective_url": "https://ora.ox.ac.uk/objects/uuid:66730410-5fd0-44bc-983d-f553ee3f16a8/files/md9b7f53b56c582483cdd645ab4e1fb75",
+      "retrieved_at": "2026-12-11T01:44:25+00:00",
+      "status_code": 200,
+      "bytes": 1318397,
+      "content_type": "application/pdf; header=present",
+      "sha256": "a02e297cd6cf4e89ce2babfff1e6e8ccab118c4d26c3069bc09f4e01a0ae3b9f",
+      "edition": "Oxford public archive, accepted author manuscript for published article DOI 10.1016/j.epsl.2016.03.027",
+      "extension": "pdf",
+      "access_scope": "public_author_article_text_and_publication_metadata_only"
+    },
+    {
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-OXFORD-AUTHOR-CATALOG",
+      "url": "https://ora.ox.ac.uk/objects/uuid:66730410-5fd0-44bc-983d-f553ee3f16a8",
+      "effective_url": "https://ora.ox.ac.uk/objects/uuid:66730410-5fd0-44bc-983d-f553ee3f16a8",
+      "retrieved_at": "2026-12-11T01:44:25+00:00",
+      "status_code": 200,
+      "bytes": 82125,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3a39ae89d928dc1b50cf3362582873f33e4554386844ac74c6cf14798ce1b565",
+      "edition": "Oxford public institutional archive record for the original paper, 2016",
+      "extension": "html",
+      "access_scope": "public_author_article_text_and_publication_metadata_only"
+    },
+    {
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-REFERENCE-CITATION",
+      "url": "https://api.crossref.org/works/10.1016/j.epsl.2016.03.027",
+      "effective_url": "https://api.crossref.org/works/10.1016/j.epsl.2016.03.027",
+      "retrieved_at": "2026-12-11T01:44:25+00:00",
+      "status_code": 200,
+      "bytes": 21698,
+      "content_type": "application/json",
+      "sha256": "8950670ac8bf83af42ab6948df96b2303bce1dcaad2fe0a0cda6adb9ec3a5303",
+      "edition": "Publisher DOI registration Earth and Planetary Science Letters 443, June 2016",
+      "extension": "json",
+      "access_scope": "public_author_article_text_and_publication_metadata_only"
+    },
+    {
+      "source_id": "NATURAL-MODERN-CALCIUM-2024-FULL-LEGAL-AUTHOR",
+      "url": "https://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1052&context=ees_facpub",
+      "effective_url": "https://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1052&context=ees_facpub",
+      "retrieved_at": "2026-12-11T01:46:34+00:00",
+      "status_code": 200,
+      "bytes": 2760235,
+      "content_type": "application/pdf",
+      "sha256": "98be8650eacc5592e7b293f2e2e358e6a9d60d0279a6a9d15be2927b812138a5",
+      "edition": "University of Kentucky publicly archived original paper for DOI 10.1029/2024GC011691, 2024 issue",
+      "extension": "pdf",
+      "access_scope": "public_author_article_text_and_publication_metadata_only"
+    },
+    {
+      "source_id": "NATURAL-MODERN-CALCIUM-2024-COMPARISON",
+      "url": "https://api.crossref.org/works/10.1029/2024gc011691",
+      "effective_url": "https://api.crossref.org/works/10.1029/2024gc011691",
+      "retrieved_at": "2026-12-11T01:44:25+00:00",
+      "status_code": 200,
+      "bytes": 12769,
+      "content_type": "application/json",
+      "sha256": "50cda24829f5cab9c4002cfe517d7f57dd8f9b4ab737129b9f32a3fc6a235d07",
+      "edition": "Publisher DOI registration for DOI 10.1029/2024GC011691, October 2024",
+      "extension": "json",
+      "access_scope": "public_author_article_text_and_publication_metadata_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B120-PUBLIC-BIBLIOGRAPHY",
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-REFERENCE-CITATION",
+      "locator": "message.DOI, volume and published-print",
+      "nearby_text": "固定出版机构期刊记录、文章 DOI 及刊期。"
+    },
+    {
+      "id": "B120-LEGAL-PUBLIC-ARCHIVE",
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-OXFORD-AUTHOR-CATALOG",
+      "locator": "publication identity and Abstract",
+      "nearby_text": "合法开放原稿所述自然观察包括现代溶解相和近期固相碳酸盐的已发表钙同位素测量。"
+    },
+    {
+      "id": "B120-DATE-PAIRED-ISOTOPE-EXACT",
+      "source_id": "NATURAL-MODERN-CALCIUM-2016-AUTHOR-PAPER",
+      "locator": "Table 1, Date, Dripwater, Calcite and separate difference headings",
+      "nearby_text": "同一采样轮行有两个相互独立的钙同位素实测列及另列差值。部分采样轮只报告一侧；不导出数值、地点或日期行。"
+    },
+    {
+      "id": "B120-SOLID-SIGNAL-INTEGRATION",
+      "source_id": "NATURAL-MODERN-CALCIUM-2024-FULL-LEGAL-AUTHOR",
+      "locator": "section on cave system calcium isotope ratios, manuscript discussion of the finite calcite growth interval",
+      "nearby_text": "另一组野外原作者明确说明固相样本代表积累时段的平均信号。液相取样点和这一积累时段的统计角色分别说明。"
+    },
+    {
+      "id": "B120-DIRECT-WATER-METRIC-LIMIT",
+      "source_id": "NATURAL-MODERN-CALCIUM-2024-FULL-LEGAL-AUTHOR",
+      "locator": "statement of measured Ca concentrations and study scope",
+      "nearby_text": "作者提到直接测量液态钙浓度。所读正文未给同一瞬时事件的两侧通量或物料对应记录。只定位观测变量，不摘录方法。"
+    },
+    {
+      "id": "B120-COMPARISON-VERSION",
+      "source_id": "NATURAL-MODERN-CALCIUM-2024-COMPARISON",
+      "locator": "message.DOI, published-print and abstract on roles of coeval observation and model",
+      "nearby_text": "固定比较原著的发表版次，并保留实际水和固相观测与另立的模型推断。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0078",
+      "paired_field_isotope_study_doi": "10.1016/j.epsl.2016.03.027",
+      "independent_window_comparison_doi": "10.1029/2024gc011691",
+      "public_dated_rows_have_direct_measurements_on_both_sides": true,
+      "difference_is_derived": true,
+      "some_rows_have_missing_solid_observation": true,
+      "comparison_discloses_direct_water_calcium_concentrations": true,
+      "comparison_confirms_solid_record_integrates_formation_interval": true,
+      "specific_concentration_and_product_allocation_for_single_reaction_event_verified": false,
+      "causal_atom_or_mass_transfer_claim_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

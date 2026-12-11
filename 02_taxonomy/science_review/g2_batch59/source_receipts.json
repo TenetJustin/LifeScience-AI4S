@@ -1,0 +1,129 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "sources": [
+    {
+      "id": "INBO_EML_PIN",
+      "url": "https://ipt.inbo.be/eml.do?r=bms-occurrences&v=1.7",
+      "role": "publisher_frozen_eml",
+      "doi": "10.15468/wwrgcd",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:02:45+00:00",
+      "response_bytes": 19195,
+      "sha256": "df8203a83d8c69f98e7ee8249b06809625496988f327a387be9239c819817307",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "INBO_GBIF_CATALOG",
+      "url": "https://api.gbif.org/v1/dataset/81b909c7-5612-4148-8e70-99fea2cdb572",
+      "role": "catalog_role_and_versions",
+      "doi": "10.15468/wwrgcd",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:02:22+00:00",
+      "response_bytes": 17750,
+      "sha256": "a689d4bb74777ca18cdd04279976c725298515cbc5afa3f642ca9b2e8c354e0b",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "INBO_BUTTERFLY_REGISTRY",
+      "url": "https://api.datacite.org/dois/10.15468/wwrgcd",
+      "role": "doi_registry",
+      "doi": "10.15468/wwrgcd",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:02:04+00:00",
+      "response_bytes": 14849,
+      "sha256": "cccf78aec2d220286cc7f096e326e028aa7ff8fb1da8547ed8a81610d2377d82",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "NATUURPUNT_EML_PIN",
+      "url": "https://ipt.inbo.be/eml.do?r=dagvlinders-natuurpunt-occurrences&v=1.10",
+      "role": "publisher_frozen_eml",
+      "doi": "10.15468/ezfbee",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:03:57+00:00",
+      "response_bytes": 17789,
+      "sha256": "abb1bc4d128598492553b09a903d3e6712167f6fe30d0d170061279f75e6e4cb",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "NATUURPUNT_GBIF_CATALOG",
+      "url": "https://api.gbif.org/v1/dataset/1f968e89-ca96-4065-91a5-4858e736b5aa",
+      "role": "catalog_role_and_versions",
+      "doi": "10.15468/ezfbee",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:03:47+00:00",
+      "response_bytes": 18930,
+      "sha256": "87984160c13360d13f0957efbd6281730a38b192de70678294afd33f248015b0",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "NATUURPUNT_CITIZEN_REGISTRY",
+      "url": "https://api.datacite.org/dois/10.15468/ezfbee",
+      "role": "doi_registry",
+      "doi": "10.15468/ezfbee",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:03:46+00:00",
+      "response_bytes": 26720,
+      "sha256": "0d83cc94ef6848ffdcc19c749dffea0e3471c60c2a57953ba27246479a2079e9",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "ZOOKEYS_DISTRIBUTION",
+      "url": "https://zookeys.pensoft.net/article/8019/",
+      "role": "publisher_data_article_abstract",
+      "doi": "10.3897/zookeys.585.8019",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:03:21+00:00",
+      "response_bytes": 69881,
+      "sha256": "5bbb8ba0a8d23144d40d8d16cba6619d3ce4497f371b5e74033b2a1f473a9218",
+      "response_committed": false,
+      "science_records_loaded": false
+    },
+    {
+      "id": "ZOOKEYS_DISTRIBUTION_CROSSREF",
+      "url": "https://api.crossref.org/works/10.3897/zookeys.585.8019",
+      "role": "article_doi_registry",
+      "doi": "10.3897/zookeys.585.8019",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:03:20+00:00",
+      "response_bytes": 5817,
+      "sha256": "889204a6f4fa4778eb9e446145301f5163b826f12e110b3bd09fc471fce72ee1",
+      "response_committed": false,
+      "science_records_loaded": false
+    }
+  ],
+  "science_payloads_fetched": 0,
+  "blocked_public_rendering": {
+    "url": "https://www.gbif.org/dataset/81b909c7-5612-4148-8e70-99fea2cdb572",
+    "http_status": 403,
+    "fallback": "INBO_GBIF_CATALOG"
+  },
+  "declared_rights": [
+    {
+      "doi": "10.15468/wwrgcd",
+      "version": "1.7",
+      "formal_metadata": "CC-BY-NC-4.0",
+      "conflicting_free_text": "CC0 wording in description",
+      "reused_or_copied_data": false,
+      "publish_payload_allowed_by_this_review": false
+    },
+    {
+      "doi": "10.15468/ezfbee",
+      "version": "1.10",
+      "formal_metadata": "CC0-1.0",
+      "reused_or_copied_data": false
+    }
+  ],
+  "related_article_date_discrepancy": {
+    "doi": "10.3897/zookeys.585.8019",
+    "publisher_page": "2016-04-27",
+    "crossref": "2016-03-27",
+    "not_used_for_data_date": true
+  }
+}

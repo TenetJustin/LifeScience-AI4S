@@ -1,0 +1,40 @@
+{
+  "EDDY4R": {
+    "status": "pending",
+    "article_markers": {
+      "release_in_title": true,
+      "method_development": true,
+      "evaluation_is_part_of_article": true,
+      "citation_doi": false
+    },
+    "publisher_receipt": {
+      "requested_url": "https://gmd.copernicus.org/articles/10/3189/2017/",
+      "retrieved_utc": "2026-12-10T22:24:42.976602+00:00",
+      "http_status": 200,
+      "final_url": "https://gmd.copernicus.org/articles/10/3189/2017/",
+      "response_bytes": 156608,
+      "content_type": "text/html",
+      "response_sha256": "99fbc0c73c6893b9165bdbbcd98cee9ad6a936eafa428c59d7f7f818c8b1c65d",
+      "locator": "Article citation metadata and article title or abstract"
+    }
+  },
+  "TARGETS": {
+    "status": "publication_metadata_verified",
+    "article_markers": {
+      "pipeline_toolkit": true,
+      "reproducibility_in_title": true,
+      "citation_doi": true
+    },
+    "publisher_receipt": {
+      "requested_url": "https://joss.theoj.org/papers/10.21105/joss.02959",
+      "retrieved_utc": "2026-12-10T22:24:42.977021+00:00",
+      "http_status": 200,
+      "final_url": "https://joss.theoj.org/papers/10.21105/joss.02959",
+      "response_bytes": 20006,
+      "content_type": "text/html",
+      "response_sha256": "39b8f8b6ed3c29556be31b6dc510ed51cd3a560652386b0083f550f3e5b040e2",
+      "locator": "Article citation metadata and article title or abstract"
+    }
+  },
+  "diagnosis": "GMD citation_doi 使用 https://doi.org/ 前缀。旧探针要求裸 DOI；改为比较解析后的标识符。"
+}

@@ -1,0 +1,86 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "mapping_row": 104,
+  "original_relation": "equivalent",
+  "historical_candidate_relation": "conditional_same_scope",
+  "new_scoped_judgment": "conditional_overlap_candidate_only",
+  "scope_ancestry": {
+    "A07.01.03": {
+      "ancestors": [
+        "A07.01",
+        "A07",
+        "A-ROOT"
+      ],
+      "parent": {
+        "candidate_definition": "跨疾病病理、医学遗传、共用生物标志物与疾病模型。",
+        "candidate_inclusion": "跨疾病病理、医学遗传、共用生物标志物与疾病模型。",
+        "candidate_exclusion": "一般生命机制和病种专用且识别明确的临床研究。"
+      }
+    },
+    "E03.01.01.03": {
+      "ancestors": [
+        "E03.01.01",
+        "E03.01",
+        "E03",
+        "E-ROOT"
+      ],
+      "parent": {
+        "candidate_definition": "按「基础医学与通用疾病机制」的主题组织通用病理与疾病机制、遗传病、罕见病与医学遗传、跨疾病生物标志物与疾病模型。",
+        "candidate_inclusion": "按「基础医学与通用疾病机制」的主题组织通用病理与疾病机制、遗传病、罕见病与医学遗传、跨疾病生物标志物与疾病模型。",
+        "candidate_exclusion": "无明确疾病中心的一般组成、自然宿主互作、方法成绩。"
+      }
+    }
+  },
+  "case_outcomes": {
+    "CROSS_DISEASE_MEASUREMENT": "eligible_for_shared_scope_review",
+    "GRIP_STRENGTH": "hold_marker_interpretation",
+    "CARDIOVASCULAR_RISK": "refer_to_disease_specific_scope",
+    "NHIS_MULTIMORBIDITY": "refer_to_population_scope",
+    "TRIPOD_REPORTING": "refer_to_methodology_scope"
+  },
+  "authority_context": {
+    "ANZSRC-FOR:3201": {
+      "label": "Cardiovascular medicine and haematology",
+      "locator": "Table 3 row 227 / 3201 / definition in Table 4",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX"
+    },
+    "ANZSRC-FOR:3202": {
+      "label": "Clinical sciences",
+      "locator": "Table 3 row 232 / 3202 / definition in Table 4",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX"
+    },
+    "ANZSRC-FOR:4202": {
+      "label": "Epidemiology",
+      "locator": "Table 3 row 1087 / 4202 / definition in Table 4",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "evidence_id": "ANZSRC-FOR-XLSX"
+    }
+  },
+  "evidence_response_counts": {
+    "blocked_browser_challenge": 2,
+    "rejected_wrong_work": 2,
+    "verified_authority_statement": 1,
+    "verified_publication": 11
+  },
+  "verified_identity_edges": [
+    {
+      "from": "10.1136/bmj-2023-078378",
+      "relation": "has_publisher_correction",
+      "to": "10.1136/bmj.q902"
+    }
+  ],
+  "negative_tests": [
+    "clinical_outcomes_do_not_prove_shared_pathology",
+    "http_success_does_not_prove_requested_entity",
+    "challenge_response_is_ineligible"
+  ],
+  "limits": {
+    "g2": "open",
+    "full_mapping_accepted": false,
+    "automatic_conversion": false,
+    "exact_match_authorized": false,
+    "formal_asset_assignments": 0
+  }
+}

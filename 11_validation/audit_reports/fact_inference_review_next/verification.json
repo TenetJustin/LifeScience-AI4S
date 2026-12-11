@@ -1,0 +1,99 @@
+{
+  "claims_reviewed_in_purposive_sample": 9,
+  "claim_layer_counts": {
+    "author_judgment": 1,
+    "model_estimate": 2,
+    "project_candidate": 1,
+    "source_fact": 3,
+    "unknown": 2
+  },
+  "structured_field_witness_checks": 28,
+  "raw_artifacts_verified_this_replay": 0,
+  "sample_outcomes": [
+    {
+      "id": "F01",
+      "classification": "source_fact",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F02",
+      "classification": "source_fact",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F03",
+      "classification": "model_estimate",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F04",
+      "classification": "unknown",
+      "result": "preserve_unknown"
+    },
+    {
+      "id": "F05",
+      "classification": "model_estimate",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F06",
+      "classification": "author_judgment",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F07",
+      "classification": "source_fact",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F08",
+      "classification": "project_candidate",
+      "result": "traceable_at_original_scope"
+    },
+    {
+      "id": "F09",
+      "classification": "unknown",
+      "result": "preserve_unknown"
+    }
+  ],
+  "synthetic_counterexamples": [
+    {
+      "fixture": "head_promoted_to_payload_proof",
+      "result": "requested_scope_lacks_evidence"
+    },
+    {
+      "fixture": "registered_version_reused_for_another_release",
+      "result": "source_version_mismatch"
+    },
+    {
+      "fixture": "model_output_promoted_to_observed_fact",
+      "result": "preserve_original_evidence_category"
+    },
+    {
+      "fixture": "unlocated_reference_promoted_to_verified",
+      "result": "preserve_original_evidence_category"
+    },
+    {
+      "fixture": "reanalysis_treated_as_direct_observation",
+      "result": "requested_scope_lacks_evidence"
+    },
+    {
+      "fixture": "paper_assessment_treated_as_project_measurement",
+      "result": "requested_scope_lacks_evidence"
+    },
+    {
+      "fixture": "registry_statement_issued_as_file_validation",
+      "result": "requested_scope_lacks_evidence"
+    },
+    {
+      "fixture": "candidate_mapping_promoted_to_accepted_fact",
+      "result": "preserve_original_evidence_category"
+    },
+    {
+      "fixture": "untested_mapping_remains_unknown",
+      "result": "preserve_unknown"
+    }
+  ],
+  "full_catalogue_coverage_measured": false,
+  "full_catalogue_blinded_acceptance": false
+}

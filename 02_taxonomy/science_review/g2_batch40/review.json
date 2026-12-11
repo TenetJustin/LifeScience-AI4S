@@ -1,0 +1,188 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "first_level_pair": [
+    "A04",
+    "E01"
+  ],
+  "baseline_first_level_fields": {
+    "A04": {
+      "candidate_definition": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。",
+      "candidate_inclusion": "生理学、神经科学与行为科学相关科学研究数据资产",
+      "candidate_exclusion": "研究器官系统、整体生物体、神经系统及行为的自然功能和调控机制。"
+    },
+    "E01": {
+      "candidate_definition": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。",
+      "candidate_inclusion": "生命组成、机制与功能科学相关科学研究数据资产",
+      "candidate_exclusion": "研究自然生命系统由什么组成、如何组织、如何运行，以及如何维持和改变自身状态。收录一般遗传机制、分子科学、细胞及发育、整体生理、神经、免疫与微生物生命机制。排除以群体演化、生态系统、人类疾病、农业生产、人工工程性能或研究方法为中心的数据资产。"
+    }
+  },
+  "fresh_publications": [
+    {
+      "id": "NATURAL_BEAR_HIBERNATION_PHYSIOLOGY_2023",
+      "edition": "Frontiers in Zoology 20, article 27",
+      "issued": "2023-08-17",
+      "doi": "10.1186/s12983-023-00501-3",
+      "source_ids": [
+        "BEAR_PHYSIOLOGY_2023_PUBLISHER",
+        "BEAR_PHYSIOLOGY_2023_REGISTRY"
+      ],
+      "scientific_delivery": "whole_animal_physiology",
+      "primary_root_candidates": [
+        "A04",
+        "E01"
+      ],
+      "supported_child_groups": [
+        "A04.01",
+        "E01.07"
+      ],
+      "alternative_root_context": [],
+      "limit": "自然冬眠的个体温度、心率及冬眠时长为核心。体重与结果的统计关系不直接建立因果，自然环境背景并不改变观察对象。未核动物级资料、原始发放版本和采集过程。"
+    },
+    {
+      "id": "NATURAL_HIBERNATION_TIMING_AND_ENVIRONMENT_2016",
+      "edition": "Frontiers in Zoology 13, article 7",
+      "issued": "2016-02-11",
+      "doi": "10.1186/s12983-016-0140-6",
+      "source_ids": [
+        "BEAR_SEASONAL_2016_PUBLISHER",
+        "BEAR_SEASONAL_2016_REGISTRY"
+      ],
+      "scientific_delivery": "mixed_physiology_and_environmental_timing",
+      "primary_root_candidates": [],
+      "supported_child_groups": [],
+      "alternative_root_context": [
+        "A04",
+        "E01",
+        "A06",
+        "E02"
+      ],
+      "limit": "固定论文同时比较自然季节的生理关联及冬眠时点与环境条件的关联。各成分按主要交付判定。摘要没有定位可单独编目的数据组件，论文整包主路径留待核。"
+    },
+    {
+      "id": "ANIMALTRACK_JOURNAL_BENCHMARK",
+      "edition": "International Journal of Computer Vision 131(2)",
+      "issued": "2022-11-18",
+      "issue_month": "2023-02",
+      "doi": "10.1007/s11263-022-01711-8",
+      "source_ids": [
+        "ANIMALTRACK_PUBLISHER",
+        "ANIMALTRACK_AUTHOR_V1"
+      ],
+      "scientific_delivery": "independent_method_evaluation",
+      "primary_root_candidates": [
+        "A10",
+        "E06"
+      ],
+      "supported_child_groups": [],
+      "alternative_root_context": [],
+      "limit": "评测的交付是动物跟踪系统的比较。动物动作是测试材料的内容。作者预印本 v1 与正式期刊文献分别标识，未核视频或轨迹的可单独发布版本。"
+    }
+  ],
+  "reused_cases": [
+    {
+      "id": "STARLING_NATURAL_TURNS_2015",
+      "batch": 38,
+      "scientific_delivery": "direct_behavior_with_observation_units",
+      "primary_root_candidates": [
+        "A04",
+        "E01"
+      ],
+      "supported_child_groups": [
+        "A04.03",
+        "E01.08"
+      ],
+      "limit": "两轨承接第62条同一群级动作事件与可定位个体轨迹。该论文与 AnimalTrack 未证相同数据。"
+    },
+    {
+      "id": "USGS_MIGRATION_MAPS_VOLUME5",
+      "batch": 34,
+      "scientific_delivery": "aggregated_spatial_ecology",
+      "primary_root_candidates": [
+        "A06",
+        "E02"
+      ],
+      "supported_child_groups": [],
+      "limit": "聚合的季节范围和地理格局在本次一级复判作为生态对照。具体生态叶先前未定，地图不作个体轨迹或群体动作的证据。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "NATURAL_ORGAN_FUNCTION_RESULTS",
+      "main_delivery": "physiology",
+      "fresh_or_fixed_release": true,
+      "expected": "A04_E01_physiology_component"
+    },
+    {
+      "id": "NATURAL_GROUP_ACT_WITHOUT_MEMBER_ID",
+      "main_delivery": "behavior",
+      "fresh_or_fixed_release": true,
+      "expected": "A04_E01_behavior_group_event"
+    },
+    {
+      "id": "TRACKING_SCORE_ON_SAME_SUBJECTS",
+      "main_delivery": "benchmark",
+      "fresh_or_fixed_release": true,
+      "expected": "A10_E06_evaluation"
+    },
+    {
+      "id": "FIELD_RANGE_ON_SAME_SUBJECTS",
+      "main_delivery": "ecology",
+      "fresh_or_fixed_release": true,
+      "expected": "A06_E02_spatial_scope"
+    },
+    {
+      "id": "ENVIRONMENT_AND_PHYSIOLOGY_UNSEPARATED",
+      "main_delivery": "mixed",
+      "fresh_or_fixed_release": true,
+      "expected": "hold_primary_component"
+    },
+    {
+      "id": "E01_OTHER_REGISTERED_CHILD_UNKNOWN",
+      "main_delivery": "unreviewed_child",
+      "fresh_or_fixed_release": true,
+      "expected": "inherit_without_scope_claim"
+    },
+    {
+      "id": "SELECTED_MEDICAL_POPULATION_DISPARATE",
+      "main_delivery": "inherited_exclusion",
+      "fresh_or_fixed_release": true,
+      "expected": "defer_to_specialty_without_rewriting"
+    },
+    {
+      "id": "OBSERVATION_WITHOUT_FIXED_RELEASE",
+      "main_delivery": "behavior",
+      "fresh_or_fixed_release": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "scientifically_supported_areas": [
+    "natural_whole_organism_physiology",
+    "direct_animal_behavior",
+    "aggregate_ecological_output_boundary",
+    "independent_method_benchmark_boundary"
+  ],
+  "inherited_unreviewed_e_first_level_children": [
+    "E01.01",
+    "E01.02",
+    "E01.03",
+    "E01.04",
+    "E01.05",
+    "E01.06",
+    "E01.09",
+    "E01.10",
+    "E01.11"
+  ],
+  "inherited_unreviewed_boundaries": [
+    "A04.02 general neuroscience and cognition not independently checked in this batch",
+    "E01.07/E01.08 untested neighboring children and all other registered E01 areas preserved",
+    "clinical disease, production and engineering exclusions retained from prior project scopes only"
+  ],
+  "remaining": [
+    "未核实际数据版本、记录层级或再分发边界。仅判断固定文献或既有正式发行明确的实际主要交付。",
+    "只复核根下 22 处定义与排除重复问题的 2 处。候选需合并审查，不能提升 G2 或推断一级全量等价。"
+  ]
+}

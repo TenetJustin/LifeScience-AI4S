@@ -1,0 +1,34 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "dreq": "DREQ-0190",
+  "neon": {
+    "product": "DP1.10055.001",
+    "release": "RELEASE-2026",
+    "doi": "10.48443/p75s-7p48",
+    "release_link_verified": true,
+    "release_dictionary_verified": false,
+    "actual_observation_day_field_guaranteed": false,
+    "explicit_unknown_and_unvisited_encoding_guaranteed": false
+  },
+  "dryad": {
+    "doi": "10.5061/dryad.x69p8czjq",
+    "version": 3,
+    "fixed_endpoint": "/api/v2/versions/178529",
+    "publication_date": "2022-05-17",
+    "yes_no_role": "analysis_inclusion",
+    "missing_values_disclosed": true,
+    "estimation_mentioned_for_associated_analysis": true,
+    "explicit_unvisited_code_verified": false
+  },
+  "fixtures": [
+    {"id": "neon_fixed_product_identity", "assertion": "neon_release_link", "expected": "confirmed_in_publisher_api"},
+    {"id": "neon_dictionary_guess_from_catalog", "assertion": "neon_same_release_dictionary", "expected": "pending_version_bound_artifact"},
+    {"id": "neon_visit_date_from_guide_only", "assertion": "neon_same_release_visit_date", "expected": "pending_version_bound_artifact"},
+    {"id": "neon_unknown_and_unvisited_from_guide", "assertion": "neon_unknown_absent_separation", "expected": "pending_version_bound_artifact"},
+    {"id": "dryad_yes_no_role", "assertion": "dryad_flag_semantics", "expected": "documented_analysis_inclusion"},
+    {"id": "dryad_yes_no_negative", "assertion": "dryad_phenological_negative_from_analysis_flag", "expected": "unsupported_state_inference"},
+    {"id": "dryad_estimated_date_as_visit", "assertion": "dryad_estimate_as_observation", "expected": "unsupported_state_inference"},
+    {"id": "absent_from_export", "assertion": "missing_row_is_explicit_negative", "expected": "unsupported_state_inference"}
+  ],
+  "formal_approval": false
+}

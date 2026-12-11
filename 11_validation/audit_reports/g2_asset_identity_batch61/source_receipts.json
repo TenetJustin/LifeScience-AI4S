@@ -1,0 +1,530 @@
+{
+  "Z61-DATACITE-RECORD": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 20770,
+    "metadata_sha256": "74fc3eff149885dc2fd0bd97f3891b2bc0a5cc1663cdd0ca5330f1a4e8a8ec5a",
+    "observed": {
+      "doi": "10.5281/zenodo.13892251",
+      "version": null,
+      "publicationYear": 2025,
+      "registered": "2025-02-18T11:39:26.000Z",
+      "dates": [
+        {
+          "date": "2025",
+          "dateType": "Issued"
+        },
+        {
+          "date": "2025-01-17",
+          "dateType": "Accepted"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution Share Alike 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-sa-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.13892250",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "1939-9170",
+          "resourceTypeGeneral": "Collection",
+          "relatedIdentifierType": "ISSN"
+        }
+      ],
+      "url": "https://zenodo.org/doi/10.5281/zenodo.13892251",
+      "rights_notice": "This dataset can be freely used for non-commercial purposes."
+    }
+  },
+  "Z61-DATACITE-CONCEPT": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.13892250",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 20421,
+    "metadata_sha256": "8f6079fdb2c59d2c50fd46f6223ef997bee69ba01ede32dcc60bc41a469f64e9",
+    "observed": {
+      "doi": "10.5281/zenodo.13892250",
+      "version": null,
+      "publicationYear": 2025,
+      "registered": "2025-02-18T11:39:26.000Z",
+      "dates": [
+        {
+          "date": "2025",
+          "dateType": "Issued"
+        },
+        {
+          "date": "2025-01-17",
+          "dateType": "Accepted"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution Share Alike 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-sa-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.13892251",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "1939-9170",
+          "resourceTypeGeneral": "Collection",
+          "relatedIdentifierType": "ISSN"
+        }
+      ],
+      "url": "https://zenodo.org/doi/10.5281/zenodo.13892250",
+      "rights_notice": "This dataset can be freely used for non-commercial purposes."
+    }
+  },
+  "Z61-ZENODO-RECORD": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 8005,
+    "metadata_sha256": "4b4f6dec134bb464ca99b3b2d285441bac7310a485dfa09686cec85528dc6e31",
+    "observed": {
+      "id": 13892251,
+      "doi": "10.5281/zenodo.13892251",
+      "conceptdoi": "10.5281/zenodo.13892250",
+      "revision": 4,
+      "created": "2025-02-18T11:39:25.672759+00:00",
+      "updated": "2025-02-18T11:39:25.817546+00:00",
+      "status": "published",
+      "publication_date": "2025",
+      "version": null,
+      "license": {
+        "id": "cc-by-sa-4.0"
+      },
+      "access_right": "open",
+      "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+      },
+      "versions_relation": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "13892250"
+          }
+        }
+      ],
+      "rights_notice": "This dataset can be freely used for non-commercial purposes.",
+      "journal_title": "Ecology",
+      "attachment_count": 1
+    }
+  },
+  "Z61-ZENODO-VERSIONS": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/13892251/versions",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 8140,
+    "metadata_sha256": "6911bd83b104d6c26b656c4443ac6fbb3489ff49444ac709a188c3e500c8a843",
+    "observed": {
+      "records": [
+        {
+          "id": 13892251,
+          "doi": "10.5281/zenodo.13892251",
+          "conceptdoi": "10.5281/zenodo.13892250",
+          "revision": 4,
+          "created": "2025-02-18T11:39:25.672759+00:00",
+          "updated": "2025-02-18T11:39:25.817546+00:00",
+          "status": "published",
+          "publication_date": "2025",
+          "version": null,
+          "license": {
+            "id": "cc-by-sa-4.0"
+          },
+          "access_right": "open",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "versions_relation": [
+            {
+              "index": 0,
+              "is_last": true,
+              "parent": {
+                "pid_type": "recid",
+                "pid_value": "13892250"
+              }
+            }
+          ],
+          "rights_notice": "This dataset can be freely used for non-commercial purposes.",
+          "journal_title": "Ecology",
+          "attachment_count": 1
+        }
+      ]
+    }
+  },
+  "Z61-OAI": {
+    "method": "GET",
+    "url": "https://zenodo.org/oai2d?verb=GetRecord&metadataPrefix=datacite&identifier=oai%3Azenodo.org%3A13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "text/xml; charset=utf-8",
+    "metadata_bytes": 11183,
+    "metadata_sha256": "d670d9240c9698b90f3d89c164e4011b1cca96f50125c7ad9197cd71c5587d01",
+    "observed": {
+      "datestamp": "2025-02-18T11:39:25Z",
+      "publicationYear": "2025",
+      "rights_notice": "This dataset can be freely used for non-commercial purposes.",
+      "dates": [
+        {
+          "type": "Issued",
+          "value": "2025"
+        },
+        {
+          "type": "Accepted",
+          "value": "2025-01-17"
+        },
+        {
+          "type": "Updated",
+          "value": "2025-02-18"
+        }
+      ],
+      "rights": [
+        {
+          "uri": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+          "identifier": "cc-by-sa-4.0"
+        },
+        {
+          "uri": "info:eu-repo/semantics/openAccess",
+          "identifier": null
+        }
+      ]
+    }
+  },
+  "Z61-DOI-HEAD": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.5281/zenodo.13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 302,
+    "location": "https://zenodo.org/doi/10.5281/zenodo.13892251",
+    "server": "envoy"
+  },
+  "Z61-RECORD-HEAD": {
+    "method": "HEAD",
+    "url": "https://zenodo.org/records/13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:12+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "Z61-CC-DEED": {
+    "method": "GET",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "text/html",
+    "metadata_bytes": 36288,
+    "metadata_sha256": "a32bf30706f6ece04c017bf99a233d2df06198c1c43a499d1c4d774d19834ef7",
+    "observed": {
+      "permits_sharing_and_adaptation_even_commercially": true,
+      "requires_attribution_and_sharealike": true
+    }
+  },
+  "Z61-CC-CODE": {
+    "method": "GET",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "text/html",
+    "metadata_bytes": 52403,
+    "metadata_sha256": "90c4db6769d059f7c42902c51ce3a8f91784b488642d63b752060054df7a21d3",
+    "observed": {
+      "states_permission_to_reproduce_and_share": true,
+      "states_attribution_and_sharealike_conditions": true
+    }
+  },
+  "Z61-ZENODO-TERMS": {
+    "method": "GET",
+    "url": "https://about.zenodo.org/terms/",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 14351,
+    "metadata_sha256": "3d2cb5d4bfcfbcb4003c380d456040a302c114f5c0efd122ddc067c9a2dee3b4",
+    "observed": {
+      "requires_respecting_applicable_licenses": true,
+      "says_downloading_does_not_transfer_ipr": true
+    }
+  },
+  "Z61-JOURNAL": {
+    "method": "GET",
+    "url": "https://api.crossref.org/journals/1939-9170",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 5172,
+    "metadata_sha256": "88fb128f414bb6e2e238eebd4d0ddfaba92119e0cfc07540b0b8d25b0c31610b",
+    "observed": {
+      "title": "Ecology",
+      "publisher": "Wiley (John Wiley & Sons)",
+      "issn-type": [
+        {
+          "type": "print",
+          "value": "0012-9658"
+        },
+        {
+          "type": "electronic",
+          "value": "1939-9170"
+        }
+      ]
+    }
+  },
+  "Z61-KYOTO-DOI": {
+    "method": "GET",
+    "url": "https://repository.kulib.kyoto-u.ac.jp/dspace/simple-search?query=10.5281%2Fzenodo.13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 301,
+    "location": "https://repository.kulib.kyoto-u.ac.jp/simple-search?query=10.5281%2Fzenodo.13892251",
+    "server": "envoy"
+  },
+  "Z61-KYOTO-TARGET": {
+    "method": "GET",
+    "url": "https://repository.kulib.kyoto-u.ac.jp/simple-search?query=10.5281%2Fzenodo.13892251",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "metadata_bytes": 3058,
+    "metadata_sha256": "f69128cc3c9eb86ee402dd415f70933a8c63c1f859893562818d6e3789d67531",
+    "observed": {
+      "repository_title_present": true,
+      "empty_dspace_application_tag": true,
+      "contains_exact_doi": false
+    }
+  },
+  "Z61-KYOTO-API": {
+    "method": "GET",
+    "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/discover/search/objects?query=10.5281%2Fzenodo.13892251&size=3",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "application/hal+json;charset=UTF-8",
+    "metadata_bytes": 25885,
+    "metadata_sha256": "930c42d965e3b84466340fffb8ba30314f3a3fd09ef046867d16f60a703869c9",
+    "observed": {
+      "hits": 1,
+      "matched_exact_item": [
+        {
+          "uuid": "bf2842fd-dd9f-42e5-8b57-dbd8c330dcc0",
+          "handle": "2433/292972",
+          "type": "item",
+          "selected_fields": {
+            "dc.relation.doi": [
+              "10.1002/ecy.70053"
+            ],
+            "dc.relation.url": [
+              "https://doi.org/10.5281/zenodo.13892251"
+            ],
+            "dc.rights.uri": [
+              "http://creativecommons.org/licenses/by-nc/4.0/"
+            ],
+            "dc.type": [
+              "data paper"
+            ],
+            "dc.date.issued": [
+              "2025-03"
+            ],
+            "dc.date.available": [
+              "2025-04-02T04:31:37Z"
+            ],
+            "dc.identifier.artnum": [
+              "e70053"
+            ],
+            "dc.publisher": [
+              "WILEY"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "Z61-KYOTO-ITEM": {
+    "method": "GET",
+    "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/items/bf2842fd-dd9f-42e5-8b57-dbd8c330dcc0",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "application/hal+json;charset=UTF-8",
+    "metadata_bytes": 12232,
+    "metadata_sha256": "e9f3d5035272162afd3d4f684a54c60d5884c83475cb881980443e5c5c9dc149",
+    "observed": {
+      "uuid": "bf2842fd-dd9f-42e5-8b57-dbd8c330dcc0",
+      "handle": "2433/292972",
+      "type": "item",
+      "selected_fields": {
+        "dc.relation.doi": [
+          "10.1002/ecy.70053"
+        ],
+        "dc.relation.url": [
+          "https://doi.org/10.5281/zenodo.13892251"
+        ],
+        "dc.rights.uri": [
+          "http://creativecommons.org/licenses/by-nc/4.0/"
+        ],
+        "dc.type": [
+          "data paper"
+        ],
+        "dc.date.issued": [
+          "2025-03"
+        ],
+        "dc.date.available": [
+          "2025-04-02T04:31:37Z"
+        ],
+        "dc.identifier.artnum": [
+          "e70053"
+        ],
+        "dc.publisher": [
+          "WILEY"
+        ]
+      }
+    }
+  },
+  "Z61-PAPER-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.1002/ecy.70053",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:13+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 9381,
+    "metadata_sha256": "7652ae92c300c0c389b0b4e58df33c29012965da9cc08a15ab5526ff2d3e2bf6",
+    "observed": {
+      "DOI": "10.1002/ecy.70053",
+      "type": "journal-article",
+      "publisher": "Wiley",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            3
+          ]
+        ]
+      },
+      "article-number": "e70053",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                10
+              ]
+            ],
+            "date-time": "2025-03-10T00:00:00Z",
+            "timestamp": 1741564800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2025-03-01T00:00:00Z",
+            "timestamp": 1740787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "relation": {},
+      "resource": {
+        "primary": {
+          "URL": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70053"
+        }
+      }
+    }
+  },
+  "Z61-PAPER-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.1002/ecy.70053",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:14+08:00",
+    "status": 302,
+    "location": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70053",
+    "server": "envoy"
+  },
+  "Z61-PAPER-WILEY": {
+    "method": "HEAD",
+    "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70053",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:56:14+08:00",
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  }
+}

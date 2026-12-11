@@ -1,0 +1,35 @@
+{
+  "baseline": "9de23389bf0c53b48435e55499f7152a46edf616451e",
+  "task": "05.05",
+  "state": "partial_temporal_boundary_review",
+  "observations": [
+    {
+      "demand_id": "DREQ-0244",
+      "source_batch": 15,
+      "inherited_evidence_state": "focused_scope_candidate",
+      "condition": "宏生态群体观察和环境数据须分别说明实际观测时期、环境产品构成与时空对齐，ERA5 再分析只支撑有标识的环境参照。",
+      "evidence_ids": ["CF12", "SOSA", "ERA5"]
+    },
+    {
+      "demand_id": "DREQ-0257",
+      "source_batch": 15,
+      "inherited_evidence_state": "focused_scope_candidate",
+      "condition": "恢复项目的多个现场时点按实际项目起点和观测窗口登记，独立基线及模拟参照的时间线与实测分开。",
+      "evidence_ids": ["SOSA", "GHCN", "CMIP6-PCMDI"]
+    },
+    {
+      "demand_id": "DREQ-0259",
+      "source_batch": 15,
+      "inherited_evidence_state": "focused_scope_candidate",
+      "condition": "明确出现、未检出或观察不可用的不同状态及真实观察窗口。对齐外部日值指标时保留观测边界和日统计类型。",
+      "evidence_ids": ["SOSA", "CF12", "GHCN"]
+    },
+    {
+      "demand_id": "DREQ-0209",
+      "source_batch": 25,
+      "inherited_evidence_state": "limited_evidence_pending",
+      "condition": "动物阶段转移矩阵可以支持汇总模型证据，其状态与时间定义不能补齐同一个体或同抽样框中实际生命史与功能性状配对。",
+      "evidence_ids": ["COMADRE-DOI", "SOSA"]
+    }
+  ]
+}

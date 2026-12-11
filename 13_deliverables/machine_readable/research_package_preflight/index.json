@@ -1,0 +1,406 @@
+{
+  "index_version": 1,
+  "task": "16.09",
+  "fixed_commit": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "scope": "internal existing research bytes; verify local paths, structure and version identity",
+  "paths_relative_to": "repository_root",
+  "reference_method": "Git commit and repository-relative path",
+  "profiles": {
+    "phase03_gpt_v1": {
+      "version": "1.0",
+      "status": "historical_reconstructed_research_baseline"
+    },
+    "phase03_codex_review": {
+      "version": "codex-review-1",
+      "status": "historical_independent_research_review"
+    },
+    "m1_taxonomy": {
+      "version": "m1-draft.1",
+      "status": "research_candidate"
+    },
+    "phase07a_research": {
+      "version": "0.1.0",
+      "status": "preserved_research_contract",
+      "historical_archive_edition": "1.0.0",
+      "public_repository_edition": "1.0.1-public"
+    },
+    "m1_metadata": {
+      "version": "0.2.0-m1",
+      "status": "dataset_candidate_with_0.1.0_companions"
+    },
+    "optional_run_binding": {
+      "version": "0.1.0-draft",
+      "status": "optional_research_sidecar"
+    }
+  },
+  "artifacts": [
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "a_imported_tree",
+      "path": "02_taxonomy/phase_03/baseline/taxonomy_a.json",
+      "bytes": 436887,
+      "sha256": "440782f06780b27f57f41c54a3859639cc7903a1b90cb97de20980f68dcfde68",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/nodes",
+      "rows": 310
+    },
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "e_imported_tree",
+      "path": "02_taxonomy/phase_03/baseline/taxonomy_e.json",
+      "bytes": 515970,
+      "sha256": "d46c769946f814fc5027a9304b9fab386d590218235eb8307ec99d89c9d2f028",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/nodes",
+      "rows": 332
+    },
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "imported_crosswalk",
+      "path": "02_taxonomy/phase_03/baseline/crosswalk.json",
+      "bytes": 198650,
+      "sha256": "2fa12b02add4933fedd08686239d60b00a9e5e959285babd9c034bf868fa6e6a",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/mappings",
+      "rows": 226
+    },
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "a_handoff_nodes",
+      "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_a_nodes.json",
+      "bytes": 420617,
+      "sha256": "0da15a831e1cc675b7b1306feebe100ff097f9eedd10a0d668cf6ee8648a7c73",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "",
+      "rows": 310
+    },
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "e_handoff_nodes",
+      "path": "07_evidence/phase_03/gpt_v1.0/taxonomy_e_nodes.json",
+      "bytes": 498556,
+      "sha256": "26ed70b616de850e4c7c39d2bf459065fb8ff094321e0c229a28f86b9a9b66a5",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "",
+      "rows": 332
+    },
+    {
+      "profile": "phase03_gpt_v1",
+      "id": "handoff_crosswalk",
+      "path": "07_evidence/phase_03/gpt_v1.0/a_to_e_crosswalk.json",
+      "bytes": 191799,
+      "sha256": "ed6c7f29136a0a5b755c8b5d9e22069a4a8a0e2fcb032c6b58955772706c9734",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "",
+      "rows": 226
+    },
+    {
+      "profile": "phase03_codex_review",
+      "id": "node_definitions",
+      "path": "02_taxonomy/phase_03/review/definitions.json",
+      "bytes": 1389517,
+      "sha256": "19a4a0190f6ee8a36d2902fe02799224c90ddeacf45792c2d0cdde8af60c3eb6",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/nodes",
+      "rows": 642
+    },
+    {
+      "profile": "phase03_codex_review",
+      "id": "reviewed_crosswalk",
+      "path": "02_taxonomy/phase_03/review/crosswalk.json",
+      "bytes": 321417,
+      "sha256": "2d5f1f68ea2975729f821b0abaf0c62e6c0b9b53e8e852b1eb8fead11b15a39b",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/mappings",
+      "rows": 226
+    },
+    {
+      "profile": "phase03_codex_review",
+      "id": "reviewed_authority_mappings",
+      "path": "02_taxonomy/phase_03/review/authority_mapping.json",
+      "bytes": 3488282,
+      "sha256": "54e8dfe091af0cedf427aab75889aa2ea997cfa550d28b6a6a51ba9d6a0daea5",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/mappings",
+      "rows": 5695
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "candidate_tree_both_tracks",
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "bytes": 1197423,
+      "sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/nodes",
+      "rows": 646
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "historic_path_migration_candidates",
+      "path": "02_taxonomy/m1/node_history.json",
+      "bytes": 222267,
+      "sha256": "3f7c0710c68c8c478e36b4cad5aff38610818df1584b7d299907fa9334aa4cfe",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/historical_paths",
+      "rows": 642
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "candidate_crosswalk",
+      "path": "02_taxonomy/m1/crosswalk.json",
+      "bytes": 285171,
+      "sha256": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/mappings",
+      "rows": 227
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "candidate_crosswalk_a_to_e",
+      "path": "02_taxonomy/m1/a_to_e.csv",
+      "bytes": 90105,
+      "sha256": "1285da98fc39df38642abf48f27aa072c7472ff8184bcbb99590568b8ea617bb",
+      "format": "csv",
+      "rows": 227,
+      "columns": 5,
+      "readability": "parsed_all_rows"
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "candidate_crosswalk_e_to_a",
+      "path": "02_taxonomy/m1/e_to_a.csv",
+      "bytes": 90104,
+      "sha256": "4b7f032865c0117d3de1354d14e66d85a99b1ad416e8342d641aa0579a6a9fa5",
+      "format": "csv",
+      "rows": 227,
+      "columns": 5,
+      "readability": "parsed_all_rows"
+    },
+    {
+      "profile": "m1_taxonomy",
+      "id": "candidate_authority_mappings",
+      "path": "02_taxonomy/m1/authority_audit.json",
+      "bytes": 3792913,
+      "sha256": "10a2bbd70be6af26ff175621e8dafe027526f3e62a18b2781d51d8294ac7b122",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/mappings",
+      "rows": 5701
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "dataset_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json",
+      "bytes": 27779,
+      "sha256": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/dataset.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "scientific_entity_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+      "bytes": 4597,
+      "sha256": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/scientific_entity.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "relationship_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+      "bytes": 13082,
+      "sha256": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/relationship.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "access_policy_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json",
+      "bytes": 9736,
+      "sha256": "ed69129c9aa46e6174fa8b791f6f5e3171368007f37d1205f0c79eaa00874766",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/access_policy.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "provenance_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+      "bytes": 6095,
+      "sha256": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/provenance.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "evidence_schema",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json",
+      "bytes": 10752,
+      "sha256": "2d28b34e6c6bf712c9e7d2cfa3c9dfb0cffd31c1aa309fb22eecf1f9d06b4d5f",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/evidence.schema.json"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "original_machine_dictionary",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/common_metadata_dictionary.json",
+      "bytes": 157676,
+      "sha256": "c07bb00182b967c9b671a5279609b325fd763c0d976a60a13630f5ae5a260ba5",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/fields",
+      "rows": 392
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "field_standard_crosswalk",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/standard_field_mapping.csv",
+      "bytes": 25138,
+      "sha256": "8a640a087a1e71f66edb17a814b2124969fe17d40a142496368f607832f2055d",
+      "format": "csv",
+      "rows": 87,
+      "columns": 10,
+      "readability": "parsed_all_rows"
+    },
+    {
+      "profile": "phase07a_research",
+      "id": "archive_and_publication_provenance",
+      "path": "01_research/phase_07a/history/archive_provenance.json",
+      "bytes": 29270,
+      "sha256": "e68ee0804f5b5dc2bf96d989eec7c343e6f94baf0baf1f9f51df1cea3d393a79",
+      "format": "json",
+      "readability": "parsed"
+    },
+    {
+      "profile": "m1_metadata",
+      "id": "metadata_version_register",
+      "path": "01_research/phase_07a/m1/metadata-version.json",
+      "bytes": 307,
+      "sha256": "dd73ff543479216ad09267f30da4fc85fbdd5c338f3d8f641c6d70fd5d71eb54",
+      "format": "json",
+      "readability": "parsed"
+    },
+    {
+      "profile": "m1_metadata",
+      "id": "candidate_dataset_schema",
+      "path": "01_research/phase_07a/m1/dataset.schema.json",
+      "bytes": 32118,
+      "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json"
+    },
+    {
+      "profile": "m1_metadata",
+      "id": "candidate_dictionary_overlay",
+      "path": "01_research/phase_07a/m1/field_dictionary_update/classification_field_dictionary.json",
+      "bytes": 16908,
+      "sha256": "44fe976b781c68748a58a4e94cd6f6ccd43e26e3aac5587eb2012f8f796387f6",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/fields",
+      "rows": 33
+    },
+    {
+      "profile": "m1_metadata",
+      "id": "formal_registry_contract",
+      "path": "01_research/phase_07a/m1/formal_classification_registry.schema.json",
+      "bytes": 1005,
+      "sha256": "f3a239aa60c450417a67b0c4f9079ee46139daf1b6f5fe51fdc5c961ee927a2a",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": null
+    },
+    {
+      "profile": "m1_metadata",
+      "id": "empty_registry_publication_state",
+      "path": "04_standards/m1/formal_classification_registry.json",
+      "bytes": 52,
+      "sha256": "8a40d227d31cbb63241cfe7d8230677a5ac889f05c178ebe2ddcdd8176756ca0",
+      "format": "json",
+      "readability": "parsed",
+      "array_pointer": "/publications",
+      "rows": 0
+    },
+    {
+      "profile": "optional_run_binding",
+      "id": "optional_binding_schema",
+      "path": "11_validation/audit_reports/run_bindings_next/run_bindings.schema.json",
+      "bytes": 2517,
+      "sha256": "35176bbd02d3eb099564dae10aa54a0ad5f635c114b138c51ead7148e9f2a9ae",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/research/run-bindings/0.1.0-draft"
+    },
+    {
+      "profile": "optional_run_binding",
+      "id": "optional_binding_independent_catalog_schema",
+      "path": "01_research/phase_07a/m1/run_binding_catalog.schema.json",
+      "bytes": 2848,
+      "sha256": "31f70a513948046a2a7ca8507f460c3cbe6f30b8efc03f39309dc008e2e7bb77",
+      "format": "json",
+      "readability": "parsed",
+      "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+      "schema_id": "https://lifescience-ai4s.invalid/schemas/research/run-binding-catalog/0.1.0-draft"
+    }
+  ],
+  "version_state": {
+    "track_historical_import_matches_handoff": true,
+    "m1_candidate_tree_version": "m1-draft.1",
+    "phase07a_editions": {
+      "original_study": "0.1.0",
+      "historical_archive": "1.0.0",
+      "public_repository_edition": "1.0.1-public",
+      "candidate_dataset_schema": "0.2.0-m1",
+      "unchanged_companion_record_schema": "0.1.0",
+      "release_status": "research_candidate",
+      "source_commit": "5a992b93b68ff128e45ea21f2fa84ceb911510ef"
+    },
+    "registry_contract_version": "1",
+    "formal_registry_publications": 0,
+    "formal_migration": false,
+    "g2": "open"
+  },
+  "m1_core_schema_sources": {
+    "dataset": "01_research/phase_07a/m1/dataset.schema.json",
+    "scientific_entity": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+    "relationship": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+    "access_policy": "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json",
+    "provenance": "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+    "evidence": "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json"
+  },
+  "effective_m1_dictionary_builder": {
+    "script": "11_validation/audit_reports/machine_dictionary_release_next/verify.py",
+    "option": "--effective-dictionary",
+    "materialization": "stdout_only; do not replace source dictionary"
+  },
+  "recommended_task_state": "partial"
+}

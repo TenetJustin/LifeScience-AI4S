@@ -1,0 +1,2198 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "scope": "P14-R13 independent offline black-box replay of synthetic environmental metadata and file counts",
+  "baseline_native_inputs_sha256": {
+    "01_research/phase_07a/m1/validate.py": "b7f22d911e24ceecfdd15c020dfa94174031c1c3e990b69dc0287f27286d4c66",
+    "01_research/phase_07a/m1/build_schema.py": "63bbbb43d595412437eaf6922b448a2c43af89221c493b897fb13a57590e9d0f",
+    "01_research/phase_07a/m1/run_bindings.py": "6ea32b2c9e9c706005a8ebfcc0b301392ea2e894f82effb965a81ceebced3ea3",
+    "01_research/phase_07a/m1/dataset.schema.json": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+    "01_research/phase_07a/m1/formal_classification_registry.schema.json": "f3a239aa60c450417a67b0c4f9079ee46139daf1b6f5fe51fdc5c961ee927a2a",
+    "01_research/phase_07a/phase07a_v0.1.0/dataset.schema.json": "d3aea512c2700fc035c1b836d45b85eafd88d2c3ac126d4ec8a4524d79f333fb",
+    "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1",
+    "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+    "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json": "ed69129c9aa46e6174fa8b791f6f5e3171368007f37d1205f0c79eaa00874766",
+    "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d",
+    "01_research/phase_07a/phase07a_v0.1.0/evidence.schema.json": "2d28b34e6c6bf712c9e7d2cfa3c9dfb0cffd31c1aa309fb22eecf1f9d06b4d5f",
+    "01_research/phase_07a/phase07a_v0.1.0/validate.py": "5f28d0305cbbc842b006c2c7d1b2691113dd55be5d09331768e4b25a616440f0",
+    "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json": "1a66f0ce2dbb7bb88815a75dd4949184298b0049fddaa7b4c6498fe8cb7345b9",
+    "04_standards/m1/formal_classification_registry.json": "8a40d227d31cbb63241cfe7d8230677a5ac889f05c178ebe2ddcdd8176756ca0",
+    "02_taxonomy/phase_03/review/definitions.json": "19a4a0190f6ee8a36d2902fe02799224c90ddeacf45792c2d0cdde8af60c3eb6",
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db"
+  },
+  "candidate_inputs_sha256": {
+    "01_research/phase_07a/m1/validate.py": "3f36aa2350a1d73b227f3adfc0db229b4d19172bc85b09a323140ec9f7c5683f",
+    "01_research/phase_07a/m1/quantity_semantics.py": "b69ccc00a62c573d43dc06870bc17cbb71a149a61a34bba297db7a09fd0d7503"
+  },
+  "baseline_only": false,
+  "scenarios": 40,
+  "profiles": [
+    "internal",
+    "release"
+  ],
+  "assertions": 80,
+  "passed": 80,
+  "historical_unit_cases": 11,
+  "real_asset_payloads_read": 0,
+  "historical_cases_with_expected_diagnostic": 22,
+  "issues_real_authorization": false,
+  "formal_unit_profile_approved": false,
+  "g2": "open",
+  "cases": [
+    {
+      "case": "metres_mistaken_for_byte_count",
+      "profile": "internal",
+      "original_difference": "U01",
+      "fixture_sha256": "0c9d0188c24bde972a7e5162013b8da2ed7e9569abba5e6e6c720a3f79391594",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_kind_mismatch",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "metres_mistaken_for_byte_count",
+      "profile": "release",
+      "original_difference": "U01",
+      "fixture_sha256": "62127da011a5e23347d7fffa8ff8315e9931f4df329a9605524ca4d01f954c46",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_kind_mismatch",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "file_count_mistaken_for_record_count",
+      "profile": "internal",
+      "original_difference": "U01",
+      "fixture_sha256": "87b7cf8a52c8ceb02ffdccf04fda0c9cf3c70f7926dea895cefd542fee221db4",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_kind_mismatch",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "file_count_mistaken_for_record_count",
+      "profile": "release",
+      "original_difference": "U01",
+      "fixture_sha256": "68f4e529b991d8eee13e8053909b23e3eb48642ce941fe7ca54aea520f168550",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_kind_mismatch",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "source_literal_units_retained_but_unresolved",
+      "profile": "internal",
+      "original_difference": "U04",
+      "fixture_sha256": "7496c523c8455464416618ac1a43c98d38975c3aa6df88023e26a04f9bfdbc6b",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "unit_unknown"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "unit_unknown",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "source_literal_units_retained_but_unresolved",
+      "profile": "release",
+      "original_difference": "U04",
+      "fixture_sha256": "08351bd12711431b114f7938c6518ff7532ef7886f7c65c2d501e9201f1818e0",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "unit_unknown"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "unit_unknown",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fractional_exact_bytes_in_manifest",
+      "profile": "internal",
+      "original_difference": "U04",
+      "fixture_sha256": "7e23e2950506fd024ae31799a40078523a2eb0563088bfdcad7b23929af8d2b1",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "exact_cardinality"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "exact_cardinality",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fractional_exact_bytes_in_manifest",
+      "profile": "release",
+      "original_difference": "U04",
+      "fixture_sha256": "604d047b466196f95b9967052a719e59f3dd3ed1d10e1d478fa919ecfc746a8e",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "exact_cardinality"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "exact_cardinality",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "right_unit_label_with_wrong_factor",
+      "profile": "internal",
+      "original_difference": "U02",
+      "fixture_sha256": "f3aa7dda866e40569b6051d09444169893bf0d238e4d3ff587458530da245a37",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "right_unit_label_with_wrong_factor",
+      "profile": "release",
+      "original_difference": "U02",
+      "fixture_sha256": "856df538fd5963725e73a34289418377a366d23663dff72d6ba2665b1e5e4fcd",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "different_dimensions_even_when_value_matches",
+      "profile": "internal",
+      "original_difference": "U02",
+      "fixture_sha256": "bee9fc5f09b3f6f684ed31310cd06a18f11f457203469434c63290461e10d26d",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_dimension_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_dimension_mismatch",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "different_dimensions_even_when_value_matches",
+      "profile": "release",
+      "original_difference": "U02",
+      "fixture_sha256": "e2c646676bf9167b07dd09a38a7346345203cf8f6834d4341b4fe8b23cfad85e",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_dimension_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_dimension_mismatch",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_vs_binary_prefix",
+      "profile": "internal",
+      "original_difference": "U02",
+      "fixture_sha256": "1c88f011e2510f0248ce56be6bb003638be60737b689c940d20db36345ca0340",
+      "context_sha256": "23b81b6a19bbcfe2aa348032dcc7a5a4b1b6e20b5efbae3a04948b0c9e7a0e11",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_vs_binary_prefix",
+      "profile": "release",
+      "original_difference": "U02",
+      "fixture_sha256": "34705f0d4be50652f9095c264ccceaf35a7345e10b22fb4fb6432c43c5a11fd6",
+      "context_sha256": "23b81b6a19bbcfe2aa348032dcc7a5a4b1b6e20b5efbae3a04948b0c9e7a0e11",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absolute_temperature_treated_as_delta",
+      "profile": "internal",
+      "original_difference": "U02",
+      "fixture_sha256": "c71d35ea4746b57e15d3b275dad5d05c499298b6ea67d564826653178ced931d",
+      "context_sha256": "333828bf1935d6217b1974bf6fb026499ec54075c87e7e344676c4e34f49e28d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absolute_temperature_treated_as_delta",
+      "profile": "release",
+      "original_difference": "U02",
+      "fixture_sha256": "c5efec816e924a6a50dbd2bad7e69369be38639f6681a2154e3cd5deeb50b539",
+      "context_sha256": "333828bf1935d6217b1974bf6fb026499ec54075c87e7e344676c4e34f49e28d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_missing_level",
+      "profile": "internal",
+      "original_difference": "U03",
+      "fixture_sha256": "ce136e6503d0cdb716570ecf5baeb1ce934037675932b2fe26ad15248a9e7024",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_missing_level",
+      "profile": "release",
+      "original_difference": "U03",
+      "fixture_sha256": "c61fff86a7304c937ccb53bb6faaceebbf67f8b3f9b11836a79bf02d5a4e7cfa",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_wrong_dimension",
+      "profile": "internal",
+      "original_difference": "U03",
+      "fixture_sha256": "15959de024a577ad8033224455c92281308b932588d05d0b9cec4fd944c85703",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "interval_kind_mismatch",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_wrong_dimension",
+      "profile": "release",
+      "original_difference": "U03",
+      "fixture_sha256": "617f75817b7d36a7d56e1397b82ba24987cbceb49b8c720f5d4ac7cc522903db",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_kind_mismatch"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "interval_kind_mismatch",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_units_without_namespace_evidence",
+      "profile": "internal",
+      "original_difference": "U03",
+      "fixture_sha256": "62343342b72bb47fd9f83482eb9d9a7ec565d9e44abfb9969a58321e48cb29a7",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_unit_namespace"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_unit_namespace",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_units_without_namespace_evidence",
+      "profile": "release",
+      "original_difference": "U03",
+      "fixture_sha256": "666a7ea2df17c0b4bb1a6914dde9795d447288d67e750ac874c23da8777696bd",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_unit_namespace"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_unit_namespace",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        }
+      ],
+      "original_gap_diagnosed": true,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "safe_record_count_and_supported_timestamp",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "5744a1bfb52bd02ba83f34c1364b62f1702b3b21fa482c3309afa6f46e250de9",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "safe_record_count_and_supported_timestamp",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "d8ae9a53c8909d55ec3936cfdcf73e45013225f652216d90b8fc9e7cdca29657",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "invalid_calendar_day_keeps_native_diagnostic",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "35a5224b380925e4bc210b7c4248a84a3af87d2be5b2695e31fa5c53e10d00c2",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "invalid_calendar_day_keeps_native_diagnostic",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "8cd04aa6a94c6c23dc943548b3833d9325d9d553f27b00d0feec6a456a6a48b8",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "missing_timestamp_offset_keeps_native_diagnostic",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "44d1d257c27fdad7a3ed0817992235317501f794afe33f0311d33d45333aeb6f",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "missing_timestamp_offset_keeps_native_diagnostic",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "3a412ff224d0f3e5600c2e8a7ab6cdbb92199c3b7e1b25747dd8c0898ab62086",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "scale_boolean_is_not_a_number",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "7bbce8d8c4ffbc5f872aa1ff6e658cc8b2a710c30bc411869f3946185d651e03",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "scale_boolean_is_not_a_number",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "f22c90116ab9dcc1f7eb34619bf0d28d282dd8edee8da63be6564ea2ad21a7ad",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "native_quantity_as_text_is_rejected",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "73676976240ac31928aab116b6b0dc7e65ca33d253876e582007086e3901b3fb",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "native_quantity_as_text_is_rejected",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "be3f7b50c4c9a12d4bdceec785e5bbe2ef1f8ab9d627419e4b62f68259b604a6",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 1,
+      "baseline_native_codes": [
+        "schema"
+      ],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "native_reject",
+      "observed_semantic": "native_reject",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "raw_boolean_does_not_mean_one_metre",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "7cff8cd691664b58f479b5f8dcb35383906500959b2375a62d52508e0f614bef",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending_or_blocked",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "raw_boolean_does_not_mean_one_metre",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "6a414359780f03d9916fb360c64b1547e6459ca06181ef3945d2498fed820336",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending_or_blocked",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "raw_numeric_text_requires_typed_original_evidence",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "a13019aa8089f57bdbf606bab45ff327c56f06063ff06b6fb8227901bf3c4749",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending_or_blocked",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "raw_numeric_text_requires_typed_original_evidence",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "ff511c6ba799896f9df532f44b6d61203910d871d1e0d356c1085dd909eb03fb",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending_or_blocked",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "centimetre_to_metre_is_accepted",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "ca41e03e4dcb6252b174192650a6025d8fd09cab75f30138d9cd07bcf3e57e19",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "centimetre_to_metre_is_accepted",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "1a565f963f9dc9d7e310f453c732ab6d3b44832b1fab95978d39bf0b9c9860c6",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "declared_binary_multiplier_is_accepted",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "335eaa09ce93223761ef2c9b04f1c8944128c585139ece1687a2e74e0c63296e",
+      "context_sha256": "23b81b6a19bbcfe2aa348032dcc7a5a4b1b6e20b5efbae3a04948b0c9e7a0e11",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "declared_binary_multiplier_is_accepted",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "3625fe1e20e1e25e7611a4c5b25d4d24849b87ff08f235afa4008980e1bc7592",
+      "context_sha256": "23b81b6a19bbcfe2aa348032dcc7a5a4b1b6e20b5efbae3a04948b0c9e7a0e11",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fractional_scaled_unit_represents_whole_bytes",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "905e153fe888f5a7167b1a83314ebbad74bb2d93b93f7f54b7faa98616b2c7d0",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fractional_scaled_unit_represents_whole_bytes",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "8b2b18d50c137c806e369aa0967a2027c3553fb868883f9f964e7c638a042b81",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absolute_temperature_affine_positive",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "a5e866f045e358cc0ea1dfdd788689a2f2668fe2ed9606a730f1e5fdecf2c135",
+      "context_sha256": "333828bf1935d6217b1974bf6fb026499ec54075c87e7e344676c4e34f49e28d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absolute_temperature_affine_positive",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "166781220854fe64a035afa19b4cd42fe875a606ba4cbea828339c96bfa5d620",
+      "context_sha256": "333828bf1935d6217b1974bf6fb026499ec54075c87e7e344676c4e34f49e28d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "interval_dimension_agrees_across_unit_scale",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "86798c194dc88472c525c4ec192a807ab3fe83ea6c90f425cf5da0cccb3f91f8",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_dimension_agrees_across_unit_scale",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "f128ae467e4034c0560bbd7efde1a8d22381f4744248f5ec710ff976e230621b",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "wide_exact_integer_is_not_truncated_at_2_pow_53",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "5e6d654010596708f0e0e035418087e7d279d300759d1f1c8114a4a453e69c76",
+      "context_sha256": "79c2e122d58832307d77fb41fdc52faa445b0373aeb5162deb01aa70e23e17ec",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "wide_exact_integer_is_not_truncated_at_2_pow_53",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "fd0a2b3cef371c771b7103b06afd544183a8c3a554bc9677bb3e35b4261dae01",
+      "context_sha256": "79c2e122d58832307d77fb41fdc52faa445b0373aeb5162deb01aa70e23e17ec",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "high_magnitude_neighbour_integer_has_distinct_value",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "425c9f2dfdc83b83edfc1d0fe7abc872c6b090b341cebbcc0e93b00fec694fa1",
+      "context_sha256": "79c2e122d58832307d77fb41fdc52faa445b0373aeb5162deb01aa70e23e17ec",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "high_magnitude_neighbour_integer_has_distinct_value",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "55c4599c844bdafc01c1307b3829c7bcdc470042755c66ed19e4da2a23987ac2",
+      "context_sha256": "79c2e122d58832307d77fb41fdc52faa445b0373aeb5162deb01aa70e23e17ec",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "json_fraction_keeps_an_exact_tail_when_converted",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "9787a5f7f7cebdc53fb13c0a4355407bb9a986fd7bc63e2124e44f0cc7d11143",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "json_fraction_keeps_an_exact_tail_when_converted",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "03e92372b2bdb1b9876f7846cc8c2b7767b5c93aacf9036eff33fd2e5c579d4d",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "json_fraction_cannot_silently_lose_exact_tail",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "94d7d136d21c68bf1cc38c68933b44a4075fa7eed5ef792969341f2fe52cb1ce",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "json_fraction_cannot_silently_lose_exact_tail",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "e94c36191bfbc8f402df964e0e8e2b8125dc3b6c765982222a4c055f6da1ace2",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_precision_exact_beyond_default_28_digit_context",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "0ba3d596e2f2211c8fbc64bd81340e5c68d0bff80cf508b42b2e23cd75caedc6",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_precision_exact_beyond_default_28_digit_context",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "a02a53b00927cef876dfb5f4b6756386eb93749a9a7cbb125a7fcccecf0ef6e6",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_context_must_not_round_away_a_two_digit_change",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "15b25bee5e9a1c119df880bd26857addde6260ce1f7babc5064cbd5bbe44b810",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "decimal_context_must_not_round_away_a_two_digit_change",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "eefc2a07dcc05aa7b19c8c3d7f9f825606ea3a5d51c75167079b6561a84f6303",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_arithmetic"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_arithmetic",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "large_supported_exponent_has_compatible_unit",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "376b800a9805d9c1b7583f3cf71270d7e4b5aad47149e6e8def95ed6d2c1a834",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "large_supported_exponent_has_compatible_unit",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "e0f12eda5d55939712115d1b6bd319c6ff3e2abb8e13c9d0c076435701d84f95",
+      "context_sha256": "8ebf1442a7cfa6a370b9343c87cb39406306f59c02c2a36e3764d8f67a0a5cb0",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absent_professional_quantity_profile_stays_pending",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "5e610963944760056360c07ebec3fb119a99269824259ef851140e6f6c6a52df",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_unknown"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "quantity_kind_unknown",
+          "location": "/records/dataset/0/quality/0/value"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "absent_professional_quantity_profile_stays_pending",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "02b7667401403d673485eec7859ed1b5f2cd8a8aee9b729cfd503ede15708641",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_kind_unknown"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "quantity_kind_unknown",
+          "location": "/records/dataset/0/quality/0/value"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "verified_unit_strings_do_not_infer_raw_unit_namespace",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "ca41e03e4dcb6252b174192650a6025d8fd09cab75f30138d9cd07bcf3e57e19",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/0"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "verified_unit_strings_do_not_infer_raw_unit_namespace",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "1a565f963f9dc9d7e310f453c732ab6d3b44832b1fab95978d39bf0b9c9860c6",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_context"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "conversion_context",
+          "location": "/records/evidence/11"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "interval_only_approves_explicit_scope_and_confidence",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "ed6923fb507f7d92598d65f84ceda6a379a13638a739496e056a555144371e26",
+      "context_sha256": "5fd0195134ee70e63582d4f1813894aa7fb39de42ced1ba9fc4414df85e33e7e",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_only_approves_explicit_scope_and_confidence",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "3d11ed27b88922ae903e2938ad640cda957c342c87b6c099829ea2d5fe9c593f",
+      "context_sha256": "5fd0195134ee70e63582d4f1813894aa7fb39de42ced1ba9fc4414df85e33e7e",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_only_without_level_does_not_escape_audit",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "4c7f4714cd8b00c95261d988d094c3376d4502ea943ed9eb52b0836481d1a7e8",
+      "context_sha256": "5fd0195134ee70e63582d4f1813894aa7fb39de42ced1ba9fc4414df85e33e7e",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_confidence_level",
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_only_without_level_does_not_escape_audit",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "8f094437b74f270d03e8797560cfe05c4a8d222fb3c776379b5b16606443ac95",
+      "context_sha256": "5fd0195134ee70e63582d4f1813894aa7fb39de42ced1ba9fc4414df85e33e7e",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_confidence_level",
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_only_without_context_is_not_inapplicable",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "4c7f4714cd8b00c95261d988d094c3376d4502ea943ed9eb52b0836481d1a7e8",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level",
+        "interval_unit_namespace"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_unit_namespace",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        },
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_confidence_level",
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "interval_only_without_context_is_not_inapplicable",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "8f094437b74f270d03e8797560cfe05c4a8d222fb3c776379b5b16606443ac95",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "pending",
+      "observed_semantic": "pending",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_confidence_level",
+        "interval_unit_namespace"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "pending",
+          "code": "interval_unit_namespace",
+          "location": "/records/dataset/0/quality/0/interval/unit"
+        },
+        {
+          "severity": "pending",
+          "code": "interval_confidence_level",
+          "location": "/records/dataset/0/quality/0/interval/level"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_confidence_level",
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "7102365812cfc34deed89a453aed051cb8e2e5f68d1f4c4fa84c3cbff54cbc53",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_normalized_value"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_normalized_value",
+          "location": "/records/evidence/0/normalized"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "conversion_normalized_value",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "dedbad0b5b805a36ebf584039aa66840f32d89a41e0a81e1876a66acd9867e9c",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "conversion_normalized_value"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "conversion_normalized_value",
+          "location": "/records/evidence/11/normalized"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "conversion_normalized_value",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "aligned_exact_scalar_does_not_require_extra_unit_labels",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "d7590a67fb1d57c0a11d3a1ff036f8b97f5de2beb9940a5f496b54bb87e69d0f",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "aligned_exact_scalar_does_not_require_extra_unit_labels",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "97c603f1ba410e45a426690f41f22f35d54e0bda432e432cc1ebda312a99fca1",
+      "context_sha256": "62fcbb0a3b2631e3e5ba7f8e1979add1f693ecb59f03bb5e98a2371b53e84c47",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "matched",
+      "observed_semantic": "matched",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fixed_scale_kind_cannot_be_relabelled_by_context",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "10723baa27a730d30024cdbff0941270bb34f9bb91713723e52cdc5a59a85aa9",
+      "context_sha256": "ffa087512c1ac26dec831aa4c58620f09e069e480cd59ef2391ac4db6d7c275f",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_context_conflict"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_context_conflict",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "quantity_context_conflict",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "fixed_scale_kind_cannot_be_relabelled_by_context",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "498b8560f5cb2143df8e00593fcf136e783ab6cc1f6569c6d1f6d2c8f4341db1",
+      "context_sha256": "ffa087512c1ac26dec831aa4c58620f09e069e480cd59ef2391ac4db6d7c275f",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "quantity_context_conflict"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "quantity_context_conflict",
+          "location": "/records/dataset/0/scale/0/quantity"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "quantity_context_conflict",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "false_equivalence_of_interval_bounds_at_float_precision",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "71e51fd194dd22adc66521350286068f364f7a8e58de49ddf0cd250227ea60a3",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_order"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "interval_order",
+          "location": "/records/dataset/0/quality/0/interval"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_order",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "false_equivalence_of_interval_bounds_at_float_precision",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "712f8f611a9978d01f77474eebfa50f022d0e63fca8fe4172f7f65af2fd52abd",
+      "context_sha256": "fcddb13be568e60b837057a47e1158e4278ddef9392430e659ac1ef8c69db1a4",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "blocked",
+      "observed_semantic": "blocked",
+      "optional_exit_code": 1,
+      "quantity_finding_codes": [
+        "interval_order"
+      ],
+      "quantity_findings": [
+        {
+          "severity": "blocked",
+          "code": "interval_order",
+          "location": "/records/dataset/0/quality/0/interval"
+        }
+      ],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": "interval_order",
+      "reported_formal_adoption": false,
+      "checked_quantities": 1,
+      "checked_intervals": 1,
+      "passed": true
+    },
+    {
+      "case": "ordinary_metadata_does_not_require_a_measurement",
+      "profile": "internal",
+      "original_difference": null,
+      "fixture_sha256": "b6095ddb1b8785a64f5ac35bbe749bb1a4deda3623d13e0cf06ab93a60c1d0f2",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "not_applicable",
+      "observed_semantic": "not_applicable",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    },
+    {
+      "case": "ordinary_metadata_does_not_require_a_measurement",
+      "profile": "release",
+      "original_difference": null,
+      "fixture_sha256": "7238e72e2f95ee64505e6b8390a3ab70ee7d1d5d0f128477977b6f86a86e38ac",
+      "context_sha256": "4f2c10c7d01a7f945029778a81cc916ba0082ea9af87b8e551ffa367fa93505d",
+      "baseline_native_exit_code": 0,
+      "baseline_native_codes": [],
+      "baseline_native_as_expected": true,
+      "default_unchanged": true,
+      "expected_semantic": "not_applicable",
+      "observed_semantic": "not_applicable",
+      "optional_exit_code": 0,
+      "quantity_finding_codes": [],
+      "quantity_findings": [],
+      "original_gap_diagnosed": null,
+      "additional_expected_code": null,
+      "reported_formal_adoption": false,
+      "checked_quantities": 0,
+      "checked_intervals": 0,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "rule_baseline": "8a3453d30487912f45d4e1ba0f68fdd4d4bcc3a0",
+  "scope": "synthetic_local_metadata_only",
+  "source_receipts": 2,
+  "inherited_receipt_producers": 4,
+  "passed": 27,
+  "total": 27,
+  "cases": [
+    {
+      "case": "all_four_checks_fixed_and_documented",
+      "summary_status": "pass",
+      "check": "version",
+      "check_status": "pass",
+      "evidence_preserved": true,
+      "codes": [],
+      "passed": true
+    },
+    {
+      "case": "missing_result_stays_unknown",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "check_receipt_missing"
+      ],
+      "passed": true
+    },
+    {
+      "case": "wrong_rule_version_stays_unknown",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "check_scope_or_rule_version_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stale_scoped_observation_stays_unknown",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "check_scope_or_rule_version_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "case": "evidence_absent_stays_unknown",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "check_evidence_missing"
+      ],
+      "passed": true
+    },
+    {
+      "case": "tampered_receipt_does_not_become_pass",
+      "summary_status": "unknown",
+      "check": "files",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "check_receipt_missing_or_hash_mismatched"
+      ],
+      "passed": true
+    },
+    {
+      "case": "uninspected_rows_remain_in_coverage_denominator",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "record_coverage_incomplete"
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty_denominator_is_not_100_percent",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "record_denominator_unresolved"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unknown_value_kept_as_original_finding",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "unknown_value"
+      ],
+      "passed": true
+    },
+    {
+      "case": "not_applicable_field_does_not_prove_complete_rows",
+      "summary_status": "unknown",
+      "check": "records",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "not_applicable"
+      ],
+      "passed": true
+    },
+    {
+      "case": "upstream_duplicate_key_conflict_is_reported",
+      "summary_status": "fail",
+      "check": "records",
+      "check_status": "fail",
+      "evidence_preserved": true,
+      "codes": [
+        "same_key_conflicting_rows",
+        "same_key_conflicting_rows"
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_file_receipt_cannot_pass_fixity",
+      "summary_status": "unknown",
+      "check": "files",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "expected_file_receipt_missing"
+      ],
+      "passed": true
+    },
+    {
+      "case": "staged_manifest_waits_when_fixity_is_unavailable",
+      "summary_status": "unknown",
+      "check": "version",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "version_waits_for_release_scoped_fixity"
+      ],
+      "passed": true
+    },
+    {
+      "case": "same_size_changed_bytes_remain_failure",
+      "summary_status": "fail",
+      "check": "files",
+      "check_status": "fail",
+      "evidence_preserved": true,
+      "codes": [
+        "byte_or_digest_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "case": "wrong_release_fixity_receipt_is_not_accepted",
+      "summary_status": "fail",
+      "check": "files",
+      "check_status": "fail",
+      "evidence_preserved": true,
+      "codes": [
+        "file_outside_pinned_identity",
+        "expected_file_receipt_missing"
+      ],
+      "passed": true
+    },
+    {
+      "case": "version_inventory_and_report_file_inventory_must_align",
+      "summary_status": "fail",
+      "check": "version",
+      "check_status": "fail",
+      "evidence_preserved": true,
+      "codes": [
+        "version_and_file_inventory_disagree"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unverified_predecessor_is_not_a_ready_version",
+      "summary_status": "unknown",
+      "check": "version",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "predecessor_unverified"
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty_lifecycle_list_without_scan_coverage_is_unknown",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scan_coverage_unverified"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stale_lifecycle_scan_is_not_current_evidence",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scan_time_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "case": "malformed_lifecycle_event_is_not_silently_ignored",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_event_unresolved"
+      ],
+      "passed": true
+    },
+    {
+      "case": "withdrawn_component_is_reported_even_with_incomplete_scan",
+      "summary_status": "fail",
+      "check": "lifecycle",
+      "check_status": "fail",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scan_coverage_unverified",
+        "block_affected_payload_and_retain_tombstone"
+      ],
+      "passed": true
+    },
+    {
+      "case": "withdrawn_sibling_does_not_withdraw_the_target",
+      "summary_status": "pass",
+      "check": "lifecycle",
+      "check_status": "pass",
+      "evidence_preserved": true,
+      "codes": [],
+      "passed": true
+    },
+    {
+      "case": "metadata_correction_requires_review_for_metadata_target",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "review_affected_metadata_without_payload_change"
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty_component_scope_is_invalid",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scope_unresolved"
+      ],
+      "passed": true
+    },
+    {
+      "case": "whole_scope_with_extra_identifier_is_invalid",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scope_unresolved"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_metadata_pointer_is_not_ignored",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "lifecycle_scope_unresolved"
+      ],
+      "passed": true
+    },
+    {
+      "case": "paper_retraction_retains_warning_without_inventing_data_withdrawal",
+      "summary_status": "unknown",
+      "check": "lifecycle",
+      "check_status": "unknown",
+      "evidence_preserved": true,
+      "codes": [
+        "notify_reference_warning"
+      ],
+      "passed": true
+    }
+  ],
+  "cli": {
+    "complete_return_code": 0,
+    "incomplete_return_code": 1,
+    "complete_matches_internal_function": true,
+    "incomplete_scope_status": "unknown",
+    "invalid_source_return_code": 1,
+    "invalid_source_status": "unknown"
+  },
+  "rule_key_order_independent": true,
+  "production_gate_approval": false
+}

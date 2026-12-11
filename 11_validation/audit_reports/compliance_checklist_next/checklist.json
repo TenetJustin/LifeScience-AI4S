@@ -1,0 +1,26 @@
+{
+  "version": "11.13-0.1.0-draft",
+  "baseline": "763ad1a7f47398a0f6e035f47cd6ad86e6fc9dd7",
+  "checklists": {
+    "publish_metadata": ["identity", "rights", "privacy", "catalog_fields", "lifecycle"],
+    "acquire_data": ["identity", "rights", "privacy", "access", "jurisdiction_and_recipients", "retention", "lifecycle"],
+    "train": ["identity", "rights", "privacy", "access", "jurisdiction_and_recipients", "retention", "training_scope", "lifecycle"],
+    "evaluate": ["identity", "rights", "privacy", "access", "jurisdiction_and_recipients", "retention", "evaluation_scope", "lifecycle"],
+    "release_output": ["identity", "rights", "privacy", "jurisdiction_and_recipients", "output_review", "obligations", "lifecycle"]
+  },
+  "scope_specific_exclusions": ["privacy", "jurisdiction_and_recipients"],
+  "evidence_groups": {
+    "identity": "Exact source, object, component and fixed release.",
+    "rights": "Issuer, governing terms, component entitlement and specific act, with terms and conflicts recorded.",
+    "privacy": "Personal or sensitive information assessment, provenance, and independent review of any special regime.",
+    "catalog_fields": "Explicit metadata field allowlist and no disclosure of restricted identifiers or content.",
+    "access": "Actual controlled access approval, accountable actor, intended environment and evidence freshness.",
+    "jurisdiction_and_recipients": "Processing and access locations, recipient identity and applicable authority or procedure.",
+    "retention": "Period and storage, approved transfers, deletion or disposition controls.",
+    "training_scope": "Training purpose, source rights, declared operations, input components and required restrictions.",
+    "evaluation_scope": "Evaluation purpose, input components, sensitive outputs and permitted use.",
+    "output_review": "Specific output, disclosures, recipients and reidentification or source reconstruction review.",
+    "obligations": "Attribution, notices, onward terms and other release conditions.",
+    "lifecycle": "Applicable version, withdrawals, corrections, access changes and evidence validity."
+  }
+}

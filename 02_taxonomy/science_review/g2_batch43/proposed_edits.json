@@ -1,0 +1,65 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "status": "limited_negative_scope_proposal_not_applied",
+  "affected_nodes": [
+    "A09",
+    "E05"
+  ],
+  "scope": "仅独立工具/评测、自然观测、普通流体物性等反例的局部排除措辞。定义、收录和全域排除仍待审。",
+  "changes": [
+    {
+      "node_id": "A09",
+      "field": "candidate_exclusion",
+      "before": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。",
+      "after": "以通用科研工具、独立方法或基准评测为主要交付时，按该工具或方法的实际用途另审。以自然生理或生态过程为结果的观测，以及以普通非生物流体物性为结果的参考资料，保留其直接科学对象。测量工具、场景名称、应用示例和物性输入不足以认定生命工程性能。混合交付需先定位对象和直接结果。"
+    },
+    {
+      "node_id": "E05",
+      "field": "candidate_exclusion",
+      "before": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。",
+      "after": "科研工具本身与独立基准评测按实际方法学范围审核。自然状态观测与普通非生物流体的物性参考分别按科学对象处理。仅因同发资料包含上述输入、物性指标或应用场景，不能判定其为生命工程性能交付。没有可定位的主要科学结果时保留待证。"
+    }
+  ],
+  "historical_scope_path": "02_taxonomy/science_review/proposal_scope.json",
+  "historical_scope_proposals": [
+    {
+      "node_id": "A09",
+      "previous": {
+        "candidate_definition": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。",
+        "candidate_inclusion": "生物技术与生物工程相关科学研究数据资产",
+        "candidate_exclusion": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。"
+      },
+      "proposed": {
+        "candidate_definition": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。",
+        "candidate_inclusion": "工程生物系统设计、构建、性能、制造",
+        "candidate_exclusion": "自然机制、专项临床结果、纯方法评分"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    },
+    {
+      "node_id": "E05",
+      "previous": {
+        "candidate_definition": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。",
+        "candidate_inclusion": "生物设计、工程与制造科学相关科学研究数据资产",
+        "candidate_exclusion": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。"
+      },
+      "proposed": {
+        "candidate_definition": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。",
+        "candidate_inclusion": "人工系统设计、构建、工程性能及制造",
+        "candidate_exclusion": "自然机制、医学农业专项交付"
+      },
+      "source_comment": 7587684076,
+      "reason": "correct_identical_definition_and_exclusion"
+    }
+  ],
+  "prior_projection": "02_taxonomy/science_review/first_level_scope_third_review_next/verification.json",
+  "not_final_exclusion": true,
+  "positive_performance_scope_confirmed": false,
+  "automatic_conversion": false,
+  "not_adjudicated_here": [
+    "既有工程范围及所有子域正例",
+    "旧提案中的临床和农业排除",
+    "旧草案其余边界的完备性"
+  ]
+}

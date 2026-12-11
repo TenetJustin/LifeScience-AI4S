@@ -1,0 +1,76 @@
+[
+  {
+    "source_id": "NPN-PUBLIC",
+    "url": "https://www.usanpn.org/nn/guidelines",
+    "retrieved_at": "2026-12-10T18:13:30+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_old_phenology_project_route",
+    "substitute_anchor_ids": [
+      "PHENO-STATUS",
+      "PHENO-INTENSITY"
+    ]
+  },
+  {
+    "source_id": "USGS-PHENO",
+    "url": "https://pubs.usgs.gov/tm/02/a02/pdf/tm2a2.pdf",
+    "retrieved_at": "2026-12-10T18:13:30+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_used_officially_published_phenology_observation_definition",
+    "substitute_anchor_ids": [
+      "PHENO-STATUS",
+      "PHENO-ORGANS"
+    ]
+  },
+  {
+    "source_id": "PLANT-ONTO-ORIG",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23729507/",
+    "retrieved_at": "2026-12-10T18:15:01+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/23729507/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "d6f39800caf4c5fdce9a08b07a3c5955f0e60bd94adfc3a7187cd324d7800cca",
+    "extension": "html",
+    "error": "HTTP 203 返回验证页面，未读取目标正文。使用官方 OBO 本体说明。",
+    "result": "http_203_access_verification_response",
+    "substitute_anchor_ids": [
+      "PO-SCOPE"
+    ]
+  },
+  {
+    "source_id": "LIGHT-TREE-ORIG",
+    "url": "https://academic.oup.com/treephys/article/24/10/1187/1648946",
+    "retrieved_at": "2026-12-10T18:15:01+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_original_text_indexed_abstract_only",
+    "substitute_anchor_ids": [
+      "LIGHT-TREE-LIMIT"
+    ]
+  },
+  {
+    "source_id": "LIGHT-TREE-DOI",
+    "url": "https://doi.org/10.1093/treephys/24.10.1187",
+    "retrieved_at": "2026-12-10T18:15:24+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_rights_page_indexed_abstract_used",
+    "substitute_anchor_ids": [
+      "LIGHT-TREE-LIMIT"
+    ]
+  },
+  {
+    "source_id": "ANIMAL-SCALE",
+    "url": "https://api.crossref.org/works/10.1073/pnas.0807695105",
+    "retrieved_at": "2026-12-10T18:13:30+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_wrong_ref_candidate_primary_descriptor_used",
+    "substitute_anchor_ids": [
+      "TRAIT-ROLES",
+      "TRAIT-ORIGINAL"
+    ]
+  }
+]

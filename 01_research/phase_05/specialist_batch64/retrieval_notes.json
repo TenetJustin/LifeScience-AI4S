@@ -1,0 +1,134 @@
+[
+  {
+    "source_id": "FARM-OBSERVED-FEED-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22feed+intake%22+OR+%22milk+intake%22%29+AND+TITLE_ABS%3A%28%22body+weight%22+OR+growth%29+AND+%28%22observational+study%22+OR+%22commercial+farm%22%29+AND+TITLE_ABS%3A%28calves+OR+cattle%29&format=json&pageSize=8",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22feed+intake%22+OR+%22milk+intake%22%29+AND+TITLE_ABS%3A%28%22body+weight%22+OR+growth%29+AND+%28%22observational+study%22+OR+%22commercial+farm%22%29+AND+TITLE_ABS%3A%28calves+OR+cattle%29&format=json&pageSize=8",
+    "http_status": 200,
+    "bytes": 7670,
+    "diagnostic": "",
+    "result": "窄题录出多项干预研究，未取正文，未当实际自然记录。",
+    "substitute_anchor_ids": [
+      "B64-FARM-DAILY"
+    ]
+  },
+  {
+    "source_id": "FARM-FEED-FIXED-DATA-SEARCH",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22feed+intake%22+OR+titles.title%3A%22milk+intake%22%29+AND+%28titles.title%3A%22dairy+calves%22+OR+titles.title%3A%22body+weight%22%29&page%5Bsize%5D=7",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22feed+intake%22+OR+titles.title%3A%22milk+intake%22%29+AND+%28titles.title%3A%22dairy+calves%22+OR+titles.title%3A%22body+weight%22%29&page%5Bsize%5D=7",
+    "http_status": 200,
+    "bytes": 31214,
+    "diagnostic": "",
+    "result": "限定注册题录定位常规水牛记录，明确原发布为期刊论文，不进入其他设计或分子方向。",
+    "substitute_anchor_ids": [
+      "B64-FARM-PUBLICATION"
+    ]
+  },
+  {
+    "source_id": "MARINE-COMMUNITY-DIRECT-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22community+respiration%22+OR+%22net+community+production%22%29+AND+TITLE_ABS%3A%28%22dissolved+oxygen%22+OR+fluorometry%29+AND+%28plankton+AND+%22time+series%22%29&format=json&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22community+respiration%22+OR+%22net+community+production%22%29+AND+TITLE_ABS%3A%28%22dissolved+oxygen%22+OR+fluorometry%29+AND+%28plankton+AND+%22time+series%22%29&format=json&pageSize=5",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "限定索引查询超时。后续仅查明确出版物与数据发行。",
+    "substitute_anchor_ids": [
+      "B64-PRIMARY-PHOTOPHYS"
+    ]
+  },
+  {
+    "source_id": "BUFFALO-FORMAL-PUBLISHER-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.title=Dynamics+of+Milk+Yield%2C+Body+Weight%2C+and+Feed+Intake+in+Murrah+Buffaloes+during+Early+Lactation%3A+An+on-Farm+Study&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Dynamics+of+Milk+Yield%2C+Body+Weight%2C+and+Feed+Intake+in+Murrah+Buffaloes+during+Early+Lactation%3A+An+on-Farm+Study&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 744,
+    "diagnostic": "",
+    "result": "题录检索未定位同名正式作者正文，转用可回查作者存档摘要。",
+    "substitute_anchor_ids": [
+      "B64-FARM-DAILY"
+    ]
+  },
+  {
+    "source_id": "FARM-PREDICTIVE-NATURAL-FEED-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22milk+feeding+behaviour%22+OR+%22milk+consumption%22%29+AND+TITLE_ABS%3A%28%22automatic+milk+feeder%22+OR+%22automated+milk+feeder%22%29+AND+TITLE_ABS%3A%28growth+OR+%22body+weight%22%29&format=json&pageSize=7",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22milk+feeding+behaviour%22+OR+%22milk+consumption%22%29+AND+TITLE_ABS%3A%28%22automatic+milk+feeder%22+OR+%22automated+milk+feeder%22%29+AND+TITLE_ABS%3A%28growth+OR+%22body+weight%22%29&format=json&pageSize=7",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14000 milliseconds with 0 bytes received",
+    "result": "备用限域题录请求超时，未取得进一步证据。",
+    "substitute_anchor_ids": [
+      "B64-FARM-DAILY"
+    ]
+  },
+  {
+    "source_id": "MARINE-SOUTHERN-REGISTER",
+    "request_url": "https://api.datacite.org/dois/10.5281/zenodo.6989253",
+    "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.6989253",
+    "http_status": 200,
+    "bytes": 9020,
+    "diagnostic": "",
+    "result": "注册响应核到同发布的角色和 DOI，采用出版方完全匹配的固定版本元数据。",
+    "substitute_anchor_ids": [
+      "B64-METABOLISM-ARCHIVE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-CALCITE-BEAUFORT-AUTHOR-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnature10295&format=json&resultType=core&pageSize=1",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnature10295&format=json&resultType=core&pageSize=1",
+    "http_status": 200,
+    "bytes": 8839,
+    "diagnostic": "",
+    "result": "注册检索定位同一作者公开摘要，正式引用出版原文公开的摘要段。",
+    "substitute_anchor_ids": [
+      "B64-CALCITE-ARTICLE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-CALCITE-FIXED-ARCHIVE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28coccolith+OR+coccolithophore%29+AND+titles.title%3A%28%22coccolith+mass%22+OR+%22calcite+mass%22%29&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28coccolith+OR+coccolithophore%29+AND+titles.title%3A%28%22coccolith+mass%22+OR+%22calcite+mass%22%29&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 35436,
+    "diagnostic": "",
+    "result": "主题索引含不合范围记录，改用原作品 DOI 精确查其附档。",
+    "substitute_anchor_ids": [
+      "B64-CALCITE-RELATION"
+    ]
+  },
+  {
+    "source_id": "NATURAL-CALCITE-BEAUFORT-ARCHIVE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1038%2Fnature10295%22&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1038%2Fnature10295%22&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 71926,
+    "diagnostic": "",
+    "result": "反向 DOI 查询定位正式附档与其他引用资料，采用准确 IsSupplementTo 记录。",
+    "substitute_anchor_ids": [
+      "B64-CALCITE-RELATION"
+    ]
+  },
+  {
+    "source_id": "NATURAL-CALCITE-WATER-MORPHOTYPE-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22coccolith+mass%22+OR+%22morphotype%22%29+AND+TITLE_ABS%3A%28coccolithophore+OR+coccolithophores+OR+Gephyrocapsa%29+AND+TITLE_ABS%3A%28%22surface+waters%22+OR+%22surface+ocean%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22coccolith+mass%22+OR+%22morphotype%22%29+AND+TITLE_ABS%3A%28coccolithophore+OR+coccolithophores+OR+Gephyrocapsa%29+AND+TITLE_ABS%3A%28%22surface+waters%22+OR+%22surface+ocean%22%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 1232,
+    "diagnostic": "",
+    "result": "同领域题录不支持原 DREQ 的同样本形态量，未扩大采集。",
+    "substitute_anchor_ids": [
+      "B64-CALCITE-PROPERTY"
+    ]
+  },
+  {
+    "source_id": "FARM-ORDINARY-FEED-BUFFALO-PUBLISHER",
+    "request_url": "https://ijoear.com/article-details/dynamics-of-milk-yield-body-weight-and-feed-intake-in-murrah-buffaloes-during-early-lactation-an-on-farm-study",
+    "effective_url": "https://ijoear.com/article-details/dynamics-of-milk-yield-body-weight-and-feed-intake-in-murrah-buffaloes-during-early-lactation-an-on-farm-study",
+    "http_status": 404,
+    "bytes": 44993,
+    "diagnostic": "",
+    "result": "试查出版路径返回 HTTP 404，未读取全文。",
+    "substitute_anchor_ids": [
+      "B64-FARM-PUBLICATION"
+    ]
+  }
+]

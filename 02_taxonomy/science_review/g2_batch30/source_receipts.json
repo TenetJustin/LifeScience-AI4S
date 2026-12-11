@@ -1,0 +1,180 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "FELID_REIDENT_FIGSHARE",
+      "requested_url": "https://api.figshare.com/v2/articles/32946590/versions/1",
+      "retrieved_utc": "2026-12-10T20:26:29.817522+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/32946590/versions/1",
+      "bytes": 7937,
+      "sha256": "f14d04e99e1211dcd35fbb99a5895bac470936674c7a39756c58e2c11b27dbca",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Figshare 原发行版本、日期和作者简述",
+      "observed": {
+        "doi": "10.6084/m9.figshare.32946590.v1",
+        "version": 1,
+        "issued": "2026-07-09T08:12:39Z",
+        "role": "comparative_morphological_redetermination",
+        "scope": "补充资料描述依据化石形态比较复审先前存在疑问的标本分类身份。主科学对象是标本认定和可能改判。未核各件标本编号及判定结果。"
+      }
+    },
+    {
+      "id": "FELID_REIDENT_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.32946590.v1",
+      "retrieved_utc": "2026-12-10T20:26:29.818132+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.32946590.v1",
+      "bytes": 10994,
+      "sha256": "cfe40633f64686cac2bbf7784b23d7d4734d110cac8d78632649c0a0c65635c2",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 独立补充资料 DOI 的版本字段",
+      "observed": {
+        "doi": "10.6084/m9.figshare.32946590.v1",
+        "version": "1",
+        "scope": "与 Figshare 出版者版本一致的独立 DOI 记录。"
+      }
+    },
+    {
+      "id": "MORPHO_PHYLO_SEARCH",
+      "requested_url": "https://api.datacite.org/dois?query=titles.title%3Amorphological+AND+titles.title%3Aphylogenetic+AND+titles.title%3Afossil+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=10",
+      "retrieved_utc": "2026-12-10T20:26:29.818652+00:00",
+      "http_status": null,
+      "error": "The read operation timed out",
+      "used": false,
+      "locator": "实际访问与合法替代",
+      "observed": {
+        "scope": "候选元数据搜索读取超时，相邻更窄目录检索及独立 DOI 原登记可访问，未获取任何文件内容。"
+      }
+    },
+    {
+      "id": "ICZN_TYPE",
+      "requested_url": "https://code.iczn.org/types-in-the-species-group/article-72-general-provisions/",
+      "retrieved_utc": "2026-12-10T20:27:01.298178+00:00",
+      "http_status": 200,
+      "effective_url": "https://code.iczn.org/types-in-the-species-group/article-72-general-provisions/",
+      "bytes": 18358,
+      "sha256": "799f46bc6b76bb51b2cc63347b2bddd83b50855812eeab529d6dc8da65809628",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "国际动物命名法规原文 Article 72",
+      "observed": {
+        "section": "Article 72",
+        "scope": "规范名称承载模式等命名学概念。名称承载模式是用名证据的一部分，不能自动证明不同物种之间的亲缘关系。"
+      }
+    },
+    {
+      "id": "MORPHOBANK_X30433",
+      "requested_url": "https://api.datacite.org/dois/10.7934/x30433",
+      "retrieved_utc": "2026-12-10T20:27:33.154769+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.7934/x30433",
+      "bytes": 3265,
+      "sha256": "76419f20cf16383601c75891d74b008220b24b048032189faa7073f9c1a35b59",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "MorphoBank 的 DataCite 题名、登记地址中的矩阵和项目标识",
+      "observed": {
+        "doi": "10.7934/x30433",
+        "matrix_id": "30433",
+        "project_id": "5663",
+        "version": null,
+        "registered_as": "Dataset",
+        "scope": "元数据可识别指定的骨学形态编码矩阵。码表、矩阵单元或推断结果未取；不把矩阵当成树。"
+      }
+    },
+    {
+      "id": "MORPHOBANK_PROJECT5663",
+      "requested_url": "https://api.datacite.org/dois/10.7934/p5663",
+      "retrieved_utc": "2026-12-10T20:27:33.155488+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.7934/p5663",
+      "bytes": 3153,
+      "sha256": "8a8d189ec6ac89c9c24a46d552dca56b624b961dbb5397e01a087f359fb46e70",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "同一项目整体的另一 DataCite DOI",
+      "observed": {
+        "doi": "10.7934/p5663",
+        "project_id": "5663",
+        "version": null,
+        "scope": "项目级档案另有 DOI。原题名提到骨学与系统发育，不能代替对单独组分角色的核验。"
+      }
+    },
+    {
+      "id": "DINO_TREE_FIGSHARE",
+      "requested_url": "https://api.figshare.com/v2/articles/9852974/versions/1",
+      "retrieved_utc": "2026-12-10T20:27:33.155879+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/9852974/versions/1",
+      "bytes": 3558,
+      "sha256": "f6dcbad2ec6b6a39d92fa5c1cbd8c6ef4aac0ff17e333bd57a5d1fed0cdad965",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Figshare 数据条目版本、类型及主说明",
+      "observed": {
+        "doi": "10.6084/m9.figshare.9852974.v1",
+        "version": 1,
+        "issued": "2019-09-16T16:11:28Z",
+        "role": "reference_tree_for_mapping",
+        "scope": "独立归档的树型对象明确用于性状解释。本条目说明没有证明归档作者在该工作中独立重建了拓扑。"
+      }
+    },
+    {
+      "id": "DINO_TREE_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.9852974.v1",
+      "retrieved_utc": "2026-12-10T20:27:33.156404+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.9852974.v1",
+      "bytes": 6453,
+      "sha256": "169fa5e2e08bbf607113b2607a1ede0eb82b626b95d3559654e13e324c87f5a3",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 树文件 DOI 及版本字段",
+      "observed": {
+        "doi": "10.6084/m9.figshare.9852974.v1",
+        "version": null,
+        "scope": "版本号可由原仓储证实，登记字段的空值不代写。"
+      }
+    },
+    {
+      "id": "DINO_SUPPORT_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.7979718",
+      "retrieved_utc": "2026-12-10T20:27:33.156821+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.7979718",
+      "bytes": 8611,
+      "sha256": "ea3db0cf1c3974473f0dc9793ad6b5fe7c0af52c2935baf762008a7f884fa5cb",
+      "content_type": "application/json; charset=utf-8",
+      "used": true,
+      "locator": "DataCite 版次 DOI、发行日期与作者科学摘要",
+      "observed": {
+        "doi": "10.5281/zenodo.7979718",
+        "version": null,
+        "issued": "2023-05-28",
+        "concept_doi": "10.5281/zenodo.7648235",
+        "scope": "以形态性状矩阵对照多个自然类群关系假设的支持和冲突。作者的主要问题是生物关系，证据没有给出唯一确定拓扑。"
+      }
+    },
+    {
+      "id": "DINO_SUPPORT_NATIVE",
+      "requested_url": "https://zenodo.org/records/7979718",
+      "retrieved_utc": "2026-12-10T20:27:33.157712+00:00",
+      "http_status": 200,
+      "effective_url": "https://zenodo.org/records/7979718",
+      "bytes": 133475,
+      "sha256": "f3b4ddf5aeed0a72677d69abde97a461970b46fff16d7cfb6243561a02a491b2",
+      "content_type": "text/html; charset=utf-8",
+      "used": true,
+      "locator": "Zenodo 原版发行头部和摘要",
+      "observed": {
+        "doi": "10.5281/zenodo.7979718",
+        "version": "v5",
+        "scope": "固定仓储版次，作者把冲突的物种关系作为主交付内容。"
+      }
+    }
+  ]
+}

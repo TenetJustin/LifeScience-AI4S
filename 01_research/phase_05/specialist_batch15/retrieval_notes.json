@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "EBIRD-TRENDS",
+    "url": "https://science.ebird.org/en/status-and-trends/methods",
+    "retrieved_at": "2026-12-10T17:13:37+00:00",
+    "status_code": 200,
+    "effective_url": "https://science.ebird.org/en/status-and-trends/methods",
+    "content_type": "text/html",
+    "bytes": 5709,
+    "sha256": "a1f6126e40bf9f32fe475e2dd595ffce6ccbfcbcf09b143306b9e7797289a9dc",
+    "extension": "html",
+    "actual_page_title": "Making sure you're not a bot!",
+    "result": "http_ok_non_content_challenge",
+    "substitute_anchor_ids": [
+      "DWC-OCCSTATUS",
+      "HUMB-REPORT"
+    ]
+  },
+  {
+    "source_id": "FAO-REST",
+    "url": "https://doi.org/10.4060/cc9106en",
+    "retrieved_at": "2026-12-10T17:13:37+00:00",
+    "status_code": 200,
+    "effective_url": "https://openknowledge.fao.org/handle/20.500.14283/cc9106en",
+    "content_type": "text/html",
+    "bytes": 945,
+    "sha256": "77651b58f8a7809b67acfd31b45b65e2cf7b86dc80cb03f3391c30b31fdc2762",
+    "extension": "html",
+    "actual_page_title": "FAO Knowledge Repository",
+    "result": "http_ok_knowledge_repository_shell_retrieved_pdf_separately",
+    "substitute_anchor_ids": [
+      "FAO-REST-TARGET",
+      "FAO-REST-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "SER-STD",
+    "url": "https://www.ser.org/page/SERStandards",
+    "retrieved_at": "2026-12-10T17:14:38+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403",
+    "substitute_anchor_ids": [
+      "FAO-REST-TARGET",
+      "FAO-REST-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "SER-RRC",
+    "url": "https://www.ser-rrc.org/resource/international-principles-and-standards-for-the-practice-of-ecological-restoration-second-edition/",
+    "retrieved_at": "2026-12-10T17:14:38+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404",
+    "substitute_anchor_ids": [
+      "FAO-REST-TARGET",
+      "FAO-REST-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "USGS-OCC",
+    "url": "https://pubs.usgs.gov/publication/5224176",
+    "retrieved_at": "2026-12-10T17:14:38+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403",
+    "substitute_anchor_ids": [
+      "DWC-OCCSTATUS",
+      "HUMB-REPORT"
+    ]
+  }
+]

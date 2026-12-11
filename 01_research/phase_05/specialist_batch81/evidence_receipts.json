@@ -1,0 +1,126 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "sources": [
+    {
+      "source_id": "PUPIL-SYNC-DATA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401600/",
+      "retrieved_at": "2026-12-11T06:55:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401600/",
+      "content_type": "text/html",
+      "bytes": 262437,
+      "sha256": "1325bb94d09a36e714401171857031fd143dbc8b1828c94b670b4cc01133fa96",
+      "extension": "html",
+      "publisher": "Scientific Data / PMC",
+      "edition": "PMC13401600 / 10.1038/s41597-026-07816-w",
+      "publication_date": "2026-07-25"
+    },
+    {
+      "source_id": "PUPIL-NATURAL-AGE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295891/",
+      "retrieved_at": "2026-12-11T06:55:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295891/",
+      "content_type": "text/html",
+      "bytes": 312886,
+      "sha256": "ec012da356677efa58a98eeead541263e5e665326b66a396fab76835451dc8fb",
+      "extension": "html",
+      "publisher": "Royal Society Open Science / PMC",
+      "edition": "PMC11295891 / 10.1098/rsos.191613",
+      "publication_date": "2024-06-19"
+    },
+    {
+      "source_id": "NATURAL-VISION-JOURNAL",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.visres.2026.108801&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T06:54:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.visres.2026.108801&format=json&resultType=core",
+      "content_type": "application/json",
+      "bytes": 6099,
+      "sha256": "8272f5d614a69dc438d89ff8eca17f238dab356f056a51f51cc0ba1c2a533741",
+      "extension": "html",
+      "publisher": "Vision Research 原始摘要 / Europe PMC",
+      "edition": "PMID 41946222 / 10.1016/j.visres.2026.108801",
+      "publication_date": "2026-04-06（在线）"
+    },
+    {
+      "source_id": "RUN-INDIVIDUAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5005625/",
+      "retrieved_at": "2026-12-11T06:54:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5005625/",
+      "content_type": "text/html",
+      "bytes": 182361,
+      "sha256": "c72ccffd94c4363c9db009e7a0fa8856cadee5abb65f2134ba67d22cc32eb4cd",
+      "extension": "html",
+      "publisher": "Sports Medicine - Open / PMC",
+      "edition": "PMC5005625 / 10.1186/s40798-016-0045-0",
+      "publication_date": "2016-03-02"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B81-EYE-REAL-CONDITION",
+      "source_id": "PUPIL-SYNC-DATA",
+      "locator": "Abstract / settings and optical context",
+      "nearby_text": "indoor and outdoor environments of varying spectral irradiance",
+      "interpretation": "证据是自然环境条件变化及其对应实际近眼光，不假定相同场景的每名观察者暴露相等，也不将环境设置复制为操作。"
+    },
+    {
+      "id": "B81-EYE-SYNC",
+      "source_id": "PUPIL-SYNC-DATA",
+      "locator": "Methods / two simultaneous observation channels",
+      "nearby_text": "simultaneously with the irradiance spectra",
+      "interpretation": "原始出版物确认同一观察对应近眼测量与瞳孔观测的同时记录。证据按同人同窗关联，不定位任何个人。"
+    },
+    {
+      "id": "B81-EYE-EXPOSURE-UNIT",
+      "source_id": "PUPIL-SYNC-DATA",
+      "locator": "Data Records / column descriptions for physical irradiance measurements",
+      "nearby_text": "given in W/m²",
+      "interpretation": "文档为原始近眼辐照读数中的物理表示注明单位。登记字段层级，未读取实际谱或具体光照量。"
+    },
+    {
+      "id": "B81-EYE-DERIVED-SIZE",
+      "source_id": "PUPIL-NATURAL-AGE",
+      "locator": "Methods / pupil measurement quantity",
+      "nearby_text": "yielding pupil diameter in millimetres",
+      "interpretation": "衍生眼功能端点的量纲是直径（毫米），其原始观察与校正/派生结果需分别登记。"
+    },
+    {
+      "id": "B81-EYE-OBS-DERIVE",
+      "source_id": "PUPIL-NATURAL-AGE",
+      "locator": "Methods / distinction between original images and physical outcome",
+      "nearby_text": "Absolute pupil diameter in millimetres was estimated from the raw images",
+      "interpretation": "由观察图像估计绝对瞳孔直径可支撑生理端点。物理直径是衍生计量，不能当作未经处理的图像或暴露量。"
+    },
+    {
+      "id": "B81-EYE-CONTEXT-CHECK",
+      "source_id": "NATURAL-VISION-JOURNAL",
+      "locator": "Publisher abstract / indoor versus outdoor natural scene comparison",
+      "nearby_text": "pupil size remained consistently larger indoors",
+      "interpretation": "这份原文摘要支持场景层比较，但单凭场景标签不能确认研究者取得每名观察者的光暴露，不能代替同次实测。"
+    },
+    {
+      "id": "B81-RUN-TIMING",
+      "source_id": "RUN-INDIVIDUAL",
+      "locator": "Abstract / study visit windows",
+      "nearby_text": "at baseline, at 3- and 48-h post-races",
+      "interpretation": "原始研究声明有基线与两次随访窗。只保存时间定义，不给出训练、活动场地、个体、干预或测量操作信息。"
+    },
+    {
+      "id": "B81-RUN-INDIVIDUAL-DISPLAY",
+      "source_id": "RUN-INDIVIDUAL",
+      "locator": "Fig. 1 caption and adjacent Results narrative",
+      "nearby_text": "Individual changes in mediators of inflammation in recreational athletes",
+      "interpretation": "原文图题确认以个体变化形式发表观察。核对的是文字中的展示层，没有读取图、原始读数或对任何人标记恢复。"
+    },
+    {
+      "id": "B81-RUN-SUMMARY-RETURN",
+      "source_id": "RUN-INDIVIDUAL",
+      "locator": "Results / late outcomes and inflammatory mediators",
+      "nearby_text": "had decreased to baseline levels",
+      "interpretation": "作者汇报的标志物归基线表述仍限该结果段的总体层。不能从所读文字推出每个观察者都返回个人预设基线。"
+    }
+  ]
+}

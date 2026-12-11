@@ -1,0 +1,77 @@
+{
+  "task": "14.01",
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "status": "scoped_preparatory_checks_reproduced",
+  "g2": "open",
+  "fixed_source_statuses": {
+    "ABS-ANZSRC": {
+      "status": 200,
+      "scope": "located"
+    },
+    "GEESE-DOI": {
+      "status": 200,
+      "scope": "located"
+    },
+    "UK-AWC": {
+      "status": 200,
+      "scope": "located"
+    },
+    "USGS-LIVESTOCK-WATER": {
+      "status": 200,
+      "scope": "located"
+    },
+    "EUROBAROMETER-ALTERNATIVE": {
+      "status": 200,
+      "scope": "scope_unconfirmed"
+    },
+    "WOAH-ALTERNATIVE": {
+      "status": 403,
+      "scope": "unavailable"
+    }
+  },
+  "categories": {
+    "ANZSRC-FOR:310901": {
+      "coverage": "bounded_direct_role_present",
+      "exact_project_link_found": false,
+      "parent_paths_checked": [
+        "A04.03",
+        "E01.08.02"
+      ],
+      "review_relation_limit": "context_only_no_mapping_applied"
+    },
+    "ANZSRC-FOR:300306": {
+      "coverage": "named_within_combined_topic_actual_observation_pending",
+      "exact_project_link_found": false,
+      "parent_paths_checked": [
+        "A08.05",
+        "E04.03.01"
+      ],
+      "review_relation_limit": "context_only_no_mapping_applied"
+    },
+    "ANZSRC-FOR:300307": {
+      "coverage": "dedicated_result_scope_missing_from_reviewed_paths",
+      "exact_project_link_found": false,
+      "parent_paths_checked": [
+        "A08.04",
+        "E04.05.01"
+      ],
+      "review_relation_limit": "context_only_no_mapping_applied"
+    }
+  },
+  "shadow_examples": {
+    "R01": "bounded_direct_role_present",
+    "R02": "adjacent_production_context",
+    "R03": "policy_context_only",
+    "R04": "fixed_scientific_scope_pending",
+    "R05": "resource_use_not_environmental_effect",
+    "R06": "fixed_scientific_scope_pending",
+    "R07": "adjacent_field_scope",
+    "R08": "identity_pending",
+    "R09": "competition_pending"
+  },
+  "actual_welfare_observation_or_environmental_effect_asset_confirmed": false,
+  "full_coverage_attested": false,
+  "tree_or_tracker_changed": false,
+  "scientific_data_payloads_used": 0,
+  "network_requests_during_replay": 0
+}

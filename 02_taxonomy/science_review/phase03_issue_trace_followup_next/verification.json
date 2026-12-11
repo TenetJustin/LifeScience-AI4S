@@ -1,0 +1,36 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "prior_trace": "02_taxonomy/science_review/phase03_issue_trace_extension_next/verification.json",
+  "prior_trace_sha256": "c47ddb3f500854b021ae376c0736966e662eee0bff08ef64a5ed73adcc261ab1",
+  "new_direct_scoped_replays": [
+    {
+      "mapping_row": 29,
+      "pair": [
+        "A02.03.03",
+        "E01.04.02"
+      ],
+      "outcome": "bounded_shared_scope_without_time_equivalence",
+      "source": "02_taxonomy/science_review/biopolymer_dynamics_boundary_next/verification.json",
+      "sha256": "a388386cb68a99f4539aa85ab0cb561297f3fbfc65619f56089575a78c39a036",
+      "formal_closure": false
+    },
+    {
+      "mapping_row": 203,
+      "pair": [
+        "A09.06.01",
+        "E05.04.02"
+      ],
+      "outcome": "negative_evidence_only_direction_remains_unverified",
+      "source": "02_taxonomy/science_review/g2_batch47/verification.json",
+      "sha256": "f78bac25d09940be8351d3b06e69b5d158b4df51d32bea5954a2234f9f8b3d92",
+      "formal_closure": false
+    }
+  ],
+  "cumulative_direct_mapping_replays": 10,
+  "mapping_rows_without_direct_replay_in_trace": 13,
+  "formal_closures": 0,
+  "g2": "open",
+  "rejected_trace_fixtures": [
+    "mismatched_receipt_row"
+  ]
+}

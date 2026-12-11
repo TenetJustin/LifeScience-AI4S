@@ -1,0 +1,29 @@
+{
+  "result": "passed_203_eco_resource_exclusion_replay",
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "mapping_row": 203,
+  "held_historical_relation": "narrower_than_candidate",
+  "narrower_relation_independently_verified": false,
+  "candidate_fields_changed": 0,
+  "actual_cases": 4,
+  "source_receipts": 6,
+  "recorded_failures": 1,
+  "set_models_consistent_with_exclusions": [
+    "different",
+    "equal",
+    "overlap_with_A_only",
+    "strict_subset"
+  ],
+  "synthetic_fixtures": {
+    "NATURAL_LONGITUDINAL_WITH_REFERENCE": "review_row100_ecology",
+    "SINGLE_CONDITION_ASSESSMENT": "retain_state_assessment",
+    "NATIONAL_RESOURCE_THROUGHPUT_TABLE": "retain_material_statistics",
+    "TARGET_ANNOUNCED_WITHOUT_MEASURED_OUTCOME": "retain_normative_reference",
+    "CONDITION_AND_TARGET_LUMPED_WITHOUT_BOUNDARY": "hold_main_assignment",
+    "REFERENCE_NAME_PRESENT_BUT_RELEASE_UNVERIFIED": "hold_release",
+    "PERFORMANCE_CLAIM_WITHOUT_IDENTIFIED_DELIVERABLE": "hold_main_assignment"
+  },
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

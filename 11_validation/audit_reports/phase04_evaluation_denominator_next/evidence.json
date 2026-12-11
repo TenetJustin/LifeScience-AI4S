@@ -1,0 +1,166 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "original_article",
+      "url": "https://www.nature.com/articles/nature20584",
+      "status": 200,
+      "bytes": 369308,
+      "sha256": "9e86abb7e7018331f0324d3dbb044ffe9009aa86863374779ebb65f5e6f1749d",
+      "observed_at": "2026-12-11T09:36:16+08:00",
+      "cache_name": "phase04_denom_water_paper.html"
+    },
+    {
+      "id": "article_registry",
+      "url": "https://api.crossref.org/works/10.1038/nature20584",
+      "status": 200,
+      "bytes": 26078,
+      "sha256": "a296f95b55cc84043c769b8d55f42b8625728c63f6b681db3271b271e69e63fb",
+      "observed_at": "2026-12-11T09:36:16+08:00",
+      "cache_name": "phase04_denom_water_registry.json"
+    },
+    {
+      "id": "validation_table_page",
+      "url": "https://www.nature.com/articles/nature20584/tables/1",
+      "status": 200,
+      "bytes": 175097,
+      "sha256": "05c14103c63c44522dfc29b5ee356d7c2b300a35639d52a502888c56bbbf2435",
+      "observed_at": "2026-12-11T09:36:49+08:00",
+      "cache_name": "phase04_denom_water_table.html"
+    },
+    {
+      "id": "validation_table_image",
+      "url": "https://media.springernature.com/lw840/springer-static/image/art%3A10.1038%2Fnature20584/MediaObjects/41586_2016_BFnature20584_Figa_ESM.jpg",
+      "status": 200,
+      "bytes": 55531,
+      "sha256": "286641f76106d4930494ed379f8d534582f35129ae7fedf5d708acc9753cb14c",
+      "observed_at": "2026-12-11T09:37:46+08:00",
+      "cache_name": "phase04_denom_water_matrix.jpg"
+    },
+    {
+      "id": "producer_technical_guide",
+      "url": "https://storage.googleapis.com/water-world/downloads_ancillary/DataUsersGuidev2024_v.5.pdf",
+      "status": 200,
+      "bytes": 1142853,
+      "sha256": "94aebddbb2d66bcbacea14326d84d0b9d9401c8ef95bc48b42991448f36b839b",
+      "observed_at": "2026-12-11T09:37:29+08:00",
+      "cache_name": "phase04_denom_water_guide.pdf"
+    },
+    {
+      "id": "producer_faq",
+      "url": "https://global-surface-water.appspot.com/faq",
+      "status": 200,
+      "bytes": 15407,
+      "sha256": "74bf55504cc606ae60ee7c58d9dfe7923c9c15e3c30cd5efbb09e2b6a42a9475",
+      "observed_at": "2026-12-11T09:37:46+08:00",
+      "cache_name": "phase04_denom_water_faq.html"
+    },
+    {
+      "id": "producer_release_page",
+      "url": "https://global-surface-water.appspot.com/download",
+      "status": 200,
+      "bytes": 85949,
+      "sha256": "3eb4755a7dd376f93a58868c88ef7ef48aa8e73fc5d54a6e2528614b8c8bfc20",
+      "observed_at": "2026-12-11T09:36:47+08:00",
+      "cache_name": "phase04_denom_water_download.html"
+    },
+    {
+      "id": "catalog_metadata",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_Metadata?hl=en",
+      "status": 200,
+      "bytes": 103641,
+      "sha256": "aa67c5f7f38ae5ae72b76c1426b7be8a711cb0313b58d9b4242ef79fd6651500",
+      "observed_at": "2026-12-11T09:36:49+08:00",
+      "cache_name": "phase04_denom_water_metadata.html"
+    },
+    {
+      "id": "catalog_mapping",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_GlobalSurfaceWater?hl=en",
+      "status": 200,
+      "bytes": 112203,
+      "sha256": "fa86a87df6f4dd95f40e754265728717a65362a7edd3d594c2aaed52e995ad2f",
+      "observed_at": "2026-12-11T09:36:14+08:00",
+      "cache_name": "phase04_denom_water_catalog.html"
+    }
+  ],
+  "prior_review": "11_validation/audit_reports/g2_asset_identity_batch40/README.md",
+  "article": {
+    "doi": "10.1038/nature20584",
+    "published": "2016-12-07",
+    "pages": "418-422"
+  },
+  "historic_scope": {
+    "years": [
+      1984,
+      2015
+    ],
+    "source_images": 3066102,
+    "control_points_floor_exclusive": 40000,
+    "aggregate_faq_false_water_bound_pct": 1,
+    "aggregate_faq_missed_water_bound_pct": 5,
+    "exact_control_point_total_verified": false,
+    "field_in_situ_reference_verified": false,
+    "historical_accuracy_applied_to_later_extensions": false
+  },
+  "table_extended_1": {
+    "transcription_method": "visual check of publisher table only; OCR initial result not used",
+    "unexpected_first_row_label_both_panels": "Misclassified as land #",
+    "extent": "Landsat 8 subset of extended table, two separate validation panels",
+    "numbers": {
+      "commission": {
+        "overall": {
+          "first_row_as_printed": 30,
+          "correct_water": 6525,
+          "panel_n": 6555,
+          "accuracy_pct": "99.54"
+        },
+        "seasonal": {
+          "first_row_as_printed": 10,
+          "correct_water": 671,
+          "panel_n": 681,
+          "accuracy_pct": "98.53"
+        },
+        "permanent": {
+          "first_row_as_printed": 20,
+          "correct_water": 5854,
+          "panel_n": 5874,
+          "accuracy_pct": "99.66"
+        }
+      },
+      "omission": {
+        "overall": {
+          "first_row_as_printed": 425,
+          "correct_water": 10898,
+          "panel_n": 11323,
+          "accuracy_pct": "96.25"
+        },
+        "seasonal": {
+          "first_row_as_printed": 336,
+          "correct_water": 1151,
+          "panel_n": 1487,
+          "accuracy_pct": "77.40"
+        },
+        "permanent": {
+          "first_row_as_printed": 89,
+          "correct_water": 9747,
+          "panel_n": 9836,
+          "accuracy_pct": "99.10"
+        }
+      }
+    }
+  },
+  "asset_roles": {
+    "landsat_input": "optical remote observations",
+    "reference_controls": "historical reference control points",
+    "product_output": "derived classification and time aggregation",
+    "per_pixel_counters": [
+      "detections",
+      "valid_obs",
+      "total_obs"
+    ],
+    "v14_metadata_masks_areas_undetected": true,
+    "v14_occurrence_mask_repeats_occurrence": true,
+    "frequency_conditioning": "equal calendar-month averages after valid-only within-month ratios"
+  }
+}

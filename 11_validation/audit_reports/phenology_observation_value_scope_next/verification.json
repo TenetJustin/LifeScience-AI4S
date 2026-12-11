@@ -1,0 +1,42 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "status": "publisher_dictionary_metadata_replayed",
+  "publisher_dictionary_sha256": "597d1d2138923fa1f006e3674ff364752a13eee5987d592ebd14f86f8ac804fd",
+  "source_receipts_sha256": "ea50223b6494980629c5ef7cf935609cd2e9a41508b1d0c7d42b2f23fc36d02a",
+  "fixed_package": "knb-lter-hfr/3/37",
+  "blocked_routes": {
+    "edi_eml": 403,
+    "edi_registered_package": 403,
+    "dataone_exact_object": 503,
+    "dataone_exact_index": 503
+  },
+  "results": {
+    "publication_dictionary_link_to_fixed_package": "confirmed",
+    "observation_oriented_table_date_and_day_of_year": "documented",
+    "each_actual_field_visit_date_guarantee": "not_established",
+    "estimated_day_between_visits_discussed_in_leaf_context": "documented",
+    "reproductive_date_derivation_or_actual_visit_code": "not_established",
+    "reproduction_percentage_na_missing": "documented",
+    "independent_explicit_negative_or_unvisited_vocabulary": "not_established",
+    "observational_payload_checked": false
+  },
+  "fixture_decisions": {
+    "dated_spring_fields": "dated_phenology_row_exact_visit_unproved",
+    "dated_fall_doy": "dated_phenology_row_exact_visit_unproved",
+    "normal_daily_conditions_date": "conditions_date_only",
+    "flower_fraction_missing": "explicit_field_missing",
+    "post_bloom_fraction_missing": "explicit_field_missing",
+    "absent_spring_row": "no_row_requires_visit_evidence",
+    "zero_percent_open": "zero_percentage_without_explicit_negative_guarantee",
+    "positive_percent_open": "percentage_value_conditional_on_valid_observed_row",
+    "unrecognized_literal_negative": "pending_release_status_vocabulary",
+    "out_of_range_example": "pending_release_status_vocabulary",
+    "tip_specific_zero": "vegetative_code_not_reproductive_state",
+    "individual_flowering_event_doy": "stage_timing_not_a_verified_visit_date",
+    "species_mean_flowering_doy": "species_aggregate_not_a_visit_date",
+    "leaf_estimation_not_flower_estimation": "estimation_evidence_is_leaf_context_only",
+    "hypothetical_explicit_simulation": "synthetic_negative_not_release_evidence"
+  },
+  "scope_posture": "narrow_candidate_referral_remains_pending_same_release_real_state_coverage",
+  "formal_approval": false
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "source_id": "PLANT-STAGE-DOI",
+    "url": "https://doi.org/10.1105/tpc.2.8.755",
+    "retrieved_at": "2026-12-10T19:04:37+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "期刊 DOI 访问收到 HTTP 403。采用可完整获取的独立原文核验器官图谱。",
+    "substitute_anchor_ids": [
+      "GYN-FIGURE"
+    ]
+  },
+  {
+    "source_id": "PLANT-SMYTH-LAB",
+    "url": "https://www.smythlab.org/wp-content/uploads/2016/03/Smyth_Bowman_Meyerowitz_1990.pdf",
+    "retrieved_at": "2026-12-10T19:05:07+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "候选实验室 PDF URL 的网络隧道收到 HTTP 403。未核实文件可用，采用正式出版原文的其他公开副本。",
+    "substitute_anchor_ids": [
+      "TACH-STAGE"
+    ]
+  },
+  {
+    "source_id": "FLOWER-COMP",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22comparative%20floral%20development%22%20AND%20TITLE_ABS%3Amorphology%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:05:19+00:00",
+    "error": "The read operation timed out",
+    "result": "比较发育索引查询读取超时，已核对可直接读的原论文。",
+    "substitute_anchor_ids": [
+      "GYN-FIELD",
+      "TACH-ORIENTATION"
+    ]
+  },
+  {
+    "source_id": "FLOWER-PEERJ",
+    "url": "https://peerj.com/articles/13975/",
+    "retrieved_at": "2026-12-10T19:05:41+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "PeerJ 原站 HTTP 403。相同 DOI 的正式文章在 PMC 获得。",
+    "substitute_anchor_ids": [
+      "TACH-ORIENTATION"
+    ]
+  },
+  {
+    "source_id": "FLOWER-VASCULAR",
+    "url": "https://peerj.com/articles/2811/",
+    "retrieved_at": "2026-12-10T19:05:41+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "第二篇计划检索的 PeerJ 期刊入口 HTTP 403，未用该篇补证。",
+    "substitute_anchor_ids": [
+      "GYN-FIGURE"
+    ]
+  },
+  {
+    "source_id": "LIGHT-MAPLE-DOI",
+    "url": "https://doi.org/10.1093/treephys/10.1.1",
+    "retrieved_at": "2026-12-10T19:05:07+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原论文 DOI 访问 HTTP 403，只取得同一论文的正式摘要，未获取同叶两端记录。",
+    "substitute_anchor_ids": [
+      "MAPLE-FIELD",
+      "MAPLE-HABITATS"
+    ]
+  },
+  {
+    "source_id": "LIGHT-FLUCTUATE",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22naturally%20fluctuating%22%20AND%20TITLE_ABS%3A%28irradiance%20OR%20light%29%20AND%20TITLE_ABS%3Aphotosynthesis",
+    "retrieved_at": "2026-12-10T19:05:07+00:00",
+    "error": "The read operation timed out",
+    "result": "自然变化光照索引查询读取超时。现有匹配材料无法确认实际光照与生理同对象关系。",
+    "substitute_anchor_ids": [
+      "MAPLE-HABITATS"
+    ]
+  },
+  {
+    "source_id": "LIGHT-FIELDOPEN",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=TITLE_ABS%3A%22ambient%20irradiance%22%20AND%20TITLE_ABS%3A%22gas%20exchange%22%20AND%20TITLE_ABS%3Aforest",
+    "retrieved_at": "2026-12-10T19:05:07+00:00",
+    "error": "The read operation timed out",
+    "result": "野外光照查询读取超时，明确保留原研究中的冠层与叶片尺度区别。",
+    "substitute_anchor_ids": [
+      "OAK-LEAF-VS-CANOPY"
+    ]
+  },
+  {
+    "source_id": "LIGHT-DOUGLAS-DOI",
+    "url": "https://doi.org/10.1093/treephys/17.1.23",
+    "retrieved_at": "2026-12-10T19:06:10+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "候选花旗松野外原论文 DOI 返回 HTTP 403。只有书目信息及搜索命中，未用作配对证据。",
+    "substitute_anchor_ids": [
+      "MAPLE-HABITATS"
+    ]
+  },
+  {
+    "source_id": "LIGHT-DOUGLAS-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&resultType=core&query=DOI%3A10.1093/treephys/17.1.23",
+    "retrieved_at": "2026-12-10T19:06:10+00:00",
+    "error": "The read operation timed out",
+    "result": "花旗松记录的全文摘要索引查询读取超时，不用于配对判断。",
+    "substitute_anchor_ids": [
+      "MAPLE-HABITATS"
+    ]
+  },
+  {
+    "source_id": "LIGHT-DOUGLAS-PUBMED",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14759910/",
+    "retrieved_at": "2026-12-10T19:06:49+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/14759910/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "9183155d7aef0e48c427b2544d9d9c0ba87c53fc400433dd285ffdbefc35d831",
+    "extension": "html",
+    "result": "PubMed 返回 HTTP 203 的验证页，未读文章内容。",
+    "substitute_anchor_ids": [
+      "MAPLE-FIELD"
+    ],
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov"
+  },
+  {
+    "source_id": "LIGHT-DOUGLAS-PDF",
+    "url": "https://academic.oup.com/treephys/article-pdf/17/1/23/4627043/17-1-23.pdf",
+    "retrieved_at": "2026-12-10T19:06:49+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原 PDF 请求返回 HTTP 403，未获取载荷或回填对应观察。",
+    "substitute_anchor_ids": [
+      "MAPLE-HABITATS"
+    ]
+  }
+]

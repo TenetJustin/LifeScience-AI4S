@@ -1,0 +1,28 @@
+{
+  "result": "passed_structural_migration_and_natural_unit_boundary_replay",
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "nodes_with_limited_safe_unit_evidence": [
+    "E05.02",
+    "E05.03"
+  ],
+  "historical_old_node": "E05.03.01.01",
+  "candidate_current_node": "E05.02.03",
+  "official_pages_verified": 4,
+  "prior_natural_comparators": 1,
+  "synthetic_fixtures": {
+    "NATURAL_CELL_RECORD": "review_natural_cell_science",
+    "NATURAL_TISSUE_RESULT": "review_natural_tissue_science",
+    "CELL_LABEL_IN_TISSUE_RESOURCE": "hold_separate_cell_claim",
+    "HAS_PART_METADATA_WITHOUT_MEASUREMENT_ROLE": "retain_metadata_without_scientific_assignment",
+    "INDEPENDENT_RECORD_FROM_SAME_REFERENCE": "verify_primary_scientific_result",
+    "ARTICLE_ABOUT_RESOURCE_WITHOUT_ACTUAL_FILE": "review_document_not_data_release",
+    "MIXED_UNIT_WITH_NO_SEPARABLE_COMPONENT": "hold_primary_classification",
+    "TITLE_WITH_NO_FIXED_ARTIFACT": "hold_asset_identity"
+  },
+  "direct_positive_engineering_releases": 0,
+  "formal_node_closures": 0,
+  "candidate_fields_changed": 0,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

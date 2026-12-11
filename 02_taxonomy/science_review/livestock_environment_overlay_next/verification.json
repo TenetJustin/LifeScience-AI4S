@@ -1,0 +1,85 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "prior_field_count": 89,
+  "new_field_count": 12,
+  "composition_field_count": 101,
+  "candidate_fields_applied_to_active_tree": 0,
+  "scope_only": "observed_receiving_surface_water_association",
+  "formal_mapping_changes": 0,
+  "affected_parent_paths": {
+    "A08.04.02": [
+      "A-ROOT",
+      "A08",
+      "A08.04",
+      "A08.04.02"
+    ],
+    "E04.05.01.02": [
+      "E-ROOT",
+      "E04",
+      "E04.05",
+      "E04.05.01",
+      "E04.05.01.02"
+    ]
+  },
+  "protected_mappings": [
+    176,
+    177,
+    178
+  ],
+  "resource_neighbors_reviewed_separately": [
+    "A08.04.03",
+    "E04.05.02"
+  ],
+  "independent_clarifications_reconciled": [
+    {
+      "node": "A08.04.02",
+      "field": "candidate_inclusion"
+    },
+    {
+      "node": "E04.05.01.02",
+      "field": "candidate_inclusion"
+    }
+  ],
+  "added_proposal_nodes": [
+    "A08.04",
+    "A08.04.02",
+    "E04.05",
+    "E04.05.01",
+    "E04.05.01.02"
+  ],
+  "source_publications": [
+    "WATER_CLARITY_PASTURE",
+    "MIXED_CATCHMENT_SEDIMENT"
+  ],
+  "guarded_fixtures": [
+    "stale_prior_scope",
+    "unreviewed_same_field"
+  ],
+  "routing_fixtures": {
+    "paired_receiving_and_production_research_fixture": "surface_water_association_candidate",
+    "mixed_pasture_published_scope_check": "production_question_pending",
+    "mixed_catchment_published_scope_check": "production_question_pending",
+    "pasture_land_cover_context_only": "general_water_status_or_pending",
+    "production_related_model_without_observational_binding": "receiving_observation_pending",
+    "soil_topic_analogy": "outside_scoped_extension",
+    "air_topic_analogy": "outside_scoped_extension",
+    "official_livestock_water_withdrawal": "resource_use",
+    "published_group_welfare": "animal_outcome",
+    "natural_ecology_without_production_question": "natural_ecology",
+    "mixed_bundle_without_component_priority": "mixed_primary_unresolved",
+    "unverified_release": "identity_pending"
+  },
+  "inputs_sha256": {
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/m1/conflict_review.json": "de0a930025e2ef634bf9644320d54209c2220928330aa4afd1ce2a668258d784",
+    "02_taxonomy/science_review/mapping_proposals.jsonl": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5",
+    "02_taxonomy/science_review/g2_batch55/review.json": "2f4863468308ce99336f07de182658e4853a4ed537e61997d57e0bf25375e5ea",
+    "11_validation/audit_reports/level_two_agricultural_systems_next/review.json": "b2eedbed33e573463e096199a1f5c588587bbf1c1e49d9b77a8e784922098449",
+    "02_taxonomy/science_review/combined_scoped_preview/verify.py": "dd42e3aae7bf78c1ce35f9918122a2f633501b4de7fab9a57350ab4823e778df",
+    "02_taxonomy/science_review/combined_scoped_preview/verification_through16.json": "a0ea114c6fad4b1e55958f94a9c9b12046de1f2ab388df6abe756437e0fc6154",
+    "02_taxonomy/science_review/combined_scoped_preview/reconciliation_through14.json": "ea0986aa8a199ae0c375a3ec837b224b84e54a48bc71b085896c3f261ca0e7a8",
+    "02_taxonomy/science_review/g2_batch56/review.json": "2c21244ce4e8aa5939b08c4997c5c6a5d658382c9f8423c1cba94d3ffe9495e0"
+  }
+}

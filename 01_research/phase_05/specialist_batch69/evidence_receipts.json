@@ -1,0 +1,140 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "sources": [
+    {
+      "source_id": "NIST-1950-CERT",
+      "url": "https://tsapps.nist.gov/srmext/certificates/1950.pdf",
+      "retrieved_at": "2026-12-11T05:54:09+08:00",
+      "status_code": 200,
+      "effective_url": "https://tsapps.nist.gov/srmext/certificates/1950.pdf",
+      "content_type": "application/pdf",
+      "bytes": 789144,
+      "sha256": "7146986851c857bc9fc5605e7269ef563989ea4bd52051ee9270e5448ce1c15e",
+      "extension": "pdf",
+      "publisher": "National Institute of Standards and Technology",
+      "edition": "SRM 1950 Certificate of Analysis，2023-10-12 修订",
+      "publication_date": "2023-10-12"
+    },
+    {
+      "source_id": "SISKOS-RING",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317696/",
+      "retrieved_at": "2026-12-11T05:55:04+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317696/",
+      "content_type": "text/html",
+      "bytes": 195540,
+      "sha256": "9427770e4be70b355c56585565467c89a79923868f95684f8cd8da9c911b7423",
+      "extension": "html",
+      "publisher": "Analytical Chemistry / PubMed Central",
+      "edition": "PMC6317696 / DOI 10.1021/acs.analchem.6b02930",
+      "publication_date": "2017-01-03（卷期）"
+    },
+    {
+      "source_id": "BOWDEN-RING",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5711491/",
+      "retrieved_at": "2026-12-11T05:55:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5711491/",
+      "content_type": "text/html",
+      "bytes": 392814,
+      "sha256": "0752b6d9cb444ca11ca7758e262c465c4d0090376c231a77ce0d4309e2592ea7",
+      "extension": "html",
+      "publisher": "Journal of Lipid Research / PubMed Central",
+      "edition": "PMC5711491 / DOI 10.1194/jlr.M079012",
+      "publication_date": "2017-12（卷期）"
+    },
+    {
+      "source_id": "LIPIDQC-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11493136/",
+      "retrieved_at": "2026-12-11T05:55:04+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11493136/",
+      "content_type": "text/html",
+      "bytes": 150348,
+      "sha256": "f2bb3829bc3304f46f08e5b252ee82fd1f67e43bcc85c365d426508c4bc8e311",
+      "extension": "html",
+      "publisher": "Analytical Chemistry / PubMed Central",
+      "edition": "PMC11493136 / DOI 10.1021/acs.analchem.7b04042",
+      "publication_date": "2017-12-01"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B69-1950-PURPOSE",
+      "source_id": "NIST-1950-CERT",
+      "locator": "Certificate of Analysis p.1 / Purpose",
+      "nearby_text": "intended for validating methods for determining metabolites",
+      "interpretation": "官方说明基质材料用于验证测量，证书与使用该材料的实测结果是有联系的两类制品。"
+    },
+    {
+      "id": "B69-1950-CERTIFIED",
+      "source_id": "NIST-1950-CERT",
+      "locator": "Certificate of Analysis p.1 / Certified Values and Non-Certified Values",
+      "nearby_text": "Non-certified values are provided in the Appendix A",
+      "interpretation": "当前证书在正文和附录分开报告认证与非认证值，不向所有候选测量量传播认证状态。"
+    },
+    {
+      "id": "B69-1950-VERSION",
+      "source_id": "NIST-1950-CERT",
+      "locator": "Certificate of Analysis p.6 / Certificate Revision History",
+      "nearby_text": "12 October 2023 (Certified fatty acid values changed to non-certified values",
+      "interpretation": "2023 修订改变部分条目的认证状态。必须保留测量时适用证书版本；不能以现行修订回填早年的运行。"
+    },
+    {
+      "id": "B69-RING-COMMON",
+      "source_id": "SISKOS-RING",
+      "locator": "Introduction and study design / common protocol across labs",
+      "nearby_text": "different instrumentation but a common protocol",
+      "interpretation": "共同分析协议和仪器差异同时存在。该研究的主评价层级是跨实验室技术性能。"
+    },
+    {
+      "id": "B69-RING-BLIND",
+      "source_id": "SISKOS-RING",
+      "locator": "Experimental Section / distributed samples and blinding",
+      "nearby_text": "blinded to the specific identify of each test material until data acquisition was completed",
+      "interpretation": "保留实际盲态范围：在数据采集完成之前遮蔽样本具体身份。未据此认定分析者、仪器设置或结果对全程保持盲态。"
+    },
+    {
+      "id": "B69-RING-SRM",
+      "source_id": "SISKOS-RING",
+      "locator": "Experimental Section / Plate Layout and Test Samples",
+      "nearby_text": "SRM 1950 , lithium heparin plasma",
+      "interpretation": "原论文把特定编号材料列入实测运行并明示重复结构；公开文档未给历史证书版号与每个瓶身份。"
+    },
+    {
+      "id": "B69-BOWDEN-CONDITIONS",
+      "source_id": "BOWDEN-RING",
+      "locator": "Results and Discussion / cross-study comparison",
+      "nearby_text": "nonstandardized laboratory-independent workflows",
+      "interpretation": "与共同协议设计相比，该研究特意覆盖不同工作流。能作为异质条件比较证据，不能当共同协议的直接重复。"
+    },
+    {
+      "id": "B69-BOWDEN-REPEAT",
+      "source_id": "BOWDEN-RING",
+      "locator": "Materials and methods / data analysis",
+      "nearby_text": "with three replicates and nonzero concentrations",
+      "interpretation": "部分汇总端点有明确的含重复和数值状态的纳入条件，分母是符合端点条件的实验室/分析物组合。"
+    },
+    {
+      "id": "B69-BOWDEN-CONSENSUS",
+      "source_id": "BOWDEN-RING",
+      "locator": "Conclusion / scope of consensus results",
+      "nearby_text": "the consensus values generated for SRM 1950 in this interlaboratory study are not certified",
+      "interpretation": "比较得出的共识值有明确科学用途，但认证状态仅从对应证书和所列量值取得。"
+    },
+    {
+      "id": "B69-LIPIDQC-INPUT",
+      "source_id": "LIPIDQC-ORIGINAL",
+      "locator": "LipidQC Tool / Input workflow",
+      "nearby_text": "The user inputs measured concentrations on the input table",
+      "interpretation": "工具接受用户测量值作单次对照。输入界面描述没有提供获许可、版本固定的独立任务测试分区。"
+    },
+    {
+      "id": "B69-LIPIDQC-REFERENCE",
+      "source_id": "LIPIDQC-ORIGINAL",
+      "locator": "Abstract / basis of comparison",
+      "nearby_text": "benchmark consensus mean concentrations derived from the NIST Lipidomics Interlaboratory Comparison Exercise",
+      "interpretation": "研究共识值作为工具的参照量，可核实其来源；不能当软件有冻结的待预测样本和训练/测试划分的证据。"
+    }
+  ]
+}

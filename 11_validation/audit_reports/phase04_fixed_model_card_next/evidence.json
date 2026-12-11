@@ -1,0 +1,152 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "task": "04.12",
+  "sources": [
+    {
+      "id": "model_registry",
+      "url": "https://huggingface.co/api/models/ibm-esa-geospatial/TerraMind-1.0-base",
+      "use": "模型登记，读取版本引用和声明许可证",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:03+08:00",
+      "bytes": 1127,
+      "sha256": "5fe77aba993bf3b99cda8fe70c9c0950999fd21c2990a45f3117e2d048620e68",
+      "cache_name": "phase04_fixed_terramind_registry.json"
+    },
+    {
+      "id": "model_card",
+      "url": "https://huggingface.co/ibm-esa-geospatial/TerraMind-1.0-base/raw/fb96c70d0a5f68dcc44030b89cbfd8ec3fb0c67a/README.md",
+      "use": "固定版发布方模型卡",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:24+08:00",
+      "bytes": 7727,
+      "sha256": "01b3b4f411518b06da62102c569907a5a9dd55e7c72e2987eb146407f66c4d63",
+      "cache_name": "phase04_fixed_terramind_card.md"
+    },
+    {
+      "id": "dataset_registry",
+      "url": "https://huggingface.co/api/datasets/ibm-esa-geospatial/TerraMesh",
+      "use": "当前资料集登记，仅读取元数据",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:24+08:00",
+      "bytes": 375373,
+      "sha256": "84cd818019dfde592a978d27ddc329800aea0c17e18107b0b09dad92b49af9da",
+      "cache_name": "phase04_fixed_terramind_mesh_registry.json"
+    },
+    {
+      "id": "dataset_card",
+      "url": "https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh/raw/ada84038b9d383d44e62fd2ee71a7535e112489e/README.md",
+      "use": "固定版资料卡与版次修订记录",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:58+08:00",
+      "bytes": 17985,
+      "sha256": "4c9d2fc3c055878af76d4a2e275f79e588375fddfa804f2e075f225c14f81b5e",
+      "cache_name": "phase04_fixed_terramind_mesh_card.md"
+    },
+    {
+      "id": "proceedings_page",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Jakubik_TerraMind_Large-Scale_Generative_Multimodality_for_Earth_Observation_ICCV_2025_paper.html",
+      "use": "CVF 官方会议论文目录",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:59+08:00",
+      "bytes": 7454,
+      "sha256": "b8d25bf6882068a1524e8df9c2c5bfca95fd1df7f27860a2bae78774793840d8",
+      "cache_name": "phase04_fixed_terramind_cvf.html"
+    },
+    {
+      "id": "proceedings_paper",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Jakubik_TerraMind_Large-Scale_Generative_Multimodality_for_Earth_Observation_ICCV_2025_paper.pdf",
+      "use": "正式论文，PDF 第8页表6",
+      "status": 200,
+      "observed_at": "2026-12-11T08:16:53+08:00",
+      "bytes": 26959598,
+      "sha256": "cd04debc05b978a7e5cc004232d37dce3b5454ba7a6cd119055ae35a3c362b1d",
+      "cache_name": "phase04_fixed_terramind_cvf.pdf"
+    },
+    {
+      "id": "preprint_v5",
+      "url": "https://arxiv.org/html/2504.11171v5",
+      "use": "固定预印本第5版，表6",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:58+08:00",
+      "bytes": 388893,
+      "sha256": "c2ebac0c2298120ca3e36614d3190460fe35cd4374c8cf3267588de61a87bad3",
+      "cache_name": "phase04_fixed_terramind_v5.html"
+    },
+    {
+      "id": "paper_doi",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2504.11171",
+      "use": "论文预印本 DOI 登记",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:03+08:00",
+      "bytes": 14958,
+      "sha256": "85b4c6e8f5fa2f9f9217988e59f355bb8ba8a1d7d2c81c2d3c87c07db85ed391",
+      "cache_name": "phase04_fixed_terramind_doi.json"
+    },
+    {
+      "id": "dataset_paper_doi",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2504.11172",
+      "use": "配套说明论文的预印本 DOI 登记",
+      "status": 200,
+      "observed_at": "2026-12-11T08:16:40+08:00",
+      "bytes": 11287,
+      "sha256": "d0f26114bd69537ecf3f0ed0b1ddc784d023cb3e0d1d9c1ec13206b2f055fa1d",
+      "cache_name": "phase04_fixed_terramind_mesh_doi.json"
+    },
+    {
+      "id": "preprint_history",
+      "url": "https://arxiv.org/abs/2504.11171",
+      "use": "预印本修订记录",
+      "status": 200,
+      "observed_at": "2026-12-11T08:15:24+08:00",
+      "bytes": 43443,
+      "sha256": "e5a216861f93d671d100b3ecb02d75cb3e05acf5ffab26df18d5017287398704",
+      "cache_name": "phase04_fixed_terramind_locator.html"
+    }
+  ],
+  "facts": {
+    "model": {
+      "id": "ibm-esa-geospatial/TerraMind-1.0-base",
+      "revision": "fb96c70d0a5f68dcc44030b89cbfd8ec3fb0c67a",
+      "registry_last_modified": "2025-11-03T13:01:54.000Z",
+      "declared_license": "apache-2.0"
+    },
+    "dataset": {
+      "id": "ibm-esa-geospatial/TerraMesh",
+      "revision": "ada84038b9d383d44e62fd2ee71a7535e112489e",
+      "registry_last_modified": "2026-11-16T15:52:02.000Z",
+      "declared_license": "cc-by-sa-4.0"
+    },
+    "training": {
+      "author_tokens": "500B",
+      "author_sample_count": "9M",
+      "dataset_revision_link": null,
+      "weights_checksum": null,
+      "exact_members": null,
+      "component_rights_verified": false
+    },
+    "evaluation": {
+      "role": "author_benchmark",
+      "benchmark": "PANGAEA",
+      "variant": "TerraMindv1-B",
+      "used": 9,
+      "available": 11,
+      "mean_miou": "58.35",
+      "mean_rank": "3.94",
+      "independent_replication_verified": false,
+      "train_eval_overlap_status": null
+    },
+    "paper": {
+      "proceedings": "ICCV 2025",
+      "proceedings_pages": "7383–7394",
+      "preprint_doi": "10.48550/arXiv.2504.11171",
+      "preprint_version": "5",
+      "paper_pdf_page": 8,
+      "paper_table": 6
+    },
+    "dataset_description": {
+      "preprint_doi": "10.48550/arXiv.2504.11172",
+      "preprint_version": "2",
+      "doi_object": "Preprint"
+    }
+  }
+}

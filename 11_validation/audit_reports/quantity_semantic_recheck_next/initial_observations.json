@@ -1,0 +1,24 @@
+{
+  "scope": "Observed black-box behavior at the first candidate implementation before two engineering fixes. These are synthetic local probes, separate from frozen historical M1 native behavior.",
+  "original_matrix": {
+    "scenarios": 32,
+    "internal_and_release_checks": 64,
+    "default_results_identical_to_historical_native": 64,
+    "optional_checks_matching_initial_expected_status": 62,
+    "expectation_correction": "The two remaining observations were raw boolean evidence in both profiles. The candidate kept it pending with conversion_context. A nonnumeric source staying pending or blocked satisfies the safety boundary of this test."
+  },
+  "probes": [
+    {
+      "case_id": "interval_only_without_context_is_not_inapplicable",
+      "fixed_value_context": "A standalone confidence interval in a quality assessment, without a point estimate or level, and an empty context object.",
+      "observed_before_fix": {"native_exit": 0, "optional_exit": 0, "optional_status": "not_applicable", "checked_quantities": 0, "findings": []},
+      "expected_after_fix": {"optional_status": "pending", "finding": "interval_confidence_level"}
+    },
+    {
+      "case_id": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+      "fixed_value_context": "JSON target 1.000000000000000001 m. Verified evidence targets the same exact field and states 1, without raw_unit or normalized_unit.",
+      "observed_before_fix": {"native_exit": 0, "optional_exit": 0, "optional_status": "bounded_check_passed", "checked_quantities": 1, "findings": []},
+      "expected_after_fix": {"optional_status": "blocked", "finding": "conversion_normalized_value"}
+    }
+  ]
+}

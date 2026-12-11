@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-11T00:34:19+08:00",
+  "isbn": "9787501343935",
+  "edition": "5",
+  "receipts": [
+    {
+      "id": "clc-publisher-isbn",
+      "request_url": "https://www.nlcpress.com/ProductList.aspx?ISBN=9787501343935",
+      "curl_exit_code": 0,
+      "diagnostic": "",
+      "method": "GET",
+      "http_status": 200,
+      "effective_url": "https://www.nlcpress.com/ProductList.aspx?ISBN=9787501343935",
+      "bytes": 132429,
+      "disposition": "generic_catalog_no_exact_volume",
+      "sha256": "ffeb8b0f3b8c36f89e5c1ef3bd49cc5428e614b8f5376e8d1daff6d39b37d417"
+    },
+    {
+      "id": "clc-jlis-bibliographic",
+      "request_url": "https://www.jlis.cn/jtlsc/ch/reader/view_abstract.aspx?file_no=20150202&flag=1",
+      "curl_exit_code": 0,
+      "diagnostic": "",
+      "method": "GET",
+      "http_status": 200,
+      "effective_url": "https://www.jlis.cn/jtlsc/ch/reader/view_abstract.aspx?file_no=20150202&flag=1",
+      "bytes": 24711,
+      "disposition": "publication_description_only",
+      "sha256": "7aaa69b7b30a79a7c11b722ecbf007b4fb5d5b33cbcfb159e4aabdf558273207"
+    },
+    {
+      "id": "clc-original-web-table",
+      "request_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+      "curl_exit_code": 56,
+      "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+      "method": "GET",
+      "http_status": null,
+      "effective_url": "https://clc.nlc.gov.cn/ztfdzbweb.jsp",
+      "bytes": 0,
+      "disposition": "proxy_connect_denied_before_origin"
+    },
+    {
+      "id": "clc-wayback-index",
+      "request_url": "https://archive.org/wayback/available?url=http%3A%2F%2Fclc.nlc.gov.cn%2Fztfdzbweb.jsp&timestamp=20140116",
+      "curl_exit_code": 0,
+      "diagnostic": "",
+      "method": "GET",
+      "http_status": 200,
+      "effective_url": "https://archive.org/wayback/available?url=http%3A%2F%2Fclc.nlc.gov.cn%2Fztfdzbweb.jsp&timestamp=20140116",
+      "bytes": 266,
+      "disposition": "capture_index_only",
+      "sha256": "f7e62d457b6ba139c49805a14da6ac3f4a7ed587b445dd10bcb570db927e9949"
+    },
+    {
+      "id": "clc-wayback-capture",
+      "request_url": "https://web.archive.org/web/20130721000039/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+      "curl_exit_code": 0,
+      "diagnostic": "",
+      "method": "GET",
+      "http_status": 503,
+      "effective_url": "https://web.archive.org/web/20130721000039/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+      "bytes": 91,
+      "disposition": "archive_replay_service_unavailable",
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6"
+    },
+    {
+      "id": "clc-national-diet-library",
+      "request_url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476",
+      "curl_exit_code": 0,
+      "diagnostic": "",
+      "method": "GET",
+      "http_status": 200,
+      "effective_url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000102476",
+      "bytes": 414360,
+      "disposition": "paper_catalog_exact_edition",
+      "sha256": "5edd9369bf78331b628d9adada2e189d29d6604079ea5c71f3367148e8fc0931"
+    },
+    {
+      "id": "clc-publisher-public-title-search",
+      "request_url": "https://www.nlcpress.com/ProductList.aspx?ISBN=9787501343935",
+      "method": "POST",
+      "public_form_fields": {
+        "query": "中国图书馆分类法",
+        "query_kind": "title",
+        "subject_group": "图书馆学、信息管理科学"
+      },
+      "effective_url": "https://www.nlcpress.com/ProductList.aspx",
+      "bytes": 30830,
+      "sha256": "15382cfef022791a39b5e780ce044bfb5c9ab94218791708fa79e83835e3c933",
+      "matching_text": [],
+      "http_status": 200,
+      "disposition": "public_title_search_no_exact_book_returned"
+    }
+  ],
+  "catalog_findings": {
+    "provider": "National Diet Library",
+    "record_id": "a1000102476",
+    "published_as_cataloged": "2010.9",
+    "holding": "UL653-C30",
+    "extent": "18, 1019p",
+    "medium": "paper",
+    "additional_library_holding": {
+      "library": "Tokyo Metropolitan Central Library",
+      "call_number": "014.4-6001-2010",
+      "item_number": "4001066470",
+      "scope": "holdings_relayed_by_NDL_on_same_record"
+    }
+  },
+  "replay_capture_index": {
+    "status": "200",
+    "available": true,
+    "url": "http://web.archive.org/web/20130721000039/http://clc.nlc.gov.cn:80/ztfdzbweb.jsp",
+    "timestamp": "20130721000039"
+  },
+  "exact_content_acquired": false,
+  "scope_status": "authorized_print_access_pending"
+}

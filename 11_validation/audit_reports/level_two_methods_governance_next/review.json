@@ -1,0 +1,92 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "candidate_version": "m1-draft.1",
+  "status": "partial_independent_scope_review",
+  "g2": "open",
+  "no_tree_or_mapping_change": true,
+  "targets": [
+    {"node":"A10.06","parent":"A10","record":"/nodes/249","audit":"/nodes/249","axis":"传统专业学科及其研究范围"},
+    {"node":"E06.04","parent":"E06","record":"/nodes/641","audit":"/nodes/641","axis":"宏观领域下的学科群"}
+  ],
+  "inherited_relationships": [
+    {"number":221,"index":220,"a":"A10.06.01","e":"E06.04.01.01","relation":"equivalent","state":"phase03_conditional_carried"},
+    {"number":222,"index":221,"a":"A10.06.02","e":"E06.04.01.02","relation":"equivalent","state":"phase03_conditional_carried"},
+    {"number":223,"index":222,"a":"A10.06.03","e":"E06.04.02","relation":"overlaps","state":"conditional_proposal"}
+  ],
+  "scope_axis": {
+    "criterion":"实际交付是否以知识表示、元数据标准、溯源或治理方法为研究对象；其次分别核规范、评价报告、科研结果和执行记录的证据角色。",
+    "knowledge_boundary":"正式规范的约束定义、术语系统和被描述数据各自建对象。采用语义表达规范不能证明基于规范产生的专题研究数据在方法类。",
+    "evaluation_boundary":"明确评价对象、可核预期或指标和实际结果，才能说有方法评价。实现合规的版本覆盖与生命科学方法实效、抽样质量及科学真实性分别保留。",
+    "governance_boundary":"政策、推荐和度量框架提供规范性标准或研究线索。实际按具体对象检查权限、许可和质量需独立结果。通常工作流、流水与获得元数据使用标签不直接构成治理研究。",
+    "overlap_boundary":"一份报告若并列正式制订和独立方法评价，需先查是否能区分交付组件。无可核主次时保留竞争，两个轨道的相邻路径分别核对。"
+  },
+  "public_cases": [
+    {
+      "id":"W3C_SHACL_RECOMMENDATION_2017",
+      "identity":"W3C Shapes Constraint Language Recommendation, 2017-07-20",
+      "role":"formal_standard",
+      "located":true,
+      "expected":"normative_representation_context",
+      "supports":["SHACL-RECOMMENDATION"],
+      "limit":"规定如何将 RDF 数据图和约束相对照，以及可报告的验证结果。指向实施报告，标准原文自身不等于独立方法实效评价。"
+    },
+    {
+      "id":"W3C_SHACL_TEST_AND_IMPLEMENTATION_REPORT",
+      "identity":"W3C SHACL Test Suite and Implementation Report, public snapshot without edition string",
+      "role":"implementation_evaluation",
+      "located":true,
+      "observed_comparison":true,
+      "expected":"bounded_implementation_evaluation",
+      "supports":["SHACL-IMPLEMENTATION-REPORT","SHACL-RECOMMENDATION"],
+      "limit":"可回查预期验证报告及各实现提交的测试结果。证据限于规范下的实现符合性，不据此认定实际生命科学数据科学可信、治理有效或本项目已执行。"
+    },
+    {
+      "id":"RDA_FAIR_MATURITY_MODEL_1",
+      "identity":"FAIR Data Maturity Model, DOI 10.15497/rda00050, 2020-06-25 native release",
+      "role":"governance_guidance",
+      "located":true,
+      "expected":"normative_governance_context",
+      "supports":["RDA-RECOMMENDATION-REGISTRY","RDA-NATIVE-EDITION"],
+      "limit":"明确统一的评价指标、优先级和方针，登记类型为 Recommendation。DataCite 版字段 1，Zenodo 显示 1.0，保存原值并以同一 DOI 对账。指标口径未证明某资产已通过评价或获准复用。"
+    },
+    {
+      "id":"SR_LEGACY_FOOD_CONTENT",
+      "identity":"USDA FoodData Central SR Legacy final, 2018-04",
+      "role":"domain_research_content",
+      "located":true,
+      "expected":"domain_content",
+      "prior_record":"11_validation/audit_reports/g2_asset_identity_batch11/review.json#/cases/P03-23",
+      "limit":"食品营养成分是主要内容，文档、结构和来源元数据支持解释，不将整个资料变成表示或数据治理方法研究。"
+    },
+    {
+      "id":"RO_CRATE_EXECUTION_CONTEXT",
+      "identity":"Workflow Run RO-Crate 0.6 Profile",
+      "role":"workflow_description",
+      "located":true,
+      "expected":"provenance_context_only",
+      "prior_record":"11_validation/audit_reports/scientific_agent_data_next/source_receipts.json#/sources/WRROC-WORKFLOW",
+      "limit":"计划、形式参数和执行记录可以分别描述。这是一份规范文档，不能据此断言任何普通流程已经真实实际运行或被独立评价。"
+    }
+  ],
+  "shadow_cases": [
+    {"id":"S01","role":"formal_standard","located":true,"expected":"normative_representation_context"},
+    {"id":"S02","role":"governance_guidance","located":true,"expected":"normative_governance_context"},
+    {"id":"S03","role":"implementation_evaluation","located":true,"observed_comparison":true,"expected":"bounded_implementation_evaluation"},
+    {"id":"S04","role":"implementation_evaluation","located":true,"observed_comparison":false,"expected":"evaluation_evidence_pending"},
+    {"id":"S05","role":"scientific_method_evaluation","located":true,"observed_comparison":true,"expected":"method_evaluation_candidate"},
+    {"id":"S06","role":"scientific_method_evaluation","located":true,"observed_comparison":false,"expected":"evaluation_evidence_pending"},
+    {"id":"S07","role":"workflow_run_log","located":true,"expected":"provenance_context_only"},
+    {"id":"S08","role":"domain_research_content","located":true,"expected":"domain_content"},
+    {"id":"S09","role":"governance_guidance","located":false,"expected":"identity_pending"},
+    {"id":"S10","role":"mixed_primary_deliveries","located":true,"expected":"competition_pending"},
+    {"id":"S11","role":"workflow_description","located":true,"expected":"provenance_context_only"},
+    {"id":"S12","role":"unknown_scientific_role","located":true,"expected":"purpose_pending"},
+    {"id":"S13","role":"per_asset_conformance_receipt","located":true,"expected":"provenance_context_only"},
+    {"id":"S14","role":"metadata_fields_only","located":true,"expected":"provenance_context_only"}
+  ],
+  "pending": [
+    "尚未独立确认这些标准在固定生命科学应用中的科学效度、治理有效性和跨方案范围。",
+    "实现报告只读已发布结果陈述，没有确认每个实现的版本或执行外部测试。",
+    "原有条件关系和部分重叠候选保留，两个二级群继续独立科学审查。"
+  ]
+}

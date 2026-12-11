@@ -1,0 +1,26 @@
+{
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "source_snapshots": 6,
+  "inputs": {
+    "01_research/infrastructure_cases/phase13_case_study/case_comparison.json": "f8b4486c2f70431d649d4c2440eb690475f55b3609b738ce55c63ad3cd1ecf28",
+    "01_research/phase_07a/m1/dataset.schema.json": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+    "01_research/phase_07a/m1/metadata-version.json": "dd73ff543479216ad09267f30da4fc85fbdd5c338f3d8f641c6d70fd5d71eb54",
+    "11_validation/audit_reports/scientific_entity_relationship_next/model.json": "5888ece2822f97c7e7289ededde309b1ed3c3764313b5571fb27c2e42498baad"
+  },
+  "synthetic_checks": {
+    "concept_identity_alone_keeps_metadata_only": true,
+    "versioned_identity_is_candidate": true,
+    "cross_provider_unconfirmed_duplicate_stays_separate": true,
+    "matching_fixed_release_selects_own_formal_code": true,
+    "missing_E_stays_pending": true,
+    "other_classification_version_stays_pending": true,
+    "candidate_path_not_used_as_formal": true,
+    "duplicate_formal_roles_reported_as_ambiguous": true,
+    "evidence_is_filtered_before_projection": true,
+    "metadata_visibility_does_not_claim_payload_access": true,
+    "withdrawn_release_returns_only_tombstone": true,
+    "undiscoverable_metadata_is_not_indexed": true
+  },
+  "catalog_entries_published": 0,
+  "gates_changed": false
+}

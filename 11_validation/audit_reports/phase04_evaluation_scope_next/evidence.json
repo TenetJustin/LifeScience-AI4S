@@ -1,0 +1,120 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.mdpi.com/2073-4441/12/1/243",
+      "status": 200,
+      "observed_at": "2026-12-11T09:09:22+08:00",
+      "use": "research article",
+      "bytes": 543648,
+      "sha256": "c2cf66be362e2d5bbac089239a580308aaea031646ad1bc35190d53ae7dfd73b",
+      "cache_name": "phase04_eval_imerg_paper.html"
+    },
+    {
+      "id": "publisher_registry",
+      "url": "https://api.crossref.org/works/10.3390/w12010243",
+      "status": 200,
+      "observed_at": "2026-12-11T09:09:23+08:00",
+      "use": "bibliographic identity",
+      "bytes": 17274,
+      "sha256": "2789e8a9fac2dfab7d6df5b7878173d8fc12b44be4c1bb668470440f0f127491",
+      "cache_name": "phase04_eval_imerg_registry.json"
+    },
+    {
+      "id": "primary_nasa",
+      "url": "https://gpm.nasa.gov/data/imerg",
+      "status": 200,
+      "observed_at": "2026-12-11T09:09:03+08:00",
+      "use": "product-version and gauge-adjustment documentation",
+      "bytes": 86193,
+      "sha256": "f6e1fa1229f7be1d74de37d18842bb67521142cacd321acdd1d5f21931e72ec6",
+      "cache_name": "phase04_eval_imerg_nasa.html"
+    },
+    {
+      "id": "primary_noaa",
+      "url": "https://psl.noaa.gov/thredds/catalog/Datasets/cpc_global_precip/catalog.html",
+      "status": 200,
+      "observed_at": "2026-12-11T09:10:56+08:00",
+      "use": "NOAA repository catalog identity",
+      "bytes": 33559,
+      "sha256": "2441b7e9a7cabb4d7477daaed564bc8c431178de502470300bdf2341d8cad541",
+      "cache_name": "phase04_eval_imerg_cpc_meta.html"
+    },
+    {
+      "id": "alternate_noaa",
+      "url": "https://www.cpc.ncep.noaa.gov/products/global_precip/html/wpage.cpc_uni.html",
+      "status": 404,
+      "observed_at": "2026-12-11T09:10:42+08:00",
+      "use": "old public information path returns Not Found",
+      "bytes": 196,
+      "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+      "cache_name": "phase04_eval_imerg_cpc.html"
+    },
+    {
+      "id": "primary_jaxa",
+      "url": "https://sharaku.eorc.jaxa.jp/GSMaP/index.htm",
+      "status": 200,
+      "observed_at": "2026-12-11T09:10:42+08:00",
+      "use": "service-status notice, does not provide release documentation",
+      "bytes": 2749,
+      "sha256": "863e192feb7a1777b5344e1585d199b3b3e20f40939b96a8f63b36248db39f9a",
+      "cache_name": "phase04_eval_imerg_jaxa.html"
+    }
+  ],
+  "publication": {
+    "doi": "10.3390/w12010243",
+    "date": "2020-01-15",
+    "volume": "12",
+    "issue": "1",
+    "article": "243"
+  },
+  "problem": "compare estimates of daily rain under a shared rain-gauge-covered grid-cell condition",
+  "roles": {
+    "imerg_evaluated": {
+      "family": "IMERG",
+      "run": "Late",
+      "version": "V05",
+      "variable": "precipitationUncal"
+    },
+    "gsmap_evaluated": {
+      "family": "GSMaP",
+      "run": "MVK",
+      "version": "7",
+      "gauge_calibrated": false
+    },
+    "gauge_reference": {
+      "provider": "NOAA CPC",
+      "kind": "gridded daily gauge-based analysis",
+      "resolution_degrees": "0.5"
+    },
+    "alternate_calibrating_stage": {
+      "gpcc_monthly": "gauge-derived monthly Final adjustment input",
+      "v07_late": "climatological adjustment to Final, inherits monthly gauge influence",
+      "v05_v06_late": "NASA documents no adjustment",
+      "cpc_calibrates_a_distinct_gsmap_run": "GSMaP_Gauge per paper, not GSMaP_MVK v7 evaluated",
+      "same_stations_in_cpc_and_gpcc_verified": false
+    }
+  },
+  "benchmark": {
+    "figure": 2,
+    "time": [
+      "2015-01-01",
+      "2018-08-31"
+    ],
+    "interval": "daily",
+    "grid_degrees": "0.5",
+    "required_gauge_count_at_least": 1,
+    "cc": "0.67",
+    "rmse_mm_per_day": "6.38",
+    "me_mm_per_day": "0.21",
+    "generalizes_to_ungauged": false,
+    "evaluates_v07_or_final": false,
+    "record_level_independence_verified": false
+  },
+  "availability": {
+    "jaxa_http200_is_service_notice": true,
+    "current_historical_full_release_hash_verified": false
+  }
+}

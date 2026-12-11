@@ -1,0 +1,105 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "sources": [
+    {
+      "source_id": "FLOWER-CELL-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13358650/",
+      "retrieved_at": "2026-12-10T19:19:47+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13358650/",
+      "content_type": "text/html",
+      "bytes": 221457,
+      "sha256": "d0e9a3da89c96afe2344847d2691c149483447af369a8bed68dc3706f3ecdb1b",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "Plant Biology (Stuttgart) 28(5), 2026-05-14, doi:10.1111/plb.70225",
+      "access_scope": "正式发表原文 HTML，本批重新获取并核对不同图谱面板中的细胞或视野层次。"
+    },
+    {
+      "source_id": "FERN-FIELD",
+      "url": "https://link.springer.com/article/10.1007/s11258-019-00983-4",
+      "retrieved_at": "2026-12-10T19:18:35+00:00",
+      "status_code": 200,
+      "effective_url": "https://link.springer.com/article/10.1007/s11258-019-00983-4?error=cookies_not_supported&code=48e0d159-acdb-4e07-aba4-eb0e3769a140",
+      "content_type": "text/html",
+      "bytes": 446860,
+      "sha256": "cdd59156ae90005646cd007f2733fd6d4718c78beff1e1e4ffe2ad3460ab403c",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Plant Ecology 221(10):853–865, online 2019-11-04, doi:10.1007/s11258-019-00983-4",
+      "access_scope": "发行方正式原论文摘要，正文入口需要订阅，未取得。"
+    },
+    {
+      "source_id": "DEFENCE-ELEVATION",
+      "url": "https://link.springer.com/article/10.1007/s11258-016-0688-4",
+      "retrieved_at": "2026-12-10T19:18:35+00:00",
+      "status_code": 200,
+      "effective_url": "https://link.springer.com/article/10.1007/s11258-016-0688-4?error=cookies_not_supported&code=82d0c046-1cb4-4534-bb87-27d12f224cf9",
+      "content_type": "text/html",
+      "bytes": 463246,
+      "sha256": "c149b83da3615e33a6be358b74b905b138009f87f6477b7cc1e6656e4dbb6718",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Plant Ecology 218(3):291–304, online 2016-12-20, doi:10.1007/s11258-016-0688-4",
+      "access_scope": "发行方正式原论文摘要，正文入口需要订阅，未取得。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "CELL-FIELD",
+      "source_id": "FLOWER-CELL-PMC",
+      "locator": "Materials and Methods, field origin of anatomical samples",
+      "nearby_text": "collected buds at several developmental stages",
+      "interpretation": "自然样本为野外采集的植物，不以图版编号推断每个细胞都有独立标本标识。"
+    },
+    {
+      "id": "CELL-PANEL-MODALITY",
+      "source_id": "FLOWER-CELL-PMC",
+      "locator": "Results / Figure 4 caption, modalities and panels",
+      "nearby_text": "under light (e, i, j) and scanning electron microscopy",
+      "interpretation": "图注分别指明光学及电镜分面，光学图像 e、i、j 与电镜面板角色分列。"
+    },
+    {
+      "id": "CELL-PANEL-LOCAL",
+      "source_id": "FLOWER-CELL-PMC",
+      "locator": "Results / Figure 4(i) optical panel caption",
+      "nearby_text": "sclerenchymatic cells around the connective",
+      "interpretation": "图注明确的实际细胞群及其位于花药连接区的形态位置。"
+    },
+    {
+      "id": "CELL-CAPTION-SCALE",
+      "source_id": "FLOWER-CELL-PMC",
+      "locator": "Results / Figure 4 caption, scale and legends",
+      "nearby_text": "E, G, I–J = 200 μm",
+      "interpretation": "来源直接给出包括光学分面的量尺。仅按原图注解释所对应面板。"
+    },
+    {
+      "id": "CELL-COLOUR",
+      "source_id": "FLOWER-CELL-PMC",
+      "locator": "Materials and Methods, image provenance and display",
+      "nearby_text": "SEM images were subsequently artificially colourized",
+      "interpretation": "经过显示处理的电镜记录不能作为原始色彩，光学微图和处理电镜保持独立。"
+    },
+    {
+      "id": "FERN-FIELD-TRAITS",
+      "source_id": "FERN-FIELD",
+      "locator": "Publisher abstract, field study purpose and observational measurements",
+      "nearby_text": "we measured ten leaf traits and examined their correlation with parallelly assessed leaf damages",
+      "interpretation": "原始研究摘要直接陈述实测叶性状和并行叶损伤，支持自然植物观察，未声称操作性防御机制。"
+    },
+    {
+      "id": "FERN-TRICHOME",
+      "source_id": "FERN-FIELD",
+      "locator": "Publisher abstract, results on fern leaf structures",
+      "nearby_text": "a variable trichome density",
+      "interpretation": "自然林蕨类毛状体密度是叶面形态的结构性状，与损伤结果含义不同。"
+    },
+    {
+      "id": "DEFENCE-FIELD-LIT",
+      "source_id": "DEFENCE-ELEVATION",
+      "locator": "Publisher abstract, provenance and community-level analysis",
+      "nearby_text": "a combination of field-derived trait quantification and a literature survey",
+      "interpretation": "原研究明确数据来源含实测与文献。群落层次结果不能回填为每株植物实测。"
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "task": "14.03",
+  "fixed_commit": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "recommendation": "partial",
+  "candidate_graph_inputs": {
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/m1/crosswalk.json": "057b23e002a94e8c377252de69149e06458ecaefe943ca61863238898a83aae3"
+  },
+  "gates": {
+    "G2": "open",
+    "G4": "open"
+  },
+  "prior_replays": [
+    {
+      "script": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "receipt": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+      "matched": true,
+      "stdout_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch31/verify.py",
+      "receipt": "02_taxonomy/science_review/g2_batch31/verification.json",
+      "matched": true,
+      "stdout_sha256": "0f3aecdbb4993cf8dce025c0d340eff52246096054752897739fd6a477fd7989"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch34/verify.py",
+      "receipt": "02_taxonomy/science_review/g2_batch34/verification.json",
+      "matched": true,
+      "stdout_sha256": "c5cdd0319f84fe52b50c927e7999dccd7bd945e3760d21eac1755344e011149a"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch35/verify.py",
+      "receipt": "02_taxonomy/science_review/g2_batch35/verification.json",
+      "matched": true,
+      "stdout_sha256": "0b216e3569e42d90d10500d0829c1e1c52ec8dc5ca781c6aa49503f295100466"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch36/verify.py",
+      "receipt": "02_taxonomy/science_review/g2_batch36/verification.json",
+      "matched": true,
+      "stdout_sha256": "1ca3b86e102c0821110a846ed75fccaa3b588b90ed23f356778e1afdb4403fe8"
+    }
+  ],
+  "candidate_tree_topology": {
+    "nodes": {
+      "A": 312,
+      "E": 334
+    },
+    "leaves": {
+      "A": 224,
+      "E": 223
+    },
+    "maximum_depth": {
+      "A": 3,
+      "E": 4
+    },
+    "levels": {
+      "0": 2,
+      "1": 22,
+      "2": 107,
+      "3": 308,
+      "4": 207
+    },
+    "edges": 644,
+    "cycles_or_unreachable": 0,
+    "unexpected_roots": 0,
+    "invalid_paths": 0
+  },
+  "sample_groups": [
+    {
+      "mapping_number": 95,
+      "mapping_pointer": "/mappings/94",
+      "candidate_relation": "equivalent",
+      "candidate_mapping_state": "phase03_conditional_carried",
+      "verified_graph_context": [
+        {
+          "track": "A",
+          "ids": {
+            "parent": "A06.04",
+            "node": "A06.04.01",
+            "neighbor": "A06.04.02"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/108/candidate_definition",
+            "parent": "/nodes/107/candidate_definition",
+            "neighbor": "/nodes/109/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/108/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/108/candidate_exclusion"
+        },
+        {
+          "track": "E",
+          "ids": {
+            "parent": "E02.03.01",
+            "node": "E02.03.01.01",
+            "neighbor": "E02.03.01.02"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/458/candidate_definition",
+            "parent": "/nodes/457/candidate_definition",
+            "neighbor": "/nodes/459/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/458/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/458/candidate_exclusion"
+        }
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch31/review.json",
+      "source_receipts_path": "02_taxonomy/science_review/g2_batch31/source_receipts.json",
+      "source_cases": [
+        {
+          "sample_id": "USGS_STREAM_METABOLISM_2007_2017",
+          "degree": "bounded_support",
+          "source_role": "modeled_biological_ecosystem_process",
+          "source_release_identity": {
+            "doi": "10.5066/f70864kx",
+            "version": null
+          },
+          "checked_fields": {
+            "/quantity_roles/0": "ecosystem_production_rate_estimate",
+            "/quantity_roles/1": "ecosystem_respiration_rate_estimate"
+          },
+          "prior_case_pointer": "/metadata_cases/0",
+          "prior_candidate_paths": [
+            "A06.04.01",
+            "E02.03.01.01"
+          ],
+          "sources": [
+            {
+              "source_id": "STREAM_METABOLISM_OFFICIAL_DOI",
+              "receipt_pointer": "/sources/3",
+              "url": "https://api.datacite.org/dois/10.5066/F70864KX",
+              "response_sha256": "2c544f0db0bd988d92c7a416e634dfcd8cddc036f5ece0418ff018b9d90b775f"
+            },
+            {
+              "source_id": "STREAM_METABOLISM_NATIVE_PAPER",
+              "receipt_pointer": "/sources/0",
+              "url": "https://www.nature.com/articles/sdata2018292",
+              "response_sha256": "61ec1da8caad79bde1445cdfc63c5649fb58b56806774d17ceeddecefe5632b6"
+            }
+          ]
+        },
+        {
+          "sample_id": "NEON_WATER_QUALITY_RELEASE_2025",
+          "degree": "distinct_quantity_counterexample",
+          "source_role": "observed_environmental_input",
+          "source_release_identity": {
+            "doi": "10.48443/03mj-t174",
+            "version": "RELEASE-2025"
+          },
+          "checked_fields": {
+            "/quantity_roles/0": "concentration_and_other_point_water_quality_measures"
+          },
+          "prior_case_pointer": "/metadata_cases/1",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "NEON_WATER_QUALITY_2025",
+              "receipt_pointer": "/sources/9",
+              "url": "https://api.datacite.org/dois/10.48443/03mj-t174",
+              "response_sha256": "dba3c3b87c8da3caeca74242206adc06ea23f3cda372e11d7a18ed7bd13c9e02"
+            },
+            {
+              "source_id": "NEON_WATER_QUALITY_OWNER",
+              "receipt_pointer": "/sources/10",
+              "url": "https://data.neonscience.org/api/v0/products/DP1.20288.001",
+              "response_sha256": "9c1b641101fd611d6cfc1dccc02d5aa20f38b1c95d5796b953d09641563564c1"
+            }
+          ]
+        },
+        {
+          "sample_id": "SEAFLUX_2021_04_03",
+          "degree": "unresolved_process_attribution",
+          "source_role": "harmonized_exchange_estimate",
+          "source_release_identity": {
+            "doi": "10.5281/zenodo.5482547",
+            "version": "2021.04.03"
+          },
+          "checked_fields": {
+            "/quantity_roles/0": "net_sea_air_flux_estimate"
+          },
+          "prior_case_pointer": "/metadata_cases/2",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "SEAFLUX_VERSION_CANDIDATE",
+              "receipt_pointer": "/sources/2",
+              "url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+              "response_sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59"
+            },
+            {
+              "source_id": "SEAFLUX_V2021_NATIVE",
+              "receipt_pointer": "/sources/5",
+              "url": "https://zenodo.org/records/5482547",
+              "response_sha256": "1840a92453440ad748410bcbfb03420180e9b78d785d01c04e068b06e8b58f74"
+            },
+            {
+              "source_id": "SEAFLUX_NATIVE_PAPER",
+              "receipt_pointer": "/sources/1",
+              "url": "https://essd.copernicus.org/articles/13/4693/2021/",
+              "response_sha256": "ea2b370a3960e2573815c1f6b725c0160e9bc6efb375013f44820498c1414173"
+            }
+          ]
+        },
+        {
+          "sample_id": "NOAA_OCEAN_HEAT_ACCESSION",
+          "degree": "distinct_quantity_counterexample",
+          "source_role": "aggregated_ocean_physical_estimates",
+          "source_release_identity": {
+            "doi": "10.7289/v53f4mvp",
+            "version": null
+          },
+          "checked_fields": {
+            "/quantity_roles/0": "physical_heat_content"
+          },
+          "prior_case_pointer": "/metadata_cases/3",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "NOAA_OCEAN_HEAT_DOI",
+              "receipt_pointer": "/sources/6",
+              "url": "https://api.datacite.org/dois/10.7289/V53F4MVP",
+              "response_sha256": "0d88945e2a4546d45c84a5ae83419e0157be6215ebae4d49c649a429e7393ce7"
+            }
+          ]
+        }
+      ],
+      "blocked_owner_urls": [],
+      "open_challenge": "净海气交换的已发布量未绑定独立生物过程贡献；待审的是归因依据、界面和时间覆盖、分母及过程分项。E 的排除范围宜增加纯物理对照。"
+    },
+    {
+      "mapping_number": 62,
+      "mapping_pointer": "/mappings/61",
+      "candidate_relation": "equivalent",
+      "candidate_mapping_state": "phase03_conditional_carried",
+      "verified_graph_context": [
+        {
+          "track": "A",
+          "ids": {
+            "parent": "A04.03",
+            "node": "A04.03.01",
+            "neighbor": "A04.03.03"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/75/candidate_definition",
+            "parent": "/nodes/74/candidate_definition",
+            "neighbor": "/nodes/77/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/75/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/75/candidate_exclusion"
+        },
+        {
+          "track": "E",
+          "ids": {
+            "parent": "E01.08.02",
+            "node": "E01.08.02.01",
+            "neighbor": "E01.08.02.03"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/407/candidate_definition",
+            "parent": "/nodes/406/candidate_definition",
+            "neighbor": "/nodes/409/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/407/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/407/candidate_exclusion"
+        }
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch34/review.json",
+      "source_receipts_path": "02_taxonomy/science_review/g2_batch34/source_receipts.json",
+      "source_cases": [
+        {
+          "sample_id": "ROE_MOVEMENT_REPOSITORY_1_4",
+          "degree": "pending_observational_unit",
+          "source_role": "repository_metadata_movement_subject_only",
+          "source_release_identity": {
+            "doi": "10.15454/qpn4uq",
+            "version": "1.4"
+          },
+          "checked_fields": {
+            "/individual_trajectory_verified": false
+          },
+          "prior_case_pointer": "/metadata_cases/0",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "ROE_DATA",
+              "receipt_pointer": "/sources/0",
+              "url": "https://api.datacite.org/dois/10.15454/qpn4uq",
+              "response_sha256": "0f80394069b61a477d03cbf78f0d58c98feb18818473e7b94fda5770aff42b42"
+            },
+            {
+              "source_id": "ROE_NATIVE_META",
+              "receipt_pointer": "/sources/3",
+              "url": "https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/?persistentId=doi:10.15454/QPN4UQ",
+              "response_sha256": "b5da35015b72140bd70fef1cb34cd1c12ccf4c9edf50ccb6421455e8f7429aa0"
+            }
+          ]
+        },
+        {
+          "sample_id": "GOOSE_GROUP_FLIGHT_ARCHIVE_V6",
+          "degree": "candidate_scope_tension",
+          "source_role": "naturally_observed_group_movement_event",
+          "source_release_identity": {
+            "doi": "10.5281/zenodo.17691992",
+            "version": "6"
+          },
+          "checked_fields": {
+            "/individual_trajectory_verified": false,
+            "/population_flow_verified": false
+          },
+          "prior_case_pointer": "/metadata_cases/1",
+          "prior_candidate_paths": [
+            "A04.03.01",
+            "E01.08.02.01"
+          ],
+          "sources": [
+            {
+              "source_id": "GOOSE_FLIGHT_V6",
+              "receipt_pointer": "/sources/6",
+              "url": "https://api.datacite.org/dois/10.5281/zenodo.17691992",
+              "response_sha256": "7c3072224a5200720928f671d5f3e1c1025d8b49b9678b8dfa776411756f095b"
+            },
+            {
+              "source_id": "GOOSE_FLIGHT_V6_NATIVE",
+              "receipt_pointer": "/sources/7",
+              "url": "https://zenodo.org/records/17691992",
+              "response_sha256": "8157e5cb8227176b54c880b4ab532089f5a1d3c28f2c848ff0fa73f7cc6230e5"
+            },
+            {
+              "source_id": "GOOSE_FLIGHT_ARTICLE_LOOKUP",
+              "receipt_pointer": "/sources/9",
+              "url": "https://api.crossref.org/works?query.title=The%20number%20and%20identities%20of%20callers%20underlie%20group%20flight%20initiation%20in%20Greylag%20geese&rows=3",
+              "response_sha256": "0eae7c637ddcc873784415950bc0c24c4427aa04272edd1cafbba086a920e975"
+            }
+          ]
+        },
+        {
+          "sample_id": "GOOSE_CALLS_ARCHIVE_V2",
+          "degree": "neighboring_scientific_purpose",
+          "source_role": "individual_vocal_identity_and_social_signals",
+          "source_release_identity": {
+            "doi": "10.6084/m9.figshare.34014629.v2",
+            "version": "2"
+          },
+          "checked_fields": {
+            "/paths/0": "A04.03.03",
+            "/paths/1": "E01.08.02.03"
+          },
+          "prior_case_pointer": "/metadata_cases/2",
+          "prior_candidate_paths": [
+            "A04.03.03",
+            "E01.08.02.03"
+          ],
+          "sources": [
+            {
+              "source_id": "GOOSE_CALLS_V2",
+              "receipt_pointer": "/sources/8",
+              "url": "https://api.datacite.org/dois/10.6084/m9.figshare.34014629.v2",
+              "response_sha256": "fbe0c2c51b23035bd173bf203f6271b680ffb55d9bcd8cb3a73a5aaaeb5b67c3"
+            },
+            {
+              "source_id": "GOOSE_CALLS_NATIVE_V2",
+              "receipt_pointer": "/sources/11",
+              "url": "https://api.figshare.com/v2/articles/34014629/versions/2",
+              "response_sha256": "f1b3716a7006a338c18647482130241c395e06b1886cea104ff74187fe1ecac6"
+            },
+            {
+              "source_id": "GOOSE_CALLS_ARTICLE",
+              "receipt_pointer": "/sources/10",
+              "url": "https://api.crossref.org/works/10.1080/09524622.2026.2731373",
+              "response_sha256": "18bf476b6316c39161898ed33b7e4ef4638ce65716305ea6ee659548e9c6703f"
+            }
+          ]
+        },
+        {
+          "sample_id": "USGS_MIGRATION_MAPS_VOLUME5",
+          "degree": "distinct_quantity_counterexample",
+          "source_role": "aggregated_migration_and_seasonal_range_geography",
+          "source_release_identity": {
+            "doi": "10.5066/p1yjccqa",
+            "version": null,
+            "release_label": "Volume 5"
+          },
+          "checked_fields": {
+            "/individual_trajectory_verified": false,
+            "/population_flow_verified": false
+          },
+          "prior_case_pointer": "/metadata_cases/3",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "MIGRATION_VOL5_DATA",
+              "receipt_pointer": "/sources/1",
+              "url": "https://api.datacite.org/dois/10.5066/p1yjccqa",
+              "response_sha256": "e69f9fc9841d1cd951892cebfabe82d78d9a5664468dc3e9edaf85f96f9623f7"
+            },
+            {
+              "source_id": "USGS_VOL5_ACTUAL_REPORT",
+              "receipt_pointer": "/sources/4",
+              "url": "https://api.crossref.org/works/10.3133/sir20245111",
+              "response_sha256": "96228c9f78981acb114376a7b9fd25daf425d05ce8473b5da84691bc1b8351d9"
+            }
+          ]
+        }
+      ],
+      "blocked_owner_urls": [],
+      "open_challenge": "灰雁关联预印本与归档 v6 未实现精确版次绑定。小组起飞记录缺可回查的分组及个体记录层，不能据题录确证子节点或个体轨迹。"
+    },
+    {
+      "mapping_number": 136,
+      "mapping_pointer": "/mappings/135",
+      "candidate_relation": "equivalent",
+      "candidate_mapping_state": "phase03_conditional_carried",
+      "verified_graph_context": [
+        {
+          "track": "A",
+          "ids": {
+            "parent": "A07.10",
+            "node": "A07.10.03",
+            "neighbor": "A07.10.01"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/161/candidate_definition",
+            "parent": "/nodes/158/candidate_definition",
+            "neighbor": "/nodes/159/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/161/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/161/candidate_exclusion"
+        },
+        {
+          "track": "E",
+          "ids": {
+            "parent": "E03.03.03",
+            "node": "E03.03.03.03",
+            "neighbor": "E03.03.03.01"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/514/candidate_definition",
+            "parent": "/nodes/511/candidate_definition",
+            "neighbor": "/nodes/512/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/514/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/514/candidate_exclusion"
+        }
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch35/review.json",
+      "source_receipts_path": "02_taxonomy/science_review/g2_batch35/source_receipts.json",
+      "source_cases": [
+        {
+          "sample_id": "NHS_HES_INPATIENT_ACTIVITY_2023_24",
+          "degree": "bounded_support",
+          "source_role": "service_activity_statistical_release",
+          "source_release_identity": {
+            "stable_doi": null,
+            "release_label": "2023–24",
+            "date": "2024-09-26"
+          },
+          "checked_fields": {
+            "/output_unit": "episodes_not_unique_patients",
+            "/verified_service_effect": false
+          },
+          "prior_case_pointer": "/metadata_cases/0",
+          "prior_candidate_paths": [
+            "A07.10.03",
+            "E03.03.03.03"
+          ],
+          "sources": [
+            {
+              "source_id": "NHS_APC_ACT_2023_24",
+              "receipt_pointer": "/sources/0",
+              "url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2023-24",
+              "response_sha256": "4d4ebfb5fe008fc58ecaba5a3bb2ca51a458068942fcf8e384a1cfec4dc0d1ba"
+            },
+            {
+              "source_id": "NHS_APC_METHOD",
+              "receipt_pointer": "/sources/3",
+              "url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics",
+              "response_sha256": "24f08c015e014b3bd1f1ec727a62f98fb0b7f9a323bac448fabba59d1ea6937c"
+            }
+          ]
+        },
+        {
+          "sample_id": "NHIS_FAMILY_UNMET_COST_2013_2018",
+          "degree": "bounded_support",
+          "source_role": "fixed_family_access_survey_aggregation",
+          "source_release_identity": {
+            "stable_doi": "10.15585/mmwr.mm6923a4",
+            "release_label": "2013 and 2018 survey years",
+            "date": "2020-06-12"
+          },
+          "checked_fields": {
+            "/output_unit": "family_survey_response",
+            "/verified_service_effect": false
+          },
+          "prior_case_pointer": "/metadata_cases/1",
+          "prior_candidate_paths": [
+            "A07.10.03",
+            "E03.03.03.03"
+          ],
+          "sources": [
+            {
+              "source_id": "NCHS_FAMILY_ACCESS_2013_2018_PUBLISHER",
+              "receipt_pointer": "/sources/10",
+              "url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6923a4.htm",
+              "response_sha256": "9e2f167685349a53f17ce906768b42551ad90f41efaa175ca3bd20dfd63e61ed"
+            },
+            {
+              "source_id": "NCHS_FAMILY_ACCESS_2013_2018_DOI",
+              "receipt_pointer": "/sources/11",
+              "url": "https://api.crossref.org/works/10.15585/mmwr.mm6923a4",
+              "response_sha256": "6aa19b9f362b764bff3f9fe21cf92567121d7d2cd56f0b93016a719feb5fbe0e"
+            }
+          ]
+        },
+        {
+          "sample_id": "DQS_DELAY_COST_TOPIC",
+          "degree": "pending_observational_unit",
+          "source_role": "registered_delay_topic_release_unavailable",
+          "source_release_identity": {
+            "stable_doi": "10.15620/nchs/2025ccc36604"
+          },
+          "checked_fields": {
+            "/output_unit": null,
+            "/fixed_publication": false
+          },
+          "prior_case_pointer": "/metadata_cases/2",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "NCHS_DELAYED_CARE_DOI",
+              "receipt_pointer": "/sources/4",
+              "url": "https://api.crossref.org/works/10.15620/nchs/2025ccc36604",
+              "response_sha256": "b61b7afadad5d54c88d616f2743d3c40075c541d8f4dac437aeec2575f7d1026"
+            }
+          ]
+        },
+        {
+          "sample_id": "ONS_AVOIDABLE_MORTALITY_2023",
+          "degree": "distinct_quantity_counterexample",
+          "source_role": "published_population_indicator_with_health_service_relevance",
+          "source_release_identity": {
+            "stable_doi": null,
+            "release_label": "2023",
+            "date": "2025-04-28"
+          },
+          "checked_fields": {
+            "/output_unit": "classified_causes_and_population_rates",
+            "/verified_service_effect": false
+          },
+          "prior_case_pointer": "/metadata_cases/5",
+          "prior_candidate_paths": [],
+          "sources": [
+            {
+              "source_id": "ONS_AVOIDABLE_MORTALITY_2023",
+              "receipt_pointer": "/sources/6",
+              "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/bulletins/avoidablemortalityinenglandandwales/2023",
+              "response_sha256": "117def8a03717d3b3529f348a3126dd4a29f598bda0d2fe673933198033b46df"
+            },
+            {
+              "source_id": "ONS_2023_AVOIDABLE_EDITION",
+              "receipt_pointer": "/sources/13",
+              "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityinenglandandwalessupplementarydatatables/2023",
+              "response_sha256": "fadee8c79661ff56760d8158ccf8816d770b94646a879cab78f36ffcf7e9c0a2"
+            }
+          ]
+        }
+      ],
+      "blocked_owner_urls": [
+        {
+          "source_id": "NCHS_DELAYED_CARE_DOI_OWNER",
+          "pointer": "/sources/8",
+          "status": 404,
+          "url": "https://nchsdata.cdc.gov/dqs/dashboard?topic=delayed-getting-medical-care-due-to-cost-among-adults&topic_id=110210&subtopic=&group=&subgroup=&range=&estimate=&subtopic_id=610010"
+        },
+        {
+          "source_id": "NCHS_UNMET_CARE_DOI_OWNER",
+          "pointer": "/sources/9",
+          "status": 404,
+          "url": "https://nchsdata.cdc.gov/dqs/dashboard?topic=did-not-get-needed-medical-care-due-to-cost&topic_id=110240&subtopic=&group=&subgroup=&range=&estimate=&subtopic_id=610010"
+        }
+      ],
+      "open_challenge": "费用导致延迟与未获取是两个不同的登记概念。发布主页面不可打开，固定导出、分母和参考期待证。没有证据把观察性死亡率形成服务因果。"
+    },
+    {
+      "mapping_number": 151,
+      "mapping_pointer": "/mappings/150",
+      "candidate_relation": "equivalent",
+      "candidate_mapping_state": "phase03_conditional_carried",
+      "verified_graph_context": [
+        {
+          "track": "A",
+          "ids": {
+            "parent": "A07.09",
+            "node": "A07.09.01",
+            "neighbor": "A07.09.02"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/154/candidate_definition",
+            "parent": "/nodes/153/candidate_definition",
+            "neighbor": "/nodes/155/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/154/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/154/candidate_exclusion"
+        },
+        {
+          "track": "E",
+          "ids": {
+            "parent": "E03.05.01",
+            "node": "E03.05.01.01",
+            "neighbor": "E03.05.01.02"
+          },
+          "node_definition_pointers": {
+            "child": "/nodes/535/candidate_definition",
+            "parent": "/nodes/534/candidate_definition",
+            "neighbor": "/nodes/536/candidate_definition"
+          },
+          "child_inclusion_pointer": "/nodes/535/candidate_inclusion",
+          "child_exclusion_pointer": "/nodes/535/candidate_exclusion"
+        }
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch36/review.json",
+      "source_receipts_path": "02_taxonomy/science_review/g2_batch36/source_receipts.json",
+      "source_cases": [
+        {
+          "sample_id": "ENGLAND_CANCER_REGISTRATION_2022",
+          "degree": "bounded_support",
+          "source_role": "fixed_population_incident_diagnoses_release",
+          "source_release_identity": {
+            "edition": "England 2022",
+            "issued": "2024-10-17"
+          },
+          "checked_fields": {
+            "/unit": "new_registered_cancer_diagnoses",
+            "/population_scope": "age_and_region_specific_population"
+          },
+          "prior_case_pointer": "/metadata_cases/0",
+          "prior_candidate_paths": [
+            "A07.09.01",
+            "E03.05.01.01"
+          ],
+          "sources": [
+            {
+              "source_id": "NHS_CANCER_2022_EDITION",
+              "receipt_pointer": "/sources/3",
+              "url": "https://digital.nhs.uk/data-and-information/publications/statistical/cancer-registration-statistics/england-2022",
+              "response_sha256": "3b86c02b49b0df68803806683321f77ee515cdf77f3f6bf1965cd29a76b3f598"
+            }
+          ]
+        },
+        {
+          "sample_id": "SEER_CSR_1975_2018_INCIDENCE_PREVALENCE",
+          "degree": "bounded_support",
+          "source_role": "fixed_report_with_distinct_population_quantities",
+          "source_release_identity": {
+            "edition": "1975–2018",
+            "issued": "2021-04"
+          },
+          "checked_fields": {
+            "/unit": "independent_incidence_and_prevalence_definitions"
+          },
+          "prior_case_pointer": "/metadata_cases/1",
+          "prior_candidate_paths": [
+            "A07.09.01",
+            "E03.05.01.01"
+          ],
+          "sources": [
+            {
+              "source_id": "NCI_SEER_CSR_2018",
+              "receipt_pointer": "/sources/0",
+              "url": "https://seer.cancer.gov/csr/1975_2018/",
+              "response_sha256": "0143925f7554fc9e9637ba8864e63e66abd42ca12b60a4b6e050aac9619dede3"
+            },
+            {
+              "source_id": "NCI_INCIDENCE_DEFINITION",
+              "receipt_pointer": "/sources/2",
+              "url": "https://seer.cancer.gov/statistics/types/incidence.html",
+              "response_sha256": "22a6c36531139f2269486ee15328ed1335668de13c95264e3e6ef4fee9fb0bfa"
+            },
+            {
+              "source_id": "NCI_PREVALENCE_DEFINITION",
+              "receipt_pointer": "/sources/1",
+              "url": "https://seer.cancer.gov/statistics/types/prevalence.html",
+              "response_sha256": "73f507bbf4038dc491985d919381fa7f7a9a0acc3648ec4657764a2217ea1e22"
+            }
+          ]
+        },
+        {
+          "sample_id": "NHS_QOF_REGISTERED_PREVALENCE_2023_24",
+          "degree": "component_scoped_support_and_pending_competition",
+          "source_role": "fixed_registered_population_prevalence_and_service_indicators",
+          "source_release_identity": {
+            "edition": "2023–24",
+            "issued": "2024-08-29"
+          },
+          "checked_fields": {
+            "/unit": "people_on_condition_register",
+            "/population_scope": "people_on_gp_practice_lists"
+          },
+          "prior_case_pointer": "/metadata_cases/2",
+          "prior_candidate_paths": [
+            "A07.09.01",
+            "E03.05.01.01"
+          ],
+          "sources": [
+            {
+              "source_id": "NHS_QOF_2023_24",
+              "receipt_pointer": "/sources/4",
+              "url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24",
+              "response_sha256": "dc1af960e3892036568489bb5b9f55f361b7c30ae0c63eb28e8ce2a496a6181c"
+            },
+            {
+              "source_id": "NHS_QOF_ANNEX_2023_24",
+              "receipt_pointer": "/sources/5",
+              "url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/technical-annex",
+              "response_sha256": "463876f5e8c89feda7df19399551ebb10cc13d1f05136c855b9fc769cebff674"
+            },
+            {
+              "source_id": "NHS_QOF_DATA_QUALITY_ANNEX",
+              "receipt_pointer": "/sources/6",
+              "url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2023-24/data-quality-annex",
+              "response_sha256": "22d613b1f667af25f8706abaa54b8977b0b5a981a7c850b10cc26777bb5e2201"
+            }
+          ]
+        }
+      ],
+      "blocked_owner_urls": [],
+      "open_challenge": "癌症登记人口分母更正未核具体精确文件及更正值；QOF 需核定登记分母缺失的诊所及服务绩效组件的实际文件，缺分母不能补为全住民或用其他诊所资料代替。"
+    }
+  ],
+  "source_case_counts": {
+    "bounded_support": 5,
+    "candidate_scope_tension": 1,
+    "component_scoped_support_and_pending_competition": 1,
+    "distinct_quantity_counterexample": 4,
+    "neighboring_scientific_purpose": 1,
+    "pending_observational_unit": 2,
+    "unresolved_process_attribution": 1
+  },
+  "synthetic_cross_checks": [
+    {
+      "id": "SOFT-NET-EXCHANGE-WITHOUT-BIOTIC-BOUNDARY",
+      "result": "hold_ecological_process_evidence"
+    },
+    {
+      "id": "SOFT-GROUP-MOTION-WITHOUT-INDIVIDUAL-IDENTITY",
+      "result": "hold_individual_trajectory_inference"
+    },
+    {
+      "id": "SOFT-MIXED-PREVALENCE-AND-SERVICE",
+      "result": "retain_cross_purpose_component_candidates"
+    },
+    {
+      "id": "SOFT-MORTALITY-WITHOUT-CARE-LINK",
+      "result": "hold_care_effect_inference"
+    }
+  ],
+  "formal_scientific_approvals": 0,
+  "formal_panel_metrics": null
+}

@@ -1,0 +1,233 @@
+{
+  "sources": [
+    {
+      "id": "HF003_HARVARD",
+      "requested_url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+      "retrieved_utc": "2026-12-10T17:43:54.946099+00:00",
+      "http_status": 200,
+      "effective_url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+      "sha256": "597d1d2138923fa1f006e3674ff364752a13eee5987d592ebd14f86f8ac804fd",
+      "bytes": 43376,
+      "content_type": "text/html;charset=utf-8",
+      "publisher": "Harvard Forest Data Archive",
+      "version_or_snapshot": "HF003 v.37，2024 引用",
+      "locator": "Overview、Citation、Abstract 的 plant/individual、Data table 标题",
+      "scope": "按标记植株个体记录自然季节事件。正式引用含 v.37 和固定 DOI。页面 CC0 声明单独保留。",
+      "used_for_adjudication": true,
+      "observed": {
+        "release_label": "v.37",
+        "reference_year": 2024,
+        "doi": "10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+        "license_label": "CC0-1.0",
+        "observation_unit": "tagged_plant_individual"
+      }
+    },
+    {
+      "id": "USA_NPN_STATUS",
+      "requested_url": "https://www.usanpn.org/data/status-intensity",
+      "retrieved_utc": "2026-12-10T17:43:54.946789+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "USA National Phenology Network",
+      "version_or_snapshot": null,
+      "locator": "候选状态条目路径",
+      "scope": "HTTP 404，改查 DOI 登记及其已有 URL。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "USA_NPN_F78S4N1V_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.5066/F78S4N1V",
+      "retrieved_utc": "2026-12-10T17:43:54.947219+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/F78S4N1V",
+      "sha256": "d6c350ec29699b30c6f6e0c881fe8c7809dc5f9ece8dc424791a644bb11fb868",
+      "bytes": 7008,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / U.S. Geological Survey",
+      "version_or_snapshot": "10.5066/f78s4n1v；个别查询版本空",
+      "locator": "attributes.types、descriptions、url、version",
+      "scope": "原登记把收到的观察数据作为 Dataset，摘要具体说明是定制、动态获取工具。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5066/f78s4n1v",
+        "title": "USA National Phenology Network In-Situ Phenology Observation Data",
+        "version_field": null,
+        "type": "Dataset"
+      }
+    },
+    {
+      "id": "USA_NPN_F78S4N1V_USGS",
+      "requested_url": "https://www.usgs.gov/data/usa-national-phenology-network-observational-data",
+      "retrieved_utc": "2026-12-10T17:43:54.947953+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "USGS",
+      "version_or_snapshot": null,
+      "locator": "候选 USGS 数据落地路径",
+      "scope": "HTTP 404，改用 DataCite USGS 数据登记。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "SMYTH_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1105/tpc.2.8.755",
+      "retrieved_utc": "2026-12-10T17:43:54.949265+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1105/tpc.2.8.755",
+      "sha256": "d7bdd4e9d20c736cd612ba0a5aaad645ad4b5e17a6022557df38244498bfe313",
+      "bytes": 2606,
+      "content_type": "application/json",
+      "publisher": "Crossref / The Plant Cell 出版登记",
+      "version_or_snapshot": "10.1105/tpc.2.8.755",
+      "locator": "message.DOI、title、type",
+      "scope": "早期花形态发育原论文题名与 DOI。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1105/tpc.2.8.755",
+        "title": "Early flower development in Arabidopsis.",
+        "type": "journal-article"
+      }
+    },
+    {
+      "id": "SMYTH_DOI_QUERY",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1105%2Ftpc.2.8.755%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T17:43:54.950037+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1105%2Ftpc.2.8.755%5Baid%5D&retmode=json",
+      "sha256": "199a18e2e8fae7936fe3ba6fee60dbd896f5d9e864348712c4ccaaf5aaf0d8fc",
+      "bytes": 204,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "DOI 10.1105/tpc.2.8.755 个别检索",
+      "locator": "ESearch exact DOI",
+      "scope": "从明确 DOI 定位 PMID 2152125。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "2152125"
+        ]
+      }
+    },
+    {
+      "id": "HF003_EDI_LIST",
+      "requested_url": "https://pasta.lternet.edu/package/eml/knb-lter-hfr/3",
+      "retrieved_utc": "2026-12-10T17:43:54.950502+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "Environmental Data Initiative",
+      "version_or_snapshot": null,
+      "locator": "候选 EML 入口",
+      "scope": "HTTP 403，改用作者档案引用和 DataCite 元数据。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "HF003_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "retrieved_utc": "2026-12-10T17:44:34.717835+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "sha256": "255c16c44080fa57e30d973e89ef3a12cb2b91e3dc77f0137b277d3c0fc17666",
+      "bytes": 11302,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / Environmental Data Initiative",
+      "version_or_snapshot": "10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "locator": "attributes.doi、titles、types、descriptions、version",
+      "scope": "验证 Dataset 与植物观测主范围。其结构化版本未填写，v.37 取自发布方引用。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+        "title": "Phenology of Woody Species at Harvard Forest since 1990",
+        "version_field": null,
+        "type": "Dataset"
+      }
+    },
+    {
+      "id": "NPN_DECLARED_ACCESS",
+      "requested_url": "https://www.usanpn.org/results/data",
+      "retrieved_utc": "2026-12-10T17:44:34.718531+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.usanpn.org:443/data/observational",
+      "sha256": "76a28965bcf8b74f8dfcfc628ff85a611c303d783ca97c7bcbba4974167a6918",
+      "bytes": 23166,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "USA National Phenology Network",
+      "version_or_snapshot": "Observational Data 公共访问快照",
+      "locator": "Observational Data / Nature’s Notebook；plant and animal data description",
+      "scope": "原声明 URL 跳到发布方在用页面。此处核的是服务说明和生物范围，未执行查询。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "SMYTH_NLM",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/2152125/ascii",
+      "retrieved_utc": "2026-12-10T17:44:34.719490+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/2152125/ascii",
+      "sha256": "d286118f5f702a650eea874733e3791832f65640469b409a995b9917cd4191f2",
+      "bytes": 2026,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / The Plant Cell 作者摘要",
+      "version_or_snapshot": "PMID 2152125",
+      "locator": "Title；Abstract / early development of the flower、morphogenesis",
+      "scope": "直接研究花及各花部结构形成的阶段，不把整株开花记录视作同一结果。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "2152125",
+        "title": "Early flower development in Arabidopsis."
+      }
+    },
+    {
+      "id": "MODIS_MCD12Q2_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.5067/MODIS/MCD12Q2.061",
+      "retrieved_utc": "2026-12-10T17:44:59.954327+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5067/MODIS/MCD12Q2.061",
+      "sha256": "8cb6a729519a703062eeb2aeaa71effab15053b663f31746edd9d13a3db461e8",
+      "bytes": 5159,
+      "content_type": "application/json; charset=utf-8",
+      "publisher": "DataCite / NASA 登记",
+      "version_or_snapshot": "10.5067/modis/mcd12q2.061",
+      "locator": "attributes.doi、titles、types、version",
+      "scope": "MODIS Land Cover Dynamics 版标在题名与 DOI，结构化版本空。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.5067/modis/mcd12q2.061",
+        "title": "MODIS/Terra+Aqua Land Cover Dynamics Yearly L3 Global 500m SIN Grid V061",
+        "version_field": null,
+        "type": "Dataset"
+      }
+    },
+    {
+      "id": "MODIS_MCD12Q2_NASA",
+      "requested_url": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-mcd12q2-061-6.1",
+      "retrieved_utc": "2026-12-10T17:44:59.954974+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "NASA Earthdata",
+      "version_or_snapshot": null,
+      "locator": "产品介绍入口",
+      "scope": "HTTP 403，改读 NASA CMR 公开集合元数据。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "MODIS_MCD12Q2_CMR",
+      "requested_url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?short_name=MCD12Q2&version=061&page_size=5",
+      "retrieved_utc": "2026-12-10T17:45:24.980255+00:00",
+      "http_status": 200,
+      "effective_url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?short_name=MCD12Q2&version=061&page_size=5",
+      "sha256": "a1309a44355de82db3c6bdc39a5c88894ecea519c16af85f124a537ddce7f6df",
+      "bytes": 38022,
+      "content_type": "application/vnd.nasa.cmr.umm_results+json;version=1.18.7; charset=utf-8",
+      "publisher": "NASA CMR / LP DAAC",
+      "version_or_snapshot": "MCD12Q2 061；C2484079943-LPCLOUD",
+      "locator": "umm.ShortName、Version、Abstract；meta.concept-id",
+      "scope": "直接交付 500 米空间分辨率的年度地表物候推断。原证属于像元数据，不推论为植株或器官结果。",
+      "used_for_adjudication": true,
+      "observed": {
+        "concept_id": "C2484079943-LPCLOUD",
+        "short_name": "MCD12Q2",
+        "collection_version": "061",
+        "spatial_resolution_m": 500,
+        "time_aggregation": "annual"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "source": {
+    "evidence_id": "ANZSRC-FORD-XLSX",
+    "sha256": "7e159d92a61d13e06a4c0f294025a1f083cde10cbe8c7d6d95ab9371d0b36108",
+    "sheet": "Table 1",
+    "release_label": "Released at 11.30am (Canberra time) 30 June 2020"
+  },
+  "rows": {
+    "explicit_inclusion": 139,
+    "explicit_exclusion": 28
+  },
+  "matches_on_both_endpoint_labels": 148,
+  "source_label_differs": 11,
+  "source_endpoint_absent": 1,
+  "target_label_differs": 7,
+  "prior_rule_cells_matched": 6,
+  "legacy_content_checksums": {
+    "02_taxonomy/classification_mapping.csv": "d2ad58746b66019e97663ba4f0988869cd079724edb71cce1a288ab3f524fca3",
+    "11_validation/audit_reports/phase_01_abs_crosswalk.json": "39ddff2ee229103ce4646ec427cbee78763d224ca84ec424cf780a56d73919bf"
+  },
+  "ledger_sha256": "293123d52ea99ef5a4d3309f12e961ef85208dccaf10b50dad7e6b597155ed82",
+  "fixtures": {
+    "independent_columns_and_scope_not_row_group": true,
+    "blank_group_is_allowed": true,
+    "bad_code_raises": true,
+    "division_heading_resets_ford_context": true,
+    "footer_resets_ford_context": true,
+    "contradiction_raises": true,
+    "duplicate_raises": true,
+    "header_column_swap_raises": true,
+    "incorrect_workbook_digest_raises": true
+  },
+  "authorizes_current_version_merge": false,
+  "g2": "open",
+  "passed": true,
+  "full_workbook_replay": {
+    "field_check": {
+      "explicit_inclusion": 139,
+      "explicit_exclusion": 28
+    },
+    "group_check": {
+      "official": 283,
+      "candidates": 8,
+      "unmaterialized_rows": 3
+    }
+  }
+}

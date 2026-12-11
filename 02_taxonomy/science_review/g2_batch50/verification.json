@@ -1,0 +1,26 @@
+{
+  "result": "passed_crop_output_and_phenology_second_level_replay",
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "open_second_level_nodes": [
+    "A08.01",
+    "E04.02"
+  ],
+  "candidate_fields": 2,
+  "new_official_release_cases": 2,
+  "historical_cases_replayed": 2,
+  "official_response_hashes": 4,
+  "synthetic_fixtures": {
+    "OFFICIAL_AGGREGATED_CROP_PRODUCTION": "root_shared_crop_output",
+    "FIELD_ARRAY_WITH_DIRECT_MEASURED_CROP_OUTCOME": "review_crop_scope_measurement_distinct",
+    "AGRICULTURE_SCENE_LABEL_WITHOUT_OUTCOME": "hold_crop_claim",
+    "NATURAL_TAGGED_INDIVIDUAL_PHENOPHASE": "review_natural_whole_plant_scope",
+    "CAMERA_REGION_GREENNESS_WITHOUT_PRODUCTION_OUTCOME": "retain_derived_array_role",
+    "INDEPENDENT_PHENOTYPE_RECOGNITION_SCORE": "review_method_scope",
+    "LIVE_TABLE_NO_FIXED_SUBSET": "retain_catalogue_identity",
+    "TITLE_AND_UNKNOWN_RELEASE": "hold_release_identity"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}

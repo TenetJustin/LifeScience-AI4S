@@ -1,0 +1,90 @@
+{
+  "baseline": "800850c73f32204cad938a9bfcb590c94337f0f1",
+  "capture_scope": "Authoritative source and research-method evidence only; no release of payload or formal type admission.",
+  "sources": [
+    {
+      "source_id": "HESS-PROPAGATION-PDF",
+      "url": "https://hess.copernicus.org/articles/17/1445/2013/hess-17-1445-2013.pdf",
+      "effective_url": "https://hess.copernicus.org/articles/17/1445/2013/hess-17-1445-2013.pdf",
+      "retrieved_at": "2026-12-10T18:56:21+00:00",
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "bytes": 1183401,
+      "sha256": "3f4426ab57f7774afd29d91c6a1ce6ee945b728cc171b0ea78e35e5bf8ab3802",
+      "extension": "pdf",
+      "edition": "Hydrology and Earth System Sciences 17:1445–1453, DOI 10.5194/hess-17-1445-2013, published 2013-04-17",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "FOOD-JPHC-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5834785/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5834785/",
+      "retrieved_at": "2026-12-10T18:57:44+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 227994,
+      "sha256": "6a852890ca667653481326944e0dc7d1a79393409286e9468573e442a74ea5d9",
+      "extension": "html",
+      "edition": "Cancer Science 109(3):843–853, DOI 10.1111/cas.13496, published online 2018-02-08, PMC5834785",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "HESS-FIELD-REFERENCES",
+      "source_id": "HESS-PROPAGATION-PDF",
+      "locator": "§2 Study area and experimental data, Figure 1, printed p. 1447",
+      "nearby_text": "the rain gauges (circles) and the discharge gauges (triangles)",
+      "verified_scope": "源研究分别标明降雨观测及出口流量观测角色，不抄录具体场地位置。"
+    },
+    {
+      "id": "HESS-OUTLET-OBSERVATION",
+      "source_id": "HESS-PROPAGATION-PDF",
+      "locator": "§3.2 Model parameterisation, printed p. 1449",
+      "nearby_text": "against the observation stream flow at the catchment outlet",
+      "verified_scope": "在同一研究中实测出口流量是下游对照参照，独立于产生模拟输出的模型。"
+    },
+    {
+      "id": "HESS-VALIDATION-TABLE",
+      "source_id": "HESS-PROPAGATION-PDF",
+      "locator": "Table 3, printed p. 1450",
+      "nearby_text": "Model performances in calibration and validation",
+      "verified_scope": "公开原文包含分列的实际校准与验证结果，不把校准成绩冒充验证。"
+    },
+    {
+      "id": "HESS-INTERFACE-ERROR",
+      "source_id": "HESS-PROPAGATION-PDF",
+      "locator": "§4 Results and discussion, Figure 4 caption, printed p. 1450",
+      "nearby_text": "Normalised errors distribution of perturbed rainfall and stream flow",
+      "verified_scope": "原图呈现上游误差条件和对应下游模拟误差，不能据此认定各层分量均被独立计量。"
+    },
+    {
+      "id": "JPHC-FOOD-REFERENCE",
+      "source_id": "FOOD-JPHC-ORIGINAL",
+      "locator": "§2.2 Assessment of energy and acrylamide intake from FFQ",
+      "nearby_text": "foods commonly consumed in Japan using published reports of measurements",
+      "verified_scope": "食物参考数据独立来自公开测量文献，不是参与者的个体暴露实测。"
+    },
+    {
+      "id": "JPHC-MODELLED-INTAKE",
+      "source_id": "FOOD-JPHC-ORIGINAL",
+      "locator": "§2.2 Assessment of energy and acrylamide intake from FFQ",
+      "nearby_text": "from the FFQ using this existing data and our database of measured values",
+      "verified_scope": "以实际消费问卷及食品参考资料估计普通饮食来源暴露，不提供数值、公式或检测方法。"
+    },
+    {
+      "id": "JPHC-FOLLOWUP",
+      "source_id": "FOOD-JPHC-ORIGINAL",
+      "locator": "§2.3 Follow up and identification of breast cancer",
+      "nearby_text": "All participants were followed from the starting point",
+      "verified_scope": "同一队列的结局跟踪有明确时间窗口。"
+    },
+    {
+      "id": "JPHC-REGISTRY-OUTCOME",
+      "source_id": "FOOD-JPHC-ORIGINAL",
+      "locator": "§2.3 Follow up and identification of breast cancer",
+      "nearby_text": "data linkage with population‐based cancer registries.",
+      "verified_scope": "结局有独立来源，并与参与者随访相联，不将估计暴露写为已证直接摄入。"
+    }
+  ]
+}

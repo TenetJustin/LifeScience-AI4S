@@ -1,0 +1,339 @@
+{
+  "C57-PLOS": {
+    "method": "GET",
+    "url": "https://api.plos.org/search?q=id%3A%2210.1371%2Fjournal.pone.0235145%22&fl=id%2Ctitle%2Cpublication_date%2Carticle_type%2Clicense&rows=1&wt=json",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:19+08:00",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "metadata_bytes": 327,
+    "metadata_sha256": "22b5df091cd5612182624056c8efae6c6421bfe4819501c576bbaacb4e347a6a",
+    "observed": {
+      "numFound": 1,
+      "docs": [
+        {
+          "id": "10.1371/journal.pone.0235145",
+          "publication_date": "2020-06-26T00:00:00Z",
+          "article_type": "Research Article",
+          "title": "A publicly available virtual cohort of four-chamber heart meshes for cardiac electro-mechanics simulations"
+        }
+      ]
+    }
+  },
+  "C57-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.1371/journal.pone.0235145",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:19+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 43513,
+    "metadata_sha256": "7b569febdfbc94f325f7c9d3e6d7f48ea96de44641659eb444295f729263289e",
+    "observed": {
+      "DOI": "10.1371/journal.pone.0235145",
+      "title": [
+        "A publicly available virtual cohort of four-chamber heart meshes for cardiac electro-mechanics simulations"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            6,
+            26
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                6,
+                26
+              ]
+            ],
+            "date-time": "2020-06-26T00:00:00Z",
+            "timestamp": 1593129600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "update-to": null,
+      "updated-by": null,
+      "article_internal_doi_prefix_counts": {
+        "g": 8,
+        "s": 9,
+        "t": 4
+      },
+      "registry_relation_labels": [
+        "has-part"
+      ],
+      "data_record_link_in_registrar_relation": false
+    }
+  },
+  "C57-EXACT-PREPRINT": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works?query.title=A+publicly+available+virtual+cohort+of+four-chamber+heart+meshes+for+cardiac+electro-mechanics+simulations&filter=type%3Aposted-content&rows=5&select=DOI%2Ctitle%2Ctype%2Crelation",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:19+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 1120,
+    "metadata_sha256": "12664d099d6d0a91e28a0a1309194d46f03766d08499f5578970004b3e51fbf3",
+    "observed": {
+      "returned_count": 5,
+      "exact_title_matches": []
+    }
+  },
+  "C57-PUBMED": {
+    "method": "GET",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1371%2Fjournal.pone.0235145%5BAID%5D&retmode=json&retmax=3",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:19+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "metadata_bytes": 214,
+    "metadata_sha256": "10817b7f684e527527780bfc4c4bb89c33583893bcf9883195116d981e5e63be",
+    "observed": {
+      "count": "1",
+      "idlist": [
+        "32589679"
+      ]
+    }
+  },
+  "C57-DATA-DOI": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.3890034",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:19+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 25993,
+    "metadata_sha256": "5fd711cef7e9d670d2cbdaa3d076c87777efbaf9408c7d4c6d535c66228484b7",
+    "observed": {
+      "doi": "10.5281/zenodo.3890034",
+      "titles": [
+        {
+          "title": "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations"
+        }
+      ],
+      "version": null,
+      "publicationYear": 2020,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "http://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        {
+          "rights": "Open Access",
+          "rightsUri": "info:eu-repo/semantics/openAccess"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.3890033",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "dates": [
+        {
+          "date": "2020-06-11",
+          "dateType": "Issued"
+        }
+      ]
+    }
+  },
+  "C57-CONCEPT-DOI": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.3890033",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:20+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 25782,
+    "metadata_sha256": "579e18193f844525b98a86fdda4a257c0f36c678d6d2640433d9b5e471ccdf8f",
+    "observed": {
+      "doi": "10.5281/zenodo.3890033",
+      "titles": [
+        {
+          "title": "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations"
+        }
+      ],
+      "version": null,
+      "publicationYear": 2020,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "http://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        {
+          "rights": "Open Access",
+          "rightsUri": "info:eu-repo/semantics/openAccess"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.3890034",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "dates": [
+        {
+          "date": "2020-06-11",
+          "dateType": "Issued"
+        }
+      ]
+    }
+  },
+  "C57-DATA-TITLE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%22A+publicly+available+virtual+cohort+of+four-chamber+heart+meshes%22+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=6",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:20+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 19963,
+    "metadata_sha256": "4dcbfec88dd360e9280041281380e7c5c8a7200718110f553f294421a05982dd",
+    "observed": {
+      "hits": 2,
+      "records": [
+        {
+          "doi": "10.5281/zenodo.3890033",
+          "version": null,
+          "types": {
+            "schemaOrg": "Dataset",
+            "resourceTypeGeneral": "Dataset",
+            "citeproc": "dataset",
+            "bibtex": "misc",
+            "ris": "DATA"
+          }
+        },
+        {
+          "doi": "10.5281/zenodo.3890034",
+          "version": null,
+          "types": {
+            "schemaOrg": "Dataset",
+            "resourceTypeGeneral": "Dataset",
+            "citeproc": "dataset",
+            "bibtex": "misc",
+            "ris": "DATA"
+          }
+        }
+      ]
+    }
+  },
+  "C57-ZENODO-ITEM": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/3890034",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:20+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 15609,
+    "metadata_sha256": "6c4aaa519f537af7826e078d53e85d2c2a7345fe0695435d6650ad08bddde7ee",
+    "observed": {
+      "id": 3890034,
+      "doi": "10.5281/zenodo.3890034",
+      "conceptdoi": "10.5281/zenodo.3890033",
+      "revision": 2,
+      "version": null,
+      "publication_date": "2020-06-11",
+      "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+      },
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "attachment_count": 24
+    }
+  },
+  "C57-ZENODO-VERSIONS": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/3890034/versions",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:20+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 15743,
+    "metadata_sha256": "f5ef7ab8a61757d6548dd1ccb93909b0a7354f20858d230467a4d58545ef7e8a",
+    "observed": {
+      "versions": [
+        {
+          "id": 3890034,
+          "doi": "10.5281/zenodo.3890034",
+          "conceptdoi": "10.5281/zenodo.3890033",
+          "revision": 2,
+          "version": null,
+          "publication_date": "2020-06-11",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "attachment_count": 24
+        }
+      ]
+    }
+  },
+  "C57-HEART-PROJECT": {
+    "method": "GET",
+    "url": "https://api.github.com/repos/msucompbiolab/heArt",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:20+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 5315,
+    "metadata_sha256": "ea7e3de753f4250c396a4df07b466bfdcf0ad0f707bf9258d722264821eb7b1a",
+    "observed": {
+      "repository": "msucompbiolab/heArt",
+      "licence": "MIT",
+      "archived": false
+    }
+  },
+  "C57-HEART-RELEASES": {
+    "method": "GET",
+    "url": "https://api.github.com/repos/msucompbiolab/heArt/releases?per_page=5",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:21+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 2,
+    "metadata_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "observed": {
+      "returned_release_count": 0,
+      "tags": []
+    }
+  },
+  "C57-KCL-HEAD": {
+    "method": "HEAD",
+    "url": "https://kclpure.kcl.ac.uk/portal/en/publications/a-publicly-available-virtual-cohort-of-four-chamber-heart-meshes-f/",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:19:21+08:00",
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "clinical_cohort": {
+    "generalization_question": "Generalize to an unobserved participant within the declared setting.",
+    "disjoint_axes": ["subject", "source_observation"],
+    "chronological": false,
+    "gap_ticks": null
+  },
+  "cross_site": {
+    "generalization_question": "Generalize to a held-out site, with repeated participants and source observations isolated.",
+    "disjoint_axes": ["site", "subject", "source_observation"],
+    "chronological": false,
+    "gap_ticks": null
+  },
+  "spatiotemporal": {
+    "generalization_question": "A registered combined test of held-out spatial blocks and strictly later observation windows.",
+    "disjoint_axes": ["scene_block", "source_observation"],
+    "chronological": true,
+    "gap_ticks": 3
+  },
+  "source_document_family": {
+    "generalization_question": "Test on independent source-document families, with derived fragments following their origin.",
+    "disjoint_axes": ["document_family", "source_observation"],
+    "chronological": false,
+    "gap_ticks": null
+  }
+}

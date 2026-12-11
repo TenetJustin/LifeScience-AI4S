@@ -1,0 +1,232 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "task": "15.10",
+  "status": "observed_subcomparisons_reproduced_project_wide_effect_unmeasured",
+  "paired_engineering_timing": {
+    "observed_pairs": 12,
+    "workloads_per_run": 8,
+    "exact_receipt_matches": 192,
+    "warmup_receipts_excluded": 16,
+    "shorter_four_worker_groups": 12,
+    "wall_reduction_pct_by_pair": {
+      "min": "9.13",
+      "median": "14.20",
+      "max": "17.74"
+    },
+    "wall_delta_seconds_by_pair": {
+      "min": "0.385674",
+      "median": "0.600067",
+      "max": "0.755924"
+    },
+    "wall_seconds_by_configuration": {
+      "serial": {
+        "min": "4.027",
+        "median": "4.207",
+        "max": "4.325"
+      },
+      "four_workers": {
+        "min": "3.453",
+        "median": "3.563",
+        "max": "3.839"
+      }
+    },
+    "wall_reduction_by_start_order": {
+      "serial": {
+        "pairs": 6,
+        "min": "9.13",
+        "median": "14.20",
+        "max": "17.19"
+      },
+      "four_workers": {
+        "pairs": 6,
+        "min": "11.83",
+        "median": "13.77",
+        "max": "17.74"
+      }
+    },
+    "child_cpu_pct_increase_by_pair": {
+      "min": "-3.17",
+      "median": "6.69",
+      "max": "13.59"
+    },
+    "four_worker_pairs_with_higher_child_cpu": 9,
+    "paired_records": [
+      {
+        "pair": 1,
+        "first": "serial",
+        "serial_wall_ns": 4075955824,
+        "four_workers_wall_ns": 3557348561,
+        "wall_delta_seconds": "0.518607",
+        "wall_reduction_pct": "12.7236",
+        "serial_child_cpu_seconds": "3.199776",
+        "four_workers_child_cpu_seconds": "3.514228"
+      },
+      {
+        "pair": 2,
+        "first": "four_workers",
+        "serial_wall_ns": 4117269361,
+        "four_workers_wall_ns": 3452503346,
+        "wall_delta_seconds": "0.664766",
+        "wall_reduction_pct": "16.1458",
+        "serial_child_cpu_seconds": "3.240072",
+        "four_workers_child_cpu_seconds": "3.306530"
+      },
+      {
+        "pair": 3,
+        "first": "serial",
+        "serial_wall_ns": 4252258607,
+        "four_workers_wall_ns": 3647924350,
+        "wall_delta_seconds": "0.604334",
+        "wall_reduction_pct": "14.2121",
+        "serial_child_cpu_seconds": "3.420777",
+        "four_workers_child_cpu_seconds": "3.637201"
+      },
+      {
+        "pair": 4,
+        "first": "four_workers",
+        "serial_wall_ns": 4262221297,
+        "four_workers_wall_ns": 3506297408,
+        "wall_delta_seconds": "0.755924",
+        "wall_reduction_pct": "17.7354",
+        "serial_child_cpu_seconds": "3.487022",
+        "four_workers_child_cpu_seconds": "3.379723"
+      },
+      {
+        "pair": 5,
+        "first": "serial",
+        "serial_wall_ns": 4224801805,
+        "four_workers_wall_ns": 3839128199,
+        "wall_delta_seconds": "0.385674",
+        "wall_reduction_pct": "9.1288",
+        "serial_child_cpu_seconds": "3.452847",
+        "four_workers_child_cpu_seconds": "3.921999"
+      },
+      {
+        "pair": 6,
+        "first": "four_workers",
+        "serial_wall_ns": 4187351511,
+        "four_workers_wall_ns": 3552989894,
+        "wall_delta_seconds": "0.634362",
+        "wall_reduction_pct": "15.1495",
+        "serial_child_cpu_seconds": "3.348590",
+        "four_workers_child_cpu_seconds": "3.538790"
+      },
+      {
+        "pair": 7,
+        "first": "serial",
+        "serial_wall_ns": 4325222744,
+        "four_workers_wall_ns": 3581790696,
+        "wall_delta_seconds": "0.743432",
+        "wall_reduction_pct": "17.1883",
+        "serial_child_cpu_seconds": "3.616710",
+        "four_workers_child_cpu_seconds": "3.569735"
+      },
+      {
+        "pair": 8,
+        "first": "four_workers",
+        "serial_wall_ns": 4281494309,
+        "four_workers_wall_ns": 3774979155,
+        "wall_delta_seconds": "0.506515",
+        "wall_reduction_pct": "11.8303",
+        "serial_child_cpu_seconds": "3.262546",
+        "four_workers_child_cpu_seconds": "3.572607"
+      },
+      {
+        "pair": 9,
+        "first": "serial",
+        "serial_wall_ns": 4212926383,
+        "four_workers_wall_ns": 3488541332,
+        "wall_delta_seconds": "0.724385",
+        "wall_reduction_pct": "17.1943",
+        "serial_child_cpu_seconds": "3.358339",
+        "four_workers_child_cpu_seconds": "3.251907"
+      },
+      {
+        "pair": 10,
+        "first": "four_workers",
+        "serial_wall_ns": 4027192473,
+        "four_workers_wall_ns": 3542275405,
+        "wall_delta_seconds": "0.484917",
+        "wall_reduction_pct": "12.0411",
+        "serial_child_cpu_seconds": "3.136693",
+        "four_workers_child_cpu_seconds": "3.456621"
+      },
+      {
+        "pair": 11,
+        "first": "serial",
+        "serial_wall_ns": 4200711486,
+        "four_workers_wall_ns": 3604911853,
+        "wall_delta_seconds": "0.595800",
+        "wall_reduction_pct": "14.1833",
+        "serial_child_cpu_seconds": "3.343836",
+        "four_workers_child_cpu_seconds": "3.579701"
+      },
+      {
+        "pair": 12,
+        "first": "four_workers",
+        "serial_wall_ns": 4073215232,
+        "four_workers_wall_ns": 3568321859,
+        "wall_delta_seconds": "0.504893",
+        "wall_reduction_pct": "12.3955",
+        "serial_child_cpu_seconds": "3.229638",
+        "four_workers_child_cpu_seconds": "3.554192"
+      }
+    ]
+  },
+  "quality_paired_diagnostic": {
+    "distinct_defect_examples": 11,
+    "paired_issue_profile_rows": 22,
+    "native_expected_diagnostics": 0,
+    "optional_expected_diagnostics": 22,
+    "optional_statuses": {
+      "blocked": 16,
+      "pending": 6
+    },
+    "input_scope": "same_bundle_plus_explicit_optional_context"
+  },
+  "quality_directional_repair_probes": {
+    "interval_only_without_context_is_not_inapplicable": {
+      "before": "not_applicable",
+      "after": "pending",
+      "after_profiles": 2,
+      "historical_before_fixture_hash_recorded": false
+    },
+    "exact_verified_scalar_disagreement_without_extra_unit_labels": {
+      "before": "bounded_check_passed",
+      "after": "blocked",
+      "after_profiles": 2,
+      "historical_before_fixture_hash_recorded": false
+    }
+  },
+  "quality_release_guard_trace": {
+    "declared_fixture_pairs": 1,
+    "fixture_hash_available_in_both_receipts": false,
+    "before": {
+      "internal": [],
+      "release": []
+    },
+    "after": {
+      "internal": [],
+      "release": [
+        "classification_candidate_release"
+      ]
+    },
+    "previous_group_pass_totals": {
+      "inherited_original": 35,
+      "inherited_m1": 35,
+      "existing_classification_cases": 17
+    }
+  },
+  "inference_rejections": [
+    "N01",
+    "N02",
+    "N03",
+    "N04"
+  ],
+  "paired_manual_ai_effort": false,
+  "staff_hours_saved": null,
+  "scientific_or_real_user_quality_delta": null,
+  "new_timings_claimed": false,
+  "project_task_status_changed": false,
+  "source_network_requests": 0
+}

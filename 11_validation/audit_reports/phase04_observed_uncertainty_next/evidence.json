@@ -1,0 +1,172 @@
+{
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "task": "04.13",
+  "sources": [
+    {
+      "id": "publisher_abstract",
+      "url": "https://gmd.copernicus.org/articles/10/1903/2017/",
+      "status": 200,
+      "bytes": 176948,
+      "sha256": "e2153f7f51468d2c41a34fbe26ed4b6437a6cc4b2c77cfa3c7fb42150f789e63",
+      "observed_at": "2026-12-11T09:01:23+08:00",
+      "cache_name": "phase04_uncertainty_gleam_paper.html"
+    },
+    {
+      "id": "publisher_xml",
+      "url": "https://gmd.copernicus.org/articles/10/1903/2017/gmd-10-1903-2017.xml",
+      "status": 200,
+      "bytes": 305726,
+      "sha256": "831f605aed5a83e6cf0dc491eadcac758e1ec1d508fece0a1335b707e2534c2c",
+      "observed_at": "2026-12-11T09:02:00+08:00",
+      "cache_name": "phase04_uncertainty_gleam_xml.xml"
+    },
+    {
+      "id": "journal_registry",
+      "url": "https://api.crossref.org/works/10.5194/gmd-10-1903-2017",
+      "status": 200,
+      "bytes": 56347,
+      "sha256": "8ce8e2df20018a77af5642b2e2e5b1980d80312e9997c6ef2ce2752e2af16f8f",
+      "observed_at": "2026-12-11T09:01:23+08:00",
+      "cache_name": "phase04_uncertainty_gleam_crossref.json"
+    },
+    {
+      "id": "project_access",
+      "url": "https://www.gleam.eu/",
+      "status": 502,
+      "bytes": 87,
+      "sha256": "85a3b52b3eaebc47a3c74fdb34738390ee4f1d3bad5f705eef1e670ff4e2a169",
+      "observed_at": "2026-12-11T09:01:59+08:00",
+      "cache_name": "phase04_uncertainty_gleam_site.html"
+    }
+  ],
+  "publication": {
+    "doi": "10.5194/gmd-10-1903-2017",
+    "publisher": "Geoscientific Model Development",
+    "published": "2017-05-17",
+    "volume": "10",
+    "pages": "1903-1925",
+    "version": "journal article",
+    "preprint": "10.5194/gmd-2016-162"
+  },
+  "reference_roles": {
+    "satellite_soil_moisture": "observational assimilated driver",
+    "soil_moisture_anomaly": "transformed assimilation input",
+    "ground_soil_moisture": "ISMN instrument validation reference",
+    "tower_flux": "FLUXNET 2015 in-situ evaporation reference",
+    "outputs": [
+      "evaporation estimate",
+      "root-zone soil moisture model estimate"
+    ],
+    "exact_observation_membership_disjointness_verified": false
+  },
+  "study_configs": {
+    "v3a": {
+      "period": [
+        1980,
+        2015
+      ],
+      "scope": "mixed satellite, reanalysis and precipitation inputs"
+    },
+    "v3b": {
+      "period": [
+        2003,
+        2015
+      ],
+      "scope": "satellite-based, ESA CCI for soil moisture and vegetation optical depth"
+    },
+    "v3c": {
+      "period": [
+        2011,
+        2015
+      ],
+      "scope": "satellite-based, SMOS for soil moisture and vegetation optical depth"
+    }
+  },
+  "metrics": {
+    "normal_t2": {
+      "common_time": [
+        2011,
+        2015
+      ],
+      "depths": {
+        "w(1)": [
+          0,
+          10
+        ],
+        "w(2)": [
+          10,
+          100
+        ]
+      },
+      "v3a_complete": {
+        "w(1)": [
+          1119,
+          "0.64",
+          "0.61"
+        ],
+        "w(2)": [
+          1216,
+          "0.53",
+          "0.47"
+        ]
+      },
+      "v3a_common": {
+        "w(1)": [
+          777,
+          "0.67",
+          "0.62"
+        ],
+        "w(2)": [
+          746,
+          "0.51",
+          "0.44"
+        ]
+      },
+      "total_sensors_in_abstract": 2325,
+      "unique_locations_of_all_sensors_verified": false
+    },
+    "anomaly_t3": {
+      "common_time": [
+        2004,
+        2015
+      ],
+      "minimum_reference_length_years": 5,
+      "v3a_common": {
+        "w(1)": [
+          455,
+          "0.55"
+        ],
+        "w(2)": [
+          622,
+          "0.48"
+        ]
+      },
+      "v3c_evaluated": false
+    },
+    "evaporation_t4": {
+      "common_time": [
+        2011,
+        2015
+      ],
+      "common_n": 41,
+      "common_ubrmsd": "0.71",
+      "complete_n": {
+        "v3a": 91,
+        "v3b": 63,
+        "v3c": 44
+      },
+      "common_r": {
+        "v3a": "0.79",
+        "v3b": "0.78",
+        "v3c": "0.78"
+      }
+    }
+  },
+  "archive": {
+    "article_claims_open_at_publication": true,
+    "live_page_status": 502,
+    "response": "connection proxy protocol error",
+    "v3_current_asset_identity_verified": false,
+    "matched_payload_checked": false
+  }
+}

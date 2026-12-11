@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "RNACENTRAL-RELEASE-NOTES",
+    "url": "https://rnacentral.org/releases",
+    "retrieved_at": "2026-12-11T00:45:25+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "RNAcentral 站点旧路径返回 404，改为官方帮助导航的 EBI 历史归档和固定版本说明。",
+    "substitute_anchor_ids": [
+      "B106-EBI-RELEASE-INDEX",
+      "B106-EBI-RELEASE-NOTES"
+    ]
+  },
+  {
+    "source_id": "RNACENTRAL-OFFICIAL-ID-SPEC",
+    "url": "https://docs.rnacentral.org/rnacentral-identifiers",
+    "retrieved_at": "2026-12-11T00:46:10+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "按页面显示标题试探的帮助路径返回 404，改为 FAQ 明列的官方 identifiers.html。",
+    "substitute_anchor_ids": [
+      "B106-RNA-IDENTITY-SCOPE"
+    ]
+  },
+  {
+    "source_id": "QARTOD-MANUAL-DATACITE-SEARCH",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%22Manual%20for%20Oceanographic%20Data%20Quality%20Control%20Flags%22&page%5Bsize%5D=3",
+    "retrieved_at": "2026-12-11T00:46:16+00:00",
+    "http_status": 200,
+    "diagnostic": "",
+    "result": "DataCite 名称检索 HTTP 200 但没有登记条目，采用 NOAA 的原始出版文档及明示版本。",
+    "substitute_anchor_ids": [
+      "B106-QARTOD-STATUS-TABLE"
+    ]
+  }
+]

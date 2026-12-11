@@ -1,0 +1,78 @@
+{
+  "baseline": "18d7c1c",
+  "task_id": "07.12",
+  "scope": "dataset_literature_relation_design",
+  "endpoint_contract": {
+    "subject": "具体数据集记录；有版本声明时保留对应 DOI、发行标识或有定位的快照。",
+    "object": "scientific_entity 中 entity_kind 为 literature 的记录；保存可回查的文献 DOI、登录号或源标识。",
+    "predicate": "cites",
+    "epistemic_type": "provenance_statement",
+    "meaning": "数据发行方在具体目录或发行记录中明示文献引用。方向为所编目数据集指向所引用文献。",
+    "evidence": "保存原值、定位、来源版本、关系粒度和上下文。正式资料包逐字段核对证据。"
+  },
+  "mappings": [
+    {
+      "external_relation": "DataCite:Cites",
+      "source": "DC47-REL",
+      "locator": "#cites",
+      "disposition": "casewise_forward_citation",
+      "rule": "A 明示引证 B。当 A 是所编目的具体数据集，B 可识别为文献，而且证据支持两个端点时，可投影为 cites。保存原 relationType。"
+    },
+    {
+      "external_relation": "DataCite:IsCitedBy|DataCite:IsReferencedBy|DCAT:dcterms:isReferencedBy",
+      "source": "DC47-REL|DCAT3",
+      "locator": "#iscitedby|#isreferencedby|#Property:resource_is_referenced_by",
+      "disposition": "preserve_inbound",
+      "rule": "B 引用或指向 A。原样保留类型及方向，供引用数据的文献检索。当前正向 cites 不物化文献到数据集的反向边。"
+    },
+    {
+      "external_relation": "DataCite:References",
+      "source": "DC47-REL",
+      "locator": "#references",
+      "disposition": "preserve_typed_information_source",
+      "rule": "B 是 A 的信息来源。保留来源类型；只有目录另有明示文献引证证据时才增加本地 cites。"
+    },
+    {
+      "external_relation": "DataCite:IsSupplementTo|DCAT:dcat:qualifiedRelation",
+      "source": "DC47-REL|DCAT3",
+      "locator": "#issupplementto|#Property:resource_qualified_relation",
+      "disposition": "preserve_original_relation",
+      "rule": "补充资料或带限定角色的有关资源按原文建关联。引证须另有依据。"
+    },
+    {
+      "external_relation": "PROV:wasDerivedFrom",
+      "source": "PROVO",
+      "locator": "#wasDerivedFrom",
+      "disposition": "keep_provenance_distinct",
+      "rule": "描述实体变换或派生链，需要输入和输出依据。数据目录列出论文不足以证明派生。"
+    }
+  ],
+  "official_release_examples": [
+    {
+      "fixture_id": "openneuro_release",
+      "relation_id": "rel-balloon-cites",
+      "record_scope": "OpenNeuro ds000001 v1.0.0",
+      "asset_identifier": "10.18112/openneuro.ds000001.v1.0.0",
+      "publication_doi": "10.3389/fnins.2012.00080",
+      "citation_source": "ON-1",
+      "citation_locator": "/ReferencesAndLinks/0",
+      "asset_locator": "/DatasetDOI",
+      "publication_identity_source": "CR-ON"
+    },
+    {
+      "fixture_id": "biostudies_release",
+      "relation_id": "rel-mouse-cites",
+      "record_scope": "BioStudies E-MTAB-6967 项目登记，未断言数字版号",
+      "asset_identifier": "E-MTAB-6967",
+      "publication_doi": "10.1038/s41586-019-0933-9",
+      "citation_source": "EBI-1",
+      "citation_locator": "/section/subsections/5/attributes/2/value",
+      "asset_locator": "/accno",
+      "publication_identity_source": "CR-EBI"
+    }
+  ],
+  "unsupported": [
+    "只有标题相似、概念 DOI 与版本 DOI 相混、同名项目或普通网页链接时不授予 cites。",
+    "来源登记仅证明明示书目关系。文献对数据使用、加工、结果及许可均需独立证明。"
+  ]
+}

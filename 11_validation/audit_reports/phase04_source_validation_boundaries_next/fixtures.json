@@ -1,0 +1,116 @@
+[
+  {
+    "id": "t_s_profiles_as_input",
+    "claim": "assimilated_input",
+    "value": "argo_temperature_salinity",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "drift_same_as_profile",
+    "claim": "assimilated_input",
+    "value": "argo_drift",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "analysis_using_sla",
+    "claim": "assimilated_input",
+    "value": "sea_level_anomaly",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "drifter_at_15",
+    "claim": "current_reference",
+    "value": [
+      "drifter_current",
+      15,
+      "qualitative"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "drifter_at_900",
+    "claim": "current_reference",
+    "value": [
+      "drifter_current",
+      900,
+      "qualitative"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "drifter_has_global_rmse",
+    "claim": "current_reference",
+    "value": [
+      "drifter_current",
+      15,
+      "rmse"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "argo_velocity_derivation",
+    "claim": "float_derived_velocity",
+    "value": 900,
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "sensor_identity_as_holdout",
+    "claim": "argo_sources_disjoint",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "sla_5_5_in_scope",
+    "claim": "analysis_rmsd",
+    "value": [
+      "sea level",
+      "altimetry",
+      1993,
+      2016,
+      "5.5"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "sla_5_5_for_current",
+    "claim": "analysis_rmsd",
+    "value": [
+      "current speed",
+      "drifter",
+      1993,
+      2016,
+      "5.5"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "same_frozen_revision",
+    "claim": "paper_bytes_equal_current",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "service_version_vs_report",
+    "claim": "quality_document_issue",
+    "value": "1.7",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "wrong_doc_revision",
+    "claim": "quality_document_issue",
+    "value": "V1",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "operation_forecast_evaluation",
+    "claim": "operational_skill",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "reference_reuse_as_external",
+    "claim": "independent_reproduction",
+    "value": true,
+    "expected": "unverified"
+  }
+]

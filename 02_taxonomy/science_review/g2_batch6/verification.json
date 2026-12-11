@@ -1,0 +1,62 @@
+{
+  "result": "passed_candidate_state_receipts_and_case_replay",
+  "baseline": "18d7c1ceb93e31a44b2c7bc23c816aadff00f2f7",
+  "rule": "M1-R02",
+  "mapping_row": 153,
+  "cases_by_kind": {
+    "author_reported_question_and_result": 1,
+    "published_primary_research": 1,
+    "published_dataset_metadata": 1,
+    "synthetic_boundary_fixture": 3
+  },
+  "source_receipts": 14,
+  "used_source_receipts": 10,
+  "manuscript_manifestations_excluded_from_dataset_identity": 2,
+  "case_outcomes": {
+    "OH-EU-URBAN-TREES-HEALTH": {
+      "tag": "eligible_candidate",
+      "primary_paths": [
+        "A07.09.03",
+        "E03.05.02.01"
+      ],
+      "disposition": "public_health_candidate"
+    },
+    "OH-EU-2022-TEMPERATURE-MORTALITY": {
+      "tag": "not_supported_in_reviewed_scope",
+      "primary_paths": [
+        "A07.09.03",
+        "E03.05.02.01"
+      ],
+      "disposition": "public_health_candidate"
+    },
+    "OH-NYC-TREE-CENSUS-2015": {
+      "tag": "not_supported_in_reviewed_scope",
+      "primary_paths": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "disposition": "ecology_occurrence_candidate"
+    },
+    "OH-SAME-PORTAL-NO-ANALYSIS": {
+      "tag": "not_supported_in_reviewed_scope",
+      "primary_paths": [],
+      "disposition": "review_independent_components"
+    },
+    "OH-GEOCODE-WRONG-TIME": {
+      "tag": "hold_traceable_link",
+      "primary_paths": [
+        "A07.09.03",
+        "E03.05.02.01"
+      ],
+      "disposition": "public_health_candidate"
+    },
+    "OH-INSEPARABLE-BALANCED": {
+      "tag": "eligible_candidate",
+      "primary_paths": [],
+      "disposition": "hold_primary_assignment"
+    }
+  },
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

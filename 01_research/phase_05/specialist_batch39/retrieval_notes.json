@@ -1,0 +1,106 @@
+[
+  {
+    "source_id": "LEAF-FOREST-OBS",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22stomatal%20density%22%20AND%20TITLE_ABS%3A%22scanning%20electron%20microscopy%22%20AND%20TITLE_ABS%3Aforest%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:16:31+00:00",
+    "error": "The read operation timed out",
+    "result": "森林自然叶面显微索引查询读取超时。改由公开原文的显微面板核定植物细胞观察。",
+    "substitute_anchor_ids": [
+      "CELL-PANEL-MODALITY",
+      "CELL-PANEL-LOCAL"
+    ]
+  },
+  {
+    "source_id": "SPINE-FIELD-HABIT",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3Aspines%20AND%20TITLE_ABS%3Aherbivory%20AND%20TITLE_ABS%3Aforest%20AND%20TITLE_ABS%3Afield%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T19:16:31+00:00",
+    "error": "The read operation timed out",
+    "result": "野外结构性状索引读取超时。采用公开期刊原始摘要支持可核的物理形态。",
+    "substitute_anchor_ids": [
+      "FERN-FIELD-TRAITS",
+      "FERN-TRICHOME"
+    ]
+  },
+  {
+    "source_id": "SPINE-XREF-EXACT",
+    "url": "https://api.crossref.org/works?rows=5&filter=type:journal-article&query.title=spine%20length%20spinescence%20morphological%20defence%20woody%20species%20across%20herbivore%20gradients",
+    "retrieved_at": "2026-12-10T19:17:09+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "结构形态的题录入口 HTTP 429。使用有实测说明的正式原始论文摘要作为替代。",
+    "substitute_anchor_ids": [
+      "FERN-FIELD-TRAITS"
+    ]
+  },
+  {
+    "source_id": "LEAF-PEU-DOI",
+    "url": "https://doi.org/10.1093/botlinnean/boaf061",
+    "retrieved_at": "2026-12-10T19:17:35+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "目标叶表皮原论文 DOI 返回 HTTP 403，不据题名确认图像来源。",
+    "substitute_anchor_ids": [
+      "CELL-PANEL-LOCAL"
+    ]
+  },
+  {
+    "source_id": "SPINE-BROWSE-DOI",
+    "url": "https://doi.org/10.1002/2688-8319.12083",
+    "retrieved_at": "2026-12-10T19:17:35+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "备选木本观察原文 DOI 返回 HTTP 403。采用只提供结构性状观察范围的期刊摘要。",
+    "substitute_anchor_ids": [
+      "DEFENCE-FIELD-LIT"
+    ]
+  },
+  {
+    "source_id": "STOMATA-REAL-DOI",
+    "url": "https://doi.org/10.1111/nph.15892",
+    "retrieved_at": "2026-12-10T19:17:59+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "相关自然植物显微图文 DOI 返回 HTTP 403，转向可核的开放原论文。",
+    "substitute_anchor_ids": [
+      "CELL-FIELD",
+      "CELL-PANEL-LOCAL"
+    ]
+  },
+  {
+    "source_id": "STOMATA-REAL-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=4&resultType=core&query=DOI%3A10.1111/nph.15892",
+    "retrieved_at": "2026-12-10T19:17:59+00:00",
+    "error": "The read operation timed out",
+    "result": "该论文的摘要索引读取超时。公开花器官原文含不同细胞级显微分面。",
+    "substitute_anchor_ids": [
+      "CELL-PANEL-MODALITY"
+    ]
+  },
+  {
+    "source_id": "LEAF-OPEN-SEARCH",
+    "url": "https://api.openalex.org/works?per-page=6&filter=open_access.is_oa:true&search=leaf%20epidermal%20morphology%20scanning%20electron%20microscopy%20stomata%20trees%20forest%20natural%20populations",
+    "retrieved_at": "2026-12-10T19:18:53+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "OpenAlex 补充定向查询 HTTP 429，保持本批已取得的实际视野证据。",
+    "substitute_anchor_ids": [
+      "CELL-PANEL-LOCAL"
+    ]
+  },
+  {
+    "source_id": "STOMATA-PUBMED",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31059134/",
+    "retrieved_at": "2026-12-10T19:18:53+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/31059134/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "d614c213d336771a10ae702a1a06f4b7042a5812272189f8cd8984b7502197a6",
+    "extension": "html",
+    "result": "PubMed 返回 HTTP 203 的访问验证页，没有获得文章内容。",
+    "substitute_anchor_ids": [
+      "CELL-PANEL-LOCAL"
+    ],
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov"
+  }
+]

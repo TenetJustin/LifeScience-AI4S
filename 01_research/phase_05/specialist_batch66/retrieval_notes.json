@@ -1,0 +1,242 @@
+[
+  {
+    "source_id": "CALF-CONSUMPTION-AND-GROWTH-NATURAL-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22automated+milk+feeder%22+OR+%22automatic+milk+feeder%22+OR+%22automatic+milk+feeding%22%29+AND+TITLE_ABS%3A%28%22milk+intake%22+OR+%22milk+feeding+behaviour%22%29+AND+TITLE_ABS%3A%28calf+OR+calves%29&format=json&pageSize=8",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22automated+milk+feeder%22+OR+%22automatic+milk+feeder%22+OR+%22automatic+milk+feeding%22%29+AND+TITLE_ABS%3A%28%22milk+intake%22+OR+%22milk+feeding+behaviour%22%29+AND+TITLE_ABS%3A%28calf+OR+calves%29&format=json&pageSize=8",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14000 milliseconds with 0 bytes received",
+    "result": "备用窄题录超时，改用恰当期刊原文。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CALF-LONGITUDINAL-FIXED-DATA-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28dairy+AND+calves%29+AND+%28descriptions.description%3A%22automatic+milk+feeder%22+OR+titles.title%3A%22milk+feeding+behaviour%22%29&page%5Bsize%5D=6",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28dairy+AND+calves%29+AND+%28descriptions.description%3A%22automatic+milk+feeder%22+OR+titles.title%3A%22milk+feeding+behaviour%22%29&page%5Bsize%5D=6",
+    "http_status": 200,
+    "bytes": 281,
+    "diagnostic": "",
+    "result": "注册搜索零命中，无法据此认定有直接公共文件。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ACCESS"
+    ]
+  },
+  {
+    "source_id": "PHYSIOLOGY-SINGLE-CELL-NATURAL-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28phytoplankton+OR+diatoms+OR+ciliates%29+AND+TITLE_ABS%3A%28%22single-cell+fluorescence%22+OR+%22single+cell+photosynthesis%22+OR+%22natural+populations%22%29+AND+%28%22physiology%22+OR+%22chlorophyll+fluorescence%22%29+AND+%28%22field%22+OR+%22in+situ%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28phytoplankton+OR+diatoms+OR+ciliates%29+AND+TITLE_ABS%3A%28%22single-cell+fluorescence%22+OR+%22single+cell+photosynthesis%22+OR+%22natural+populations%22%29+AND+%28%22physiology%22+OR+%22chlorophyll+fluorescence%22%29+AND+%28%22field%22+OR+%22in+situ%22%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 6084,
+    "diagnostic": "",
+    "result": "有限题录含与本范围无关的分子或试验资料，均未采用。",
+    "substitute_anchor_ids": [
+      "B66-SEA-GROUP"
+    ]
+  },
+  {
+    "source_id": "CFIA-APPLE-VARIETY-INDEX",
+    "request_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/varieties/apple",
+    "effective_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/varieties/apple",
+    "http_status": 410,
+    "bytes": 26917,
+    "diagnostic": "",
+    "result": "该政府历史索引路径已返回 410，本批未继续扩大到品种。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CFIA-PBR-ISSUED-ROOT",
+    "request_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/variety-descriptions",
+    "effective_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/variety-descriptions",
+    "http_status": 410,
+    "bytes": 26917,
+    "diagnostic": "",
+    "result": "另一历史机构索引路径为 410，不作为农业观察原证。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "APPLE-SPONTANEOUS-EXACT-PATENT-MIRROR",
+    "request_url": "https://patents.google.com/patent/USPP4121P/en",
+    "effective_url": "https://patents.google.com/patent/USPP4121P/en",
+    "http_status": 503,
+    "bytes": 1103,
+    "diagnostic": "",
+    "result": "备选品种历史题录访问 503，未纳入本阶段研究。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CALF-AUTOMATED-INTAKE-PMC-QUERY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22milk+intake%22%5BTitle%2FAbstract%5D+OR+%22milk+consumption%22%5BTitle%2FAbstract%5D%29+AND+calves%5BTitle%5D+AND+%28%22automatic+milk+feeder%22%5BTitle%2FAbstract%5D+OR+%22automated+milk+feeder%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=10",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22milk+intake%22%5BTitle%2FAbstract%5D+OR+%22milk+consumption%22%5BTitle%2FAbstract%5D%29+AND+calves%5BTitle%5D+AND+%28%22automatic+milk+feeder%22%5BTitle%2FAbstract%5D+OR+%22automated+milk+feeder%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=10",
+    "http_status": 200,
+    "bytes": 355,
+    "diagnostic": "",
+    "result": "书目有邻近研究，最终选有更精确常规个体随访定义的期刊原文。",
+    "substitute_anchor_ids": [
+      "B66-CALF-UNIT"
+    ]
+  },
+  {
+    "source_id": "CALF-FEEDER-CROSSREF-QUERY",
+    "request_url": "https://api.crossref.org/works?query.title=growth+dairy+calf+automated+milk+feeder+individual+intake+observational+commercial+farm+association+weaning+weight&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=growth+dairy+calf+automated+milk+feeder+individual+intake+observational+commercial+farm+association+weaning+weight&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1289,
+    "diagnostic": "",
+    "result": "出版题录定位确切官方原文，未用题名判定实际摄食。",
+    "substitute_anchor_ids": [
+      "B66-CALF-CONSUMED"
+    ]
+  },
+  {
+    "source_id": "PHYSIOLOGY-EUKARYOTE-FIELD-PIGMENT-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28picoeukaryotes+OR+%22eukaryotic+picoplankton%22%29+AND+%28%22per+cell+fluorescence%22+OR+%22cellular+chlorophyll%22+OR+%22per-cell+fluorescence%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28picoeukaryotes+OR+%22eukaryotic+picoplankton%22%29+AND+%28%22per+cell+fluorescence%22+OR+%22cellular+chlorophyll%22+OR+%22per-cell+fluorescence%22%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 308,
+    "diagnostic": "",
+    "result": "限域题录未查到目标记录，改核光学数据出版原文。",
+    "substitute_anchor_ids": [
+      "B66-SEA-ENDPOINT"
+    ]
+  },
+  {
+    "source_id": "PHYSIOLOGY-EUKARYOTE-UNIT-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=field+natural+picoeukaryotes+cellular+chlorophyll+fluorescence+per+cell+in+situ+picoeukaryotes+depth+authors+photophysiology&rows=6&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=field+natural+picoeukaryotes+cellular+chlorophyll+fluorescence+per+cell+in+situ+picoeukaryotes+depth+authors+photophysiology&rows=6&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1054,
+    "diagnostic": "",
+    "result": "书目含流程文章和词条，未把它们当真实自然样本表型证据。",
+    "substitute_anchor_ids": [
+      "B66-SEA-ENDPOINT"
+    ]
+  },
+  {
+    "source_id": "CALF-ALTERNATE-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772582/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772582/",
+    "http_status": 200,
+    "bytes": 203903,
+    "diagnostic": "",
+    "result": "相邻病例研究的目标及采样语境不属于本次普通养殖随访，未纳入。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CALF-FOREFRONT-WEIGHT-ORIGINAL",
+    "request_url": "https://doi.org/10.3390/ani13111752",
+    "effective_url": "https://www.mdpi.com/2076-2615/13/11/1752",
+    "http_status": 200,
+    "bytes": 460648,
+    "diagnostic": "",
+    "result": "另项量具比较原著公开；缺当前同一研究早期实际摄食与随后体重所需的配对，未合并。",
+    "substitute_anchor_ids": [
+      "B66-CALF-FOLLOWUP"
+    ]
+  },
+  {
+    "source_id": "CFIA-PLANT-BREEDERS-RIGHTS-ROOT",
+    "request_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights",
+    "effective_url": "https://inspection.canada.ca/en/plant-health/plant-varieties/plant-breeders-rights",
+    "http_status": 200,
+    "bytes": 28100,
+    "diagnostic": "",
+    "result": "备选品种机构主页已定位公共目录，本批不扩张研究条目。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "APPLE-GRANT-GAZETTE-ID",
+    "request_url": "https://www.freepatentsonline.com/PP04121.html",
+    "effective_url": "https://www.freepatentsonline.com/PP04121.html",
+    "http_status": 403,
+    "bytes": 93,
+    "diagnostic": "",
+    "result": "备选品种专利镜像返回 403，未作为原著。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "SEAFLOW-ORIGINAL-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%28SeaFlow+AND+%28%22flow+cytometry%22+OR+%22North+Pacific%22%29%29&format=json&pageSize=5",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%28SeaFlow+AND+%28%22flow+cytometry%22+OR+%22North+Pacific%22%29%29&format=json&pageSize=5",
+    "http_status": 200,
+    "bytes": 1171,
+    "diagnostic": "",
+    "result": "题录成功定位作者原文，发表的具体变量用原文表验证。",
+    "substitute_anchor_ids": [
+      "B66-SEA-ENDPOINT"
+    ]
+  },
+  {
+    "source_id": "SEAFLOW-FIXED-DATA-SEARCH",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3ASeaFlow&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3ASeaFlow&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 11955,
+    "diagnostic": "",
+    "result": "公开索引结果包括 SeaFlow 其他航次目录，固定发布由原文 DOI 交叉核定。",
+    "substitute_anchor_ids": [
+      "B66-SEA-CONCEPT"
+    ]
+  },
+  {
+    "source_id": "CFIA-OFFICIAL-VARIETY-STATUS",
+    "request_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/varieties",
+    "effective_url": "https://inspection.canada.ca/en/plant-varieties/plant-breeders-rights/varieties",
+    "http_status": 200,
+    "bytes": 22776,
+    "diagnostic": "",
+    "result": "备选官方登记入口实际可读，未在本批采用。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CFIA-OFFICIAL-PBR-JOURNAL",
+    "request_url": "https://inspection.canada.ca/en/plant-health/plant-varieties/plant-breeders-rights/plant-varieties-journal",
+    "effective_url": "https://inspection.canada.ca/en/plant-health/plant-varieties/plant-breeders-rights/plant-varieties-journal",
+    "http_status": 200,
+    "bytes": 24814,
+    "diagnostic": "",
+    "result": "备选官方日志索引可读，仅定位，不作为本批的农业观察。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "CFIA-OFFICIAL-CROP-INDEX",
+    "request_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/level2e.shtml",
+    "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/level2e.shtml",
+    "http_status": 200,
+    "bytes": 50673,
+    "diagnostic": "",
+    "result": "官方品种作物索引未作为本批证据，未新增品种裁决。",
+    "substitute_anchor_ids": [
+      "B66-CALF-ROUTINE"
+    ]
+  },
+  {
+    "source_id": "SEAFLOW-RECORD-CRUISE-REGISTER",
+    "request_url": "https://api.datacite.org/dois/10.6084/m9.figshare.10110755",
+    "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.10110755",
+    "http_status": 200,
+    "bytes": 9901,
+    "diagnostic": "",
+    "result": "Figshare 记录支持文章其他材料，不替代正式 SeaFlow 数据档。",
+    "substitute_anchor_ids": [
+      "B66-SEA-ARCHIVE"
+    ]
+  }
+]

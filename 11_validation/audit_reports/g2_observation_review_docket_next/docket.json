@@ -1,0 +1,47 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "acceptance_scope": "submission_for_independent_scientific_review",
+  "formal_type_admissions": 0,
+  "gate_status": "open",
+  "candidates": [
+    {
+      "demand_id": "DREQ-0190",
+      "review_id": "0190-direct-status",
+      "proposed_observation": "已定义植物个体或斑块在实际观察日对特定繁殖阶段报告的直接状态",
+      "review_states": ["explicit_present", "explicit_absent", "reported_uncertain"],
+      "observation_key_components": ["defined_observation_unit", "observation_date", "phenophase"],
+      "scientific_context": ["definition_of_unit", "coverage_of_stage", "versioned_value_semantics"],
+      "separate_scope": ["exact_start", "exact_peak", "exact_end", "derived_change_interval"],
+      "unresolved": ["固定发行的字段和值域", "状态与空缺的实施证明", "斑块定义和覆盖规则", "双轨边界的科学复判"],
+      "research_paths": ["A05.01.02", "E01.07.03.02"],
+      "mapping_row": 52,
+      "review_eligible_only": ["nonempty_linked_date_and_unit", "stage_and_status_definition", "fixed_publication_evidence"],
+      "evidence_roles": {
+        "primary_release": ["10.48443/p75s-7p48"],
+        "independent_direct_content": ["10.5281/zenodo.13892251"],
+        "product_guide_release_binding_verified": false,
+        "scope_receipt": "02_taxonomy/science_review/g2_batch63/verification.json"
+      }
+    },
+    {
+      "demand_id": "DREQ-0234",
+      "review_id": "0234-single-event-taxon-count",
+      "proposed_observation": "已确认的一次调查事件中，一个分类单元的观察和直接计数",
+      "review_states": ["explicit_observed_count"],
+      "observation_key_components": ["completed_observation_event", "taxon", "reconciled_observation_or_count_key"],
+      "scientific_context": ["documented_survey_scope", "count_semantics", "revision_and_duplicate_policy"],
+      "separate_scope": ["explicit_nondetection", "inferred_nondetection", "comparable_cross_event_matrix", "population_total"],
+      "unresolved": ["该发行的实际连接键和字段值域", "调查及分类单元的实际分母", "跨事件可比性和零值解释", "双轨边界的科学复判"],
+      "research_paths": ["A06.03.02", "E02.02.01.02"],
+      "mapping_row": 90,
+      "review_eligible_only": ["actual_survey_event", "reported_taxon_count", "fixed_publication_evidence"],
+      "evidence_roles": {
+        "primary_release": ["10.48443/3nka-yg96"],
+        "independent_direct_content": ["10.15468/wwrgcd"],
+        "independent_published_matrix_component": ["10.5061/dryad.nc95n/1"],
+        "product_guide_release_binding_verified": false,
+        "scope_receipt": "02_taxonomy/science_review/g2_batch62/verification.json"
+      }
+    }
+  ]
+}

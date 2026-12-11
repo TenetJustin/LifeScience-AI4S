@@ -1,0 +1,427 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "level_two_review_path": "11_validation/audit_reports/phase03_level_two_acceptance_next/verification.json",
+  "open_level_two": [
+    "A08.08",
+    "E02.03"
+  ],
+  "node_snapshots": {
+    "A08.08": {
+      "parent_id": "A08",
+      "candidate_definition": "林草种质、林木生产、草地生产力和放牧管理。",
+      "candidate_inclusion": "林草种质、林木生产、草地生产力和放牧管理。",
+      "candidate_exclusion": "保护区群落和碳过程等纯生态目标、一般植物生理。"
+    },
+    "A08.08.02": {
+      "parent_id": "A08.08",
+      "candidate_definition": "林木生长、营养过程和面向生产的森林管理。",
+      "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+      "candidate_exclusion": "保护区群落和碳过程等纯生态目标、一般植物生理。"
+    },
+    "E04.03": {
+      "parent_id": "E04",
+      "candidate_definition": "动物养殖、水产、渔业和林草生产利用。",
+      "candidate_inclusion": "动物养殖、水产、渔业和林草生产利用。",
+      "candidate_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。"
+    },
+    "E04.03.03": {
+      "parent_id": "E04.03",
+      "candidate_definition": "按「林草生产及利用」的主题组织林木生长、营养及森林生产、草地生产力、牧草与草地管理。",
+      "candidate_inclusion": "按「林草生产及利用」的主题组织林木生长、营养及森林生产、草地生产力、牧草与草地管理。",
+      "candidate_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。"
+    },
+    "E04.03.03.01": {
+      "parent_id": "E04.03.03",
+      "candidate_definition": "林木生长、营养过程和面向生产的森林管理。",
+      "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+      "candidate_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。"
+    },
+    "A06.04": {
+      "parent_id": "A06",
+      "candidate_definition": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_inclusion": "生物群落与环境系统之间的相互作用、物质循环、生态毒理和景观格局。",
+      "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+    },
+    "E02.03": {
+      "parent_id": "E02",
+      "candidate_definition": "生态系统过程、环境响应、自然保护、生态风险及恢复。",
+      "candidate_inclusion": "生态系统过程、环境响应、自然保护、生态风险及恢复。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "E02.03.01": {
+      "parent_id": "E02.03",
+      "candidate_definition": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_inclusion": "按「生态系统与环境过程」的主题组织生态系统功能与生物地球化学、生物—环境交互与环境变化、生态毒理学、景观与空间生态学。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    },
+    "E02.03.01.04": {
+      "parent_id": "E02.03.01",
+      "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+      "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+    }
+  },
+  "mapping_snapshots": {
+    "95": {
+      "row": 95,
+      "a": "A06.04.01",
+      "e": "E02.03.01.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "生态系统能量和物质循环；储量、通量与模拟来源分字段。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+          "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+          "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A06.04",
+          "A06",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "生态系统内能量、物质与元素循环的生物过程。",
+          "candidate_inclusion": "生态系统内能量、物质与元素循环的生物过程。",
+          "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E02.03.01",
+          "E02.03",
+          "E02",
+          "E-ROOT"
+        ]
+      }
+    },
+    "98": {
+      "row": 98,
+      "a": "A06.04.04",
+      "e": "E02.03.01.04",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "景观/空间配置与生态过程；单独遥感物理图像及单物种分布主结果区别。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+          "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+          "candidate_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A06.04",
+          "A06",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "生态过程在景观或地理空间配置下的结构与变化。",
+          "candidate_inclusion": "生态过程在景观或地理空间配置下的结构与变化。",
+          "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E02.03.01",
+          "E02.03",
+          "E02",
+          "E-ROOT"
+        ]
+      }
+    },
+    "99": {
+      "row": 99,
+      "a": "A06.05.01",
+      "e": "E02.03.02.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "明确保护目标与措施；一般多样性清查不因可用于保护而改归。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "为保持自然多样性、物种或生境的保护评估和措施。",
+          "candidate_inclusion": "为保持自然多样性、物种或生境的保护评估和措施。",
+          "candidate_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A06.05",
+          "A06",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "为保持自然多样性、物种或生境的保护评估和措施。",
+          "candidate_inclusion": "为保持自然多样性、物种或生境的保护评估和措施。",
+          "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E02.03.02",
+          "E02.03",
+          "E02",
+          "E-ROOT"
+        ]
+      }
+    },
+    "171": {
+      "row": 171,
+      "a": "A08.08.02",
+      "e": "E04.03.03.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "林木营养生长及森林生产；森林自然通量和育种另编。",
+      "source_comment": 7588314363,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "林木生长、营养过程和面向生产的森林管理。",
+          "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+          "candidate_exclusion": "保护区群落和碳过程等纯生态目标、一般植物生理。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A08.08",
+          "A08",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "林木生长、营养过程和面向生产的森林管理。",
+          "candidate_inclusion": "林木生长、营养过程和面向生产的森林管理。",
+          "candidate_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E04.03.03",
+          "E04.03",
+          "E04",
+          "E-ROOT"
+        ]
+      }
+    },
+    "172": {
+      "row": 172,
+      "a": "A08.08.03",
+      "e": "E04.03.03.02",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "草地/牧草生产利用管理；草地保护和自然生态另编。",
+      "source_comment": 7588314363,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "草地生产力、牧草资源和经营放牧范围与管理。",
+          "candidate_inclusion": "草地生产力、牧草资源和经营放牧范围与管理。",
+          "candidate_exclusion": "保护区群落和碳过程等纯生态目标、一般植物生理。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A08.08",
+          "A08",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "草地生产力、牧草资源和经营放牧范围与管理。",
+          "candidate_inclusion": "草地生产力、牧草资源和经营放牧范围与管理。",
+          "candidate_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E04.03.03",
+          "E04.03",
+          "E04",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "new_components": [
+    {
+      "id": "ONS_WOODLAND_CONDITION_COMPONENT_2024",
+      "source_ids": [
+        "ONS_WOODLAND_NATURAL_CAPITAL_2024"
+      ],
+      "edition": "ONS 2024 woodland natural capital accounts",
+      "role": "natural_woodland_condition_indicator",
+      "a_scope_candidates": [
+        "A06.04"
+      ],
+      "e_scope_candidates": [
+        "E02.03"
+      ],
+      "notes": "NFI 组成与林地生态状态部分有独立统计主题，生态性质由群落环境指标决定。发布范围是状态指标。无管理措施导致变化、经营优化或造林成效可独立归因。",
+      "underlying_file_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "ONS_TIMBER_WOODFUEL_ACCOUNTING_2024",
+      "source_ids": [
+        "ONS_WOODLAND_NATURAL_CAPITAL_2024"
+      ],
+      "edition": "ONS 2024 woodland natural capital accounts",
+      "role": "provisioning_service_valuation",
+      "a_scope_candidates": [],
+      "e_scope_candidates": [],
+      "notes": "同一公报另有木材和木质燃料价值统计。价值估计可作为经营参见，未核独立原木产出文件。总体木地价值不能替代林场产量及生态状态。",
+      "underlying_file_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "FR2025_CARBON_STOCK_SEQUESTRATION",
+      "source_ids": [
+        "FORESTRY2025_ROOT",
+        "FORESTRY2025_CARBON"
+      ],
+      "edition": "Forestry Statistics 2025 chapter 4",
+      "role": "carbon_accounting_reference_components",
+      "a_scope_candidates": [],
+      "e_scope_candidates": [],
+      "notes": "库存和固碳分别列名，统计汇编已指向早先来源。适用的是条件性生态与气候核算的参见，尚未逐分量证成自然生态通量、原木产量或经营绩效。",
+      "underlying_file_version": null,
+      "asset_payload_verified": false
+    },
+    {
+      "id": "FR2025_CARBON_CODE_TOPIC",
+      "source_ids": [
+        "FORESTRY2025_ROOT",
+        "FORESTRY2025_CARBON"
+      ],
+      "edition": "Forestry Statistics 2025 chapter 4",
+      "role": "programme_reporting_topic",
+      "a_scope_candidates": [],
+      "e_scope_candidates": [],
+      "notes": "同一章列出 Woodland Carbon Code 内容。计划主题仅作归属分辨，未核登记级数据、实际生态效果或任何操作。",
+      "underlying_file_version": null,
+      "asset_payload_verified": false
+    }
+  ],
+  "earlier_cases": [
+    {
+      "batch": 41,
+      "id": "FORESTRY_2025_ROUNDWOOD_COMPONENT",
+      "role": "direct_roundwood_output",
+      "paths": [
+        "A08",
+        "E04"
+      ],
+      "second_level_alignment": [
+        "A08.08",
+        "E04.03"
+      ],
+      "limit": "原木供给为已证生产口径，原表尚未取得。"
+    },
+    {
+      "batch": 7,
+      "id": "S17-FAO-FRA-2025-DESIGNATED-PRODUCTION",
+      "role": "declared_production_use",
+      "paths": [
+        "A08.08.02",
+        "E04.03.03.01"
+      ],
+      "limit": "指定用途只证明经营目标而非产量或成效。"
+    },
+    {
+      "batch": 44,
+      "id": "FOREST_BIRD_ECOLOGICAL_CONFIGURATION_2018",
+      "role": "observational_landscape_association",
+      "paths": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ],
+      "limit": "配置与自然鸟类生态关系，未获得观察级记录或证明经营优化。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FIELD_ECOLOGICAL_CONDITION_IN_MANAGED_FOREST",
+      "role": "eco_condition",
+      "fixed": true,
+      "expected": "A06_E02_ecological_scope"
+    },
+    {
+      "id": "LANDSCAPE_RELATION_IN_SAME_FOREST",
+      "role": "eco_landscape",
+      "fixed": true,
+      "expected": "row98_separate_scope"
+    },
+    {
+      "id": "TIMBER_SUPPLY_CHAIN_PRODUCTION_COMPONENT",
+      "role": "timber_output",
+      "fixed": true,
+      "expected": "A08_E04_forest_production"
+    },
+    {
+      "id": "LAND_DESIGNATED_FOR_PRODUCTION_ONLY",
+      "role": "designation",
+      "fixed": true,
+      "expected": "management_context_without_realized_result"
+    },
+    {
+      "id": "STANDING_STOCK_NO_BOUND_GOAL",
+      "role": "carbon_stock",
+      "fixed": true,
+      "expected": "hold_process_and_production_claims"
+    },
+    {
+      "id": "CARBON_PLAN_REGISTER_ONLY",
+      "role": "designation",
+      "fixed": true,
+      "expected": "management_context_without_realized_result"
+    },
+    {
+      "id": "MONETARY_WOODLAND_PROVISION",
+      "role": "monetary",
+      "fixed": true,
+      "expected": "retain_service_valuation_role"
+    },
+    {
+      "id": "SAME_REPORT_COMPONENTS_NOT_LOCATED",
+      "role": "mixed",
+      "fixed": true,
+      "expected": "hold_primary_classification"
+    },
+    {
+      "id": "FORESTRY_KPI_LABEL_NO_RELEASE",
+      "role": "designation",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "unresolved": [
+    "未进行林地数据资产的独立版本、生态过程直接测量或管理效果归因核验。经营目标、管理状态和真实产出仍要分别举证。",
+    "未判定全部林草、园林、生理、草地及保护安排的层级范围。A08.08/E02.03 原始第2级开放项继续待验。",
+    "相关性、自然状态和管理计划登记不得直接转换为实际经营绩效。需有可定位组件、直接经营结果和与所称措施匹配的证据。"
+  ]
+}

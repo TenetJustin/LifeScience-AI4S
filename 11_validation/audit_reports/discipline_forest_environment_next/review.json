@@ -1,0 +1,69 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "candidate_version": "m1-draft.1",
+  "task": "14.02",
+  "status": "partial_forest_governance_condition_boundary",
+  "g2": "open",
+  "apply_to_tree": false,
+  "topic": "区别森林治理统计与独立结构观察",
+  "existing_ranges": [
+    {"index":201,"node":"A08.08.02","parent":"A08.08","role":"production_forest_context"},
+    {"index":567,"node":"E04.03.03.01","parent":"E04.03.03","role":"production_forest_context"},
+    {"index":107,"node":"A06.04","parent":"A06","role":"ecosystem_environment_context"},
+    {"index":457,"node":"E02.03.01","parent":"E02.03","role":"ecosystem_environment_context"}
+  ],
+  "preserved_project_pair": {"row":171,"index":170,"a":"A08.08.02","e":"E04.03.03.01","candidate_state":"phase03_conditional_carried"},
+  "scope_axis": {
+    "criterion":"先确定实际发布物记录的主要对象和观测或汇总单位，再决定管理与生态、生产的邻接入口。",
+    "plan_and_certification":"有长期管理计划的森林占比及认证面积反映治理覆盖或规范状态。发布计划、保护标签或认证不能直接证明森林结构、生态变化或管理成效。",
+    "condition_observation":"植被结构是独立观测对象；范围要能定位至实际发布及已证林型。任意陆域植被结构发行不能单凭数据名确认其森林子集或天然林条件。",
+    "production":"只有明确直接交付林木生长、生产用途或相关生产结果时，再复核既有林业生产范围。治理及环境记录均不得因含森林字样直接归并。",
+    "joint_scope":"如果确有治理和生态两个实质主要结果，按可独立定位的交付分开；无法证实主次或组件边界时保留竞争。"
+  },
+  "public_cases":[
+    {
+      "id":"UNSD_15_2_1_DEFINITION",
+      "receipt":"UNSD-1521",
+      "identity":"SDG 15.2.1 Progress towards sustainable forest management / metadata updated 2026-03-27",
+      "role":"management_and_certification_indicators",
+      "located":true,
+      "expected":"governance_coverage_context",
+      "direct_scope":"第 1 页分别列出管理计划覆盖比率、认证面积、森林面积变动率及地上生物量。 第 5、6 页证实计划指标聚焦长期管理计划覆盖，各国按范围报送。",
+      "basis":"管理计划用森林面积比例，认证用面积，地上生物量及森林面积变动另有统计口径。官方指标定义是规范性和统计口径证据，本轮未核观测值或实际治理成效。"
+    },
+    {
+      "id":"NEON_VEGETATION_STRUCTURE_RELEASE_2025",
+      "receipt":"NEON-VEGETATION-R2025",
+      "identity":"Vegetation structure DP1.10098.001 / RELEASE-2025 / DOI 10.48443/653k-mf13",
+      "role":"direct_vegetation_structure",
+      "located":true,
+      "expected":"vegetation_observation_context",
+      "direct_scope":"原 DOI 登记支持陆域植物结构观测与固定发行，观测角色与管理计划统计分开。",
+      "basis":"具体森林子范围、天然状态以及可能的管理背景尚未证到。该题录不能推出所有观测都是天然林或任何管理效果。"
+    }
+  ],
+  "nonqualifying_alternative": {
+    "receipt":"USFS-REPORT-REGISTRY",
+    "publisher_endpoint":"USFS-REPORT-PUBLISHER",
+    "identity":"Forest Resources of the United States, 2017 / 10.2737/wo-gtr-97",
+    "disposition":"title_only_not_used_for_observation_scope",
+    "reason":"机构原页返回 403，登记能够识别报告，但所取元数据没有观察对象的详细摘要。"
+  },
+  "shadow_cases":[
+    {"id":"C01","role":"management_and_certification_indicators","located":true,"expected":"governance_coverage_context"},
+    {"id":"C02","role":"independent_certification_only","located":true,"expected":"governance_coverage_context"},
+    {"id":"C03","role":"direct_vegetation_structure","located":true,"expected":"vegetation_observation_context"},
+    {"id":"C04","role":"direct_natural_forest_condition","located":true,"natural_forest_scope_verified":false,"expected":"forest_scope_pending"},
+    {"id":"C05","role":"direct_natural_forest_condition","located":true,"natural_forest_scope_verified":true,"expected":"bounded_ecological_observation"},
+    {"id":"C06","role":"reported_biomass_aggregate","located":true,"expected":"biophysical_measure_distinct"},
+    {"id":"C07","role":"forest_production_result","located":true,"expected":"forestry_production_context"},
+    {"id":"C08","role":"mixed_direct_outputs","located":true,"expected":"competition_pending"},
+    {"id":"C09","role":"direct_vegetation_structure","located":false,"expected":"identity_pending"},
+    {"id":"C10","role":"management_or_habitat_term_only","located":true,"expected":"purpose_pending"}
+  ],
+  "remaining": [
+    "两项原证真实定位了不同交付角色。天然林子范围、结构变化及治理的科学有效性还需独立实证。",
+    "不因统计指标被纳入同一管理框架就设为同一分类、同一合并单位或双轨等价。",
+    "14.02 保持部分完成。未改共享、主控、正式映射或 G2。"
+  ]
+}

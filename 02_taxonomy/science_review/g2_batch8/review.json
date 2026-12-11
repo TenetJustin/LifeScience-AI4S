@@ -1,0 +1,112 @@
+{
+  "baseline": "397589817c8200f403ae444841b4043424b30d31",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S06",
+  "recommended_resolution": "resolve_age_eligibility_ambiguity_in_candidate_when_patch_applied",
+  "patch": "proposed_edits.json",
+  "scope_rules": [
+    "先确定实际发行范围及直接医学结果。年龄、性别、孕产等入组限制不赋予主要科学主题。生命阶段须实质限定疾病定义、机制、主要结果或照护问题才支持生命周期路径。",
+    "生殖健康和妇产专科可以构成独立主语，即使研究没有按年龄或生育阶段取样。E 生命周期支系的有效范围必须显式容纳这一部分。",
+    "年龄组专项分析若仍以通用器官病理和结局为主要结果，可与同源的总体研究同主归；题录证明明确年龄组目的时单设生命阶段参见。遇到两类结果同等且数据不可拆分则主归待证。",
+    "临床编码与 NIH 入组政策分别提供概念及设计依据。研究出版物、登记队列和附属子资产分别核验主结果，编码体系与科学数据类无自动等价关系。"
+  ],
+  "candidate_mappings": [
+    {"row": 111, "pair": ["A07.04.01", "E03.02.01.01"], "status": "conditional_same_scope"},
+    {"row": 121, "pair": ["A07.06.01", "E03.02.03.01"], "status": "conditional_same_scope"},
+    {"row": 122, "pair": ["A07.06.02", "E03.02.03.02"], "status": "conditional_same_scope"},
+    {"row": 123, "pair": ["A07.06.03", "E03.02.03.03"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S06-HAPO-PUBLISHED-OUTCOMES",
+      "kind": "primary_article_abstract",
+      "source_ids": ["HAPO_NLM", "CMS_ICD10CM"],
+      "principal": "reproductive_or_maternal",
+      "stage_role": "direct_scope",
+      "primary_paths": ["A07.06.01", "E03.02.03.01"],
+      "cross_references": [],
+      "result": "孕期葡萄糖暴露所对应的妊娠和出生结局是论文主要问题。胎儿生长和分娩相关结局依孕产阶段定义。该原文研究范围不能自动代表同名基因研究或整个 dbGaP 集合。"
+    },
+    {
+      "id": "S06-NEONATAL-PREMATURITY",
+      "kind": "primary_article_abstract",
+      "source_ids": ["NEONATE_CAP_NLM"],
+      "principal": "pediatric_or_neonatal",
+      "stage_role": "direct_scope",
+      "primary_paths": ["A07.06.02", "E03.02.03.02"],
+      "cross_references": [],
+      "result": "原论文直接研究早产儿特异的呼吸暂停及新生儿临床后果。早产和新生阶段共同定义临床范围，并非普通呼吸病例经年龄筛选。未由题录推定数据集版本。"
+    },
+    {
+      "id": "S06-SPRINTT-MOBILITY",
+      "kind": "primary_article_abstract",
+      "source_ids": ["SPRINTT_EXACT_NLM"],
+      "principal": "geriatrics",
+      "stage_role": "direct_scope",
+      "primary_paths": ["A07.06.03", "E03.02.03.03"],
+      "cross_references": [],
+      "result": "独立研究聚焦伴衰弱及肌少症的老年人的活动障碍。受审摘要的主要结果反映特定老年功能综合征和照护问题，明确超出年龄资格。SPRINTT 与 SPRINT 为不同研究。"
+    },
+    {
+      "id": "S06-SPRINT-STUDY",
+      "kind": "trial_registration_primary_scope",
+      "source_ids": ["SPRINT_CT_GOV", "SPRINT_BIOLINCC", "NIH_AGE_POLICY"],
+      "principal": "cardiovascular",
+      "stage_role": "eligibility_only",
+      "primary_paths": ["A07.04.01", "E03.02.01.01"],
+      "cross_references": [],
+      "result": "NCT01206062 注册的最低年龄为 50 岁，主要终点是一般心脑血管事件复合结果。本案例只判试验主问题；BioLINCC HLB02021925a 当前注明包含另外的 MIND、MRI 与附属数据，各组件未整体判成心血管或老年类。"
+    },
+    {
+      "id": "S06-SPRINT-AGE-75-PAPER",
+      "kind": "primary_article_abstract",
+      "source_ids": ["SPRINT_75PLUS_NLM", "SPRINT_CT_GOV"],
+      "principal": "cardiovascular",
+      "stage_role": "explicit_stage_target_generic_organ_outcome",
+      "primary_paths": ["A07.04.01", "E03.02.01.01"],
+      "cross_references": [
+        {"pair": ["A07.06.03", "E03.02.03.03"], "relation": "age_specific_clinical_question", "basis": "独立出版明确回答 75 岁及以上人群的临床问题，主要交付仍是通用心血管复合结局。"}
+      ],
+      "result": "年龄组是独立论文的明确适用问题。按所审摘要的主要复合结果，心血管维持首选，老年医学参见。未从该论文推断可单独获取的数据切片。"
+    },
+    {
+      "id": "S06-HAPO-REGISTERED-RELEASE",
+      "kind": "controlled_release_metadata",
+      "source_ids": ["HAPO_DBGAP"],
+      "principal": "unbound_release",
+      "stage_role": "unbound",
+      "primary_paths": [],
+      "cross_references": [],
+      "result": "dbGaP phs000096.v4.p1 明确为 HAPO Maternal Glycemia and Birthweight GEI Study，公开说明包含表型及分子集合并要求授权访问。未取得层级文件，原出版的妇产范围不向全数据集合迁移。"
+    },
+    {
+      "id": "S06-REPRODUCTIVE-NONSTAGE-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "principal": "reproductive_or_maternal",
+      "stage_role": "direct_scope",
+      "primary_paths": ["A07.06.01", "E03.02.03.01"],
+      "cross_references": [],
+      "result": "直接研究人类生殖临床问题的独立资产没有年龄或生命阶段特异限制，仍在生殖与妇产支系。"
+    },
+    {
+      "id": "S06-COEQUAL-NONSPLITTABLE-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "principal": "unbound_release",
+      "stage_role": "coequal",
+      "primary_paths": [],
+      "cross_references": [],
+      "result": "交付同时同等评价阶段特异的功能综合征和器官疾病结果，无法可靠拆出之前没有依据指定每轨主归。"
+    }
+  ],
+  "unresolved": [
+    "BioLINCC 或 dbGaP 数据模块的具体版本、权限、数据字段与再分发条款须逐个核实。",
+    "拟议前后值待主线评审和应用，其他老年、妇产或专病重叠不凭上述有限案例外推为正式等价。",
+    "本批按原始候选映射保留关系和人工审查状态，未改变根目录项目任务或 G2。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

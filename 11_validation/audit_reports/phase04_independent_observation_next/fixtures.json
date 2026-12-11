@@ -1,0 +1,132 @@
+[
+  {
+    "id": "reference_version_identity",
+    "claim": "study_input",
+    "value": "ERD2016",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "catalog_as_frozen_erd",
+    "claim": "study_input",
+    "value": "eBird Status & Trends v2025",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "heldout_not_all_checklists",
+    "claim": "heldout",
+    "value": [
+      "0.10",
+      25
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "full_sample_treated_as_validation",
+    "claim": "heldout",
+    "value": [
+      "1.00",
+      25
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "area_occ_score",
+    "claim": "internal_auc",
+    "value": [
+      "aoo",
+      "0.82",
+      "study extent"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "restricted_occurrence_score",
+    "claim": "internal_auc",
+    "value": [
+      "occurrence",
+      "0.72",
+      "within predicted occupied domain"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "roc_scope_swapped",
+    "claim": "internal_auc",
+    "value": [
+      "occurrence",
+      "0.82",
+      "study extent"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "site_group_replay",
+    "claim": "site_group_disjoint",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "week_member_count",
+    "claim": "exact_week_n",
+    "value": 1170000,
+    "expected": "unverified"
+  },
+  {
+    "id": "standardized_breeding_trend",
+    "claim": "external_trend",
+    "value": [
+      "breeding",
+      2007,
+      2016,
+      "−1.26"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "nonbreeding_trend_as_comparator",
+    "claim": "external_trend",
+    "value": [
+      "nonbreeding",
+      2007,
+      2016,
+      "−1.26"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "bbs_historical_cutoff",
+    "claim": "historical_edition",
+    "value": "2.07. 2017",
+    "expected": "unresolved_metadata"
+  },
+  {
+    "id": "bbs_current_observation",
+    "claim": "current_archive",
+    "value": [
+      "observed",
+      "10.5066/p14snuv4"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "bbs_derived_archive_as_count",
+    "claim": "current_archive",
+    "value": [
+      "observed",
+      "10.5066/p13nu2pr"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "current_archive_as_fink_member_data",
+    "claim": "current_archive_as_paper_input",
+    "value": true,
+    "expected": "unsupported_scope"
+  },
+  {
+    "id": "statistical_similarity_as_independent_members",
+    "claim": "member_overlap",
+    "value": true,
+    "expected": "unverified"
+  }
+]

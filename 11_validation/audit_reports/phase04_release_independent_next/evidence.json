@@ -1,0 +1,139 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "task": "04.13",
+  "sources": [
+    {
+      "id": "original",
+      "url": "https://bg.copernicus.org/articles/17/1343/2020/",
+      "status": 200,
+      "observed_at": "2026-12-11T08:45:13+08:00",
+      "bytes": 396872,
+      "sha256": "7a77dc0e711373829457406a3ecaa73c7d0ac92e5265dc087c0fe2bdbd8f7b10",
+      "cache_name": "phase04_release_fluxcom_paper.html"
+    },
+    {
+      "id": "original_registry",
+      "url": "https://api.crossref.org/works/10.5194/bg-17-1343-2020",
+      "status": 200,
+      "observed_at": "2026-12-11T08:45:13+08:00",
+      "bytes": 51594,
+      "sha256": "1ebc145997d30dcd89b7ba88a074dec3a0a1ad45724fc6957541506d1beb5480",
+      "cache_name": "phase04_release_fluxcom_crossref.json"
+    },
+    {
+      "id": "training_publication",
+      "url": "https://bg.copernicus.org/articles/13/4291/2016/",
+      "status": 200,
+      "observed_at": "2026-12-11T08:45:37+08:00",
+      "bytes": 171323,
+      "sha256": "e9d21d6eddba332d1384906805c36416db4f64e8f45a810de0dcddac120210f9",
+      "cache_name": "phase04_release_fluxcom_tramontana.html"
+    },
+    {
+      "id": "later_comparison",
+      "url": "https://bg.copernicus.org/articles/22/555/2025/",
+      "status": 200,
+      "observed_at": "2026-12-11T08:45:38+08:00",
+      "bytes": 373684,
+      "sha256": "2b25f7ab3af1c041047f5b94e0a5e28421fdfbd9f7749a0ad3304f6455ef6b49",
+      "cache_name": "phase04_release_fluxcom_followup.html"
+    },
+    {
+      "id": "later_registry",
+      "url": "https://api.crossref.org/works/10.5194/bg-22-555-2025",
+      "status": 200,
+      "observed_at": "2026-12-11T08:46:02+08:00",
+      "bytes": 57585,
+      "sha256": "4d399d609147035b2a54dbcd42bcac18cd6374334c4ae2965f83cd32c8111e26",
+      "cache_name": "phase04_release_fluxcom_followup_registry.json"
+    },
+    {
+      "id": "publisher_data_portal",
+      "url": "https://www.bgc-jena.mpg.de/geodb/projects/Home.php",
+      "status": 503,
+      "observed_at": "2026-12-11T08:46:08+08:00",
+      "bytes": 91,
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "cache_name": "phase04_release_fluxcom_portal.html"
+    },
+    {
+      "id": "project_page",
+      "url": "https://www.fluxcom.org/",
+      "status": 503,
+      "observed_at": "2026-12-11T08:46:43+08:00",
+      "bytes": 91,
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "cache_name": "phase04_release_fluxcom_project.html"
+    }
+  ],
+  "article": {
+    "doi": "10.5194/bg-17-1343-2020",
+    "date": "2020-03-16",
+    "volume": "17",
+    "pages": "1343-1365",
+    "preprint": "10.5194/bg-2019-368"
+  },
+  "training_publication": {
+    "doi": "10.5194/bg-13-4291-2016",
+    "site_level_cv": true,
+    "member_files_verified": false,
+    "season_and_across_site_r2_above": "0.7",
+    "eight_day_anomaly_r2_below": "0.5"
+  },
+  "controls": {
+    "ec": "local eddy covariance flux measurement-derived estimate",
+    "sif": "satellite fluorescence retrieval, proxy for seasonal GPP variability",
+    "inversion": "atmospheric model-derived land carbon exchange estimate, with broader flux boundary than NEE",
+    "dgvm": "dynamic global vegetation model output comparator"
+  },
+  "published_results": {
+    "seasonal_gpp": {
+      "reference": "GOME-2 SIF",
+      "unit": "monthly seasonal cycle, mean over matched pixels",
+      "period": [
+        2008,
+        2010
+      ],
+      "harmonized_grid_degrees": 1,
+      "r2_approx": "0.75",
+      "dgvm_r2_approx": "0.6",
+      "gpp_absolute_truth": false,
+      "sif_iav_conclusive": false
+    },
+    "annual_anomalies": {
+      "reference": "atmospheric inversion",
+      "predictor_setup": "RS + METEO",
+      "period": [
+        2001,
+        2010
+      ],
+      "r2": "0.87",
+      "agrees_in_magnitude": false
+    }
+  },
+  "followup": {
+    "doi": "10.5194/bg-22-555-2025",
+    "date": "2025-01-30",
+    "comparison_window": [
+      2009,
+      2018
+    ],
+    "input_product_version": "1",
+    "input_setup": "RS_V006",
+    "input_flux": "NEE",
+    "additional_estimation_input": "GFED fire CO2 emissions",
+    "comparison_derived_flux": "NBP estimate",
+    "reported_smaller_amplitude_and_earlier_emissions_drop": true,
+    "shared_author": "Martin Jung",
+    "unaffiliated_reproduction_verified": false,
+    "publisher_article_type": "Research article"
+  },
+  "archive": {
+    "reported_registration_required": true,
+    "article_file_id": "260",
+    "article_monthly_license": "CC BY 4.0",
+    "site_access_obstacle": "503 proxy message: upstream connection timeout",
+    "release_downloaded": false,
+    "actual_file_manifest_verified": false
+  }
+}

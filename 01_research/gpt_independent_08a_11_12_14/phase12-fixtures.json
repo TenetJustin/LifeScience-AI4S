@@ -1,0 +1,416 @@
+{
+  "scope": "synthetic_plant_phenotyping_only",
+  "base": {
+    "rights": {
+      "decision": "allow",
+      "conditions_verified": true,
+      "decision_evidence": "synthetic-rights-example"
+    },
+    "group_fields": [
+      "acquisition_group"
+    ],
+    "time_tolerance_s": 300,
+    "records": [
+      {
+        "id": "train-rgb",
+        "specimen": "plant-a",
+        "scope": "plant",
+        "split": "train",
+        "modality": "rgb",
+        "acquisition_group": "plant-a",
+        "acquired_at": "2026-01-01T10:00:00Z",
+        "available_at": "2026-01-01T10:00:10Z",
+        "frame": "image-coordinates-v1",
+        "sha256": "6dbc2f917c70852f3f8aae405a056e9e0c7f8f3d18577cad4a9b12321901bb20"
+      },
+      {
+        "id": "train-trait",
+        "specimen": "plant-a",
+        "scope": "plant",
+        "split": "train",
+        "modality": "trait",
+        "acquisition_group": "plant-a",
+        "acquired_at": "2026-01-01T10:03:00Z",
+        "available_at": "2026-01-01T10:03:10Z",
+        "frame": "plant-coordinates-v1",
+        "sha256": "da1abe01afaa593819213f7c577a415a9722c3fc618dd607f8d227377c8a6f55"
+      },
+      {
+        "id": "val-rgb",
+        "specimen": "plant-b",
+        "scope": "plant",
+        "split": "validation",
+        "modality": "rgb",
+        "acquisition_group": "plant-b",
+        "acquired_at": "2026-01-02T10:00:00Z",
+        "available_at": "2026-01-02T10:00:10Z",
+        "frame": "image-coordinates-v1",
+        "sha256": "ea2fae9a713bade986ba0a9416c660e7c9be18bfc225d89b47b61c4a5c152e92"
+      },
+      {
+        "id": "test-rgb",
+        "specimen": "plant-c",
+        "scope": "plant",
+        "split": "test",
+        "modality": "rgb",
+        "acquisition_group": "plant-c",
+        "acquired_at": "2026-01-03T10:00:00Z",
+        "available_at": "2026-01-03T10:00:10Z",
+        "frame": "image-coordinates-v1",
+        "sha256": "77ec2d9571bc740e2c38ffa5c453df5da12fbe768d62d10911f801d575fbc941"
+      },
+      {
+        "id": "test-trait",
+        "specimen": "plant-c",
+        "scope": "plant",
+        "split": "test",
+        "modality": "trait",
+        "acquisition_group": "plant-c",
+        "acquired_at": "2026-01-03T10:02:00Z",
+        "available_at": "2026-01-03T10:02:10Z",
+        "frame": "plant-coordinates-v1",
+        "sha256": "3c13d78feb5869d25ea31446e024cd029ed1a7402b71fda89c96f104ec1ed2ea"
+      },
+      {
+        "id": "train-crop",
+        "specimen": "plant-a",
+        "scope": "plant",
+        "split": "train",
+        "modality": "rgb",
+        "acquisition_group": "plant-a",
+        "acquired_at": "2026-01-01T10:00:00Z",
+        "available_at": "2026-01-01T10:00:10Z",
+        "frame": "image-coordinates-v1",
+        "sha256": "5c6c7dadb14cd966ea271f8b59c07c52686eae1412a50ddd25d49b22ae143ba0"
+      }
+    ],
+    "connected_pairs": [
+      [
+        "train-rgb",
+        "train-crop"
+      ]
+    ],
+    "alignments": [
+      {
+        "left": "train-rgb",
+        "right": "train-trait",
+        "key_evidence": "fixture-link-a",
+        "transform_version": "demo-v1"
+      },
+      {
+        "left": "test-rgb",
+        "right": "test-trait",
+        "key_evidence": "fixture-link-c",
+        "transform_version": "demo-v1"
+      }
+    ],
+    "fitted_steps": [
+      {
+        "id": "normalize",
+        "fit_ids": [
+          "train-rgb",
+          "train-crop"
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "as_of": "2026-01-03T10:01:00Z",
+        "feature_ids": [
+          "test-rgb"
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "T01-T02-T04-T05-base",
+      "expected_errors": [],
+      "replacements": []
+    },
+    {
+      "id": "T01-condition-pending",
+      "expected_errors": [
+        "use_not_authorized"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "rights",
+            "conditions_verified"
+          ],
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "T01-rights-conflict",
+      "expected_errors": [
+        "use_not_authorized"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "rights",
+            "decision"
+          ],
+          "value": "conflict"
+        }
+      ]
+    },
+    {
+      "id": "T01-conditional-without-resignoff",
+      "expected_errors": [
+        "use_not_authorized"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "rights",
+            "decision"
+          ],
+          "value": "conditional"
+        }
+      ]
+    },
+    {
+      "id": "T01-no-rights-evidence",
+      "expected_errors": [
+        "missing_rights_evidence"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "rights",
+            "decision_evidence"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "T02-shared-group",
+      "expected_errors": [
+        "group_cross_split"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            2,
+            "acquisition_group"
+          ],
+          "value": "plant-a"
+        }
+      ]
+    },
+    {
+      "id": "T02-cross-split-hash",
+      "expected_errors": [
+        "exact_duplicate_cross_split"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            2,
+            "sha256"
+          ],
+          "value": "6dbc2f917c70852f3f8aae405a056e9e0c7f8f3d18577cad4a9b12321901bb20"
+        }
+      ]
+    },
+    {
+      "id": "T02-cross-split-derivative",
+      "expected_errors": [
+        "group_cross_split",
+        "lineage_cross_split"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            5,
+            "split"
+          ],
+          "value": "validation"
+        },
+        {
+          "path": [
+            "fitted_steps",
+            0,
+            "fit_ids"
+          ],
+          "value": [
+            "train-rgb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02-missing-group-key",
+      "expected_errors": [
+        "missing_group_key"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            2,
+            "acquisition_group"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "T04-test-fitted",
+      "expected_errors": [
+        "fit_outside_train"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "fitted_steps",
+            0,
+            "fit_ids"
+          ],
+          "value": [
+            "train-rgb",
+            "test-rgb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T04-future-feature",
+      "expected_errors": [
+        "future_feature"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "queries",
+            0,
+            "feature_ids"
+          ],
+          "value": [
+            "test-rgb",
+            "test-trait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05-scope-mismatch",
+      "expected_errors": [
+        "specimen_scope_mismatch"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            4,
+            "scope"
+          ],
+          "value": "plot"
+        }
+      ]
+    },
+    {
+      "id": "T05-no-transform",
+      "expected_errors": [
+        "missing_transform_version"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "alignments",
+            1,
+            "transform_version"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "T05-outside-window",
+      "expected_errors": [
+        "alignment_time_exceeded"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            4,
+            "acquired_at"
+          ],
+          "value": "2026-01-03T10:05:01Z"
+        }
+      ]
+    },
+    {
+      "id": "T05-at-window-boundary",
+      "expected_errors": [],
+      "replacements": [
+        {
+          "path": [
+            "records",
+            4,
+            "acquired_at"
+          ],
+          "value": "2026-01-03T10:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "T05-without-key-evidence",
+      "expected_errors": [
+        "missing_alignment_key"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "alignments",
+            0,
+            "key_evidence"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "T05-competing-one-to-one",
+      "expected_errors": [
+        "one_to_one_violation"
+      ],
+      "replacements": [
+        {
+          "path": [
+            "alignments"
+          ],
+          "value": [
+            {
+              "left": "train-rgb",
+              "right": "train-trait",
+              "key_evidence": "fixture-link-a",
+              "transform_version": "demo-v1"
+            },
+            {
+              "left": "test-rgb",
+              "right": "test-trait",
+              "key_evidence": "fixture-link-c",
+              "transform_version": "demo-v1"
+            },
+            {
+              "left": "train-rgb",
+              "right": "train-trait",
+              "key_evidence": "fixture-link-a",
+              "transform_version": "demo-v1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

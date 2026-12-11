@@ -1,0 +1,128 @@
+{
+  "source_receipts": 3,
+  "synthetic_checks": 17,
+  "results": {
+    "missing_field": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "missing_field"
+      }
+    ],
+    "zero_is_valid": [],
+    "explicit_null": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "null_explicit"
+      }
+    ],
+    "unknown_and_inapplicable": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "unknown_value"
+      },
+      {
+        "row": 2,
+        "field": "cover",
+        "code": "not_applicable"
+      }
+    ],
+    "empty_token": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "empty_token"
+      }
+    ],
+    "unknown_free_text": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "invalid_numeric"
+      }
+    ],
+    "nonfinite_literal": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "nonfinite_numeric"
+      }
+    ],
+    "missing_unit": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "unit_missing_or_mismatch"
+      }
+    ],
+    "wrong_unit_no_range_inference": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "unit_missing_or_mismatch"
+      }
+    ],
+    "range_outlier_for_review": [
+      {
+        "row": 1,
+        "field": "cover",
+        "code": "outside_declared_review_range"
+      }
+    ],
+    "range_inclusive_endpoints": [],
+    "duplicate_rows": [
+      {
+        "row": 1,
+        "field": "observational_key",
+        "code": "same_row_repeated_in_key_scope"
+      },
+      {
+        "row": 2,
+        "field": "observational_key",
+        "code": "same_row_repeated_in_key_scope"
+      }
+    ],
+    "duplicate_key_conflict": [
+      {
+        "row": 1,
+        "field": "observational_key",
+        "code": "same_key_conflicting_rows"
+      },
+      {
+        "row": 2,
+        "field": "observational_key",
+        "code": "same_key_conflicting_rows"
+      }
+    ],
+    "same_measured_value_new_replicate": [],
+    "same_measured_value_new_visit": [],
+    "missing_keys_do_not_alias": [
+      {
+        "row": 1,
+        "field": "observational_key",
+        "code": "key_incomplete"
+      },
+      {
+        "row": 2,
+        "field": "observational_key",
+        "code": "key_incomplete"
+      }
+    ],
+    "declared_unknown_key_does_not_alias": [
+      {
+        "row": 1,
+        "field": "observational_key",
+        "code": "key_incomplete"
+      },
+      {
+        "row": 2,
+        "field": "observational_key",
+        "code": "key_incomplete"
+      }
+    ]
+  },
+  "source_rows_edited": 0,
+  "real_assets_read": 0
+}

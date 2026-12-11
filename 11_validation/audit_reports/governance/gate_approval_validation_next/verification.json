@@ -1,0 +1,195 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "tracker_sha256": "75e35477ab80c1d024245faffe1860677e29f069686cffc503ff1f54ed69e128",
+  "historical_checkpoint_sha256": "2ef4a0dea9fae970776a58369cb65e70e2b23ff44883a8bfaa637434687875b1",
+  "historical_checker_sha256": "5efa7e5a557398e6f96c12cb24e0bb356d82901463551caa69f5586f3ee03684",
+  "candidate_checker_sha256": "4384dffa556439d27da5a76eb57180789044c51428e39f53bc557acab482743e",
+  "current_gate_states": {
+    "G1": "passed_dual_track",
+    "G2": "open",
+    "G3": "open",
+    "G4": "open",
+    "G5": "open"
+  },
+  "fixtures_passed": 16,
+  "fixtures": [
+    {
+      "case": "open_baseline",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    },
+    {
+      "case": "bounded_preparation",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    },
+    {
+      "case": "formal_09_before_approval",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "Formal Phase 09/10 completion requires G3 approval"
+      }
+    },
+    {
+      "case": "formal_10_before_approval",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "Formal Phase 09/10 completion requires G3 approval"
+      }
+    },
+    {
+      "case": "external_submission_before_g5",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "Final external submission requires G5 approval"
+      }
+    },
+    {
+      "case": "unrecorded_g2",
+      "historical": {
+        "passed": true,
+        "task_count": 256
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G2 checkpoint differs from tracker"
+      }
+    },
+    {
+      "case": "untethered_g3",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 approval requires its predecessor"
+      }
+    },
+    {
+      "case": "recorded_g3",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    },
+    {
+      "case": "g3_unmet_risk",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 has unresolved acceptance conditions"
+      }
+    },
+    {
+      "case": "g3_wrong_public_decision",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 approval has no matching DECISIONS.md status"
+      }
+    },
+    {
+      "case": "g3_missing_science_file",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "Missing or external artifact: synthetic/G3-science.md"
+      }
+    },
+    {
+      "case": "g3_wrong_edition",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 lacks a versioned approval record"
+      }
+    },
+    {
+      "case": "g3_duplicate_decision",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "Duplicate approval decision identifier"
+      }
+    },
+    {
+      "case": "g3_divergent_checkpoint",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 checkpoint differs from tracker"
+      }
+    },
+    {
+      "case": "g3_missing_evidence_kind",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": false,
+        "diagnostic": "G3 approval lacks provenance_and_risk evidence"
+      }
+    },
+    {
+      "case": "g5_record_with_predecessors",
+      "historical": {
+        "passed": false,
+        "diagnostic": "Invalid research or data-resource gate state"
+      },
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    }
+  ],
+  "records_real_approval": false,
+  "authorizes_external_submission": false
+}

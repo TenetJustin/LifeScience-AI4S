@@ -1,0 +1,214 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "g2": "open",
+  "tree_path": "02_taxonomy/m1/candidate_nodes.json",
+  "pinned_nodes": {
+    "A08.04": {
+      "parent": "A08",
+      "scope_sha256": "c2e108bfe08d8e6b5320b3744bbba630d712670e4a19e4cb1cfebfc63e3d086c"
+    },
+    "A08.04.01": {
+      "parent": "A08.04",
+      "scope_sha256": "0571c1190a26091dbcea971f20942e8e1db4d684f5f48533bd650a22be0e703b"
+    },
+    "A08.04.02": {
+      "parent": "A08.04",
+      "scope_sha256": "113999d9592b1c02d58e925105458728c998f7be4edc626405334ae5f8407c52"
+    },
+    "A08.04.03": {
+      "parent": "A08.04",
+      "scope_sha256": "f850f35aebc1a1ea9363f4c544fa99ad8f96aae12b61e1c2efe8b04b387820a5"
+    },
+    "A08.05.03": {
+      "parent": "A08.05",
+      "scope_sha256": "72469c1f39fb8488a71fa6b1d05b39cfaa585152bac24f594de45a669f9dd355"
+    },
+    "A06.04.02": {
+      "parent": "A06.04",
+      "scope_sha256": "bbc6be28580c4126d9f4ca306d7f1a850bf7690613a2bde127e9a8b7c7bad420"
+    },
+    "E04.05": {
+      "parent": "E04",
+      "scope_sha256": "6a11527ecc28bab4affbebc17853239dd7fe62e0e07bc34fa53a52bc854d5a9c"
+    },
+    "E04.05.01": {
+      "parent": "E04.05",
+      "scope_sha256": "028f07401ab10b52251599d731dcebcbb662acd35938eb71a2cdbf3b339c62b1"
+    },
+    "E04.05.01.01": {
+      "parent": "E04.05.01",
+      "scope_sha256": "6c5a0545c2a71df6f9e8d09dc9554034fdb90b4593acbd6da79b4309c834b779"
+    },
+    "E04.05.01.02": {
+      "parent": "E04.05.01",
+      "scope_sha256": "22b16641df2d98858ab331ef5cca675ee41711936e57b0955674af98d658c09d"
+    },
+    "E04.05.02": {
+      "parent": "E04.05",
+      "scope_sha256": "acc691e91c0bcef722c410b1b66ebc68e6bc82e55f546d267a9066b9a23c7fd7"
+    },
+    "E04.03.01.02": {
+      "parent": "E04.03.01",
+      "scope_sha256": "f263b1248c81e9673c05e808ffac6bc34080f73edbe602490c71ee8f2fd9e42f"
+    },
+    "E02.03.01.02": {
+      "parent": "E02.03.01",
+      "scope_sha256": "cef0ca2d41c58d44ffcb8580e1da378f459bc53174007cae7b9196ecd6936a0a"
+    }
+  },
+  "upstream": {
+    "02_taxonomy/science_review/g2_batch55/review.json": "2f4863468308ce99336f07de182658e4853a4ed537e61997d57e0bf25375e5ea",
+    "11_validation/audit_reports/g2_asset_identity_batch51/verification.json": "e3f71b466f5af6cee94335fe65883a1d46936853b05ee971ddae1eac5a21ddf4"
+  },
+  "original_comparator": {
+    "publication_identifier": "EPA 841-R-22-004",
+    "publication_month": "2024-09",
+    "survey_period": "2018–19",
+    "source_ids": [
+      "EPA_NRSA_REPORT",
+      "EPA_NRSA_FINDINGS",
+      "EPA_NRSA_RELEASE_CATALOG",
+      "EPA_NRSA_PRIMARY_REPORT"
+    ],
+    "role": "ecosystem_condition_results_report",
+    "positive_evidence": [
+      "ambient stream habitat condition includes streambed sediment status",
+      "biological condition assessed using benthic macroinvertebrate abundance and diversity"
+    ],
+    "negative_scope": "本次核对的河床与底栖群落状态统计没有报告将生产系统变量和这些结果共同分析；其他章节和全出版物的全部范围未逐项核查。",
+    "near_candidates": [
+      "A06.04.02",
+      "E02.03.01.02"
+    ],
+    "formal_candidate_assignment": false,
+    "receiver_targets_disposition": "insufficient_evidence_for_animal_production_receiver_scope"
+  },
+  "previous_positive_scope_replay": [
+    {
+      "id": "WATER_CLARITY_PASTURE",
+      "scope": "land_cover_proxy_agricultural_result",
+      "supports_independent_animal_scope": false
+    },
+    {
+      "id": "MIXED_CATCHMENT_SEDIMENT",
+      "scope": "mixed_land_use_association_only",
+      "supports_independent_animal_scope": false
+    }
+  ],
+  "prior_usgs_counterexample": {
+    "doi": "10.5066/F7TB15V5",
+    "version": "2.0",
+    "role": "aggregated_water_use_estimate",
+    "scientific_receiver_result": false,
+    "classification": "resource_type_referral_only_pending_actual_scope",
+    "previous_receipt": "11_validation/audit_reports/g2_asset_identity_batch51/verification.json"
+  },
+  "sibling_scope_differences": {
+    "soil_water_state": [
+      "A08.04.01",
+      "E04.05.01.01"
+    ],
+    "production_performance": [
+      "A08.05.03",
+      "E04.03.01.02"
+    ],
+    "general_ecosystem_relations": [
+      "A06.04.02",
+      "E02.03.01.02"
+    ],
+    "A08.04.03": "围绕农业生产资源、持续性或管理策略的综合评价依原定义候选审查。单纯取用统计缺综合评价。",
+    "E04.05.02": "须具备聚焦生产系统优化的直接科学结果。不能按 A 轨宽度将资源估计直接纳入。"
+  },
+  "unapplied_clarifiers": [
+    {
+      "node": "A08.04.02",
+      "field": "candidate_inclusion",
+      "base_before": "生产语境下农田中生物与环境系统的联合过程。",
+      "batch55_after": "收录可定位的受体环境观测或基于明确观测的结果，并将生产类型或生产关联变量与该结果共同分析。环境状态、统计关联和因果结论分别记录。动物生产补充范围本批仅获地表水观测对照。",
+      "suggested_clarifier": "共同分析的生产变量须对应已说明的农业或动物生产研究问题，并可在出版物中定位到与受体结果的分析。仅有一般土地覆盖、项目名称、区域或产业背景时保留相关参见；明确代理或混合分析，不推定独立效应。"
+    },
+    {
+      "node": "E04.05.01.02",
+      "field": "candidate_inclusion",
+      "base_before": "生产语境下农田中生物与环境系统的联合过程。",
+      "batch55_after": "收录可定位的受体环境观测或基于明确观测的结果，并将生产类型或生产关联变量与该结果共同分析。环境状态、统计关联和因果结论分别记录。动物生产补充范围本批仅获地表水观测对照。",
+      "suggested_clarifier": "共同分析的生产变量须对应已说明的农业或动物生产研究问题，并可在出版物中定位到与受体结果的分析。仅有一般土地覆盖、项目名称、区域或产业背景时保留相关参见；明确代理或混合分析，不推定独立效应。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "stated_primary_aim",
+      "primary": "receiver",
+      "aim": "animal_production",
+      "link": "joint",
+      "expected": "review_receiving_environment_scope"
+    },
+    {
+      "id": "actual_relation_association_only",
+      "primary": "receiver",
+      "aim": "agricultural_production",
+      "link": "association",
+      "expected": "review_receiving_environment_scope"
+    },
+    {
+      "id": "pasture_as_context",
+      "primary": "receiver",
+      "aim": "general_environment",
+      "link": "landcover_group",
+      "expected": "review_general_ecosystem"
+    },
+    {
+      "id": "ambient_water_no_stated_question",
+      "primary": "receiver",
+      "aim": "unknown",
+      "link": "none",
+      "expected": "hold_receiver_attribution"
+    },
+    {
+      "id": "mixed_aim_only",
+      "primary": "receiver",
+      "aim": "animal_production",
+      "link": "mixed_proxy_unresolved",
+      "expected": "hold_receiver_attribution"
+    },
+    {
+      "id": "no_environmental_endpoint",
+      "primary": "water_use_estimate",
+      "aim": "production_scope",
+      "link": "none",
+      "expected": "resource_referral_only"
+    },
+    {
+      "id": "managed_local_water_state",
+      "primary": "on_farm_water_status",
+      "aim": "agricultural_production",
+      "link": "none",
+      "expected": "review_farm_resource_condition"
+    },
+    {
+      "id": "formal_management_with_no_optimization",
+      "primary": "management_evaluation",
+      "aim": "agricultural_production",
+      "link": "none",
+      "expected": "review_a_scope_e_optimizer_unproven"
+    },
+    {
+      "id": "animal_performance_endpoint",
+      "primary": "animal_performance",
+      "aim": "animal_production",
+      "link": "none",
+      "expected": "review_animal_performance"
+    }
+  ],
+  "unverified": [
+    "animal production specific positive release",
+    "soil and air extension",
+    "causal attribution",
+    "external authority equivalence"
+  ],
+  "candidate_fields_applied": 0,
+  "new_codes": 0,
+  "formal_node_closures": 0,
+  "payloads_fetched": 0,
+  "automatic_conversion": false
+}

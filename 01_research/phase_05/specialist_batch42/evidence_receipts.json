@@ -1,0 +1,109 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "capture_scope": "Authoritative source and research-method evidence only; no release of payload or formal type admission.",
+  "sources": [
+    {
+      "source_id": "NIST-SUCROSE-SPECTRAL-INDEX",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C57501",
+      "effective_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C57501",
+      "retrieved_at": "2026-12-10T19:37:09+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 17569,
+      "sha256": "ca309c8179f3a7158142a3ac41ce8d2b66ef068012ae98a3511555d842e1088d",
+      "extension": "html",
+      "edition": "NIST Chemistry WebBook SRD 69, sucrose spectral index, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "NMRML-EXAMPLES",
+      "url": "http://nmrml.org/examples/",
+      "effective_url": "http://nmrml.org/examples/",
+      "retrieved_at": "2026-12-10T19:37:09+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 10575,
+      "sha256": "688c041373b61f8dd5ca80bccac039edeb56f81572a9e6160809ec3cd31a667f",
+      "extension": "html",
+      "edition": "nmrML project's official Examples documentation, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BM-NMR-DATA-POLICY",
+      "url": "https://bmrb.io/metabolomics/data_policy.shtml",
+      "effective_url": "https://bmrb.io/metabolomics/data_policy.shtml",
+      "retrieved_at": "2026-12-10T19:37:09+00:00",
+      "status_code": 200,
+      "content_type": "text/html",
+      "bytes": 11842,
+      "sha256": "c5ca273d167ac76bb74278d4c536bf74ebb54ad4312df3888035f4b4abe02025",
+      "extension": "html",
+      "edition": "Biological Magnetic Resonance Data Bank, Metabolomics Data Policy, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "EMBL-METABOLIGHTS-ORIGINAL-SCOPE",
+      "url": "https://www.ebi.ac.uk/training/online/courses/metabolights-quick-tour/",
+      "effective_url": "https://www.ebi.ac.uk/training/online/courses/metabolights-quick-tour/",
+      "retrieved_at": "2026-12-10T19:38:56+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 98195,
+      "sha256": "b26efbadf0d17cda69a4bdb4d7d7ab5b537d2dd06d6e8c49c0df56a8a9f2498b",
+      "extension": "html",
+      "edition": "EMBL-EBI MetaboLights training resource, introductory scope, retrieved snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "NIST-SUCROSE-REFERENCE-INDEX",
+      "source_id": "NIST-SUCROSE-SPECTRAL-INDEX",
+      "locator": "Data available on this species, spectrum product links",
+      "nearby_text": "Mass spectrum (electron ionization)",
+      "verified_scope": "该条目实际提供参考谱类型的入口，没有由此确认实验研究的运行及其原始信号关联。"
+    },
+    {
+      "id": "NMRML-RAW-FORMAT-ROLE",
+      "source_id": "NMRML-EXAMPLES",
+      "locator": "Example 1, raw signal role",
+      "nearby_text": "It just contains the raw data (FID)",
+      "verified_scope": "原始记录和处理后记录是可区分的产品角色，未获取示例文件。"
+    },
+    {
+      "id": "NMRML-PROCESSED-FORMAT-ROLE",
+      "source_id": "NMRML-EXAMPLES",
+      "locator": "Example enumeration, Example 2",
+      "nearby_text": "processed 1R spectrum inclusion",
+      "verified_scope": "明确区分处理后谱与原始信号。"
+    },
+    {
+      "id": "NMRML-DEFINED-REFERENCE-EXAMPLE",
+      "source_id": "NMRML-EXAMPLES",
+      "locator": "Example 3, reference role",
+      "nearby_text": "This spectrum is a reference spectrum for a single substance",
+      "verified_scope": "一项单一化学参照物可发布已注释谱，但其用途和实验资产边界须分别审查。"
+    },
+    {
+      "id": "NMRML-REFERENCE-FID-LISTING",
+      "source_id": "NMRML-EXAMPLES",
+      "locator": "Example 3, existing file link label",
+      "nearby_text": "Download original FID",
+      "verified_scope": "仅证官方页面列原始信号链接，未访问文件，也不外推为本项目的真实代谢组研究样本来源。"
+    },
+    {
+      "id": "BMRB-SCOPE",
+      "source_id": "BM-NMR-DATA-POLICY",
+      "locator": "Metabolomics Data Policy, repository scope",
+      "nearby_text": "NMR spectroscopic data for small biomolecules of metabolic interest",
+      "verified_scope": "公开归档范围说明；不能替代对具体生物样本、运行和谱对象的确认证据。"
+    },
+    {
+      "id": "EMBL-METABOLIGHTS-ROLE",
+      "source_id": "EMBL-METABOLIGHTS-ORIGINAL-SCOPE",
+      "locator": "MetaboLights quick tour, introductory scope",
+      "nearby_text": "database for Metabolomics experiments and derived information",
+      "verified_scope": "权威资料区分实际代谢组实验与其派生信息。"
+    }
+  ]
+}

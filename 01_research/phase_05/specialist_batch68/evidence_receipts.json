@@ -1,0 +1,187 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "capture_scope": "Public official horticultural origin records only; no intervention, sequence or sample payload.",
+  "sources": [
+    {
+      "source_id": "CFIA-APPLE-GALAXY",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00000487e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00000487e.shtml",
+      "retrieved_at": "2026-12-10T21:55:05+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 27761,
+      "sha256": "62807d6eee534bb197cd2cf28d28d614c584a97e9c98b9b2b04ebfb748b4623c",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Galaxy application 95-469, certificate 2652, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CFIA-APPLE-RED-JONAPRINCE",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00001524e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00001524e.shtml",
+      "retrieved_at": "2026-12-10T21:55:06+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 21812,
+      "sha256": "96310d00afda6a92b56990feaea4079503425ed10d68b0edde96712ced31876d",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Red Jonaprince application 97-1137, certificate 5017, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CFIA-APPLE-ROSINETTE",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+      "retrieved_at": "2026-12-10T21:55:47+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 27459,
+      "sha256": "1a31960ba1c97b8936f4e35a4fdec4f184efa9cdbeb2017dd9ac3aa296fe8a88",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Rosinette application 12-7624, certificate 4863, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CFIA-BLUEBERRY-PERPETUA",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bl/app00009220e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bl/app00009220e.shtml",
+      "retrieved_at": "2026-12-10T21:55:47+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 23972,
+      "sha256": "1751fd44ccaa3299ea5e687d1aeb5daea5d87de71a23262c34c174d501fc30a8",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Perpetua application 13-7980, certificate 5880, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CFIA-PEAR-EARLY-GOLD",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/par/app00000488e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/par/app00000488e.shtml",
+      "retrieved_at": "2026-12-10T21:55:05+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 17906,
+      "sha256": "752e3e873aca7407d7a6067da9bec1d121f9daeb4ea80909a64f17a7e5adc926",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Early Gold application 95-471, withdrawn 2002-06-28, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B68-GALAXY-ORIGIN",
+      "source_id": "CFIA-APPLE-GALAXY",
+      "locator": "Variety Description, Origin & Breeding History, opening origin sentence",
+      "nearby_text": "'Galaxy' originated as a natural genetic mutation of the 'Tenroy' cultivar",
+      "verified_scope": "官方原文明确自然发生来源。登记的有方向来源边不表示双亲关系、机制、实验方案或与其他记录等价。"
+    },
+    {
+      "id": "B68-GALAXY-IDENTITY",
+      "source_id": "CFIA-APPLE-GALAXY",
+      "locator": "Registration header: Application Number and Certificate Number",
+      "nearby_text": "Application Number: 95-469",
+      "verified_scope": "同一 Galaxy 的申请和证书身份可回查。历史授予日与当前权利状态分别判断。"
+    },
+    {
+      "id": "B68-JONAPRINCE-ORIGIN",
+      "source_id": "CFIA-APPLE-RED-JONAPRINCE",
+      "locator": "Variety Description, Origin & Breeding History, recorded mutation source",
+      "nearby_text": "'Red Jonaprince' arose as a mutation of the variety, 'Jonagold'",
+      "verified_scope": "独立果树记录的变异来源对照。原文说变异来源，未凭登记推断具体发生机制或环境。"
+    },
+    {
+      "id": "B68-ROSINETTE-ORIGIN",
+      "source_id": "CFIA-APPLE-ROSINETTE",
+      "locator": "Variety Description, Origin & Breeding History, single documented source role",
+      "nearby_text": "the female parent 'NJ75' and an unknown male parent",
+      "verified_scope": "官方登记明确开放授粉与种子母本的单侧档案证据，父本未知。不能据此声称遗传实测。"
+    },
+    {
+      "id": "B68-ROSINETTE-IDENTITY",
+      "source_id": "CFIA-APPLE-ROSINETTE",
+      "locator": "Registration header: Application Number and Certificate Number",
+      "nearby_text": "Application Number: 12-7624",
+      "verified_scope": "登记后代在本注册簿中的标识可直接回查。"
+    },
+    {
+      "id": "B68-PERPETUA-ORIGIN",
+      "source_id": "CFIA-BLUEBERRY-PERPETUA",
+      "locator": "Variety Description, Origin & Breeding History, first source sentence",
+      "nearby_text": "'CVAC 45', as the female parent and an unknown male parent",
+      "verified_scope": "独立蓝莓个案在开放授粉记录中有明确母本名称，父本未定。未接触育种或操作细节。"
+    },
+    {
+      "id": "B68-PERPETUA-IDENTITY",
+      "source_id": "CFIA-BLUEBERRY-PERPETUA",
+      "locator": "Registration header: Application Number and Certificate Number",
+      "nearby_text": "Application Number: 13-7980",
+      "verified_scope": "该蓝莓品种档案按具体申请和证书身份独立于另一果树档案。"
+    },
+    {
+      "id": "B68-EARLY-GOLD-NEGATIVE",
+      "source_id": "CFIA-PEAR-EARLY-GOLD",
+      "locator": "Registration header: Date Withdrawn, no Origin & Breeding History section",
+      "nearby_text": "Date Withdrawn: 2002-06-28",
+      "verified_scope": "该页面可以查到登记身份和撤回状态，未披露可据以核母本的来源文字，不能填缺。"
+    }
+  ],
+  "document_records": [
+    {
+      "source_id": "CFIA-APPLE-GALAXY",
+      "demand_id": "DREQ-0387",
+      "denomination": "Galaxy",
+      "source_label": "Tenroy",
+      "relationship": "documented natural sport source",
+      "paternal_status": "not_applicable",
+      "application_number": "95-469",
+      "certificate_number": "2652",
+      "historical_grant_date": "2006-12-13",
+      "document_modified_at": "2023-09-18",
+      "molecular_evidence_observed": false,
+      "payload_retrieved": false
+    },
+    {
+      "source_id": "CFIA-APPLE-RED-JONAPRINCE",
+      "demand_id": "DREQ-0387",
+      "denomination": "Red Jonaprince",
+      "source_label": "Jonagold",
+      "relationship": "documented mutation source; mechanism unspecified",
+      "paternal_status": "not_applicable",
+      "application_number": "97-1137",
+      "certificate_number": "5017",
+      "historical_grant_date": "2015-04-30",
+      "document_modified_at": "2023-09-18",
+      "molecular_evidence_observed": false,
+      "payload_retrieved": false
+    },
+    {
+      "source_id": "CFIA-APPLE-ROSINETTE",
+      "demand_id": "DREQ-0396",
+      "denomination": "Rosinette",
+      "source_label": "NJ75",
+      "relationship": "documented maternal source, open pollination",
+      "paternal_status": "unknown",
+      "application_number": "12-7624",
+      "certificate_number": "4863",
+      "historical_grant_date": "2014-08-29",
+      "document_modified_at": "2023-09-18",
+      "molecular_evidence_observed": false,
+      "payload_retrieved": false
+    },
+    {
+      "source_id": "CFIA-BLUEBERRY-PERPETUA",
+      "demand_id": "DREQ-0396",
+      "denomination": "Perpetua",
+      "source_label": "CVAC 45",
+      "relationship": "documented maternal source, open pollination",
+      "paternal_status": "unknown",
+      "application_number": "13-7980",
+      "certificate_number": "5880",
+      "historical_grant_date": "2018-12-06",
+      "document_modified_at": "2023-09-18",
+      "molecular_evidence_observed": false,
+      "payload_retrieved": false
+    }
+  ]
+}

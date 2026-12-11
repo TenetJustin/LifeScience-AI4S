@@ -1,0 +1,46 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "candidate_version": "m1-draft.1",
+  "status": "review_only",
+  "nodes": {
+    "A00": {
+      "candidate_inclusion": "辅助编目。按 A 轨核对明确版次与可独立引用的共同交付，至少两个一级科学领域均为主要且不可替代的内容。拆分后即使保留稳定标识和关系，仍无法重建原共同科研用途，才可作为本类候选。",
+      "candidate_exclusion": "单领域的多类群、多来源或多模态，书目目录和合集关系，或经拆分仍可复现共同科学用途的独立组件，按自身发布和科学内容分类。发行、领域实质覆盖或拆分后果缺证时保留待核。"
+    },
+    "E00": {
+      "candidate_inclusion": "辅助编目。按 E 轨单独判断固定交付实际跨两个或以上一级科学领域。每一领域均带支撑同一共同科研问题的可查直接内容，并需有拆分后仍不能无损重建科研用途的证据。",
+      "candidate_exclusion": "主要科学结果能由本轨一个领域承载、各组件可分且仍能恢复用途或仅具有多模态和目录系列关系，按实际领域或独立交付核验。一级覆盖、实际版本或拆分证据未知时暂列待核。"
+    },
+    "A05": {
+      "candidate_inclusion": "以特定类群的整体功能、类群特有的器官或发育特征，或多个生物体在形态、功能和生命史上的可核比较为直接科学交付。分别保持整株、器官、个体和比较样本的观测单位及证据层。",
+      "candidate_exclusion": "以通用细胞或生理机制、单独的分类名录及亲缘推断、种群与景观过程、农业生产或方法性能为主要交付时按其直接科学结果归类。植物名称、叶片形态术语或空间季节图层本身不足以建立整株生命功能或真实比较。"
+    }
+  },
+  "actual_sources": [
+    {"id":"DCAT-3-REC","role":"structural_vocabulary_context","finding":"系列可含分别发布而共享特征的资料，集合关系缺单项科学用途不可拆证据。"},
+    {"id":"IPBES-NEXUS-FIXED","role":"fixed_policy_synthesis_publication","finding":"报告有具体 DOI 与概念 DOI 关系。跨议题综合有可定位产物，按 A/E 实际领域匹配及拆分后果仍未证。"},
+    {"id":"HF003-FIXED","role":"exact_edition_of_field_phenology","finding":"具体 DOI 确认木本物候档案身份。观察对象证据沿用作者核验，注册 version 字段未填写。"},
+    {"id":"PLANT-TRAIT-STUDY","role":"primary_comparative_research_article","finding":"作者报告植物整体及部分形态和叶经济轴的实际比较，说明类群比较研究可以有独立科学结果。论文题录未核到实测逐样本关系。"}
+  ],
+  "historical_replays": [
+    "02_taxonomy/science_review/g2_batch14/verification.json",
+    "02_taxonomy/science_review/g2_batch20/verification.json",
+    "02_taxonomy/science_review/combined_scoped_preview/verification_with_r01.json"
+  ],
+  "fixtures": [
+    {"id":"verified_two_domains_each","tracks":{"A":["A07","A08"],"E":["E03","E04"]},"edition_fixed":true,"cannot_reconstruct_purpose":true,"expected":{"A":"auxiliary_candidate","E":"auxiliary_candidate"}},
+    {"id":"a_partitions_differ_from_e","tracks":{"A":["A04","A05"],"E":["E01"]},"edition_fixed":true,"cannot_reconstruct_purpose":true,"expected":{"A":"auxiliary_candidate","E":"single_domain"}},
+    {"id":"stable_component_relation_can_restore","tracks":{"A":["A06","A08"],"E":["E02","E04"]},"edition_fixed":true,"cannot_reconstruct_purpose":false,"expected":{"A":"separate_components_review","E":"separate_components_review"}},
+    {"id":"catalogue_multiple_modalities","tracks":{"A":["A06"],"E":["E02"]},"edition_fixed":true,"cannot_reconstruct_purpose":null,"expected":{"A":"single_domain","E":"single_domain"}},
+    {"id":"uncertainty_about_splitting","tracks":{"A":["A07","A08"],"E":["E03","E04"]},"edition_fixed":true,"cannot_reconstruct_purpose":null,"expected":{"A":"pending","E":"pending"}},
+    {"id":"moving_portal_no_edition","tracks":{"A":["A04","A05"],"E":["E01"]},"edition_fixed":false,"cannot_reconstruct_purpose":true,"expected":{"A":"pending","E":"pending"}},
+    {"id":"unknown_domain_coverage","tracks":{"A":[],"E":[]},"edition_fixed":true,"cannot_reconstruct_purpose":null,"expected":{"A":"pending","E":"pending"}}
+  ],
+  "botany_controls": [
+    {"id":"direct_whole_plant","role":"whole_or_group_specific_trait","a_candidate":"A05","e_candidate_path":"E01.07.03.02"},
+    {"id":"organ_in_botanical_research","role":"whole_or_group_specific_trait","a_candidate":"A05","e_candidate_path":"E01.06.01.04"},
+    {"id":"comparative_organism_function","role":"comparative_organism_output","a_candidate":"A05","e_candidate_path":"E01.07.05"},
+    {"id":"remote_sensing_seasonality","role":"aggregate_spatial_proxy","a_candidate":null,"e_candidate_path":null}
+  ],
+  "limits": {"g2":"open","actual_auxiliary_admissions":0,"official_changes":0,"automatic_conversion":false}
+}

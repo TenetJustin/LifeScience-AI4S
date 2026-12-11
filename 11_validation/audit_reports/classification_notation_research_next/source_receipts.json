@@ -1,0 +1,91 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "scope": "three_public_classification_documentation_pages",
+  "sources": {
+    "LOC-MARC-050": {
+      "request_url": "https://www.loc.gov/marc/bibliographic/bd050.html",
+      "effective_url": "https://www.loc.gov/marc/bibliographic/bd050.html",
+      "status": 200,
+      "retrieved_at_utc": "2026-12-10T20:49:55+00:00",
+      "filename": "marc050.html",
+      "bytes": 26749,
+      "sha256": "e0bbc042673ed51a677b62b3b6a592b4df32e23da688d177c8ecf3807f754c20",
+      "anchors": [
+        {
+          "locator": "Field 050 / Subfield Codes and $a",
+          "text": "Classification number portion of the call number."
+        },
+        {
+          "locator": "Field 050 / Subfield Codes and $b",
+          "text": "Item number portion of the call number."
+        }
+      ]
+    },
+    "LOC-LCC-Q-OUTLINE": {
+      "request_url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_q.pdf",
+      "effective_url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_q.pdf",
+      "status": 200,
+      "retrieved_at_utc": "2026-12-10T20:49:55+00:00",
+      "filename": "lcco-q.pdf",
+      "bytes": 76361,
+      "sha256": "34db61d912e62aa3220052e6bfb5ee64d253ee1629fdd6b24aedbf4a5c4d5fcd",
+      "anchors": [
+        {
+          "locator": "PDF page 1",
+          "text": "Subclass QH Natural history - Biology"
+        },
+        {
+          "locator": "PDF page 1",
+          "text": "Subclass QK Botany"
+        },
+        {
+          "locator": "PDF page 8",
+          "text": "QH1-278.5 Natural history (General)"
+        },
+        {
+          "locator": "PDF page 8",
+          "text": "QH301-705.5 Biology (General)"
+        },
+        {
+          "locator": "PDF page 9",
+          "text": "QK1-989 Botany"
+        }
+      ]
+    },
+    "NCBI-TAXDUMP-FORMAT": {
+      "request_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+      "effective_url": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump_readme.txt",
+      "status": 200,
+      "retrieved_at_utc": "2026-12-10T20:49:56+00:00",
+      "filename": "taxdump_readme.txt",
+      "bytes": 5437,
+      "sha256": "b13c3f74ffe5bd39be773fbaf465b5a6e6e962431c7e82aad8fd1553f519ffcb",
+      "anchors": [
+        {
+          "locator": "nodes.dmp / columns",
+          "text": "parent tax_id"
+        },
+        {
+          "locator": "nodes.dmp / columns",
+          "text": "parent node id in GenBank taxonomy database"
+        },
+        {
+          "locator": "names.dmp / identifier field",
+          "text": "the id of node associated with this name"
+        },
+        {
+          "locator": "delnodes.dmp",
+          "text": "deleted node id"
+        },
+        {
+          "locator": "merged.dmp",
+          "text": "old_tax_id"
+        },
+        {
+          "locator": "merged.dmp",
+          "text": "new_tax_id"
+        }
+      ]
+    }
+  }
+}

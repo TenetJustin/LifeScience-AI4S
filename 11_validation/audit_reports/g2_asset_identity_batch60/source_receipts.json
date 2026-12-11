@@ -1,0 +1,281 @@
+{
+  "P60-PRODUCT": {
+    "method": "GET",
+    "url": "https://data.neonscience.org/api/v0/products/DP1.10055.001",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 416445,
+    "metadata_sha256": "5f8e84173693c4ed0d67167ae2794caa3dfaf520e4f425c250cee16c53260990",
+    "observed": {
+      "productCode": "DP1.10055.001",
+      "productName": "Plant phenology observations",
+      "productCategory": "Level 1 Data Product",
+      "release_records": [
+        {
+          "release": "RELEASE-2025",
+          "generationDate": "2025-01-29T00:07:30Z",
+          "productDoi": {
+            "generationDate": "2025-01-29T01:02:59Z",
+            "url": "https://doi.org/10.48443/6e2g-9e81"
+          }
+        },
+        {
+          "release": "RELEASE-2026",
+          "generationDate": "2026-01-23T00:07:49Z",
+          "productDoi": {
+            "generationDate": "2026-01-23T01:10:15Z",
+            "url": "https://doi.org/10.48443/p75s-7p48"
+          }
+        }
+      ],
+      "selected_specs": [
+        {
+          "specNumber": "NEON_phenology_userGuide_vG",
+          "specId": "13548",
+          "specType": "application/pdf",
+          "specSize": 438042,
+          "keys": [
+            "specDescription",
+            "specId",
+            "specNumber",
+            "specSize",
+            "specType",
+            "specUrl"
+          ]
+        },
+        {
+          "specNumber": "NEON.QSG.DP1.10055.001v2",
+          "specId": "QSG:974",
+          "specType": "application/pdf",
+          "specSize": 195869,
+          "keys": [
+            "specDescription",
+            "specId",
+            "specNumber",
+            "specSize",
+            "specType",
+            "specUrl"
+          ]
+        }
+      ]
+    }
+  },
+  "P60-ISSUE-2025": {
+    "method": "GET",
+    "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 41578,
+    "metadata_sha256": "7df72d1dd430a7e7a8c86ac255aac5bd6546dcf37b4c8cc5c5dc88edee830670",
+    "observed": {
+      "release": "RELEASE-2025",
+      "generationDate": "2025-01-29T00:07:30Z",
+      "release_artifact_types": [
+        "MANIFEST_AVAILABLE"
+      ],
+      "product_rows": [
+        {
+          "productCode": "DP1.10055.001",
+          "productName": "Plant phenology observations",
+          "productDoi": "https://doi.org/10.48443/6e2g-9e81"
+        }
+      ],
+      "selected_product_entry_keys": [
+        "productCode",
+        "productDescription",
+        "productDoi",
+        "productName"
+      ]
+    }
+  },
+  "P60-DATACITE-2025": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.48443/6e2g-9e81",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 38284,
+    "metadata_sha256": "0ddbd4f0b0e0c2a176e2acf4729ca9afea7b2de1930d7eb4cf4fdc5846ba81de",
+    "observed": {
+      "doi": "10.48443/6e2g-9e81",
+      "version": "RELEASE-2025",
+      "identifiers": [
+        {
+          "identifier": "DP1.10055.001",
+          "identifierType": "NEON Data Product ID"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2013-08-01/2023-12-31",
+          "dateType": "Collected",
+          "dateInformation": "Date range covering data collection dates in this release"
+        },
+        {
+          "date": "2025-01-28",
+          "dateType": "Issued",
+          "dateInformation": "Date that this release was published"
+        }
+      ],
+      "rightsList": [
+        {
+          "lang": "en-US",
+          "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0 1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "relatedIdentifiers": [],
+      "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2025"
+    }
+  },
+  "P60-PAGE-2025": {
+    "method": "GET",
+    "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2025",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 40852,
+    "metadata_sha256": "4fda6d8b59156a141d56293944b59d03a86b9997b777c9587cff8727fcdb04a8",
+    "observed": {
+      "dataset_rows": [
+        {
+          "@type": "Dataset",
+          "identifier": "https://doi.org/10.48443/6e2g-9e81",
+          "name": "NEON (National Ecological Observatory Network) Plant phenology observations (DP1.10055.001), RELEASE-2025",
+          "version": "RELEASE-2025",
+          "license": "https://spdx.org/licenses/CC-BY-4.0"
+        }
+      ]
+    }
+  },
+  "P60-ISSUE-2026": {
+    "method": "GET",
+    "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 55716,
+    "metadata_sha256": "10ad3668bdd78b3107ffcf7e07cb61d57c4f45f140e309032a67a41afe590499",
+    "observed": {
+      "release": "RELEASE-2026",
+      "generationDate": "2026-01-23T00:07:49Z",
+      "release_artifact_types": [
+        "MANIFEST_AVAILABLE"
+      ],
+      "product_rows": [
+        {
+          "productCode": "DP1.10055.001",
+          "productName": "Plant phenology observations",
+          "productDoi": "https://doi.org/10.48443/p75s-7p48"
+        }
+      ],
+      "selected_product_entry_keys": [
+        "productCode",
+        "productDescription",
+        "productDoi",
+        "productName"
+      ]
+    }
+  },
+  "P60-DATACITE-2026": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.48443/p75s-7p48",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 38284,
+    "metadata_sha256": "8d616f2e087ffb08c8e82eeaf2498ce8b2c1cf02d49d87bfc9a5b22107c6aa1f",
+    "observed": {
+      "doi": "10.48443/p75s-7p48",
+      "version": "RELEASE-2026",
+      "identifiers": [
+        {
+          "identifier": "DP1.10055.001",
+          "identifierType": "NEON Data Product ID"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2013-08-01/2024-12-31",
+          "dateType": "Collected",
+          "dateInformation": "Date range covering data collection dates in this release"
+        },
+        {
+          "date": "2026-01-22",
+          "dateType": "Issued",
+          "dateInformation": "Date that this release was published"
+        }
+      ],
+      "rightsList": [
+        {
+          "lang": "en-US",
+          "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0 1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "relatedIdentifiers": [],
+      "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026"
+    }
+  },
+  "P60-PAGE-2026": {
+    "method": "GET",
+    "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 40852,
+    "metadata_sha256": "0427b76874e89e6d6d7c2bf6f1a40d06883b485846b59fe9962204a63612a57c",
+    "observed": {
+      "dataset_rows": [
+        {
+          "@type": "Dataset",
+          "identifier": "https://doi.org/10.48443/p75s-7p48",
+          "name": "NEON (National Ecological Observatory Network) Plant phenology observations (DP1.10055.001), RELEASE-2026",
+          "version": "RELEASE-2026",
+          "license": "https://spdx.org/licenses/CC-BY-4.0"
+        }
+      ]
+    }
+  },
+  "P60-GUIDE-F": {
+    "method": "HEAD",
+    "url": "https://data.neonscience.org/api/v0/documents/NEON_phenology_userGuide_vF",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/pdf",
+    "headers": {
+      "Content-Length": "436235",
+      "Content-Disposition": "attachment; filename=\"NEON_phenology_userGuide_vF.pdf\"",
+      "ETag": null,
+      "Last-Modified": null
+    }
+  },
+  "P60-GUIDE-G": {
+    "method": "HEAD",
+    "url": "https://data.neonscience.org/api/v0/documents/NEON_phenology_userGuide_vG",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:45:55+08:00",
+    "status": 200,
+    "content_type": "application/pdf",
+    "headers": {
+      "Content-Length": "438042",
+      "Content-Disposition": "attachment; filename=\"NEON_phenology_userGuide_vG.pdf\"",
+      "ETag": null,
+      "Last-Modified": null
+    }
+  }
+}

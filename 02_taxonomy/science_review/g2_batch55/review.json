@@ -1,0 +1,274 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "tree_path": "02_taxonomy/m1/candidate_nodes.json",
+  "previous_gap_path": "11_validation/audit_reports/discipline_coverage_boundary_next/review.json",
+  "previous_gap_sha256": "43f712434b78fb3e455cb66e433b2cd93541bbd3a92182b5be52c090f35ff09c",
+  "authority": {
+    "id": "ANZSRC 2020:300307",
+    "table_cells": [
+      "Table 3!C43",
+      "Table 3!D43"
+    ],
+    "relationship": "related_candidate_only",
+    "formal_equivalence": false
+  },
+  "pinned_nodes": {
+    "A06.04.01": {
+      "parent": "A06.04",
+      "scope_sha256": "d2640d021d5a760b9078ed6bd37df0941a364479cabe21dfc745613f9763f625"
+    },
+    "A06.04.02": {
+      "parent": "A06.04",
+      "scope_sha256": "bbc6be28580c4126d9f4ca306d7f1a850bf7690613a2bde127e9a8b7c7bad420"
+    },
+    "A08": {
+      "parent": "A-ROOT",
+      "scope_sha256": "17292a84647de47a9b25c7a927eae799061dcb972e7e9a910e6bd0191609f12e"
+    },
+    "A08.04": {
+      "parent": "A08",
+      "scope_sha256": "c2e108bfe08d8e6b5320b3744bbba630d712670e4a19e4cb1cfebfc63e3d086c"
+    },
+    "A08.04.01": {
+      "parent": "A08.04",
+      "scope_sha256": "0571c1190a26091dbcea971f20942e8e1db4d684f5f48533bd650a22be0e703b"
+    },
+    "A08.04.02": {
+      "parent": "A08.04",
+      "scope_sha256": "113999d9592b1c02d58e925105458728c998f7be4edc626405334ae5f8407c52"
+    },
+    "A08.04.03": {
+      "parent": "A08.04",
+      "scope_sha256": "f850f35aebc1a1ea9363f4c544fa99ad8f96aae12b61e1c2efe8b04b387820a5"
+    },
+    "A08.05": {
+      "parent": "A08",
+      "scope_sha256": "4c55faf936a0399ab1150f997f14d2cf64cdd9149e9861201a3f665b6005a731"
+    },
+    "A08.05.03": {
+      "parent": "A08.05",
+      "scope_sha256": "72469c1f39fb8488a71fa6b1d05b39cfaa585152bac24f594de45a669f9dd355"
+    },
+    "E02.03.01.01": {
+      "parent": "E02.03.01",
+      "scope_sha256": "1d00e37d0b4a4ea1bd22b7b8352e58a9d1fc457ad8a7e7e0b15929363c00da70"
+    },
+    "E02.03.01.02": {
+      "parent": "E02.03.01",
+      "scope_sha256": "cef0ca2d41c58d44ffcb8580e1da378f459bc53174007cae7b9196ecd6936a0a"
+    },
+    "E04": {
+      "parent": "E-ROOT",
+      "scope_sha256": "2442186aed23d712df57cef4b62c25e6ffc6d9f3accd09f95cf48a94ed0e818d"
+    },
+    "E04.03": {
+      "parent": "E04",
+      "scope_sha256": "5c5395806a1d9c73379dcb749038dcfbab527f318f32623df0ee85c7957a039c"
+    },
+    "E04.03.01.02": {
+      "parent": "E04.03.01",
+      "scope_sha256": "f263b1248c81e9673c05e808ffac6bc34080f73edbe602490c71ee8f2fd9e42f"
+    },
+    "E04.05": {
+      "parent": "E04",
+      "scope_sha256": "6a11527ecc28bab4affbebc17853239dd7fe62e0e07bc34fa53a52bc854d5a9c"
+    },
+    "E04.05.01": {
+      "parent": "E04.05",
+      "scope_sha256": "028f07401ab10b52251599d731dcebcbb662acd35938eb71a2cdbf3b339c62b1"
+    },
+    "E04.05.01.01": {
+      "parent": "E04.05.01",
+      "scope_sha256": "6c5a0545c2a71df6f9e8d09dc9554034fdb90b4593acbd6da79b4309c834b779"
+    },
+    "E04.05.01.02": {
+      "parent": "E04.05.01",
+      "scope_sha256": "22b16641df2d98858ab331ef5cca675ee41711936e57b0955674af98d658c09d"
+    },
+    "E04.05.02": {
+      "parent": "E04.05",
+      "scope_sha256": "acc691e91c0bcef722c410b1b66ebc68e6bc82e55f546d267a9066b9a23c7fd7"
+    }
+  },
+  "publication_cases": [
+    {
+      "id": "WATER_CLARITY_PASTURE",
+      "sources": [
+        "HESS_RIVER_OBS"
+      ],
+      "doi": "10.5194/hess-21-1149-2017",
+      "publication_role": "original_observational_results_article",
+      "observed_endpoint": "ambient_surface_water_visual_clarity",
+      "production_link_in_source": "牧草地覆盖是水体可见清晰度模型的土地利用变量；畜密度另列为表征土地利用强度的变量。",
+      "evidence_level": "agricultural_land_use_association_proxy",
+      "bound": "不把牧草地覆盖与清晰度关联转写为单独畜密度效应。"
+    },
+    {
+      "id": "MIXED_CATCHMENT_SEDIMENT",
+      "sources": [
+        "WATER_LAND_COVER_OBS",
+        "WATER_LAND_COVER_CROSSREF"
+      ],
+      "doi": "10.3390/w8100436",
+      "publication_role": "original_observational_results_article",
+      "observed_endpoint": "ambient_surface_water_suspended_sediment_turbidity_clarity",
+      "production_link_in_source": "出版物明确以人工林与畜牧放牧为主的混合土地使用，分析土地表面扰动与下游水质结果。",
+      "evidence_level": "mixed_production_landscape_association",
+      "bound": "不能分离放牧、林业和其他条件的单独贡献，也不能将该出版物视为独立数据集。"
+    }
+  ],
+  "existing_non_outcome": {
+    "source_url": "https://www.usgs.gov/water-science-school/science/livestock-water-use",
+    "source_from_previous_gap": true,
+    "evidence_level": "resource_use_estimate",
+    "excluded_from_receiver_outcome": true
+  },
+  "routing": {
+    "bounded_production_receiver_candidate": [
+      "A08.04.02",
+      "E04.05.01.02"
+    ],
+    "animal_performance_or_welfare_competitors": [
+      "A08.05.03",
+      "E04.03.01.02"
+    ],
+    "resource_or_production_management_competitors": [
+      "A08.04.03",
+      "E04.05.02"
+    ],
+    "natural_ecosystem_competitors": [
+      "A06.04.02",
+      "E02.03.01.02"
+    ]
+  },
+  "candidate_deltas": [
+    {
+      "node": "A08.04.02",
+      "field": "candidate_definition",
+      "before": "生产语境下农田中生物与环境系统的联合过程。",
+      "candidate_after": "农业生产语境下，以农田或明确相关的动物生产系统为分析对象的受体环境过程。"
+    },
+    {
+      "node": "A08.04.02",
+      "field": "candidate_inclusion",
+      "before": "生产语境下农田中生物与环境系统的联合过程。",
+      "candidate_after": "收录可定位的受体环境观测或基于明确观测的结果，并将生产类型或生产关联变量与该结果共同分析。环境状态、统计关联和因果结论分别记录。动物生产补充范围本批仅获地表水观测对照。"
+    },
+    {
+      "node": "A08.04.02",
+      "field": "candidate_exclusion",
+      "before": "无生产目标的野外生态、通用生物工程和纯遥感方法。",
+      "candidate_after": "无生产目标的野外生态、通用生物工程和纯遥感方法。仅列投入、取用、产量、动物状态或经营指标的资料，以及仅说明生产背景但未分析其与受体环境结果关联的资料，按实际主交付另审。"
+    },
+    {
+      "node": "E04.05.01.02",
+      "field": "candidate_definition",
+      "before": "生产语境下农田中生物与环境系统的联合过程。",
+      "candidate_after": "农业生产语境下，以农田或明确相关的动物生产系统为分析对象的受体环境过程。"
+    },
+    {
+      "node": "E04.05.01.02",
+      "field": "candidate_inclusion",
+      "before": "生产语境下农田中生物与环境系统的联合过程。",
+      "candidate_after": "收录可定位的受体环境观测或基于明确观测的结果，并将生产类型或生产关联变量与该结果共同分析。环境状态、统计关联和因果结论分别记录。动物生产补充范围本批仅获地表水观测对照。"
+    },
+    {
+      "node": "E04.05.01.02",
+      "field": "candidate_exclusion",
+      "before": "无生产问题的生态环境，纯物理环境与通用监测方法。",
+      "candidate_after": "无生产问题的生态环境，纯物理环境与通用监测方法。仅列投入、取用、产量、动物状态或经营指标的资料，以及仅说明生产背景但未分析其与受体环境结果关联的资料，按实际主交付另审。"
+    },
+    {
+      "node": "A08.04",
+      "field": "candidate_definition",
+      "before": "农业生产语境中的土壤、水肥、农田生态和管理优化。",
+      "candidate_after": "农业生产语境中的土壤、水肥、农田生态和管理优化。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    },
+    {
+      "node": "A08.04",
+      "field": "candidate_inclusion",
+      "before": "农业生产语境中的土壤、水肥、农田生态和管理优化。",
+      "candidate_after": "农业生产语境中的土壤、水肥、农田生态和管理优化。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    },
+    {
+      "node": "E04.05",
+      "field": "candidate_definition",
+      "before": "农业土壤水分资源、农田生态与可持续生产系统。",
+      "candidate_after": "农业土壤水分资源、农田生态与可持续生产系统。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    },
+    {
+      "node": "E04.05",
+      "field": "candidate_inclusion",
+      "before": "农业土壤水分资源、农田生态与可持续生产系统。",
+      "candidate_after": "农业土壤水分资源、农田生态与可持续生产系统。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    },
+    {
+      "node": "E04.05.01",
+      "field": "candidate_definition",
+      "before": "按「农业环境与资源过程」的主题组织农业土壤、营养及水分、农业生态系统与环境过程。",
+      "candidate_after": "按「农业环境与资源过程」的主题组织农业土壤、营养及水分、农业生态系统与环境过程。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    },
+    {
+      "node": "E04.05.01",
+      "field": "candidate_inclusion",
+      "before": "按「农业环境与资源过程」的主题组织农业土壤、营养及水分、农业生态系统与环境过程。",
+      "candidate_after": "按「农业环境与资源过程」的主题组织农业土壤、营养及水分、农业生态系统与环境过程。农业生产生态和环境过程可含与明确动物生产问题相联的受体环境观测，按下位范围和原排除规则审查。"
+    }
+  ],
+  "apply_candidate_deltas": false,
+  "new_codes": 0,
+  "formal_node_closures": 0,
+  "scientific_payloads_fetched": 0,
+  "scientific_limits": [
+    "无牲畜类型独立因果量化",
+    "无土壤和空气正向核验",
+    "无正式 ANZSRC 等价",
+    "不把混合土地背景或取用水估算作为环境响应"
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "measured_receiver_with_production_analysis",
+      "primary": "receiver",
+      "link": "paired",
+      "expected": "paired_production_association"
+    },
+    {
+      "id": "mixed_production_receiver",
+      "primary": "receiver",
+      "link": "mixed",
+      "expected": "mixed_production_association"
+    },
+    {
+      "id": "receiver_with_location_name_only",
+      "primary": "context",
+      "link": null,
+      "expected": "agro_scope_unconfirmed"
+    },
+    {
+      "id": "withdrawal_estimate_no_receiver",
+      "primary": "resources",
+      "link": null,
+      "expected": "resource_role_only"
+    },
+    {
+      "id": "animal_growth_or_welfare",
+      "primary": "animal",
+      "link": null,
+      "expected": "animal_role_only"
+    },
+    {
+      "id": "natural_ecosystem_measures",
+      "primary": "natural",
+      "link": null,
+      "expected": "review_ecosystem_role"
+    },
+    {
+      "id": "summary_without_publication_identity",
+      "primary": "unknown",
+      "link": null,
+      "expected": "identity_pending"
+    }
+  ]
+}

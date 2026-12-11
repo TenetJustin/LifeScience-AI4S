@@ -1,0 +1,111 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "tasks": {
+    "15.10": "partial",
+    "15.11": "partial"
+  },
+  "paired": [
+    {
+      "id": "Q01",
+      "comparison_unit": "一个已识别的合成数量问题 × 同一验证剖面",
+      "comparison_axis": "原生校验和使用同一输入的可选数量校验",
+      "case_cardinality": 11,
+      "profiles": ["internal", "release"],
+      "comparison_rows": 22,
+      "expected_diagnostics_before": 0,
+      "expected_diagnostics_after": 22,
+      "definition": "对指定问题报告预期的待证或阻断诊断",
+      "limits": "同回执中的原生与可选比较。待证与阻断均保留原状态。可选工程改善，未批准专业单位发布剖面。",
+      "sources": [
+        ["11_validation/audit_reports/quantity_semantic_recheck_next/verification.json", "historical_cases_with_expected_diagnostic"],
+        ["11_validation/audit_reports/field_schema_audit_next/verification.json", "observed_native_unit_gaps"]
+      ]
+    },
+    {
+      "id": "Q02",
+      "comparison_unit": "具同一标识和问题描述的定向合成探针",
+      "comparison_axis": "可选数量审核最初观察与修订后保存的结果",
+      "case_cardinality": 2,
+      "changes": [
+        {
+          "case_id": "interval_only_without_context_is_not_inapplicable",
+          "before": "not_applicable",
+          "after": "pending",
+          "finding": "interval_confidence_level"
+        },
+        {
+          "case_id": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+          "before": "bounded_check_passed",
+          "after": "blocked",
+          "finding": "conversion_normalized_value"
+        }
+      ],
+      "limits": "由首轮已留存的案例标识和描述配对，首轮探针未保存夹具摘要。最后回执两剖面各有结果。两个探针独立于 Q01 的 11 个历史问题。",
+      "sources": [
+        ["11_validation/audit_reports/quantity_semantic_recheck_next/initial_observations.json", "observed_before_fix"],
+        ["11_validation/audit_reports/quantity_semantic_recheck_next/verification.json", "conversion_normalized_value"]
+      ]
+    },
+    {
+      "id": "Q03",
+      "comparison_unit": "一个带字段证据的同一分类候选合成记录",
+      "comparison_axis": "M1 发布策略修订前后",
+      "case_cardinality": 1,
+      "internal_diagnostics_before": [],
+      "internal_diagnostics_after": [],
+      "release_diagnostics_before": [],
+      "release_diagnostics_after": ["classification_candidate_release"],
+      "limits": "发布保护改善只观察到该夹具；未给真资产发布许可或正式码。",
+      "sources": [
+        ["01_research/phase_07a/m1/field_dictionary_update/profile_recheck.json", "\"candidate_blocked_by_release_profile\": false"],
+        ["01_research/phase_07a/m1/field_dictionary_update/profile_guard_recheck.json", "classification_candidate_release"]
+      ]
+    }
+  ],
+  "noncomparable": [
+    {
+      "id": "N01",
+      "measures": [
+        {"scenarios": 32, "assertions": 64, "initial_expected_status_matches": 62},
+        {"scenarios": 40, "assertions": 80, "final_expected_assertions_passed": 80}
+      ],
+      "reason": "矩阵增加场景，布尔证据的预期规则亦有澄清；只能按各自口径报告覆盖及回执。",
+      "source": "11_validation/audit_reports/quantity_semantic_recheck_next/initial_observations.json"
+    },
+    {
+      "id": "N02",
+      "measures": [{"synthetic_browser_cases_passed": 11, "actual_user_sessions": 0}],
+      "reason": "合成浏览器用例与真实使用任务单位不同，测试修正也涉及定位器。没有真实任务成功率的分母。",
+      "source": "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json"
+    },
+    {
+      "id": "N03",
+      "measures": [{"historical_log_paths": 86, "task_log_links": 126}],
+      "reason": "Git 日志对象和任务引用不是等长或独立的工作单位，路线图完成率也不是生产率。",
+      "source": "12_logs/process_review/codex_operations/verification.json"
+    }
+  ],
+  "efficiency": {
+    "paired_manual_and_ai_active_time_available": false,
+    "staff_hours_saved": null,
+    "efficiency_improvement_percent": null,
+    "unrecorded_activity_inferred": false,
+    "minimum_missing_evidence": [
+      "同任务、输入、输出范围及接受标准下的人工和 AI 辅助对照",
+      "每次按相同口径记录实际投入、源等待、审查及返工",
+      "提供成对有效样本数量和可追溯时间回执"
+    ],
+    "sources": [
+      ["12_logs/process_review/quality_and_corrections/cases.json", "\"paired_manual_and_ai_timings_available\": false"],
+      ["12_logs/process_review/codex_operations/verification.json", "\"efficiency_estimated\": false"],
+      ["11_validation/audit_reports/automation_launch/checkpoint.json", "verified_started_without_additional_user_input"]
+    ]
+  },
+  "draft_basis": [
+    ["DECISIONS.md", "接受非一一映射"],
+    ["02_taxonomy/phase_03/review/stress_cases.json", "官方 GeoLifeCLEF 2024 是物种分布预测竞赛"],
+    ["12_logs/process_review/gpt_and_leads/15.04_lead_discovery.md", "分片无可复核真值"],
+    ["12_logs/process_review/human_ai_responsibility/README.md", "项目最终接收和对外提交单独确认"],
+    ["08_governance/DELIVERY_ROADMAP.md", "复盘定稿依赖 G4"]
+  ]
+}

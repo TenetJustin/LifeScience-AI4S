@@ -1,0 +1,47 @@
+{
+  "baseline": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "gate": "open",
+  "formal_admissions": 0,
+  "candidates": [
+    {
+      "demand_id": "DREQ-0666",
+      "inherited_disposition": "independent_data_type_candidate",
+      "scientific_scope": {
+        "subject": "direct_composition_observation",
+        "fixed_release_documented": true,
+        "observation_schema_documented": true
+      },
+      "observation_unit": "可定位食品样本、分析物、测量单位和基准状态下的一项实测成分值",
+      "proposed_scope": "FoodData Central Foundation Foods 10/2026 中经来源字段和方法确认的样本级组成实测子范围",
+      "status": "ready_for_independent_type_review",
+      "unresolved": "固定文件实际行、采样来源、缺失、计量法一致性以及候选类型的双轨挂载与同级重复",
+      "source_ids": ["FDC-DISTRIBUTION", "FDC-HEAD", "FDC-METHOD", "FDC-LICENSE"]
+    },
+    {
+      "demand_id": "DREQ-0671",
+      "inherited_disposition": "semantic_or_evidence_relation",
+      "scientific_scope": {"subject": "traceable_evidence_relation"},
+      "observation_unit": "一条针对具体食品或成分和人体结局的可定位论证关系",
+      "proposed_scope": "来源、主张方向、研究设计和证据状态明确的健康主张关系",
+      "status": "review_as_evidence_relation",
+      "unresolved": "特定受审主张及所依研究记录的独立交付；指导文件本身不填充主张",
+      "source_ids": ["EFSA-GUIDANCE"]
+    },
+    {
+      "demand_id": "DREQ-0682",
+      "inherited_disposition": "linked_composite_if_independently_delivered",
+      "scientific_scope": {
+        "subject": "paired_physical_observation",
+        "fixed_release_documented": true,
+        "same_sample_pair_confirmed": false,
+        "both_roles_directly_observed": false,
+        "observation_schema_documented": false
+      },
+      "observation_unit": "同一样本或已证批次状态前后的两个直接观察",
+      "proposed_scope": "只有携同实际配对及两端原始测量证据的发行或组件才送独立复核",
+      "status": "hold_pair_unverified",
+      "unresolved": "现有保留系数是固定出版资料，可支持派生估值的角色；尚无同批配对实际观察的文件或记录",
+      "source_ids": ["USDA-RETENTION"]
+    }
+  ]
+}

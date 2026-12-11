@@ -1,0 +1,68 @@
+{
+  "baseline": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "task": "M1-SCI-03",
+  "mapping_index": 151,
+  "case": "ENGLAND_CANCER_REGISTRATION_2022",
+  "candidate_paths": ["A07.09.01", "E03.05.01.01"],
+  "publication": {
+    "edition": "England 2022",
+    "publisher": "NHS England",
+    "original_bulletin_publication_date": "2024-10-17",
+    "subnational_age_specific_rate_correction": {
+      "announced": "2024-11-12",
+      "affected_tables": [1, 2, 3, 4],
+      "stated_problem": "Incorrect reference population used for subnational age-specific rates",
+      "corrected_components": ["Government office regions", "Cancer alliances", "Integrated care boards"],
+      "numerator_change_confirmed": false,
+      "file_release_date_from_http_last_modified": null
+    },
+    "population_census_restatement": {
+      "announced": "2025-06-05",
+      "diagnosis_years": [2012, 2022],
+      "reference_census_year": 2021,
+      "publicly_stated_quantities": ["incidence counts", "incidence rates"],
+      "download_geography": "England only",
+      "download_quantities": ["counts", "age-standardised rates"],
+      "individual_cell_or_change_direction_verified": false
+    },
+    "dashboard": {
+      "documented_available_years": [2001, 2023],
+      "documented_regional_compare_years": [2013, 2022],
+      "region_scope_evidence": true,
+      "matching_snapshot_or_export_verified": false,
+      "rate_unit": "new cancer registrations per 100,000 population",
+      "age_standardisation": "weighted average of age-specific rates"
+    }
+  },
+  "release_objects": [
+    {"source_id": "NHS_CURRENT_ZIP", "publisher_status": "new_june_2025", "role": "rebased_download_archive", "content_length": 2802632},
+    {"source_id": "NHS_HISTORICAL_ODS_ZIP", "publisher_status": "superseded", "role": "historical_opendocument_archive", "content_length": 47456094},
+    {"source_id": "NHS_HISTORICAL_CSV_ZIP", "publisher_status": "superseded", "role": "historical_machine_readable_archive", "content_length": 11088704},
+    {"source_id": "NHS_HISTORICAL_METADATA_ZIP", "publisher_status": "superseded", "role": "historical_companion_metadata_archive", "content_length": 394000},
+    {"source_id": "NHS_APPENDIX_ODS", "publisher_status": "no_supersession_label", "role": "cancer_group_definition_appendix", "content_length": 311555}
+  ],
+  "rights": {
+    "publisher_release_links_via_licence_metadata": true,
+    "source_term": "current version of the Open Government Licence, except where specified",
+    "attribution_required": true,
+    "commercial_use_under_site_and_ogl_terms": true,
+    "archive_internal_exceptions_checked": false,
+    "independent_training_permission_determination": null
+  },
+  "baseline_reconciliation": {
+    "previous_path": "02_taxonomy/science_review/g2_batch36/README.md",
+    "previous_sentence": "是否同时更改病例数待核",
+    "resolution": "11 月纠错公告仅确认分母及受影响的年龄别率。6 月重列公告明确发病计数及率均重列，实际单元的变化、方向及归因仍待核。"
+  },
+  "limits": {
+    "research_payload_requests": 0,
+    "authenticated_requests": 0,
+    "archive_members_verified": false,
+    "archive_content_digests_computed": false,
+    "permanent_version_id_verified": false,
+    "formal_admission": false,
+    "historical_mapping_changed": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

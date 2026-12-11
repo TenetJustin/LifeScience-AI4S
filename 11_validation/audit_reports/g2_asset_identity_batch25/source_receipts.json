@@ -1,0 +1,726 @@
+{
+  "baseline": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "research_payload_requests": 0,
+  "sources": [
+    {
+      "id": "WOOD_ARCHIVE",
+      "url": "https://zenodo.org/api/records/20815517",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.560544+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "27274",
+        "ETag": "\"4\""
+      },
+      "metadata_bytes": 27274,
+      "metadata_sha256": "d6d459e58400663be29894f310f1419d80787d18221565b3dedfb4375e948392",
+      "observed": {
+        "archive_id": 20815517,
+        "doi": "10.5281/zenodo.20815517",
+        "concept_doi": "10.5281/zenodo.16919509",
+        "title": "Global Wood Density Database v.2 (GWDD v.2)",
+        "version": "v2.2 (with metadata)",
+        "issued": "2026-06-23",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "files": [
+          {
+            "name": "gwdd_v2.2_withbark.csv",
+            "bytes": 85759810,
+            "repository_md5": "md5:b93ed0e08d757a8156d25e5c8d87b914",
+            "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2_withbark.csv/content"
+          },
+          {
+            "name": "gwddagg_v2.2_genus.csv",
+            "bytes": 233608,
+            "repository_md5": "md5:f9e7ccb930ffa22a433ec2f19af035bb",
+            "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_genus.csv/content"
+          },
+          {
+            "name": "gwddagg_v2.2_binomial.csv",
+            "bytes": 1710645,
+            "repository_md5": "md5:2ce721e791fca2b5eb17c31f81a59228",
+            "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_binomial.csv/content"
+          },
+          {
+            "name": "columns_gwdd_v2.2.csv",
+            "bytes": 3497,
+            "repository_md5": "md5:b1b494e22cbf4e48762d162f10e386b0",
+            "url": "https://zenodo.org/api/records/20815517/files/columns_gwdd_v2.2.csv/content"
+          },
+          {
+            "name": "gwddagg_v2.2_species.csv",
+            "bytes": 2101694,
+            "repository_md5": "md5:a8f0317b62e9412df00bffc329015c89",
+            "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_species.csv/content"
+          },
+          {
+            "name": "gwdd_v2.2_withbark.RData",
+            "bytes": 4248940,
+            "repository_md5": "md5:40315033f5f0e2b31dd935e884e89605",
+            "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2_withbark.RData/content"
+          },
+          {
+            "name": "gwdd_v2.2.csv",
+            "bytes": 73386310,
+            "repository_md5": "md5:646454bd0ebcecb201fe081d0efde8fe",
+            "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2.csv/content"
+          },
+          {
+            "name": "gwdd_v2.2.RData",
+            "bytes": 4345499,
+            "repository_md5": "md5:97a1f050d5cfdb283e7b2d493f85eddc",
+            "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2.RData/content"
+          }
+        ],
+        "author_anchors": [
+          "Data include measurements at different levels of aggregation (individual, species)",
+          "wood density estimates at species, binomial species and genus level",
+          "Wood density estimates are derived from hierarchical (random effects) models",
+          "In addition, we also provide the underlying raw wood density database",
+          "metadata for all the columns",
+          "https://doi.org/10.1111/nph.70860",
+          "10.5281/zenodo.16919509",
+          "10.5061/dryad.234"
+        ]
+      }
+    },
+    {
+      "id": "WOOD_NATIVE",
+      "url": "https://zenodo.org/records/20815517",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.561119+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "485135"
+      },
+      "metadata_bytes": 485135,
+      "metadata_sha256": "1f32d20e898d72c2db7991930222073508242876882d69aa32b2b76efa30ef9f",
+      "observed": {
+        "label": "Published June 23, 2026 | Version v2.2 (with metadata)",
+        "version_label": "v2.2 (with metadata)"
+      }
+    },
+    {
+      "id": "WOOD_HISTORY",
+      "url": "https://zenodo.org/api/records/20815517/versions",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.561563+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "81585"
+      },
+      "metadata_bytes": 81585,
+      "metadata_sha256": "9bb2bba0ff3558b9f9480755256cba810aca5b7be9b76061fa27298a791f2475",
+      "observed": {
+        "releases": [
+          {
+            "archive_id": 20815517,
+            "doi": "10.5281/zenodo.20815517",
+            "concept_doi": "10.5281/zenodo.16919509",
+            "title": "Global Wood Density Database v.2 (GWDD v.2)",
+            "version": "v2.2 (with metadata)",
+            "issued": "2026-06-23",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "gwdd_v2.2_withbark.csv",
+                "bytes": 85759810,
+                "repository_md5": "md5:b93ed0e08d757a8156d25e5c8d87b914",
+                "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2_withbark.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.2_genus.csv",
+                "bytes": 233608,
+                "repository_md5": "md5:f9e7ccb930ffa22a433ec2f19af035bb",
+                "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_genus.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.2_binomial.csv",
+                "bytes": 1710645,
+                "repository_md5": "md5:2ce721e791fca2b5eb17c31f81a59228",
+                "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_binomial.csv/content"
+              },
+              {
+                "name": "columns_gwdd_v2.2.csv",
+                "bytes": 3497,
+                "repository_md5": "md5:b1b494e22cbf4e48762d162f10e386b0",
+                "url": "https://zenodo.org/api/records/20815517/files/columns_gwdd_v2.2.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.2_species.csv",
+                "bytes": 2101694,
+                "repository_md5": "md5:a8f0317b62e9412df00bffc329015c89",
+                "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_species.csv/content"
+              },
+              {
+                "name": "gwdd_v2.2_withbark.RData",
+                "bytes": 4248940,
+                "repository_md5": "md5:40315033f5f0e2b31dd935e884e89605",
+                "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2_withbark.RData/content"
+              },
+              {
+                "name": "gwdd_v2.2.csv",
+                "bytes": 73386310,
+                "repository_md5": "md5:646454bd0ebcecb201fe081d0efde8fe",
+                "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2.csv/content"
+              },
+              {
+                "name": "gwdd_v2.2.RData",
+                "bytes": 4345499,
+                "repository_md5": "md5:97a1f050d5cfdb283e7b2d493f85eddc",
+                "url": "https://zenodo.org/api/records/20815517/files/gwdd_v2.2.RData/content"
+              }
+            ]
+          },
+          {
+            "archive_id": 18262736,
+            "doi": "10.5281/zenodo.18262736",
+            "concept_doi": "10.5281/zenodo.16919509",
+            "title": "Global Wood Density Database v.2 (GWDD v.2)",
+            "version": null,
+            "issued": "2026-01-15",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "gwdd_v2.2_withbark.RData",
+                "bytes": 4248940,
+                "repository_md5": "md5:40315033f5f0e2b31dd935e884e89605",
+                "url": "https://zenodo.org/api/records/18262736/files/gwdd_v2.2_withbark.RData/content"
+              },
+              {
+                "name": "gwdd_v2.2.RData",
+                "bytes": 4345499,
+                "repository_md5": "md5:97a1f050d5cfdb283e7b2d493f85eddc",
+                "url": "https://zenodo.org/api/records/18262736/files/gwdd_v2.2.RData/content"
+              },
+              {
+                "name": "gwddagg_v2.2_binomial.csv",
+                "bytes": 1710645,
+                "repository_md5": "md5:2ce721e791fca2b5eb17c31f81a59228",
+                "url": "https://zenodo.org/api/records/18262736/files/gwddagg_v2.2_binomial.csv/content"
+              },
+              {
+                "name": "gwdd_v2.2_withbark.csv",
+                "bytes": 85759810,
+                "repository_md5": "md5:b93ed0e08d757a8156d25e5c8d87b914",
+                "url": "https://zenodo.org/api/records/18262736/files/gwdd_v2.2_withbark.csv/content"
+              },
+              {
+                "name": "gwdd_v2.2.csv",
+                "bytes": 73386310,
+                "repository_md5": "md5:646454bd0ebcecb201fe081d0efde8fe",
+                "url": "https://zenodo.org/api/records/18262736/files/gwdd_v2.2.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.2_species.csv",
+                "bytes": 2101694,
+                "repository_md5": "md5:a8f0317b62e9412df00bffc329015c89",
+                "url": "https://zenodo.org/api/records/18262736/files/gwddagg_v2.2_species.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.2_genus.csv",
+                "bytes": 233608,
+                "repository_md5": "md5:f9e7ccb930ffa22a433ec2f19af035bb",
+                "url": "https://zenodo.org/api/records/18262736/files/gwddagg_v2.2_genus.csv/content"
+              }
+            ]
+          },
+          {
+            "archive_id": 16919510,
+            "doi": "10.5281/zenodo.16919510",
+            "concept_doi": "10.5281/zenodo.16919509",
+            "title": "Global Wood Density Database v.2 (GWDD v.2)",
+            "version": null,
+            "issued": "2025-08-21",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "gwdd_v2.1_withbark.csv",
+                "bytes": 85780378,
+                "repository_md5": "md5:5a6fe55edc46853f24a4c7115b1fd20d",
+                "url": "https://zenodo.org/api/records/16919510/files/gwdd_v2.1_withbark.csv/content"
+              },
+              {
+                "name": "gwdd_v2.1.csv",
+                "bytes": 73404508,
+                "repository_md5": "md5:7b397c58e4c6789637c91681093e2ae0",
+                "url": "https://zenodo.org/api/records/16919510/files/gwdd_v2.1.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.1_genus.csv",
+                "bytes": 233608,
+                "repository_md5": "md5:f9e7ccb930ffa22a433ec2f19af035bb",
+                "url": "https://zenodo.org/api/records/16919510/files/gwddagg_v2.1_genus.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.1_species.csv",
+                "bytes": 2102253,
+                "repository_md5": "md5:e186fd1a3b3161ba3f2755709e23a68f",
+                "url": "https://zenodo.org/api/records/16919510/files/gwddagg_v2.1_species.csv/content"
+              },
+              {
+                "name": "gwddagg_v2.1_binomial.csv",
+                "bytes": 1710645,
+                "repository_md5": "md5:2ce721e791fca2b5eb17c31f81a59228",
+                "url": "https://zenodo.org/api/records/16919510/files/gwddagg_v2.1_binomial.csv/content"
+              },
+              {
+                "name": "columns_gwdd_v2.1.csv",
+                "bytes": 3497,
+                "repository_md5": "md5:b1b494e22cbf4e48762d162f10e386b0",
+                "url": "https://zenodo.org/api/records/16919510/files/columns_gwdd_v2.1.csv/content"
+              },
+              {
+                "name": "gwdd_v2.1_withbark.RData",
+                "bytes": 4249392,
+                "repository_md5": "md5:ef0b5eab8d43b9387d839cc24500c0f8",
+                "url": "https://zenodo.org/api/records/16919510/files/gwdd_v2.1_withbark.RData/content"
+              },
+              {
+                "name": "gwdd_v2.1.RData",
+                "bytes": 4059846,
+                "repository_md5": "md5:cc113b05c2a16d45cf962d9684bc0249",
+                "url": "https://zenodo.org/api/records/16919510/files/gwdd_v2.1.RData/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "WOOD_VERSION_DOI",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.20815517",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.561959+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"ad1d72d6b8bea52c7c21694d178508e8\""
+      },
+      "metadata_bytes": 103946,
+      "metadata_sha256": "ad1d72d6b8bea52c7c21694d178508e886ddf1bde01947bebe9fe5313d01cb1e",
+      "observed": {
+        "doi": "10.5281/zenodo.20815517",
+        "titles": [
+          {
+            "title": "Global Wood Density Database v.2 (GWDD v.2)"
+          }
+        ],
+        "version": "v2.2 (with metadata)",
+        "dates": [
+          {
+            "date": "2026-06-23",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.16919509",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.20815517",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2026
+      }
+    },
+    {
+      "id": "WOOD_CONCEPT_DOI",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.16919509",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.562340+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"6a1cf8d4aa0b31922a6350a339774441\""
+      },
+      "metadata_bytes": 104317,
+      "metadata_sha256": "6a1cf8d4aa0b31922a6350a339774441b7a0047922ee9044366411f0351bf1e8",
+      "observed": {
+        "doi": "10.5281/zenodo.16919509",
+        "titles": [
+          {
+            "title": "Global Wood Density Database v.2 (GWDD v.2)"
+          }
+        ],
+        "version": "v2.2 (with metadata)",
+        "dates": [
+          {
+            "date": "2026-06-23",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.18262736",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.16919510",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.20815517",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.16919509",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2026
+      }
+    },
+    {
+      "id": "WOOD_ARTICLE",
+      "url": "https://api.crossref.org/works/10.1111/nph.70860",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.562672+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 63349,
+      "metadata_sha256": "88d8014606e3fffec1cc7720201d36796970e7a2f9292fde82ab94ca7c682535",
+      "observed": {
+        "DOI": "10.1111/nph.70860",
+        "title": [
+          "Beyond species means – the intraspecific contribution to global wood density variation"
+        ],
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              16
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "WOOD_PREDECESSOR",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.234",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.563341+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"c4c24f8f23985368bf326a5340e86844\""
+      },
+      "metadata_bytes": 39002,
+      "metadata_sha256": "c4c24f8f23985368bf326a5340e8684470bfd383c3855a089151be2b38fe0eae",
+      "observed": {
+        "doi": "10.5061/dryad.234",
+        "titles": [
+          {
+            "title": "Data from: Towards a worldwide wood economics spectrum"
+          }
+        ],
+        "version": "5",
+        "dates": [
+          {
+            "date": "2020-04-22T14:58:03Z",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2009-02-04T23:35:24Z",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2009-02-04T23:35:24Z",
+            "dateType": "Available"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0-1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsCitedBy",
+            "relatedIdentifier": "10.1111/j.1461-0248.2009.01285.x",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://datadryad.org/dataset/doi:10.5061/dryad.234",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2009
+      }
+    },
+    {
+      "id": "WOOD_SPECIES_HEAD",
+      "url": "https://zenodo.org/api/records/20815517/files/gwddagg_v2.2_species.csv/content",
+      "method": "HEAD",
+      "retrieved_utc": "2026-12-10T20:21:14.570906+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "2101694",
+        "Last-Modified": "Mon, 06 Jul 2026 01:03:09 GMT"
+      }
+    },
+    {
+      "id": "WOOD_COLUMNS_HEAD",
+      "url": "https://zenodo.org/api/records/20815517/files/columns_gwdd_v2.2.csv/content",
+      "method": "HEAD",
+      "retrieved_utc": "2026-12-10T20:21:14.831146+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "3497",
+        "Last-Modified": "Mon, 06 Jul 2026 01:03:01 GMT"
+      }
+    },
+    {
+      "id": "WCVP_PROJECT",
+      "url": "https://api.checklistbank.org/dataset/2000",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.889273+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "933"
+      },
+      "metadata_bytes": 933,
+      "metadata_sha256": "d0cf7c7820bc1fda939b700f94f119404950a0ba65fbd6ed890563ec10745317",
+      "observed": {
+        "key": 2000,
+        "type": "taxonomic",
+        "title": "World Checklist of Vascular Plants",
+        "attempt": 246,
+        "issued": "2026-12-02",
+        "version": "2026-12-02",
+        "doi": "10.48580/d4dz",
+        "versionDoi": "10.48580/d4dz.v246",
+        "license": "cc by",
+        "imported": "2026-12-07T21:50:22.773543"
+      }
+    },
+    {
+      "id": "WCVP_IMPORT",
+      "url": "https://api.checklistbank.org/dataset/2000/import/246",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:14.915393+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "4318"
+      },
+      "metadata_bytes": 4318,
+      "metadata_sha256": "b33775d5460086d02a58a25e73b1d6d5ed08ba53a9ba8eb330719162cb7c93cd",
+      "observed": {
+        "datasetKey": 2000,
+        "attempt": 246,
+        "job": "ImportJob",
+        "status": "finished",
+        "started": "2026-12-07T20:22:01.110182",
+        "finished": "2026-12-07T21:50:22.773543",
+        "format": "dwca",
+        "downloadUri": "https://storage.googleapis.com/powop-content/backbone/powoNames.zip",
+        "download": "2026-12-02T08:45:38",
+        "md5": "6CDE1A3B82CC4C16A2BB7E63454F8D9E"
+      }
+    },
+    {
+      "id": "WCVP_FRONT",
+      "url": "https://www.checklistbank.org/dataset/2000/imports/246",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:15.117305+00:00",
+      "status": 307
+    },
+    {
+      "id": "WCVP_VERSION_DOI",
+      "url": "https://api.datacite.org/dois/10.48580/d4dz.v246",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:15.225604+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"6c5a94a495a30f175bbf93c632541a2a\""
+      },
+      "metadata_bytes": 3566,
+      "metadata_sha256": "6c5a94a495a30f175bbf93c632541a2ad9efbd9c1d0ea92968f78a193ecb4bbf",
+      "observed": {
+        "doi": "10.48580/d4dz.v246",
+        "titles": [
+          {
+            "title": "World Checklist of Vascular Plants"
+          }
+        ],
+        "version": "2026-12-02",
+        "dates": [],
+        "rightsList": [],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsNewVersionOf",
+            "relatedIdentifier": "10.48580/d4dz.v245",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.48580/d4dz",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "url": "https://www.checklistbank.org/dataset/2000/imports/246",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2026
+      }
+    },
+    {
+      "id": "WCVP_CONCEPT_DOI",
+      "url": "https://api.datacite.org/dois/10.48580/d4dz",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:15.291160+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"d7127a3a2d1475f609b7211f1286bc17\""
+      },
+      "metadata_bytes": 4136,
+      "metadata_sha256": "d7127a3a2d1475f609b7211f1286bc17e2c4182261176b327739927ed8967e99",
+      "observed": {
+        "doi": "10.48580/d4dz",
+        "titles": [
+          {
+            "title": "World Checklist of Vascular Plants"
+          }
+        ],
+        "version": "2026-12-02",
+        "dates": [],
+        "rightsList": [],
+        "relatedIdentifiers": [],
+        "url": "https://www.checklistbank.org/dataset/2000",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2026
+      }
+    },
+    {
+      "id": "WCVP_UPSTREAM_HEAD",
+      "url": "https://storage.googleapis.com/powop-content/backbone/powoNames.zip",
+      "method": "HEAD",
+      "retrieved_utc": "2026-12-10T20:21:15.354778+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "131801264",
+        "ETag": "\"fcfbbb79a2c7f57712041f4a5718bdec\"",
+        "Last-Modified": "Wed, 09 Dec 2026 08:43:32 GMT",
+        "x-goog-generation": "1796805812274490",
+        "x-goog-hash": [
+          "crc32c=diEdDw==",
+          "md5=/Pu7eaLH9XcSBB9KVxi97A=="
+        ],
+        "provider_md5_hex": "fcfbbb79a2c7f57712041f4a5718bdec"
+      }
+    },
+    {
+      "id": "KEW_VERSION10",
+      "url": "https://api.datacite.org/dois/10.34885/nswv-8994",
+      "method": "GET",
+      "retrieved_utc": "2026-12-10T20:21:15.445107+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"4ca451e1b2e57b50f7a07358538cd94c\""
+      },
+      "metadata_bytes": 3689,
+      "metadata_sha256": "4ca451e1b2e57b50f7a07358538cd94c1a1de55916758f04a937f4df106135dd",
+      "observed": {
+        "doi": "10.34885/nswv-8994",
+        "titles": [
+          {
+            "title": "World Checklist of Vascular Plants (WCVP) – Version 10."
+          }
+        ],
+        "version": "10",
+        "dates": [
+          {
+            "date": "2026-08-11T10:38:00Z",
+            "dateType": "Available"
+          }
+        ],
+        "rightsList": [],
+        "relatedIdentifiers": [],
+        "url": "https://kew.iro.bl.uk/handle/britishlibrary-iro/674",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "publicationYear": 2022
+      }
+    }
+  ]
+}

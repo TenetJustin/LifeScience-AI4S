@@ -1,0 +1,72 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "task": "M1-SCI-03",
+  "mapping_index": 83,
+  "audited_archive_count": 1,
+  "archive": {
+    "title": "Statistical evaluation of character support reveals the instability of higher-level dinosaur phylogeny",
+    "release_doi": "10.5281/zenodo.7979718",
+    "concept_doi": "10.5281/zenodo.7648235",
+    "native_release_label": "v5",
+    "issued": "2023-05-28",
+    "structured_version": null,
+    "archive_license": "cc-by-4.0",
+    "archived_files_count": 26,
+    "publication_roles": {
+      "article_doi": "10.1038/s41598-023-35784-3",
+      "article_published_online": "2023-06-07",
+      "preprint_doi": "10.1101/2023.01.25.525612",
+      "preprint_version": "1",
+      "preprint_posted": "2023-01-26",
+      "article_and_preprint_registered_relation": "has-preprint",
+      "exact_article_to_v5_relation_verified": false,
+      "article_headers_no_redirect_http": 303
+    },
+    "previous_release": {
+      "doi": "10.5281/zenodo.7945723", "native_label": "v4", "issued": "2023-05-17",
+      "manifest_hash_changed_names": ["Figures.zip", "evaluate_topologies.R"],
+      "matching_component_hashes_identify_v5_uniquely": false
+    },
+    "version_family_exact_dois": ["10.5281/zenodo.7648236", "10.5281/zenodo.7905201", "10.5281/zenodo.7905216", "10.5281/zenodo.7945723", "10.5281/zenodo.7979718"]
+  },
+  "verified_component_locations": [
+    {
+      "name": "baron.nex",
+      "head_receipt": "MATRIX_HEAD",
+      "size_bytes": 37128,
+      "archive_md5": "md5:f7f0270ca0a524ebc49fa98b6a8540c5",
+      "role_from_archive_context": "candidate morphology character matrix input",
+      "archive_roles_basis_only": true,
+      "all_five_archive_records_same_metadata_hash_and_size": true,
+      "scientific_file_payload_inspected": false
+    },
+    {
+      "name": "Tree_comparisons.zip",
+      "head_receipt": "COMPARISON_HEAD",
+      "size_bytes": 1318297,
+      "archive_md5": "md5:dd229989cfca8861817b0ac86192a583",
+      "role_from_archive_context": "separately indexed tree-comparison archive",
+      "archive_roles_basis_only": true,
+      "all_five_archive_records_same_metadata_hash_and_size": true,
+      "scientific_file_payload_inspected": false
+    }
+  ],
+  "scientific_boundary": {
+    "archive_main_role": "Comparison of competing higher-level dinosaur relationships using fossil morphological character evidence",
+    "individually_addressable_components_verified": true,
+    "independent_component_dois_verified": false,
+    "archive_input_matrix_alone_demonstrates_topology": false,
+    "comparison_zip_members_and_topology_verified": false,
+    "unique_tree_supported_by_repository_author_abstract": false,
+    "third_party_matrix_rights_verified_separately": false,
+    "asset_source_md5_computed_locally": false
+  },
+  "limits": {
+    "mapping_status": "same_local_conditions_candidate",
+    "g2": "open",
+    "research_payload_requests": 0,
+    "site_coordinates_retained": 0,
+    "formal_asset_admission": false,
+    "classification_rules_changed": false
+  }
+}

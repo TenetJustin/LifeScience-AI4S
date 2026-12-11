@@ -1,0 +1,125 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "result": "independent_source_specification_replayed",
+  "source_receipts_sha256": "0b743bea7ead781075fc0caa9f55276a16082f61a9f2c42a954e54925f3094d1",
+  "observed_structure": {
+    "ford_blocks": 42,
+    "field_pairs": {
+      "include": 139,
+      "exclude": 28
+    },
+    "same_row_both_roles": 13,
+    "duplicate_or_mutually_exclusive_same_pairs": 0,
+    "included_at_more_than_one_target": 4,
+    "field_without_d_cells": [
+      "E209",
+      "E210",
+      "E211",
+      "E212",
+      "E213",
+      "E214",
+      "E245",
+      "E246",
+      "E247",
+      "E248",
+      "E254",
+      "E262",
+      "E263",
+      "E264",
+      "E280",
+      "E281",
+      "E296",
+      "E313"
+    ],
+    "fields_with_padding": 9,
+    "current_parent_not_listed_in_same_ford_block": 10,
+    "current_endpoint_status_counts": {
+      "label_matched": 155,
+      "label_changed": 11,
+      "code_missing": 1
+    },
+    "not_automatically_projectable": {
+      "label_changed": [
+        [
+          "E192",
+          "450101",
+          "5.2"
+        ],
+        [
+          "E193",
+          "450104",
+          "5.2"
+        ],
+        [
+          "E194",
+          "450111",
+          "5.2"
+        ],
+        [
+          "E195",
+          "450112",
+          "5.2"
+        ],
+        [
+          "E196",
+          "450115",
+          "5.2"
+        ],
+        [
+          "E197",
+          "450116",
+          "5.2"
+        ],
+        [
+          "E198",
+          "450117",
+          "5.2"
+        ],
+        [
+          "F225",
+          "440708",
+          "5.4"
+        ],
+        [
+          "E258",
+          "440708",
+          "5.7"
+        ],
+        [
+          "E263",
+          "451805",
+          "5.7"
+        ],
+        [
+          "E299",
+          "450303",
+          "6.4"
+        ]
+      ],
+      "code_missing": [
+        [
+          "E199",
+          "450126",
+          "5.2"
+        ]
+      ]
+    }
+  },
+  "scoped_field_source_examples": 6,
+  "synthetic_structural_cases": {
+    "independent_e_f_with_blank_d": [
+      "E11",
+      "F11"
+    ],
+    "new_b_block": "E12",
+    "reset_without_valid_b": "E13",
+    "non_heading_b_numeric": "E14",
+    "footer_not_heading": "F15",
+    "numeric_and_formula_cells_rejected": [
+      "E16",
+      "F16"
+    ]
+  },
+  "task_01_11": "partial",
+  "formal_approval": false
+}

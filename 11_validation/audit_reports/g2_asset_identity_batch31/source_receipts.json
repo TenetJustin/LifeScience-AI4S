@@ -1,0 +1,502 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "research_payload_requests": 0,
+  "archive_video_names_retained": 0,
+  "sensitive_observation_fields_retained": 0,
+  "sources": [
+    {
+      "id": "FLIGHT_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/17691992",
+      "retrieved_utc": "2026-12-10T21:28:19.698016+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "7178",
+        "ETag": "\"5\""
+      },
+      "metadata_bytes": 7178,
+      "metadata_sha256": "67d73851cb49f406fdd3b3e729fd371b9b34f61e7378ecdb09a6d30dd7a1a118",
+      "observed": {
+        "doi": "10.5281/zenodo.17691992",
+        "concept_doi": "10.5281/zenodo.15107001",
+        "version": "6",
+        "issued": "2025-11-23",
+        "license": "cc-by-nd-4.0",
+        "file_count": 13,
+        "file_type_counts": {
+          ".csv": 1,
+          ".mov": 1,
+          ".mp4": 9,
+          ".rmd": 1,
+          ".txt": 1
+        },
+        "selected_nongeographic_manifest_entries": [
+          {
+            "name": "Flight_masterfile.csv",
+            "bytes": 193677,
+            "archive_md5": "md5:834a2e86595ef6073d5df88a76c57cf9",
+            "url": "https://zenodo.org/api/records/17691992/files/Flight_masterfile.csv/content"
+          },
+          {
+            "name": "README.txt",
+            "bytes": 9975,
+            "archive_md5": "md5:3234e72f05e5dc94798a7f9408097a03",
+            "url": "https://zenodo.org/api/records/17691992/files/README.txt/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FLIGHT_NATIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/records/17691992",
+      "retrieved_utc": "2026-12-10T21:28:19.698639+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "103605"
+      },
+      "metadata_bytes": 103605,
+      "metadata_sha256": "8157e5cb8227176b54c880b4ab532089f5a1d3c28f2c848ff0fa73f7cc6230e5",
+      "observed": {
+        "publication_label": "Published November 23, 2025 | Version 6",
+        "version_label": "6"
+      }
+    },
+    {
+      "id": "FLIGHT_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/17691992/versions",
+      "retrieved_utc": "2026-12-10T21:28:19.699194+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "42019"
+      },
+      "metadata_bytes": 42019,
+      "metadata_sha256": "105adc0ccb5bdb8fbb0fab6e927f441de7ca2bf3b261fc606a59aad31f970c00",
+      "observed": {
+        "records": [
+          {
+            "doi": "10.5281/zenodo.21831138",
+            "version_field": null,
+            "issued": "2026-08-07",
+            "license_label": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.17691992",
+            "version_field": "6",
+            "issued": "2025-11-23",
+            "license_label": "cc-by-nd-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.17598644",
+            "version_field": null,
+            "issued": "2025-11-14",
+            "license_label": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.17352053",
+            "version_field": "4",
+            "issued": "2025-10-14",
+            "license_label": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.17333904",
+            "version_field": "3",
+            "issued": "2025-10-12",
+            "license_label": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.16902847",
+            "version_field": null,
+            "issued": "2025-08-19",
+            "license_label": "cc-by-4.0"
+          },
+          {
+            "doi": "10.5281/zenodo.15107002",
+            "version_field": null,
+            "issued": "2025-03-29",
+            "license_label": "cc-by-4.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FLIGHT_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.17691992",
+      "retrieved_utc": "2026-12-10T21:28:19.699673+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"7c3072224a5200720928f671d5f3e1c1\""
+      },
+      "metadata_bytes": 5532,
+      "metadata_sha256": "7c3072224a5200720928f671d5f3e1c1025d8b49b9678b8dfa776411756f095b",
+      "observed": {
+        "doi": "10.5281/zenodo.17691992",
+        "titles": [
+          {
+            "title": "Group flight initiation in Greylag geese (Anser anser)"
+          }
+        ],
+        "version": "6",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution No Derivatives 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-nd-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2025-11-23",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2025-11-23",
+            "dateType": "Available"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.15107001",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FLIGHT_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15107001",
+      "retrieved_utc": "2026-12-10T21:28:19.700270+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"1416c7fae20628ca2d92c57d3bfa1a2e\""
+      },
+      "metadata_bytes": 8525,
+      "metadata_sha256": "1416c7fae20628ca2d92c57d3bfa1a2eee25ddc063c4d8648586b8ab60ee712f",
+      "observed": {
+        "doi": "10.5281/zenodo.15107001",
+        "titles": [
+          {
+            "title": "Group flight initiation in Greylag geese (Anser anser)"
+          }
+        ],
+        "version": "6",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-08-07",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2025-11-23",
+            "dateType": "Available"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.16902847",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.17598644",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15107002",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.17352053",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.21831138",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.17333904",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.17691992",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FLIGHT_PREPRINT",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.64898/2026.10.26.761644",
+      "retrieved_utc": "2026-12-10T21:28:19.701021+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 18821,
+      "metadata_sha256": "5faa6c2fd444c97a5da1b2874ed7fc52ad3bd11e9694219529ec4f2ddeee8ec5",
+      "observed": {
+        "DOI": "10.64898/2026.10.26.761644",
+        "title": [
+          "Greylag geese (Anser anser) initiate group flight based on the number and identities of callers"
+        ],
+        "type": "posted-content",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              30
+            ]
+          ]
+        },
+        "relation": {},
+        "author_natural_events_anchor": true,
+        "exact_zenodo_release_mentioned_in_registry_references": false
+      }
+    },
+    {
+      "id": "FLIGHT_README_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/17691992/files/README.txt/content",
+      "retrieved_utc": "2026-12-10T21:28:19.701322+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "9975",
+        "Content-Disposition": "inline",
+        "Last-Modified": "Fri, 27 Nov 2026 11:28:22 GMT"
+      }
+    },
+    {
+      "id": "ND_TERMS",
+      "method": "GET",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode.en",
+      "retrieved_utc": "2026-12-10T21:28:19.986014+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Wed, 02 Dec 2026 13:02:27 GMT"
+      },
+      "metadata_bytes": 49472,
+      "metadata_sha256": "295bc6c89f3c97f5f2fec33ccfc068930b34b965b5f7794bd7cc15bd9316ee36",
+      "observed": {
+        "anchors": [
+          "reproduce and Share the Licensed Material",
+          "produce and reproduce, but not Share, Adapted Material",
+          "retain the following if it is supplied"
+        ]
+      }
+    },
+    {
+      "id": "CALLS_FIGSHARE",
+      "method": "GET",
+      "url": "https://api.figshare.com/v2/articles/34014629/versions/2",
+      "retrieved_utc": "2026-12-10T21:28:20.077433+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "5828"
+      },
+      "metadata_bytes": 5828,
+      "metadata_sha256": "f1b3716a7006a338c18647482130241c395e06b1886cea104ff74187fe1ecac6",
+      "observed": {
+        "doi": "10.6084/m9.figshare.34014629.v2",
+        "title": "Vocal identity and information content in the flight initiation calls of greylag geese (<i>Anser anser</i>)",
+        "version": 2,
+        "license": {
+          "value": 1,
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "published_date": "2026-10-13T09:05:06Z",
+        "references": [
+          "https://doi.org/10.1080/09524622.2026.2731373"
+        ],
+        "files": [
+          {
+            "id": 69424655,
+            "name": "tbio_a_2731373_sm3179.docx",
+            "size": 307464,
+            "is_link_only": false,
+            "download_url": "https://ndownloader.figshare.com/files/69424655",
+            "supplied_md5": "ec03883f1e17c030456eacffde90b608",
+            "computed_md5": "ec03883f1e17c030456eacffde90b608",
+            "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CALLS_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.34014629.v2",
+      "retrieved_utc": "2026-12-10T21:28:20.114470+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"fbe0c2c51b23035bd173bf203f6271b6\""
+      },
+      "metadata_bytes": 9024,
+      "metadata_sha256": "fbe0c2c51b23035bd173bf203f6271b680ffb55d9bcd8cb3a73a5aaaeb5b67c3",
+      "observed": {
+        "doi": "10.6084/m9.figshare.34014629.v2",
+        "titles": [
+          {
+            "title": "Vocal identity and information content in the flight initiation calls of greylag geese (<i>Anser anser</i>)"
+          }
+        ],
+        "version": "2",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-10-13",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-10-13",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2026-10-13",
+            "dateType": "Issued"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsIdenticalTo",
+            "relatedIdentifier": "10.6084/m9.figshare.34014629",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1080/09524622.2026.2731373",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CALLS_ALIAS",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.34014629",
+      "retrieved_utc": "2026-12-10T21:28:20.219132+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"204aa638e5afc4f3092d3d3d9c9daca1\""
+      },
+      "metadata_bytes": 8689,
+      "metadata_sha256": "204aa638e5afc4f3092d3d3d9c9daca1597ca866ee96758cba0b5d865dd3e755",
+      "observed": {
+        "doi": "10.6084/m9.figshare.34014629",
+        "titles": [
+          {
+            "title": "Vocal identity and information content in the flight initiation calls of greylag geese (<i>Anser anser</i>)"
+          }
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-10-13",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-10-13",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2026-10-13",
+            "dateType": "Issued"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1080/09524622.2026.2731373",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CALLS_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1080/09524622.2026.2731373",
+      "retrieved_utc": "2026-12-10T21:28:20.382404+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 13727,
+      "metadata_sha256": "18bf476b6316c39161898ed33b7e4ef4638ce65716305ea6ee659548e9c6703f",
+      "observed": {
+        "DOI": "10.1080/09524622.2026.2731373",
+        "title": [
+          "Vocal identity and information content in the flight initiation calls of greylag geese (\n                    <i>Anser anser</i>\n                    )"
+        ],
+        "type": "journal-article",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              28
+            ]
+          ]
+        },
+        "relation": {}
+      }
+    },
+    {
+      "id": "CALLS_DOCX_HEAD",
+      "method": "HEAD",
+      "url": "https://ndownloader.figshare.com/files/69424655",
+      "retrieved_utc": "2026-12-10T21:28:20.434540+00:00",
+      "status": 302,
+      "redirect_host_only": "s3-eu-west-1.amazonaws.com"
+    }
+  ]
+}

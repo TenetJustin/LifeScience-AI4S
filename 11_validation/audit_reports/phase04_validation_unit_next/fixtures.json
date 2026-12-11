@@ -1,0 +1,136 @@
+[
+  {
+    "id": "grid_v4r1_identity",
+    "claim": "release",
+    "value": [
+      "grid_v4r1",
+      "10.3334/ornldaac/2129",
+      "4.1"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "station_v4r1_identity",
+    "claim": "release",
+    "value": [
+      "xval_v4r1",
+      "10.3334/ornldaac/2132",
+      "4.1"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "grid_id_for_station_results",
+    "claim": "release",
+    "value": [
+      "xval_v4r1",
+      "10.3334/ornldaac/2129",
+      "4.1"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "site_day_summary",
+    "claim": "summary",
+    "value": "station-day",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "all_grid_cells_summary",
+    "claim": "summary",
+    "value": "1 km grid-cell day",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "site_withhold",
+    "claim": "split",
+    "value": "single observation from same-day nearby-station sample",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "entire_site_holdout",
+    "claim": "split",
+    "value": "all observations from one station",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "weather_group_holdout",
+    "claim": "group_disjoint",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "primary_quantity",
+    "claim": "validated_directly",
+    "value": "Tmax",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "secondary_quantity",
+    "claim": "validated_directly",
+    "value": "SWE",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "2015_total_published_metrics",
+    "claim": "table_3",
+    "value": [
+      "total_day",
+      "−8.3990",
+      "0.0000",
+      20476
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "use_aggregate_as_daily",
+    "claim": "table_3",
+    "value": [
+      "total_day",
+      "0.0000",
+      "0.0000",
+      20476
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "2015_fractional_different_count",
+    "claim": "table_3",
+    "value": [
+      "fractional_day",
+      "−19.0945",
+      "2.6515",
+      20467
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "table_1_count_reused_as_table_3",
+    "claim": "table_3",
+    "value": [
+      "total_day",
+      "−8.3990",
+      "0.0000",
+      6877546
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "table_sample_intersection",
+    "claim": "record_members_match",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "grid_timing_check",
+    "claim": "st4",
+    "value": "timing of precipitation",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "grid_amount_check",
+    "claim": "st4",
+    "value": "all-grid amount generalization",
+    "expected": "scope_mismatch"
+  }
+]

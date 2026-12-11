@@ -1,0 +1,195 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "baseline_checker_sha256": "dd74404d92f90801934350a9a591e5f4f237f57ac0639f79654523c85a95b855",
+  "current_checker_sha256": "5efa7e5a557398e6f96c12cb24e0bb356d82901463551caa69f5586f3ee03684",
+  "tracker_sha256": "7670d9629e17008d0749315af0e45385a440ab171e33118ed74fb65db0917632",
+  "roadmap_sha256": "216c9c2912ec2add9c25f0c3713020bc44ac1cbe3bcfbe1db7df48d09e5df693",
+  "task_graph_vertices": 256,
+  "phase_graph_vertices": 17,
+  "phase_order": [
+    "00",
+    "01",
+    "04",
+    "02",
+    "03",
+    "05",
+    "06",
+    "07",
+    "08",
+    "11",
+    "12",
+    "09",
+    "10",
+    "13",
+    "14",
+    "15",
+    "16"
+  ],
+  "task_dependency_edges": 24,
+  "phase_dependency_edges": 29,
+  "delivery_checks": [
+    {
+      "action": "formal_codes_and_schema",
+      "roadmap_anchors": [
+        "G2 --> P06[",
+        "G2 --> P07["
+      ],
+      "gate_states": {
+        "G2": "open"
+      },
+      "supporting_phases_task_counts": {},
+      "owner_reserved": false
+    },
+    {
+      "action": "real_asset_pilot",
+      "roadmap_anchors": [
+        "真实试点依赖 06、07"
+      ],
+      "gate_states": {
+        "G2": "open"
+      },
+      "supporting_phases_task_counts": {
+        "06": {
+          "completed": 0,
+          "tasks": 14
+        },
+        "07": {
+          "completed": 14,
+          "tasks": 17
+        }
+      },
+      "owner_reserved": false
+    },
+    {
+      "action": "bulk_platform_and_dataset_research",
+      "roadmap_anchors": [
+        "G3 后按地区或学科分批",
+        "G3 后随 09 的成熟批次开展"
+      ],
+      "gate_states": {
+        "G3": "open"
+      },
+      "supporting_phases_task_counts": {
+        "08": {
+          "completed": 0,
+          "tasks": 11
+        }
+      },
+      "owner_reserved": false
+    },
+    {
+      "action": "retrospective_and_formal_release_assembly",
+      "roadmap_anchors": [
+        "复盘定稿依赖 G4",
+        "G4 --> P16["
+      ],
+      "gate_states": {
+        "G4": "open"
+      },
+      "supporting_phases_task_counts": {
+        "14": {
+          "completed": 2,
+          "tasks": 22
+        }
+      },
+      "owner_reserved": false
+    },
+    {
+      "action": "owner_final_acceptance_and_external_submission",
+      "roadmap_anchors": [
+        "G5 --> Owner["
+      ],
+      "gate_states": {
+        "G5": "open"
+      },
+      "supporting_phases_task_counts": {},
+      "owner_reserved": true
+    }
+  ],
+  "pilot_precheck_roadmap_anchor": "现在可做对象、许可及方法预检。",
+  "fixture_count": 10,
+  "fixtures": [
+    {
+      "fixture": "repository_baseline",
+      "historical_passed": true,
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    },
+    {
+      "fixture": "two_task_cycle",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Circular task dependency: 03.01 -> 03.02 -> 03.01"
+      }
+    },
+    {
+      "fixture": "phase_cycle",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Circular phase dependency: 00 -> 01 -> 02 -> 03 -> 05 -> 06 -> 08 -> 09 -> 10 -> 13 -> 14 -> 15 -> 16 -> 00"
+      }
+    },
+    {
+      "fixture": "unknown_phase_prerequisite",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Invalid phase dependency: 08"
+      }
+    },
+    {
+      "fixture": "duplicate_task_prerequisite",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Invalid task dependency: 03.01"
+      }
+    },
+    {
+      "fixture": "duplicate_phase_record",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Duplicate phase ID"
+      }
+    },
+    {
+      "fixture": "wrong_task_phase",
+      "historical_passed": true,
+      "current": {
+        "passed": false,
+        "diagnostic": "Incorrect task phase: 03.01"
+      }
+    },
+    {
+      "fixture": "existing_self_dependency_guard",
+      "historical_passed": false,
+      "current": {
+        "passed": false,
+        "diagnostic": "Invalid task dependency: 03.01"
+      }
+    },
+    {
+      "fixture": "existing_missing_task_guard",
+      "historical_passed": false,
+      "current": {
+        "passed": false,
+        "diagnostic": "Invalid task dependency: 03.01"
+      }
+    },
+    {
+      "fixture": "valid_later_task_prerequisite",
+      "historical_passed": true,
+      "current": {
+        "passed": true,
+        "task_count": 256
+      }
+    }
+  ],
+  "approved_gate": null,
+  "authorizes_external_submission": false
+}

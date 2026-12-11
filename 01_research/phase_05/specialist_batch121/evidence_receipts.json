@@ -1,0 +1,88 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "sources": [
+    {
+      "source_id": "EEA-ATLAS-PRESS",
+      "url": "https://www.eea.europa.eu/en/newsroom/news/european-environment-and-health-atlas",
+      "retrieved_at": "2026-12-11T09:44:46+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.eea.europa.eu/en/newsroom/news/european-environment-and-health-atlas",
+      "content_type": "text/html",
+      "bytes": 1134828,
+      "sha256": "f50a741ba4ac9c88641521bab46fb5a714bc973cd421223350be5191e8db2b2d",
+      "publisher": "European Environment Agency",
+      "edition": "European environment and health atlas 首次发布公告；2023-05-03，未核图谱后续独立版本",
+      "publication_date": "2023-05-03"
+    },
+    {
+      "source_id": "EEA-EU-QUALITY-2024",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/europes-air-quality-status-2024",
+      "retrieved_at": "2026-12-11T09:44:46+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.eea.europa.eu/en/analysis/publications/europes-air-quality-status-2024",
+      "content_type": "text/html",
+      "bytes": 1521658,
+      "sha256": "d8ad800debb7901bad20ff6f7d4ada78a516bd2383c168375c3631d3ebc1da1b",
+      "publisher": "European Environment Agency",
+      "edition": "Europe’s air quality status 2024 简报，2024-06-06，正文标有 2022–2023 覆盖",
+      "publication_date": "2024-06-06"
+    },
+    {
+      "source_id": "EEA-BURDEN-2024",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-2024",
+      "retrieved_at": "2026-12-11T09:44:09+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-2024",
+      "content_type": "text/html",
+      "bytes": 1466636,
+      "sha256": "36f47dbb3254e5033fc7cca7f5c81d2e703d003075f30770acf95ed0a6d7278b",
+      "publisher": "European Environment Agency",
+      "edition": "Harm to human health from air pollution in Europe: burden of disease status, 2024 简报，2024-12-10",
+      "publication_date": "2024-12-10"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B121-ATLAS-ISSUE",
+      "source_id": "EEA-ATLAS-PRESS",
+      "locator": "正式发布公告 / 标题和发布日期",
+      "nearby_text": "European environment and health atlas goes live / Published 03 May 2023",
+      "interpretation": "同一机构的初次图谱发行可独立定位。"
+    },
+    {
+      "id": "B121-ATLAS-MAPS",
+      "source_id": "EEA-ATLAS-PRESS",
+      "locator": "正式发布公告 / 介绍公开展示范围",
+      "nearby_text": "the atlas presents data and information / set of detailed maps",
+      "interpretation": "原始说明确认有多主题地图和健康信息展示，未确认这些地图共享一项联合研究结果。"
+    },
+    {
+      "id": "B121-EEA-OBSERVED",
+      "source_id": "EEA-EU-QUALITY-2024",
+      "locator": "2024 状态简报 / 数据来源和监测单位",
+      "nearby_text": "officially reported to the EEA / monitoring stations",
+      "interpretation": "正式报告追溯到成员机构上报的环境监测观测。"
+    },
+    {
+      "id": "B121-EEA-WINDOW",
+      "source_id": "EEA-EU-QUALITY-2024",
+      "locator": "2024 状态简报 / 正文开头的说明和适用年份",
+      "nearby_text": "in 2022 and 2023 in relation to current EU air quality",
+      "interpretation": "简报发布日期与实际监测覆盖窗口分别登记。"
+    },
+    {
+      "id": "B121-EEA-ESTIMATED",
+      "source_id": "EEA-BURDEN-2024",
+      "locator": "2024 健康负担简报 / 前言及 Key messages",
+      "nearby_text": "estimated impact on population health / In 2022, European citizens",
+      "interpretation": "健康负担是报告发布的人群估计，涉及 2022 暴露语境。"
+    },
+    {
+      "id": "B121-EEA-INPUT-ROLE",
+      "source_id": "EEA-BURDEN-2024",
+      "locator": "2024 健康负担简报 / 版本与来源说明",
+      "nearby_text": "concentration maps, where / demographic data",
+      "interpretation": "报告区分环境空间来源及人口来源。字段关系和实际估计的出处属于此报告，可与图谱初次发行分开追溯。"
+    }
+  ]
+}

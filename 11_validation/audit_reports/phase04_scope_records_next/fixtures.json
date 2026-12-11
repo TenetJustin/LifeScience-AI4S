@@ -1,0 +1,136 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "property_unit_depth_defined": true,
+    "same_profile_grouped": true,
+    "independent_geography_proven": true,
+    "out_of_fit_scope_proven": true,
+    "actual_fold_members_known": true,
+    "empirical_denominator_known": true,
+    "nominal_interval_known": true,
+    "paper_directions_consistent": true,
+    "snapshot_and_manifest_match": true,
+    "rights_scope_matches": true,
+    "data_component_use_proven": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "reported_fold",
+      "overrides": {},
+      "expected": "reported_fold_design"
+    },
+    {
+      "id": "T02",
+      "claim": "reported_fold",
+      "overrides": {
+        "same_profile_grouped": false
+      },
+      "expected": "pending:same_profile_grouped"
+    },
+    {
+      "id": "T03",
+      "claim": "independent_validation",
+      "overrides": {},
+      "expected": "independent_validation_review_candidate"
+    },
+    {
+      "id": "T04",
+      "claim": "independent_validation",
+      "overrides": {
+        "independent_geography_proven": false
+      },
+      "expected": "pending:independent_geography_proven"
+    },
+    {
+      "id": "T05",
+      "claim": "independent_validation",
+      "overrides": {
+        "out_of_fit_scope_proven": false
+      },
+      "expected": "pending:out_of_fit_scope_proven"
+    },
+    {
+      "id": "T06",
+      "claim": "independent_validation",
+      "overrides": {
+        "actual_fold_members_known": null
+      },
+      "expected": "pending:actual_fold_members_known"
+    },
+    {
+      "id": "T07",
+      "claim": "observed_coverage",
+      "overrides": {},
+      "expected": "empirical_coverage_context"
+    },
+    {
+      "id": "T08",
+      "claim": "observed_coverage",
+      "overrides": {
+        "empirical_denominator_known": false
+      },
+      "expected": "pending:empirical_denominator_known"
+    },
+    {
+      "id": "T09",
+      "claim": "author_interpretation",
+      "overrides": {
+        "paper_directions_consistent": false
+      },
+      "expected": "pending:paper_directions_consistent"
+    },
+    {
+      "id": "T10",
+      "claim": "snapshot_use",
+      "overrides": {
+        "snapshot_and_manifest_match": false
+      },
+      "expected": "pending:snapshot_and_manifest_match"
+    },
+    {
+      "id": "T11",
+      "claim": "snapshot_use",
+      "overrides": {
+        "rights_scope_matches": false
+      },
+      "expected": "pending:rights_scope_matches"
+    },
+    {
+      "id": "T12",
+      "claim": "snapshot_use",
+      "overrides": {
+        "data_component_use_proven": false
+      },
+      "expected": "pending:data_component_use_proven"
+    },
+    {
+      "id": "T13",
+      "claim": "author_interpretation",
+      "overrides": {
+        "nominal_interval_known": false
+      },
+      "expected": "pending:nominal_interval_known"
+    }
+  ],
+  "coverage_direction": [
+    {
+      "inside": 95,
+      "denominator": 100,
+      "nominal": 0.9,
+      "expected": "above_nominal"
+    },
+    {
+      "inside": 79,
+      "denominator": 100,
+      "nominal": 0.9,
+      "expected": "below_nominal"
+    },
+    {
+      "inside": 90,
+      "denominator": 100,
+      "nominal": 0.9,
+      "expected": "at_nominal"
+    }
+  ]
+}

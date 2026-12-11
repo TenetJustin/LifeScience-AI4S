@@ -1,0 +1,54 @@
+{
+  "baseline": "8022d4da6bb323c375c28c67998388efd4069b7b",
+  "case_id": "P08A-09",
+  "target": {
+    "source": "ESA WorldCover",
+    "release": "v200",
+    "reference_year": 2021,
+    "tile": "N00E006",
+    "nominal_bbox_crs84": [6, 0, 9, 3],
+    "observed_raster_footprint": null,
+    "evidence": "REF-01 §§3.1, 3.3.1, 3.4.2–3.4.3"
+  },
+  "jrc": {
+    "role": "derived_cross_product_comparator",
+    "id": "JRC/GSW1_4/YearlyHistory",
+    "version": "1.4",
+    "year_selector": {"field": "year", "value": 2021},
+    "target_band": "waterClass",
+    "pixel_size_m": 30,
+    "nominal_collection_overlap": true,
+    "tile_valid_pixel_coverage": null,
+    "anonymous_runtime_access": "metadata_endpoint_401",
+    "registration_license_field": "proprietary",
+    "terms_source": "REF-02 Terms of Use, REF-03 license link",
+    "terms_description": "公开条款载明免费提供且无使用限制，使用成果须注明数据集及论文；发布地图载明 Source: EC JRC/Google。不推断 SPDX 许可证。",
+    "publication_status": "历史版本；发布方下载页已标示 v1.4 deprecated。2021 年度数据仍列于 Earth Engine 目录。",
+    "crosswalk": [
+      {"code": 0, "label": "No data", "target": null, "relation": "missing_observation"},
+      {"code": 1, "label": "Not water", "target": null, "relation": "no_class_equivalence"},
+      {"code": 2, "label": "Seasonal water", "target": 80, "relation": "partial_overlap", "condition": "判据不同，需月级观测核查；不得直接映射到 90 或 95。"},
+      {"code": 3, "label": "Permanent water", "target": 80, "relation": "partial_overlap", "condition": "仅在同尺度、空间水体定义相容且支持超过 9 个月的有效观测后作对照；排除无效观测与沿海混合单元。"}
+    ],
+    "is_ground_truth": false,
+    "evidence": ["REF-01", "REF-02", "REF-03", "REF-04", "REF-05", "REF-06"]
+  },
+  "usgs": {
+    "role": "independent_annotation_source_candidates",
+    "collection": "landsat-c2l2-sr",
+    "window_crs84": [6.45, 0, 6.85, 0.45],
+    "selected_items": [
+      "LC08_L2SP_188060_20210202_20210303_02_T1_SR",
+      "LC08_L2SP_188060_20210813_20210819_02_T1_SR"
+    ],
+    "selection_rule": "只登记 STAC 返回、包含小窗四角且属于 Tier 1 的 Landsat 8 2021 场景作为注释候选。",
+    "rights_and_credit": "USGS 发布的 Landsat 数据使用与交流政策。发布影像需注明 USGS/NASA Landsat Program，衍生品再许可按原政策 §IV.E 判断。",
+    "labelled_units": null,
+    "local_qa_mask_validation": null,
+    "annual_valid_observation_coverage": null,
+    "evidence": ["REF-07", "REF-08", "REF-09"]
+  },
+  "reference_eligible": false,
+  "dataset_payload_fetched": false,
+  "g3_accepted": false
+}

@@ -1,0 +1,345 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "task": "14.16",
+  "sources": {
+    "neon": {
+      "path": "g2_asset_identity_batch55/source_receipts.json",
+      "sha256": "9130d410c5732072f141e0fd81443fe763e19b08ce586df4700ad61ce0fc6fa0"
+    },
+    "inbo": {
+      "path": "g2_asset_identity_batch56/source_receipts.json",
+      "sha256": "a9e15cf99c3876173f36babe7ffa940ed1156b89d5cf714a865f1c082f388a8a"
+    },
+    "license": {
+      "path": "release_license_scope_next/source_receipts.json",
+      "sha256": "ff0ce58365fc1761da2849d246272ac8ad4d04057324af76ab35e009e42b05bf"
+    }
+  },
+  "actual_cases": [
+    {
+      "id": "neon-2025-new_acquisition",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "new_acquisition",
+      "copy_evidence": null,
+      "expected": "current_authenticated_cc_by_terms"
+    },
+    {
+      "id": "neon-2025-training",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "neon-2025-redistribution",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "redistribution",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "neon-2025-output_publication",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "output_publication",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "neon-2026-new_acquisition",
+      "publisher": "NEON",
+      "release": "RELEASE-2026",
+      "doi": "10.48443/v6hs-mx57",
+      "action": "new_acquisition",
+      "copy_evidence": null,
+      "expected": "current_authenticated_cc_by_terms"
+    },
+    {
+      "id": "neon-2026-training",
+      "publisher": "NEON",
+      "release": "RELEASE-2026",
+      "doi": "10.48443/v6hs-mx57",
+      "action": "training",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "neon-2026-redistribution",
+      "publisher": "NEON",
+      "release": "RELEASE-2026",
+      "doi": "10.48443/v6hs-mx57",
+      "action": "redistribution",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "neon-2026-output_publication",
+      "publisher": "NEON",
+      "release": "RELEASE-2026",
+      "doi": "10.48443/v6hs-mx57",
+      "action": "output_publication",
+      "copy_evidence": null,
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "inbo-1.7-new_acquisition",
+      "publisher": "INBO",
+      "release": "1.7",
+      "doi": "10.15468/wwrgcd",
+      "action": "new_acquisition",
+      "copy_evidence": null,
+      "expected": "unresolved_conflicting_release_declarations"
+    },
+    {
+      "id": "inbo-1.7-training",
+      "publisher": "INBO",
+      "release": "1.7",
+      "doi": "10.15468/wwrgcd",
+      "action": "training",
+      "copy_evidence": null,
+      "expected": "unresolved_conflicting_release_declarations"
+    },
+    {
+      "id": "inbo-1.7-redistribution",
+      "publisher": "INBO",
+      "release": "1.7",
+      "doi": "10.15468/wwrgcd",
+      "action": "redistribution",
+      "copy_evidence": null,
+      "expected": "unresolved_conflicting_release_declarations"
+    },
+    {
+      "id": "inbo-1.7-output_publication",
+      "publisher": "INBO",
+      "release": "1.7",
+      "doi": "10.15468/wwrgcd",
+      "action": "output_publication",
+      "copy_evidence": null,
+      "expected": "unresolved_conflicting_release_declarations"
+    }
+  ],
+  "synthetic_cases": [
+    {
+      "id": "verified-prior-copy-reaches-scope-review",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "historical_cc0_scope_review"
+    },
+    {
+      "id": "verified-new-copy-reaches-scope-review",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2026-07-05"
+      },
+      "expected": "current_cc_by_scope_review"
+    },
+    {
+      "id": "published-date-is-not-acquisition",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "publication_date",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "unbound-acquisition-copy",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2026",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "unmatched-copy-doi",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/v6hs-mx57",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "authenticated-channel-without-actual-receipt",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": null,
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "public-http-without-authorized-acquisition",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": false,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "prior-date-without-copy-hash",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "unknown-cutoff-time-same-date",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2026-06-30"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "invalid-acquisition-date",
+      "publisher": "NEON",
+      "release": "RELEASE-2025",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2026-02-30"
+      },
+      "expected": "unresolved_copy_terms"
+    },
+    {
+      "id": "release-doi-conflict",
+      "publisher": "NEON",
+      "release": "RELEASE-2026",
+      "doi": "10.48443/3nka-yg96",
+      "action": "training",
+      "copy_evidence": {
+        "release": "RELEASE-2025",
+        "doi": "10.48443/3nka-yg96",
+        "scope": "actual_acquired_copy",
+        "authorized_channel": true,
+        "receipt_id": "synthetic_receipt_for_replay",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "acquired_date": "2025-06-15"
+      },
+      "expected": "unresolved_release_identity"
+    },
+    {
+      "id": "unversioned-inbo-doi",
+      "publisher": "INBO",
+      "release": null,
+      "doi": "10.15468/wwrgcd",
+      "action": "training",
+      "copy_evidence": null,
+      "expected": "unresolved_release_identity"
+    },
+    {
+      "id": "general-inbo-cc0-cannot-resolve-exact-release",
+      "publisher": "INBO",
+      "release": "1.7",
+      "doi": "10.15468/wwrgcd",
+      "action": "training",
+      "copy_evidence": null,
+      "expected": "unresolved_conflicting_release_declarations",
+      "general_policy": "CC0-1.0"
+    }
+  ],
+  "actual_acquisitions": 0,
+  "account_operations": 0,
+  "actions_approved": [],
+  "gates": {
+    "G2": "open",
+    "G3": "open",
+    "G4": "open",
+    "G5": "open"
+  }
+}

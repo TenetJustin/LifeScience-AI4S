@@ -1,0 +1,64 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "task": "M1-SCI-03",
+  "existing_case": "P08A-09",
+  "prior_case_path": "11_validation/asset_reference_fallback/review.json",
+  "family": "JRC Global Surface Water",
+  "legacy": {
+    "release": "1.4",
+    "annual_asset_id": "JRC/GSW1_4/YearlyHistory",
+    "annual_interval": [1984, 2021],
+    "publisher_deprecates_version": true,
+    "public_catalog_available": true,
+    "deprecation_proves_runtime_removed": false
+  },
+  "newer": {
+    "release": "1.5",
+    "publisher_catalogue_update_displayed": "15-10-2026",
+    "publisher_formal_release_date": null,
+    "long_term_summary_interval": [1984, 2024],
+    "recomputed_yearly_collection": "projects/global-surface-water/assets/GSW1_5/YearlyHistory_2016_2021",
+    "recomputed_interval": [2016, 2021],
+    "extended_yearly_collection": "projects/global-surface-water/assets/GSW1_5/YearlyHistory_2022_2024",
+    "extended_interval": [2022, 2024],
+    "recomputation_source": "Landsat Collection 1",
+    "extension_source": "Landsat Collection 2",
+    "yearly_extensions_contain_1984_2024": false,
+    "historical_yearly_values_byte_equal_or_unchanged": false,
+    "official_release_catalog_reports_monthly_recurrence_limitation_in_both_versions": true
+  },
+  "publication": {
+    "paper_doi": "10.1038/nature20584",
+    "paper_publication_date": "2016-12-07",
+    "only_paper_validated_version_of_record_interval": [1984, 2015],
+    "v14_or_v15_inherits_the_original_validation": false
+  },
+  "access_and_rights": {
+    "subject": "two JRC surface-water derived product releases",
+    "public_distribution_notice_with_attribution": true,
+    "required_if_publishing_map": "Source: EC JRC/Google",
+    "dataset_and_paper_acknowledgement": true,
+    "independent_spdx_identifier_confirmed": null,
+    "underlying_restricted_runtime_permission_inferred": false,
+    "anonymous_asset_head_statuses": {"old": 404, "recomputed": 404, "extension": 404},
+    "asset_runtime_removed_or_permissions_inferred_from_head": false
+  },
+  "limits": {
+    "science_file_or_guide_body_requests": 0,
+    "redirects_followed": false,
+    "coordinates_outputs_or_models_retained": false,
+    "guide_pdf_content_examined": false,
+    "treated_as_worldcover_ground_truth": false,
+    "historical_mapping_changed": false,
+    "formal_admission": false,
+    "g2": "open",
+    "g3": "open"
+  },
+  "intermediate_probe": {
+    "endpoint": "CROSSREF_2016_ARTICLE",
+    "method": "GET",
+    "status": 429,
+    "later_fresh_check": 200,
+    "note": "间歇限流仅影响一次题录访问。先前已取得和最终复核分别保留。"
+  }
+}

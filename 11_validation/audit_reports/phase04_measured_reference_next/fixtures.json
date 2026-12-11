@@ -1,0 +1,114 @@
+[
+  {
+    "id": "observed_target",
+    "claim": "reference_role",
+    "value": "monitor_daily",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "aod_as_observation",
+    "claim": "reference_role",
+    "value": "satellite_aod",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "ctm_as_observation",
+    "claim": "reference_role",
+    "value": "chemistry_transport",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "estimate_as_observation",
+    "claim": "reference_role",
+    "value": "daily_grid_1km",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "valid_primary_metric",
+    "claim": "overall_metrics",
+    "value": [
+      "0.860",
+      "2.786",
+      1
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "temporal_r2_as_overall",
+    "claim": "overall_metrics",
+    "value": [
+      "0.847",
+      "2.786",
+      1
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "season_group_summary",
+    "claim": "season_metric",
+    "value": [
+      "Winter",
+      "0.825",
+      3
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "incorrect_season",
+    "claim": "season_metric",
+    "value": [
+      "Winter",
+      "0.901",
+      3
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "station_folds",
+    "claim": "split",
+    "value": [
+      "monitoring site",
+      10
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "random_day_split",
+    "claim": "split",
+    "value": [
+      "monitor-day",
+      10
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "season_holdout",
+    "claim": "time_independent",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "full_region_holdout",
+    "claim": "region_independent",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "no_spatial_feature_leakage",
+    "claim": "feature_lineage_verified",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "independent_publication",
+    "claim": "external_reproduction",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "measurements_at_100m",
+    "claim": "downscaled_measured_validation",
+    "value": true,
+    "expected": "unverified"
+  }
+]

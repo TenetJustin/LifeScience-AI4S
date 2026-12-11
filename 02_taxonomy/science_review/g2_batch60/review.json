@@ -1,0 +1,139 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "g2": "open",
+  "dreq_id": "DREQ-0234",
+  "registry_path": "01_research/phase_05/specialist/registry.jsonl",
+  "as_found": {
+    "observation_unit": "调查单元的一物种丰度",
+    "inclusion_scope": "有实际出现和可比量或出现缺失说明",
+    "exclusion_scope": "样方未知的区域名录、重复调查当个体",
+    "admission": "candidate_only",
+    "independent_scientific_acceptance": "pending"
+  },
+  "upstream_sha256": {
+    "02_taxonomy/science_review/g2_batch59/verification.json": "20d4dd81846df1de243e98891521e7591bdd7648f8cfb2ab8709f6f033dff14e",
+    "02_taxonomy/science_review/g2_batch59/review.json": "25919321636b696295795e44d38ca621681d99c917ba47174519e1f068309bc6",
+    "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json": "255a9bb897bed28b14b7a80e15a6d8b8bffc6491c61af67812f321ac0336f465"
+  },
+  "mapping_path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "original_mappings": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "release": {
+    "dataset_doi": "10.5061/dryad.nc95n",
+    "dataset_type": "Dataset",
+    "dataset_version": 1,
+    "dataset_publication_date": "2016-09-27",
+    "repository_version_identifier": 13369,
+    "number_of_files_described": 1,
+    "file_component_doi": "10.5061/dryad.nc95n/1",
+    "component_registry_type": "Other",
+    "component_specific_type": "DataFile",
+    "component_relation": "IsPartOf",
+    "component_issued_year": 2016,
+    "independent_component_revision": null,
+    "research_article_doi": "10.1111/btp.12421",
+    "article_online_date": "2017-02-23",
+    "article_scope": "在已存在的不同景观环境中观察蝶类群落，并分析组成与多样性。"
+  },
+  "positive_assessment": {
+    "level": "separately_identifiable_published_matrix_component",
+    "independently_issued_dataset_for_component": false,
+    "matrix_component_metadata_verified": true,
+    "does_not_require_constructing_from_event_rows": true,
+    "scientific_observation_domain": "passive_macro_ecological_assemblage",
+    "candidate_routes": [
+      "A06.03.02",
+      "E02.02.01.02"
+    ]
+  },
+  "axis_and_semantics": {
+    "taxon_abundance_expected_from_description": true,
+    "matrix_cell_values_loaded": false,
+    "matrix_row_identity_verified": false,
+    "candidate_event_scope_or_pooling_verified": false,
+    "comparison_denominator_verified": false,
+    "duplicate_and_missingness_semantics_verified": false,
+    "zero_values_mean_nondetection_verified": false,
+    "scientific_requirement": "要核实行轴能定位到一次明确调查事件或有明文聚合定义的可比单位，并有对应分类单元、比较分母和状态语义。研究摘要说明观察来源，不能代替这些交付字段的原证。"
+  },
+  "decision": "只提升矩阵已发布、独立可定位的交付证据。跨事件逐行归属和可比较性仍待，DREQ-0234 现有事件内计数候选受理范围不扩大。矩阵确为出版组件不等于单独准入一个类型。",
+  "synthetic_replay": [
+    {
+      "id": "explicit_manifest_matrix_missing_row_key",
+      "is_published": true,
+      "is_matrix": true,
+      "row_key_specified": false,
+      "denominator_and_states": false,
+      "expected": "matrix_output_only"
+    },
+    {
+      "id": "explicit_matrix_rows_but_unknown_denominator",
+      "is_published": true,
+      "is_matrix": true,
+      "row_key_specified": true,
+      "denominator_and_states": false,
+      "expected": "matrix_units_only"
+    },
+    {
+      "id": "documented_event_aggregate_and_denominators",
+      "is_published": true,
+      "is_matrix": true,
+      "row_key_specified": true,
+      "denominator_and_states": true,
+      "expected": "ready_for_comparability_review"
+    },
+    {
+      "id": "only_published_event_rows",
+      "is_published": true,
+      "is_matrix": false,
+      "row_key_specified": true,
+      "denominator_and_states": true,
+      "expected": "event_rows_no_published_matrix"
+    },
+    {
+      "id": "local_pivot_no_catalog_identity",
+      "is_published": false,
+      "is_matrix": true,
+      "row_key_specified": true,
+      "denominator_and_states": true,
+      "expected": "unverified_release"
+    },
+    {
+      "id": "doi_only_unknown_deliverable_shape",
+      "is_published": true,
+      "is_matrix": false,
+      "row_key_specified": false,
+      "denominator_and_states": false,
+      "expected": "hold_output_shape"
+    }
+  ],
+  "scientific_payloads_fetched": 0,
+  "formal_type_admissions": 0,
+  "formal_mapping_changes": 0,
+  "candidate_field_edits": 0,
+  "formal_acceptance": false
+}

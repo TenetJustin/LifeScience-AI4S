@@ -1,0 +1,45 @@
+{
+  "task": "M1-SCI-03",
+  "baseline": "1d87e1c3a84fa445e55499f7152a46edf616451e",
+  "scope": "public_metadata_and_head_only",
+  "cases": {
+    "GBIF-BACKBONE": {
+      "prior_review": "02_taxonomy/science_review/g2_batch11/review.json",
+      "dataset_key": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "conceptual_dataset_doi": "10.15468/39omei",
+      "registered_version": null,
+      "archive_publisher_edition": "2023-08-28",
+      "archive_edition_url": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/backbone.zip",
+      "archive_alias_url": "https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip",
+      "anonymous_header_status": 200,
+      "header_bytes": 971465842,
+      "header_same_at_observation": true,
+      "binary_equivalence_verified": false,
+      "published_license": "CC-BY-4.0",
+      "scientific_boundary": "用于名称匹配与分类标识整合的管理分类清单。不能据此推断物种在某处出现、种群数量、形态和功能性状。",
+      "case_status": "identified_release_at_publisher_metadata_level_only"
+    },
+    "RETRACTION-WATCH": {
+      "prior_review": "11_validation/audit_reports/withdrawal_correction_design_next/README.md",
+      "publisher": "Crossref",
+      "curation": "Retraction Watch",
+      "project_id": 61336882,
+      "project_id_is_release_doi": false,
+      "file": "retraction_watch.csv",
+      "repository_commit": "9ec8af5b5b63970280e0614fbe18fd793e67b25b",
+      "content_blob": "2fc72444f343fe2528f5a827179b2ed6d573f73d",
+      "snapshot_date": "2026-12-09",
+      "head_bytes": 68760034,
+      "registered_content_sha256": "a03377ffbc9add16278950ea38fa1dd23fe2748b955a3dbd9e0d5e9ad3b0ebad",
+      "actual_content_hash_verified": false,
+      "published_clear_access": "公开公告及匿名 HEAD",
+      "dataset_specific_standard_license": null,
+      "agreement_scope": "Crossref 公开承诺并按其确定的适用条款提供。合同未写明该 CSV 的具体标准许可。",
+      "record_boundary": "书目变更证据聚合，包含原论文 DOI、公告 DOI 和变更类型，不能单独据其条目变更研究数据权限或认定单一科学结论。",
+      "case_status": "fixed_csv_identity_reuse_terms_pending"
+    }
+  },
+  "payload_requested": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

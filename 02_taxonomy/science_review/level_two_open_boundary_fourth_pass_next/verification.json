@@ -1,0 +1,46 @@
+{
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "previous_trace": "02_taxonomy/science_review/level_two_open_boundary_third_pass_next/verification.json",
+  "previous_trace_sha256": "8174c7fbc6d37458e62eadb107399ff8c494ce05d79d9e8d0ffb1d48de9b3566",
+  "open_nodes": 20,
+  "new_direct_role_or_exclusion_reviews": {
+    "A07.06": {
+      "path": "02_taxonomy/science_review/life_stage_outcome_scope_next/verification.json",
+      "sha256": "c8350d444c9f7888f1527ed5f2a962dd555d5b40f6aa803be0bef6d6de3b3375",
+      "scope_status": "scoped_life_stage_and_deliverable_contrasts"
+    },
+    "A12.04": {
+      "path": "11_validation/audit_reports/level_two_a12_04_next/verification.json",
+      "sha256": "1a978c21c8df993fb69ee72dd648ebc94705315ec6fc05683aa741ece6fd6e7b",
+      "scope_status": "negative_scope_contrasts_only"
+    }
+  },
+  "new_structural_and_unit_only_reviews": {
+    "E05.02": {
+      "path": "02_taxonomy/science_review/g2_batch52/verification.json",
+      "sha256": "0ae6abd95ebef297d0e180c13e36e19107a8669de6adb3df864de5538966b456",
+      "scope_status": "structural_migration_and_natural_unit_evidence"
+    },
+    "E05.03": {
+      "path": "02_taxonomy/science_review/g2_batch52/verification.json",
+      "sha256": "0ae6abd95ebef297d0e180c13e36e19107a8669de6adb3df864de5538966b456",
+      "scope_status": "structural_migration_and_natural_unit_evidence"
+    }
+  },
+  "cumulative_direct_role_or_exclusion_review_count": 18,
+  "cumulative_nodes_with_bounded_review": 20,
+  "remainder_without_direct_role_or_exclusion_contrasts": [
+    "E05.02",
+    "E05.03"
+  ],
+  "current_round_without_positive_target_coverage": [
+    "A12.04",
+    "E05.02",
+    "E05.03"
+  ],
+  "formal_node_closures": 0,
+  "g2": "open",
+  "rejected_fixtures": [
+    "old_review_double_count"
+  ]
+}

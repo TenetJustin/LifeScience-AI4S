@@ -1,0 +1,1818 @@
+{
+  "baseline": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "started_at_utc": "2026-12-10T21:56:45.985447+00:00",
+  "finished_at_utc": "2026-12-10T21:58:27.300568+00:00",
+  "runtime": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.14",
+    "node": "v24.22.3",
+    "cpu_affinity_count": 5,
+    "cgroup_cpu_max": "400000 100000"
+  },
+  "timestamp_source": "UTC clock plus process monotonic timer",
+  "workload": {
+    "phase05_scope_adjudication_next": {
+      "program": "11_validation/audit_reports/phase05_scope_adjudication_next/verify.py",
+      "program_sha256": "e29b2693c12c58cdd02802c1b29e6c1047590b7ab16305148417f395fa1b5293",
+      "expected_receipt": "11_validation/audit_reports/phase05_scope_adjudication_next/verification.json",
+      "expected_receipt_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8"
+    },
+    "node_science_preflight_next": {
+      "program": "11_validation/audit_reports/node_science_preflight_next/verify.py",
+      "program_sha256": "9e589514990511ac84d7a3b54223082b7c640a18d4fe3db070e2acff361d5dfa",
+      "expected_receipt": "11_validation/audit_reports/node_science_preflight_next/verification.json",
+      "expected_receipt_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e"
+    },
+    "phase05_natural_response_next": {
+      "program": "11_validation/audit_reports/phase05_natural_response_next/verify.py",
+      "program_sha256": "d268ebe68ab2c44f2416a93fb987563a738f3c6d3b51448a9971b42269fe56eb",
+      "expected_receipt": "11_validation/audit_reports/phase05_natural_response_next/verification.json",
+      "expected_receipt_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87"
+    },
+    "research_search_preflight_next": {
+      "program": "11_validation/audit_reports/research_search_preflight_next/verify.py",
+      "program_sha256": "ecaaa0b479422a73b03058d7ef23a22bf8307150d654b2b333497bf13b90fcbb",
+      "expected_receipt": "11_validation/audit_reports/research_search_preflight_next/verification.json",
+      "expected_receipt_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a"
+    },
+    "phase05_measurement_scope_next": {
+      "program": "11_validation/audit_reports/phase05_measurement_scope_next/verify.py",
+      "program_sha256": "1b5ca991c4407b1ee3536713ee28da94caff1f91dbdd777812b90fa79918e676",
+      "expected_receipt": "11_validation/audit_reports/phase05_measurement_scope_next/verification.json",
+      "expected_receipt_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751"
+    },
+    "phase05_supply_gap_next": {
+      "program": "11_validation/audit_reports/phase05_supply_gap_next/verify.py",
+      "program_sha256": "cab7654884521df954a12f1767a22944de83f1c0ce2af70aa1db62e30a01e0d8",
+      "expected_receipt": "11_validation/audit_reports/phase05_supply_gap_next/verification.json",
+      "expected_receipt_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740"
+    },
+    "phase05_evidence_roles_next": {
+      "program": "11_validation/audit_reports/phase05_evidence_roles_next/verify.py",
+      "program_sha256": "d4ebfbffefc3f6e4f948cc18fee860bb1be6361a6e0492be331092ccbb8f131a",
+      "expected_receipt": "11_validation/audit_reports/phase05_evidence_roles_next/verification.json",
+      "expected_receipt_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96"
+    },
+    "g2_asset_identity_batch33": {
+      "program": "11_validation/audit_reports/g2_asset_identity_batch33/verify.py",
+      "program_sha256": "6bbb11ac1cb7e8502a7279cf0f74b1958a1d318e432cee4e8681ce3a44b113f5",
+      "expected_receipt": "11_validation/audit_reports/g2_asset_identity_batch33/verification.json",
+      "expected_receipt_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214"
+    }
+  },
+  "warmup": [
+    {
+      "mode": "serial",
+      "workers": 1,
+      "wall_ns": 4542352003,
+      "child_user_cpu_seconds": 2.599939,
+      "child_system_cpu_seconds": 1.208369,
+      "cases": [
+        {
+          "case": "phase05_scope_adjudication_next",
+          "wall_ns": 79435017,
+          "exit_code": 0,
+          "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "node_science_preflight_next",
+          "wall_ns": 361463940,
+          "exit_code": 0,
+          "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_natural_response_next",
+          "wall_ns": 43391002,
+          "exit_code": 0,
+          "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "research_search_preflight_next",
+          "wall_ns": 3838512415,
+          "exit_code": 0,
+          "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_measurement_scope_next",
+          "wall_ns": 46275534,
+          "exit_code": 0,
+          "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_supply_gap_next",
+          "wall_ns": 58039966,
+          "exit_code": 0,
+          "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_evidence_roles_next",
+          "wall_ns": 46564189,
+          "exit_code": 0,
+          "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "g2_asset_identity_batch33",
+          "wall_ns": 66795764,
+          "exit_code": 0,
+          "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+          "receipt_bytes_equal": true
+        }
+      ]
+    },
+    {
+      "mode": "four_workers",
+      "workers": 4,
+      "wall_ns": 3407382489,
+      "child_user_cpu_seconds": 2.58619,
+      "child_system_cpu_seconds": 0.690492,
+      "cases": [
+        {
+          "case": "phase05_scope_adjudication_next",
+          "wall_ns": 85872620,
+          "exit_code": 0,
+          "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "node_science_preflight_next",
+          "wall_ns": 384066149,
+          "exit_code": 0,
+          "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_natural_response_next",
+          "wall_ns": 56552395,
+          "exit_code": 0,
+          "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "research_search_preflight_next",
+          "wall_ns": 3405712429,
+          "exit_code": 0,
+          "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_measurement_scope_next",
+          "wall_ns": 78595235,
+          "exit_code": 0,
+          "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_supply_gap_next",
+          "wall_ns": 70353039,
+          "exit_code": 0,
+          "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "phase05_evidence_roles_next",
+          "wall_ns": 57174078,
+          "exit_code": 0,
+          "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+          "receipt_bytes_equal": true
+        },
+        {
+          "case": "g2_asset_identity_batch33",
+          "wall_ns": 73574991,
+          "exit_code": 0,
+          "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+          "receipt_bytes_equal": true
+        }
+      ]
+    }
+  ],
+  "measured_pairs": [
+    {
+      "pair": 1,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4075955824,
+          "child_user_cpu_seconds": 2.400074,
+          "child_system_cpu_seconds": 0.799702,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 69120187,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 413757575,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 46662749,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3343874868,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 45619107,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 56609600,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 44329377,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 54426812,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3557348561,
+          "child_user_cpu_seconds": 2.650544,
+          "child_system_cpu_seconds": 0.863684,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 72918957,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 462165337,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 54776923,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3556200422,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 59443120,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 69483493,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 78692632,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 81616837,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3452503346,
+          "child_user_cpu_seconds": 2.586136,
+          "child_system_cpu_seconds": 0.720394,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 81963527,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 362733759,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 59057941,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3451359432,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 61070383,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 63913887,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 51368056,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 65055307,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4117269361,
+          "child_user_cpu_seconds": 2.547509,
+          "child_system_cpu_seconds": 0.692563,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 78448014,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 327941708,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 143506290,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3362705221,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 46079730,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 55549818,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 45257874,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 56021297,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4252258607,
+          "child_user_cpu_seconds": 2.58861,
+          "child_system_cpu_seconds": 0.832167,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 72534343,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 347370152,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 149426065,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3463265161,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 49611740,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 59662389,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 46940968,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 61413813,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3647924350,
+          "child_user_cpu_seconds": 2.697486,
+          "child_system_cpu_seconds": 0.939715,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 85039811,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 459566483,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 65765641,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3646816507,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 66008117,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 76456657,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 61754842,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 70181986,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3506297408,
+          "child_user_cpu_seconds": 2.606644,
+          "child_system_cpu_seconds": 0.773079,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 77909526,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 365099667,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 56222509,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3504797894,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 61247785,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 60159756,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 55303642,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 56339088,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4262221297,
+          "child_user_cpu_seconds": 2.616611,
+          "child_system_cpu_seconds": 0.870411,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 66613644,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 454087384,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 43712065,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3492376682,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 47337201,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 55969159,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 43717676,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 56968011,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4224801805,
+          "child_user_cpu_seconds": 2.668724,
+          "child_system_cpu_seconds": 0.784123,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 62606551,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 422150468,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 43037084,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3480354619,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 50424016,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 57696237,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 48714228,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 58228477,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3839128199,
+          "child_user_cpu_seconds": 2.960705,
+          "child_system_cpu_seconds": 0.961294,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 92767243,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 503489221,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 62628278,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3837949024,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 60858750,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 77512082,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 63611317,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 106047137,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3552989894,
+          "child_user_cpu_seconds": 2.696476,
+          "child_system_cpu_seconds": 0.842314,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 89056873,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 397544749,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 62926235,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3551717166,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 65799755,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 75341742,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 56154262,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 86221255,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4187351511,
+          "child_user_cpu_seconds": 2.570984,
+          "child_system_cpu_seconds": 0.777606,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 67869420,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 393366996,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 45948473,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3467006699,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 47727368,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 57839108,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 47364848,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 58838501,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4325222744,
+          "child_user_cpu_seconds": 2.729138,
+          "child_system_cpu_seconds": 0.887572,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 62243850,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 440515497,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 43784706,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3559903880,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 53759731,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 55190642,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 51550819,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 56481639,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3581790696,
+          "child_user_cpu_seconds": 2.762892,
+          "child_system_cpu_seconds": 0.806843,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 90089915,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 441874738,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 61894887,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3580644933,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 97453000,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 114169319,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 70355233,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 61150373,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 8,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3774979155,
+          "child_user_cpu_seconds": 2.799226,
+          "child_system_cpu_seconds": 0.773381,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 76482856,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 354442704,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 56909897,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3773764785,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 60044200,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 65581711,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 55129831,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 58134398,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4281494309,
+          "child_user_cpu_seconds": 2.502723,
+          "child_system_cpu_seconds": 0.759823,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 68723519,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 354652018,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 69592366,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3583854039,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 45333191,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 56012855,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 47308660,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 54548205,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 9,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4212926383,
+          "child_user_cpu_seconds": 2.589695,
+          "child_system_cpu_seconds": 0.768644,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 71290284,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 314344115,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 44661150,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3553423066,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 48164918,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 57761862,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 48453943,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 70369748,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3488541332,
+          "child_user_cpu_seconds": 2.420802,
+          "child_system_cpu_seconds": 0.831105,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 87381239,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 352264670,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 68719293,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3487323497,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 56788078,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 61125991,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 59776232,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 58883051,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 10,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3542275405,
+          "child_user_cpu_seconds": 2.669415,
+          "child_system_cpu_seconds": 0.787206,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 79908143,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 358602189,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 46970028,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3541287200,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 52114779,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 73173216,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 58290140,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 65232001,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4027192473,
+          "child_user_cpu_seconds": 2.429603,
+          "child_system_cpu_seconds": 0.70709,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 64220362,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 312081061,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 42629414,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3407842908,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 43969052,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 55311309,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 44464086,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 55313762,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 11,
+      "runs": [
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4200711486,
+          "child_user_cpu_seconds": 2.61365,
+          "child_system_cpu_seconds": 0.730186,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 66316543,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 320400913,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 48481279,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3527616211,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 49853595,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 57837930,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 70532698,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 58124180,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3604911853,
+          "child_user_cpu_seconds": 2.760993,
+          "child_system_cpu_seconds": 0.818708,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 111255736,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 426844713,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 65915758,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3603398425,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 75899433,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 88113889,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 83139623,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 63543704,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 12,
+      "runs": [
+        {
+          "mode": "four_workers",
+          "workers": 4,
+          "wall_ns": 3568321859,
+          "child_user_cpu_seconds": 2.741123,
+          "child_system_cpu_seconds": 0.813069,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 84028413,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 480747244,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 46930015,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3567073585,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 57988006,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 75410572,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 60259520,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 105156265,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        },
+        {
+          "mode": "serial",
+          "workers": 1,
+          "wall_ns": 4073215232,
+          "child_user_cpu_seconds": 2.545953,
+          "child_system_cpu_seconds": 0.683685,
+          "cases": [
+            {
+              "case": "phase05_scope_adjudication_next",
+              "wall_ns": 66665026,
+              "exit_code": 0,
+              "stdout_sha256": "2f9eba089300cebac2b3e32bbc431fcf0e61dcaeef7bac0130626457ed9d50b8",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "node_science_preflight_next",
+              "wall_ns": 315876936,
+              "exit_code": 0,
+              "stdout_sha256": "49af6231ece0f2d902c153c6477928518076dc46292da20c1c6536a08fd5ea9e",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_natural_response_next",
+              "wall_ns": 41895146,
+              "exit_code": 0,
+              "stdout_sha256": "db1f4938935481811d4de0c37ba57bb6ea51d2869527573dc212f3659d822f87",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "research_search_preflight_next",
+              "wall_ns": 3433761638,
+              "exit_code": 0,
+              "stdout_sha256": "eb76792d2d6402423643ecc10035a253c80d06a02dfb98dbd9deacbd34e2783a",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_measurement_scope_next",
+              "wall_ns": 47976129,
+              "exit_code": 0,
+              "stdout_sha256": "3aa8e5c3e999d644da2acee013c5c3ca631931334e9fc5bb9551059331007751",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_supply_gap_next",
+              "wall_ns": 53929232,
+              "exit_code": 0,
+              "stdout_sha256": "5d2fda0e2cfdb523db82305f503fe6b7a9b63ed3213ba31f619c573a2718e740",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "phase05_evidence_roles_next",
+              "wall_ns": 45482221,
+              "exit_code": 0,
+              "stdout_sha256": "8038dbfcdfe008323195700d71e876d546432777416b7830eb1c236c69fb8d96",
+              "receipt_bytes_equal": true
+            },
+            {
+              "case": "g2_asset_identity_batch33",
+              "wall_ns": 66201289,
+              "exit_code": 0,
+              "stdout_sha256": "42efab82000227a53efa55199eb3ff7ef80088517312520f530b9bb82f581214",
+              "receipt_bytes_equal": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

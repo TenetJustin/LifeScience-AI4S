@@ -1,0 +1,56 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "task": "M1-SCI-03",
+  "mapping_index": 151,
+  "case": "SEER_CSR_1975_2018_INCIDENCE_PREVALENCE",
+  "candidate_paths": ["A07.09.01", "E03.05.01.01"],
+  "prior_case_path": "02_taxonomy/science_review/g2_batch36/review.json",
+  "editions": [
+    {
+      "issuer_page": "CSR_2017_EDITION",
+      "edition_label": "1975-2017",
+      "publication_date": "2020-04-15",
+      "input_submission_month": "2019-11"
+    },
+    {
+      "issuer_page": "CSR_2018_EDITION",
+      "edition_label": "1975-2018",
+      "publication_date": "2021-04-15",
+      "input_submission_month": "2020-11"
+    }
+  ],
+  "components": [
+    {"evidence": "CSR_2017_OVERVIEW", "owner_edition": "CSR_2017_EDITION", "role": "overview", "bytes": 1633740},
+    {"evidence": "CSR_2017_PREVALENCE_TOPIC", "owner_edition": "CSR_2017_EDITION", "role": "public_topic_prevalence", "bytes": 352507},
+    {"evidence": "CSR_2018_OVERVIEW", "owner_edition": "CSR_2018_EDITION", "role": "overview", "bytes": 1017237},
+    {"evidence": "CSR_2018_CASE_DEATH_COUNT_APPENDIX", "owner_edition": "CSR_2018_EDITION", "role": "reported_counts_appendix_2014_2018", "bytes": 43736},
+    {"evidence": "CSR_2018_STANDARD_ERROR_APPENDIX", "owner_edition": "CSR_2018_EDITION", "role": "reported_rate_uncertainty_appendix_2014_2018", "bytes": 41221}
+  ],
+  "product_boundary": {
+    "prior_report_site_or_subsite_count_as_cited": 29,
+    "2018_edition_remaining_chapters_count": 5,
+    "site_specific_statistics_moved_to_seer_explorer_from": "2021-04-15",
+    "explorer_landing_is_fixed_release_snapshot": false,
+    "same_named_overview_is_identical_across_versions": false,
+    "exact_source_database_for_individual_published_estimates_verified": false,
+    "header_last_modified_is_issuer_release_date": false
+  },
+  "rights": {
+    "nci_declares_report_public_domain": true,
+    "nci_allows_report_copying_without_permission": true,
+    "source_citation_appreciated": true,
+    "research_database_requires_separate_request_and_agreements_under_current_access_page": true,
+    "report_rights_transfer_to_underlying_research_database": false,
+    "historical_2020_release_terms_or_specific_training_clearance_verified": false
+  },
+  "limits": {
+    "database_and_report_file_bodies_requested": 0,
+    "redirects_followed": false,
+    "sensitive_records_retained": false,
+    "record_level_contents_verified": false,
+    "historical_mapping_changed": false,
+    "formal_admission": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "source_id": "MARINE-STAGE-FIELD-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Acoccolithophore+AND+TITLE_ABS%3A%28%22life+cycle%22+OR+%22life-cycle%22+OR+holococcolithophores%29+AND+%28seasonal+OR+time-series+OR+field%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Acoccolithophore+AND+TITLE_ABS%3A%28%22life+cycle%22+OR+%22life-cycle%22+OR+holococcolithophores%29+AND+%28seasonal+OR+time-series+OR+field%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 5908,
+    "diagnostic": "",
+    "result": "限定题录有非自然观测结果，只留与原阶段形态记录相符的正式来源。",
+    "substitute_anchor_ids": [
+      "B60-STAGE-FIELD"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOPHYSIOLOGY-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28coccolithophore+OR+coccolithophores%29+AND+TITLE_ABS%3A%28photophysiology+OR+%22photosynthetic+efficiency%22+OR+%22quantum+yield%22%29+AND+%28field+OR+%22in+situ%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28coccolithophore+OR+coccolithophores%29+AND+TITLE_ABS%3A%28photophysiology+OR+%22photosynthetic+efficiency%22+OR+%22quantum+yield%22%29+AND+%28field+OR+%22in+situ%22%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 1119,
+    "diagnostic": "",
+    "result": "题录未发现可直接核到普通微型真核单类群的现场生理结果。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARTICLE"
+    ]
+  },
+  {
+    "source_id": "MARINE-LIFE-STAGE-FIXED-METADATA-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28coccolithophore+OR+coccolithophores%29+AND+titles.title%3A%28%22life+cycle%22+OR+holococcolithophores%29&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28coccolithophore+OR+coccolithophores%29+AND+titles.title%3A%28%22life+cycle%22+OR+holococcolithophores%29&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 11634,
+    "diagnostic": "",
+    "result": "限定注册查询命中实验场景，不取材，不作为自然阶段的证据。",
+    "substitute_anchor_ids": [
+      "B60-STAGE-ASSET"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOSYNTHESIS-FIXED-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28photophysiology+OR+%22photosynthetic+efficiency%22%29+AND+titles.title%3A%28%22North+Atlantic%22+OR+%22coccolithophore%22%29&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28photophysiology+OR+%22photosynthetic+efficiency%22%29+AND+titles.title%3A%28%22North+Atlantic%22+OR+%22coccolithophore%22%29&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 11714,
+    "diagnostic": "",
+    "result": "限定索引定位正式数据和作者文献，随后核确切 DOI 及出版方元数据。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARCHIVE"
+    ]
+  },
+  {
+    "source_id": "MARINE-NATURAL-GRADIENT-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028119/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028119/",
+    "http_status": 200,
+    "bytes": 309952,
+    "diagnostic": "",
+    "result": "同领域原刊可见，但当前正式形态时间字段来自明确附档；两研究未拼配。",
+    "substitute_anchor_ids": [
+      "B60-STAGE-ASSET"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOSYNTHESIS-ETH-METADATA",
+    "request_url": "https://api.datacite.org/dois/10.3929/ethz-b-000692916",
+    "effective_url": "https://api.datacite.org/dois/10.3929/ethz-b-000692916",
+    "http_status": 200,
+    "bytes": 13466,
+    "diagnostic": "",
+    "result": "ETH 注册说明用于确认正式文献，报告引用其实际公开的作者摘要页。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARTICLE"
+    ]
+  },
+  {
+    "source_id": "MARINE-STAGE-NICHE-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.title=Haploid+diploid+phase+coccolithophore+life+cycle+expands+ocean+niche&rows=6&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Haploid+diploid+phase+coccolithophore+life+cycle+expands+ocean+niche&rows=6&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 891,
+    "diagnostic": "",
+    "result": "题录定位 Copernicus 原文，阶段判断采用实际原文。",
+    "substitute_anchor_ids": [
+      "B60-STAGE-INTERPRETATION"
+    ]
+  },
+  {
+    "source_id": "MARINE-SEASONAL-STAGE-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.1093/plankt/fbx044",
+    "effective_url": "https://api.crossref.org/works/10.1093/plankt/fbx044",
+    "http_status": 200,
+    "bytes": 37802,
+    "diagnostic": "",
+    "result": "地中海补充题录未用于确认当前汇编字段。",
+    "substitute_anchor_ids": [
+      "B60-STAGE-VARIABLE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOSYNTHESIS-ARTICLE-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.title=On+the+Variability+of+Phytoplankton+Photophysiology+Along+a+Latitudinal+Transect+in+the+North+Atlantic+Surface+Ocean&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=On+the+Variability+of+Phytoplankton+Photophysiology+Along+a+Latitudinal+Transect+in+the+North+Atlantic+Surface+Ocean&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 629,
+    "diagnostic": "",
+    "result": "注册方题录定位准确论文 DOI，未以书目代读数。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARTICLE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOSYNTHESIS-FULLTEXT-DOI",
+    "request_url": "https://doi.org/10.1029/2023JG007962",
+    "effective_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023JG007962",
+    "http_status": 403,
+    "bytes": 5904,
+    "diagnostic": "",
+    "result": "出版方 DOI 入口返回 403，仅采用 ETH 机构页作者摘要。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARTICLE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHOTOSYNTHESIS-FULLTEXT-PMC-ID",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1029%2F2023JG007962%5Bdoi%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1029%2F2023JG007962%5Bdoi%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 349,
+    "diagnostic": "",
+    "result": "PMC 准确 DOI 全文查询无匹配，未获取全文或 PDF。",
+    "substitute_anchor_ids": [
+      "B60-PHYS-ARTICLE"
+    ]
+  }
+]

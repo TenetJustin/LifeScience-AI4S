@@ -1,0 +1,43 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "task": "16.12",
+  "scope": "Existing internal working outputs, checked locally. The release landing page is a separately fingerprinted working-tree addition.",
+  "artifacts": [
+    {"format":"markdown","path":"13_deliverables/report/REPORT_OUTLINE.md","role":"working_report_outline"},
+    {"format":"markdown","path":"13_deliverables/report/requirements_traceability/README.md","role":"working_traceability_matrix"},
+    {"format":"markdown","path":"13_deliverables/report/design_decisions/README.md","role":"working_design_register"},
+    {"format":"markdown","path":"10_prototype/dataset_catalog/README.md","role":"prototype_instructions"},
+    {"format":"markdown","path":"01_research/phase_07a/m1/README.md","role":"candidate_schema_instructions"},
+    {"format":"markdown","path":"07_evidence/README.md","role":"evidence_index_instructions"},
+    {"format":"markdown","path":"12_logs/process_review/quality_and_corrections/15.07_programmatic_verification.md","role":"working_verification_retrospective"},
+    {"format":"markdown","path":"12_logs/process_review/quality_and_corrections/15.08_corrections.md","role":"working_correction_retrospective"},
+    {"format":"json","path":"13_deliverables/report/design_decisions/index.json","role":"decision_index","count":["records"]},
+    {"format":"json","path":"13_deliverables/report/requirements_traceability/verification.json","role":"requirements_replay_receipt","count":["requirement_ids"]},
+    {"format":"json","path":"02_taxonomy/m1/candidate_nodes.json","role":"working_a_e_candidate_tree","count":["nodes"]},
+    {"format":"json","path":"02_taxonomy/m1/node_history.json","role":"working_taxonomy_migration","count":["historical_paths"]},
+    {"format":"json","path":"04_standards/m1/formal_classification_registry.json","role":"formal_classification_registration_status","count":["publications"]},
+    {"format":"json","path":"01_research/phase_07a/m1/dataset.schema.json","role":"candidate_machine_schema"},
+    {"format":"json","path":"01_research/phase_07a/phase07a_v0.1.0/common_metadata_dictionary.json","role":"original_research_dictionary","count":["fields"]},
+    {"format":"json","path":"07_evidence/evidence_registry.json","role":"evidence_catalogue","count":["evidence"]},
+    {"format":"json","path":"07_evidence/storage_manifest.json","role":"external_storage_pointer_manifest","count":["external_evidence"]},
+    {"format":"json","path":"11_validation/audit_reports/dreq_definition_completeness_next/verification.json","role":"candidate_type_definition_audit"},
+    {"format":"json","path":"10_prototype/dataset_catalog/catalog.fixture.json","role":"synthetic_catalogue_fixture","count":["records"]},
+    {"format":"tsv","path":"02_taxonomy/m1/conflict_decisions.tsv","role":"candidate_conflict_decisions"},
+    {"format":"tsv","path":"02_taxonomy/m1/mapping_decisions.tsv","role":"candidate_mapping_decisions"},
+    {"format":"csv","path":"02_taxonomy/m1/a_to_e.csv","role":"candidate_a_to_e_crosswalk"},
+    {"format":"csv","path":"02_taxonomy/m1/e_to_a.csv","role":"candidate_e_to_a_crosswalk"},
+    {"format":"jsonl","path":"01_research/phase_05/specialist/registry.jsonl","role":"candidate_type_registry"},
+    {"format":"jsonl.gz","path":"01_research/classification_standards/normalized/nodes.jsonl.gz","role":"derived_authority_node_table"},
+    {"format":"jsonl.gz","path":"01_research/classification_standards/normalized/edges.jsonl.gz","role":"derived_authority_edge_table"},
+    {"format":"python","path":"13_deliverables/report/design_decisions/verify.py","role":"decision_index_replay_source"},
+    {"format":"python","path":"13_deliverables/report/requirements_traceability/verify.py","role":"requirements_matrix_replay_source"}
+  ],
+  "browser_pages": {
+    "taxonomy": {"path":"10_prototype/taxonomy_explorer/index.html", "title":"LifeScience-AI4S · 双轨分类树", "heading":"生命科学双轨分类树", "controls":[["button","A · 传统学科"],["button","E · 分层领域"],["searchbox","检索节点"],["button","展开全部"]]},
+    "catalogue": {"path":"10_prototype/dataset_catalog/index.html", "title":"科学数据目录 · LifeScience-AI4S", "heading":"科学数据目录", "controls":[["radio","A 轨"],["radio","E 轨"],["radio","全部题录"],["searchbox","关键词或索书号"],["button","导入目录"],["button","导出目录"]]}
+  },
+  "entry_path": "13_deliverables/interactive/index.html",
+  "formal_outputs_expected_later": [{"format":".pdf","task":"16.05","scope":"formal research PDF"},{"format":".xlsx","task":"16.06","scope":"complete formal data resource workbook"}],
+  "formal_acceptance": "partial",
+  "g5": "open"
+}

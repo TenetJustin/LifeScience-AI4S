@@ -1,0 +1,184 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "captured_at": "2026-12-11T05:39:52+08:00",
+  "research_payload_requests": 0,
+  "authenticated_requests": 0,
+  "sources": [
+    {
+      "id": "ESA_PVR",
+      "method": "GET",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+      "status": 200,
+      "effective_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "2671365",
+        "Content-Disposition": null,
+        "ETag": "\"ff619e1d197cc3c825b2dc6156ca2c15\"",
+        "Last-Modified": "Sat, 29 Oct 2022 20:30:32 GMT"
+      },
+      "source_document_bytes": 2671365,
+      "source_document_sha256": "05700af5f1462beebf3007ead5b68bccc5f4c016a7bdb26d5c9b6e3db4a1f4a9",
+      "observed": {
+        "anchor_present": {
+          "p9_independent_statistical_role": true,
+          "p9_cgls_citation": true,
+          "p13_private_points": true,
+          "p14_visual_role": true,
+          "p17_five_regions": true,
+          "p23_change_warning": true,
+          "p23_change_mechanisms": true,
+          "p24_method_citation_title": true,
+          "p24_old_report_locator": true
+        }
+      }
+    },
+    {
+      "id": "ESA_OLD_PVR_HEAD",
+      "method": "HEAD",
+      "url": "https://worldcover2020.esa.int/data/docs/WorldCover_PVR_V1.1.pdf",
+      "status": 503,
+      "effective_url": "https://worldcover2020.esa.int/data/docs/WorldCover_PVR_V1.1.pdf",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Content-Length": "91",
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "id": "CGLS_CROSSREF",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.rse.2021.112686",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1016/j.rse.2021.112686",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "source_document_bytes": 20227,
+      "source_document_sha256": "bb2154cf4df56da0f1f7607546f068a7f25ede6b8525497628d7ff6253339c99",
+      "observed": {
+        "DOI": "10.1016/j.rse.2021.112686",
+        "title": [
+          "Towards operational validation of annual global land cover maps"
+        ],
+        "type": "journal-article",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              12
+            ]
+          ]
+        },
+        "relation": {},
+        "publisher": "Elsevier BV"
+      }
+    },
+    {
+      "id": "ONS_BULLETIN",
+      "method": "GET",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2023",
+      "status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2023",
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": "W/\"08021d6ed655be4a3c1cbd19ef936eaee6d28421--gzip\"",
+        "Last-Modified": null
+      },
+      "source_document_bytes": 89874,
+      "source_document_sha256": "ae977a8bfd767046890f8101edb29d045f48d8a9c6ddc262a112bd09df073bfd",
+      "observed": {
+        "displayed_release_date": "10 October 2024",
+        "dataset_series_link": true,
+        "series_referenced_at_bulletin_release": true,
+        "latest_version_heading": false,
+        "previous_dates_purpose": false,
+        "selected_workbook_links": [],
+        "ogl_footer": true,
+        "ogl_general_terms": false,
+        "ogl_footer_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      }
+    },
+    {
+      "id": "ONS_EDITION",
+      "method": "GET",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023",
+      "status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023",
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "Content-Disposition": null,
+        "ETag": "W/\"f7df0a5882b2b68c6e0d6de7361d5bc835d942d5--gzip\"",
+        "Last-Modified": null
+      },
+      "source_document_bytes": 33205,
+      "source_document_sha256": "6615efe428246d8386d40e53d58675ec66ffbef4d9596c548631b76aeb21d3aa",
+      "observed": {
+        "displayed_release_date": "25 September 2026",
+        "dataset_series_link": true,
+        "series_referenced_at_bulletin_release": false,
+        "latest_version_heading": true,
+        "previous_dates_purpose": true,
+        "selected_workbook_links": [
+          {
+            "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023/annualdeathregistrations2023.xlsx",
+            "edition_label": "Latest"
+          }
+        ],
+        "ogl_footer": true,
+        "ogl_general_terms": false,
+        "ogl_footer_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      }
+    },
+    {
+      "id": "ONS_XLSX_HEAD",
+      "method": "HEAD",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023/annualdeathregistrations2023.xlsx",
+      "status": 200,
+      "effective_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023/annualdeathregistrations2023.xlsx",
+      "headers": {
+        "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+        "Content-Length": null,
+        "Content-Disposition": "attachment; filename=\"annualdeathregistrations2023.xlsx\"",
+        "ETag": "\"babd87531cdbce5ac95af5a3a2089d488e7b84ba\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "id": "ONS_TERMS",
+      "method": "GET",
+      "url": "https://www.ons.gov.uk/help/terms-conditions",
+      "status": 200,
+      "effective_url": "https://www.ons.gov.uk/help/terms-conditions",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "134698",
+        "Content-Disposition": null,
+        "ETag": null,
+        "Last-Modified": "Wed, 25 Nov 2026 15:03:41 GMT"
+      },
+      "source_document_bytes": 134698,
+      "source_document_sha256": "c4760ffe3672de484dc0b4a399d4f6bc8594ce7eab723c36cc9d147e02f1280f",
+      "observed": {
+        "displayed_release_date": null,
+        "dataset_series_link": false,
+        "series_referenced_at_bulletin_release": false,
+        "latest_version_heading": false,
+        "previous_dates_purpose": false,
+        "selected_workbook_links": [],
+        "ogl_footer": false,
+        "ogl_general_terms": true,
+        "ogl_footer_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      }
+    }
+  ]
+}

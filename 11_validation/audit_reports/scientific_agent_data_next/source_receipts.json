@@ -1,0 +1,153 @@
+{
+  "scope": "Official public documentation only. Fixed releases used whenever the publisher supplies stable versioned routes.",
+  "sources": {
+    "PROV-DM": {
+      "url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+      "effective_url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:17+00:00",
+      "bytes": 271572,
+      "sha256": "5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+      "exit_code": 0,
+      "error": null,
+      "edition": "W3C Recommendation 30 April 2013",
+      "locator": "Activity Association, #concept-association",
+      "anchors": [
+        "A plan is an entity that represents a set of actions or steps intended by one or more agents to achieve some goals.",
+        "An activity association is an assignment of responsibility to an agent for an activity"
+      ],
+      "evidence_scope": "Intended plan is independent from actual activity and assigned role."
+    },
+    "PROV-O": {
+      "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "effective_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:17+00:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "exit_code": 0,
+      "error": null,
+      "edition": "W3C Recommendation 30 April 2013",
+      "locator": "PROV-O Ontology Description §§3.1 and 3.3, qualifiedAssociation and wasDerivedFrom",
+      "anchors": [
+        "A derivation is a transformation of one entity into another",
+        "prov:qualifiedAssociation"
+      ],
+      "evidence_scope": "Supports typed source, derivation, activity and association. No claim about authorization or scientific truth."
+    },
+    "NIST-AI-RMF": {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "effective_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:17+00:00",
+      "bytes": 1946127,
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+      "exit_code": 0,
+      "error": null,
+      "edition": "NIST AI 100-1, January 2023",
+      "locator": "GOVERN 3.2 and MAP 3.5, PDF physical pages 28 and 32",
+      "anchors": [
+        "GOVERN 3.2",
+        "Processes for human oversight are defined, assessed, and documented",
+        "January 2023"
+      ],
+      "evidence_scope": "Document assigned human roles and oversight. The proposed plan and trace approvals are project rules, not general regulatory requirements."
+    },
+    "CROSSREF-REST-JSON": {
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "effective_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:17+00:00",
+      "bytes": 67547,
+      "sha256": "78ea6b02868e42ad989aed87cf2a813ad1b7e7f1cc2f831cd10d5a8a69c9cc81",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "REST API, About the REST API and metadata overview",
+      "anchors": [
+        "results are returned in JSON format",
+        "post-publication updates, ORCID and ROR IDs"
+      ],
+      "evidence_scope": "The official guide describes public bibliographic metadata. No endpoint execution, individual returned entry or right to publish a field was tested."
+    },
+    "WRROC-WORKFLOW": {
+      "url": "https://www.researchobject.org/workflow-run-crate/profiles/0.6/workflow_run_crate/",
+      "effective_url": "https://www.researchobject.org/workflow-run-crate/profiles/0.6/workflow_run_crate/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:58+00:00",
+      "bytes": 52124,
+      "sha256": "344fded7b7316ef858439f6b6a6406c157be82bfb00e70a517570310259bf129",
+      "exit_code": 0,
+      "error": null,
+      "edition": "Workflow Run RO-Crate 0.6",
+      "locator": "#overview and workflow entity and formal parameter requirements",
+      "anchors": [
+        "Version: 0.6",
+        "CreateAction instances corresponding to its execution",
+        "FormalParameter"
+      ],
+      "evidence_scope": "Formal parameters, described workflow and particular invocation are distinct. Existing 12.13 evidence uses its independent 0.5 baseline."
+    },
+    "WRROC-PROVENANCE": {
+      "url": "https://www.researchobject.org/workflow-run-crate/profiles/0.6/provenance_run_crate/",
+      "effective_url": "https://www.researchobject.org/workflow-run-crate/profiles/0.6/provenance_run_crate/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:58+00:00",
+      "bytes": 90689,
+      "sha256": "9dbf07e1af34eb0263a2d756950b3b16ed8d85224626383af005e0f5854de3cd",
+      "exit_code": 0,
+      "error": null,
+      "edition": "Provenance Run RO-Crate 0.6",
+      "locator": "#overview and workflow step and execution structure",
+      "anchors": [
+        "Version: 0.6",
+        "a HowToStep instance representing the step via instrument",
+        "step executions and intermediate outputs"
+      ],
+      "evidence_scope": "Explains planned step, actual tool-run reference and intermediate outputs. Record linkage is reused as a concept only."
+    },
+    "TDWG-DWC": {
+      "url": "https://dwc.tdwg.org/terms/",
+      "effective_url": "https://dwc.tdwg.org/terms/",
+      "status": 200,
+      "retrieved_at": "2026-12-10T18:24:58+00:00",
+      "bytes": 624320,
+      "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+      "exit_code": 0,
+      "error": null,
+      "edition": null,
+      "locator": "Darwin Core Quick Reference, #event, #eventID, #parentEventID",
+      "anchors": [
+        "An action, process, or set of circumstances occurring at a dcterms:Location during a period of time.",
+        "An identifier for the set of information associated with a dwc:Event",
+        "An identifier for a broader dwc:Event"
+      ],
+      "evidence_scope": "Event metadata denotes and identifies an event in an external study. This construction alone does not substantiate its scientific results or prove that an agent performed it."
+    }
+  },
+  "version_resolution": {
+    "description": "Current workflow profile URLs were retrieved for version discovery. The distinct 0.6 pinned URLs are the retained citable evidence.",
+    "discovery_receipts": {
+      "WRROC-WORKFLOW": {
+        "url": "https://www.researchobject.org/workflow-run-crate/profiles/workflow_run_crate/",
+        "effective_url": "https://www.researchobject.org/workflow-run-crate/profiles/workflow_run_crate/",
+        "status": 200,
+        "retrieved_at": "2026-12-10T18:24:17+00:00",
+        "bytes": 52084,
+        "sha256": "96e4294e9755fbf317131709372117cbf859cb59deff55f572052189584370fa",
+        "exit_code": 0,
+        "error": null
+      },
+      "WRROC-PROVENANCE": {
+        "url": "https://www.researchobject.org/workflow-run-crate/profiles/provenance_run_crate/",
+        "effective_url": "https://www.researchobject.org/workflow-run-crate/profiles/provenance_run_crate/",
+        "status": 200,
+        "retrieved_at": "2026-12-10T18:24:17+00:00",
+        "bytes": 90649,
+        "sha256": "de94fc26babcb1b4b610f17223e7aaceffa0d05aba0f849a7f82bda6b32ec992",
+        "exit_code": 0,
+        "error": null
+      }
+    }
+  }
+}

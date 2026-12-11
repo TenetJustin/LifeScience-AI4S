@@ -1,0 +1,305 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "open_two_level_nodes": [
+    "A08.01",
+    "E04.02"
+  ],
+  "asset_payloads_fetched": 0,
+  "level_two_review": "11_validation/audit_reports/phase03_level_two_acceptance_next/verification.json",
+  "node_snapshots": {
+    "A08.01": {
+      "parent_id": "A08",
+      "candidate_definition": "农艺场景的作物遗传育种、产量和生产适应性。",
+      "candidate_inclusion": "农艺场景的作物遗传育种、产量和生产适应性。",
+      "candidate_exclusion": "一般植物发育、自然选择和独立参考组装。"
+    },
+    "E04.02": {
+      "parent_id": "E04",
+      "candidate_definition": "植物生产性状、农艺管理及面向农业的植物健康。",
+      "candidate_inclusion": "植物生产性状、农艺管理及面向农业的植物健康。",
+      "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+    },
+    "A08.01.02": {
+      "parent_id": "A08.01",
+      "candidate_definition": "农业场景下作物生长、产量、质量与相关生产性状。",
+      "candidate_inclusion": "农业场景下作物生长、产量、质量与相关生产性状。",
+      "candidate_exclusion": "一般植物发育、自然选择和独立参考组装。"
+    },
+    "E04.02.01": {
+      "parent_id": "E04.02",
+      "candidate_definition": "按「作物及园艺生产性状」的主题组织作物生长与生产性状、基因型—环境—表型及农艺研究、果蔬及园艺植物生理、园艺栽培、品质及采后生物学。",
+      "candidate_inclusion": "按「作物及园艺生产性状」的主题组织作物生长与生产性状、基因型—环境—表型及农艺研究、果蔬及园艺植物生理、园艺栽培、品质及采后生物学。",
+      "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+    },
+    "E04.02.01.01": {
+      "parent_id": "E04.02.01",
+      "candidate_definition": "农业场景下作物生长、产量、质量与相关生产性状。",
+      "candidate_inclusion": "农业场景下作物生长、产量、质量与相关生产性状。",
+      "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+    },
+    "A08.02": {
+      "parent_id": "A08",
+      "candidate_definition": "园艺对象的遗传改良、栽培生理、品质及采后。",
+      "candidate_inclusion": "园艺对象的遗传改良、栽培生理、品质及采后。",
+      "candidate_exclusion": "自然植物生理、食品加工，适用作物且无园艺专门设计。"
+    },
+    "A08.03": {
+      "parent_id": "A08",
+      "candidate_definition": "面向植物健康和农产损失的病虫草、抗性与保护研究。",
+      "candidate_inclusion": "面向植物健康和农产损失的病虫草、抗性与保护研究。",
+      "candidate_exclusion": "自然生物互作、生产无关的农药性质和人类健康。"
+    },
+    "E04.02.02": {
+      "parent_id": "E04.02",
+      "candidate_definition": "按「植物健康及农业保护」的主题组织植物病害与病原互作、农业害虫及杂草、抗性、防治及生物保护。",
+      "candidate_inclusion": "按「植物健康及农业保护」的主题组织植物病害与病原互作、农业害虫及杂草、抗性、防治及生物保护。",
+      "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+    }
+  },
+  "held_mapping_snapshots": {
+    "160": {
+      "row": 160,
+      "a": "A08.01.02",
+      "e": "E04.02.01.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "作物生长及生产性状；育种主问题和G×E×P联合配对区别。",
+      "source_comment": 7588314363,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "农业场景下作物生长、产量、质量与相关生产性状。",
+          "candidate_inclusion": "农业场景下作物生长、产量、质量与相关生产性状。",
+          "candidate_exclusion": "一般植物发育、自然选择和独立参考组装。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A08.01",
+          "A08",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "农业场景下作物生长、产量、质量与相关生产性状。",
+          "candidate_inclusion": "农业场景下作物生长、产量、质量与相关生产性状。",
+          "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E04.02.01",
+          "E04.02",
+          "E04",
+          "E-ROOT"
+        ]
+      }
+    },
+    "162": {
+      "row": 162,
+      "a": "A08.02.02",
+      "e": "E04.02.01.03",
+      "base_relation": "overlaps",
+      "candidate_kind": "CE",
+      "scope_condition": "两轨均限定园艺生产问题；无生产目的自然生理另编。",
+      "source_comment": 7588314363,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "园艺场景中果蔬等植物的器官、生长和品质生理。",
+          "candidate_inclusion": "园艺场景中果蔬等植物的器官、生长和品质生理。",
+          "candidate_exclusion": "自然植物生理、食品加工，适用作物且无园艺专门设计。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A08.02",
+          "A08",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "聚焦果蔬及园艺植物生理；本轨适用限已核对的直接科学结果。跨轨原定义为「园艺场景中果蔬等植物的器官、生长和品质生理。」，其范围差异另审。",
+          "candidate_inclusion": "聚焦果蔬及园艺植物生理；本轨适用限已核对的直接科学结果。跨轨原定义为「园艺场景中果蔬等植物的器官、生长和品质生理。」，其范围差异另审。",
+          "candidate_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。"
+        },
+        "proposal": {
+          "candidate_definition": "以果蔬或园艺植物的栽培、生产和品质为背景研究其生理状态与功能。",
+          "candidate_inclusion": "具有园艺生产科学问题的生理测量及其关系。",
+          "candidate_exclusion": "无生产背景的自然植物生理、仅育种、食品成分与加工。"
+        },
+        "ancestors": [
+          "E04.02.01",
+          "E04.02",
+          "E04",
+          "E-ROOT"
+        ]
+      }
+    },
+    "178": {
+      "row": 178,
+      "a": "A08.04.03",
+      "e": "E04.05.02",
+      "base_relation": "overlaps",
+      "candidate_kind": "AB",
+      "scope_condition": "A含持续性监测及评价，E优化是较窄候选；须为非优化A范围另找E入口，不能将监测说成优化。",
+      "source_comment": 7588314363,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "broader_than_candidate",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "对农业生产资源、持续性及管理策略的综合评价。",
+          "candidate_inclusion": "对农业生产资源、持续性及管理策略的综合评价。",
+          "candidate_exclusion": "无生产目标的野外生态、通用生物工程和纯遥感方法。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A08.04",
+          "A08",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+          "candidate_inclusion": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+          "candidate_exclusion": "无生产问题的生态环境，纯物理环境与通用监测方法。"
+        },
+        "proposal": {
+          "candidate_definition": "以农业资源利用、经营管理和可持续生产系统的方案比较与优化为主要问题。",
+          "candidate_inclusion": "生产管理方案、优化指标、环境与生产约束下的综合评价。",
+          "candidate_exclusion": "仅描述土壤环境或日常生产监测、通用软件、纯自然生态。"
+        },
+        "ancestors": [
+          "E04.05",
+          "E04",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "new_cases": [
+    {
+      "id": "STATCAN_2024_FIELD_CROPS_RELEASE",
+      "identity": "Production of principal field crops, November 2024 (The Daily, 2024-12-05)",
+      "source_ids": [
+        "STATCAN_FIELD_CROPS_NOV2024",
+        "STATCAN_FIELD_CROPS_TABLE_CATALOGUE"
+      ],
+      "role": "crop_production_aggregate_estimate",
+      "candidate_second_level_paths": [
+        "A08.01",
+        "E04.02"
+      ],
+      "candidate_component_paths": [
+        "A08.01.02",
+        "E04.02.01.01"
+      ],
+      "fixed_release_date": "2024-12-05",
+      "exact_payload_version_verified": false,
+      "limit": "调查发布的收获面积、单产和产量估计支持直接生产主题。文章总量与原始田间表型或阵列分开。年度统计母表目录是可更新对象，页面修改日不会冻结同一历史期的数值。"
+    },
+    {
+      "id": "ORNL_PHENOCAM_V2_REFERENCE",
+      "identity": "ORNL DAAC 1674 and DataCite DOI 10.3334/ORNLDAAC/1674",
+      "source_ids": [
+        "PHENOCAM_V2_ORNL_RECORD",
+        "PHENOCAM_V2_DATACITE_SELECT"
+      ],
+      "role": "camera_region_derived_phenology_array",
+      "candidate_second_level_paths": [],
+      "candidate_component_paths": [],
+      "registry_edition": "2",
+      "exact_payload_version_verified": false,
+      "limit": "作者发行植物物候时间序列，由图像区域派生。图像范围不是标记植株个体或实际作物收获，目录未给出可独立匹配的生产端点。发行者日期与注册表日期各按字段保存。"
+    }
+  ],
+  "earlier_cases": [
+    {
+      "id": "TAGGED_PLANT_PHENOPHASE",
+      "path": "02_taxonomy/science_review/plant_observation_scope_next/review.json",
+      "role": "directly_observed_individual_plant_phenophase",
+      "candidate_paths": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ]
+    },
+    {
+      "id": "P03-18",
+      "path": "02_taxonomy/m1/stress_review.json",
+      "role": "independent_ecological_prediction_benchmark",
+      "candidate_paths": [
+        "A10.04.02",
+        "E06.03.01.02"
+      ]
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "OFFICIAL_AGGREGATED_CROP_PRODUCTION",
+      "role": "crop_estimate",
+      "fixed": true,
+      "expected": "root_shared_crop_output"
+    },
+    {
+      "id": "FIELD_ARRAY_WITH_DIRECT_MEASURED_CROP_OUTCOME",
+      "role": "field_phenotype",
+      "fixed": true,
+      "expected": "review_crop_scope_measurement_distinct"
+    },
+    {
+      "id": "AGRICULTURE_SCENE_LABEL_WITHOUT_OUTCOME",
+      "role": "context_tag",
+      "fixed": true,
+      "expected": "hold_crop_claim"
+    },
+    {
+      "id": "NATURAL_TAGGED_INDIVIDUAL_PHENOPHASE",
+      "role": "direct_natural_pheno",
+      "fixed": true,
+      "expected": "review_natural_whole_plant_scope"
+    },
+    {
+      "id": "CAMERA_REGION_GREENNESS_WITHOUT_PRODUCTION_OUTCOME",
+      "role": "derived_ROI",
+      "fixed": true,
+      "expected": "retain_derived_array_role"
+    },
+    {
+      "id": "INDEPENDENT_PHENOTYPE_RECOGNITION_SCORE",
+      "role": "evaluation",
+      "fixed": true,
+      "expected": "review_method_scope"
+    },
+    {
+      "id": "LIVE_TABLE_NO_FIXED_SUBSET",
+      "role": "catalogue",
+      "fixed": true,
+      "expected": "retain_catalogue_identity"
+    },
+    {
+      "id": "TITLE_AND_UNKNOWN_RELEASE",
+      "role": "crop_estimate",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "unresolved": [
+    "没有读取原统计表、成像数据文件或记录。固定发行的年度估计不足以还原原地观测数组。",
+    "双轨重叠局部限于直接作物产出与生产性状。未构造整个二级等价，E04.02 更广领域均待各自复核。",
+    "田间数组若以作物生产性状为结果，仍需正式版本、观测单位及生产科学问题的证据。未核任何具体可直接绑定的产出与表型配对。",
+    "ORNL 页面发行日与 DataCite Issued 字段有差异。已记载原字段，无证据判断特定数据文件版本从何日固定。"
+  ]
+}

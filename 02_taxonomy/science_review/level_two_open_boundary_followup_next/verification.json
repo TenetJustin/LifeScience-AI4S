@@ -1,0 +1,62 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "prior_trace": "02_taxonomy/science_review/level_two_open_boundary_trace_next/verification.json",
+  "prior_trace_sha256": "3cb19c804fde6689d4819aa35479aea4d62ccde01c4ef1e8fb513e053e37f2e3",
+  "original_open_node_count": 20,
+  "previously_linked": [
+    "A00.01",
+    "A05.01",
+    "A08.08",
+    "E00.01",
+    "E01.07",
+    "E02.03"
+  ],
+  "new_scoped_reviews": {
+    "A07.04": {
+      "path": "02_taxonomy/science_review/organ_endpoint_and_disease_scope_next/verification.json",
+      "sha256": "4a821bc60bea5b166fd417380ed92dc219f534dc35955b0948498d302a4e7b43",
+      "scope_status": "specific_organ_endpoint_candidate"
+    },
+    "E03.01": {
+      "path": "02_taxonomy/science_review/organ_endpoint_and_disease_scope_next/verification.json",
+      "sha256": "4a821bc60bea5b166fd417380ed92dc219f534dc35955b0948498d302a4e7b43",
+      "scope_status": "common_mechanism_boundary_evidence"
+    },
+    "A08.01": {
+      "path": "02_taxonomy/science_review/g2_batch50/verification.json",
+      "sha256": "c053ec99fef7351124899349ab1d5228c4fb9b139846b024294d8d4908c7c4a7",
+      "scope_status": "production_and_observation_scope"
+    },
+    "E04.02": {
+      "path": "02_taxonomy/science_review/g2_batch50/verification.json",
+      "sha256": "c053ec99fef7351124899349ab1d5228c4fb9b139846b024294d8d4908c7c4a7",
+      "scope_status": "productive_trait_boundary_evidence"
+    },
+    "A10.06": {
+      "path": "11_validation/audit_reports/level_two_methods_governance_next/verification.json",
+      "sha256": "47bbc7292b484f212dfbb3abc39008f476a1e44f0e18b6d556cc2a6b5b5feece",
+      "scope_status": "knowledge_and_governance_axis"
+    },
+    "E06.04": {
+      "path": "11_validation/audit_reports/level_two_methods_governance_next/verification.json",
+      "sha256": "47bbc7292b484f212dfbb3abc39008f476a1e44f0e18b6d556cc2a6b5b5feece",
+      "scope_status": "reference_specification_and_performance_boundary"
+    }
+  },
+  "cumulative_scoped_review_count": 12,
+  "remainder_without_direct_trace": [
+    "A03.03",
+    "A05.03",
+    "A07.06",
+    "A12.04",
+    "E01.06",
+    "E04.05",
+    "E05.02",
+    "E05.03"
+  ],
+  "formal_node_closures": 0,
+  "g2": "open",
+  "rejected_cases": [
+    "prior_node_double_count"
+  ]
+}

@@ -1,0 +1,365 @@
+[
+  {
+    "source_id": "WETLAND-SFWMD-2025-CH5C",
+    "request_url": "https://www.sfwmd.gov/sites/default/files/documents/2025_sfer_v1_ch5c.pdf",
+    "effective_url": "https://www.sfwmd.gov/sites/default/files/documents/2025_sfer_v1_ch5c.pdf",
+    "http_status": 404,
+    "bytes": 36984,
+    "diagnostic": "",
+    "result": "旧猜测路径返回404。由官方报告索引进入2026年同题正本5B章。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-SFWMD-2024-CH5C",
+    "request_url": "https://www.sfwmd.gov/sites/default/files/documents/2024_sfer_v1_ch5c.pdf",
+    "effective_url": "https://www.sfwmd.gov/sites/default/files/documents/2024_sfer_v1_ch5c.pdf",
+    "http_status": 404,
+    "bytes": 36984,
+    "diagnostic": "",
+    "result": "旧猜测路径返回404。改用正本报告和章节目录。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-SFWMD-LONGTERM-PORTAL",
+    "request_url": "https://www.sfwmd.gov/our-work/everglades/stormwater-treatment-areas",
+    "effective_url": "https://www.sfwmd.gov/our-work/everglades/stormwater-treatment-areas",
+    "http_status": 404,
+    "bytes": 36987,
+    "diagnostic": "",
+    "result": "未取得可采用的正文或题录，保留实际状态与替代证据。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-PRIMARY-FIELD-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=long+term+removal+phosphorus+Florida+Everglades+stormwater+treatment+areas+inflow+outflow+monitoring+field+measurements+flow+weighted+paper&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=long+term+removal+phosphorus+Florida+Everglades+stormwater+treatment+areas+inflow+outflow+monitoring+field+measurements+flow+weighted+paper&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2467,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "GLUCOSE-PHYSICAL-TRANSITIONS-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Krautler+Muller+Hunenberger+conformation+dynamics+solvation+selected+beta+D+hexopyranoses+hydroxymethyl+rotamer+transitions&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Krautler+Muller+Hunenberger+conformation+dynamics+solvation+selected+beta+D+hexopyranoses+hydroxymethyl+rotamer+transitions&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2494,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "FARM-WINDBREAK-OBSERVED-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=wind+erosion+vegetation+windbreak+paired+field+observation+crop+soil+erosion+wind+flow+control+agricultural+windbreak+natural+field+deposition&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=wind+erosion+vegetation+windbreak+paired+field+observation+crop+soil+erosion+wind+flow+control+agricultural+windbreak+natural+field+deposition&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "未取得可采用的正文或题录，保留实际状态与替代证据。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "WETLAND-2015-PRIMARY-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.1016/j.ecoleng.2014.12.012",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.ecoleng.2014.12.012",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "未取得可采用的正文或题录，保留实际状态与替代证据。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-2015-PRIMARY-PUBLISHER",
+    "request_url": "https://doi.org/10.1016/j.ecoleng.2014.12.012",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0925857414006715",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "代理连接返回403，未获下游 HTTP 状态。现有直接官方年报作为替代证据。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-2015-AUTHOR-ABSTRACT-LINK",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ecoleng.2014.12.012",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ecoleng.2014.12.012",
+    "http_status": 200,
+    "bytes": 14087,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-2024-PRIMARY-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.1016/j.ecoleng.2023.107130",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.ecoleng.2023.107130",
+    "http_status": 200,
+    "bytes": 26365,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-2024-AUTHOR-ABSTRACT-LINK",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ecoleng.2023.107130",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ecoleng.2023.107130",
+    "http_status": 200,
+    "bytes": 16432,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "GLUCOSE-2007-PRIMARY-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.1016/j.carres.2007.05.011",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.carres.2007.05.011",
+    "http_status": 200,
+    "bytes": 80647,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "GLUCOSE-2007-AUTHOR-ABSTRACT-LINK",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.carres.2007.05.011",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.carres.2007.05.011",
+    "http_status": 200,
+    "bytes": 28408,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "FARM-WINDBREAK-OBSERVED-EXACT",
+    "request_url": "https://api.crossref.org/works?query.title=field+observations+measured+wind+reduction+natural+shelterbelt+agricultural+windbreak&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.title=field+observations+measured+wind+reduction+natural+shelterbelt+agricultural+windbreak&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2246,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "WETLAND-SFWMD-2026-SUMMARY",
+    "request_url": "https://www.sfwmd.gov/sites/default/files/documents/2026_sfer_highlights_FINAL.pdf",
+    "effective_url": "https://www.sfwmd.gov/sites/default/files/documents/2026_sfer_highlights_FINAL.pdf",
+    "http_status": 200,
+    "bytes": 8039454,
+    "diagnostic": "",
+    "result": "官方另一概述不重复作独立证据；采用来源更明确的正本第5B章。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "WETLAND-SFWMD-2025-APPENDIX-TOC",
+    "request_url": "https://sfer-docs.sfwmd.gov/2025_sfer_final/sfer_toc_v3.pdf",
+    "effective_url": "https://sfer-docs.sfwmd.gov/2025_sfer_final/sfer_toc_v3.pdf",
+    "http_status": 200,
+    "bytes": 165375,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-STA-RELEASE",
+      "B84-STA-REPORTED-MEASURE"
+    ]
+  },
+  {
+    "source_id": "RESTORE-KISSIMMEE-WATER-QUALITY-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Kissimmee+River+restoration+dissolved+oxygen+observed+water+quality+pre-restoration+post-restoration+River+dissolved+oxygen+field+data+same+sites&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Kissimmee+River+restoration+dissolved+oxygen+observed+water+quality+pre-restoration+post-restoration+River+dissolved+oxygen+field+data+same+sites&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "未取得可采用的正文或题录，保留实际状态与替代证据。",
+    "substitute_anchor_ids": [
+      "B84-KISS-MATCHED-WINDOW"
+    ]
+  },
+  {
+    "source_id": "RESTORE-KISSIMMEE-OXYGEN-EXACT-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Reestablishment+of+dissolved+oxygen+in+Kissimmee+River+following+restoration+Bousquin+Koebel+dissolved+oxygen&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Reestablishment+of+dissolved+oxygen+in+Kissimmee+River+following+restoration+Bousquin+Koebel+dissolved+oxygen&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2578,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-KISS-MATCHED-WINDOW"
+    ]
+  },
+  {
+    "source_id": "FARM-WINDBREAK-OBSERVED-ADJACENT",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=windbreak+wind+speed+soil+sand+flux+cropland+field+measurement+shelterbelt+baseline+observed+adjacent+open+field+wind+erosion&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=windbreak+wind+speed+soil+sand+flux+cropland+field+measurement+shelterbelt+baseline+observed+adjacent+open+field+wind+erosion&rows=9&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 2363,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "RESTORE-KISSIMMEE-DO-AUTHOR-PUBLISHER",
+    "request_url": "https://doi.org/10.1111/rec.12058",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1111/rec.12058",
+    "http_status": 403,
+    "bytes": 5858,
+    "diagnostic": "",
+    "result": "出版社页面返回403。读取出版社提交给 Crossref 的公开作者摘要，全文未证。",
+    "substitute_anchor_ids": [
+      "B84-KISS-MATCHED-WINDOW"
+    ]
+  },
+  {
+    "source_id": "RESTORE-KISSIMMEE-DO-AUTHOR-ABSTRACT-LINK",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1111/rec.12058",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1111/rec.12058",
+    "http_status": 200,
+    "bytes": 13976,
+    "diagnostic": "",
+    "result": "发现同一作者摘要副本。以出版社登记的摘要为证据定位，不重复记两次。",
+    "substitute_anchor_ids": [
+      "B84-KISS-MATCHED-WINDOW"
+    ]
+  },
+  {
+    "source_id": "RESTORE-KISSIMMEE-PAIR-RESEARCH-PUBLICATION",
+    "request_url": "https://doi.org/10.1111/rec.12063",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1111/rec.12063",
+    "http_status": 403,
+    "bytes": 5860,
+    "diagnostic": "",
+    "result": "未取得可采用的正文或题录，保留实际状态与替代证据。",
+    "substitute_anchor_ids": [
+      "B84-KISS-MATCHED-WINDOW"
+    ]
+  },
+  {
+    "source_id": "GLUCOSE-2007-NLM-AUTHOR-ABSTRACT",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17573054&retmode=xml",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17573054&retmode=xml",
+    "http_status": 200,
+    "bytes": 6581,
+    "diagnostic": "",
+    "result": "摘要讨论另项普通糖分子模拟。未补齐第82批所需同状态集的可回查位置，原待证未改。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "FARM-FIELD-SHELTER-AUTHOR-REGISTERED",
+    "request_url": "https://api.crossref.org/works/10.1016/j.agrformet.2007.04.018",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.agrformet.2007.04.018",
+    "http_status": 200,
+    "bytes": 8521,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-FIELD-SHELTER-AUTHOR-ABSTRACT",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.agrformet.2007.04.018",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.agrformet.2007.04.018",
+    "http_status": 200,
+    "bytes": 11252,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-REMOTELY-WINDBREAK-AUTHOR-ABSTRACT",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.agrformet.2025.110822",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.agrformet.2025.110822",
+    "http_status": 200,
+    "bytes": 17947,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-FIELD-WIND-2020-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1016/j.catena.2020.104836",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.catena.2020.104836",
+    "http_status": 200,
+    "bytes": 37825,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-FIELD-WIND-2020-ABSTRACT",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.catena.2020.104836",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.catena.2020.104836",
+    "http_status": 200,
+    "bytes": 18392,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-FIELD-WIND-1989-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1016/0167-6105(89)90021-4",
+    "effective_url": "https://api.crossref.org/works/10.1016/0167-6105(89)90021-4",
+    "http_status": 200,
+    "bytes": 4667,
+    "diagnostic": "",
+    "result": "用于定位官方文档或限定近邻，未用来确认实际观察粒度或限定结果。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  },
+  {
+    "source_id": "FARM-DATACITE-EXISTING-WINDBREAK",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28%22windbreak%22+OR+%22shelterbelt%22%29+AND+descriptions.description%3A%28%22field+measurements%22+OR+%22control+plots%22+OR+%22wind+speed%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=9",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28%22windbreak%22+OR+%22shelterbelt%22%29+AND+descriptions.description%3A%28%22field+measurements%22+OR+%22control+plots%22+OR+%22wind+speed%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=9",
+    "http_status": 200,
+    "bytes": 22442,
+    "diagnostic": "",
+    "result": "检索到风洞样机资料。没有同原研究、同田间窗口的开放基线和结果，排除。",
+    "substitute_anchor_ids": [
+      "B84-SHELTER-OUTCOME"
+    ]
+  }
+]

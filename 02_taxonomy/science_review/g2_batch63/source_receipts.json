@@ -1,0 +1,131 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "source_records": [
+    {
+      "id": "NEON_PLANT_API",
+      "url": "https://data.neonscience.org/api/v0/products/DP1.10055.001",
+      "role": "publisher_product_release_list_and_scope",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:36:22+00:00",
+      "response_bytes": 416445,
+      "sha256": "5f8e84173693c4ed0d67167ae2794caa3dfaf520e4f425c250cee16c53260990",
+      "publisher_document_committed": false,
+      "measurement_payload_loaded": false
+    },
+    {
+      "id": "NEON_PHENO_2026",
+      "url": "https://api.datacite.org/dois/10.48443/p75s-7p48",
+      "role": "fixed_neon_release_registration",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:36:52+00:00",
+      "response_bytes": 38284,
+      "sha256": "8d616f2e087ffb08c8e82eeaf2498ce8b2c1cf02d49d87bfc9a5b22107c6aa1f",
+      "publisher_document_committed": false,
+      "measurement_payload_loaded": false
+    },
+    {
+      "id": "NEON_PHENO_GUIDE_VF",
+      "url": "https://data.neonscience.org/api/v0/documents/NEON_phenology_userGuide_vF",
+      "role": "pre_release_neon_guide",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:36:52+00:00",
+      "response_bytes": 436235,
+      "sha256": "b1bf747d892a2854147e87e4e19970404b36b8b1e213f44ec14807f934549f54",
+      "publisher_document_committed": false,
+      "measurement_payload_loaded": false
+    },
+    {
+      "id": "NEON_PHENO_GUIDE_VG",
+      "url": "https://data.neonscience.org/api/v0/documents/NEON_phenology_userGuide_vG",
+      "role": "later_neon_guide",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:36:52+00:00",
+      "response_bytes": 438042,
+      "sha256": "c7d9e15a1e461d52d55e33e0005ad0a1fa3ac0d060351669291af7b634aef3ab",
+      "publisher_document_committed": false,
+      "measurement_payload_loaded": false
+    },
+    {
+      "id": "REPRODUCTIVE_PHENO_DATACITE",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.13892251",
+      "role": "publisher_deposited_fixed_reproductive_phenology_release",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:38:22+00:00",
+      "response_bytes": 20770,
+      "sha256": "74fc3eff149885dc2fd0bd97f3891b2bc0a5cc1663cdd0ca5330f1a4e8a8ec5a",
+      "publisher_document_committed": false,
+      "measurement_payload_loaded": false
+    }
+  ],
+  "scientific_data_files": 0,
+  "guide_anchors": [
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 7,
+      "phrase": "include the observed phenophase status"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 13,
+      "phrase": "‘Fruits’ and ‘Ripe fruits’ phenophases"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 16,
+      "phrase": "each observation date contribute to a time course"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 17,
+      "phrase": "individualID is a linking variable"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 17,
+      "phrase": "Duplicates and/or missing data may exist"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 17,
+      "phrase": "phenophaseStatus = ‘uncertain’"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VF",
+      "page": 17,
+      "phrase": "either a ‘yes’ or ‘no’"
+    },
+    {
+      "source": "NEON_PHENO_GUIDE_VG",
+      "page": 18,
+      "phrase": "either a ‘yes’ or ‘no’"
+    }
+  ],
+  "source_obstacles": [
+    {
+      "url": "https://zenodo.org/api/records/13892251",
+      "status": "HTTP 403",
+      "alternative": "REPRODUCTIVE_PHENO_DATACITE"
+    },
+    {
+      "url": "https://zenodo.org/records/13892251",
+      "status": "HTTP 403",
+      "alternative": "REPRODUCTIVE_PHENO_DATACITE"
+    },
+    {
+      "url": "https://pubs.usgs.gov/publication/ofr20181060",
+      "status": "HTTP 403",
+      "resolution": "known title only, not used for new definitions"
+    },
+    {
+      "url": "https://www.usanpn.org/data/observational/phenometrics",
+      "status": "HTTP 404",
+      "resolution": "not used"
+    }
+  ],
+  "secondary_metadata_rights": {
+    "source": "REPRODUCTIVE_PHENO_DATACITE",
+    "structured_rights": "CC-BY-SA-4.0",
+    "narrative_rule_conflict": "free for non-commercial purposes statement",
+    "permission_inferred": false
+  }
+}

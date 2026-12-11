@@ -1,0 +1,103 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "closed_gate": null,
+  "gate_states": {
+    "G1": "passed_dual_track",
+    "G2": "open",
+    "G3": "open",
+    "G4": "open",
+    "G5": "open"
+  },
+  "workstreams": {
+    "M1-SCI-01": {
+      "candidate_nodes": 646,
+      "open_level_two": 20,
+      "locally_referenced": 20,
+      "new_positive_scope_receipt": "passed_natural_community_and_population_results_contrast",
+      "formal": "not_approved"
+    },
+    "M1-SCI-02": {
+      "proposed_mappings": 228,
+      "relations": {
+        "broader_than_candidate": 10,
+        "conditional_same_scope": 203,
+        "narrower_than_candidate": 9,
+        "overlap_candidate": 4,
+        "unassigned": 2
+      },
+      "automatic_conversion_authorized": 0,
+      "formal": "not_approved"
+    },
+    "M1-SCI-03": {
+      "historical_pressure_cases": 29,
+      "latest_receipt_present": true,
+      "formal_publications": 0,
+      "formal": "not_approved"
+    },
+    "M1-SCI-04": {
+      "baseline_demands": 698,
+      "scope": {
+        "baseline_focused": 249,
+        "awaits_focused_review": 120,
+        "supplemental_focused": 308,
+        "reviewed_pending": 21
+      },
+      "formal_types_admitted": 0,
+      "formal": "not_approved"
+    }
+  },
+  "project_task_count": 256,
+  "project_tasks_completed": 110,
+  "inputs": {
+    "task_status": {
+      "path": "TASK_TRACKER.json",
+      "sha256": "e3dc53838285d62d168aa9f6e1df53057fca1710d229e3904efb68ee3f5f38e6",
+      "fixed_baseline": true
+    },
+    "taxonomy_candidate": {
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+      "fixed_baseline": true
+    },
+    "last_level_two_trace": {
+      "path": "02_taxonomy/science_review/level_two_exclusion_trace_next/verification.json",
+      "sha256": "be16674e53157200cc3375d2ad633f95ccff377c4b6b2b7d09832d286eb3b016",
+      "fixed_baseline": true
+    },
+    "mapping_registry": {
+      "path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+      "sha256": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5",
+      "fixed_baseline": true
+    },
+    "pressure_review": {
+      "path": "02_taxonomy/m1/stress_review.json",
+      "sha256": "9c404c49ac57a20cdc8df0d2e528be79b8cfc2fda22ca798b8dc39e9423393af",
+      "fixed_baseline": true
+    },
+    "formal_registry": {
+      "path": "04_standards/m1/formal_classification_registry.json",
+      "sha256": "8a40d227d31cbb63241cfe7d8230677a5ac889f05c178ebe2ddcdd8176756ca0",
+      "fixed_baseline": true
+    },
+    "dreq_baseline": {
+      "path": "01_research/phase_05/specialist/registry.jsonl",
+      "sha256": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+      "fixed_baseline": true
+    },
+    "scope_receipt_audit": {
+      "path": "11_validation/audit_reports/g2_scope_receipt_integrity_next/verification.json",
+      "sha256": "b1550c6a51a450e5adcd7da26dfb8f785a8ccfff97ec9e835fa01a5564b9f431",
+      "fixed_baseline": false
+    },
+    "positive_wildlife_scope": {
+      "path": "02_taxonomy/science_review/g2_batch54/verification.json",
+      "sha256": "cc4ea11c836fda72b8ead86f37d22b39f59621cdebedd363c1f025f7e9547931",
+      "fixed_baseline": false
+    },
+    "benchmark_release_audit": {
+      "path": "11_validation/audit_reports/g2_asset_identity_batch50/verification.json",
+      "sha256": "cfab127883bad7d6d2ceb8682eca6d50fceed73237c6489aeaf99b2677ec338b",
+      "fixed_baseline": false
+    }
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "distribution_payload_requests": 0,
+  "sources": [
+    {
+      "id": "IPBES_PROJECT",
+      "method": "GET",
+      "url": "https://www.ipbes.net/nexus-assessment",
+      "retrieved_utc": "2026-12-10T18:49:02.234046+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "FULL_EXACT_SEARCH",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records?q=title%3A%22IPBES+Nexus+Assessment%22+AND+title%3A%22Full+Report%22&size=15",
+      "retrieved_utc": "2026-12-10T18:49:02.234778+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "7956",
+        "Content-Type": "application/json"
+      },
+      "metadata_response_bytes": 7956,
+      "metadata_sha256": "95ce17ded49f876ffc8859464732561caf148275823d41e05b8f70e8275e8ee9",
+      "observed": {
+        "hits": [
+          {
+            "record_id": 13850055,
+            "doi": "10.5281/zenodo.13850055",
+            "concept_doi": "10.5281/zenodo.13850054",
+            "title": "IPBES Nexus Assessment: Full Report",
+            "repository_api_version_field": null,
+            "issued": "2024-09-27",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "3b1d3405-8b1d-4bd7-b790-b5a80397f62d",
+                "name": "IPBES_NEX_FULL REPORT_V2.pdf",
+                "size_bytes": 61678983,
+                "repository_checksum": "md5:55fb132bd68b56efb89058e7ce3714a4",
+                "url": "https://zenodo.org/api/records/13850055/files/IPBES_NEX_FULL%20REPORT_V2.pdf/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "SPM_RECORD",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15673657",
+      "retrieved_utc": "2026-12-10T18:49:02.235377+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "9226",
+        "Content-Type": "application/json",
+        "Link": "<https://zenodo.org/api/records/15673657> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 9226,
+      "metadata_sha256": "686344ea2098822d3d28690dd00494c0ede83fecfbafb9042e2f88c7db64e6fc",
+      "observed": {
+        "record_id": 15673657,
+        "doi": "10.5281/zenodo.15673657",
+        "concept_doi": "10.5281/zenodo.13850289",
+        "title": "IPBES Nexus Assessment: Summary for Policymakers",
+        "repository_api_version_field": null,
+        "issued": "2025-06-16",
+        "repository_access": "open",
+        "repository_license": "cc-by-4.0",
+        "resource_type": "Report",
+        "communities": [
+          "ipbes"
+        ],
+        "distribution": [
+          {
+            "file_id": "de001cfa-db9b-403f-8551-b38ac1c62706",
+            "name": "EN_SPM_NEXUS ASSESSMENT_ENGLISH_FINAL.pdf",
+            "size_bytes": 14724903,
+            "repository_checksum": "md5:8ac3a8174e655d392621d7eb9a393c54",
+            "url": "https://zenodo.org/api/records/15673657/files/EN_SPM_NEXUS%20ASSESSMENT_ENGLISH_FINAL.pdf/content"
+          }
+        ],
+        "description": "Summary for Policymakers of the Thematic Assessment Report on the Interlinkages among Biodiversity, Water, Food and Health of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services. The IPBES Nexus Assessment was initiated following a decision from the IPBES Plenary at its eigth session (IPBES-8) in June 2021. The summary for policymakers was approved by the IPBES Plenary at its eleventh session (IPBES-11) in December 2024.",
+        "citation_note": "Suggested citation: IPBES (2024). Summary for Policymakers of the Thematic Assessment Report on the Interlinkages among Biodiversity, Water, Food and Health of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services. McElwee, P. D., Harrison, P. A., van Huysen, T. L., Alonso Roldán, V., Barrios, E., Dasgupta, P., DeClerck, F., Harmáčková, Z. V., Hayman, D. T. S., Herrero, M., Kumar, R., Ley, D., Mangalagiu, D., McFarlane, R. A., Paukert, C., Pengue, W. A., Prist, P. R., Ricketts, T. H., Rounsevell, M. D. A., Saito, O., Selomane, O., Seppelt, R., Singh, P. K., Sitas, N., Smith, P., Vause, J., Molua, E. L., Zambrana-Torrelio, C., and Obura, D. (eds.). IPBES secretariat, Bonn, Germany. DOI: 10.5281/zenodo.13850289 ."
+      }
+    },
+    {
+      "id": "SPM_VERSIONS",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15673657/versions",
+      "retrieved_utc": "2026-12-10T18:49:02.235835+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "45435",
+        "Content-Type": "application/json"
+      },
+      "metadata_response_bytes": 45435,
+      "metadata_sha256": "d65d6e4faeeb1e9d8f7686e779f42784e7786116244abf366ca40a319c620a68",
+      "observed": {
+        "releases": [
+          {
+            "record_id": 15673657,
+            "doi": "10.5281/zenodo.15673657",
+            "concept_doi": "10.5281/zenodo.13850289",
+            "title": "IPBES Nexus Assessment: Summary for Policymakers",
+            "repository_api_version_field": null,
+            "issued": "2025-06-16",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "de001cfa-db9b-403f-8551-b38ac1c62706",
+                "name": "EN_SPM_NEXUS ASSESSMENT_ENGLISH_FINAL.pdf",
+                "size_bytes": 14724903,
+                "repository_checksum": "md5:8ac3a8174e655d392621d7eb9a393c54",
+                "url": "https://zenodo.org/api/records/15673657/files/EN_SPM_NEXUS%20ASSESSMENT_ENGLISH_FINAL.pdf/content"
+              }
+            ]
+          },
+          {
+            "record_id": 15646553,
+            "doi": "10.5281/zenodo.15646553",
+            "concept_doi": "10.5281/zenodo.13850289",
+            "title": "IPBES Nexus Assessment: Summary for Policymakers",
+            "repository_api_version_field": null,
+            "issued": "2025-06-12",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "edea9c2e-5d72-438f-88a7-ddcfab9bb2c4",
+                "name": "IPBES_NXS_SPM_ENGLISH.pdf",
+                "size_bytes": 14715461,
+                "repository_checksum": "md5:f980ac3c5f94423730c06b42132cb35d",
+                "url": "https://zenodo.org/api/records/15646553/files/IPBES_NXS_SPM_ENGLISH.pdf/content"
+              }
+            ]
+          },
+          {
+            "record_id": 15082544,
+            "doi": "10.5281/zenodo.15082544",
+            "concept_doi": "10.5281/zenodo.13850289",
+            "title": "IPBES Nexus Assessment: Summary for Policymakers",
+            "repository_api_version_field": null,
+            "issued": "2025-03-25",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "90672576-ba5e-418f-ba3f-324796fe5a79",
+                "name": "IPBES_NXS_SPM_English advance edited version_amended.pdf",
+                "size_bytes": 4820175,
+                "repository_checksum": "md5:51f0f1be4b4909a2093e92851b07de7f",
+                "url": "https://zenodo.org/api/records/15082544/files/IPBES_NXS_SPM_English%20advance%20edited%20version_amended.pdf/content"
+              }
+            ]
+          },
+          {
+            "record_id": 15017206,
+            "doi": "10.5281/zenodo.15017206",
+            "concept_doi": "10.5281/zenodo.13850289",
+            "title": "IPBES Nexus Assessment: Summary for Policymakers",
+            "repository_api_version_field": null,
+            "issued": "2025-03-13",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "8256bc8c-9513-49b7-813c-4d64e1472e7e",
+                "name": "IPBES_NXS_SPM_English advance edited version.pdf",
+                "size_bytes": 5107334,
+                "repository_checksum": "md5:d8f400c78de80a743995dc17289c8e50",
+                "url": "https://zenodo.org/api/records/15017206/files/IPBES_NXS_SPM_English%20advance%20edited%20version.pdf/content"
+              }
+            ]
+          },
+          {
+            "record_id": 13850290,
+            "doi": "10.5281/zenodo.13850290",
+            "concept_doi": "10.5281/zenodo.13850289",
+            "title": "IPBES Nexus Assessment: Summary for Policymakers",
+            "repository_api_version_field": null,
+            "issued": "2024-12-16",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "19e1f6ed-48d8-4fc5-8567-de328c35b138",
+                "name": "IPBES_NXS_SPM_advance unedited version_16.12.2024.pdf",
+                "size_bytes": 13564561,
+                "repository_checksum": "md5:63ff39c3f7a49b927878f5d261b61b5c",
+                "url": "https://zenodo.org/api/records/13850290/files/IPBES_NXS_SPM_advance%20unedited%20version_16.12.2024.pdf/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "SPM_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15673657",
+      "retrieved_utc": "2026-12-10T18:49:02.236544+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "metadata_response_bytes": 32152,
+      "metadata_sha256": "a889768c13cf415a58eea3df90d7fc80a51fc790ec96e3824d57bb3af211e0dc",
+      "observed": {
+        "doi": "10.5281/zenodo.15673657",
+        "issued_dates": [
+          {
+            "date": "2025-06-16",
+            "dateType": "Issued"
+          }
+        ],
+        "publication_year": 2025,
+        "publisher": "Zenodo",
+        "type": "Report",
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "related_identifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.13850289",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SPM_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.13850289",
+      "retrieved_utc": "2026-12-10T18:49:02.242883+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "metadata_response_bytes": 32592,
+      "metadata_sha256": "b146fb8017585fc7433f08f2acbbb60142f24671c3b61b042a32b32d4c4fd652",
+      "observed": {
+        "doi": "10.5281/zenodo.13850289",
+        "issued_dates": [
+          {
+            "date": "2025-06-16",
+            "dateType": "Issued"
+          }
+        ],
+        "publication_year": 2025,
+        "publisher": "Zenodo",
+        "type": "Report",
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "related_identifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15082544",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15017206",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.13850290",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15646553",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15673657",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SPM_FILE_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/15673657/files/EN_SPM_NEXUS%20ASSESSMENT_ENGLISH_FINAL.pdf/content",
+      "retrieved_utc": "2026-12-10T18:49:02.243721+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "14724903",
+        "Content-Type": "application/octet-stream"
+      }
+    },
+    {
+      "id": "FULL_RECORD",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/13850055",
+      "retrieved_utc": "2026-12-10T18:49:02.245649+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "7062",
+        "Content-Type": "application/json",
+        "Link": "<https://zenodo.org/api/records/13850055> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 7062,
+      "metadata_sha256": "628e01007cb663965860bc96ec2c589d6f7a6b6917803bdd9664557315e9eaf0",
+      "observed": {
+        "record_id": 13850055,
+        "doi": "10.5281/zenodo.13850055",
+        "concept_doi": "10.5281/zenodo.13850054",
+        "title": "IPBES Nexus Assessment: Full Report",
+        "repository_api_version_field": null,
+        "issued": "2024-09-27",
+        "repository_access": "open",
+        "repository_license": "cc-by-4.0",
+        "resource_type": "Report",
+        "communities": [
+          "ipbes"
+        ],
+        "distribution": [
+          {
+            "file_id": "3b1d3405-8b1d-4bd7-b790-b5a80397f62d",
+            "name": "IPBES_NEX_FULL REPORT_V2.pdf",
+            "size_bytes": 61678983,
+            "repository_checksum": "md5:55fb132bd68b56efb89058e7ce3714a4",
+            "url": "https://zenodo.org/api/records/13850055/files/IPBES_NEX_FULL%20REPORT_V2.pdf/content"
+          }
+        ],
+        "description": "This is the full report of the Thematic Assessment Report on the Interlinkages among Biodiversity, Water, Food and Health of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services.",
+        "citation_note": "Suggested citation: IPBES (2024). Thematic Assessment Report on the Interlinkages among Biodiversity, Water, Food and Health of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services. Harrison, P. A., McElwee, P. D., and van Huysen, T. L. (eds.). IPBES secretariat, Bonn, Germany. DOI: https://doi.org/10.5281/zenodo.13850054"
+      }
+    },
+    {
+      "id": "FULL_VERSIONS",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/13850055/versions",
+      "retrieved_utc": "2026-12-10T18:49:02.566799+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "7197",
+        "Content-Type": "application/json"
+      },
+      "metadata_response_bytes": 7197,
+      "metadata_sha256": "15cc3f31053cc24da0e3e733ae92f00c717f7706432c600b28814a7285d64a62",
+      "observed": {
+        "releases": [
+          {
+            "record_id": 13850055,
+            "doi": "10.5281/zenodo.13850055",
+            "concept_doi": "10.5281/zenodo.13850054",
+            "title": "IPBES Nexus Assessment: Full Report",
+            "repository_api_version_field": null,
+            "issued": "2024-09-27",
+            "repository_access": "open",
+            "repository_license": "cc-by-4.0",
+            "resource_type": "Report",
+            "communities": [
+              "ipbes"
+            ],
+            "distribution": [
+              {
+                "file_id": "3b1d3405-8b1d-4bd7-b790-b5a80397f62d",
+                "name": "IPBES_NEX_FULL REPORT_V2.pdf",
+                "size_bytes": 61678983,
+                "repository_checksum": "md5:55fb132bd68b56efb89058e7ce3714a4",
+                "url": "https://zenodo.org/api/records/13850055/files/IPBES_NEX_FULL%20REPORT_V2.pdf/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "FULL_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.13850055",
+      "retrieved_utc": "2026-12-10T18:49:02.854610+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "metadata_response_bytes": 14779,
+      "metadata_sha256": "39005a103ec5337142ef8e766ee62ec7a63dd02d29d3e3e15e308bd834cf0e25",
+      "observed": {
+        "doi": "10.5281/zenodo.13850055",
+        "issued_dates": [
+          {
+            "date": "2024-09-27",
+            "dateType": "Issued"
+          }
+        ],
+        "publication_year": 2024,
+        "publisher": "Zenodo",
+        "type": "Report",
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "related_identifiers": [
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850289",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850293",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850301",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850303",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850305",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850309",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850315",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850321",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850325",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850331",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850335",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850339",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850345",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850349",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.5281/zenodo.13850355",
+            "resourceTypeGeneral": "Report",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.13850054",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FULL_PUBLIC",
+      "method": "GET",
+      "url": "https://zenodo.org/records/13850055",
+      "retrieved_utc": "2026-12-10T18:49:02.855864+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "100461",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://orcid.org/0000-0002-9873-3338> ; rel=\"author\" , <https://orcid.org/0000-0003-3525-9285> ; rel=\"author\" , <https://orcid.org/0000-0002-3451-9770> ; rel=\"author\" , <https://doi.org/10.5281/zenodo.13850055> ; rel=\"cite-as\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/dcat+xml\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/ld+json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/ld+json\" ; profile=\"https://datapackage.org/profiles/2.0/datapackage.json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/marcxml+xml\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.citationstyles.csl+json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.datacite.datacite+json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.datacite.datacite+xml\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.geo+json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.inveniordm.v1+json\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.inveniordm.v1.full+csv\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/vnd.inveniordm.v1.simple+csv\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/x-bibtex\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"application/x-dc+xml\" , <https://zenodo.org/api/records/13850055> ; rel=\"describedby\" ; type=\"text/x-bibliography\" , <https://zenodo.org/records/13850055/files/IPBES_NEX_FULL%20REPORT_V2.pdf> ; rel=\"item\" ; type=\"application/pdf\" , <https://creativecommons.org/licenses/by/4.0/legalcode> ; rel=\"license\" , <https://schema.org/ScholarlyArticle> ; rel=\"type\" , <https://schema.org/AboutPage> ; rel=\"type\" , <https://zenodo.org/api/records/13850055> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 100461,
+      "metadata_sha256": "fd077f9cf220b5ba191f758dbcfe392e533617b98e734f7b87269c0163750a9e",
+      "observed": {
+        "publication_label": "Published September 27, 2024 | Version v1",
+        "version_label": "v1"
+      }
+    },
+    {
+      "id": "FULL_FILE_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/13850055/files/IPBES_NEX_FULL%20REPORT_V2.pdf/content",
+      "retrieved_utc": "2026-12-10T18:49:03.053766+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "61678983",
+        "Content-Type": "application/octet-stream"
+      }
+    },
+    {
+      "id": "CC_TERMS",
+      "method": "GET",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "retrieved_utc": "2026-12-10T18:49:03.131181+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "text/html"
+      },
+      "metadata_response_bytes": 49500,
+      "metadata_sha256": "af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2",
+      "observed": {
+        "literal_terms": [
+          "reproduce and Share the Licensed Material",
+          "produce, reproduce, and Share Adapted Material",
+          "retain the following if it is supplied by the Licensor",
+          "indicate if You modified the Licensed Material",
+          "include the text of, or the URI or hyperlink to, this Public License"
+        ]
+      }
+    },
+    {
+      "id": "SPM_PUBLIC_13850290",
+      "method": "GET",
+      "url": "https://zenodo.org/records/13850290",
+      "retrieved_utc": "2026-12-10T18:49:03.200089+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "185082",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://zenodo.org/api/records/13850290> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 185082,
+      "metadata_sha256": "cf0be96ccf1ab0ec78f2806c81844aa900c892cb2c91fce2afed33e9d7ace738",
+      "observed": {
+        "publication_label": "Published December 16, 2024 | Version v1",
+        "version_label": "v1"
+      }
+    },
+    {
+      "id": "SPM_PUBLIC_15017206",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15017206",
+      "retrieved_utc": "2026-12-10T18:49:03.263099+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "184509",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://zenodo.org/api/records/15017206> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 184509,
+      "metadata_sha256": "d1b2810ec408b2923b7953e47bfe0e47fad7d6b7ce4fd151322deafc94dec891",
+      "observed": {
+        "publication_label": "Published March 13, 2025 | Version v2",
+        "version_label": "v2"
+      }
+    },
+    {
+      "id": "SPM_PUBLIC_15082544",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15082544",
+      "retrieved_utc": "2026-12-10T18:49:03.339127+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "184923",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://zenodo.org/api/records/15082544> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 184923,
+      "metadata_sha256": "3e66d95262fcb6734281ec0d1a9ea5d794b88fcfa93ac4574078e958ec224cbe",
+      "observed": {
+        "publication_label": "Published March 25, 2025 | Version v3",
+        "version_label": "v3"
+      }
+    },
+    {
+      "id": "SPM_PUBLIC_15646553",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15646553",
+      "retrieved_utc": "2026-12-10T18:49:03.378660+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "194431",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://zenodo.org/api/records/15646553> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 194431,
+      "metadata_sha256": "cfbd12e08ddd9ff1e3029b49c30cb4619efb59852702a85e4f0d8543b034605c",
+      "observed": {
+        "publication_label": "Published June 12, 2025 | Version v4",
+        "version_label": "v4"
+      }
+    },
+    {
+      "id": "SPM_PUBLIC_15673657",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15673657",
+      "retrieved_utc": "2026-12-10T18:49:03.410331+00:00",
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "194150",
+        "Content-Type": "text/html; charset=utf-8",
+        "Link": "<https://zenodo.org/api/records/15673657> ; rel=\"linkset\" ; type=\"application/linkset+json\""
+      },
+      "metadata_response_bytes": 194150,
+      "metadata_sha256": "e09b75777bf92036bc01d98c170cc2874ae022895b10fa5c49cc8d5893a22572",
+      "observed": {
+        "publication_label": "Published June 16, 2025 | Version v5",
+        "version_label": "v5"
+      }
+    }
+  ]
+}

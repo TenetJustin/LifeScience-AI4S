@@ -1,0 +1,29 @@
+{
+  "result": "passed_production_and_natural_ecology_top_level_replay",
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "candidate_first_level_nodes": [
+    "A08",
+    "E04"
+  ],
+  "candidate_fields_replayed": 6,
+  "remaining_roots_without_review_in_combined_projection": 14,
+  "publication_components_reviewed": 6,
+  "historical_cases_replayed": 2,
+  "source_receipts": 8,
+  "wrong_release_rejected": 1,
+  "synthetic_fixtures": {
+    "COMPONENT_CROP_HARVEST_WITH_WEATHER_COVARIATE": "A08_E04_production",
+    "SAME_FIELD_WILD_BIRD_TREND": "A06_E02_natural_process",
+    "WILD_FISH_COMMERCIAL_LANDINGS": "A08_E04_fishery_use",
+    "WILD_FISH_ABUNDANCE_NO_PRODUCTION_OBJECTIVE": "A06_E02_natural_process",
+    "FOREST_WOOD_OUTPUT": "A08_E04_production",
+    "CARBON_EXCHANGE_IN_PRODUCTION_FOREST": "A06_E02_natural_process",
+    "SEPARATE_PROCESSING_OR_FOOD_RESULT": "A14_E04_inherited_food_boundary",
+    "UNSEPARATED_MIXED_REPORT": "hold_component_primary",
+    "TIMBER_PATH_REDIRECTS_TO_ANOTHER_EDITION": "hold_release_identity"
+  },
+  "asset_payloads_fetched": 0,
+  "patch_on_repository": "not_applied",
+  "formal_acceptance": false,
+  "g2": "open"
+}

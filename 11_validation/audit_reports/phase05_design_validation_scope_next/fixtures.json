@@ -1,0 +1,222 @@
+{
+  "scope": "synthetic_boolean_metadata_only",
+  "defaults": {
+    "protocol_id": true,
+    "contrast_defined": true,
+    "candidate_set_versioned": true,
+    "criterion_frozen": true,
+    "tuning_scope_identified": true,
+    "trial_ledger_complete": true,
+    "outcomes_and_failures_reported": true,
+    "result_source_identified": true,
+    "model_release_bound": true,
+    "test_frozen_before_selection": true,
+    "disjoint_groups_verified": true,
+    "metric_and_denominator": true,
+    "reference_provenance": true,
+    "assessment_scope_matched": true,
+    "reference_access_verified": true,
+    "selection_independence_verified": true,
+    "reference_value_independent": true,
+    "independent_replay": true,
+    "actual_target_outcome": true
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "claim": "design",
+      "overrides": {},
+      "expected": "design_documented"
+    },
+    {
+      "id": "F02",
+      "claim": "design",
+      "overrides": {
+        "contrast_defined": false
+      },
+      "expected": "pending:comparison_conditions"
+    },
+    {
+      "id": "F03",
+      "claim": "selection",
+      "overrides": {},
+      "expected": "comparison_for_candidate_selection"
+    },
+    {
+      "id": "F04",
+      "claim": "selection",
+      "overrides": {
+        "candidate_set_versioned": false
+      },
+      "expected": "pending:candidate_set"
+    },
+    {
+      "id": "F05",
+      "claim": "selection",
+      "overrides": {
+        "criterion_frozen": false
+      },
+      "expected": "pending:frozen_criterion"
+    },
+    {
+      "id": "F06",
+      "claim": "selection",
+      "overrides": {
+        "tuning_scope_identified": null
+      },
+      "expected": "pending:tuning_scope"
+    },
+    {
+      "id": "F07",
+      "claim": "optimization",
+      "overrides": {},
+      "expected": "optimization_trace_documented"
+    },
+    {
+      "id": "F08",
+      "claim": "optimization",
+      "overrides": {
+        "trial_ledger_complete": false
+      },
+      "expected": "pending:trial_ledger"
+    },
+    {
+      "id": "F09",
+      "claim": "optimization",
+      "overrides": {
+        "outcomes_and_failures_reported": false
+      },
+      "expected": "pending:trial_denominator"
+    },
+    {
+      "id": "F10",
+      "claim": "author_summary",
+      "overrides": {
+        "independent_replay": false
+      },
+      "expected": "author_result_reported"
+    },
+    {
+      "id": "F11",
+      "claim": "author_summary",
+      "overrides": {
+        "metric_and_denominator": false
+      },
+      "expected": "pending:metric_and_denominator"
+    },
+    {
+      "id": "F12",
+      "claim": "benchmark",
+      "overrides": {},
+      "expected": "documented_locked_benchmark"
+    },
+    {
+      "id": "F13",
+      "claim": "benchmark",
+      "overrides": {
+        "test_frozen_before_selection": false
+      },
+      "expected": "pending:pre_selection_test_lock"
+    },
+    {
+      "id": "F14",
+      "claim": "benchmark",
+      "overrides": {
+        "disjoint_groups_verified": null
+      },
+      "expected": "pending:disjoint_groups"
+    },
+    {
+      "id": "F15",
+      "claim": "benchmark",
+      "overrides": {
+        "model_release_bound": false
+      },
+      "expected": "pending:model_release"
+    },
+    {
+      "id": "F16",
+      "claim": "external_ref",
+      "overrides": {},
+      "expected": "external_reference_ready_for_review"
+    },
+    {
+      "id": "F17",
+      "claim": "external_ref",
+      "overrides": {
+        "selection_independence_verified": false
+      },
+      "expected": "pending:sample_selection"
+    },
+    {
+      "id": "F18",
+      "claim": "external_ref",
+      "overrides": {
+        "reference_value_independent": false
+      },
+      "expected": "pending:label_independence"
+    },
+    {
+      "id": "F19",
+      "claim": "external_ref",
+      "overrides": {
+        "reference_access_verified": false
+      },
+      "expected": "pending:reference_access"
+    },
+    {
+      "id": "F20",
+      "claim": "external_ref",
+      "overrides": {
+        "assessment_scope_matched": false
+      },
+      "expected": "pending:assessment_scope"
+    },
+    {
+      "id": "F21",
+      "claim": "external_ref",
+      "overrides": {
+        "disjoint_groups_verified": false
+      },
+      "expected": "pending:disjoint_groups"
+    },
+    {
+      "id": "F22",
+      "claim": "target_validation",
+      "overrides": {
+        "actual_target_outcome": false
+      },
+      "expected": "pending:real_target_outcome"
+    },
+    {
+      "id": "F23",
+      "claim": "target_validation",
+      "overrides": {
+        "independent_replay": false
+      },
+      "expected": "pending:independent_replay"
+    },
+    {
+      "id": "F24",
+      "claim": "target_validation",
+      "overrides": {},
+      "expected": "evidence_ready_for_separate_scientific_review"
+    },
+    {
+      "id": "F25",
+      "claim": "target_validation",
+      "overrides": {
+        "reference_provenance": false
+      },
+      "expected": "pending:reference_provenance"
+    },
+    {
+      "id": "F26",
+      "claim": "author_summary",
+      "overrides": {
+        "result_source_identified": false
+      },
+      "expected": "pending:published_result_source"
+    }
+  ]
+}

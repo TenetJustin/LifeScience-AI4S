@@ -1,0 +1,20 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "cases": [
+    {"id":"negative_subnormal_byte_estimate","metric":"bytes","unit":"B","system":"IEC","value":-1e-400,"method":"estimate","before":"bounded_check_passed","after":"blocked","code":"scale_negative"},
+    {"id":"negative_subnormal_record_estimate","metric":"records","unit":"records","system":"project","value":-1e-400,"method":"estimate","before":"bounded_check_passed","after":"blocked","code":"scale_negative"},
+    {"id":"publisher_record_fraction_rounded_by_float","metric":"records","unit":"records","system":"project","value":1.00000000000000000001,"method":"publisher_reported","before":"bounded_check_passed","after":"blocked","code":"exact_cardinality"},
+    {"id":"api_record_fraction_rounded_by_float","metric":"records","unit":"records","system":"project","value":1.00000000000000000001,"method":"api_count","before":"bounded_check_passed","after":"blocked","code":"exact_cardinality"},
+    {"id":"ordinary_estimated_record_fraction","metric":"records","unit":"records","system":"project","value":0.25,"method":"estimate","before":"bounded_check_passed","after":"bounded_check_passed"},
+    {"id":"positive_small_byte_estimate","metric":"bytes","unit":"B","system":"IEC","value":1e-400,"method":"estimate","before":"bounded_check_passed","after":"bounded_check_passed"},
+    {"id":"large_exact_record_count","metric":"records","unit":"records","system":"project","value":9007199254740993,"method":"publisher_reported","before":"bounded_check_passed","after":"bounded_check_passed"},
+    {"id":"manifest_fraction_of_a_kibibyte","metric":"bytes","unit":"KiB","system":"IEC","value":0.5,"method":"manifest_count","before":"bounded_check_passed","after":"bounded_check_passed"},
+    {"id":"observations_count_in_schema","metric":"observations","unit":"observations","system":"project","value":5,"method":"api_count","before":"pending","after":"bounded_check_passed"},
+    {"id":"features_count_in_schema","metric":"features","unit":"features","system":"project","value":5,"method":"publisher_reported","before":"pending","after":"bounded_check_passed"},
+    {"id":"timepoints_count_in_schema","metric":"timepoints","unit":"timepoints","system":"project","value":5,"method":"calculated","before":"pending","after":"bounded_check_passed"},
+    {"id":"observations_not_the_same_as_features","metric":"observations","unit":"features","system":"project","value":5,"method":"manifest_count","before":"pending","after":"blocked","code":"quantity_kind_mismatch"},
+    {"id":"new_count_kinds_cannot_override_metric","metric":"features","unit":"features","system":"project","value":5,"method":"manifest_count","dimension":"count:records","before":"pending","after":"blocked","code":"quantity_context_conflict"},
+    {"id":"unknown_unit_preserved","metric":"records","unit":"literal-source-symbol","system":"source","value":1,"method":"publisher_reported","before":"pending","after":"pending","code":"unit_unknown"},
+    {"id":"ordinary_negative_scale_rejected_by_original","metric":"bytes","unit":"B","system":"IEC","value":-1,"method":"estimate","before":"not_checked","after":"not_checked","native_code":"scale_value"}
+  ]
+}

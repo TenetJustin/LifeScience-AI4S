@@ -1,0 +1,16 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "row": 218,
+      "field": "scope_condition",
+      "before": "科研任务、科学推理及Agent能力；LAB-Bench可含无Agent的语言模型研究能力，不以是否有工具调用强制排除。",
+      "after": "按固定发布的主要任务及评估对象复核。占用本项目生命科学路径须有直接生命科研任务和独立评测交付的证据。例如以科研文献理解、证据判断、研究推理或工作产物为评价对象时分别记录任务、交付版本和评分口径。无工具调用的科研推理仍可作为候选，独立运行和结果复现须另有记录。文献、书目索引及原始科学数据保持各自身份。通用物理能力与一般科学模型预测只作各自边界对照，候选关系不授权自动跨轨转换。"
+    }
+  ],
+  "unchanged_related_row": 216,
+  "candidate_only": true,
+  "first_review_path": "02_taxonomy/science_review/g2_batch1/adjudications.json",
+  "historical_candidate_rule": "独立交付若以科研任务、答案及评分规则为单位，主归科研推理或模型评测；原始科学测量若可独立交付，归专业内容并保留关联。"
+}

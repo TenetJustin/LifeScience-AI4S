@@ -1,0 +1,173 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "mapping_row": 62,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 62,
+    "a": "A04.03.01",
+    "e": "E01.08.02.01",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "动作模式、轨迹和个体运动行为；非纯生理器官运动或生态种群移动。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_exclusion": "神经解释机制、临床认知障碍与环境中种群尺度过程。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A04.03",
+        "A04",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_inclusion": "个体活动、运动策略和动作模式的比较及规律。",
+        "candidate_exclusion": "临床神经精神障碍及研究方法本身的性能。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E01.08.02",
+        "E01.08",
+        "E01",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "ROE_MOVEMENT_REPOSITORY_1_4",
+      "role": "repository_metadata_movement_subject_only",
+      "doi": "10.15454/qpn4uq",
+      "version": "1.4",
+      "source_ids": [
+        "ROE_DATA",
+        "ROE_NATIVE_META"
+      ],
+      "paths": [],
+      "individual_trajectory_verified": false,
+      "population_flow_verified": false,
+      "limit": "已核公开版次和主题，公开元数据未列文件，个体移动事件结构和轨迹不能认定。"
+    },
+    {
+      "id": "GOOSE_GROUP_FLIGHT_ARCHIVE_V6",
+      "role": "naturally_observed_group_movement_event",
+      "doi": "10.5281/zenodo.17691992",
+      "version": "6",
+      "related_scope_preprint_doi": "10.64898/2026.10.26.761644",
+      "source_ids": [
+        "GOOSE_FLIGHT_V6",
+        "GOOSE_FLIGHT_V6_NATIVE",
+        "GOOSE_FLIGHT_ARTICLE_LOOKUP"
+      ],
+      "paths": [
+        "A04.03.01",
+        "E01.08.02.01"
+      ],
+      "individual_trajectory_verified": false,
+      "population_flow_verified": false,
+      "limit": "自然起飞动作事件可按62的共同范围候选。预印本为主题释义，未明确连接本版数据；不证个体连续点位、种群规模或整个群体的行为机制。"
+    },
+    {
+      "id": "GOOSE_CALLS_ARCHIVE_V2",
+      "role": "individual_vocal_identity_and_social_signals",
+      "doi": "10.6084/m9.figshare.34014629.v2",
+      "version": "2",
+      "paper_doi": "10.1080/09524622.2026.2731373",
+      "source_ids": [
+        "GOOSE_CALLS_V2",
+        "GOOSE_CALLS_NATIVE_V2",
+        "GOOSE_CALLS_ARTICLE"
+      ],
+      "paths": [
+        "A04.03.03",
+        "E01.08.02.03"
+      ],
+      "individual_trajectory_verified": false,
+      "population_flow_verified": false,
+      "limit": "同属起飞的自然语境，记录用途为发声与沟通，不能自动转换成个体动作轨迹或迁移量。"
+    },
+    {
+      "id": "USGS_MIGRATION_MAPS_VOLUME5",
+      "role": "aggregated_migration_and_seasonal_range_geography",
+      "doi": "10.5066/p1yjccqa",
+      "version": null,
+      "release_label": "Volume 5",
+      "source_ids": [
+        "MIGRATION_VOL5_DATA",
+        "USGS_VOL5_ACTUAL_REPORT"
+      ],
+      "paths": [],
+      "individual_trajectory_verified": false,
+      "population_flow_verified": false,
+      "limit": "地图主交付是群组季节范围和迁徙空间图示。来源部分公开不全，不从图形反解个体轨迹、连续时间序列或种群迁移量。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "FIXED_REPEATED_OBSERVATION_OF_ONE_ANIMAL",
+      "role": "individual_motion",
+      "fixed": true,
+      "expected": "row62_individual_motion_candidate"
+    },
+    {
+      "id": "GROUP_LAUNCH_EVENT_WITHOUT_TRACKS",
+      "role": "group_motion_event",
+      "fixed": true,
+      "expected": "row62_event_candidate_only"
+    },
+    {
+      "id": "SOCIAL_CALLS_BEFORE_MOTION",
+      "role": "vocal_communication",
+      "fixed": true,
+      "expected": "row64_separate_communication"
+    },
+    {
+      "id": "AGGREGATED_SEASONAL_MAP",
+      "role": "aggregate_map",
+      "fixed": true,
+      "expected": "spatial_context_without_individual_motion"
+    },
+    {
+      "id": "PREDICTED_HABITAT_CONNECTIVITY",
+      "role": "spatial_model",
+      "fixed": true,
+      "expected": "model_only_without_tracked_movement"
+    },
+    {
+      "id": "DOCUMENTED_DEMOGRAPHIC_MOVEMENT_RESULT",
+      "role": "population_flow",
+      "fixed": true,
+      "expected": "row89_separate_population"
+    },
+    {
+      "id": "VERSION_SCOPED_WITH_NO_EVENT_METADATA",
+      "role": "metadata_without_event_detail",
+      "fixed": true,
+      "expected": "hold_movement_unit"
+    },
+    {
+      "id": "MOVEMENT_OVERVIEW_WITH_NO_RELEASE",
+      "role": "individual_motion",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "open": [
+    "未核真实轨迹、地点、动作记录、观测间隔、原始声学值或模型空间输出。",
+    "灰雁归档说明可证明事件研究角色，未有精确预印本 DOI 对应版本或单对象轨迹证据。",
+    "USGS 总图形发布没有验证全部个体输入或可统计的种群分母。物理景观与移动事件的主归边界仍保持。"
+  ]
+}

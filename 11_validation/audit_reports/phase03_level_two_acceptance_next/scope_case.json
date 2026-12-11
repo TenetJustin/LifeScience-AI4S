@@ -1,0 +1,33 @@
+{
+  "baseline": "8c36807a0e40f68a2c81b5d6d4cbb816a151fbec",
+  "task": "03.02",
+  "original_requirement": "构建全部二级学科群",
+  "master_plan": "MASTER_PLAN.md",
+  "historical_record": "12_logs/codex_execution/phase_03/03.02.md",
+  "scope_case": {
+    "id": "FOOD-SECOND-LEVEL-SCOPE",
+    "a_level_two": "A14.01",
+    "a_parent": "A14",
+    "e_level_two": "E04.06",
+    "e_same_named_child": "E04.06.01",
+    "other_safe_e_child": "E04.06.03",
+    "safe_observed_leaf_a": "A14.01.01",
+    "safe_observed_leaf_e": "E04.06.01.01",
+    "independently_confirmed": "SR Legacy 2018-04 证明特定食品成分叶间的局部共同交付。E04.06 还包含组成以外的流通与储藏主题。食品科学组和其食品可持续性子科目的权威表结构、以及实际食品损失与浪费元数据，分别说明标准父组语境、跨阶段发现缺口和当前项目的分层差异。",
+    "artifacts": {
+      "composition_case": "11_validation/audit_reports/g2_asset_identity_batch11/review.json#/cases/P03-23",
+      "composition_official_doc": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json#/SR-04",
+      "authority_excerpt": "11_validation/audit_reports/traditional_emerging_scope_extension_next/authority_receipt.json",
+      "indicator_scope": "11_validation/audit_reports/food_sustainability_scope_next/source_receipts.json",
+      "discovery_review": "11_validation/audit_reports/food_sustainability_scope_next/review.json"
+    },
+    "conclusion": "结构已证明两轨不同层的同名入口。具体发行只证成分叶局部，无法从共同叶或相同二级位置推出组级等价。食品可持续性是否及如何进入现有二级学科群仍待审。"
+  },
+  "acceptance_position": {
+    "structural": "全部原二级研究节点可定位，候选新增按祖先深度单列。短分支有科学含义时允许保留。",
+    "scientific": "原要求涉及每轨严格包含和每级科学意义。既有二级候选未全量完成独立科学复审，保留范围和判据缺口。",
+    "tracker_recommendation": "separate_structure_from_scientific_acceptance",
+    "changes_applied": false
+  },
+  "limits": "全量比较只检查结构字段及状态，不搬运敏感定义。仅食品类别有逐案科学举证，不代替未抽查的所有专业范围。"
+}

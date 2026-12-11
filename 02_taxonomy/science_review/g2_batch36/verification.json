@@ -1,0 +1,25 @@
+{
+  "result": "passed_population_incidence_prevalence_boundary_replay",
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "mapping_row": 151,
+  "relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "previous_cases_replayed": 2,
+  "patch_on_repository": "not_applied",
+  "published_scope_cases": 3,
+  "source_receipts": 7,
+  "synthetic_fixtures": {
+    "NEW_PRIMARY_CASES_WITH_VERSIONED_DENOMINATOR": "row151_incidence_case_unit",
+    "LIVING_WITH_PREVIOUS_DIAGNOSIS_AT_DATE": "row151_prevalence_person_unit",
+    "DIAGNOSED_REGISTER_OVER_PRACTICE_LIST": "row151_registered_population_only",
+    "EPISODES_CODED_WITH_DIAGNOSES": "row136_not_population_rate",
+    "NEW_COUNT_WITH_NO_REFERENCE_POPULATION": "count_only_no_population_rate",
+    "RATES_UNDER_CHANGED_CENSUS_DENOMINATOR": "check_denominator_before_change_claim",
+    "VINTAGE_UNKNOWN": "hold_release_identity",
+    "REGISTER_COUNT_OVER_RESIDENT_POPULATION": "hold_nonconcordant_population_frame",
+    "POINT_PREVALENCE_WITH_PERIOD_BASIS": "hold_nonconcordant_time_basis"
+  },
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

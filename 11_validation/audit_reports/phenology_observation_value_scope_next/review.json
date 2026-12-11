@@ -1,0 +1,34 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "dreq": "DREQ-0190",
+  "fixed_package": "knb-lter-hfr/3/37",
+  "results": {
+    "publication_dictionary_link_to_fixed_package": "confirmed",
+    "observation_oriented_table_date_and_day_of_year": "documented",
+    "each_actual_field_visit_date_guarantee": "not_established",
+    "estimated_day_between_visits_discussed_in_leaf_context": "documented",
+    "reproductive_date_derivation_or_actual_visit_code": "not_established",
+    "reproduction_percentage_na_missing": "documented",
+    "independent_explicit_negative_or_unvisited_vocabulary": "not_established",
+    "observational_payload_checked": false
+  },
+  "fixtures": [
+    {"id": "dated_spring_fields", "table": "hf003-03", "field": "date", "value": "placeholder_day", "expected": "dated_phenology_row_exact_visit_unproved"},
+    {"id": "dated_fall_doy", "table": "hf003-04", "field": "doy", "value": 123, "expected": "dated_phenology_row_exact_visit_unproved"},
+    {"id": "normal_daily_conditions_date", "table": "hf003-02", "field": "date", "value": "placeholder_day", "expected": "conditions_date_only"},
+    {"id": "flower_fraction_missing", "table": "hf003-03", "field": "fopn", "value": "NA", "expected": "explicit_field_missing"},
+    {"id": "post_bloom_fraction_missing", "table": "hf003-04", "field": "fpst", "value": "NA", "expected": "explicit_field_missing"},
+    {"id": "absent_spring_row", "table": "hf003-03", "field": "fopn", "row_present": false, "expected": "no_row_requires_visit_evidence"},
+    {"id": "zero_percent_open", "table": "hf003-03", "field": "fopn", "value": 0, "expected": "zero_percentage_without_explicit_negative_guarantee"},
+    {"id": "positive_percent_open", "table": "hf003-04", "field": "fopn", "value": 23, "expected": "percentage_value_conditional_on_valid_observed_row"},
+    {"id": "unrecognized_literal_negative", "table": "hf003-03", "field": "fopn", "value": "no", "expected": "pending_release_status_vocabulary"},
+    {"id": "out_of_range_example", "table": "hf003-03", "field": "fopn", "value": -1, "expected": "pending_release_status_vocabulary"},
+    {"id": "tip_specific_zero", "table": "hf003-03", "field": "tip", "value": 0, "expected": "vegetative_code_not_reproductive_state"},
+    {"id": "individual_flowering_event_doy", "table": "hf003-05", "field": "fbb_doy", "value": 123, "expected": "stage_timing_not_a_verified_visit_date"},
+    {"id": "species_mean_flowering_doy", "table": "hf003-06", "field": "fopn_doy", "value": 123, "expected": "species_aggregate_not_a_visit_date"},
+    {"id": "leaf_estimation_not_flower_estimation", "table": "publisher_abstract", "field": "leaf_estimation", "value": true, "expected": "estimation_evidence_is_leaf_context_only"},
+    {"id": "hypothetical_explicit_simulation", "table": "synthetic_independent_status_profile", "field": "status", "value": "no", "expected": "synthetic_negative_not_release_evidence"}
+  ],
+  "scope_posture": "narrow_candidate_referral_remains_pending_same_release_real_state_coverage",
+  "formal_approval": false
+}

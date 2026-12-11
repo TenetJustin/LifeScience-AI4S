@@ -1,0 +1,192 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "previous_projection": "02_taxonomy/science_review/first_level_scope_projection_next/verification.json",
+  "previous_projection_sha256": "f3e4ff4acd5bf0f49a1088722df7605cd8fd21811b0e38b3af4a77545b994cc3",
+  "canonical_top_level_nodes": 22,
+  "inherited_candidates": [
+    "A04",
+    "A06",
+    "A07",
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "new_candidates": [
+    "A00",
+    "A05",
+    "A08",
+    "A10",
+    "E00",
+    "E04",
+    "E06"
+  ],
+  "reviewed_candidate_node_count": 13,
+  "new_candidate_field_count": 18,
+  "cumulative_candidate_field_count": 32,
+  "other_top_level_nodes_waiting": [
+    "A01",
+    "A02",
+    "A03",
+    "A09",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "E05"
+  ],
+  "source_manifests": {
+    "composite_and_organism": {
+      "source": "02_taxonomy/science_review/composite_and_organism_boundaries_next/preview.json",
+      "source_sha256": "1658783e2656ca9c3ca018b6737b6a7d75db6892748bc3c91bf60300b86d5003",
+      "receipt": "02_taxonomy/science_review/composite_and_organism_boundaries_next/verification.json",
+      "receipt_sha256": "61261059c024da53ad3b99712303a2b8d34794330c1a0787da3e070e7fd95764"
+    },
+    "production": {
+      "source": "02_taxonomy/science_review/g2_batch41/proposed_edits.json",
+      "source_sha256": "eeff7793db93e482fa7dd2caa847b275a9f8aec074a02e0d35821835d3b4cda3",
+      "receipt": "02_taxonomy/science_review/g2_batch41/verification.json",
+      "receipt_sha256": "f19a215cf25c89691f8cfc67de737fa0124bb99491c9f2cf852650280ae0cf5d"
+    },
+    "methods": {
+      "source": "11_validation/audit_reports/methods_top_level_boundaries_next/scope_candidates.json",
+      "source_sha256": "befebd68e696bd9804be566f30e98c91768eea6f2e5e31c6eae13cafc541c1cd",
+      "receipt": "11_validation/audit_reports/methods_top_level_boundaries_next/verification.json",
+      "receipt_sha256": "841180942be0f13d0090e0cf83e3f9ef385a6269129bd5c5610037d96ebc5604"
+    }
+  },
+  "new_candidate_fields": {
+    "A00": {
+      "candidate_exclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "辅助编目类，不属于独立学科，仅用于存在真实跨领域覆盖且无法在保持资源科学完整性的前提下合理拆分的资产。",
+        "earlier_unadopted": "单域多物种、多模态；证据不足",
+        "candidate_value": "单领域的多类群、多来源或多模态，书目目录和合集关系，或经拆分仍可复现共同科学用途的独立组件，按自身发布和科学内容分类。发行、领域实质覆盖或拆分后果缺证时保留待核。"
+      },
+      "candidate_inclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "跨领域综合资源相关科学研究数据资产",
+        "earlier_unadopted": "确实跨A多个一级且不可科学拆分",
+        "candidate_value": "辅助编目。按 A 轨核对明确版次与可独立引用的共同交付，至少两个一级科学领域均为主要且不可替代的内容。拆分后即使保留稳定标识和关系，仍无法重建原共同科研用途，才可作为本类候选。"
+      }
+    },
+    "A05": {
+      "candidate_exclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "研究特定生物类群所具有的整体生命特征、类群特有机制及不同生物体之间的比较关系。",
+        "earlier_unadopted": "已有明确通用机制归属、分类学、农业生产",
+        "candidate_value": "以通用细胞或生理机制、单独的分类名录及亲缘推断、种群与景观过程、农业生产或方法性能为主要交付时按其直接科学结果归类。植物名称、叶片形态术语或空间季节图层本身不足以建立整株生命功能或真实比较。"
+      },
+      "candidate_inclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "生物体与比较生物学相关科学研究数据资产",
+        "earlier_unadopted": "类群特有功能、比较解剖及生命史",
+        "candidate_value": "以特定类群的整体功能、类群特有的器官或发育特征，或多个生物体在形态、功能和生命史上的可核比较为直接科学交付。分别保持整株、器官、个体和比较样本的观测单位及证据层。"
+      }
+    },
+    "A08": {
+      "candidate_definition": {
+        "review_group": "production",
+        "canonical_before": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+        "earlier_unadopted": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+        "candidate_value": "研究农业、林业、畜牧和渔业的生物资源利用、生产结果、农业资源和可持续生产，涵盖已登记的育种与非人类动物健康范围。"
+      },
+      "candidate_exclusion": {
+        "review_group": "production",
+        "canonical_before": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+        "earlier_unadopted": "自然生态、食品加工、通用工业制造",
+        "candidate_value": "以野生种群趋势、群落变化或生态系统过程为主要交付的资料按 A06 审查。农田、经营林或野生渔业对象的地点及名称本身不足以判定生产用途。独立食品科学和通用制造走其专门路径。混合发布按可定位的产出、生态和其他指标分项判断。"
+      },
+      "candidate_inclusion": {
+        "review_group": "production",
+        "canonical_before": "农业、林牧渔业与兽医学相关科学研究数据资产",
+        "earlier_unadopted": "育种、农林牧渔、动物健康",
+        "candidate_value": "收录有明确生产或资源利用目的的作物收获、畜产产出、林草经营原料或水产养殖和商业捕捞结果。农业土壤和环境资料按与生产目的的实证关联收录。生产数量、价值、上岸记录和养殖产量分别标注。其他已登记的育种与动物健康子域依各自判据复核。"
+      }
+    },
+    "A10": {
+      "candidate_definition": {
+        "review_group": "methods",
+        "canonical_before": "研究科学数据的获取、测量、计算、分析、模拟、知识组织和科研智能系统本身。",
+        "earlier_unadopted": "研究科学数据的获取、测量、计算、分析、模拟、知识组织和科研智能系统本身。",
+        "candidate_value": "研究生命科学数据获取、测量、计算、分析、模拟、知识组织与科研智能的方法本身及其适用范围。可考察原理、过程或工具在明确生命科学任务中的表现。"
+      },
+      "candidate_exclusion": {
+        "review_group": "methods",
+        "canonical_before": "研究科学数据的获取、测量、计算、分析、模拟、知识组织和科研智能系统本身。",
+        "earlier_unadopted": "使用方法获得的普通科学事实",
+        "candidate_value": "课题的原始观测、以解释具体生命科学问题为主的推导结果、评测引用的材料、仅提供执行通用能力的软件，分别按已核实的交付和输入角色复核。方法与科学结果并列且优先顺序未证时保留竞争。"
+      },
+      "candidate_inclusion": {
+        "review_group": "methods",
+        "canonical_before": "生命科学实验与计算方法相关科学研究数据资产",
+        "earlier_unadopted": "研究方法、算法、工具、评测及治理本身",
+        "candidate_value": "收录主要交付测量或分析方法、可定位的生命科学研究工作流、独立评测方案及模型或工具表现的资产。工作流、运行和结果分别记录，并核其方法验证目的。"
+      }
+    },
+    "E00": {
+      "candidate_exclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "辅助编目类；仅用于有明确跨一级领域覆盖且不能合理拆分的资产。",
+        "earlier_unadopted": "单域综合或无法判断归属",
+        "candidate_value": "主要科学结果能由本轨一个领域承载、各组件可分且仍能恢复用途或仅具有多模态和目录系列关系，按实际领域或独立交付核验。一级覆盖、实际版本或拆分证据未知时暂列待核。"
+      },
+      "candidate_inclusion": {
+        "review_group": "composite_and_organism",
+        "canonical_before": "跨领域综合资源相关科学研究数据资产",
+        "earlier_unadopted": "跨多个E一级且不可科学拆分",
+        "candidate_value": "辅助编目。按 E 轨单独判断固定交付实际跨两个或以上一级科学领域。每一领域均带支撑同一共同科研问题的可查直接内容，并需有拆分后仍不能无损重建科研用途的证据。"
+      }
+    },
+    "E04": {
+      "candidate_definition": {
+        "review_group": "production",
+        "canonical_before": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+        "earlier_unadopted": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+        "candidate_value": "研究农业生物资源与生产利用、服务于生产目标的农业生态和资源、非人类动物健康及食品科学，保留既有遗传资源和育种范围。"
+      },
+      "candidate_exclusion": {
+        "review_group": "production",
+        "canonical_before": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+        "earlier_unadopted": "自然生态、基础机制、人类健康结局、通用制造",
+        "candidate_value": "以野生种群趋势、自然群落或生态系统过程为主要结果的资料按 E02 复核，包括生境背景为农田或经营林的生态监测。独立基础机制、人类健康结局和通用制造按各自已登记主题，综合发布在组件边界未证时保留竞争。"
+      },
+      "candidate_inclusion": {
+        "review_group": "production",
+        "canonical_before": "农业、动物健康与食品生命科学相关科学研究数据资产",
+        "earlier_unadopted": "生物资源、育种、生产、动物健康、食品",
+        "candidate_value": "收录明确以农林牧渔生产或资源利用为主要交付的产量、供给、农业环境联系和可持续生产研究。区分野生水产商业上岸与养殖产量。动物健康及食品科学保留既有独立子领域。产量、产值和加工结果按交付组件界定。"
+      }
+    },
+    "E06": {
+      "candidate_definition": {
+        "review_group": "methods",
+        "canonical_before": "研究科学观测、计算分析、模型、科研工具、智能系统及数据治理方法本身。",
+        "earlier_unadopted": "研究科学观测、计算分析、模型、科研工具、智能系统及数据治理方法本身。",
+        "candidate_value": "以生命科学观测、计算分析、研究模型、科研工具、科研智能或数据治理方法本身为主要科学对象，研究其可靠性、可复用性和适用范围。"
+      },
+      "candidate_exclusion": {
+        "review_group": "methods",
+        "canonical_before": "研究科学观测、计算分析、模型、科研工具、智能系统及数据治理方法本身。",
+        "earlier_unadopted": "普通科学事实数据",
+        "candidate_value": "只交付具体生命科学观测或科学结论的资产，定位到实际科学内容。对通用执行工具、单次运行日志及评测输入只记录可证支持关系。独立发行缺证或两个实质主要结果并存时保留待证或竞争。"
+      },
+      "candidate_inclusion": {
+        "review_group": "methods",
+        "canonical_before": "生命科学研究方法与计算科学相关科学研究数据资产",
+        "earlier_unadopted": "测量方法、模型、研究工具、智能及治理",
+        "candidate_value": "收录以生命科学方法的比较、验证、复现或适用性为主要交付的规范、工作流和运行证据，以及由明确任务和评分规则构成的独立评测资产。"
+      }
+    }
+  },
+  "rejected_synthetic_controls": [
+    "reject_overlapping_update",
+    "reject_authority_scope_spill",
+    "reject_stale_candidate"
+  ],
+  "limits": {
+    "g2": "open",
+    "official_changes": 0,
+    "automatic_conversion": false,
+    "exact_cross_track_equivalences": 0
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "baseline": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "sources": [
+    {
+      "source_id": "CDC-CAFE-G",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CAFE_G.htm",
+      "retrieved_at": "2026-12-11T05:37:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CAFE_G.htm",
+      "content_type": "text/html",
+      "bytes": 152312,
+      "sha256": "7a2502031db7db33a0d6fd4c9782c308b2487dbaca9771d41b71bc9e076d0b29",
+      "extension": "html",
+      "publisher": "CDC/NCHS",
+      "edition": "NHANES 2011–2012 CAFE_G",
+      "publication_date": "2020-01",
+      "title": "CDC CAFE_G codebook and component documentation"
+    },
+    {
+      "source_id": "CDC-CAFE-H",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/CAFE_H.htm",
+      "retrieved_at": "2026-12-11T05:37:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/CAFE_H.htm",
+      "content_type": "text/html",
+      "bytes": 98031,
+      "sha256": "ccd8c45457e1f601b0956422e321e717deaa4b9126a92c5fa19b5514b625b3f2",
+      "extension": "html",
+      "publisher": "CDC/NCHS",
+      "edition": "NHANES 2013–2014 CAFE_H",
+      "publication_date": "2020-06",
+      "title": "CDC CAFE_H codebook and component documentation"
+    },
+    {
+      "source_id": "MRS-T1D",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3142285/",
+      "retrieved_at": "2026-12-11T05:37:42+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3142285/",
+      "content_type": "text/html",
+      "bytes": 163535,
+      "sha256": "65fca428b4aee3214accfbad2a690e4aba9dbea63feca6a19c7bfc2cb443fa35",
+      "extension": "html",
+      "publisher": "Metabolism，NCBI PubMed Central 收录稿",
+      "edition": "PMCID PMC3142285；DOI 10.1016/j.metabol.2010.12.004",
+      "publication_date": "2011-08",
+      "title": "Abnormal left ventricular torsion and cardiac autonomic dysfunction in subjects with type 1 diabetes mellitus"
+    },
+    {
+      "source_id": "MRS-T2D",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5201143/",
+      "retrieved_at": "2026-12-11T05:37:42+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5201143/",
+      "content_type": "text/html",
+      "bytes": 216339,
+      "sha256": "52ca14c77a0953de4901a3f231e87edb7330a639bdc9694faa3529754001d0f9",
+      "extension": "html",
+      "publisher": "European Heart Journal，NCBI PubMed Central 收录稿",
+      "edition": "PMCID PMC5201143；DOI 10.1093/eurheartj/ehv442",
+      "publication_date": "2015-09-20（在线）",
+      "title": "Cardiac energetics, oxygenation, and perfusion during increased workload in patients with type 2 diabetes mellitus"
+    },
+    {
+      "source_id": "PAN-ANNOTATION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701807/",
+      "retrieved_at": "2026-12-11T05:37:42+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701807/",
+      "content_type": "text/html",
+      "bytes": 215413,
+      "sha256": "14032204f45fc75fb6338653796b4ed68c0c460fde3d8fa9e233e6bfaec54e95",
+      "extension": "html",
+      "publisher": "Radiology Advances，NCBI PubMed Central 收录稿",
+      "edition": "PMCID PMC12701807；DOI 10.1093/radadv/umaf040",
+      "publication_date": "2025-11-17",
+      "title": "Benchmarking robustness of automated CT pancreas segmentation: achieving human-level reliability through human-in-the-loop optimization"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "CAFE-G-UNIT",
+      "source_id": "CDC-CAFE-G",
+      "locator": "Codebook / URXMU1",
+      "nearby_text": "1-methyluric acid (umol/L)",
+      "interpretation": "定义一项尿样分析物浓度结果，列标签有物质的量浓度单位。"
+    },
+    {
+      "id": "CAFE-G-CENSOR",
+      "source_id": "CDC-CAFE-G",
+      "locator": "Analytic Notes / Detection Limits",
+      "nearby_text": "an imputed fill value was placed in the analyte result field",
+      "interpretation": "低于检出限的代入值仍写在结果列。判断相应格是否为实际定量值时必须联合对应标志。"
+    },
+    {
+      "id": "CAFE-G-CYCLE",
+      "source_id": "CDC-CAFE-G",
+      "locator": "页首 / First Published 下的 survey-cycle 警示",
+      "nearby_text": "change in method in the 2011-2012 survey cycle",
+      "interpretation": "调查周期带测量语境差异。公开说明可定位该周期与方法版本，周期名称不能代替单样本所属分析运行批次。"
+    },
+    {
+      "id": "CAFE-H-CENSOR",
+      "source_id": "CDC-CAFE-H",
+      "locator": "Analytic Notes / Detection Limits",
+      "nearby_text": "Two variables are provided for each of these analytes",
+      "interpretation": "另一固定周期重申分析物结果与非检出状态分列，可用于核查两周期字段的语义。"
+    },
+    {
+      "id": "CAFE-H-FRAME",
+      "source_id": "CDC-CAFE-H",
+      "locator": "Analytic Notes / Subsample Weights",
+      "nearby_text": "were measured in a one-third subsample",
+      "interpretation": "覆盖有专门抽样框。全体调查者和这个分样的分析分母不可混用。"
+    },
+    {
+      "id": "HEART-T1D-RATIO",
+      "source_id": "MRS-T1D",
+      "locator": "2. Methods / 2.4. 31 P cardiac MRS",
+      "nearby_text": "Phosphocreatine (PCr) and γ -adenosine triphosphate",
+      "interpretation": "报告对人体局部心肌磁共振谱中的两个信号归属。结合原段的比值用途，二者形成同一报告量而非两个已发布绝对含量。"
+    },
+    {
+      "id": "HEART-T2D-REST",
+      "source_id": "MRS-T2D",
+      "locator": "Abstract / Aims and Results，resting metric",
+      "nearby_text": "Resting phosphocreatine to ATP (PCr/ATP)",
+      "interpretation": "结果段明确静息相对指标及受试者组间比较。只核验静息心肌观察口径。"
+    },
+    {
+      "id": "HEART-T2D-KIND",
+      "source_id": "MRS-T2D",
+      "locator": "Introduction / myocardial energy index",
+      "nearby_text": "myocardial phosphocreatine to ATP concentration ratio",
+      "interpretation": "该指标准确语义是基于信号估计的无量纲浓度比，支持相对能量状态观察。"
+    },
+    {
+      "id": "PAN-CT-DECISIONS",
+      "source_id": "PAN-ANNOTATION",
+      "locator": "Abstract / Results，human-in-the-loop revision",
+      "nearby_text": "Human-in-the-loop revision of acquisition-flagged outliers",
+      "interpretation": "本研究确实有模型标记后由人修订的次序，发表结果能证明流程发生及其聚合表现。"
+    },
+    {
+      "id": "PAN-CT-FIGURE",
+      "source_id": "PAN-ANNOTATION",
+      "locator": "Results / Figure 5B caption",
+      "nearby_text": "Effect of human-in-the-loop revision and correction",
+      "interpretation": "图注核对小批标记预测在人工修订后有报告随访表现。该聚合报告没有公开可溯及具体选择反馈事件的运行时钟和关联键。"
+    },
+    {
+      "id": "PAN-CT-ACCESS",
+      "source_id": "PAN-ANNOTATION",
+      "locator": "Data availability",
+      "nearby_text": "will be shared on reasonable request",
+      "interpretation": "底层材料须合理申请，并未见公开逐案记录。不能反推事件键、时间顺序或反馈原文。"
+    }
+  ]
+}

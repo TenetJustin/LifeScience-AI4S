@@ -1,0 +1,115 @@
+{
+  "W59-ESA-CITATION": {
+    "method": "GET",
+    "url": "https://esa-worldcover.org/en/data-access",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:19+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 47499,
+    "metadata_sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc",
+    "observed": {
+      "map_attribution_template": "© ESA WorldCover project [year] / Contains modified Copernicus Sentinel data ([year]) processed by ESA WorldCover consortium",
+      "map_citation_scope": "To cite these maps as data source in your publication",
+      "v200_doi_in_map_citation": true,
+      "pvr_is_validation_link": true,
+      "names_independent_validation_roles": true
+    }
+  },
+  "W59-ESA-ABOUT": {
+    "method": "GET",
+    "url": "https://esa-worldcover.org/en/about/about",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:19+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 21628,
+    "metadata_sha256": "2a33080b00bed8742598e2b4f4012a9b256bd51a132420980c50caf4a0549244",
+    "observed": {
+      "names_esa_as_project_initiator": true,
+      "names_consortium_for_2021_product": true,
+      "states_map_release_date": "2022-10-28"
+    }
+  },
+  "W59-DISTRIBUTOR": {
+    "method": "GET",
+    "url": "https://registry.opendata.aws/esa-worldcover-vito/",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:19+08:00",
+    "status": 200,
+    "content_type": "text/html",
+    "metadata_bytes": 13098,
+    "metadata_sha256": "5be2294c9b44bf7d59337c9e1177e48f4369bb50534368052ea4d658d2ce7ecc",
+    "observed": {
+      "dataset_descriptions": [
+        {
+          "type": "Dataset",
+          "name": "ESA WorldCover",
+          "license": "CC-BY 4.0",
+          "source_organization_display": "VITO"
+        }
+      ],
+      "links_worldcover_v200_doi": true,
+      "links_canonical_notice": true,
+      "links_pvr_download": false
+    }
+  },
+  "W59-VITO-CANONICAL": {
+    "method": "GET",
+    "url": "https://remotesensing.vito.be/news/worldcover-taking-it-next-level",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:19+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 61500,
+    "metadata_sha256": "6ef9df188462011e8f6007a1f452c449e20668bf637fd03b024d7cd46d1b37c8",
+    "observed": {
+      "notice_display_date": "2022-10-25",
+      "names_wageningen_as_independent_validator": true,
+      "mentions_product_validation_report": true,
+      "links_project_data_access": true
+    }
+  },
+  "W59-VITO-NOTICE-LINK": {
+    "method": "GET",
+    "url": "https://blog.vito.be/remotesensing/worldcover2021",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:20+08:00",
+    "status": 302,
+    "location": "https://remotesensing.vito.be/remotesensing/worldcover2021",
+    "server": "envoy"
+  },
+  "W59-VITO-NOTICE-INTERIM": {
+    "method": "GET",
+    "url": "https://remotesensing.vito.be/remotesensing/worldcover2021",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:21+08:00",
+    "status": 301,
+    "location": "https://remotesensing.vito.be//news/worldcover-taking-it-next-level",
+    "server": "envoy"
+  },
+  "W59-REFERENCE-LOOKUP": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%28%22WorldCover%22+AND+%22validation%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=6",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:21+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 230,
+    "metadata_sha256": "644f46abf22f260792ad7fba10a44f808063a97192eb6911359c508c8c995447",
+    "observed": {
+      "query": "titles.title:(\"WorldCover\" AND \"validation\") AND types.resourceTypeGeneral:Dataset",
+      "total": 0,
+      "returned_count": 0
+    }
+  },
+  "W59-WUR-INDEX": {
+    "method": "GET",
+    "url": "https://research.wur.nl/en/publications/?search=WorldCover",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:39:21+08:00",
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "scope": "fixed_known_issues_with_traceable_repair_tasks",
+  "inherited_worklists": [
+    {
+      "path": "02_taxonomy/m1/conflict_review.json",
+      "collection": "items",
+      "identifier": "issue_id",
+      "required_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "stage_links": [
+        "03.14",
+        "14.03",
+        "14.04",
+        "14.05",
+        "14.06"
+      ]
+    },
+    {
+      "path": "11_validation/audit_reports/g2_scope_coverage_batch35.json",
+      "collection": "reviewed_but_pending_demands",
+      "identifier": null,
+      "required_ids": [
+        "DREQ-0556",
+        "DREQ-0690"
+      ],
+      "stage_links": [
+        "05.13",
+        "14.09"
+      ]
+    }
+  ],
+  "repairs": [
+    {
+      "id": "P14-R01",
+      "status": "blocked_source",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "01.09",
+        "01.10",
+        "01.11"
+      ],
+      "issue": "中图法第五版正式详表及适用的可核公开定位仍有缺口。",
+      "evidence": [
+        "11_validation/audit_reports/authority_coverage_next/verification.json"
+      ],
+      "action": "取得出版机构或获准存档的精确版次、正文页位和使用条件，保留合法获取途径。",
+      "acceptance": "复跑确切版次字段、主表章节和逐码来源证据；材料受限时保存真实许可状态，暂不冻结关联。"
+    },
+    {
+      "id": "P14-R02",
+      "status": "blocked_source",
+      "gates": [],
+      "tasks": [
+        "04.13"
+      ],
+      "issue": "继承的模型报告仍缺部分实际模型、数据发行与运行对账证据。",
+      "evidence": [
+        "11_validation/audit_reports/phase04_coverage_gap_next/coverage_checks.json"
+      ],
+      "action": "据已有回执固定原报告覆盖和缺页，由工件与发行身份逐项补足证据。",
+      "acceptance": "逐模型核任务、输入输出、训练来源和评测发行，未能绑定的原文明确保持待证。"
+    },
+    {
+      "id": "P14-R03",
+      "status": "candidate_review",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "03.10",
+        "14.05",
+        "14.06"
+      ],
+      "issue": "辅助组的事实图谱、文本语料和综合知识仍缺双轨实证覆盖和拆分恢复性。",
+      "evidence": [
+        "02_taxonomy/science_review/g2_batch20/review.json",
+        "02_taxonomy/science_review/auxiliary_mapping_review_next/gap_ledger.json"
+      ],
+      "action": "在同一获准发行上逐轨定一级边界，比较分拆前后的实际科学关系或结论。",
+      "acceptance": "每个轨道分别核对真实正例和邻接反例，保存主题重建差异及能否恢复的证据，复跑候选。"
+    },
+    {
+      "id": "P14-R04",
+      "status": "candidate_review",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "03.07",
+        "14.03",
+        "14.06"
+      ],
+      "issue": "景观生态附近的 FLII 原始栅格发行及保护效果对照仍未确定。",
+      "evidence": [
+        "02_taxonomy/science_review/g2_batch21/verification.json"
+      ],
+      "action": "固定实际原始交付的发行和使用范围，以邻接资料和成果对照主研究问题。",
+      "acceptance": "精确绑定实际文件信息，区分输入、模型结构指标和实测科学结局，按两轨保留不同归属。"
+    },
+    {
+      "id": "P14-R05",
+      "status": "blocked_source",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "08.04",
+        "14.12"
+      ],
+      "issue": "HRS-HCAP 论文使用早期 2016 波次，尚未绑定到精确发行号、文件与用途。",
+      "evidence": [
+        "11_validation/audit_reports/g2_asset_identity_batch17/review.json"
+      ],
+      "action": "向合法发布路径查早期发行、文件描述和实际授权，保留后发版的独立更正记录。",
+      "acceptance": "正式发行的证据能定位到论文实际对象和时间；无法取得时保留受限和未知。"
+    },
+    {
+      "id": "P14-R06",
+      "status": "blocked_source",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "08.04",
+        "14.12"
+      ],
+      "issue": "四腔心脏虚拟队列的历史 v2 仍缺正式发行绑定。",
+      "evidence": [
+        "11_validation/audit_reports/g2_asset_identity_batch13/README.md",
+        "11_validation/asset_pilot_precheck_next/reference_review.json"
+      ],
+      "action": "核验发行登记、题录及派生身份，分别保留原队列和软件代际。",
+      "acceptance": "查明 v2 具体版本、对象和可回查官方路径后单独复验；未经证实的版本号仍保留空值。"
+    },
+    {
+      "id": "P14-R07",
+      "status": "blocked_source",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "05.02",
+        "05.11",
+        "14.09"
+      ],
+      "issue": "历史文献筛查的已发布候选档仍缺逐事件选择次序及反馈对应。",
+      "evidence": [
+        "01_research/phase_05/specialist_batch32/README.md",
+        "01_research/phase_05/specialist_batch34/README.md"
+      ],
+      "action": "在获准的具体版本文档中检验真实运行、选择事件、次序和反馈键。",
+      "acceptance": "原文或同版记录明确逐事件链条和使用权限；无法证明时按 DREQ-0556 保留待证。"
+    },
+    {
+      "id": "P14-R08",
+      "status": "candidate_review",
+      "gates": [
+        "G2"
+      ],
+      "tasks": [
+        "05.13",
+        "05.15",
+        "14.09"
+      ],
+      "issue": "候选范围证据与正式数据类型准入仍缺完整逐项科学复核。",
+      "evidence": [
+        "11_validation/audit_reports/g2_scope_coverage_batch35.json",
+        "11_validation/audit_reports/g2_type_intake_batch7/g2_readiness.json"
+      ],
+      "action": "用当期待证队列处理数据定义、单位、证据和拆并建议；保留原 DREQ 和版本。",
+      "acceptance": "每条有明确科学处置和独立范围校验，正式类别按 G2 的准入标准另行审查。"
+    },
+    {
+      "id": "P14-R09",
+      "status": "blocked_source",
+      "gates": [
+        "G3"
+      ],
+      "tasks": [
+        "08.06",
+        "12.15",
+        "14.14"
+      ],
+      "issue": "WorldCover 2021 固定瓦片缺可独立用作评价的同范围实测参照。",
+      "evidence": [
+        "11_validation/asset_pilot_precheck_next/reference_review.json"
+      ],
+      "action": "查适用参考的公开目录、独立性、时间地理范围和许可；在项目规定的获准试点核明实际内容。",
+      "acceptance": "对相同瓦片和时间范围取得可核的独立参照，能明确观测单位、配准和允许用途。"
+    },
+    {
+      "id": "P14-R10",
+      "status": "blocked_prerequisite",
+      "gates": [
+        "G3",
+        "G4"
+      ],
+      "tasks": [
+        "13.15",
+        "14.17",
+        "14.18",
+        "14.19"
+      ],
+      "issue": "目录已有合成工程复验，四类建设目标仍缺真实获准资产及实际使用证据。",
+      "evidence": [
+        "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json",
+        "11_validation/audit_reports/governance/phase14_recheck.json"
+      ],
+      "action": "预先确定可评资产、用户任务、证据分母和范围，按真实试点逐场景留痕。",
+      "acceptance": "在固定真实发行上独立复跑科研检索、训练筛查和知识关联，对风险和失败出具审查结果。"
+    },
+    {
+      "id": "P14-R11",
+      "status": "blocked_prerequisite",
+      "gates": [
+        "G2",
+        "G3"
+      ],
+      "tasks": [
+        "14.07",
+        "14.16",
+        "14.22"
+      ],
+      "issue": "历史标识及候选树路径可用，正式编码、正式属性批准和真实权限尚未齐。",
+      "evidence": [
+        "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+        "11_validation/audit_reports/governance/gate_checkpoint.json"
+      ],
+      "action": "G2 后绑定正式分类注册表及版本，再见证正式路径与已验授权在同一资产发行的适用性。",
+      "acceptance": "正式编号唯一、继承、迁移和版本均通过正负例，真实使用范围与所指发行吻合。"
+    },
+    {
+      "id": "P14-R12",
+      "status": "blocked_prerequisite",
+      "gates": [
+        "G4",
+        "G5"
+      ],
+      "tasks": [
+        "16.12",
+        "16.13",
+        "16.14"
+      ],
+      "issue": "正式交付包及对外验收需要真实资产结果与历史嵌入交付细目核对。",
+      "evidence": [
+        "11_validation/audit_reports/governance/gate_checkpoint.json",
+        "MASTER_PLAN.md"
+      ],
+      "action": "在后续真实验收后构建正式发布候选，收齐项目负责人批准范围内的细目和源证。",
+      "acceptance": "在固定版本核验可打开、复跑、数字和外部用途，保留最终接收权及完整历史。"
+    },
+    {
+      "id": "P14-R13",
+      "status": "candidate_review",
+      "gates": [
+        "G3",
+        "G4"
+      ],
+      "tasks": [
+        "14.13",
+        "14.21"
+      ],
+      "issue": "M1 与旧版现有 Schema 对多种量纲错配、数量单位和转换不一致未给出诊断。",
+      "evidence": [
+        "11_validation/audit_reports/field_schema_audit_next/verification.json"
+      ],
+      "action": "在研究候选上定义每个量字段的单位角色、量纲一致性和转换合规条件，明确只靠 Schema 描述不能确定的语义。",
+      "acceptance": "独立回放已报告的 11 个未检出案例及合法单位正例，真实专业剖面和正式实施另按当前项目关卡复核。"
+    }
+  ]
+}

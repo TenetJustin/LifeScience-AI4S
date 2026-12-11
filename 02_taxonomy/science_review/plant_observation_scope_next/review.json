@@ -1,0 +1,64 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "nodes": {
+    "A05.01": {
+      "field": "candidate_exclusion",
+      "fragment": "仅含林分尺寸汇总、静态结构、环境代理或混合性状目录的资料，应核定其主要交付角色。以季节生物活动为对象的自然个体观察可进入植物学候选审查。"
+    },
+    "E01.07": {
+      "field": "candidate_inclusion",
+      "fragment": "植物方向以能定位观察对象及生物结果的整体或器官系统功能为主。标记植株的季节状态与独立部位形成、林分结构或气候代理分别核定。"
+    }
+  },
+  "observed": [
+    {
+      "id": "TAGGED_PLANT_PHENOPHASE",
+      "role": "individual_phenology_time_status",
+      "assessment": "scoped_route_candidate",
+      "sources": ["NEON-PHENOLOGY-REGISTRY", "NEON-PHENOLOGY-EDITION"],
+      "reason": "产品族说明发布标记植株的物候状态及强度，指定 DOI 绑定 2026 年发行。按植物个体和状态尺度支持局部候选 A05.01.02 与 E01.07.03.02。发行内各种观测仍需核具体记录。"
+    },
+    {
+      "id": "WOODY_VEGETATION_STRUCTURE",
+      "role": "individual_morphology_and_structure",
+      "assessment": "scope_competition_keep_pending",
+      "sources": ["NEON-WOODY-REGISTRY", "NEON-WOODY-EDITION"],
+      "reason": "具体发行的数据对象是多年生植物个体的结构测量。生殖时相或直接生理结果需另证，物理形态和种群应用允许不同归属。"
+    },
+    {
+      "id": "TREE_RING_DISCOVERY",
+      "role": "physical_source_archive_catalogue",
+      "assessment": "catalog_scope_only",
+      "sources": ["NOAA-ITRDB"],
+      "reason": "原门户列年轮宽度、木材密度及年代序列，多类记录分别保留。入口可支持原档发现，需具体对象才能审查实际观测层次和时钟。"
+    },
+    {
+      "id": "PAGES2K_CLIMATE_REFERENCE",
+      "role": "multiproxy_climate_collection",
+      "assessment": "external_companion_scope",
+      "sources": ["PAGES2K-REGISTRY", "PAGES2K-PUBLICATION", "PAGES2K-ARCHIVE"],
+      "reason": "原论文明确树轮宽度和密度是合成气候代理的来源类别之一。具体集合 DOI 与论文关系可定位。气候汇编主交付分开保留。"
+    },
+    {
+      "id": "TRY_SCOPE_DISCOVERY",
+      "role": "mixed_trait_reference_collection",
+      "assessment": "hold_multiple_specific_scopes",
+      "sources": ["TRY-REGISTRY"],
+      "reason": "原论文声明形态、解剖、生理及物候等多类植物性状，保留总库语境和具体发布的区分。"
+    }
+  ],
+  "pinned_inherited": [
+    {"path": "02_taxonomy/science_review/g2_batch14/verification.json", "rule": "器官形成与整株物候"},
+    {"path": "02_taxonomy/science_review/g2_batch15/verification.json", "rule": "主要栽培目的与自然季节观察"},
+    {"path": "01_research/classification_standards/lcc_qk_source_alignment_next/verification.json", "rule": "QK 文献编排与生理、物候入口"}
+  ],
+  "synthetic": [
+    {"role": "individual_phenology_time_status", "assessment": "scoped_route_candidate"},
+    {"role": "individual_morphology_and_structure", "assessment": "scope_competition_keep_pending"},
+    {"role": "organ_formation_as_main_result", "assessment": "related_development_path"},
+    {"role": "multiproxy_climate_collection", "assessment": "external_companion_scope"},
+    {"role": "mixed_trait_reference_collection", "assessment": "hold_multiple_specific_scopes"}
+  ],
+  "limits": {"g2": "open", "formal_assignments": 0, "node_full_acceptance": false,
+             "automatic_conversion": false, "payload_downloads": 0}
+}

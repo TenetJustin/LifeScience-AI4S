@@ -1,0 +1,48 @@
+[
+  {
+    "source_id": "WHITING-1969-PUBLISHER",
+    "url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lo.1969.14.6.0830",
+    "retrieved_at": "2026-12-11T00:18:46+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "直达出版页 HTTP 403。合法回退为出版者在 DOI 登记记录提交的摘要，单次配对表未核实。",
+    "substitute_anchor_ids": [
+      "B98-WHITING-DISSOLVED-CONTEXT",
+      "B98-WHITING-CRYSTAL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "LAKE-CALCIUM-BUDGET-PUBLISHER",
+    "url": "https://www.schweizerbart.de/papers/archiv_hydrobiol/detail/73/73439/Calcium_and_total_alkalinity_budgets_and_calcium_carbonate_precipitation_of_a_small_hard_water_lake",
+    "retrieved_at": "2026-12-11T00:16:40+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "手工出版社入口 HTTP 404。经登记 DOI 合法定位可读作者摘要。",
+    "substitute_anchor_ids": [
+      "B98-CALCIUM-BUDGET-LIMIT"
+    ]
+  },
+  {
+    "source_id": "LAKE-CA-DOI-XML",
+    "url": "https://www.degruyter.com/document/doi/10.1515/ohs-2016-0009/xml",
+    "retrieved_at": "2026-12-11T00:17:41+00:00",
+    "http_status": 202,
+    "diagnostic": "",
+    "result": "另一个湖研究的出版者 XML 返回 HTTP 202 且正文 0 字节。不能补证候选所需单次配对。",
+    "substitute_anchor_ids": [
+      "B98-WHITING-CRYSTAL-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "FAO-V4-ACTUAL-YIELD-ITEM",
+    "url": "https://www.fao.org/geonetwork/srv/en/metadata.show?id=10254",
+    "retrieved_at": "2026-12-11T00:18:14+00:00",
+    "http_status": 502,
+    "diagnostic": "Bad Gateway",
+    "result": "候选目录入口 HTTP 502，未确认该地址是相同 v4 交付的实际图层索引。保留 FAO 官方说明与门户。",
+    "substitute_anchor_ids": [
+      "B98-FAO-MODEL-CATALOG",
+      "B98-FAO-PUBLIC-RELEASE"
+    ]
+  }
+]

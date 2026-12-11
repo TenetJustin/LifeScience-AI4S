@@ -1,0 +1,1182 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "scope": "six shared metadata record kinds and bounded synthetic scientific unit evidence",
+  "shape_cases": [
+    {
+      "case": "positive_minimal_dataset",
+      "kind": "dataset",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "positive_minimal_scientific_entity",
+      "kind": "scientific_entity",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "positive_minimal_relationship",
+      "kind": "relationship",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "positive_minimal_access_policy",
+      "kind": "access_policy",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "positive_minimal_provenance",
+      "kind": "provenance",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "positive_minimal_evidence",
+      "kind": "evidence",
+      "expected": [],
+      "actual": {
+        "0.1.0": [],
+        "0.2.0-m1": []
+      },
+      "passed": true
+    },
+    {
+      "case": "dataset_requires_title",
+      "kind": "dataset",
+      "expected": [
+        "required:"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:"
+        ],
+        "0.2.0-m1": [
+          "required:"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "dataset_kind_enum_is_closed",
+      "kind": "dataset",
+      "expected": [
+        "enum:/asset_kind"
+      ],
+      "actual": {
+        "0.1.0": [
+          "enum:/asset_kind"
+        ],
+        "0.2.0-m1": [
+          "enum:/asset_kind"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "identifier_collection_type",
+      "kind": "dataset",
+      "expected": [
+        "type:/identifiers"
+      ],
+      "actual": {
+        "0.1.0": [
+          "type:/identifiers"
+        ],
+        "0.2.0-m1": [
+          "type:/identifiers"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "dataset_requires_nested_source_url",
+      "kind": "dataset",
+      "expected": [
+        "required:/source"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:/source"
+        ],
+        "0.2.0-m1": [
+          "required:/source"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "identifier_array_nonempty",
+      "kind": "dataset",
+      "expected": [
+        "minItems:/identifiers"
+      ],
+      "actual": {
+        "0.1.0": [
+          "minItems:/identifiers"
+        ],
+        "0.2.0-m1": [
+          "minItems:/identifiers"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "entity_label_string",
+      "kind": "scientific_entity",
+      "expected": [
+        "type:/label"
+      ],
+      "actual": {
+        "0.1.0": [
+          "type:/label"
+        ],
+        "0.2.0-m1": [
+          "type:/label"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "entity_kind_enum_shared",
+      "kind": "scientific_entity",
+      "expected": [
+        "enum:/entity_kind"
+      ],
+      "actual": {
+        "0.1.0": [
+          "enum:/entity_kind"
+        ],
+        "0.2.0-m1": [
+          "enum:/entity_kind"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "citation_epistemic_type_condition",
+      "kind": "relationship",
+      "expected": [
+        "const:/epistemic_type"
+      ],
+      "actual": {
+        "0.1.0": [
+          "const:/epistemic_type"
+        ],
+        "0.2.0-m1": [
+          "const:/epistemic_type"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "required_relationship_context_method",
+      "kind": "relationship",
+      "expected": [
+        "required:/context"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:/context"
+        ],
+        "0.2.0-m1": [
+          "required:/context"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "distribution_policy_requires_distribution_key",
+      "kind": "access_policy",
+      "expected": [
+        "required:/scope"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:/scope"
+        ],
+        "0.2.0-m1": [
+          "required:/scope"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "metadata_policy_scope_key_must_stay_absent",
+      "kind": "access_policy",
+      "expected": [
+        "not:/scope"
+      ],
+      "actual": {
+        "0.1.0": [
+          "not:/scope"
+        ],
+        "0.2.0-m1": [
+          "not:/scope"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "provenance_agent_role_enum",
+      "kind": "provenance",
+      "expected": [
+        "enum:/agents/0/role"
+      ],
+      "actual": {
+        "0.1.0": [
+          "enum:/agents/0/role"
+        ],
+        "0.2.0-m1": [
+          "enum:/agents/0/role"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "provenance_activity_kind_missing",
+      "kind": "provenance",
+      "expected": [
+        "required:"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:"
+        ],
+        "0.2.0-m1": [
+          "required:"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "verified_evidence_needs_sources",
+      "kind": "evidence",
+      "expected": [
+        "required:"
+      ],
+      "actual": {
+        "0.1.0": [
+          "required:"
+        ],
+        "0.2.0-m1": [
+          "required:"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "evidence_timestamp_has_timezone",
+      "kind": "evidence",
+      "expected": [
+        "format:/reviewed_at"
+      ],
+      "actual": {
+        "0.1.0": [
+          "format:/reviewed_at"
+        ],
+        "0.2.0-m1": [
+          "format:/reviewed_at"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "m1_primary_requires_exact_registry_fields",
+      "kind": "dataset",
+      "expected": [
+        "required:/classification/A"
+      ],
+      "actual": {
+        "0.2.0-m1": [
+          "required:/classification/A"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "m1_history_branch_requires_disjoint_representation",
+      "kind": "dataset",
+      "expected": [
+        "oneOf:/classification_history/0"
+      ],
+      "actual": {
+        "0.2.0-m1": [
+          "oneOf:/classification_history/0"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "unit_cases": [
+    {
+      "case": "known_exact_record_count",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": 9,
+        "unit": "records",
+        "unit_system": "project",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "schema_requires_unit_system",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": 9,
+        "unit": "records",
+        "unit_system": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "schema"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "schema"
+        ],
+        "0.1.0/release": [
+          "schema"
+        ],
+        "0.2.0-m1/internal": [
+          "schema"
+        ],
+        "0.2.0-m1/release": [
+          "schema"
+        ]
+      },
+      "expected_bounded_science": "pending_expert_unit_or_quantity_kind",
+      "bounded_science": "pending_expert_unit_or_quantity_kind",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "unknown_unit_system_enum_rejected",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": 9,
+        "unit": "records",
+        "unit_system": "typo-system",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "schema"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "schema"
+        ],
+        "0.1.0/release": [
+          "schema"
+        ],
+        "0.2.0-m1/internal": [
+          "schema"
+        ],
+        "0.2.0-m1/release": [
+          "schema"
+        ]
+      },
+      "expected_bounded_science": "pending_expert_unit_or_quantity_kind",
+      "bounded_science": "pending_expert_unit_or_quantity_kind",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "quantity_string_instead_of_number_rejected",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": "9",
+        "unit": "records",
+        "unit_system": "project",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "schema"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "schema"
+        ],
+        "0.1.0/release": [
+          "schema"
+        ],
+        "0.2.0-m1/internal": [
+          "schema"
+        ],
+        "0.2.0-m1/release": [
+          "schema"
+        ]
+      },
+      "expected_bounded_science": "blocked_non_numeric_quantity",
+      "bounded_science": "blocked_non_numeric_quantity",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "actual_fractional_record_count_rejected",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": 1.5,
+        "unit": "records",
+        "unit_system": "project",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "scale_value"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "scale_value"
+        ],
+        "0.1.0/release": [
+          "scale_value"
+        ],
+        "0.2.0-m1/internal": [
+          "scale_value"
+        ],
+        "0.2.0-m1/release": [
+          "scale_value"
+        ]
+      },
+      "expected_bounded_science": "blocked_non_integral_actual_count",
+      "bounded_science": "blocked_non_integral_actual_count",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "metres_mistaken_for_byte_count",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 20,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_unit_quantity_kind_mismatch",
+      "bounded_science": "blocked_unit_quantity_kind_mismatch",
+      "open_difference": "U01_metric_quantity_kind",
+      "passed": true
+    },
+    {
+      "case": "file_count_mistaken_for_record_count",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "records",
+        "value": 20,
+        "unit": "files",
+        "unit_system": "project",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_unit_quantity_kind_mismatch",
+      "bounded_science": "blocked_unit_quantity_kind_mismatch",
+      "open_difference": "U01_metric_quantity_kind",
+      "passed": true
+    },
+    {
+      "case": "source_literal_units_retained_but_unresolved",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 20,
+        "unit": "native-storage-unit",
+        "unit_system": "source",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "pending_expert_unit_or_quantity_kind",
+      "bounded_science": "pending_expert_unit_or_quantity_kind",
+      "open_difference": "U04_unknown_symbols_and_exact_cardinality",
+      "passed": true
+    },
+    {
+      "case": "fractional_exact_bytes_in_manifest",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 1.5,
+        "unit": "B",
+        "unit_system": "IEC",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_fractional_exact_byte_count",
+      "bounded_science": "blocked_fractional_exact_byte_count",
+      "open_difference": "U04_unknown_symbols_and_exact_cardinality",
+      "passed": true
+    },
+    {
+      "case": "fractional_scaled_unit_with_integer_bytes",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 0.5,
+        "unit": "KiB",
+        "unit_system": "IEC",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "centimetre_to_metre",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": 100,
+        "raw_unit": "cm",
+        "raw_unit_system": "SI",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "right_unit_label_with_wrong_factor",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 100,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": 100,
+        "raw_unit": "cm",
+        "raw_unit_system": "SI",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_conversion_arithmetic",
+      "bounded_science": "blocked_conversion_arithmetic",
+      "open_difference": "U02_conversion_dimension_and_arithmetic",
+      "passed": true
+    },
+    {
+      "case": "different_dimensions_even_when_value_matches",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 20,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": 20,
+        "raw_unit": "s",
+        "raw_unit_system": "SI",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_conversion_dimensions",
+      "bounded_science": "blocked_conversion_dimensions",
+      "open_difference": "U02_conversion_dimension_and_arithmetic",
+      "passed": true
+    },
+    {
+      "case": "changed_unit_without_explanation_rejected",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": 100,
+        "raw_unit": "cm",
+        "raw_unit_system": "SI",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "normalization"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "normalization"
+        ],
+        "0.1.0/release": [
+          "normalization"
+        ],
+        "0.2.0-m1/internal": [
+          "normalization"
+        ],
+        "0.2.0-m1/release": [
+          "normalization"
+        ]
+      },
+      "expected_bounded_science": "pending_documented_conversion",
+      "bounded_science": "pending_documented_conversion",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "normalized_label_in_evidence_must_match",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": 100,
+        "raw_unit": "cm",
+        "raw_unit_system": "SI",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [
+        "evidence_unit"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "evidence_unit"
+        ],
+        "0.1.0/release": [
+          "evidence_unit"
+        ],
+        "0.2.0-m1/internal": [
+          "evidence_unit"
+        ],
+        "0.2.0-m1/release": [
+          "evidence_unit"
+        ]
+      },
+      "expected_bounded_science": "blocked_normalized_label_mismatch",
+      "bounded_science": "blocked_normalized_label_mismatch",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "binary_kibibyte_exact_conversion",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 1024,
+        "unit": "B",
+        "unit_system": "IEC",
+        "raw_value": 1,
+        "raw_unit": "KiB",
+        "raw_unit_system": "IEC",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "decimal_vs_binary_prefix",
+      "dataset_group": "scale",
+      "case_quantity": {
+        "metric": "bytes",
+        "value": 1000,
+        "unit": "B",
+        "unit_system": "IEC",
+        "raw_value": 1,
+        "raw_unit": "KiB",
+        "raw_unit_system": "IEC",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_conversion_arithmetic",
+      "bounded_science": "blocked_conversion_arithmetic",
+      "open_difference": "U02_conversion_dimension_and_arithmetic",
+      "passed": true
+    },
+    {
+      "case": "absolute_celsius_offset_to_kelvin",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-ambient-temperature",
+        "value": 293.15,
+        "unit": "K",
+        "unit_system": "SI",
+        "raw_value": 20,
+        "raw_unit": "Cel",
+        "raw_unit_system": "UCUM",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "absolute_temperature_treated_as_delta",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-ambient-temperature",
+        "value": 20,
+        "unit": "K",
+        "unit_system": "SI",
+        "raw_value": 20,
+        "raw_unit": "Cel",
+        "raw_unit_system": "UCUM",
+        "interval": null,
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_conversion_arithmetic",
+      "bounded_science": "blocked_conversion_arithmetic",
+      "open_difference": "U02_conversion_dimension_and_arithmetic",
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_with_scoped_unit_and_level",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": {
+          "lower": 0.9,
+          "upper": 1.1,
+          "kind": "confidence",
+          "level": 0.95,
+          "unit": "m"
+        },
+        "interval_unit_system": "SI"
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "satisfies_minimum_in_fixture",
+      "bounded_science": "satisfies_minimum_in_fixture",
+      "open_difference": null,
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_missing_level",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": {
+          "lower": 0.9,
+          "upper": 1.1,
+          "kind": "confidence",
+          "unit": "m"
+        },
+        "interval_unit_system": "SI"
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "pending_inference_interval_level",
+      "bounded_science": "pending_inference_interval_level",
+      "open_difference": "U03_intervals_and_confidence_context",
+      "passed": true
+    },
+    {
+      "case": "confidence_interval_wrong_dimension",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": {
+          "lower": 0.9,
+          "upper": 1.1,
+          "kind": "confidence",
+          "level": 0.95,
+          "unit": "s"
+        },
+        "interval_unit_system": "SI"
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "blocked_interval_dimension_mismatch",
+      "bounded_science": "blocked_interval_dimension_mismatch",
+      "open_difference": "U03_intervals_and_confidence_context",
+      "passed": true
+    },
+    {
+      "case": "interval_units_without_namespace_evidence",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": {
+          "lower": 0.9,
+          "upper": 1.1,
+          "kind": "confidence",
+          "level": 0.95,
+          "unit": "m"
+        },
+        "interval_unit_system": null
+      },
+      "expected_native_diagnostics": [],
+      "native_diagnostics": {
+        "0.1.0/internal": [],
+        "0.1.0/release": [],
+        "0.2.0-m1/internal": [],
+        "0.2.0-m1/release": []
+      },
+      "expected_bounded_science": "pending_interval_unit_authority",
+      "bounded_science": "pending_interval_unit_authority",
+      "open_difference": "U03_intervals_and_confidence_context",
+      "passed": true
+    },
+    {
+      "case": "interval_order_rejected_natively",
+      "dataset_group": "quality",
+      "case_quantity": {
+        "metric": "fixture-length",
+        "value": 1,
+        "unit": "m",
+        "unit_system": "SI",
+        "raw_value": null,
+        "raw_unit": null,
+        "raw_unit_system": null,
+        "interval": {
+          "lower": 1.2,
+          "upper": 1.1,
+          "kind": "confidence",
+          "level": 0.95,
+          "unit": "m"
+        },
+        "interval_unit_system": "SI"
+      },
+      "expected_native_diagnostics": [
+        "interval_order"
+      ],
+      "native_diagnostics": {
+        "0.1.0/internal": [
+          "interval_order"
+        ],
+        "0.1.0/release": [
+          "interval_order"
+        ],
+        "0.2.0-m1/internal": [
+          "interval_order"
+        ],
+        "0.2.0-m1/release": [
+          "interval_order"
+        ]
+      },
+      "expected_bounded_science": "blocked_interval_order_or_numeric_type",
+      "bounded_science": "blocked_interval_order_or_numeric_type",
+      "open_difference": null,
+      "passed": true
+    }
+  ],
+  "formal_disposition": {
+    "dictionary_and_structure": "representative_engineering_checks_supported",
+    "scientific_unit_and_dimension": "representative_audit_only_with_native_gaps",
+    "phase14_13": "partial",
+    "gates": {
+      "G2": "open",
+      "G3": "open",
+      "G4": "not_approved"
+    }
+  },
+  "fixed_repository_artifacts_verified": 16,
+  "official_sources": 5,
+  "original_and_migrated_replays": {
+    "old_release": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "migrated": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "m1_classification_cases": {
+      "passed": 17,
+      "total": 17
+    },
+    "dictionary_contracts": {
+      "0.1.0": {
+        "paths": 392,
+        "keywords": {
+          "any_of": 6,
+          "conditional_rules": 6,
+          "const": 6,
+          "enum": 55,
+          "exclusiveMaximum": 3,
+          "exclusiveMinimum": 3,
+          "format": 33,
+          "maximum": 2,
+          "minItems": 34,
+          "minLength": 211,
+          "minProperties": 6,
+          "minimum": 2,
+          "pattern": 53,
+          "uniqueItems": 34
+        },
+        "enum_paths": 55,
+        "root_records": 6,
+        "unit_paths": 21
+      },
+      "0.2.0-m1": {
+        "paths": 419,
+        "keywords": {
+          "additionalProperties": 5,
+          "any_of": 6,
+          "applicable_when": 5,
+          "conditional_rules": 6,
+          "const": 6,
+          "enum": 62,
+          "exclusiveMaximum": 3,
+          "exclusiveMinimum": 3,
+          "format": 33,
+          "maximum": 2,
+          "minItems": 36,
+          "minLength": 218,
+          "minProperties": 7,
+          "minimum": 2,
+          "one_of": 1,
+          "pattern": 58,
+          "required_when": 5,
+          "uniqueItems": 36
+        },
+        "enum_paths": 62,
+        "root_records": 6,
+        "unit_paths": 21
+      }
+    },
+    "schema_documents": 10,
+    "schema_references": 71,
+    "version_boundary": {
+      "original_accepts_original": true,
+      "m1_accepts_migrated_without_optional_sidecar": true,
+      "m1_rejects_wrong_dataset_schema_version": true,
+      "original_rejects_wrong_dataset_schema_version": true
+    },
+    "passed": true
+  },
+  "version_comparison": {
+    "dataset_property_changes": [
+      "classification",
+      "classification_candidates",
+      "classification_history",
+      "classification_references",
+      "schema_version"
+    ],
+    "dataset_root_required_unchanged": true,
+    "core_quantity_definition_unchanged": true,
+    "same_companion_docs": true,
+    "passed": true
+  },
+  "observed_native_unit_gaps": [
+    "metres_mistaken_for_byte_count",
+    "file_count_mistaken_for_record_count",
+    "source_literal_units_retained_but_unresolved",
+    "fractional_exact_bytes_in_manifest",
+    "right_unit_label_with_wrong_factor",
+    "different_dimensions_even_when_value_matches",
+    "decimal_vs_binary_prefix",
+    "absolute_temperature_treated_as_delta",
+    "confidence_interval_missing_level",
+    "confidence_interval_wrong_dimension",
+    "interval_units_without_namespace_evidence"
+  ],
+  "open_differences": [
+    "U01_metric_quantity_kind",
+    "U02_conversion_dimension_and_arithmetic",
+    "U03_intervals_and_confidence_context",
+    "U04_unknown_symbols_and_exact_cardinality"
+  ],
+  "accepted_real_assets": 0,
+  "actual_operations_or_deployments": 0,
+  "passed": 47,
+  "total": 47
+}

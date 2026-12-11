@@ -1,0 +1,586 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "tasks": [
+    "15.07",
+    "15.08"
+  ],
+  "scope": "Selected audit, engineering and classification examples from preserved project evidence.",
+  "time_baseline": {
+    "paired_manual_and_ai_timings_available": false,
+    "efficiency_improvement_percent": null,
+    "reason_zh": "缺少可按同一任务、范围、质检条件对照的人工与 AI 成对计时。复验用例数不提供效率分母。"
+  },
+  "scope_claims": {
+    "gates_approved_here": 0,
+    "real_user_sessions_conducted_here": 0,
+    "new_scientific_payloads_accessed_here": 0
+  },
+  "sources": {
+    "quantity_before": "11_validation/audit_reports/quantity_semantic_recheck_next/initial_observations.json",
+    "quantity_after": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json",
+    "quantity_standard_evidence": "11_validation/audit_reports/field_schema_audit_next/source_receipts.json",
+    "profile_before": "01_research/phase_07a/m1/field_dictionary_update/profile_recheck.json",
+    "profile_after": "01_research/phase_07a/m1/field_dictionary_update/profile_guard_recheck.json",
+    "catalog_report": "11_validation/audit_reports/dataset_catalog_prototype_next/README.md",
+    "catalog_after": "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json",
+    "gpt_initial_stress": "07_evidence/phase_03/gpt_v1.0/stress_cases_29.csv",
+    "m1_stress": "02_taxonomy/m1/stress_review.json",
+    "m1_source": "07_evidence/m1/source_observations.json",
+    "m1_rules": "02_taxonomy/m1/cross_domain_rules.json",
+    "geolife_review": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+    "geolife_checked": "11_validation/audit_reports/g2_asset_identity_batch11/verification.json",
+    "cardiac_review": "11_validation/audit_reports/g2_asset_identity_batch13/review.json",
+    "cardiac_checked": "11_validation/audit_reports/g2_asset_identity_batch13/verification.json",
+    "topology": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+    "release": "11_validation/audit_reports/release_delta_design_next/verification.json",
+    "permission": "11_validation/audit_reports/access_governance_design_next/verification.json",
+    "repair_register": "11_validation/audit_reports/repair_intake_next/repair_register.json"
+  },
+  "replays": [
+    {
+      "id": "quantity",
+      "script": "11_validation/audit_reports/quantity_semantic_recheck_next/verify.py",
+      "expected_receipt": "quantity_after"
+    },
+    {
+      "id": "profile",
+      "script": "01_research/phase_07a/m1/field_dictionary_update/recheck_profiles.py",
+      "expected_receipt": "profile_after"
+    },
+    {
+      "id": "catalogue",
+      "script": "11_validation/audit_reports/dataset_catalog_prototype_next/verify_ui.py",
+      "expected_receipt": "catalog_after"
+    },
+    {
+      "id": "topology",
+      "script": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "expected_receipt": "topology"
+    },
+    {
+      "id": "geolifeclef",
+      "script": "11_validation/audit_reports/g2_asset_identity_batch11/verify.py",
+      "expected_receipt": "geolife_checked"
+    },
+    {
+      "id": "cardiac_version",
+      "script": "11_validation/audit_reports/g2_asset_identity_batch13/verify.py",
+      "expected_receipt": "cardiac_checked"
+    },
+    {
+      "id": "release",
+      "script": "11_validation/audit_reports/release_delta_design_next/verify.py",
+      "expected_receipt": "release"
+    },
+    {
+      "id": "permission",
+      "script": "11_validation/audit_reports/access_governance_design_next/verify.py",
+      "expected_receipt": "permission"
+    }
+  ],
+  "cases": [
+    {
+      "id": "quantity_semantics",
+      "title": "M1 数量审核初版的两个实际遗漏",
+      "event_kind": "observed_implementation_defect_fixed_in_candidate",
+      "before_zh": "单独置信区间缺水平被判为不适用；未附单位标签的精确数值证据差异被舍入掩盖。",
+      "disposition_zh": "主线补入仅区间的审核入口与原始 JSON 数字的精确对照。待证或阻断返回非零，默认验证输出与退出码保持可对照。",
+      "limit_zh": "代表性语义测试。没有完成专业单位词表或真实资产准入。",
+      "replay_ids": [
+        "quantity"
+      ],
+      "facts": [
+        {
+          "source": "quantity_before",
+          "selector": [
+            "probes",
+            {
+              "case_id": "interval_only_without_context_is_not_inapplicable"
+            },
+            "observed_before_fix",
+            "optional_status"
+          ],
+          "expected": "not_applicable"
+        },
+        {
+          "source": "quantity_before",
+          "selector": [
+            "probes",
+            {
+              "case_id": "exact_verified_scalar_disagreement_without_extra_unit_labels"
+            },
+            "observed_before_fix",
+            "optional_status"
+          ],
+          "expected": "bounded_check_passed"
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "cases",
+            {
+              "case": "interval_only_without_context_is_not_inapplicable",
+              "profile": "release"
+            },
+            "observed_semantic"
+          ],
+          "expected": "pending"
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "cases",
+            {
+              "case": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+              "profile": "release"
+            },
+            "observed_semantic"
+          ],
+          "expected": "blocked"
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "historical_cases_with_expected_diagnostic"
+          ],
+          "expected": 22
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "passed"
+          ],
+          "expected": 80
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "formal_unit_profile_approved"
+          ],
+          "expected": false
+        },
+        {
+          "source": "quantity_standard_evidence",
+          "selector": [
+            "sources",
+            "SI-BIPM",
+            "edition"
+          ],
+          "expected": "SI Brochure 9th edition, V4.01 June 2026"
+        },
+        {
+          "source": "repair_register",
+          "selector": [
+            "repairs",
+            {
+              "id": "P14-R13"
+            },
+            "tasks"
+          ],
+          "expected": [
+            "14.13",
+            "14.21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classification_candidate_release",
+      "title": "同一 E 轨候选记录的内部与发布权限边界",
+      "event_kind": "observed_implementation_defect_fixed_in_candidate",
+      "before_zh": "同一带逐字段证据而无正式主类的合成 E 轨候选，在旧内部和发布剖面都没有诊断。",
+      "disposition_zh": "保留内部使用，发布增加 classification_candidate_release。候选路径可定位性和正式授予分别检查。",
+      "limit_zh": "合成记录，项目未发布正式主分类。",
+      "replay_ids": [
+        "profile"
+      ],
+      "facts": [
+        {
+          "source": "profile_before",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "formal_classification_present"
+          ],
+          "expected": false
+        },
+        {
+          "source": "profile_before",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "validator_error_codes_by_profile"
+          ],
+          "expected": {
+            "internal": [],
+            "release": []
+          }
+        },
+        {
+          "source": "profile_after",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "validator_error_codes_by_profile"
+          ],
+          "expected": {
+            "internal": [],
+            "release": [
+              "classification_candidate_release"
+            ]
+          }
+        },
+        {
+          "source": "profile_after",
+          "selector": [
+            "existing_classification_cases",
+            "passed"
+          ],
+          "expected": 17
+        }
+      ]
+    },
+    {
+      "id": "catalogue_locator",
+      "title": "目录树复验定位器遗漏真实可访问名称",
+      "event_kind": "observed_test_harness_error_fixed",
+      "before_zh": "早期测试只匹配节点文字，漏掉按钮可访问名称内的索书号，测试报告定位失败。浏览器状态已显示父节点展开。",
+      "disposition_zh": "修正 QA 定位器，核验真实展开与选中状态及具体记录 ID。另实测无法定位证据显示缺失，未知关联没有跳转，版本不符的导入保留旧快照。",
+      "limit_zh": "定位器故障发生在复验脚本。后述保护用例为故意构造的场景，没有获得真实用户测试。",
+      "replay_ids": [
+        "catalogue"
+      ],
+      "facts": [
+        {
+          "source": "catalog_report",
+          "contains": "首次运行中的树测试定位器只匹配了节点文本"
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "expand_two_hierarchy_levels_and_select_child"
+            },
+            "observations",
+            "records"
+          ],
+          "expected": [
+            "DEMO-WETLAND-2023",
+            "DEMO-WETLAND-2024"
+          ]
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "unresolved_evidence_and_relation_stay_unresolved"
+            },
+            "observations"
+          ],
+          "expected": {
+            "unresolved_pointer_has_explicit_message": true,
+            "unknown_relation_target_has_no_navigation": true
+          }
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "unsupported_import_preserves_previous_snapshot"
+            },
+            "observations",
+            "active_snapshot"
+          ],
+          "expected": "catalog-demo-1"
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "real_user_acceptance_sessions"
+          ],
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "id": "geolifeclef_asset_scope",
+      "title": "GPT 原始主题归类与 GeoLifeCLEF 竞赛交付边界冲突",
+      "event_kind": "observed_research_boundary_conflict_with_candidate_revision",
+      "before_zh": "GPT V1.0 将 GeoLifeCLEF 归入 A06.03.03 与 E02.02.01.03，理由为物种空间分布，本项注明资产内容及版本未重新核验。",
+      "disposition_zh": "主办方材料界定模型预测和评测。竞赛交付改入 A10.04.02 / E06.03.01.02 的候选方法类。可独立标识的物种出现记录保留生态路径；工具库 MIT 许可与竞赛数据许可分开登记。",
+      "limit_zh": "候选分类复判，数据访问和单列生态素材发行仍需独立证据。本轮只回放先前保留的来源回执。",
+      "replay_ids": [
+        "geolifeclef",
+        "topology"
+      ],
+      "facts": [
+        {
+          "source": "gpt_initial_stress",
+          "contains": "P03-18,GeoLifeCLEF,A06.03.03,E02.02.01.03"
+        },
+        {
+          "source": "m1_source",
+          "selector": [
+            "sources",
+            {
+              "id": "M1-GEO"
+            },
+            "status"
+          ],
+          "expected": "locator_verified"
+        },
+        {
+          "source": "m1_source",
+          "selector": [
+            "sources",
+            {
+              "id": "M1-GEO"
+            },
+            "version"
+          ],
+          "expected": "GeoLifeCLEF 2024"
+        },
+        {
+          "source": "m1_stress",
+          "selector": [
+            "cases",
+            {
+              "case_id": "P03-18"
+            },
+            "m1",
+            "primary_a"
+          ],
+          "expected": "A10.04.02"
+        },
+        {
+          "source": "m1_stress",
+          "selector": [
+            "cases",
+            {
+              "case_id": "P03-18"
+            },
+            "m1",
+            "primary_e"
+          ],
+          "expected": "E06.03.01.02"
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "dataset_license"
+          ],
+          "expected": null
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "related_toolkit_license"
+          ],
+          "expected": "MIT"
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "competition_platform"
+          ],
+          "expected": "Kaggle 竞赛数据清单匿名 GET 返回 401"
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "standalone_occurrence_release"
+          ],
+          "expected": null
+        },
+        {
+          "source": "geolife_checked",
+          "selector": [
+            "checks",
+            "organiser_reference_and_actual_filenames_distinguished"
+          ],
+          "expected": true
+        },
+        {
+          "source": "topology",
+          "selector": [
+            "history_linkage",
+            "formal_migration_accepted"
+          ],
+          "expected": false
+        },
+        {
+          "source": "m1_rules",
+          "selector": [
+            "rules",
+            {
+              "id": "M1-R03"
+            },
+            "label"
+          ],
+          "expected": "独立评测与科学数据"
+        }
+      ]
+    },
+    {
+      "id": "four_chamber_historical_version",
+      "title": "四腔网格队列原数据、记录修订与软件发行区分",
+      "event_kind": "documentary_identity_blocker_retained",
+      "before_zh": "原记录 DOI 可定位；记录修订号为 2，发布者版本字段为空，不能为历史标签 v2 建立绑定。",
+      "disposition_zh": "保留固定原数据记录及软件的 IsDerivedFrom 关系，原队列历史 v2 和正式 A/E 主归继续留空。",
+      "limit_zh": "版本判断以已经取得的公开题录和响应头为限；载荷和实际摘要未核验。",
+      "replay_ids": [
+        "cardiac_version"
+      ],
+      "facts": [
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "record_doi"
+          ],
+          "expected": "10.5281/zenodo.3890034"
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "version"
+          ],
+          "expected": null
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "revision"
+          ],
+          "expected": 2
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "historical_label_binding_confirmed"
+          ],
+          "expected": false
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "primary_a"
+          ],
+          "expected": null
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "primary_e"
+          ],
+          "expected": null
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "derived_software",
+            "relation_to_original"
+          ],
+          "expected": "IsDerivedFrom"
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "archive_digest_calculated"
+          ],
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "release_and_use_controls",
+      "title": "发行一致性与用途权限防错",
+      "event_kind": "synthetic_controls_exercised",
+      "before_zh": "合成对照中，安排相同发行标识却改变内容、沿用过期基线，以及持有访问资质但欠缺再分发许可。",
+      "disposition_zh": "固定清单验证给出变更发行身份、过期基线或分发内容待验；使用审核保留未证权限或拒绝状态。",
+      "limit_zh": "定向合成负例验证流程能力。没有实际版本变更、获取数据或发放许可。",
+      "replay_ids": [
+        "release",
+        "permission"
+      ],
+      "facts": [
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "same_id_changed_content",
+            "status"
+          ],
+          "expected": "mutated_release_identity"
+        },
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "stale_current_pointer",
+            "status"
+          ],
+          "expected": "stale_base_release"
+        },
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "add_remove_replace",
+            "file_verification"
+          ],
+          "expected": "pending_release_scoped_fixity"
+        },
+        {
+          "source": "release",
+          "selector": [
+            "real_asset_files_read"
+          ],
+          "expected": 0
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "cases",
+            {
+              "case": "credentials_and_dua_do_not_authorize_raw_redistribution"
+            },
+            "rights_state"
+          ],
+          "expected": "pending_exact_action_decision"
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "cases",
+            {
+              "case": "explicit_redistribution_denial_cannot_be_eclipsed_by_access"
+            },
+            "status"
+          ],
+          "expected": "blocked"
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "actual_access_or_authorization_changes"
+          ],
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}

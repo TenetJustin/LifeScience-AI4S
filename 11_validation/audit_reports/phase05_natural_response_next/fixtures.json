@@ -1,0 +1,224 @@
+{
+  "scope": "synthetic_boolean_metadata_only",
+  "defaults": {
+    "fixed_version": true,
+    "observed_time_axis": true,
+    "comparable_unit": true,
+    "ordered_pair": true,
+    "observed_endpoint": true,
+    "effect_estimate": true,
+    "sensitivity_bound": true,
+    "observed_covariate": true,
+    "covariate_outcome_alignment": true,
+    "descriptive_analysis": true,
+    "natural_event_source": true,
+    "outcome_event_alignment": true,
+    "post_event_window": true,
+    "explicit_reference": true,
+    "reference_comparability": true,
+    "direction_and_uncertainty": true,
+    "causal_method": true,
+    "causal_assumptions": true,
+    "confounding_assessed": true,
+    "change_status": "measured_difference"
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "requested_claim": "observed_change",
+      "overrides": {},
+      "expected": "observational_change_candidate"
+    },
+    {
+      "id": "T02",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "observed_time_axis": false
+      },
+      "expected": "pending:observation_time"
+    },
+    {
+      "id": "T03",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "comparable_unit": false
+      },
+      "expected": "pending:unit_comparability"
+    },
+    {
+      "id": "T04",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "observed_endpoint": false
+      },
+      "expected": "pending:observed_endpoint"
+    },
+    {
+      "id": "T05",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "change_status": "missing"
+      },
+      "expected": "pending:outcome_change_status"
+    },
+    {
+      "id": "T06",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "change_status": "measured_no_detectable_difference"
+      },
+      "expected": "bounded_no_detectable_change_candidate"
+    },
+    {
+      "id": "T07",
+      "requested_claim": "observed_change",
+      "overrides": {
+        "change_status": "measured_no_detectable_difference",
+        "sensitivity_bound": false
+      },
+      "expected": "pending:sensitivity_bound"
+    },
+    {
+      "id": "T08",
+      "requested_claim": "environment_association",
+      "overrides": {},
+      "expected": "descriptive_association_candidate"
+    },
+    {
+      "id": "T09",
+      "requested_claim": "environment_association",
+      "overrides": {
+        "covariate_outcome_alignment": false
+      },
+      "expected": "pending:covariate_alignment"
+    },
+    {
+      "id": "T10",
+      "requested_claim": "environment_association",
+      "overrides": {
+        "descriptive_analysis": false
+      },
+      "expected": "pending:association_analysis"
+    },
+    {
+      "id": "T11",
+      "requested_claim": "natural_event",
+      "overrides": {},
+      "expected": "documented_natural_event_context"
+    },
+    {
+      "id": "T12",
+      "requested_claim": "natural_event",
+      "overrides": {
+        "natural_event_source": false
+      },
+      "expected": "pending:natural_event_source"
+    },
+    {
+      "id": "T13",
+      "requested_claim": "post_event_response",
+      "overrides": {},
+      "expected": "observed_post_event_response_candidate"
+    },
+    {
+      "id": "T14",
+      "requested_claim": "post_event_response",
+      "overrides": {
+        "outcome_event_alignment": false
+      },
+      "expected": "pending:event_outcome_link"
+    },
+    {
+      "id": "T15",
+      "requested_claim": "post_event_response",
+      "overrides": {
+        "post_event_window": false
+      },
+      "expected": "pending:post_event_window"
+    },
+    {
+      "id": "T16",
+      "requested_claim": "post_event_response",
+      "overrides": {
+        "ordered_pair": false
+      },
+      "expected": "post_event_status_only"
+    },
+    {
+      "id": "T17",
+      "requested_claim": "reference_comparison",
+      "overrides": {},
+      "expected": "explicit_reference_comparison_candidate"
+    },
+    {
+      "id": "T18",
+      "requested_claim": "reference_comparison",
+      "overrides": {
+        "explicit_reference": false
+      },
+      "expected": "pending:reference_definition"
+    },
+    {
+      "id": "T19",
+      "requested_claim": "reference_comparison",
+      "overrides": {
+        "reference_comparability": false
+      },
+      "expected": "pending:reference_comparability"
+    },
+    {
+      "id": "T20",
+      "requested_claim": "causal_design",
+      "overrides": {},
+      "expected": "causal_design_ready_for_separate_review"
+    },
+    {
+      "id": "T21",
+      "requested_claim": "causal_design",
+      "overrides": {
+        "confounding_assessed": false
+      },
+      "expected": "pending:confounding"
+    },
+    {
+      "id": "T22",
+      "requested_claim": "causal_design",
+      "overrides": {
+        "causal_assumptions": false
+      },
+      "expected": "pending:causal_assumptions"
+    },
+    {
+      "id": "T23",
+      "requested_claim": "causal_design",
+      "overrides": {
+        "fixed_version": false
+      },
+      "expected": "pending:fixed_version"
+    },
+    {
+      "id": "T24",
+      "requested_claim": "reference_comparison",
+      "overrides": {
+        "direction_and_uncertainty": false
+      },
+      "expected": "pending:direction_and_uncertainty"
+    },
+    {
+      "id": "T25",
+      "requested_claim": "post_event_response",
+      "overrides": {
+        "change_status": "measured_no_detectable_difference"
+      },
+      "expected": "bounded_no_detectable_post_event_change_candidate"
+    },
+    {
+      "id": "T26",
+      "requested_claim": "natural_event",
+      "overrides": {
+        "observed_endpoint": false
+      },
+      "expected": "documented_natural_event_context"
+    }
+  ]
+}

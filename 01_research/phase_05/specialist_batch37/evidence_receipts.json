@@ -1,0 +1,126 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "sources": [
+    {
+      "source_id": "FLOWER-GYNOST",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13358650/",
+      "retrieved_at": "2026-12-10T19:05:41+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13358650/",
+      "content_type": "text/html",
+      "bytes": 221457,
+      "sha256": "c0391407cf943a8542a1360e44b3ea22d2f57feead027ab1f39f506bd9c637dd",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "Plant Biology (Stuttgart) 28(5), 2026-05-14, doi:10.1111/plb.70225",
+      "access_scope": "公开原文 HTML，通过 PMC 访问。核对原研究和图注，未下载图像附件。"
+    },
+    {
+      "source_id": "FLOWER-PEERJ-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464433/",
+      "retrieved_at": "2026-12-10T19:05:41+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464433/",
+      "content_type": "text/html",
+      "bytes": 196516,
+      "sha256": "42ac92fe6b236d9201af55c391516785eee8f40fbdd86f7dc4af338906fa677b",
+      "extension": "html",
+      "publisher": "PeerJ",
+      "edition": "PeerJ 10:e13975, 2022-09-08, doi:10.7717/peerj.13975",
+      "access_scope": "公开原文 HTML，通过 PMC 访问。核对原研究和图注，未下载图像附件。"
+    },
+    {
+      "source_id": "LIGHT-MAPLE-EPMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=DOI%3A10.1093/treephys/10.1.1&resultType=core",
+      "retrieved_at": "2026-12-10T19:05:07+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=7&query=DOI%3A10.1093/treephys/10.1.1&resultType=core",
+      "content_type": "application/json",
+      "bytes": 4460,
+      "sha256": "008090d31949f9064649c1a711ff6386969d061c08d26b5491d0b08b2cac6be0",
+      "extension": "html",
+      "publisher": "Oxford University Press",
+      "edition": "Tree Physiology 10(1):1–20, 1992, doi:10.1093/treephys/10.1.1",
+      "access_scope": "Europe PMC 所收的发表方摘要，非全文。"
+    },
+    {
+      "source_id": "LIGHT-OAK-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3355680/",
+      "retrieved_at": "2026-12-10T19:06:10+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3355680/",
+      "content_type": "text/html",
+      "bytes": 177684,
+      "sha256": "8dd1c7f57a3659aa818d27acde134dc35c724cd55787b9323fd50485cb554777",
+      "extension": "html",
+      "publisher": "Frontiers Media",
+      "edition": "Frontiers in Plant Science 2:15, 2011-05-20, doi:10.3389/fpls.2011.00015",
+      "access_scope": "公开原文 HTML，通过 PMC 访问。仅登记两种尺度的不同。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "MAPLE-FIELD",
+      "source_id": "LIGHT-MAPLE-EPMC",
+      "locator": "Abstract, first sentence",
+      "nearby_text": "Field measurements were made of leaf photosynthesis",
+      "interpretation": "实际野外测量包括叶片光合作用、气孔导度和水分状态。"
+    },
+    {
+      "id": "MAPLE-HABITATS",
+      "source_id": "LIGHT-MAPLE-EPMC",
+      "locator": "Abstract, habitat comparison",
+      "nearby_text": "forest understory, small gap or large clearing habitat",
+      "interpretation": "公开摘要证明自然生境光条件的对比，未说明每个叶片所用辐照量的配对记录。"
+    },
+    {
+      "id": "OAK-LEAF-VS-CANOPY",
+      "source_id": "LIGHT-OAK-PMC",
+      "locator": "Abstract, concluding contrast between canopy and leaf",
+      "nearby_text": "differential responses of leaf and canopy-level conductance",
+      "interpretation": "原文明确冠层和叶片的尺度及其结果不同，不能把环境冠层集合数值移植为同叶观测。"
+    },
+    {
+      "id": "GYN-FIELD",
+      "source_id": "FLOWER-GYNOST",
+      "locator": "Materials and Methods, field collection",
+      "nearby_text": "collected buds at several developmental stages",
+      "interpretation": "野外取得分阶段的花芽，材料是不同发育状态而非同器官纵向时序。"
+    },
+    {
+      "id": "GYN-VOUCHER",
+      "source_id": "FLOWER-GYNOST",
+      "locator": "Materials and Methods, voucher accessions",
+      "nearby_text": "under the respective accession numbers",
+      "interpretation": "各研究物种的来源和实际馆藏编号可从正文定位。"
+    },
+    {
+      "id": "GYN-FIGURE",
+      "source_id": "FLOWER-GYNOST",
+      "locator": "Results / Early developmental stages / Figure 2",
+      "nearby_text": "Floral development of (a–c) Aspidosperma australe",
+      "interpretation": "图注按物种标记早期阶段花器官的多个面板，包括明确量尺。"
+    },
+    {
+      "id": "GYN-ORGAN",
+      "source_id": "FLOWER-GYNOST",
+      "locator": "Figure 2, organ legend and scale",
+      "nearby_text": "ca: carpel; pe: petal; se: sepal; st: stamen",
+      "interpretation": "图注分别提供心皮、花瓣、萼片与雄蕊图层的指示，同时保留图中比例尺。"
+    },
+    {
+      "id": "TACH-STAGE",
+      "source_id": "FLOWER-PEERJ-PMC",
+      "locator": "Materials and Methods, tissue and stage records",
+      "nearby_text": "Flower buds at different developmental stages",
+      "interpretation": "独立原研究保留有来源的花芽阶段观察支持。"
+    },
+    {
+      "id": "TACH-ORIENTATION",
+      "source_id": "FLOWER-PEERJ-PMC",
+      "locator": "Figure 2, floral ontogeny of Tachigali paratyensis",
+      "nearby_text": "Inflorescence axis at the top of the images",
+      "interpretation": "图谱明确空间方向，图注逐面板说明生长状态与器官位置。"
+    }
+  ]
+}

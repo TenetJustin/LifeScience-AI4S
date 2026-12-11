@@ -1,0 +1,39 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "demand_id": "DREQ-0666",
+  "status": "narrow_scope_for_independent_review",
+  "module": "individual_food_sample_nutrient_observation",
+  "inherited_candidate_disposition": "independent_data_type_candidate",
+  "observation_unit": "一次对可追溯食品样本或有明确来源的同一观测单位，在指定食品状态、分析物、计量单位及质量或体积基准上的直接定量观察",
+  "data_scope": {
+    "include": "直接实测的食品样本组成记录，分列来源、食品状态、单位与基准、定量状态和批次证据",
+    "exclude": "单一食品代码的代表性汇总、派生值、复合样本下未单独观测的构成件、仅出现于引文的研究、缺失或阈下记录中的伪精确数值",
+    "required_context": ["样本键", "来源与观测单位", "分析物", "实际食品状态", "计量单位", "质量或体积基准", "定量状态", "固定发行"]
+  },
+  "candidate_paths": ["A14.01.01", "E04.06.01.01"],
+  "neighbor_paths": ["A14.01.02", "E04.06.01.02"],
+  "recorded_releases": [
+    {
+      "id": "USDA-FDC-FOUNDATION-CSV",
+      "original_catalogue_label": "10/2026",
+      "documented_corrected_format_label": "October 2026 v2 (CSV)",
+      "alternate_public_catalogue_label": "October 2026 (CSV)",
+      "issue_corrected_date": "2026-11-19",
+      "separate_platform_release": ["16.0", "16.1"],
+      "role": "documents_individual_sample_observations",
+      "actual_rows_checked": false,
+      "original_uncorrected_filename_or_content_hash_verified": false
+    },
+    {
+      "id": "UK-COFID-2021",
+      "edition": "2021",
+      "publication_page_update": "2021-03-19",
+      "role": "food_code_reference_compilation_with_composites_and_mixed_provenance",
+      "actual_rows_checked": false
+    }
+  ],
+  "preserve": "复合样本本身可以被直接观测。组合样本的测量值只定位到该组合，不能给未分别测量的成员填值。食品参考表可能有实测依据，逐营养素数值角色必须有证。",
+  "pending": ["v2 原始文件与样本键的一致性", "逐行基准、实测/派生和缺失口径", "双轨科目的排他性和独立评定"],
+  "formal_admissions": 0,
+  "g2": "open"
+}

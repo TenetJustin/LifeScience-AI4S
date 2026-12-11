@@ -1,0 +1,137 @@
+{
+  "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "source_material": "official_publication_metadata_only",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "OPENALEX_SNAPSHOT",
+      "requested_url": "https://docs.openalex.org/download-all-data/openalex-snapshot",
+      "retrieved_utc": "2026-12-10T18:13:54.211258+00:00",
+      "http_status": 200,
+      "effective_url": "https://help.openalex.org/access/snapshot/",
+      "sha256": "783c11bf7ebc406615bef5edc4fa628794459ea8b4f6e2020abddcdb4fcc12d0",
+      "bytes": 55236,
+      "content_type": "text/html; charset=utf-8",
+      "locator": "https://help.openalex.org/access/snapshot/",
+      "observed_at": "发布者的 Snapshot 说明，根目录示例及实体分区",
+      "observed": {
+        "doi": null,
+        "version": null,
+        "type": "publisher_documentation",
+        "supports": "官方说明可分发快照组织为 works、authors 等多个实体。选取的是文档说明，未固定某一具体快照版次。"
+      }
+    },
+    {
+      "id": "KWG_SEED_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.28422698.v1",
+      "retrieved_utc": "2026-12-10T18:14:49.880610+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.28422698.v1",
+      "sha256": "89904927fe02a7ee39f94f31896936c92d5326f2ac9e6094b0881e7fb7b8f330",
+      "bytes": 8576,
+      "content_type": "application/json; charset=utf-8",
+      "locator": "https://doi.org/10.6084/m9.figshare.28422698.v1",
+      "observed_at": "DataCite 同 DOI 的类型和 version 字段",
+      "observed": {
+        "doi": "10.6084/m9.figshare.28422698.v1",
+        "resource_type": "Dataset",
+        "version": null,
+        "supports": "类型为 Dataset。结构化版本字段为空，应引用发布者登记的版本 1。"
+      }
+    },
+    {
+      "id": "KWG_SEED_FIGSHARE_META",
+      "requested_url": "https://api.figshare.com/v2/articles/28422698/versions/1",
+      "retrieved_utc": "2026-12-10T18:14:49.881502+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/28422698/versions/1",
+      "sha256": "c3b12e6730bbc5792112241e60ba1afc3843ad453986c3a777abb0b527ddc04c",
+      "bytes": 3649,
+      "content_type": "application/json",
+      "locator": "https://figshare.com/articles/dataset/KnowWhereGraph_Seed_Graph_Repository/28422698/1",
+      "observed_at": "Figshare v2 的指定版本条目元数据",
+      "observed": {
+        "doi": "10.6084/m9.figshare.28422698.v1",
+        "title": "KnowWhereGraph Seed Graph Repository",
+        "version": 1,
+        "published": "2025-02-14T22:23:49Z",
+        "metadata_only_record": false,
+        "supports": "发布者将此独立登记命名为 Seed Graph Repository。条目摘要介绍整体 KnowWhereGraph，不能据此确认线上图版本或种子库全部关系范围。"
+      }
+    },
+    {
+      "id": "KWG_NATIVE_ARTICLE",
+      "requested_url": "https://api.crossref.org/works/10.1609/aimag.v43i1.19120",
+      "retrieved_utc": "2026-12-10T18:14:49.882057+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1609/aimag.v43i1.19120",
+      "sha256": "e917d9f60fb541f10bac03688a7e8a7790f936012a110d9a833358eb24553545",
+      "bytes": 6343,
+      "content_type": "application/json",
+      "locator": "https://doi.org/10.1609/aimag.v43i1.19120",
+      "observed_at": "Crossref DOI 元数据的作者摘要",
+      "observed": {
+        "doi": "10.1609/aimag.v43i1.19120",
+        "published": "2022-03-31",
+        "type": "publisher_article",
+        "supports": "作者描述跨源人类与环境整合并支持地理查询。摘要没有固定待验自然科学关系的资产版本。"
+      }
+    },
+    {
+      "id": "OPENBIODIV_PRIMARY",
+      "requested_url": "https://api.crossref.org/works/10.3897/bdj.9.e67671",
+      "retrieved_utc": "2026-12-10T18:14:49.882728+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.3897/bdj.9.e67671",
+      "sha256": "e8b4f74b71b63fdd46cf6083460e46ef3bace9cd522bd78689e1154ae859f34c",
+      "bytes": 7515,
+      "content_type": "application/json",
+      "locator": "https://doi.org/10.3897/bdj.9.e67671",
+      "observed_at": "Crossref DOI 元数据的作者摘要",
+      "observed": {
+        "doi": "10.3897/bdj.9.e67671",
+        "published": "2021-09-24",
+        "type": "publisher_article",
+        "supports": "作者把 OpenBiodiv-LOD 描述为生物多样性事实图谱，整合文献提取事实与分类学骨干，应用在生物多样性信息学。论文说明一次新发布，摘要未固定具体发布版本号。"
+      }
+    },
+    {
+      "id": "OPENBIODIV_ONTOLOGY_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3980559.v1",
+      "retrieved_utc": "2026-12-10T18:14:49.884076+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.c.3980559.v1",
+      "sha256": "83e7b6f952c96f1300eca6dc04aed6246711c57274a3a4d0d827689a6cfa0d7a",
+      "bytes": 11863,
+      "content_type": "application/json; charset=utf-8",
+      "locator": "https://doi.org/10.6084/m9.figshare.c.3980559.v1",
+      "observed_at": "DataCite 此 DOI 的题名、类型及摘要",
+      "observed": {
+        "doi": "10.6084/m9.figshare.c.3980559.v1",
+        "title": "OpenBiodiv-O: ontology of the OpenBiodiv knowledge management system",
+        "resource_type": "Collection",
+        "version": null,
+        "supports": "版次化 DOI 定位独立本体资源集合，不作为科学图谱全量版本。"
+      }
+    },
+    {
+      "id": "OPENBIODIV_FAIRSHARING_DATACITE",
+      "requested_url": "https://api.datacite.org/dois/10.25504/fairsharing.fed2a5",
+      "retrieved_utc": "2026-12-10T18:14:49.884609+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.25504/fairsharing.fed2a5",
+      "sha256": "9599ec293c570a8f99cbbf26f17139a2803ffc4b0e285a2f6286209e0aacf337",
+      "bytes": 10357,
+      "content_type": "application/json; charset=utf-8",
+      "locator": "https://doi.org/10.25504/fairsharing.fed2a5",
+      "observed_at": "DataCite 此 DOI 的题名、类型及摘要",
+      "observed": {
+        "doi": "10.25504/fairsharing.fed2a5",
+        "title": "FAIRsharing record for: The Open Biodiversity Knowledge Management System",
+        "resource_type": "Dataset",
+        "version": null,
+        "supports": "虽登记为 Dataset，题名与摘要均自明为 FAIRsharing 目录登记。"
+      }
+    }
+  ]
+}

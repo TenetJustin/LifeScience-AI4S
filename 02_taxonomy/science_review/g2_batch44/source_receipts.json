@@ -1,0 +1,153 @@
+{
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "ESA_WORLDCOVER_RELEASE_GUIDE",
+      "requested_url": "https://esa-worldcover.org/en/data-access",
+      "retrieved_utc": "2026-12-10T22:54:13.520363+00:00",
+      "http_status": 200,
+      "effective_url": "https://esa-worldcover.org/en/data-access",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47499,
+      "sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc",
+      "locator": "ESA 官方 WorldCover 版本说明及跨版本分类算法差异",
+      "anchors": [
+        "WorldCover 2020 produced using v100",
+        "WorldCover 2021 produced using v200",
+        "different algorithm versions",
+        "changes in real land cover and changes due to the used algorithms"
+      ],
+      "observed": {
+        "role": "manufacturer_version_comparability_warning",
+        "products": {
+          "2020": "v100",
+          "2021": "v200"
+        },
+        "difference_can_include": [
+          "actual_land_cover_change",
+          "algorithm_change"
+        ]
+      }
+    },
+    {
+      "id": "ESA_WORLDCOVER_2020_V100_REGISTRY",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.5571936",
+      "retrieved_utc": "2026-12-10T22:54:13.521465+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.5571936",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 29625,
+      "sha256": "b6ae3c536ce135ca92e42d306b9a13ec26933e46d739c31ce335a4cadf1cba30",
+      "locator": "DataCite 固定 DOI、产品年份、版本与发行日期",
+      "anchors": [
+        "ESA WorldCover 10 m 2020 v100",
+        "10.5281/zenodo.5571936"
+      ],
+      "observed": {
+        "role": "classified_land_cover_product",
+        "doi": "10.5281/zenodo.5571936",
+        "edition": "v100",
+        "reference_year": 2020,
+        "issued": "2021-10-20"
+      }
+    },
+    {
+      "id": "ESA_WORLDCOVER_2021_V200_REGISTRY",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "retrieved_utc": "2026-12-10T22:54:13.522043+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 32112,
+      "sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276",
+      "locator": "DataCite 固定 DOI 及产品标识",
+      "anchors": [
+        "ESA WorldCover 10 m 2021 v200",
+        "10.5281/zenodo.7254221"
+      ],
+      "observed": {
+        "role": "classified_land_cover_product",
+        "doi": "10.5281/zenodo.7254221",
+        "edition": "v200",
+        "reference_year": 2021,
+        "issued": "2022-10-28"
+      }
+    },
+    {
+      "id": "FOREST_BIRD_CONFIGURATION_2018_PUBLISHER",
+      "requested_url": "https://www.nature.com/articles/s41598-018-35276-9",
+      "retrieved_utc": "2026-12-10T22:54:13.522602+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41598-018-35276-9?error=cookies_not_supported&code=4f14d1e2-487f-47ef-885b-e00d82028927",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 506367,
+      "sha256": "b6d6ca08403a27e64c0892389aee8bb9b6084c976691f10de7254987d7eed629",
+      "locator": "Scientific Reports 出版页题录与摘要的森林配置、鸟类目标及点计数来源",
+      "anchors": [
+        "Published: 20 November 2018",
+        "forest amount, forest configuration, and matrix quality",
+        "point counts",
+        "species richness, and species evenness"
+      ],
+      "observed": {
+        "role": "forest_configuration_and_observed_avian_outcome_association",
+        "doi": "10.1038/s41598-018-35276-9",
+        "issued": "2018-11-20",
+        "inputs": [
+          "field_bird_point_counts",
+          "landscape_structure_metrics"
+        ],
+        "outputs": [
+          "observational_landscape_associations"
+        ]
+      }
+    },
+    {
+      "id": "FOREST_BIRD_CONFIGURATION_2018_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1038/s41598-018-35276-9",
+      "retrieved_utc": "2026-12-10T22:54:13.523050+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1038/s41598-018-35276-9",
+      "content_type": "application/json",
+      "bytes": 38999,
+      "sha256": "62f3002a1af64dfb1aded0079c8960fb7583a6008941c580936bb0d137d4b2c2",
+      "locator": "Crossref 卷、篇号、出版 DOI 及作者摘要",
+      "anchors": [
+        "forest amount, forest configuration, and matrix quality",
+        "point counts"
+      ],
+      "observed": {
+        "doi": "10.1038/s41598-018-35276-9",
+        "issued": "2018-11-20",
+        "volume": "8",
+        "article": "17140"
+      }
+    },
+    {
+      "id": "FOREST_BIRD_OCCUPANCY_1999_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1046/j.1523-1739.1999.98059.x",
+      "retrieved_utc": "2026-12-10T22:54:13.524967+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1046/j.1523-1739.1999.98059.x",
+      "content_type": "application/json",
+      "bytes": 5360,
+      "sha256": "7fab57d423b13e01e15735dcf7b3770b8ebf635640ea1769b4ab397f7c3fe6b0",
+      "locator": "Crossref 正式卷期、印刷及在线日期，以及作者摘要的配置比较与占用问题",
+      "anchors": [
+        "relative influence of forest cover and configuration",
+        "metrics we used to quantify forest configuration",
+        "models"
+      ],
+      "observed": {
+        "role": "landscape_configuration_and_occupancy_association",
+        "doi": "10.1046/j.1523-1739.1999.98059.x",
+        "issued": "1999-08",
+        "online_record": "2001-12-24",
+        "volume": "13",
+        "issue": "4"
+      }
+    }
+  ],
+  "scope": "只保存官方发行、原文题录和摘要定位及版本对照。未下载遥感栅格、样点、坐标或观察记录。"
+}

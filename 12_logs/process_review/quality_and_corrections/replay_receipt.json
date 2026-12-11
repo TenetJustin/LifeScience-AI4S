@@ -1,0 +1,658 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "tasks": [
+    "15.07",
+    "15.08"
+  ],
+  "cases": [
+    {
+      "id": "quantity_semantics",
+      "event_kind": "observed_implementation_defect_fixed_in_candidate",
+      "facts": [
+        {
+          "source": "quantity_before",
+          "selector": [
+            "probes",
+            {
+              "case_id": "interval_only_without_context_is_not_inapplicable"
+            },
+            "observed_before_fix",
+            "optional_status"
+          ],
+          "observed": "not_applicable",
+          "passed": true
+        },
+        {
+          "source": "quantity_before",
+          "selector": [
+            "probes",
+            {
+              "case_id": "exact_verified_scalar_disagreement_without_extra_unit_labels"
+            },
+            "observed_before_fix",
+            "optional_status"
+          ],
+          "observed": "bounded_check_passed",
+          "passed": true
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "cases",
+            {
+              "case": "interval_only_without_context_is_not_inapplicable",
+              "profile": "release"
+            },
+            "observed_semantic"
+          ],
+          "observed": "pending",
+          "passed": true
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "cases",
+            {
+              "case": "exact_verified_scalar_disagreement_without_extra_unit_labels",
+              "profile": "release"
+            },
+            "observed_semantic"
+          ],
+          "observed": "blocked",
+          "passed": true
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "historical_cases_with_expected_diagnostic"
+          ],
+          "observed": 22,
+          "passed": true
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "passed"
+          ],
+          "observed": 80,
+          "passed": true
+        },
+        {
+          "source": "quantity_after",
+          "selector": [
+            "formal_unit_profile_approved"
+          ],
+          "observed": false,
+          "passed": true
+        },
+        {
+          "source": "quantity_standard_evidence",
+          "selector": [
+            "sources",
+            "SI-BIPM",
+            "edition"
+          ],
+          "observed": "SI Brochure 9th edition, V4.01 June 2026",
+          "passed": true
+        },
+        {
+          "source": "repair_register",
+          "selector": [
+            "repairs",
+            {
+              "id": "P14-R13"
+            },
+            "tasks"
+          ],
+          "observed": [
+            "14.13",
+            "14.21"
+          ],
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "quantity"
+      ],
+      "passed": true
+    },
+    {
+      "id": "classification_candidate_release",
+      "event_kind": "observed_implementation_defect_fixed_in_candidate",
+      "facts": [
+        {
+          "source": "profile_before",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "formal_classification_present"
+          ],
+          "observed": false,
+          "passed": true
+        },
+        {
+          "source": "profile_before",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "validator_error_codes_by_profile"
+          ],
+          "observed": {
+            "internal": [],
+            "release": []
+          },
+          "passed": true
+        },
+        {
+          "source": "profile_after",
+          "selector": [
+            "synthetic_candidate_with_evidence",
+            "validator_error_codes_by_profile"
+          ],
+          "observed": {
+            "internal": [],
+            "release": [
+              "classification_candidate_release"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "source": "profile_after",
+          "selector": [
+            "existing_classification_cases",
+            "passed"
+          ],
+          "observed": 17,
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "profile"
+      ],
+      "passed": true
+    },
+    {
+      "id": "catalogue_locator",
+      "event_kind": "observed_test_harness_error_fixed",
+      "facts": [
+        {
+          "source": "catalog_report",
+          "text_anchor": "首次运行中的树测试定位器只匹配了节点文本",
+          "passed": true
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "expand_two_hierarchy_levels_and_select_child"
+            },
+            "observations",
+            "records"
+          ],
+          "observed": [
+            "DEMO-WETLAND-2023",
+            "DEMO-WETLAND-2024"
+          ],
+          "passed": true
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "unresolved_evidence_and_relation_stay_unresolved"
+            },
+            "observations"
+          ],
+          "observed": {
+            "unresolved_pointer_has_explicit_message": true,
+            "unknown_relation_target_has_no_navigation": true
+          },
+          "passed": true
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "cases",
+            {
+              "case": "unsupported_import_preserves_previous_snapshot"
+            },
+            "observations",
+            "active_snapshot"
+          ],
+          "observed": "catalog-demo-1",
+          "passed": true
+        },
+        {
+          "source": "catalog_after",
+          "selector": [
+            "real_user_acceptance_sessions"
+          ],
+          "observed": 0,
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "catalogue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "geolifeclef_asset_scope",
+      "event_kind": "observed_research_boundary_conflict_with_candidate_revision",
+      "facts": [
+        {
+          "source": "gpt_initial_stress",
+          "text_anchor": "P03-18,GeoLifeCLEF,A06.03.03,E02.02.01.03",
+          "passed": true
+        },
+        {
+          "source": "m1_source",
+          "selector": [
+            "sources",
+            {
+              "id": "M1-GEO"
+            },
+            "status"
+          ],
+          "observed": "locator_verified",
+          "passed": true
+        },
+        {
+          "source": "m1_source",
+          "selector": [
+            "sources",
+            {
+              "id": "M1-GEO"
+            },
+            "version"
+          ],
+          "observed": "GeoLifeCLEF 2024",
+          "passed": true
+        },
+        {
+          "source": "m1_stress",
+          "selector": [
+            "cases",
+            {
+              "case_id": "P03-18"
+            },
+            "m1",
+            "primary_a"
+          ],
+          "observed": "A10.04.02",
+          "passed": true
+        },
+        {
+          "source": "m1_stress",
+          "selector": [
+            "cases",
+            {
+              "case_id": "P03-18"
+            },
+            "m1",
+            "primary_e"
+          ],
+          "observed": "E06.03.01.02",
+          "passed": true
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "dataset_license"
+          ],
+          "observed": null,
+          "passed": true
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "related_toolkit_license"
+          ],
+          "observed": "MIT",
+          "passed": true
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "competition_platform"
+          ],
+          "observed": "Kaggle 竞赛数据清单匿名 GET 返回 401",
+          "passed": true
+        },
+        {
+          "source": "geolife_review",
+          "selector": [
+            "cases",
+            "P03-18",
+            "standalone_occurrence_release"
+          ],
+          "observed": null,
+          "passed": true
+        },
+        {
+          "source": "geolife_checked",
+          "selector": [
+            "checks",
+            "organiser_reference_and_actual_filenames_distinguished"
+          ],
+          "observed": true,
+          "passed": true
+        },
+        {
+          "source": "topology",
+          "selector": [
+            "history_linkage",
+            "formal_migration_accepted"
+          ],
+          "observed": false,
+          "passed": true
+        },
+        {
+          "source": "m1_rules",
+          "selector": [
+            "rules",
+            {
+              "id": "M1-R03"
+            },
+            "label"
+          ],
+          "observed": "独立评测与科学数据",
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "geolifeclef",
+        "topology"
+      ],
+      "passed": true
+    },
+    {
+      "id": "four_chamber_historical_version",
+      "event_kind": "documentary_identity_blocker_retained",
+      "facts": [
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "record_doi"
+          ],
+          "observed": "10.5281/zenodo.3890034",
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "version"
+          ],
+          "observed": null,
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "revision"
+          ],
+          "observed": 2,
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "historical_label_binding_confirmed"
+          ],
+          "observed": false,
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "primary_a"
+          ],
+          "observed": null,
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "original_scientific_asset",
+            "primary_e"
+          ],
+          "observed": null,
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "derived_software",
+            "relation_to_original"
+          ],
+          "observed": "IsDerivedFrom",
+          "passed": true
+        },
+        {
+          "source": "cardiac_review",
+          "selector": [
+            "archive_digest_calculated"
+          ],
+          "observed": false,
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "cardiac_version"
+      ],
+      "passed": true
+    },
+    {
+      "id": "release_and_use_controls",
+      "event_kind": "synthetic_controls_exercised",
+      "facts": [
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "same_id_changed_content",
+            "status"
+          ],
+          "observed": "mutated_release_identity",
+          "passed": true
+        },
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "stale_current_pointer",
+            "status"
+          ],
+          "observed": "stale_base_release",
+          "passed": true
+        },
+        {
+          "source": "release",
+          "selector": [
+            "cases",
+            "add_remove_replace",
+            "file_verification"
+          ],
+          "observed": "pending_release_scoped_fixity",
+          "passed": true
+        },
+        {
+          "source": "release",
+          "selector": [
+            "real_asset_files_read"
+          ],
+          "observed": 0,
+          "passed": true
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "cases",
+            {
+              "case": "credentials_and_dua_do_not_authorize_raw_redistribution"
+            },
+            "rights_state"
+          ],
+          "observed": "pending_exact_action_decision",
+          "passed": true
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "cases",
+            {
+              "case": "explicit_redistribution_denial_cannot_be_eclipsed_by_access"
+            },
+            "status"
+          ],
+          "observed": "blocked",
+          "passed": true
+        },
+        {
+          "source": "permission",
+          "selector": [
+            "actual_access_or_authorization_changes"
+          ],
+          "observed": 0,
+          "passed": true
+        }
+      ],
+      "replay_ids": [
+        "release",
+        "permission"
+      ],
+      "passed": true
+    }
+  ],
+  "replays": [
+    {
+      "id": "quantity",
+      "script": "11_validation/audit_reports/quantity_semantic_recheck_next/verify.py",
+      "script_sha256": "d5716daea0be1847cb0e933b42b35fe3a5320c5cb91591217a835a623bb128d0",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "afc2c787da040315cfada27b737bb6ecc6c5fbad763dd901e591ded45b56332a",
+      "fixed_receipt_sha256": "afc2c787da040315cfada27b737bb6ecc6c5fbad763dd901e591ded45b56332a",
+      "passed": true
+    },
+    {
+      "id": "profile",
+      "script": "01_research/phase_07a/m1/field_dictionary_update/recheck_profiles.py",
+      "script_sha256": "055631dcf9ce74eaab89685dc49cde10d125ed356d3008cb479f2b7e4c2927c2",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "b2c59f34611b73c4ab716e1d6917d9c74f74cbebfb9f998ac2a27e37250a242c",
+      "fixed_receipt_sha256": "b2c59f34611b73c4ab716e1d6917d9c74f74cbebfb9f998ac2a27e37250a242c",
+      "passed": true
+    },
+    {
+      "id": "catalogue",
+      "script": "11_validation/audit_reports/dataset_catalog_prototype_next/verify_ui.py",
+      "script_sha256": "c0d7f540109b6821e2a666fc2c501f2d0d774e226ce9a220685159e28bd78e3a",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "f89502dbd8de8b7e06ff415f67e4889faf22973d5dea48739458ee876c0842ee",
+      "fixed_receipt_sha256": "f89502dbd8de8b7e06ff415f67e4889faf22973d5dea48739458ee876c0842ee",
+      "passed": true
+    },
+    {
+      "id": "topology",
+      "script": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "script_sha256": "23f3b800a446d608457d8049a7dac87caa1e8c4308e264016a9e0c566d25fb8b",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee",
+      "fixed_receipt_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee",
+      "passed": true
+    },
+    {
+      "id": "geolifeclef",
+      "script": "11_validation/audit_reports/g2_asset_identity_batch11/verify.py",
+      "script_sha256": "19d7c00b3a2b9dd40fc3edebb4a159514f5e1ec93a677171effcd77fbd1eae29",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "5928fead7724f7c8d32325eacea53b52d2a039d70e7e8f521ed3dbe8fa478fe6",
+      "fixed_receipt_sha256": "5928fead7724f7c8d32325eacea53b52d2a039d70e7e8f521ed3dbe8fa478fe6",
+      "passed": true
+    },
+    {
+      "id": "cardiac_version",
+      "script": "11_validation/audit_reports/g2_asset_identity_batch13/verify.py",
+      "script_sha256": "54f8ecf82cb46ab3dc813a172b09c355c58c030be042d2ca3366c7679f4a135d",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "35b19047c6276c3ef50c4ac734e5b95b23e527b9f051342432ec87447f369580",
+      "fixed_receipt_sha256": "35b19047c6276c3ef50c4ac734e5b95b23e527b9f051342432ec87447f369580",
+      "passed": true
+    },
+    {
+      "id": "release",
+      "script": "11_validation/audit_reports/release_delta_design_next/verify.py",
+      "script_sha256": "deb44c60abd20058f7fe243eddf96a6aa8f58b36a73aa3bd9ded84cb72ef3595",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "3180a4dfc7189df1309fbebfc64764cceea47c5cf92a33e31815bf5e28888992",
+      "fixed_receipt_sha256": "3180a4dfc7189df1309fbebfc64764cceea47c5cf92a33e31815bf5e28888992",
+      "passed": true
+    },
+    {
+      "id": "permission",
+      "script": "11_validation/audit_reports/access_governance_design_next/verify.py",
+      "script_sha256": "3ec25d44cf603fe8dc48036d2fe5f322c51ce01a23bffd32c96ede56a333122c",
+      "returncode": 0,
+      "fixed_receipt_matches": true,
+      "actual_sha256": "124979d4623b64413d48ce1dd76180a6e0b0b304e7a5fc0121db22a954c9169d",
+      "fixed_receipt_sha256": "124979d4623b64413d48ce1dd76180a6e0b0b304e7a5fc0121db22a954c9169d",
+      "passed": true
+    }
+  ],
+  "fixed_source_sha256_by_path": {
+    "11_validation/audit_reports/quantity_semantic_recheck_next/initial_observations.json": "7982a34fdab31971169806cd99f7e66a13cd658823eb81cc426458ecf24dcc5b",
+    "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json": "afc2c787da040315cfada27b737bb6ecc6c5fbad763dd901e591ded45b56332a",
+    "11_validation/audit_reports/field_schema_audit_next/source_receipts.json": "6dcaab703780dc075aa40ed98dae3a99f87837fb89d2bd0113069f6d5b14e0b9",
+    "01_research/phase_07a/m1/field_dictionary_update/profile_recheck.json": "9b7f0046f4952386053358de5bcb781b3928c3f9499652d72f3826757fdadf62",
+    "01_research/phase_07a/m1/field_dictionary_update/profile_guard_recheck.json": "b2c59f34611b73c4ab716e1d6917d9c74f74cbebfb9f998ac2a27e37250a242c",
+    "11_validation/audit_reports/dataset_catalog_prototype_next/README.md": "7c6d27fdb30a1c9b144801641dda4a71b03738477bb94071a37711b84e1643ba",
+    "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json": "f89502dbd8de8b7e06ff415f67e4889faf22973d5dea48739458ee876c0842ee",
+    "07_evidence/phase_03/gpt_v1.0/stress_cases_29.csv": "e0403ceb1bd618f531b568c6136bd77af0fa77a8da6db06268217074028784fd",
+    "02_taxonomy/m1/stress_review.json": "9c404c49ac57a20cdc8df0d2e528be79b8cfc2fda22ca798b8dc39e9423393af",
+    "07_evidence/m1/source_observations.json": "31c6a017de449a95b8e760aa3be3c4cf7d96961d413da7f4b99f0724a1d52b1b",
+    "02_taxonomy/m1/cross_domain_rules.json": "25eb602135b2e3480f26552e7bd9706eeb92cf42bce80f002240f0b4b515e7d1",
+    "11_validation/audit_reports/g2_asset_identity_batch11/review.json": "53c2500a2ef16c483aa524b683d132d3ff7591f51eedb926e857ad4ccab57a46",
+    "11_validation/audit_reports/g2_asset_identity_batch11/verification.json": "5928fead7724f7c8d32325eacea53b52d2a039d70e7e8f521ed3dbe8fa478fe6",
+    "11_validation/audit_reports/g2_asset_identity_batch13/review.json": "d6ad4476375e8a021c2166a90298747e6e3edaaceaaf755ae46ad2f6fd7b2bc2",
+    "11_validation/audit_reports/g2_asset_identity_batch13/verification.json": "35b19047c6276c3ef50c4ac734e5b95b23e527b9f051342432ec87447f369580",
+    "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee",
+    "11_validation/audit_reports/release_delta_design_next/verification.json": "3180a4dfc7189df1309fbebfc64764cceea47c5cf92a33e31815bf5e28888992",
+    "11_validation/audit_reports/access_governance_design_next/verification.json": "124979d4623b64413d48ce1dd76180a6e0b0b304e7a5fc0121db22a954c9169d",
+    "11_validation/audit_reports/repair_intake_next/repair_register.json": "31c2c53fa48a6d00d97a08e6f9942d343bc748ead74fcee1874f680f743f8874"
+  },
+  "cases_checked": 6,
+  "cases_passed": 6,
+  "evidence_assertions_checked": 45,
+  "evidence_assertions_passed": 45,
+  "replay_commands_checked": 8,
+  "replay_commands_passed": 8,
+  "time_baseline": {
+    "paired_manual_and_ai_timings_available": false,
+    "efficiency_improvement_percent": null,
+    "reason_zh": "缺少可按同一任务、范围、质检条件对照的人工与 AI 成对计时。复验用例数不提供效率分母。"
+  },
+  "scope_claims": {
+    "gates_approved_here": 0,
+    "real_user_sessions_conducted_here": 0,
+    "new_scientific_payloads_accessed_here": 0
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "task": "14.18",
+  "fixed_commit": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "recommendation": "partial",
+  "g3": "open",
+  "g4": "open",
+  "pinned_inputs_sha256": {
+    "11_validation/audit_reports/rights_scope_independent_next/review.json": "361b2b212debfef32ab181440b9ef0331e586a3a65bd2433185c28cf1563974b",
+    "11_validation/audit_reports/dataset_identity_review_next/review.json": "fe6194c28cb312e9e70a1e1ef5baf42473eff28164ccb76f913c8af888c06a49",
+    "11_validation/audit_reports/g2_asset_identity_batch22/review.json": "b70f87175e3ef7f17197854ac2bff0c234c6115ef9996d86285cb09d6ce77d60",
+    "11_validation/asset_pilot_precheck_next/reference_review.json": "79536e28e3542f19416cae251e597481d77a7859516e0e95d239d27d59c831d2",
+    "11_validation/asset_pilot_precheck_next/check_result.json": "ac61672ea0ebf479d3d5f66fc068cd64f401ec9c647f2027c8e9cc10d6cacc39",
+    "11_validation/audit_reports/rights_scope_independent_next/source_receipts.json": "c4ed858ae4cb005b978c83065a121633e53f90b0aa6b7ac437542ff7aba1a55f",
+    "11_validation/asset_pilot_precheck_next/source_receipts.json": "3d093fa1a11f6f2a001645c02d5df55e272a3196e47860293e1027802fcbbd74",
+    "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json": "20278ae2aa1c39faca3d4f543aa9832dd284e2389395ecc0464b461a21c207e5",
+    "10_prototype/dataset_catalog/catalog-core.mjs": "62a231229a136f6903ac3d29dfb827533efe02daa608c1e2b1ce263a912bd4d1",
+    "10_prototype/dataset_catalog/catalog.fixture.json": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c"
+  },
+  "public_metadata_cases": [
+    {
+      "id": "META-WORLDCOVER-MAP-AS-TRUTH",
+      "release": "10.5281/zenodo.7254221",
+      "state": "blocked_role_mismatch",
+      "evidenced_publication_role": "classification_model_prediction",
+      "checked_fields": [
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/WORLDCOVER/version_doi",
+          "value": "10.5281/zenodo.7254221"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/WORLDCOVER/map_head_status",
+          "value": 200
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/WORLDCOVER/underlying_validation_reference_license_verified",
+          "value": false
+        },
+        {
+          "source_path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/worldcover/components/0/role",
+          "value": "model_classification"
+        },
+        {
+          "source_path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/worldcover/release_dois/v100/doi",
+          "value": "10.5281/zenodo.5571936"
+        }
+      ],
+      "scope": "documentary_preflight_only",
+      "permission_granted": false
+    },
+    {
+      "id": "META-WORLDCOVER-WEAK-LABEL-REVIEW",
+      "release": "10.5281/zenodo.7254221",
+      "state": "pending_evidence",
+      "evidenced_publication_role": "classification_model_prediction",
+      "checked_fields": [
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/WORLDCOVER/publisher_current_license",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/WORLDCOVER/same_tile_input_quality_head_status",
+          "value": 404
+        },
+        {
+          "source_path": "11_validation/asset_pilot_precheck_next/check_result.json",
+          "pointer": "/eligible_for_review",
+          "value": false
+        },
+        {
+          "source_path": "11_validation/asset_pilot_precheck_next/check_result.json",
+          "pointer": "/checks/no_training_leakage",
+          "value": false
+        },
+        {
+          "source_path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+          "pointer": "/candidate/label_provenance/training_disjoint_confirmed",
+          "value": null
+        }
+      ],
+      "scope": "documentary_preflight_only",
+      "permission_granted": false
+    },
+    {
+      "id": "META-NEON-PRIOR-COPY-LICENSE",
+      "release": "10.48443/9g4s-hq52",
+      "state": "blocked_licence_scope_assumption",
+      "evidenced_publication_role": "ecological_observational_catalogue",
+      "checked_fields": [
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/NEON/version_doi",
+          "value": "10.48443/9g4s-hq52"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/NEON/publisher_current_license",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/NEON/datacite_other_assertion",
+          "value": "CC0-1.0"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/NEON/individual_acquisition_evidence",
+          "value": null
+        },
+        {
+          "source_path": "11_validation/audit_reports/dataset_identity_review_next/review.json",
+          "pointer": "/neon/title",
+          "value": "Plant presence and percent cover"
+        }
+      ],
+      "scope": "documentary_preflight_only",
+      "permission_granted": false
+    },
+    {
+      "id": "META-FIGSHARE-SCRIPT-SCOPE",
+      "release": "10.6084/m9.figshare.22951232.v1",
+      "state": "pending_evidence",
+      "evidenced_publication_role": "companion_script",
+      "checked_fields": [
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/FIGSHARE/version_doi",
+          "value": "10.6084/m9.figshare.22951232.v1"
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/FIGSHARE/publisher_current_license",
+          "value": null
+        },
+        {
+          "source_path": "11_validation/audit_reports/rights_scope_independent_next/review.json",
+          "pointer": "/cases/FIGSHARE/component_license_confirmed",
+          "value": false
+        }
+      ],
+      "scope": "documentary_preflight_only",
+      "permission_granted": false
+    },
+    {
+      "id": "META-BIOTIME-EXACT-EDITION",
+      "release": "10.5281/zenodo.15222193",
+      "state": "pending_evidence",
+      "evidenced_publication_role": "assembled_ecological_observation_estimates",
+      "checked_fields": [
+        {
+          "source_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/biotime/archive_doi",
+          "value": "10.5281/zenodo.15222193"
+        },
+        {
+          "source_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/biotime/archive_public_version",
+          "value": "v4"
+        },
+        {
+          "source_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/biotime/archive_structured_version",
+          "value": null
+        },
+        {
+          "source_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/biotime/underlying_reference_access_or_licences_cleared",
+          "value": false
+        },
+        {
+          "source_path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/biotime/cross_sample_comparability_checked",
+          "value": false
+        }
+      ],
+      "scope": "documentary_preflight_only",
+      "permission_granted": false
+    }
+  ],
+  "public_metadata_state_counts": {
+    "blocked_licence_scope_assumption": 1,
+    "blocked_role_mismatch": 1,
+    "pending_evidence": 3
+  },
+  "catalogue_actual_module_output": {
+    "synthetic": true,
+    "row_count": 7,
+    "results": {
+      "A": {
+        "exact_v2": [
+          {
+            "id": "DEMO-WETLAND-2024",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2024-demo.2"
+          }
+        ],
+        "exact_v1": [
+          {
+            "id": "DEMO-WETLAND-2023",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2023-demo.1"
+          }
+        ],
+        "absent_edition": [],
+        "real_doi_not_in_catalogue": []
+      },
+      "E": {
+        "exact_v2": [
+          {
+            "id": "DEMO-WETLAND-2024",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2024-demo.2"
+          }
+        ],
+        "exact_v1": [
+          {
+            "id": "DEMO-WETLAND-2023",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2023-demo.1"
+          }
+        ],
+        "absent_edition": [],
+        "real_doi_not_in_catalogue": []
+      },
+      "metadata": {
+        "exact_v2": [
+          {
+            "id": "DEMO-WETLAND-2024",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2024-demo.2"
+          }
+        ],
+        "exact_v1": [
+          {
+            "id": "DEMO-WETLAND-2023",
+            "asset_id": "DEMO-WETLAND",
+            "release": "2023-demo.1"
+          }
+        ],
+        "absent_edition": [],
+        "real_doi_not_in_catalogue": []
+      }
+    }
+  },
+  "synthetic_filter_cases": [
+    {
+      "id": "SYN-OBSERVED-SEPARATE-SPLITS",
+      "decision": "review_ready_synthetic_only",
+      "flags": [],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-WRONG-RELEASE",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "selected_release_differs_from_catalogue"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-RIGHTS-FOR-OTHER-PURPOSE",
+      "decision": "pending_synthetic",
+      "flags": [
+        "training_rights_need_review"
+      ],
+      "permission_scope_status": "needs_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-WITHDRAWAL-RESTRICTS-TRAINING",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "training_rights_blocked"
+      ],
+      "permission_scope_status": "blocked",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-NO-PURPOSE-EVIDENCE",
+      "decision": "pending_synthetic",
+      "flags": [
+        "training_rights_need_review"
+      ],
+      "permission_scope_status": "needs_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-PREDICTION-AS-INDEPENDENT-OBSERVATION",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "requested_observation_role_mismatch"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-UNVERIFIED-LABEL-ROLE",
+      "decision": "pending_synthetic",
+      "flags": [
+        "label_role_not_evidenced"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-REUSED-SITE-FAMILY",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "same_observation_group_across_splits"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-REUSED-OBSERVATION-BYTES",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "identical_observation_content_across_splits"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-FIT-USING-HELDOUT-SET",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "fitted_transform_used_non_training_records"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-UNRESOLVED-UPSTREAM-INVENTORY",
+      "decision": "pending_synthetic",
+      "flags": [
+        "prior_exposure_coverage_unresolved"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-MISSING-HELDOUT-SPLIT",
+      "decision": "pending_synthetic",
+      "flags": [
+        "required_partition_scope_unrepresented"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-LABEL-FROM-OTHER-RELEASE",
+      "decision": "blocked_synthetic",
+      "flags": [
+        "label_scope_release_mismatch"
+      ],
+      "permission_scope_status": "ready_for_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    },
+    {
+      "id": "SYN-CITATION-LICENSE-FROM-OTHER-COMPONENT",
+      "decision": "pending_synthetic",
+      "flags": [
+        "training_rights_need_review"
+      ],
+      "permission_scope_status": "needs_review",
+      "leakage_claim": false,
+      "real_permission_granted": false
+    }
+  ],
+  "synthetic_state_counts": {
+    "blocked_synthetic": 7,
+    "pending_synthetic": 6,
+    "review_ready_synthetic_only": 1
+  },
+  "inherited_replays": [
+    {
+      "path": "11_validation/audit_reports/rights_scope_independent_next/verify.py",
+      "option": null,
+      "matches_receipt": "11_validation/audit_reports/rights_scope_independent_next/verification.json",
+      "stdout_sha256": "58adb62b9f857542ecef34ff80b0cb69661b7eb09175a4fd2186301fb96edaa1"
+    },
+    {
+      "path": "11_validation/audit_reports/compliance_checklist_next/verify.py",
+      "option": null,
+      "matches_receipt": "11_validation/audit_reports/compliance_checklist_next/verification.json",
+      "stdout_sha256": "10940988a184788293e71bfa21ddcac8d2a2a98e40225ceb22303655b952f4a5"
+    },
+    {
+      "path": "11_validation/asset_pilot_precheck_next/check_reference.py",
+      "option": null,
+      "matches_receipt": "11_validation/asset_pilot_precheck_next/check_result.json",
+      "stdout_sha256": "ac61672ea0ebf479d3d5f66fc068cd64f401ec9c647f2027c8e9cc10d6cacc39"
+    },
+    {
+      "path": "11_validation/audit_reports/ai_leakage_research_next/verify.py",
+      "option": null,
+      "matches_receipt": "11_validation/audit_reports/ai_leakage_research_next/verification.json",
+      "stdout_sha256": "c4749255d9b23d05576060b32c820d495f454f4bfdf464a6a95bf312c27862f0"
+    },
+    {
+      "path": "11_validation/audit_reports/ai_ready_workflow_next/verify.py",
+      "option": null,
+      "matches_receipt": "11_validation/audit_reports/ai_ready_workflow_next/verification.json",
+      "stdout_sha256": "0d665c8843725893536bfd467bb8098737d3722c8cb6434141c198285add6c4d"
+    },
+    {
+      "path": "11_validation/asset_pilot_precheck_next/check_reference.py",
+      "option": "--self-test",
+      "matches_receipt": "11_validation/asset_pilot_precheck_next/test_result.json",
+      "stdout_sha256": "0e4c7a0a8ec2074d21127414540fc9cd5e8cc12357d35c2cf49210e9aa1decec"
+    }
+  ],
+  "real_permission_grants": 0,
+  "real_payloads_retrieved": 0,
+  "real_user_sessions": 0,
+  "real_training_runs": 0,
+  "real_heldout_split_population": null,
+  "formal_eligible_selection_rate": null,
+  "formal_selection_state": "not_measured_no_frozen_lawful_real_test_set"
+}

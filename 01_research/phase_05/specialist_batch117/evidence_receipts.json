@@ -1,0 +1,89 @@
+{
+  "baseline": "cdf9c8bc75c4097ffa8ed8006f4ef73cc32f549e",
+  "sources": [
+    {
+      "source_id": "UN-NQAF-2019",
+      "url": "https://unstats.un.org/unsd/methodology/dataquality/references/1902216-UNNQAFManual-WEB.pdf",
+      "retrieved_at": "2026-12-11T09:26:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://unstats.un.org/unsd/methodology/dataquality/references/1902216-UNNQAFManual-WEB.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1767647,
+      "sha256": "9ad3ef6ee613d69dc47263863cb4d0220e3c320bdfb6e5b8f757b6217efd9345",
+      "publisher": "United Nations Statistics Division",
+      "edition": "United Nations National Quality Assurance Frameworks Manual for Official Statistics，2019正式版；独立发行日未核",
+      "publication_date": null
+    },
+    {
+      "source_id": "CENSUS-OPERATIONS-REGISTRY",
+      "url": "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/evaluate/eae.html",
+      "retrieved_at": "2026-12-11T09:27:14+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/evaluate/eae.html",
+      "content_type": "text/html",
+      "bytes": 413097,
+      "sha256": "5be0a7b664e9359b5f7ed73a6705e18704635f181b315fbdd92ae96f597cf08e",
+      "publisher": "U.S. Census Bureau",
+      "edition": "2020 Census Evaluations and Experiments 发布目录；页脚最后修订 2026-08-11，独立首发日未核",
+      "publication_date": null,
+      "revision_date": "2026-08-11"
+    },
+    {
+      "source_id": "CENSUS-PES-RELEASE",
+      "url": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+      "retrieved_at": "2026-12-11T09:27:14+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+      "content_type": "text/html",
+      "bytes": 357648,
+      "sha256": "092d58c692c62d3a8eefde001fdfd6281eff3672f5b26c560a582f43967cfef8",
+      "publisher": "U.S. Census Bureau",
+      "edition": "2020 Census 覆盖质量正式发布，2022-03-10",
+      "publication_date": "2022-03-10"
+    },
+    {
+      "source_id": "CENSUS-OUTPUT-COMPARISON",
+      "url": "https://www.census.gov/programs-surveys/decennial-census/about/coverage-measurement/similarities-differences-da-pes.html",
+      "retrieved_at": "2026-12-11T09:26:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.census.gov/programs-surveys/decennial-census/about/coverage-measurement/similarities-differences-da-pes.html",
+      "content_type": "text/html",
+      "bytes": 353831,
+      "sha256": "b75e8e6f864ba747949cf02493def335edbcc41b46f601ffdb2e5cfad25f7abe",
+      "publisher": "U.S. Census Bureau",
+      "edition": "2020 Demographic Analysis and Post-Enumeration Survey 发布口径对照；页脚最后修订 2022-03-02，独立首发日未核",
+      "publication_date": null,
+      "revision_date": "2022-03-02"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B117-UN-LEVELS",
+      "source_id": "UN-NQAF-2019",
+      "locator": "PDF 第 25 页 / UN NQAF 质量层次",
+      "nearby_text": "Level C: Managing statistical processes / Level D: Managing statistical outputs",
+      "interpretation": "正式统计框架将过程和产出规定为不同评价层。"
+    },
+    {
+      "id": "B117-CENSUS-OPERATIONS",
+      "source_id": "CENSUS-OPERATIONS-REGISTRY",
+      "locator": "2020 Census / Evaluations and Experiments / 目录说明",
+      "nearby_text": "operational assessments",
+      "interpretation": "同一宏观项目正式目录有针对普查过程的独立评价档案。"
+    },
+    {
+      "id": "B117-CENSUS-OUTPUT",
+      "source_id": "CENSUS-PES-RELEASE",
+      "locator": "2022-03-10 正式发布 / 覆盖质量主题",
+      "nearby_text": "March 10, 2022 / Coverage estimates from the PES",
+      "interpretation": "真实发布具有单独的覆盖质量估计题录及日期。"
+    },
+    {
+      "id": "B117-CENSUS-INDEPENDENT",
+      "source_id": "CENSUS-OUTPUT-COMPARISON",
+      "locator": "Differences / 独立性及覆盖结果定义",
+      "nearby_text": "conducted independently of the census / Net coverage error.",
+      "interpretation": "质量报告定义独立性和覆盖误差语义；不从过程评价替代。"
+    }
+  ]
+}

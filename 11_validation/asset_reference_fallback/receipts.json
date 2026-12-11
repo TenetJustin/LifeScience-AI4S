@@ -1,0 +1,288 @@
+{
+  "scope": "public_documentation_and_metadata_only",
+  "target_bbox_crs84": [
+    6,
+    0,
+    9,
+    3
+  ],
+  "inspection_window_bbox_crs84": [
+    6.45,
+    0,
+    6.85,
+    0.45
+  ],
+  "sources": {
+    "REF-01": {
+      "method": "GET",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf",
+      "retrieved_at": "2026-12-11T00:11:23+08:00",
+      "status": 200,
+      "final_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf",
+      "media_type": "application/pdf",
+      "bytes": 4102952,
+      "sha256": "4301a3d95260d88bd4315f43ccf2a12ef74ad391109b9f36e22b6e51d8490107"
+    },
+    "REF-02": {
+      "method": "GET",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory",
+      "retrieved_at": "2026-12-11T00:11:24+08:00",
+      "status": 200,
+      "final_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory",
+      "media_type": "text/html",
+      "bytes": 105145,
+      "sha256": "82307ebf99220c5500fb8ac223201c3efe3fe8fb5e4fd4b0114d5c8aea7953b7"
+    },
+    "REF-03": {
+      "method": "GET",
+      "url": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_YearlyHistory.json",
+      "retrieved_at": "2026-12-11T00:11:25+08:00",
+      "status": 200,
+      "final_url": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_YearlyHistory.json",
+      "media_type": "text/plain",
+      "bytes": 6486,
+      "sha256": "973515e538236e526113ddd2ea361182fbece1ae17e31aae3f6550eef1da37b1",
+      "collection_id": "JRC/GSW1_4/YearlyHistory",
+      "collection_extent": {
+        "spatial": {
+          "bbox": [
+            [
+              -180,
+              -59,
+              180,
+              78
+            ]
+          ]
+        },
+        "temporal": {
+          "interval": [
+            [
+              "1984-03-16T00:00:00Z",
+              "2022-01-01T00:00:00Z"
+            ]
+          ]
+        }
+      },
+      "license_field": "proprietary",
+      "license_terms": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory#terms-of-use",
+      "band": {
+        "description": "Classification of the seasonality of water throughout the year.",
+        "gee:classes": [
+          {
+            "color": "cccccc",
+            "description": "No data",
+            "value": 0
+          },
+          {
+            "color": "ffffff",
+            "description": "Not water",
+            "value": 1
+          },
+          {
+            "color": "99d9ea",
+            "description": "Seasonal water",
+            "value": 2
+          },
+          {
+            "color": "0000ff",
+            "description": "Permanent water",
+            "value": 3
+          }
+        ],
+        "name": "waterClass",
+        "gsd": [
+          30
+        ]
+      }
+    },
+    "REF-04": {
+      "method": "GET",
+      "url": "https://storage.googleapis.com/global-surface-water/downloads_ancillary/DataUsersGuidev2021.pdf",
+      "retrieved_at": "2026-12-11T00:11:26+08:00",
+      "status": 200,
+      "final_url": "https://storage.googleapis.com/global-surface-water/downloads_ancillary/DataUsersGuidev2021.pdf",
+      "media_type": "application/pdf",
+      "bytes": 1367842,
+      "sha256": "b6fcfc9a178b5e2f945f2138352c1f4228f352cccd45b468f5c9b924825b63d7"
+    },
+    "REF-05": {
+      "method": "GET",
+      "url": "https://global-surface-water.appspot.com/download",
+      "retrieved_at": "2026-12-11T00:11:26+08:00",
+      "status": 200,
+      "final_url": "https://global-surface-water.appspot.com/download",
+      "media_type": "text/html",
+      "bytes": 85949,
+      "sha256": "3eb4755a7dd376f93a58868c88ef7ef48aa8e73fc5d54a6e2528614b8c8bfc20"
+    },
+    "REF-06": {
+      "method": "GET",
+      "url": "https://earthengine.googleapis.com/v1/projects/earthengine-public/assets/JRC/GSW1_4/YearlyHistory/2021",
+      "retrieved_at": "2026-12-11T00:11:27+08:00",
+      "status": 401,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    "REF-07": {
+      "method": "GET",
+      "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr",
+      "retrieved_at": "2026-12-11T00:11:27+08:00",
+      "status": 200,
+      "final_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr",
+      "media_type": "application/json",
+      "bytes": 2051,
+      "sha256": "1919a77607f628950801f5022114751d2c633ba7fe73989033edb3f15246d495",
+      "collection_id": "landsat-c2l2-sr",
+      "linked_policy": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/Landsat_Data_Policy.pdf"
+    },
+    "REF-08": {
+      "method": "GET",
+      "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items?bbox=6.45,0,6.85,0.45&datetime=2021-01-01T00:00:00Z/2021-12-31T23:59:59Z&sortby=properties.eo:cloud_cover&limit=3",
+      "retrieved_at": "2026-12-11T00:11:28+08:00",
+      "status": 200,
+      "final_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items?bbox=6.45,0,6.85,0.45&datetime=2021-01-01T00:00:00Z/2021-12-31T23:59:59Z&sortby=properties.eo:cloud_cover&limit=3",
+      "media_type": "application/geo+json",
+      "bytes": 72280,
+      "sha256": "d574ed9bf6ad6acf25d5c8a1528d1128cd8ff6c53f6ed69686c5cc8aa8b3c0cf",
+      "matched_items": 23,
+      "returned_items": 3,
+      "scenes": [
+        {
+          "item_id": "LC08_L2SP_188060_20210202_20210303_02_T1_SR",
+          "item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC08_L2SP_188060_20210202_20210303_02_T1_SR",
+          "acquired": "2021-02-02T09:46:31.085129Z",
+          "platform": "LANDSAT_8",
+          "tier": "T1",
+          "cloud_cover_percent_full_scene": 8.41,
+          "bbox": [
+            5.505544391220865,
+            -1.0463077620414036,
+            7.50736316086184,
+            1.0417722310587714
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  5.873749995332396,
+                  1.0417722310587714
+                ],
+                [
+                  5.505544391220865,
+                  -0.6929910382796348
+                ],
+                [
+                  7.139045323263595,
+                  -1.0463077620414036
+                ],
+                [
+                  7.50736316086184,
+                  0.6916114242127707
+                ],
+                [
+                  5.873749995332396,
+                  1.0417722310587714
+                ]
+              ]
+            ]
+          },
+          "all_four_window_corners_inside": true
+        },
+        {
+          "item_id": "LC08_L2SP_188060_20210813_20210819_02_T1_SR",
+          "item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC08_L2SP_188060_20210813_20210819_02_T1_SR",
+          "acquired": "2021-08-13T09:46:31.675529Z",
+          "platform": "LANDSAT_8",
+          "tier": "T1",
+          "cloud_cover_percent_full_scene": 15.02,
+          "bbox": [
+            5.493703702886773,
+            -1.0463008196808696,
+            7.496312551127033,
+            1.0420319163186826
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  5.862441594886276,
+                  1.0420319163186826
+                ],
+                [
+                  5.493703702886773,
+                  -0.6924404044041447
+                ],
+                [
+                  7.127456693581074,
+                  -1.0463008196808696
+                ],
+                [
+                  7.496312551127033,
+                  0.6913365874145856
+                ],
+                [
+                  5.862441594886276,
+                  1.0420319163186826
+                ]
+              ]
+            ]
+          },
+          "all_four_window_corners_inside": true
+        },
+        {
+          "item_id": "LC08_L2SP_188060_20211117_20211125_02_T2_SR",
+          "item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC08_L2SP_188060_20211117_20211125_02_T2_SR",
+          "acquired": "2021-11-17T09:46:43.427393Z",
+          "platform": "LANDSAT_8",
+          "tier": "T2",
+          "cloud_cover_percent_full_scene": 15.02,
+          "bbox": [
+            5.506216687716751,
+            -1.0469863505665582,
+            7.50857625710812,
+            1.0413666547008817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  5.874692746074755,
+                  1.0413666547008817
+                ],
+                [
+                  5.506216687716751,
+                  -0.6936688163468993
+                ],
+                [
+                  7.13971868343355,
+                  -1.0469863505665582
+                ],
+                [
+                  7.50857625710812,
+                  0.6909334919706914
+                ],
+                [
+                  5.874692746074755,
+                  1.0413666547008817
+                ]
+              ]
+            ]
+          },
+          "all_four_window_corners_inside": true
+        }
+      ]
+    },
+    "REF-09": {
+      "method": "GET",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/Landsat_Data_Policy.pdf",
+      "retrieved_at": "2026-12-11T00:11:28+08:00",
+      "status": 200,
+      "final_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/Landsat_Data_Policy.pdf",
+      "media_type": "application/pdf",
+      "bytes": 788161,
+      "sha256": "cc22bc73283a5b8b1182ddf1ee2e728adf632fcd70c594a38071142ae9ce315f"
+    }
+  }
+}

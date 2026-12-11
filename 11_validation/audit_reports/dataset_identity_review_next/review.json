@@ -1,0 +1,72 @@
+{
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "task": "14.12",
+  "scope": "three registered non-sensitive environmental and ecological asset families, six compared releases, public directory metadata and anonymous HEAD",
+  "recommended_task_status": "partial",
+  "historical_bindings_changed": false,
+  "audited_complete_catalog": false,
+  "g2": "open",
+  "g3": "open",
+  "existing_bindings": [
+    {"case_id": "P08A-09", "source": "01_research/gpt_independent_08a_11_12_14/pilot-cases.json", "historical_identifier": "10.5281/zenodo.7254221"},
+    {"case_id": "P08A-03", "source": "11_validation/asset_review_batch2/case_decisions.json", "historical_identifier": "10.48443/9g4s-hq52"},
+    {"case_id": "G2-B1-02", "source": "02_taxonomy/science_review/g2_batch1/adjudications.json", "identifier_source": "11_validation/audit_reports/g2_asset_identity_batch15/review.json", "historical_identifier": "10.5281/zenodo.6468938"}
+  ],
+  "worldcover": {
+    "case_id": "P08A-09",
+    "release_dois": {
+      "v100": {"doi": "10.5281/zenodo.5571936", "concept_doi": "10.5281/zenodo.5571935", "reference_year": 2020, "issued": "2021-10-20", "doi_type": "Dataset"},
+      "v200": {"doi": "10.5281/zenodo.7254221", "concept_doi": "10.5281/zenodo.7254220", "reference_year": 2021, "issued": "2022-10-28", "doi_type": "Dataset"}
+    },
+    "publisher_links_both_product_editions": true,
+    "used_as_comparison_within_v200_deposit_description": true,
+    "shared_concept_doi": false,
+    "registered_rights": "cc-by-4.0",
+    "components": [
+      {"id": "WC_MAP_N00", "tile": "N00E006", "role": "model_classification", "status": 200, "bytes": 2552807},
+      {"id": "WC_IQ_N00", "tile": "N00E006", "role": "input_quality_metadata", "status": 404, "bytes": null},
+      {"id": "WC_MAP_S51", "tile": "S51W066", "role": "model_classification", "status": 200, "bytes": 2022528},
+      {"id": "WC_IQ_S51", "tile": "S51W066", "role": "input_quality_metadata", "status": 200, "bytes": 489250}
+    ],
+    "exact_n00_public_iq_prefix_empty": true,
+    "other_channels_availability_verified": false,
+    "independent_truth_verified": false,
+    "prior_candidate_path_retained": true
+  },
+  "neon": {
+    "case_id": "P08A-03",
+    "product_code": "DP1.10058.001",
+    "title": "Plant presence and percent cover",
+    "release_records": [
+      {"version": "RELEASE-2025", "doi": "10.48443/zp67-s364", "issued": "2025-01-28", "collected": "2013-06-01/2023-12-31", "issuer_description_license": "https://spdx.org/licenses/CC-BY-4.0", "datacite_rights": "cc0 1.0", "site_month_in_current_api": false, "head": 403},
+      {"version": "RELEASE-2026", "doi": "10.48443/9g4s-hq52", "issued": "2026-01-22", "collected": "2013-06-01/2024-12-31", "issuer_description_license": "https://spdx.org/licenses/CC-BY-4.0", "datacite_rights": "cc0 1.0", "site_month_in_current_api": true, "head": 403}
+    ],
+    "queried_site": "HARV",
+    "queried_month": "2021-07",
+    "policy_announcement": "2026-06-30",
+    "acquisition_date_determines_reuse": true,
+    "prior_2025_site_month_availability_proved": false,
+    "data_file_manifest_verified": false,
+    "access_terms_resolution": "Registry records still declare CC0; current issuer metadata uses CC BY 4.0 on both versions. The publisher requires login and attribution for new downloads and retains CC0 only for documented earlier copies. No particular copy acquired or reuse eligibility established."
+  },
+  "animaltraits": {
+    "case_id": "G2-B1-02",
+    "title": "AnimalTraits",
+    "concept_doi": "10.5281/zenodo.5565641",
+    "versions": [
+      {"version": "v1.0.6", "doi": "10.5281/zenodo.6354650", "archive_name": "animaltraits.github.io-1.0.6.zip", "archive_bytes": 2105675, "exact_reuse_terms": null},
+      {"version": "v1.0.7", "doi": "10.5281/zenodo.6468938", "archive_name": "animaltraits.github.io-1.0.7.zip", "archive_bytes": 2106096, "exact_reuse_terms": "CC0 1.0 for the archived version as declared in its LICENSE"}
+    ],
+    "common_archive_date": "2022-02-23",
+    "article_doi": "10.1038/s41597-022-01364-9",
+    "article_reference": "ref-CR20",
+    "article_cited_release_doi": "10.5281/zenodo.6468938",
+    "third_party_inputs_reuse_verified": false,
+    "binaries_compared": false
+  },
+  "pending_full_audit": [
+    "Run the identified role and linkage checks across the canonical asset catalogue after real catalogue records can be audited.",
+    "Retain exact concept, release, component, evidence and work identifiers independently; quarantine conflicts without rewriting history.",
+    "Capture legal terms and immutable evidence for each actual supplied copy; no access or redistribution claim can be inferred from the sampling outcome."
+  ]
+}

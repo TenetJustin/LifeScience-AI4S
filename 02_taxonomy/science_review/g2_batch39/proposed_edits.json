@@ -1,0 +1,43 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 95,
+      "field": "scope_condition",
+      "before": "生态系统能量和物质循环；储量、通量与模拟来源分字段。",
+      "after": "以固定交付的生态系统物质或能量循环中的生物过程及其贡献为主要科学结果。分别记录浓度、积分储量、储量变化、跨界面交换和过程率，保留净量及总量口径。同一出版的环境实测输入、过程估计、界面预测按组件定性。生态代谢或净群落生产有明确生物过程与收支依据时，在两轨仅为其实际过程估计作候选。同一海气界面的未拆分净交换可以直接观测或经汇整估计，两种方式都不能各自识别其中的生物贡献。若要把具体项归入同一总量的生物贡献，需另证同一发布或显式可复现的对应关系、界面、交换物、时间窗和空间积分范围、方向、计量单位、净总量及分项口径、不确定性。水体内部的净生产与海面交换在相应收支中可关联，未经口径和贡献对齐不能互换或直接相减。物理热储量变化不能代替跨界面能量通量。明确的生物环境响应主结果沿第96条另审。保留条件候选，禁止自动转换。"
+    }
+  ],
+  "predecessor": {
+    "preview_scope": "以固定交付的生态系统能量或物质循环的生物过程及贡献为主结果。物理量语义区分浓度、体积积分储量、储量增减、跨边界交换及过程率，并记录净通量或总通量口径。证据来源另记实测、反演、统计估计及模型。代谢模型的生态过程结果与水质原观察的交付分开。海气净交换不能直接拆出生物过程；物理热含量变化也不代替边界通量。主问题若是可复查的生物对环境响应，单独对照第96条。模型输入并列不能自动证成实测过程或环境归因。保留局部条件，禁止自动跨轨转换。",
+    "path": "02_taxonomy/science_review/mapping_scope_preview_next/preview.json",
+    "linked_prior_proposal": "02_taxonomy/science_review/g2_batch31/proposed_edits.json"
+  },
+  "unchanged_nodes": [
+    "A06.04.01",
+    "E02.03.01.01",
+    "A06.04",
+    "E02.03.01"
+  ],
+  "unchanged_neighbors": [
+    90,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "required_interface_link_fields": [
+    "documented_release_or_reproducible_alignment",
+    "defined_interface",
+    "exchange_substance",
+    "reference_period",
+    "spatial_integration_support",
+    "sign_convention",
+    "unit",
+    "net_gross_and_partition_method",
+    "uncertainty"
+  ]
+}

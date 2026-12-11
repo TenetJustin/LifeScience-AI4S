@@ -1,0 +1,250 @@
+{
+  "task": "14.02",
+  "baseline": "db01baf63706ad4f15d064243b1edd306586d7ed",
+  "version": "m1-draft.1",
+  "status": "partial_discovery_candidate",
+  "g2": "open",
+  "no_automatic_tree_change": true,
+  "scope": "Only food loss and waste aggregate indicator metadata under the food sustainability specialty; no scientific data rows or production details.",
+  "prior_authority": {
+    "code": "ANZSRC-FOR:300606",
+    "group": "ANZSRC-FOR:3006",
+    "source": "11_validation/audit_reports/traditional_emerging_scope_extension_next/authority_receipt.json",
+    "locator": "Table 3!D74",
+    "title": "Food sustainability",
+    "whole_topic_equivalence": false
+  },
+  "candidate_discovery_entry": {
+    "label_zh": "食品损失与浪费",
+    "label_en": "Food loss and waste",
+    "asset_scope": "以明确供应链阶段和核算目标的食品损失或浪费汇总指标作为限定发现入口。",
+    "kind": "cross_track_discovery_reference",
+    "status": "candidate_only",
+    "official_code_assigned": false,
+    "suggested_reference_paths": [
+      "A14",
+      "E04.06"
+    ],
+    "boundary": "发现入口面向可回查阶段和指标角色。食品可持续性原科目还可能包含其他科学结果，不能用这两项指标代替科目定义。"
+  },
+  "existing_scope": {
+    "A14": {
+      "locator": "/nodes/299",
+      "status": "partially_applicable",
+      "supported": "食品科学中直接涉及食品损耗的局部研究主题，仍须判断主要交付。",
+      "gap": "现行定义没有明确跨消费者部门或全供应链损失核算。"
+    },
+    "E04.06": {
+      "locator": "/nodes/579",
+      "status": "partially_applicable",
+      "supported": "食品科学及其流通和储存内容可作为部分专题入口。",
+      "gap": "父组 E04 的主题名不足以推出全食物系统覆盖；E04.06 的原料生产排除仍保留。"
+    },
+    "A14.03.03": {
+      "locator": "/nodes/311",
+      "status": "adjacent_stage",
+      "supported": "仅在主要结果归于既有包装、储藏或保藏的范围时作相关入口。",
+      "gap": "整体供应链损失与住户部门的浪费未被该阶段范围概括。"
+    },
+    "E04.06.03.03": {
+      "locator": "/nodes/591",
+      "status": "adjacent_stage",
+      "supported": "已定位某个食品流通环节的具体直接结果时可复审。",
+      "gap": "物料包装与食品浪费指标的核算对象不同。"
+    }
+  },
+  "indicators": [
+    {
+      "id": "12.3.1(a)",
+      "title": "Food Loss Index",
+      "custodian": "FAO",
+      "authority_receipt": "UNSD-1231A",
+      "metadata_last_updated": "2025-11-04",
+      "summary_role": "food_loss_index",
+      "source_anchors": {
+        "series": 1,
+        "before_retail": 2,
+        "postharvest_boundary": 2,
+        "preharvest_excluded": 2,
+        "country_exception": 2,
+        "base_index": 3,
+        "custodian": 1,
+        "percentages_distinguished": 1
+      },
+      "direct_scope": "国际口径为生产场所采后至零售之前的食品供应链损失变化。采前范围排除，国家指标的收获阶段例外须注明，不用于扩展国际口径。",
+      "unit_semantics": "相对基期的指数与支撑性损失百分比各自保留，不把指数作为食品质量、产量或每人浪费量。",
+      "dataset_identity": "indicator_definition_only",
+      "semantic_coverage": "direct_bounded_subtopic"
+    },
+    {
+      "id": "12.3.1(b)",
+      "title": "Food Waste Index",
+      "custodian": "UNEP",
+      "authority_receipt": "UNSD-1231B",
+      "metadata_last_updated": "2024-07-29",
+      "summary_role": "food_waste_index_and_per_capita_series",
+      "source_anchors": {
+        "per_capita_series": 1,
+        "sector_retail": 1,
+        "sector_food_service": 1,
+        "sector_household": 1,
+        "associated_inedible_parts": 1,
+        "packaging_excluded": 2,
+        "index_relative_to_baseline": 5,
+        "custodian": 3
+      },
+      "direct_scope": "零售及其他分发、餐饮服务和住户部门的食品浪费汇总，涵盖食品和相关不可食部分。包装不属于相关不可食部分。",
+      "unit_semantics": "人均浪费量系列与以基期为参照的指数是独立表达。元数据、指数、分部门统计和原报告之间的发行关系尚需固定。",
+      "dataset_identity": "indicator_definition_only",
+      "semantic_coverage": "direct_bounded_subtopic"
+    }
+  ],
+  "context_only": [
+    "农场生产率、产量或采前损失在没有食品损失结果时只作邻域参见。",
+    "包装、储藏、采购等使用场景在没有站得住的损失或浪费结果时保持辅助关系。",
+    "报告标题中的可持续、食物系统、循环相关主题为检索描述。仅有标签不创建可通约指标。",
+    "其余有关食品可持续性的环境或其他指标需要独立定义和证据，暂不据此归为损失或浪费。"
+  ],
+  "role_examples": [
+    {
+      "id": "S01",
+      "role": "food_loss_index",
+      "stage": "postharvest_pre_retail",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "bounded_aggregate_candidate"
+    },
+    {
+      "id": "S02",
+      "role": "food_loss_index",
+      "stage": "preharvest",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "stage_outside_indicated_scope"
+    },
+    {
+      "id": "S03",
+      "role": "food_loss_index",
+      "stage": "harvest_country_exception",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "country_scope_only"
+    },
+    {
+      "id": "S04",
+      "role": "food_waste_index",
+      "stage": "household",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "bounded_aggregate_candidate"
+    },
+    {
+      "id": "S05",
+      "role": "food_waste_per_capita",
+      "stage": "retail",
+      "unit": "per_capita_amount",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "bounded_aggregate_candidate"
+    },
+    {
+      "id": "S06",
+      "role": "food_waste_index",
+      "stage": "food_service",
+      "unit": "per_capita_amount",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "unit_role_conflict"
+    },
+    {
+      "id": "S07",
+      "role": "food_loss_index",
+      "stage": "retail",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "stage_outside_indicated_scope"
+    },
+    {
+      "id": "S08",
+      "role": "context_only",
+      "stage": "packaging",
+      "unit": "unknown",
+      "scope_located": true,
+      "basis_known": false,
+      "expected": "context_only"
+    },
+    {
+      "id": "S09",
+      "role": "context_only",
+      "stage": "farm_management",
+      "unit": "unknown",
+      "scope_located": true,
+      "basis_known": false,
+      "expected": "context_only"
+    },
+    {
+      "id": "S10",
+      "role": "unconfirmed_role",
+      "stage": "unknown",
+      "unit": "unknown",
+      "scope_located": true,
+      "basis_known": false,
+      "expected": "pending_role_or_scope"
+    },
+    {
+      "id": "S11",
+      "role": "food_waste_per_capita",
+      "stage": "household",
+      "unit": "per_capita_amount",
+      "scope_located": false,
+      "basis_known": true,
+      "expected": "identity_pending"
+    },
+    {
+      "id": "S12",
+      "role": "food_waste_index",
+      "stage": "retail",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": false,
+      "expected": "pending_role_or_scope"
+    },
+    {
+      "id": "S13",
+      "role": "mixed_indicators",
+      "stage": "multiple",
+      "unit": "mixed",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "keep_series_semantics_separate"
+    },
+    {
+      "id": "S14",
+      "role": "food_loss_percentage",
+      "stage": "postharvest_pre_retail",
+      "unit": "percentage",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "bounded_aggregate_candidate"
+    },
+    {
+      "id": "S15",
+      "role": "food_waste_index",
+      "stage": "packaging",
+      "unit": "base_index",
+      "scope_located": true,
+      "basis_known": true,
+      "expected": "stage_outside_indicated_scope"
+    }
+  ],
+  "remaining": [
+    "实际汇总数据还需核定独立发行、阶段字段、发布单位、估计口径和使用权利。",
+    "父级能否覆盖食品系统跨阶段评价，仍需进一步科学论证。暂只设可审查的发现候选。",
+    "未将食品供应链指标并入园艺生理或农场管理映射，未改现有路径、对照关系或 G2。"
+  ]
+}

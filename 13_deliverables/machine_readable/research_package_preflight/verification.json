@@ -1,0 +1,134 @@
+{
+  "task": "16.09",
+  "fixed_commit": "a364f96041fac73aa6243c76449e7aaca91ff4a3",
+  "status": "partial",
+  "artifact_count": 31,
+  "counts_by_profile": {
+    "phase03_gpt_v1": 6,
+    "phase03_codex_review": 3,
+    "m1_taxonomy": 6,
+    "phase07a_research": 9,
+    "m1_metadata": 5,
+    "optional_run_binding": 2
+  },
+  "counts_by_format": {
+    "json": 28,
+    "csv": 3
+  },
+  "replayed": [
+    {
+      "command_path": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "recorded_output_path": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+      "matches_committed_receipt": true,
+      "stdout_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee"
+    },
+    {
+      "command_path": "11_validation/audit_reports/machine_dictionary_release_next/verify.py",
+      "recorded_output_path": "11_validation/audit_reports/machine_dictionary_release_next/verification.json",
+      "matches_committed_receipt": true,
+      "stdout_sha256": "64ce288e3e2de46dac205b9a2efb5a476823f4dd23324b2eb489ee15713403d5"
+    }
+  ],
+  "tree_results": {
+    "phase03_A": {
+      "nodes": {
+        "A": 310
+      },
+      "leaves": {
+        "A": 222
+      },
+      "edges": 309
+    },
+    "phase03_E": {
+      "nodes": {
+        "E": 332
+      },
+      "leaves": {
+        "E": 221
+      },
+      "edges": 331
+    },
+    "m1_candidate": {
+      "nodes": {
+        "A": 312,
+        "E": 334
+      },
+      "leaves": {
+        "A": 224,
+        "E": 223
+      },
+      "edges": 644
+    }
+  },
+  "topology_negative_cases": 9,
+  "history_linkage": {
+    "historical_paths": 642,
+    "added_candidates": 4,
+    "actions": {
+      "ancestor_path_changed": 5,
+      "manual_asset_reassessment": 8,
+      "reparented": 1,
+      "revision_same_id": 10,
+      "unchanged": 618
+    },
+    "formal_migration_accepted": false
+  },
+  "schema_checks": {
+    "schema_documents": 10,
+    "schema_reference_occurrences": 71,
+    "historical_cases": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "m1_inherited_cases": {
+      "cases": 35,
+      "passed": 35,
+      "positive": 7,
+      "negative": 28
+    },
+    "m1_classification_cases": {
+      "passed": 17,
+      "total": 17
+    },
+    "run_binding_draft_cases": {
+      "passed": 19,
+      "total": 19,
+      "matches_frozen_receipt": true
+    },
+    "optional_run_binding_cases": {
+      "passed": 23,
+      "total": 23
+    }
+  },
+  "original_and_effective_field_paths": [
+    392,
+    419
+  ],
+  "effective_dictionary_sha256": "b0af9683d101ee85bc4212499d1711dbca0e4df819baad1509bce633ebe2df84",
+  "formal_release_state": {
+    "track_historical_import_matches_handoff": true,
+    "m1_candidate_tree_version": "m1-draft.1",
+    "phase07a_editions": {
+      "original_study": "0.1.0",
+      "historical_archive": "1.0.0",
+      "public_repository_edition": "1.0.1-public",
+      "candidate_dataset_schema": "0.2.0-m1",
+      "unchanged_companion_record_schema": "0.1.0",
+      "release_status": "research_candidate",
+      "source_commit": "5a992b93b68ff128e45ea21f2fa84ceb911510ef"
+    },
+    "registry_contract_version": "1",
+    "formal_registry_publications": 0,
+    "formal_migration": false,
+    "g2": "open"
+  },
+  "runtime": "local Git and Python; catalog references resolved offline",
+  "pending": [
+    "G2 scientific acceptance",
+    "formal classification release and Phase 06 registration",
+    "formal metadata schema edition and compatibility with approved classification",
+    "final Phase 16 package validation"
+  ]
+}

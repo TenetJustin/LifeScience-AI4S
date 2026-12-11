@@ -1,0 +1,85 @@
+[
+  {
+    "id": "SKLEARN",
+    "publisher": "scikit-learn developers",
+    "version_or_snapshot": "documentation 1.10.0 from HTML title",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "locator": [
+      "§12.2 data-leakage",
+      "§12.2.1 How to avoid data leakage"
+    ],
+    "http_status": 200,
+    "observed": "Perform split before data preprocessing and learn transformations on training data.",
+    "acquired_at": "2026-12-10T17:43:08+00:00",
+    "bytes": 110154,
+    "sha256": "ec6550771792208784ef2a4e173d12679fa5ee114c1f8e03b21438d8b216a7f2",
+    "scope": "official public document or edition metadata only"
+  },
+  {
+    "id": "WILDS",
+    "publisher": "Koh et al. / PMLR",
+    "version_or_snapshot": "ICML PMLR 139 (2021)",
+    "url": "https://proceedings.mlr.press/v139/koh21a/koh21a.pdf",
+    "locator": [
+      "Table 1 Camelyon17-WILDS",
+      "§4.1 path hospital split"
+    ],
+    "http_status": 200,
+    "observed": "Tumor identification benchmark models hospital domain shift, separate from merely choosing alternate rows.",
+    "acquired_at": "2026-12-10T17:43:42+00:00",
+    "bytes": 3317760,
+    "sha256": "ce963a0ae9567d43ce852c014b2f7f2860cfc5e86ad497ef8d4f1ffe42cb3677",
+    "scope": "official public document or edition metadata only"
+  },
+  {
+    "id": "KAPOOR-PREPRINT",
+    "publisher": "Kapoor and Narayanan / arXiv",
+    "version_or_snapshot": "arXiv 2207.07048, abstract and submission history",
+    "url": "https://arxiv.org/abs/2207.07048",
+    "locator": [
+      "Abstract",
+      "DOI",
+      "Submission history"
+    ],
+    "http_status": 200,
+    "observed": "Scientific data leakage can substantially inflate results; author reporting scheme for evaluation evidence.",
+    "acquired_at": "2026-12-10T17:43:41+00:00",
+    "bytes": 43126,
+    "sha256": "f823616e5031f59d4a83734a3d860dad5f02777890ddd0cb1fccc13dec44da41",
+    "scope": "official public document or edition metadata only"
+  },
+  {
+    "id": "KAPOOR-DOI",
+    "publisher": "Crossref / Cell Press",
+    "version_or_snapshot": "Patterns DOI 10.1016/j.patter.2023.100804 (2023)",
+    "url": "https://api.crossref.org/works/10.1016/j.patter.2023.100804",
+    "locator": [
+      "message.title",
+      "message.DOI",
+      "message.published"
+    ],
+    "http_status": 200,
+    "observed": "Published article identity distinguished from preprint evidence.",
+    "acquired_at": "2026-12-10T17:43:07+00:00",
+    "bytes": 32088,
+    "sha256": "d6cf7234e157a06f809bec37bb7c6bd8e1d13321e2a5489c7818ff6cf36656b7",
+    "scope": "official public document or edition metadata only"
+  },
+  {
+    "id": "NIST-GAI",
+    "publisher": "NIST",
+    "version_or_snapshot": "NIST AI 600-1 (2024)",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "locator": [
+      "MP-2.1-002",
+      "MS-2.5-005",
+      "training and TEVV data provenance"
+    ],
+    "http_status": 200,
+    "observed": "Keep documented provenance of training and test/evaluation data; pre-existing inventory omission sustains unknown exposure.",
+    "acquired_at": "2026-12-10T17:43:11+00:00",
+    "bytes": 1174643,
+    "sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
+    "scope": "official public document or edition metadata only"
+  }
+]

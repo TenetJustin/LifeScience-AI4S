@@ -1,0 +1,149 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "g2": "open",
+  "dreq_id": "DREQ-0190",
+  "dreq_registry": "01_research/phase_05/specialist/registry.jsonl",
+  "preserved_dreq_fields": {
+    "definition": "在自然植物语境中记录开花、结实等繁殖相关物候。",
+    "observation_unit": "植物个体或样地的一阶段事件",
+    "inclusion_scope": "时间清楚的开始、峰期及结束记录",
+    "exclusion_scope": "没有调查被视为未开花",
+    "independent_scientific_acceptance": "pending",
+    "admission": "candidate_only"
+  },
+  "pinned_baseline_documents": {
+    "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json": "255a9bb897bed28b14b7a80e15a6d8b8bffc6491c61af67812f321ac0336f465",
+    "02_taxonomy/science_review/plant_observation_scope_next/review.json": "509aa212b0dc4e495aedca05811302199703005254818c52fa5dbbb42d29d149"
+  },
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "row52_original": {
+    "a": "A05.01.02",
+    "e": "E01.07.03.02",
+    "scope_condition": "A若保留植物特有局部发育，E全株/整体子集；其他局部发育至E01.06候选。",
+    "proposed_relation": "broader_than_candidate",
+    "exact_match_authorized": false,
+    "usable_for_automatic_conversion": false
+  },
+  "neon_case": {
+    "doi": "10.48443/p75s-7p48",
+    "release": "RELEASE-2026",
+    "issued_date_registry": "2026-01-22",
+    "generation_at_publisher_utc": "2026-01-23T00:07:49Z",
+    "code": "DP1.10055.001",
+    "direct_observation_unit": "recorded_day_by_phenophase_and_individual_or_patch",
+    "publication_sources": [
+      "NEON_PLANT_API",
+      "NEON_PHENO_2026"
+    ],
+    "guide_context_sources": [
+      "NEON_PHENO_GUIDE_VF",
+      "NEON_PHENO_GUIDE_VG"
+    ],
+    "guides": {
+      "F": "2025-05-07",
+      "G": "2026-03-16",
+      "exact_release_guide_binding_verified": false
+    },
+    "verified_scope": "固定发行 DOI 概括自然原位繁殖物候状态与强度按实际观察日、个体或斑块及物候阶段报告。产品指南举例明确 yes、no、uncertain，并提示缺报或重复。",
+    "limitations": [
+      "具体发行没有绑定同期逐字段词典",
+      "各个体花与果阶段覆盖率未核",
+      "未读取任何实际状态记录"
+    ]
+  },
+  "independent_reproductive_case": {
+    "fixed_doi": "10.5281/zenodo.13892251",
+    "concept_doi": "10.5281/zenodo.13892250",
+    "relation": "IsVersionOf",
+    "registry_resource_type": "Dataset",
+    "publication_year": 2025,
+    "exact_issue_date": null,
+    "version_label": null,
+    "scope": "发行说明为自然开花与结果物候的长期重复观察，支持繁殖阶段的独立科学内容。",
+    "date_semantics_verified": false,
+    "status_dictionary_verified": false,
+    "data_not_loaded": true
+  },
+  "conditional_paths_only": [
+    "A05.01.02",
+    "E01.07.03.02"
+  ],
+  "decision": {
+    "limited_work_to_refer_for_independent_review": "direct_status_on_observation_day_for_documented_individual_or_patch",
+    "formal_scientific_acceptance_changed": false,
+    "direct_exact_onset_or_end_scope_referred": false,
+    "phenometric_full_coverage_verified": false,
+    "release_specific_missing_value_encoding_verified": false,
+    "scope_condition": "只有明确个体或斑块、观察日期、阶段及发表的状态定义时可审单次状态测量。首次阳性是第一次被观察到，不能推出准确开始日期；峰/结束为独立派生研究对象。空缺与没有调查不可改写成 no。"
+  },
+  "fixtures": [
+    {
+      "id": "explicit_positive_visit",
+      "mode": "visit",
+      "unit_bound": true,
+      "status": "yes",
+      "expected": "direct_status_review"
+    },
+    {
+      "id": "explicit_negative_visit",
+      "mode": "visit",
+      "unit_bound": true,
+      "status": "no",
+      "expected": "direct_status_review"
+    },
+    {
+      "id": "reported_uncertainty",
+      "mode": "visit",
+      "unit_bound": true,
+      "status": "uncertain",
+      "expected": "retain_explicit_uncertainty"
+    },
+    {
+      "id": "empty_visit_record",
+      "mode": "visit",
+      "unit_bound": true,
+      "status": null,
+      "expected": "missing_unknown"
+    },
+    {
+      "id": "no_record_of_visit",
+      "mode": "unobserved",
+      "unit_bound": true,
+      "status": null,
+      "expected": "unobserved_unknown"
+    },
+    {
+      "id": "date_without_link_to_unit",
+      "mode": "visit",
+      "unit_bound": false,
+      "status": "yes",
+      "expected": "hold_direct_measurement_unit"
+    },
+    {
+      "id": "first_positive_is_not_onset",
+      "mode": "first_positive",
+      "unit_bound": true,
+      "status": "yes",
+      "expected": "first_observed_only"
+    },
+    {
+      "id": "comparable_last_no_first_yes",
+      "mode": "bracket",
+      "unit_bound": true,
+      "status": null,
+      "expected": "derived_interval_review"
+    },
+    {
+      "id": "computed_peak_or_end",
+      "mode": "phenometric",
+      "unit_bound": true,
+      "status": null,
+      "expected": "derived_scope_pending"
+    }
+  ],
+  "official_type_admissions": 0,
+  "mapping_edits": 0,
+  "taxonomy_edits": 0,
+  "scientific_data_files": 0,
+  "gate_signed": false
+}

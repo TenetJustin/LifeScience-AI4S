@@ -1,0 +1,398 @@
+[
+  {
+    "source_id": "PLANKTON-WASHINGTON-NETWORK-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Lake+Washington%22+AND+TITLE_ABS%3A%28plankton+OR+phytoplankton%29+AND+%28%22autoregressive%22+OR+%22interaction+network%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Lake+Washington%22+AND+TITLE_ABS%3A%28plankton+OR+phytoplankton%29+AND+%28%22autoregressive%22+OR+%22interaction+network%22%29&format=json&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "未取得专业题录响应，未推断来源内容或观察条件。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-OBSERVED-ASSOCIATION-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.title=Lake+Washington+long+term+plankton+time+series+species+interactions+multivariate+autoregressive+community+Hampton+Scheuerell&rows=6&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Lake+Washington+long+term+plankton+time+series+species+interactions+multivariate+autoregressive+community+Hampton+Scheuerell&rows=6&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 935,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-OPEN-MATERNAL-RELEASE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22open-pollinated%22+OR+descriptions.description%3A%22maternal+tree%22%29+AND+titles.title%3A%28pine+OR+spruce+OR+Douglas+OR+oak+OR+larch%29&page%5Bsize%5D=8",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22open-pollinated%22+OR+descriptions.description%3A%22maternal+tree%22%29+AND+titles.title%3A%28pine+OR+spruce+OR+Douglas+OR+oak+OR+larch%29&page%5Bsize%5D=8",
+    "http_status": 200,
+    "bytes": 57326,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOREST-OPEN-MATERNAL-DATA-PAPERS",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28dataset+OR+data%29+AND+TITLE_ABS%3A%28pine+OR+spruce+OR+larch+OR+oaks%29+AND+%28%22maternal+tree%22+OR+%22open-pollinated+progeny%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28dataset+OR+data%29+AND+TITLE_ABS%3A%28pine+OR+spruce+OR+larch+OR+oaks%29+AND+%28%22maternal+tree%22+OR+%22open-pollinated+progeny%22%29&format=json&pageSize=6",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "未取得专业题录响应，未推断来源内容或观察条件。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MAR-ORIGINAL-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.4319/lom.2013.11.475",
+    "effective_url": "https://api.crossref.org/works/10.4319/lom.2013.11.475",
+    "http_status": 200,
+    "bytes": 4217,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MAR-PUBLIC-AUTHOR-QUERY",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.4319%2Flom.2013.11.475&format=json&resultType=core&pageSize=1",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.4319%2Flom.2013.11.475&format=json&resultType=core&pageSize=1",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "未取得专业题录响应，未推断来源内容或观察条件。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MAR-FIXED-ARCHIVE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.4319%2Flom.2013.11.475%22&page%5Bsize%5D=5",
+    "effective_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.4319%2Flom.2013.11.475%22&page%5Bsize%5D=5",
+    "http_status": 200,
+    "bytes": 202,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-LAKE-BAIKAL-PRIMARY-DOI",
+    "request_url": "https://api.crossref.org/works/10.31951/2658-3518-2020-a-4-748",
+    "effective_url": "https://api.crossref.org/works/10.31951/2658-3518-2020-a-4-748",
+    "http_status": 200,
+    "bytes": 3357,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-CFIA-SPRUCE-INDEX",
+    "request_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/spre.shtml",
+    "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/spre.shtml",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "公开档案入口实收 503，未获取具体记录。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOREST-CFIA-WILLOW-INDEX",
+    "request_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/wile.shtml",
+    "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/wile.shtml",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "公开档案入口实收 503，未获取具体记录。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOREST-CFIA-FESCUE-INDEX",
+    "request_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/febe.shtml",
+    "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/febe.shtml",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "公开档案入口实收 503，未获取具体记录。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MAR-PUBLISHER-PAGE",
+    "request_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lom.2013.11.475",
+    "effective_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lom.2013.11.475",
+    "http_status": 403,
+    "bytes": 5928,
+    "diagnostic": "",
+    "result": "备选出版入口返回 403，未取得全文。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-MAR-WASHINGTON-EXACT-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=Lake+Washington+Plankton+food+web+structural+changes+Hampton+long-term+plankton+interactions&rows=7&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Lake+Washington+Plankton+food+web+structural+changes+Hampton+long-term+plankton+interactions&rows=7&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 931,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-LONG-TERM-AQUATIC-PMC-QUERY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22plankton%22%5BTitle%5D+OR+%22phytoplankton%22%5BTitle%5D%29+AND+%28%22food+web%22%5BTitle%5D+OR+%22interactions%22%5BTitle%5D%29+AND+%28%22long+term%22%5BTitle%2FAbstract%5D+OR+%22time+series%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=8",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%28%22plankton%22%5BTitle%5D+OR+%22phytoplankton%22%5BTitle%5D%29+AND+%28%22food+web%22%5BTitle%5D+OR+%22interactions%22%5BTitle%5D%29+AND+%28%22long+term%22%5BTitle%2FAbstract%5D+OR+%22time+series%22%5BTitle%2FAbstract%5D%29&retmode=json&retmax=8",
+    "http_status": 200,
+    "bytes": 370,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-PARENT-METADATA-STRICT-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22common+garden%22+OR+titles.title%3A%22seed+collection%22%29+AND+%28descriptions.description%3A%22mother+tree%22+OR+descriptions.description%3A%22maternal+families%22%29&page%5Bsize%5D=6",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22common+garden%22+OR+titles.title%3A%22seed+collection%22%29+AND+%28descriptions.description%3A%22mother+tree%22+OR+descriptions.description%3A%22maternal+families%22%29&page%5Bsize%5D=6",
+    "http_status": 200,
+    "bytes": 13848,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "IVES-LONG-TERM-PRIMARY-TITLE",
+    "request_url": "https://api.crossref.org/works?query.title=Estimating+Community+Stability+and+Ecological+Interactions+from+Time-series+Data+Ives+Cottingham+Carpenter&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Estimating+Community+Stability+and+Ecological+Interactions+from+Time-series+Data+Ives+Cottingham+Carpenter&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 530,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-FRM-GOV-ORIGINAL-GUIDANCE",
+    "request_url": "https://www.gov.uk/guidance/forest-reproductive-material-regulations",
+    "effective_url": "https://www.gov.uk/guidance/forest-reproductive-material-regulations",
+    "http_status": 404,
+    "bytes": 52491,
+    "diagnostic": "",
+    "result": "备选机构旧路径上 HTTP 404，未假定能公开取得逐母树档案。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOREST-FAMILY-DIRECT-PUBLIC-DATA-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22seed+lot%22+OR+titles.title%3A%22forest+trees%22+OR+titles.title%3A%22progeny+trial%22%29+AND+%28descriptions.description%3A%22mother+trees%22+OR+descriptions.description%3A%22maternal+identity%22%29&page%5Bsize%5D=6",
+    "effective_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22seed+lot%22+OR+titles.title%3A%22forest+trees%22+OR+titles.title%3A%22progeny+trial%22%29+AND+%28descriptions.description%3A%22mother+trees%22+OR+descriptions.description%3A%22maternal+identity%22%29&page%5Bsize%5D=6",
+    "http_status": 200,
+    "bytes": 7564,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HAMPTON-EXACT-PUBLICATION-QUERY",
+    "request_url": "https://api.crossref.org/works?query.title=Coalescence+in+the+Lake+Washington+story+Interaction+strengths+in+a+planktonic+food+web&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Coalescence+in+the+Lake+Washington+story+Interaction+strengths+in+a+planktonic+food+web&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 544,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-HARVARD-FAMILY-RELEASE-METADATA",
+    "request_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2F25141",
+    "effective_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2F25141",
+    "http_status": 200,
+    "bytes": 450,
+    "diagnostic": "",
+    "result": "相同研究的历史存档元数据只保留出版物身份，正式版本和家系定义采用独立发布方回执。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HAMPTON-PUBLISHER-ABSTRACT",
+    "request_url": "https://api.crossref.org/works/10.4319/lo.2006.51.5.2042",
+    "effective_url": "https://api.crossref.org/works/10.4319/lo.2006.51.5.2042",
+    "http_status": 200,
+    "bytes": 2880,
+    "diagnostic": "",
+    "result": "精确 DOI 登记能核出版身份，没有提供具体逐边数据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HAMPTON-PUBLISHER-WEB",
+    "request_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lo.2006.51.5.2042",
+    "effective_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lo.2006.51.5.2042",
+    "http_status": 403,
+    "bytes": 5936,
+    "diagnostic": "",
+    "result": "正式出版页面返回 403，原作者摘要仅可通过授权公开索引回查。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-CIRAD-PUBLISHER-LANDING",
+    "request_url": "https://doi.org/10.34725/DVN/25141",
+    "effective_url": "https://data.worldagroforestry.org/dataset.xhtml?persistentId=doi:10.34725/DVN/25141",
+    "http_status": 200,
+    "bytes": 223259,
+    "diagnostic": "",
+    "result": "公开网页是同 DOI 登录页，正式档案身份和原作者说明由 Dataverse API 读取。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "IVES-AUTHOR-ORIGINAL-ABSTRACT",
+    "request_url": "https://api.crossref.org/works/10.1890%2F0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "effective_url": "https://api.crossref.org/works/10.1890%2F0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "http_status": 200,
+    "bytes": 8174,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "IVES-PUBLISHER-PAGE",
+    "request_url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1890/0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "effective_url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1890/0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "http_status": 403,
+    "bytes": 6092,
+    "diagnostic": "",
+    "result": "旧论文出版入口返回 403，不推断其自然观察无干预。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HAMPTON-AUTHOR-METADATA-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.4319%2Flo.2006.51.5.2042&format=json&resultType=core&pageSize=1",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.4319%2Flo.2006.51.5.2042&format=json&resultType=core&pageSize=1",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "未取得专业题录响应，未推断来源内容或观察条件。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-NATURAL-PROGENY-PUBLICATION-QUERY",
+    "request_url": "https://api.crossref.org/works?query.title=Methodological+approaches+for+the+selection+of+genotypes+in+a+progeny+trial+Dacryodes+edulis+Cameroon+Tchatchoua&rows=3&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Methodological+approaches+for+the+selection+of+genotypes+in+a+progeny+trial+Dacryodes+edulis+Cameroon+Tchatchoua&rows=3&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 553,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-LONG-TERM-AQUATIC-PMC-SUMMARY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=7068298,6155038,5298333,4252073&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=7068298,6155038,5298333,4252073&retmode=json",
+    "http_status": 200,
+    "bytes": 3724,
+    "diagnostic": "",
+    "result": "窄索引结果含试验或其他方法研究，不扩大采集。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HIGHFREQUENCY-MARINE-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155038/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155038/",
+    "http_status": 200,
+    "bytes": 259487,
+    "diagnostic": "",
+    "result": "候选公开原文存在其他方法依赖，未据此采集或认定普通野外的逐边观察。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "PLANKTON-HIGHFREQUENCY-MARINE-RELEASE-QUERY",
+    "request_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1038%2Fs41396-018-0169-y%22&page%5Bsize%5D=4",
+    "effective_url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1038%2Fs41396-018-0169-y%22&page%5Bsize%5D=4",
+    "http_status": 200,
+    "bytes": 204,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  },
+  {
+    "source_id": "FOREST-PROGENY-PUBLISHER-PAGE",
+    "request_url": "https://doi.org/10.4314/ijbcs.v6i4.7",
+    "effective_url": "http://www.ajol.info/index.php/ijbcs/article/view/83954",
+    "http_status": 403,
+    "bytes": 118,
+    "diagnostic": "",
+    "result": "旧原著公开 DOI 入口返回 403，本批只接受作者正式公开的数据档案说明。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOREST-PROGENY-AUTHOR-CROSSREF",
+    "request_url": "https://api.crossref.org/works/10.4314/ijbcs.v6i4.7",
+    "effective_url": "https://api.crossref.org/works/10.4314/ijbcs.v6i4.7",
+    "http_status": 200,
+    "bytes": 2262,
+    "diagnostic": "",
+    "result": "限定题录或辅助注册响应，仅用于定位。未作为关系或观测数据的直接证据。",
+    "substitute_anchor_ids": [
+      "B72-FOREST-FAMILY-UNIT"
+    ]
+  },
+  {
+    "source_id": "IVES-OPENALEX-ABSTRACT",
+    "request_url": "https://api.openalex.org/works/https://doi.org/10.1890/0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "effective_url": "https://api.openalex.org/works/https://doi.org/10.1890/0012-9615%282003%29073%5B0301%3AECSAEI%5D2.0.CO%3B2",
+    "http_status": 200,
+    "bytes": 22198,
+    "diagnostic": "",
+    "result": "主题摘要只说明统计网络适用性，未提供符合本批的自然边。",
+    "substitute_anchor_ids": [
+      "B72-LAKE-OBSERVED"
+    ]
+  }
+]

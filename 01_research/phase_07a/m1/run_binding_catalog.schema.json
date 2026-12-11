@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lifescience-ai4s.invalid/schemas/research/run-binding-catalog/0.1.0-draft",
+  "title": "Independently supplied metadata references for candidate run binding audit",
+  "type": "object",
+  "required": ["catalog_schema_version", "releases", "observations", "decisions"],
+  "additionalProperties": false,
+  "properties": {
+    "catalog_schema_version": {"const": "0.1.0-draft"},
+    "releases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset", "release_evidence_id"],
+        "additionalProperties": false,
+        "properties": {
+          "asset": {"$ref": "#/$defs/asset"},
+          "release_evidence_id": {"$ref": "#/$defs/id"},
+          "core_version_label": {"$ref": "#/$defs/id"}
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "source_evidence_id", "run", "binding_id", "asset", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "source_evidence_id": {"$ref": "#/$defs/id"},
+          "run": {"$ref": "https://lifescience-ai4s.invalid/schemas/research/run-bindings/0.1.0-draft#/properties/run"},
+          "asset": {"$ref": "#/$defs/asset"},
+          "binding_id": {"$ref": "#/$defs/id"},
+          "role": {"enum": ["features", "targets", "weights", "predictions", "reference", "context"]}
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "scope", "state"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "scope": {
+            "type": "object",
+            "required": ["asset", "stage", "principal_scope", "environment_region"],
+            "additionalProperties": false,
+            "properties": {
+              "asset": {"$ref": "#/$defs/asset"},
+              "stage": {"enum": ["training", "evaluation", "inference"]},
+              "principal_scope": {"$ref": "#/$defs/id"},
+              "environment_region": {"$ref": "#/$defs/id"}
+            }
+          },
+          "state": {"enum": ["allow", "conditional", "deny", "unknown", "conflict"]},
+          "valid_from": {"type": "string", "format": "date-time"},
+          "expires_at": {"type": "string", "format": "date-time"},
+          "conditions_verified": {"type": "boolean"},
+          "evidence_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "asset": {"$ref": "https://lifescience-ai4s.invalid/schemas/research/run-bindings/0.1.0-draft#/properties/inputs/items/properties/asset"}
+  }
+}

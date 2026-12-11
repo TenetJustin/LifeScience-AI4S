@@ -1,0 +1,302 @@
+[
+  {
+    "source_id": "ETHANOL-ROTATIONAL-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=ethanol+trans+gauche+conformers+laboratory+rotational+spectrum+ethyl+alcohol+Pearson+Brauer+Drouin&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=ethanol+trans+gauche+conformers+laboratory+rotational+spectrum+ethyl+alcohol+Pearson+Brauer+Drouin&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1081,
+    "diagnostic": "",
+    "result": "定向书目检得相关光谱题录，本批采用能实读原摘要且明确两种实测构象的独立论文。",
+    "substitute_anchor_ids": [
+      "GLYCINE-CONFORMATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "ETHANOL-OPTICAL-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=ethanol+experimental+distinguish+gauche+trans+conformers+infrared+spectroscopy+optical+ethanol+gas+phase&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=ethanol+experimental+distinguish+gauche+trans+conformers+infrared+spectroscopy+optical+ethanol+gas+phase&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1380,
+    "diagnostic": "",
+    "result": "仅作光学候选定位，未采实验方法、测量条件或数值。",
+    "substitute_anchor_ids": [
+      "GLYCINE-CONFORMATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "GLYCINE-CONFORMERS-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=rotational+spectra+conformers+glycine+gas+phase+Lovas+experimental&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=rotational+spectra+conformers+glycine+gas+phase+Lovas+experimental&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1309,
+    "diagnostic": "",
+    "result": "Crossref 定向书目可读，后续跟到原出版方。",
+    "substitute_anchor_ids": [
+      "GLYCINE-PUBLISHED-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "SUGAR-PUBLISHED-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Fructose+content+in+popular+beverages+made+with+and+without+high+fructose+corn+syrup+Walker+Dumke+Goran+study&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Fructose+content+in+popular+beverages+made+with+and+without+high+fructose+corn+syrup+Walker+Dumke+Goran+study&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1041,
+    "diagnostic": "",
+    "result": "书目定位到确切 DOI，排除同名评议，未作为实测数据。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-OPEN-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22fructose+content%22+AND+%22popular+beverages%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22fructose+content%22+AND+%22popular+beverages%22%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14003 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未取结果。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "RETAIL-SUGAR-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22sugar+composition%22+AND+%28%22commercial+beverages%22+OR+%22retail+fruits%22%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22sugar+composition%22+AND+%28%22commercial+beverages%22+OR+%22retail+fruits%22%29%29+AND+OPEN_ACCESS%3AY&format=json&resultType=lite&pageSize=4",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未取结果。",
+    "substitute_anchor_ids": [
+      "SUGAR-SAMPLE-MEASUREMENTS"
+    ]
+  },
+  {
+    "source_id": "GLYCINE-CONFORMERS-ADS",
+    "request_url": "https://articles.adsabs.harvard.edu/pdf/1995ApJ...455L.201L",
+    "effective_url": "https://articles.adsabs.harvard.edu/pdf/1995ApJ...455L.201L",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "尝试读取 ADS 镜像返回 HTTP 503，采用可读取的原出版者摘要。",
+    "substitute_anchor_ids": [
+      "GLYCINE-CONFORMATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "GLYCINE-CONFORMERS-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1086/309844",
+    "effective_url": "https://api.crossref.org/works/10.1086/309844",
+    "http_status": 200,
+    "bytes": 4582,
+    "diagnostic": "",
+    "result": "书目登记确认 DOI，原论文摘要独立核实实测声明。",
+    "substitute_anchor_ids": [
+      "GLYCINE-PUBLISHED-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "ETHANOL-ROTATIONAL-PUBLISHER",
+    "request_url": "https://doi.org/10.1016/j.jms.2008.05.007",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022285208001896",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "出版方路径网络返回 403，未取得候选原文。",
+    "substitute_anchor_ids": [
+      "GLYCINE-CONFORMATION-OBSERVATION"
+    ]
+  },
+  {
+    "source_id": "SUGAR-BEVERAGE-OPEN",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4133627/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4133627/",
+    "http_status": 200,
+    "bytes": 243061,
+    "diagnostic": "",
+    "result": "预估 PMC 标识实际对应其他文献，排除。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-BEVERAGE-PUBLISHER",
+    "request_url": "https://doi.org/10.1016/j.nut.2014.04.003",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S0899900714001920",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "出版者跳转连接返回 403，未将该路径记为已读全文。",
+    "substitute_anchor_ids": [
+      "SUGAR-SAMPLE-MEASUREMENTS"
+    ]
+  },
+  {
+    "source_id": "SUGAR-BEVERAGE-PUBMED",
+    "request_url": "https://pubmed.ncbi.nlm.nih.gov/24942651/",
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/24942651/",
+    "http_status": 203,
+    "bytes": 5590,
+    "diagnostic": "",
+    "result": "预估 PubMed 路径返回 203，没有读取目标摘要。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-DOI-OPEN-META",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.nut.2014.04.003&format=json&resultType=core&pageSize=3",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.nut.2014.04.003&format=json&resultType=core&pageSize=3",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "精确 DOI 的 Europe PMC 元数据请求超时。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-DOI-PRIOR-META",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Foby.2010.255&format=json&resultType=core&pageSize=3",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Foby.2010.255&format=json&resultType=core&pageSize=3",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "备选书目请求超时，无可用数据。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-GLUCOSE-FRUCTOSE-ALT",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22sucrose%22+AND+TITLE_ABS%3A%22fructose%22+AND+TITLE_ABS%3A%22beverages%22+AND+%22commercial%22+AND+OPEN_ACCESS%3AY&format=json&resultType=core&pageSize=3",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22sucrose%22+AND+TITLE_ABS%3A%22fructose%22+AND+TITLE_ABS%3A%22beverages%22+AND+%22commercial%22+AND+OPEN_ACCESS%3AY&format=json&resultType=core&pageSize=3",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14001 milliseconds with 0 bytes received",
+    "result": "定向书目请求超时，未作组分证据。",
+    "substitute_anchor_ids": [
+      "SUGAR-CONSTITUENT-SCOPE"
+    ]
+  },
+  {
+    "source_id": "SUGAR-VIEW-EUROPE",
+    "request_url": "https://europepmc.org/article/MED/24942651",
+    "effective_url": "https://europepmc.org/article/MED/24942651",
+    "http_status": 200,
+    "bytes": 28121,
+    "diagnostic": "",
+    "result": "取到 Europe PMC 网页框架，未从该响应确认目标文献正文。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-COHORT-METADATA",
+    "request_url": "https://api.crossref.org/works/10.1016/j.nut.2014.04.003",
+    "effective_url": "https://api.crossref.org/works/10.1016/j.nut.2014.04.003",
+    "http_status": 200,
+    "bytes": 15343,
+    "diagnostic": "",
+    "result": "Crossref 的 DOI 书目可确认出版身份，实际测量角色以 NIH 同 DOI 的作者摘要为证。",
+    "substitute_anchor_ids": [
+      "SUGAR-SAMPLE-MEASUREMENTS"
+    ]
+  },
+  {
+    "source_id": "SUGAR-VENTURA-PUBLISHER",
+    "request_url": "https://doi.org/10.1038/oby.2010.255",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1038/oby.2010.255",
+    "http_status": 403,
+    "bytes": 5871,
+    "diagnostic": "",
+    "result": "备选不同研究的出版方路径返回 403，未继续读取。",
+    "substitute_anchor_ids": [
+      "SUGAR-SAMPLE-MEASUREMENTS"
+    ]
+  },
+  {
+    "source_id": "SUGAR-NCBI-PUBLIC-ABSTRACT",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24942651&retmode=xml",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24942651&retmode=xml",
+    "http_status": 200,
+    "bytes": 42399,
+    "diagnostic": "",
+    "result": "预估编号确有公开摘要，但 DOI 和题名不匹配，排除。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-JAPAN-NUTRITION-LOCAL",
+    "request_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/24942651/ascii",
+    "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/24942651/ascii",
+    "http_status": 200,
+    "bytes": 2487,
+    "diagnostic": "",
+    "result": "预估编号的公开 BioC 返回可读，但身份不对应本次研究，排除。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-PUBLISHER-PURE-USC",
+    "request_url": "https://usc.elsevierpure.com/en/publications/fructose-content-in-popular-beverages-made-with-and-without-high-f",
+    "effective_url": "https://usc.elsevierpure.com/en/publications/fructose-content-in-popular-beverages-made-with-and-without-high-f",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "可能的机构题录地址网络访问返回 403，未核身份。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-PUBLISHER-PURE-UCLA",
+    "request_url": "https://pure.psu.edu/en/publications/fructose-content-in-popular-beverages-made-with-and-without-high-f",
+    "effective_url": "https://pure.psu.edu/en/publications/fructose-content-in-popular-beverages-made-with-and-without-high-f",
+    "http_status": 403,
+    "bytes": 6106,
+    "diagnostic": "",
+    "result": "相似题名机构入口返回 403，未读取正文。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-NCBI-DOI-LOOKUP",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1016%2Fj.nut.2014.04.003%5BAID%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1016%2Fj.nut.2014.04.003%5BAID%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 211,
+    "diagnostic": "",
+    "result": "NIH 精确 DOI 检索确认 PMID 24985013，随后单独回查所对应原摘要。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-NCBI-TITLE-LOOKUP",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=fructose+content+in+popular+beverages%5BTitle%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=fructose+content+in+popular+beverages%5BTitle%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 706,
+    "diagnostic": "",
+    "result": "同题名定向搜索同时可返回评论和目标，用研究 DOI 区分。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  },
+  {
+    "source_id": "SUGAR-EXACT-PMC-LOOKUP",
+    "request_url": "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/?ids=24985013&format=json",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=24985013&format=json",
+    "http_status": 200,
+    "bytes": 374,
+    "diagnostic": "",
+    "result": "PMC ID 转换接口明示此 PubMed ID 未在 PMC 找到，未宣称读到公开全文。",
+    "substitute_anchor_ids": [
+      "SUGAR-ORIGINAL-DOI"
+    ]
+  }
+]

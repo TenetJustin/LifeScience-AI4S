@@ -1,0 +1,477 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "research_payload_requests": 0,
+  "form_submissions": 0,
+  "sources": [
+    {
+      "id": "EIDC_TERMS",
+      "method": "GET",
+      "url": "https://eidc.ac.uk/licences/ogl-ukbms/plain",
+      "retrieved_utc": "2026-12-10T20:11:07.338426+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "1058"
+      },
+      "metadata_bytes": 1058,
+      "metadata_sha256": "7da779483c120e818630fb81ed2c0b791b3b73ff634d7695d8b9670514a92a00",
+      "observed": {
+        "anchors": [
+          "Open Government Licence - UKBMS",
+          "the citation, including the Digital Object Identifier",
+          "is included in full in the reference list",
+          "attribution statement should be included with any information or images derived",
+          "Contains UK Butterfly Monitoring Scheme (UKBMS) data"
+        ]
+      }
+    },
+    {
+      "id": "GENERAL_OGL",
+      "method": "GET",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "retrieved_utc": "2026-12-10T20:11:07.339141+00:00",
+      "status": 403
+    },
+    {
+      "id": "REQUEST_TERMS",
+      "method": "GET",
+      "url": "https://ukbms.org/request-data",
+      "retrieved_utc": "2026-12-10T20:11:07.339776+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "metadata_bytes": 35620,
+      "metadata_sha256": "920113a06c8dc8cc0a6018d36a175663c48ab98a625d81978445bdd82ab71dbd",
+      "observed": {
+        "anchors": [
+          "To access published data summaries, visit the Environment Information Data Centre dataset collection",
+          "To access raw data or data summaries",
+          "Please read and complete our Data Request Form"
+        ]
+      }
+    },
+    {
+      "id": "COLLECTION",
+      "method": "GET",
+      "url": "https://catalogue.ceh.ac.uk/documents/d8844dbe-4b21-4643-b9ad-ac1ca15f964d?format=json",
+      "retrieved_utc": "2026-12-10T20:11:07.340222+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "ETag": "\"8ed9bbb4394feee85eea8b0254e48eb64dcd8111a23b80b5beb204d2052a6da7:d2a1e34a2b35656c99d9c5560648c82e4c61041b8dce69519e5eeb1534f024c7\""
+      },
+      "metadata_bytes": 6062,
+      "metadata_sha256": "b0bf655c03522d4b3c77ac5395ae9d84de0d69878dd36d5c0dff7b4ae99f7e4e",
+      "observed": {
+        "id": "d8844dbe-4b21-4643-b9ad-ac1ca15f964d",
+        "title": "United Kingdom Butterfly Monitoring Scheme (UKBMS) 1976-2024 data",
+        "resourceType": {
+          "value": "aggregate"
+        },
+        "selected_members": [
+          {
+            "title": "United Kingdom Butterfly Monitoring Scheme: collated indices 2024",
+            "href": "https://catalogue.ceh.ac.uk/id/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+            "resourceIdentifiers": [
+              {
+                "code": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+                "codeSpace": "doi"
+              }
+            ]
+          },
+          {
+            "title": "United Kingdom Butterfly Monitoring Scheme: species trends 2024",
+            "href": "https://catalogue.ceh.ac.uk/id/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+            "resourceIdentifiers": [
+              {
+                "code": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+                "codeSpace": "doi"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "COLLATED_OWNER",
+      "method": "GET",
+      "url": "https://catalogue.ceh.ac.uk/documents/a70d8b0b-0ef5-484e-8195-42bcfd818229?format=json",
+      "retrieved_utc": "2026-12-10T20:11:07.341015+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "ETag": "\"8ed9bbb4394feee85eea8b0254e48eb64dcd8111a23b80b5beb204d2052a6da7:082113875fbf9d50eae4c4bf30fb86e649587ee0bac92ee3f37186dda9efdf2e\""
+      },
+      "metadata_bytes": 11131,
+      "metadata_sha256": "cc913c5efec2e527f8a4302cd33686803828b0d830667b19545d16d400269555",
+      "observed": {
+        "id": "a70d8b0b-0ef5-484e-8195-42bcfd818229",
+        "title": "United Kingdom Butterfly Monitoring Scheme: collated indices 2024",
+        "datasetReferenceDate": {
+          "publicationDate": "2025-12-18"
+        },
+        "temporalExtents": [
+          {
+            "begin": "2024-01-01",
+            "end": "2024-12-31"
+          }
+        ],
+        "lineage": "Collated indices are produced using a series of statistical models on butterfly transect counts recorded by a volunteer network. These indices are a relative measure of each species' abundance across the UK compared to the baseline in 1976. The statistics are presented as log10 values. These values are centred around an arbitrary value of 2 as a mean for the time series in order to help show which years are below or above average (a technique used in other biodiversity indicators).",
+        "resourceIdentifiers": [
+          {
+            "code": "https://catalogue.ceh.ac.uk/id/a70d8b0b-0ef5-484e-8195-42bcfd818229"
+          },
+          {
+            "code": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+            "codeSpace": "doi"
+          }
+        ],
+        "onlineResources": [
+          {
+            "url": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+            "name": "Download the data",
+            "description": "Download a copy of this data",
+            "function": "download",
+            "eidcDistribution": true,
+            "type": "OTHER"
+          },
+          {
+            "url": "https://data-package.ceh.ac.uk/sd/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip",
+            "name": "Supporting information",
+            "description": "Supporting information available to assist in re-use of this dataset",
+            "function": "information",
+            "eidcDistribution": false,
+            "type": "OTHER"
+          }
+        ],
+        "distributionFormats": [
+          {
+            "name": "Comma-separated values (CSV)",
+            "type": "text/csv",
+            "version": "unknown"
+          }
+        ],
+        "licences": [
+          {
+            "value": "This resource is available under the terms of the Open Government Licence",
+            "code": "license",
+            "uri": "https://eidc.ac.uk/licences/ogl-ukbms/plain"
+          }
+        ],
+        "relationships": [
+          {
+            "relation": "http://purl.org/dc/terms/isPartOf",
+            "target": "d8844dbe-4b21-4643-b9ad-ac1ca15f964d"
+          }
+        ],
+        "accessLimitation": {
+          "value": "noLimitations",
+          "availability": "Available",
+          "description": "Access to the resource is not subject to any access limitations and is available to all users without restriction.",
+          "uri": "http://vocab.nerc.ac.uk/collection/N07/current/UNRS/"
+        },
+        "resourceMaintenance": [
+          {
+            "frequencyOfUpdate": "notPlanned"
+          }
+        ],
+        "description_anchors": [
+          "a relative measure of butterfly abundance across sites",
+          "for each individual butterfly species"
+        ]
+      }
+    },
+    {
+      "id": "COLLATED_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "retrieved_utc": "2026-12-10T20:11:07.341773+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"21a9f59369c7d1d3c65b55a36a2f5759\""
+      },
+      "metadata_bytes": 21481,
+      "metadata_sha256": "21a9f59369c7d1d3c65b55a36a2f5759df2f8146960e6f466b018e393195e3f0",
+      "observed": {
+        "doi": "10.5285/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+        "titles": [
+          {
+            "lang": null,
+            "title": "United Kingdom Butterfly Monitoring Scheme: collated indices 2024",
+            "titleType": null
+          }
+        ],
+        "version": null,
+        "dates": [
+          {
+            "date": "2025-12-18",
+            "dateType": "Submitted",
+            "dateInformation": ""
+          }
+        ],
+        "publicationYear": 2025,
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsDescribedBy",
+            "relatedIdentifier": "https://data-package.ceh.ac.uk/sd/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip",
+            "resourceTypeGeneral": "Text",
+            "relatedIdentifierType": "URL"
+          }
+        ],
+        "rightsList": [
+          {
+            "lang": "",
+            "rights": "This resource is available under the terms of the Open Government Licence",
+            "rightsUri": "https://eidc.ac.uk/licences/ogl-ukbms/plain",
+            "schemeUri": "",
+            "rightsIdentifierScheme": ""
+          }
+        ],
+        "types": {
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "COLLATED_GATE",
+      "method": "HEAD",
+      "url": "https://catalogue.ceh.ac.uk/download/a70d8b0b-0ef5-484e-8195-42bcfd818229?url=https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "retrieved_utc": "2026-12-10T20:11:07.346940+00:00",
+      "status": 302,
+      "redirect_to": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229"
+    },
+    {
+      "id": "COLLATED_LANDING",
+      "method": "GET",
+      "url": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229",
+      "retrieved_utc": "2026-12-10T20:11:07.347749+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8"
+      },
+      "metadata_bytes": 1196,
+      "metadata_sha256": "9ff9148be638a12db0c5ae227c1cf30677ccb004d1120c3619ba23ec33e2348d",
+      "observed": {
+        "zip_links": [
+          "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip"
+        ],
+        "download_prompt": true
+      }
+    },
+    {
+      "id": "COLLATED_DATA_HEAD",
+      "method": "HEAD",
+      "url": "https://data-package.ceh.ac.uk/data/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip",
+      "retrieved_utc": "2026-12-10T20:11:07.643222+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Disposition": "attachment; filename=\"a70d8b0b-0ef5-484e-8195-42bcfd818229.zip\""
+      }
+    },
+    {
+      "id": "COLLATED_SUPPORT_HEAD",
+      "method": "HEAD",
+      "url": "https://data-package.ceh.ac.uk/sd/a70d8b0b-0ef5-484e-8195-42bcfd818229.zip",
+      "retrieved_utc": "2026-12-10T20:11:07.732048+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Disposition": "attachment; filename=\"a70d8b0b-0ef5-484e-8195-42bcfd818229.zip\""
+      }
+    },
+    {
+      "id": "TRENDS_OWNER",
+      "method": "GET",
+      "url": "https://catalogue.ceh.ac.uk/documents/4cf966ef-4d8e-48de-8368-3a68faf6fbbf?format=json",
+      "retrieved_utc": "2026-12-10T20:11:07.770174+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "ETag": "\"8ed9bbb4394feee85eea8b0254e48eb64dcd8111a23b80b5beb204d2052a6da7:daad296fa547995dcda59d71afd1dd9991f3b77fa47664299a06ac059d9b6abb\""
+      },
+      "metadata_bytes": 11460,
+      "metadata_sha256": "a7c85b332012819811a4f3cffc688a80a052a2caff4ccedb39091d4fb14f9864",
+      "observed": {
+        "id": "4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+        "title": "United Kingdom Butterfly Monitoring Scheme: species trends 2024",
+        "datasetReferenceDate": {
+          "publicationDate": "2025-12-17"
+        },
+        "temporalExtents": [
+          {
+            "begin": "2024-01-01",
+            "end": "2024-12-31"
+          }
+        ],
+        "lineage": "Trends are calculated by performing a linear regression on the annual Collated Indices for each species. Indices are calculated for all species (across Wider Countryside Butterfly Survey squares and traditional UKBMS sites) using the Generalised Abundance Index (GAI) method developed in 2016 with an additional modification that the data from each site in each year is weighted in the final stage relative to the proportion of the species flight period surveyed that year for that site. They give a statistical measure of how the abundance of each species has changed on monitored sites since 1976, over the last 20 years, and over the last decade. Because the Collated indices are only calculated for each species in years in which there was sufficient data available, the starting year for the series is later than 1976 for a number of rarer species",
+        "resourceIdentifiers": [
+          {
+            "code": "https://catalogue.ceh.ac.uk/id/4cf966ef-4d8e-48de-8368-3a68faf6fbbf"
+          },
+          {
+            "code": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+            "codeSpace": "doi"
+          }
+        ],
+        "onlineResources": [
+          {
+            "url": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+            "name": "Download the data",
+            "description": "Download a copy of this data",
+            "function": "download",
+            "eidcDistribution": true,
+            "type": "OTHER"
+          },
+          {
+            "url": "https://data-package.ceh.ac.uk/sd/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip",
+            "name": "Supporting information",
+            "description": "Supporting information available to assist in re-use of this dataset",
+            "function": "information",
+            "eidcDistribution": false,
+            "type": "OTHER"
+          }
+        ],
+        "distributionFormats": [
+          {
+            "name": "Comma-separated values (CSV)",
+            "type": "text/csv",
+            "version": "unknown"
+          }
+        ],
+        "licences": [
+          {
+            "value": "Open Government Licence  - UKBMS (this is the OGL with a UKBMS-specific attribution statement)",
+            "code": "license",
+            "uri": "https://eidc.ac.uk/licences/ogl-ukbms/plain"
+          }
+        ],
+        "relationships": [
+          {
+            "relation": "http://purl.org/dc/terms/isPartOf",
+            "target": "d8844dbe-4b21-4643-b9ad-ac1ca15f964d"
+          }
+        ],
+        "accessLimitation": {
+          "value": "noLimitations",
+          "availability": "Available",
+          "description": "Access to the resource is not subject to any access limitations and is available to all users without restriction.",
+          "uri": "http://vocab.nerc.ac.uk/collection/N07/current/UNRS/"
+        },
+        "resourceMaintenance": [
+          {
+            "frequencyOfUpdate": "notPlanned"
+          }
+        ],
+        "description_anchors": [
+          "linear trends, over varying time periods, for the Collated Indices of individual butterfly species",
+          "the last 20 years, and for the last decade"
+        ]
+      }
+    },
+    {
+      "id": "TRENDS_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "retrieved_utc": "2026-12-10T20:11:07.814413+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"cc99444712bfea0124466687d292f38e\""
+      },
+      "metadata_bytes": 23228,
+      "metadata_sha256": "cc99444712bfea0124466687d292f38e56a868d29d97747fa4e954318c01437b",
+      "observed": {
+        "doi": "10.5285/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+        "titles": [
+          {
+            "lang": null,
+            "title": "United Kingdom Butterfly Monitoring Scheme: species trends 2024",
+            "titleType": null
+          }
+        ],
+        "version": null,
+        "dates": [
+          {
+            "date": "2025-12-17",
+            "dateType": "Submitted",
+            "dateInformation": ""
+          }
+        ],
+        "publicationYear": 2025,
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsDescribedBy",
+            "relatedIdentifier": "https://data-package.ceh.ac.uk/sd/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip",
+            "resourceTypeGeneral": "Text",
+            "relatedIdentifierType": "URL"
+          }
+        ],
+        "rightsList": [
+          {
+            "lang": "",
+            "rights": "Open Government Licence  - UKBMS (this is the OGL with a UKBMS-specific attribution statement)",
+            "rightsUri": "https://eidc.ac.uk/licences/ogl-ukbms/plain",
+            "schemeUri": "",
+            "rightsIdentifierScheme": ""
+          }
+        ],
+        "types": {
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        }
+      }
+    },
+    {
+      "id": "TRENDS_GATE",
+      "method": "HEAD",
+      "url": "https://catalogue.ceh.ac.uk/download/4cf966ef-4d8e-48de-8368-3a68faf6fbbf?url=https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "retrieved_utc": "2026-12-10T20:11:07.850501+00:00",
+      "status": 302,
+      "redirect_to": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf"
+    },
+    {
+      "id": "TRENDS_LANDING",
+      "method": "GET",
+      "url": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf",
+      "retrieved_utc": "2026-12-10T20:11:07.908948+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html;charset=UTF-8"
+      },
+      "metadata_bytes": 1196,
+      "metadata_sha256": "b34bc981614401451a7eaaa5d91cdb51586606473053440f72e6a7a2b0948b9e",
+      "observed": {
+        "zip_links": [
+          "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip"
+        ],
+        "download_prompt": true
+      }
+    },
+    {
+      "id": "TRENDS_DATA_HEAD",
+      "method": "HEAD",
+      "url": "https://data-package.ceh.ac.uk/data/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip",
+      "retrieved_utc": "2026-12-10T20:11:07.989631+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Disposition": "attachment; filename=\"4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip\""
+      }
+    },
+    {
+      "id": "TRENDS_SUPPORT_HEAD",
+      "method": "HEAD",
+      "url": "https://data-package.ceh.ac.uk/sd/4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip",
+      "retrieved_utc": "2026-12-10T20:11:08.137449+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Disposition": "attachment; filename=\"4cf966ef-4d8e-48de-8368-3a68faf6fbbf.zip\""
+      }
+    }
+  ]
+}

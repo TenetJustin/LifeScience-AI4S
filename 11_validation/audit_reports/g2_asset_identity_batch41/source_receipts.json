@@ -1,0 +1,265 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "captured_at": "2026-12-11T07:04:53+08:00",
+  "redirects_followed": false,
+  "archive_or_pdf_body_requests": 0,
+  "sources": [
+    {
+      "id": "USDA_RELEASE_CATALOGUE",
+      "method": "GET",
+      "url": "https://fdc.nal.usda.gov/download-datasets/",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "184526",
+        "Last-Modified": "Mon, 26 Oct 2026 16:49:04 GMT",
+        "ETag": "W/\"184526-1793033344000\"",
+        "Location": null
+      },
+      "metadata_bytes": 184526,
+      "metadata_sha256": "b1ebc882b23f9b741daf1b228e4cfecd2952ffb74a80ec38fbca5bf2bc95dc3d",
+      "observed": {
+        "anchors": {
+          "first_release_and_correction": true,
+          "separate_patch": true,
+          "sr28_suggested_citation": true,
+          "last_release": true,
+          "historical_scope": true,
+          "current_download_month": true
+        },
+        "selected_catalogue_cards": {
+          "SR28_FDC_ASCII": {
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28asc.zip",
+            "label": "SR28ASC.zip"
+          },
+          "SR28_FDC_PATCH": {
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28upd0516.zip",
+            "label": "SR28UPD0516.zip"
+          },
+          "SR28_FDC_DOCUMENTATION": {
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28_doc.pdf",
+            "label": "PDF Documentation"
+          },
+          "SR_LEGACY_FDC_JSON": {
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+            "label": "April 2018 (JSON)"
+          },
+          "SR_LEGACY_FDC_CSV": {
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+            "label": "April 2018 (CSV)"
+          }
+        }
+      }
+    },
+    {
+      "id": "USDA_DATA_DOCUMENTATION",
+      "method": "GET",
+      "url": "https://fdc.nal.usda.gov/data-documentation/",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/data-documentation/",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "117771",
+        "Last-Modified": "Mon, 16 Nov 2026 22:21:30 GMT",
+        "ETag": "W/\"117771-1794867690000\"",
+        "Location": null
+      },
+      "metadata_bytes": 117771,
+      "metadata_sha256": "2b91a4025353832896e30d017e8c9ae5ec098fa359b0ea7e8af409cca44f0ee2",
+      "observed": {
+        "anchors": {
+          "legacy_food_composition": true,
+          "legacy_source_database": true,
+          "legacy_status": true,
+          "overview_publication": true
+        },
+        "link_to_general_fdc_paper": true
+      }
+    },
+    {
+      "id": "USDA_FDC_TERMS",
+      "method": "GET",
+      "url": "https://fdc.nal.usda.gov/api-guide/",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/api-guide/",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "125102",
+        "Last-Modified": "Mon, 26 Oct 2026 16:49:04 GMT",
+        "ETag": "W/\"125102-1793033344000\"",
+        "Location": null
+      },
+      "metadata_bytes": 125102,
+      "metadata_sha256": "5f6af3026d24e49fc977ee7af5bfc2662594f8f6330987537539e7cb5ad5be94",
+      "observed": {
+        "anchors": {
+          "fdc_data_public_domain": true,
+          "fdc_data_cc0": true,
+          "credit_requested": true
+        }
+      }
+    },
+    {
+      "id": "USDA_WRONG_LEGACY_ROUTE",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/food-composition-data-types/",
+      "status": 404,
+      "effective_url": "https://fdc.nal.usda.gov/food-composition-data-types/",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "52480",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "USDA_ARS_OLD_PAGE",
+      "method": "HEAD",
+      "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/nutrient-data-laboratory/docs/sr28-download-files/",
+      "status": 404,
+      "effective_url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/nutrient-data-laboratory/docs/sr28-download-files/",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "25776",
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "ARTICLE_PUBLISHER_REGISTRATION",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1093/ajcn/nqab397",
+      "status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1093/ajcn/nqab397",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "Last-Modified": null,
+        "ETag": null,
+        "Location": null
+      },
+      "metadata_bytes": 6661,
+      "metadata_sha256": "37e6271fac9baf6e58a59f0a9a5cd18b77d8e22f7e41e8090ea3c6e6166d8d30",
+      "observed": {
+        "DOI": "10.1093/ajcn/nqab397",
+        "type": "journal-article",
+        "title": [
+          "USDA’s FoodData Central: what is it and why is it needed today?"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              3
+            ]
+          ]
+        },
+        "relation": {},
+        "publisher_copyright": [
+          "Copyright © 2022 American Society for Nutrition. Published by Elsevier Inc. All rights reserved."
+        ]
+      }
+    },
+    {
+      "id": "SR28_FDC_ASCII",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28asc.zip",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28asc.zip",
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "6231932",
+        "Last-Modified": "Wed, 28 Oct 2026 18:45:17 GMT",
+        "ETag": "\"6ae242bd-5f177c\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR28_FDC_PATCH",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28upd0516.zip",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28upd0516.zip",
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "592813",
+        "Last-Modified": "Wed, 28 Oct 2026 18:48:19 GMT",
+        "ETag": "\"6ae24373-90bad\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR28_FDC_DOCUMENTATION",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28_doc.pdf",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28_doc.pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "653211",
+        "Last-Modified": "Wed, 28 Oct 2026 18:48:19 GMT",
+        "ETag": "\"6ae24373-9f79b\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR28_ARS_ASCII",
+      "method": "HEAD",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/dnload/sr28asc.zip",
+      "status": 200,
+      "effective_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/dnload/sr28asc.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "6231932",
+        "Last-Modified": "Mon, 14 Mar 2016 14:52:39 GMT",
+        "ETag": "\"d0556f2717ed11:0\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR28_ARS_PATCH",
+      "method": "HEAD",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/dnload/sr28upd0516.zip",
+      "status": 200,
+      "effective_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/dnload/sr28upd0516.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "592813",
+        "Last-Modified": "Fri, 20 May 2016 20:59:35 GMT",
+        "ETag": "\"b06ee383dab2d11:0\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR_LEGACY_FDC_JSON",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "13456312",
+        "Last-Modified": "Thu, 01 May 2025 20:20:37 GMT",
+        "ETag": "\"6813d795-cd53b8\"",
+        "Location": null
+      }
+    },
+    {
+      "id": "SR_LEGACY_FDC_CSV",
+      "method": "HEAD",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "status": 200,
+      "effective_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "6074592",
+        "Last-Modified": "Wed, 25 Oct 2023 21:38:51 GMT",
+        "ETag": "\"65398aeb-5cb0e0\"",
+        "Location": null
+      }
+    }
+  ]
+}

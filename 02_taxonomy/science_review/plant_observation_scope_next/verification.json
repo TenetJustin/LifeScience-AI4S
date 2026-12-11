@@ -1,0 +1,62 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "scoped_open_level_two_nodes": {
+    "A05.01": {
+      "field": "candidate_exclusion",
+      "previous": "通用细胞过程、栽培性状、植物保护和生态群落。",
+      "fragment": "仅含林分尺寸汇总、静态结构、环境代理或混合性状目录的资料，应核定其主要交付角色。以季节生物活动为对象的自然个体观察可进入植物学候选审查。",
+      "parent_id": "A05",
+      "policy": "local_scope_note_only"
+    },
+    "E01.07": {
+      "field": "candidate_inclusion",
+      "previous": "整体与器官系统生理、比较生物体功能。",
+      "fragment": "植物方向以能定位观察对象及生物结果的整体或器官系统功能为主。标记植株的季节状态与独立部位形成、林分结构或气候代理分别核定。",
+      "parent_id": "E01",
+      "policy": "local_scope_note_only"
+    }
+  },
+  "observed_roles": {
+    "TAGGED_PLANT_PHENOPHASE": "scoped_route_candidate",
+    "WOODY_VEGETATION_STRUCTURE": "scope_competition_keep_pending",
+    "TREE_RING_DISCOVERY": "catalog_scope_only",
+    "PAGES2K_CLIMATE_REFERENCE": "external_companion_scope",
+    "TRY_SCOPE_DISCOVERY": "hold_multiple_specific_scopes"
+  },
+  "checked_source_receipts": 9,
+  "fixed_registrations": [
+    {
+      "family": "DP1.10045.001",
+      "version": "RELEASE-2021",
+      "doi": "10.48443/pgdv-wd42"
+    },
+    {
+      "family": "DP1.10055.001",
+      "version": "RELEASE-2026",
+      "doi": "10.48443/p75s-7p48"
+    }
+  ],
+  "publication_companion": {
+    "collection": "10.6084/m9.figshare.c.3285353",
+    "relation": "IsSupplementTo",
+    "article": "10.1038/sdata.2017.88"
+  },
+  "inherited_receipts": {
+    "02_taxonomy/science_review/g2_batch14/verification.json": "f3d846b7587a54cac827058e8a32b0f28d9757da6583c339b8d26c4ec960cfdd",
+    "02_taxonomy/science_review/g2_batch15/verification.json": "8ac846767e5efbe0fcbc89c030ecd115ccf0bc468983a114d5f4940112fe8b33",
+    "01_research/classification_standards/lcc_qk_source_alignment_next/verification.json": "f024e35be0ad26a067c3e02909379fcd12d1eea47dd6e1d48353ac9a78f07f85"
+  },
+  "synthetic_cases": 5,
+  "rejected_cases": [
+    "whole_plant_claim_from_climate_proxy",
+    "study_role_from_unverified_source",
+    "catalogue_is_not_fixed_biological_case"
+  ],
+  "limits": {
+    "g2": "open",
+    "formal_assignments": 0,
+    "node_full_acceptance": false,
+    "automatic_conversion": false,
+    "payload_downloads": 0
+  }
+}

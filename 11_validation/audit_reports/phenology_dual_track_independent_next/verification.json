@@ -1,0 +1,37 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "status": "bounded_independent_phenology_review_replayed",
+  "source_receipts_sha256": "c92685c7610b6f98ac51318c71ec05f7e794151566e709876db17449e2055307",
+  "source_actual_blocks": {
+    "edi_individual_eml": 403,
+    "edi_cuttings_eml": 403,
+    "nasa_catalog": 403
+  },
+  "qualified_release_roles": 5,
+  "existing_crosswalk": {
+    "row": 52,
+    "proposed": "broader_than_candidate",
+    "m1": "reframe_after_split"
+  },
+  "fixture_decisions": {
+    "whole_plant_direct_positive": "limited_both_tracks_candidate",
+    "whole_plant_direct_negative": "limited_both_tracks_candidate",
+    "explicit_uncertain_visit": "uncertain_status_candidate",
+    "missing_or_not_observed": "pending_observation_status",
+    "single_target_plot_status": "plot_candidate_whole_plant_unproved",
+    "mixed_plot_inferred_stage": "plot_aggregate_derived",
+    "local_cue_attached_to_whole_record": "limited_both_tracks_candidate",
+    "detached_cutting_with_source_plant": "local_subject_no_whole_track",
+    "independent_organ_development": "local_organ_theme_review",
+    "single_organ_image_only": "imagery_only",
+    "historical_specimen_derived": "historical_inference_separate",
+    "derived_whole_flowering_date": "whole_plant_derived_theme_only",
+    "canopy_image_source": "imagery_only",
+    "canopy_transition_product": "plot_aggregate_derived",
+    "single_leaf_emergence_direct": "outside_reproductive_dreq",
+    "production_context_primary": "production_phenology_neighbor_review",
+    "unresolved_identity_date_binding": "pending_fixed_release_binding"
+  },
+  "limited_referral": "limited_direct_status_remains_candidate",
+  "formal_approval": false
+}

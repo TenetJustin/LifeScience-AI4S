@@ -1,0 +1,92 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "task": "05.06",
+  "recommendation": "partial",
+  "scope": "已公开的自然观测多源图块、生态研究同版组合与普通临床题录所载检查级关系；无实际观测内容。",
+  "artifacts": {
+    "modality": "11_validation/audit_reports/phase04_multimodal_next/multimodal_evidence.json",
+    "alignment": "11_validation/audit_reports/multimodal_alignment_next/alignment_evidence.json",
+    "salish": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+    "mapping": "11_validation/audit_reports/phase04_mapping_next/mapping_matrix.json"
+  },
+  "source_locators": {
+    "CXR-DESCRIPTION": ["modality", ["sources", "MIMIC-CXR", "locators", "study"], "A collection of images associated with a single report"],
+    "CXR-RELEASE": ["modality", ["sources", "MIMIC-CXR", "version"], "2.1.0"],
+    "CXR-ACCESS": ["modality", ["sources", "MIMIC-CXR", "locators", "access"], "Only credentialed users"],
+    "DICOM-EXAM": ["alignment", ["primary_sources", "DICOM-STUDY", "locators", "study"], "Study Instance UID"],
+    "DICOM-FRAME": ["alignment", ["primary_sources", "DICOM-GEOMETRY", "locators", "series"], "Uniquely identifies the Frame of Reference for a Series"],
+    "STAC-WINDOW": ["alignment", ["primary_sources", "STAC-ITEM", "locators", "interval"], "start_datetime"],
+    "STAC-FRAME": ["alignment", ["primary_sources", "STAC-PROJECTION", "locators", "transform"], "proj:transform"],
+    "CXR-HISTORICAL": ["modality", ["research_records", 3, "unit_and_relation"], "可缺失的历史影像或报告"],
+    "CXR-VERSION-GAP": ["modality", ["research_records", 3, "reject"], "不据此精确绑定当前目录 v2.1.0"],
+    "TREE-YEAR": ["modality", ["sources", "TREES-PAPER", "locators", "timing"], "fit the respective label year"],
+    "TREE-RELEASE": ["modality", ["research_records", 4, "release_doi"], "10.5281/zenodo.6780578"],
+    "SALISH-RELEASE": ["salish", ["salish", "archive_doi"], "10.5281/zenodo.14537845"],
+    "SALISH-INPUT": ["salish", ["salish", "temperature_input"], "NOAA CoralTemp v3.1"],
+    "SALISH-NO-PAIR": ["salish", ["salish", "paired_values_or_causal_recovery_verified"], false],
+    "SALISH-RELATED-PRODUCT": ["salish", ["salish", "oisst_used_by_study_verified"], false]
+  },
+  "requirements": {
+    "object": "两端的资源版本、原生记录 ID 或经独立核实的交叉身份，及关联对象的科学粒度。",
+    "frame": "任务要求比较空间细节时，记录两端所用参考框架标识与已核对齐证据。普通检查级图文关系的文本端可能不适用。",
+    "window": "分别保存实际观察窗及其证据。使用有效年份对齐时，保留边的年度层级；同次事件与历史上下文另记。",
+    "version": "分别固定两端的命名空间和完整配对发行标识，核查记录关系。相同的本地版本标签不能替代完整标识。不同发布可有方向清楚的来源关系，记录级跨发布映射另审。",
+    "publication": "论文共同引用和同发布组描述说明文献或归档关系。科学关联须有对象、观察窗以及实际记录边的原证。",
+    "pair_roles": "配对的两个观测或说明组件各保留数据角色。报告衍生标签只作同源派生，独立参照另核。",
+    "denominator": "同版本可核的方向性唯一边进入配对计数。一对多保留每个端点，重复和冲突边另列。待证、不适用及无法访问分别报告。"
+  },
+  "observed_documentary_cases": [
+    {
+      "id": "C01",
+      "label": "MIMIC-CXR 检查级图文定义",
+      "publication_or_release": "PhysioNet 2.1.0",
+      "documentary_relation": "已公开说明同一检查的一份报告关联一幅或多幅影像。",
+      "known_scope": "检查级一对多。标准中检查识别与图像空间参考框架分别定义。",
+      "record_level_link_verified": null,
+      "remaining": "未读受控记录；逐端版次、实际编组数量、历史时点与图像级框架仍各需原证。",
+      "source_ids": ["CXR-DESCRIPTION", "CXR-RELEASE", "CXR-ACCESS", "DICOM-EXAM", "DICOM-FRAME"]
+    },
+    {
+      "id": "C02",
+      "label": "BioViL-T 历史影像与报告",
+      "publication_or_release": "arXiv:2301.04558v2",
+      "documentary_relation": "同次图文与有所先后的历史条件可在作者论文区分。",
+      "known_scope": "旧时点可作条件或历史参照，作者论文只有家族级数据版本说明。",
+      "record_level_link_verified": null,
+      "remaining": "不能把 2.1.0 当前公开目录绑到既定运行或推断逐次观察联系。",
+      "source_ids": ["CXR-HISTORICAL", "CXR-VERSION-GAP"]
+    },
+    {
+      "id": "C03",
+      "label": "TreeSatAI 年度林分多源图块",
+      "publication_or_release": "10.5281/zenodo.6780578（v1.0.1）",
+      "documentary_relation": "论文说明每个传感器图块须与林分标签年份相适应，并按林分支持域组织。",
+      "known_scope": "同林分和年度条件可描述配对设计；逐像元框架、瞬时同观测及本轮具体文件均待证。",
+      "record_level_link_verified": null,
+      "remaining": "发表说明与指定版本存在，不等于实际边、框架对齐或每个来源适用窗口。",
+      "source_ids": ["TREE-YEAR", "TREE-RELEASE", "STAC-WINDOW", "STAC-FRAME"]
+    },
+    {
+      "id": "C04",
+      "label": "Salish 生态记录和物理输入的同版归档",
+      "publication_or_release": "10.5281/zenodo.14537845（v1）",
+      "documentary_relation": "归档含自然生态观察和作者注明的 CoralTemp v3.1 温度输入。",
+      "known_scope": "论文与归档说明支持共同出版和输入角色。",
+      "record_level_link_verified": null,
+      "remaining": "实际同对象、时间对齐及因果关系未核；OISST 作为另一独立产品保留。",
+      "source_ids": ["SALISH-RELEASE", "SALISH-INPUT", "SALISH-NO-PAIR", "SALISH-RELATED-PRODUCT"]
+    }
+  ],
+  "existing_dreq_role": {
+    "DREQ-0339": "保持图像相关派生标签和独立参考证据分别追踪。",
+    "DREQ-0340": "保留检查级图文、历史追踪和独立参考不同角色。",
+    "DREQ-0420": "林分案例仅提供时空配对规则类比，不确证作物观测配对。",
+    "DREQ-0242": "生态计量与物理估计各自有独立角色，归档关系只作为线索。"
+  },
+  "scope_counts": {
+    "network_calls": 0,
+    "scientific_payloads_acquired": 0,
+    "actual_record_links_verified": 0,
+    "formal_admissions": 0
+  }
+}

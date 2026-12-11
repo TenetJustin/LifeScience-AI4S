@@ -1,0 +1,123 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "stable_paper_and_task": true,
+    "variant_level_matches": true,
+    "checkpoint_bound": true,
+    "separate_reference_provenance": true,
+    "same_label_definition": true,
+    "same_scoring_denominator": true,
+    "same_metric": true,
+    "run_manifest_available": true,
+    "article_rights_scope_known": true,
+    "dataset_rights_scope_known": true,
+    "planned_use_within_terms": true,
+    "upstream_components_allowed": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "nominal_variant",
+      "overrides": {},
+      "expected": "published_nominal_variant"
+    },
+    {
+      "id": "T02",
+      "claim": "nominal_variant",
+      "overrides": {
+        "variant_level_matches": false
+      },
+      "expected": "pending:variant_level_matches"
+    },
+    {
+      "id": "T03",
+      "claim": "exact_variant",
+      "overrides": {},
+      "expected": "same_checkpoint_candidate"
+    },
+    {
+      "id": "T04",
+      "claim": "exact_variant",
+      "overrides": {
+        "checkpoint_bound": false
+      },
+      "expected": "pending:checkpoint_bound"
+    },
+    {
+      "id": "T05",
+      "claim": "comparable_score",
+      "overrides": {},
+      "expected": "score_ready_for_comparison"
+    },
+    {
+      "id": "T06",
+      "claim": "comparable_score",
+      "overrides": {
+        "same_metric": false
+      },
+      "expected": "pending:same_metric"
+    },
+    {
+      "id": "T07",
+      "claim": "comparable_score",
+      "overrides": {
+        "same_label_definition": false
+      },
+      "expected": "pending:same_label_definition"
+    },
+    {
+      "id": "T08",
+      "claim": "comparable_score",
+      "overrides": {
+        "same_scoring_denominator": false
+      },
+      "expected": "pending:same_scoring_denominator"
+    },
+    {
+      "id": "T09",
+      "claim": "comparable_score",
+      "overrides": {
+        "separate_reference_provenance": false
+      },
+      "expected": "pending:separate_reference_provenance"
+    },
+    {
+      "id": "T10",
+      "claim": "run_replay",
+      "overrides": {
+        "run_manifest_available": false
+      },
+      "expected": "pending:run_manifest_available"
+    },
+    {
+      "id": "T11",
+      "claim": "rights",
+      "overrides": {},
+      "expected": "candidate_for_scoped_rights_review"
+    },
+    {
+      "id": "T12",
+      "claim": "rights",
+      "overrides": {
+        "dataset_rights_scope_known": false
+      },
+      "expected": "pending:dataset_rights_scope_known"
+    },
+    {
+      "id": "T13",
+      "claim": "rights",
+      "overrides": {
+        "planned_use_within_terms": false
+      },
+      "expected": "pending:planned_use_within_terms"
+    },
+    {
+      "id": "T14",
+      "claim": "rights",
+      "overrides": {
+        "upstream_components_allowed": false
+      },
+      "expected": "pending:upstream_components_allowed"
+    }
+  ]
+}

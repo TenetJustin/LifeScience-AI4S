@@ -1,0 +1,58 @@
+{
+  "baseline": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "task": "M1-SCI-03",
+  "mapping_index": 85,
+  "selected_scientific_cases": 2,
+  "neogene": {
+    "release_doi": "10.5281/zenodo.24168231",
+    "concept_doi": "10.5281/zenodo.24168230",
+    "version": "1.0",
+    "issued": "2026-11-12",
+    "archive_license": "cc-by-4.0",
+    "release_role": "taxonomically organized Neogene marine vertebrate fossil occurrences with linked geological age references",
+    "geological_age_is_published_as_estimate_interval": true,
+    "point_age_or_event_time_verified": false,
+    "archived_occurrence_is_current_paleobiology_database_version": false,
+    "downstream_or_underlying_source_rights_verified": false,
+    "component_files": [
+      {"name": "TableS1_occurrences.csv", "size_bytes": 970138, "repository_md5": "md5:718970ff11d1a08fb58f6ee1a0410b53", "role": "fossil occurrence table", "head": "NEO_OCCURRENCE_HEAD"},
+      {"name": "TableS1_age_references.csv", "size_bytes": 5183, "repository_md5": "md5:647ffa6b5740ae9b91518bc6a8bdb80c", "role": "age-source and provenance reference table", "head": "NEO_AGE_HEAD"},
+      {"name": "TableS1_HernandezMora_et_al.xlsx", "size_bytes": 106546, "repository_md5": "md5:a051cc6e3665c11735cf203b0e24bd79", "role": "writer-described combined workbook of occurrence, age reference and README sheets", "head": "NEO_WORKBOOK_HEAD"},
+      {"name": "README.txt", "size_bytes": 4823, "repository_md5": "md5:e14ab3cb5bb2e6bea7b38a3a4df1669e", "role": "documentation", "head": null}
+    ],
+    "file_level_doi_verified": false,
+    "workbook_to_csv_value_equivalence_verified": false,
+    "exact_source_publication_doi_registered_in_zenodo": false
+  },
+  "pangaea": {
+    "collection_doi": "10.1594/pangaea.898616",
+    "collection_type_in_registry": "Collection",
+    "article_doi": "10.5194/essd-12-119-2020",
+    "article_published_online": "2020-01-22",
+    "collection_article_registered_relation": "IsSupplementTo",
+    "title_geological_coverage": "last 40 ka",
+    "calendar_sample_collection_range": "1959-06-17T00:00:00/2011-08-11T00:00:00",
+    "registered_dataset_publication_year": 2019,
+    "dataset_registry_numeric_version": null,
+    "registry_license": "cc-by-4.0",
+    "dataset_members": [
+      {"key": "COUNTS", "doi": "10.1594/pangaea.898389", "role": "taxonomically harmonized fossil pollen counts", "filename": "Siberia_pollen_counts.tab", "size_bytes": 1833075},
+      {"key": "PERCENTAGES", "doi": "10.1594/pangaea.898397", "role": "relative fossil pollen composition as percentages", "filename": "Siberia_pollen_percentages.tab", "size_bytes": 3740355},
+      {"key": "DATING", "doi": "10.1594/pangaea.909360", "role": "chronological constraints and dating support", "filename": "Siberia_pollen_dating_data.tab", "size_bytes": 184139}
+    ],
+    "membership_proves_matching_sample_records": false,
+    "relative_composition_recoverable_as_counts": false,
+    "numeric_age_support_is_second_fossil_occurrence_data": false,
+    "physical_file_checksums_verified": false,
+    "licensed_underlying_sources_individually_verified": false
+  },
+  "scientific_boundary": {
+    "candidate_relation": "same_local_conditions_candidate",
+    "dated_fossil_presence_and_pollen_counts_or_composition_can_support_paleobiological_context": true,
+    "dating_constraints_standalone_role": "chronological input to interpreting a biological series",
+    "record_level_taxonomy_sample_pairing_and_age_verification_pending": true,
+    "life_origin_inferred": false
+  },
+  "limits": {"g2": "open", "formal_admission": false, "research_payload_requests": 0,
+             "site_detail_rows_retained": 0, "mapping_state_changed": false}
+}

@@ -1,0 +1,141 @@
+{
+  "scope": "synthetic_boolean_metadata_only",
+  "defaults": {
+    "task_defined": true,
+    "unit_defined": true,
+    "query_distribution_known": true,
+    "locked_comparator": true,
+    "author_score_anchor": true,
+    "article_version_bound": true,
+    "span_cited": true,
+    "span_supports_claim": true,
+    "scope_matches": true,
+    "same_task_and_source": true,
+    "same_metric_and_baseline": true,
+    "third_party_run_record": true,
+    "target_distribution_confirmed": true,
+    "missing_evidence_accounted": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "retrieval_score",
+      "overrides": {},
+      "expected": "documented_retrieval_performance"
+    },
+    {
+      "id": "T02",
+      "claim": "retrieval_score",
+      "overrides": {
+        "unit_defined": false
+      },
+      "expected": "pending:unit_defined"
+    },
+    {
+      "id": "T03",
+      "claim": "retrieval_score",
+      "overrides": {
+        "query_distribution_known": false
+      },
+      "expected": "pending:query_distribution_known"
+    },
+    {
+      "id": "T04",
+      "claim": "retrieval_score",
+      "overrides": {
+        "locked_comparator": false
+      },
+      "expected": "pending:locked_comparator"
+    },
+    {
+      "id": "T05",
+      "claim": "citation_support",
+      "overrides": {},
+      "expected": "claim_support_ready_for_review"
+    },
+    {
+      "id": "T06",
+      "claim": "citation_support",
+      "overrides": {
+        "span_cited": false
+      },
+      "expected": "pending:span_cited"
+    },
+    {
+      "id": "T07",
+      "claim": "citation_support",
+      "overrides": {
+        "span_supports_claim": false
+      },
+      "expected": "pending:span_supports_claim"
+    },
+    {
+      "id": "T08",
+      "claim": "citation_support",
+      "overrides": {
+        "scope_matches": false
+      },
+      "expected": "pending:scope_matches"
+    },
+    {
+      "id": "T09",
+      "claim": "citation_support",
+      "overrides": {
+        "missing_evidence_accounted": false
+      },
+      "expected": "pending:missing_evidence_accounted"
+    },
+    {
+      "id": "T10",
+      "claim": "third_party",
+      "overrides": {},
+      "expected": "third_party_comparison_ready_for_review"
+    },
+    {
+      "id": "T11",
+      "claim": "third_party",
+      "overrides": {
+        "third_party_run_record": false
+      },
+      "expected": "pending:third_party_run_record"
+    },
+    {
+      "id": "T12",
+      "claim": "third_party",
+      "overrides": {
+        "same_task_and_source": false
+      },
+      "expected": "pending:same_task_and_source"
+    },
+    {
+      "id": "T13",
+      "claim": "third_party",
+      "overrides": {
+        "same_metric_and_baseline": false
+      },
+      "expected": "pending:same_metric_and_baseline"
+    },
+    {
+      "id": "T14",
+      "claim": "target_domain",
+      "overrides": {},
+      "expected": "target_distribution_ready_for_review"
+    },
+    {
+      "id": "T15",
+      "claim": "target_domain",
+      "overrides": {
+        "target_distribution_confirmed": false
+      },
+      "expected": "pending:target_distribution_confirmed"
+    },
+    {
+      "id": "T16",
+      "claim": "citation_support",
+      "overrides": {
+        "article_version_bound": false
+      },
+      "expected": "pending:article_version_bound"
+    }
+  ]
+}

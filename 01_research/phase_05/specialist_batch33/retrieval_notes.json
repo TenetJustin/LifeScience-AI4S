@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "DOG-NCSU",
+    "url": "https://news.ncsu.edu/2023/06/gait-speed-and-cognition-in-aging-dogs/",
+    "retrieved_at": "2026-12-10T18:46:26+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "机构新闻页请求返回 HTTP 404。改用正式发表全文核对观察对象。",
+    "substitute_anchor_ids": [
+      "DOG-GAIT-MEASURE"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-EVOL-QUERY",
+    "url": "https://api.crossref.org/works?rows=5&query.bibliographic=morphological%20branch%20lengths%20in%20numbers%20of%20character%20changes%20fossil%20dinosaur%20evolutionary%20rates%20phylogeny",
+    "retrieved_at": "2026-12-10T18:45:40+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "索引元数据请求返回 HTTP 429。以出版商正文缩小可写结论。",
+    "substitute_anchor_ids": [
+      "FOSSIL-SCALE"
+    ]
+  },
+  {
+    "source_id": "DINO-MODE-EPMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cub.2014.08.034&format=json&resultType=core",
+    "retrieved_at": "2026-12-10T18:46:26+00:00",
+    "error": "The read operation timed out",
+    "result": "读取索引接口超时。已核的替代全文未给出同尺度演化路径原证。",
+    "substitute_anchor_ids": [
+      "FOSSIL-SCALE",
+      "FOSSIL-DISSIM"
+    ]
+  },
+  {
+    "source_id": "FOSSIL-PRIMATE-ORIG",
+    "url": "https://doi.org/10.1046/j.1095-8312.2002.00081.x",
+    "retrieved_at": "2026-12-10T18:47:43+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "原论文直接请求返回 HTTP 403。未用其元数据代替实际路径尺度。",
+    "substitute_anchor_ids": [
+      "FOSSIL-SCALE"
+    ]
+  },
+  {
+    "source_id": "PET-NUTRIENT-QUERY",
+    "url": "https://api.crossref.org/works?rows=5&query.title=nutrient%20composition%20analysis%20comparison%20of%20commercial%20cat%20foods%20nutritional%20label%20guarantees",
+    "retrieved_at": "2026-12-10T18:46:26+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "索引查询收到 HTTP 429。正式期刊全文确认实际摄食与日粮总体组分。",
+    "substitute_anchor_ids": [
+      "CAT-INTAKE-DAILY",
+      "CAT-DIET-COMPOSITION"
+    ]
+  }
+]

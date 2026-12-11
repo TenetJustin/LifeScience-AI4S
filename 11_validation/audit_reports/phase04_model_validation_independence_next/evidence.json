@@ -1,0 +1,43 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "task": "04.14",
+  "recommendation": "partial",
+  "scope": "普通河流流量预测模型的发表证据、独立观察、同化与评价的重叠及版本范围。",
+  "documents": {
+    "ROJAS-CROSSREF": {"url": "https://api.crossref.org/works/10.1111/1752-1688.12820", "status": 200, "format": "json", "role": "publisher_deposited_abstract", "cache": "phase04_independent_hydro_rojas_crossref.json", "retrieved_mtime_beijing": "2026-12-11T07:22:00+08:00", "bytes": 9087, "sha256": "972b55d66b3d6bdca3ceb66ffbd9a0ecc66c26f5ce8b23a1022e34ac6399ecd9", "fields": [[["message","DOI"],"10.1111/1752-1688.12820"],[["message","published-online","date-parts",0],[2019,12,17]],[["message","published-print","date-parts",0],[2020,8]],[["message","page"],"568-585"]], "abstract_markers": ["of the National Water Model (NWM) v1.0 in Iowa", "provided an independent nonassimilated dataset", "between May 2016 and April 2017", "KGE = 0.1", "KGE = −0.4", "KGE = 0.8", "KGE = −0.2"]},
+    "ROJAS-INDEX": {"url": "https://api.openalex.org/works/https://doi.org/10.1111/1752-1688.12820", "status": 200, "format": "json", "role": "bibliographic_crosscheck", "cache": "phase04_independent_hydro_rojas_openalex.json", "retrieved_mtime_beijing": "2026-12-11T07:22:00+08:00", "bytes": 14719, "sha256": "6a84e85a56e0e6cbf93d1e8a8be7d1fd6754427be8b93863f027ac10434cdad8", "fields": [[["doi"],"https://doi.org/10.1111/1752-1688.12820"],[["authorships",0,"institutions",0,"display_name"],"University of Iowa"]]},
+    "SEO-CROSSREF": {"url": "https://api.crossref.org/works/10.1111/1752-1688.12955", "status": 200, "format": "json", "role": "publication_identity", "cache": "phase04_independent_hydro_iowa_crossref.json", "retrieved_mtime_beijing": "2026-12-11T07:22:18+08:00", "bytes": 10535, "sha256": "fd250da77c322ba5b6af52ed60717bc4d94e7e3c29fe073d998acef6d6d39f70", "fields": [[["message","DOI"],"10.1111/1752-1688.12955"],[["message","published-online","date-parts",0],[2021,10,29]],[["message","page"],"875-884"]]},
+    "SEO-NOAA": {"url": "https://repository.library.noaa.gov/view/noaa/57039", "status": 200, "format": "html", "role": "official_deposited_manuscript_landing", "cache": "phase04_independent_hydro_iowa_noaa.html", "retrieved_mtime_beijing": "2026-12-11T07:21:17+08:00", "bytes": 64611, "sha256": "9de8246931a0b4cf7d9be0339e970bed51566a5db3ead10cad4133221909fd04", "markers": ["citation_doi\" content=\"10.1111/1752-1688.12955", "noaa_57039_DS1.pdf", "assimilated 15‐min streamflow data"]},
+    "SEO-ACCEPTED": {"url": "https://repository.library.noaa.gov/view/noaa/57039/noaa_57039_DS1.pdf", "status": 200, "format": "pdf", "role": "author_accepted_manuscript", "cache": "phase04_independent_hydro_iowa_article.pdf", "retrieved_mtime_beijing": "2026-12-11T07:21:26+08:00", "bytes": 344983, "sha256": "db98aab86ac95159d9c57098fe01524bc47d7db5117b02331a73b00c485940f1", "page_markers": [[1,"author manuscript accepted for publication"],[2,"at 140 U.S. Geological Survey stream gauge stations"],[2,"at 70 downstream stations"],[4,"from the NWM version 1.2.2, rather than the current operational version, 2.0"],[7,"including the 70 evaluation locations"],[7,"therefore, we decided to retrieve the simulated streamflow values"],[7,"assuming that the effects of channel routing and lateral inflow"],[7,"without DA (NoDA) and persistence"],[9,"persistence seems better at many locations than that of model simulation with NoDA"]]},
+    "SEO-INDEX": {"url": "https://api.openalex.org/works/https://doi.org/10.1111/1752-1688.12955", "status": 200, "format": "json", "role": "bibliographic_crosscheck", "cache": "phase04_independent_hydro_second.json", "retrieved_mtime_beijing": "2026-12-11T07:21:06+08:00", "bytes": 18357, "sha256": "c51c8e0474aa2e4f4e9cd5995120550700313807ac9514eb5f7e34d77aad4d22", "fields": [[["doi"],"https://doi.org/10.1111/1752-1688.12955"],[["authorships",0,"institutions",0,"display_name"],"University of Iowa"]]},
+    "NOAA-RETROSPECTIVE-CATALOGUE": {"url": "https://registry.opendata.aws/nwm-archive/", "status": 200, "format": "html", "role": "metadata_only", "cache": "phase04_independent_hydro_nwm_registry.html", "retrieved_mtime_beijing": "2026-12-11T07:20:40+08:00", "bytes": 23700, "sha256": "d02881a3ba9f0a0506cc77f512f80536bdc7773399f27fe54965f300cbac5128", "markers": ["NOAA National Water Model CONUS Retrospective Dataset", "Version 2.1 - A 42-year", "Version 1.2 - A 25-year"]}
+  },
+  "blocked_study_routes": {
+    "ROJAS-WILEY": {"url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.12820", "status": 403, "client_exit_code": 22, "bytes": 0, "recover_with": ["ROJAS-CROSSREF", "ROJAS-INDEX"]},
+    "SEO-WILEY": {"url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.12955", "status": 403, "client_exit_code": 22, "bytes": 0, "recover_with": ["SEO-NOAA", "SEO-ACCEPTED", "SEO-CROSSREF"]}
+  },
+  "case": {
+    "id": "NWM-IOWA-IND",
+    "scientific_question": "国家水文模型在普通河流的参考目标中取得怎样的技能，独立站点及尺度如何改变评价？",
+    "scientific_units": ["按真实流域及水文观测量分组的流量时序", "针对特定窗口和发布版的预测或分析输出", "按站点来源、观测角色及尺度区分的评分"],
+    "primary_report": {
+      "doi": "10.1111/1752-1688.12820", "authors": "Rojas、Quintero、Krajewski，爱荷华大学 Iowa Flood Center",
+      "model": "NWM v1.0 的 analysis-and-assimilation 配置", "period": "2016年5月至2017年4月",
+      "reference_roles": {"IFCBS": "作者明确写为独立、未参与同化的桥梁传感器参照，含水位与流量资料", "USGS": "模型的同化来源族及论文的比较资料组，不能因此视作所有评分单元都独立"},
+      "published_values": {"metric": "Kling–Gupta efficiency", "large_basin_over_10000_km2": {"IFCBS": 0.1,"USGS": 0.8}, "small_basin_under_1000_km2": {"IFCBS": -0.4,"USGS": -0.2}},
+      "source_scope": "出版社向 Crossref 提交的摘要明确给出变量、时间、比较来源和署名作者评价。未复核独立参照的原始行、训练/校准历史或评测分母。"
+    },
+    "related_report": {
+      "doi": "10.1111/1752-1688.12955", "authors": "Seo、Krajewski、Quintero，爱荷华大学 Iowa Flood Center",
+      "model": "研究建模实现使用 NWM v1.2.2 的输入配置历史，论文所称当时业务版为 2.0", "period": "2016–2018",
+      "scope": "接受稿摘要报告 140 个同化观测地点、70 个下游评价地点。后者本身也可作其下游河段的输入点。作者避开直接使用该评价点更新后的值，选取相邻上游模拟作为比较并明示其假设。全体评测点不能据此视为来自独立来源或未参与任意同化。",
+      "published_metrics": "并列有同化、无同化和持续性对照，评价 KGE、年总量及峰值。作者报告在许多位置，持续性的 KGE 高于无同化模型。保留失败维度及比较条件。",
+      "relationship_to_primary": "同一研究方向的另外一项，两个署名人相同。版本、时期和参照定义不同，不能代证原研究的逐项同设置复算。"
+    },
+    "actual_model_build_verified": null,
+    "independent_reference_raw_members_verified": null,
+    "actual_original_metrics_replayed": false,
+    "formal_asset_admission": false
+  },
+  "scope_counts": {"core_public_receipts": 7, "core_blocked_publisher_routes": 2, "dataset_payloads_read": 0, "model_payloads_read": 0, "actual_model_runs": 0, "independent_member_manifests": 0, "formal_admissions": 0}
+}

@@ -1,0 +1,88 @@
+{
+  "baseline": "aae7ddccefa09fd6509d5b6799dbdd9d2fda89bb",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issues": [
+    {
+      "reference": "S09",
+      "decision": "retain_candidate_reparent",
+      "legacy_path": "E05.03.01.01",
+      "candidate_path": "E05.02.03",
+      "old_ancestor": "E05.03",
+      "new_parent": "E05.02",
+      "basis": "以直接可评价且独立交付的工程对象判定。已独立发布的细胞系统自身功能区别于整体组织或类器官的结构或功能。比较组织与材料时按主要终点和最小可解释资产单元。",
+      "sources": ["mesh_tissue_v2026", "mesh_tissue_concept_v2026", "cartilage_canonical", "nsfc_c03"],
+      "still_open": "E05.03.01 与唯一叶 E05.03.01.02 的有效范围近同，待根据可重复区分的反例决定增加真正必要的细分，或在独立迁移审查中合并。"
+    },
+    {
+      "reference": "SCI-02:197",
+      "decision": "conditional_same_scope",
+      "mapping_a": "A09.04.01",
+      "mapping_e": "E05.02.03",
+      "automatic_conversion": false,
+      "conditions": "须确认直接观察单位为细胞系统本身，且独立可解释地交付工程功能、适用性或稳定性资料。组织功能、临床终点及代谢或生产目标另行编目。",
+      "sources": ["cartilage_canonical", "maci_public_summary", "potency"],
+      "still_open": "真实且独立发布的通用工程细胞功能资产正例待绑定。A09.03.02 需在叶定义中明确生产或代谢目标。"
+    }
+  ],
+  "candidate_clarification": {
+    "node_id": "A09.03.02",
+    "depends_on_parent": "A09.03",
+    "definition": "以代谢目标或生产目标为中心，研究工程化细胞或菌株自身性能及稳定性。",
+    "inclusion": "直接代谢表型或生产能力是主要结果，且评价单位为细胞或菌株本身。",
+    "exclusion": "无代谢或生产目标的一般独立工程细胞性能，整条生产线控制、工厂级产能及专属产品质量。",
+    "status": "proposed_same_parent_refinement"
+  },
+  "cases": [
+    {
+      "id": "S09-CARTILAGE-CONSTRUCT",
+      "kind": "published_research_result",
+      "observation_unit": "tissue_construct",
+      "independent_scope": true,
+      "production_or_metabolic_aim": false,
+      "source_ids": ["cartilage_canonical"],
+      "expected_route": ["A09.04.02", "E05.03.01.02"],
+      "observation": "原论文摘要的主要成果是人源软骨构建体的组织学与力学性质，材料与培养细胞组成不改变该主要观察单位。数据可用性段指向论文及附录。本次判定覆盖论文内该成果，尚未绑定单独发行的数据集。"
+    },
+    {
+      "id": "S09-MACI-PATIENT-ENDPOINTS",
+      "kind": "regulatory_summary_result",
+      "observation_unit": "patient_clinical_outcome",
+      "independent_scope": true,
+      "production_or_metabolic_aim": false,
+      "source_ids": ["maci_public_summary", "maci_ema"],
+      "expected_route": ["clinical_scope_review"],
+      "observation": "EMA 主研究结果按成人患者膝痛与功能衡量。患者结局不同于构建体或细胞自身性能。EPAR 是历史监管摘要，无临床数据集版本判定。"
+    },
+    {
+      "id": "S09-INDEPENDENT-CELL-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "observation_unit": "engineered_cell",
+      "independent_scope": true,
+      "production_or_metabolic_aim": false,
+      "source_ids": [],
+      "expected_route": ["A09.04.01", "E05.02.03"],
+      "observation": "存在独立交付的工程细胞自身性能表，主要问题与组织、代谢生产及患者疗效均无关。检验迁移后的父子范围及 A09.03.02 叶定义的潜在重复。"
+    },
+    {
+      "id": "S09-PRODUCTION-CELL-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "observation_unit": "engineered_cell",
+      "independent_scope": true,
+      "production_or_metabolic_aim": true,
+      "source_ids": [],
+      "expected_route": ["A09.03.02", "E05.02.02.02"],
+      "observation": "独立评价记录的主要端点是生产目标下的细胞性能。用于检验同观测尺度而不同科学目的的分流。"
+    },
+    {
+      "id": "S09-CELL-COMPONENT-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "observation_unit": "engineered_cell",
+      "independent_scope": false,
+      "production_or_metabolic_aim": false,
+      "source_ids": [],
+      "expected_route": ["hold_for_asset_boundary"],
+      "observation": "组织成果中的细胞来源或配套记录没有单独可解释的直接功能交付。该组件不单独生成工程细胞主路径。"
+    }
+  ]
+}

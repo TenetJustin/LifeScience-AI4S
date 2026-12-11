@@ -1,0 +1,196 @@
+{
+  "baseline": "694aa11a86a319f550584f50fcf20ff43b0c8589",
+  "capture_scope": "Public benign fruit morphometry, archival cattle parental records, and optical marine ecology only.",
+  "sources": [
+    {
+      "source_id": "LIVESTOCK-HERDBOOK-PORTUGAL-ORIGINAL",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7692864/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7692864/",
+      "retrieved_at": "2026-12-10T22:04:12+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 350016,
+      "sha256": "3d792eff4bc61fa90d656dfdab12edcc5d20b757b6912f8ffadab7cefa57f022",
+      "extension": "html",
+      "edition": "Animals (2020), DOI 10.3390/ani10111990, PMC7692864, author full article on official herdbook records",
+      "access_scope": "public_readable_reference_evidence_only",
+      "retrieval_mode": "current_response"
+    },
+    {
+      "source_id": "LIVESTOCK-HISTORICAL-AZAWAK-MANIFEST",
+      "url": "https://zenodo.org/api/records/24610430",
+      "effective_url": "https://zenodo.org/api/records/24610430",
+      "retrieved_at": "2026-12-10T22:04:12+00:00",
+      "content_type": "application/json",
+      "status_code": 200,
+      "bytes": 4879,
+      "sha256": "851c49f9243642e2ab41491e5349532df12ba357d53888de2fc38b9eb64359b1",
+      "extension": "json",
+      "edition": "Zenodo fixed DOI 10.5281/zenodo.24610430, record 24610430, published 2026-11-27, official author deposit metadata",
+      "access_scope": "public_readable_reference_evidence_only",
+      "retrieval_mode": "current_response"
+    },
+    {
+      "source_id": "CFIA-ROSINETTE-REUSED-SNAPSHOT",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+      "effective_url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/app/app00008824e.shtml",
+      "retrieved_at": "2026-12-10T21:55:47+00:00",
+      "content_type": "text/html",
+      "status_code": 200,
+      "bytes": 27459,
+      "sha256": "1a31960ba1c97b8936f4e35a4fdec4f184efa9cdbeb2017dd9ac3aa296fe8a88",
+      "extension": "html",
+      "edition": "Canadian Food Inspection Agency, Rosinette application 12-7624, certificate 4863, page modified 2023-09-18",
+      "access_scope": "public_readable_reference_evidence_only",
+      "retrieval_mode": "reused_verified_prior_response",
+      "prior_receipt": "01_research/phase_05/specialist_batch68/evidence_receipts.json",
+      "prior_source_id": "CFIA-APPLE-ROSINETTE"
+    },
+    {
+      "source_id": "SEAFLOW-ARTICLE-REUSED",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6874581/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6874581/",
+      "retrieved_at": "2026-12-10T21:46:51+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "status_code": 200,
+      "bytes": 159273,
+      "sha256": "0ffd717df11de41ceab8e33b505242569896b057087c9972b51e3f0ce4bbdd4e",
+      "extension": "html",
+      "edition": "Scientific Data (2019), DOI 10.1038/s41597-019-0292-2, PMC6874581, author full article",
+      "access_scope": "public_readable_reference_evidence_only",
+      "retrieval_mode": "reused_verified_prior_response",
+      "prior_receipt": "01_research/phase_05/specialist_batch66/evidence_receipts.json",
+      "prior_source_id": "SEAFLOW-CELL-OPTICAL-ORIGINAL"
+    },
+    {
+      "source_id": "SEAFLOW-V1-REUSED",
+      "url": "https://zenodo.org/api/records/2678022",
+      "effective_url": "https://zenodo.org/api/records/2678022",
+      "retrieved_at": "2026-12-10T21:48:33+00:00",
+      "content_type": "application/json",
+      "status_code": 200,
+      "bytes": 6164,
+      "sha256": "efabf38b11aa68d690e20f6d8896a61028f794210bc37557d918b1ebb50d635e",
+      "extension": "json",
+      "edition": "Zenodo exact DOI 10.5281/zenodo.2678022, publisher record 2678022, version 1.0 released 2019-05-22",
+      "access_scope": "public_readable_reference_evidence_only",
+      "retrieval_mode": "reused_verified_prior_response",
+      "prior_receipt": "01_research/phase_05/specialist_batch66/evidence_receipts.json",
+      "prior_source_id": "SEAFLOW-ZENODO-ORIGINAL-VERSION"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B70-FRUIT-MATERIAL",
+      "source_id": "CFIA-ROSINETTE-REUSED-SNAPSHOT",
+      "locator": "Registration identity and comparison table headers",
+      "nearby_text": "Application Number: 12-7624",
+      "verified_scope": "同一正式档案的申请号具体连接该品种及其果实观察，不能用不同来历的同名品种替代。"
+    },
+    {
+      "id": "B70-FRUIT-HEIGHT",
+      "source_id": "CFIA-ROSINETTE-REUSED-SNAPSHOT",
+      "locator": "Comparison tables, denominated variety columns and fruit height",
+      "nearby_text": "Fruit height ( cm )",
+      "verified_scope": "官方原件报告有量纲果高记录和按品种汇总。没有保存实际数值或作业条件。"
+    },
+    {
+      "id": "B70-FRUIT-DIAMETER",
+      "source_id": "CFIA-ROSINETTE-REUSED-SNAPSHOT",
+      "locator": "Comparison tables, fruit diameter and accompanying description",
+      "nearby_text": "Fruit diameter ( cm )",
+      "verified_scope": "果径观测单独体现单位，保留品种层级与可比较度量；用途不是潜在改良目标。"
+    },
+    {
+      "id": "B70-HERD-PARENTS",
+      "source_id": "LIVESTOCK-HERDBOOK-PORTUGAL-ORIGINAL",
+      "locator": "Materials and methods, herdbook data properties",
+      "nearby_text": "sire and dam identification",
+      "verified_scope": "同一专业协会系谱资料的动物标识和父母角色可查，按声明登记事实，不含身份值。"
+    },
+    {
+      "id": "B70-HERD-UNKNOWN",
+      "source_id": "LIVESTOCK-HERDBOOK-PORTUGAL-ORIGINAL",
+      "locator": "Discussion, supplementary section and unknown paternity",
+      "nearby_text": "without confirmed paternity",
+      "verified_scope": "保留未确认记录的标志。家系的存在不证明任意两动物确有关联。"
+    },
+    {
+      "id": "B70-ZEBU-HISTORICAL",
+      "source_id": "LIVESTOCK-HISTORICAL-AZAWAK-MANIFEST",
+      "locator": "Official DOI metadata and declaration of historical data role",
+      "nearby_text": "historical pedigree",
+      "verified_scope": "独立传统畜牧来源正式发布单元明确包含历史系谱，其档案与葡萄牙协会研究不是同一人群。"
+    },
+    {
+      "id": "B70-ZEBU-ESTIMATES",
+      "source_id": "LIVESTOCK-HISTORICAL-AZAWAK-MANIFEST",
+      "locator": "Metadata description, modeled and simulated values",
+      "nearby_text": "simulated true breeding values",
+      "verified_scope": "作者用单独术语说明模型与模拟结果，不作为该项目新确认的实测表型或选育方案。"
+    },
+    {
+      "id": "B70-SEA-NATURAL",
+      "source_id": "SEAFLOW-ARTICLE-REUSED",
+      "locator": "Author abstract, scope of in-situ observations",
+      "nearby_text": "continuous shipboard observations",
+      "verified_scope": "原作者明确自然海水观测语境。没有保存精确地点、轨迹或操作。"
+    },
+    {
+      "id": "B70-SEA-CELL-SIGNAL",
+      "source_id": "SEAFLOW-ARTICLE-REUSED",
+      "locator": "Original Table 1, population categories",
+      "nearby_text": "synecho ( Synechococcus )",
+      "verified_scope": "自然海洋光合类别是公开表的群标签，而非具体菌株或独立确认的物种分类。"
+    },
+    {
+      "id": "B70-SEA-PE-UNIT",
+      "source_id": "SEAFLOW-ARTICLE-REUSED",
+      "locator": "Original Table 1, pe_med measurement and unit",
+      "nearby_text": "pe_med median of phycoerythrin fluorescence unitless",
+      "verified_scope": "归档表定义样本窗内该光学类群的无量纲相对荧光摘要，与 eukaryotic chl_med 是不同的字段和类群。"
+    },
+    {
+      "id": "B70-SEA-VERSION",
+      "source_id": "SEAFLOW-V1-REUSED",
+      "locator": "Zenodo exact version release metadata, member listing",
+      "nearby_text": "SeaFlow_ScientificData_2019-05-22.xlsx",
+      "verified_scope": "复用已核版次 1.0 的固定公开档案身份。未取录目标数值或方法。"
+    }
+  ],
+  "observed_outputs": [
+    {
+      "demand_id": "DREQ-0397",
+      "application": "12-7624",
+      "certificate": "4863",
+      "variety": "Rosinette",
+      "reported_fields": [
+        "Fruit height (cm)",
+        "Fruit diameter (cm)"
+      ],
+      "prior_scope_used_for_this_demand": false
+    },
+    {
+      "demand_id": "DREQ-0423",
+      "article_doi": "10.3390/ani10111990",
+      "separate_history_archive": "10.5281/zenodo.24610430",
+      "separate_history_publication_date": "2026-11-27",
+      "estimated_or_simulated_values_in_scope": false
+    },
+    {
+      "demand_id": "DREQ-0595",
+      "archive_doi": "10.5281/zenodo.2678022",
+      "numbered_version": "1.0",
+      "reported_fields": [
+        "time",
+        "pop=synecho",
+        "pe_med: unitless"
+      ],
+      "prior_scope_fields": [
+        "pop=picoeuk",
+        "chl_med: unitless"
+      ]
+    }
+  ],
+  "payload_retrieved": false
+}

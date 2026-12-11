@@ -1,0 +1,259 @@
+{
+  "baseline": "800850c73f32204cad938a9bfcb590c94337f0f1",
+  "browser": "Chromium 156.0.8078.79",
+  "playwright": "1.62.0",
+  "route": "/10_prototype/dataset_catalog/",
+  "scope": "synthetic catalogue, isolated headless browser, loopback only",
+  "app_paths_sha256": {
+    "catalog-core.mjs": "62a231229a136f6903ac3d29dfb827533efe02daa608c1e2b1ce263a912bd4d1",
+    "catalog.css": "6113bb03d30b7b05b2601ae50853645df76b7b5e1c5ab499ad76e04583c76858",
+    "catalog.fixture.json": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c",
+    "catalog.mjs": "43dc9bc19e64ae713f32ca075f471b94e670a1a84bda7693ab39ce73ad4ae981",
+    "index.html": "dda44336fa5b77d503d45f2db1715b4c29fc5ff50124108c7d26e8b60e219a3e"
+  },
+  "external_destinations_blocked": [],
+  "actual_assets_accessed": 0,
+  "granted_permissions": 0,
+  "real_user_acceptance_sessions": 0,
+  "gates": {
+    "G2": "open",
+    "G3": "open"
+  },
+  "passed": 11,
+  "total": 11,
+  "cases": [
+    {
+      "case": "switch_a_e_and_metadata",
+      "tasks": [
+        "13.10",
+        "13.11"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "A": [
+          "DEMO-BIRD-VISITS",
+          "DEMO-ECO-BIBLIO",
+          "DEMO-PHENOLOGY",
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ],
+        "E": [
+          "DEMO-BIRD-VISITS",
+          "DEMO-ECO-BIBLIO",
+          "DEMO-PHENOLOGY",
+          "DEMO-TIDAL-COVER",
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ],
+        "metadata": [
+          "DEMO-BIRD-VISITS",
+          "DEMO-ECO-BIBLIO",
+          "DEMO-INDEX-PENDING",
+          "DEMO-PHENOLOGY",
+          "DEMO-TIDAL-COVER",
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ]
+      }
+    },
+    {
+      "case": "unclassified_discovery_only_in_metadata_view",
+      "tasks": [
+        "13.10",
+        "13.11"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "metadata_query": [
+          "DEMO-INDEX-PENDING"
+        ],
+        "A_matches": 0,
+        "E_matches": 0
+      }
+    },
+    {
+      "case": "expand_two_hierarchy_levels_and_select_child",
+      "tasks": [
+        "13.11"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "expanded_nodes": [
+          "生态主题",
+          "生态系统观测"
+        ],
+        "selected_node": "湿地地表变化",
+        "records": [
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ]
+      }
+    },
+    {
+      "case": "call_number_remains_track_specific",
+      "tasks": [
+        "13.11"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "A_code": [
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ],
+        "A_code_in_E": [],
+        "E_code": [
+          "DEMO-TIDAL-COVER",
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ]
+      }
+    },
+    {
+      "case": "combined_filters_with_exact_fixture_evidence",
+      "tasks": [
+        "13.12"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "intersection": [
+          "DEMO-WETLAND-2024"
+        ],
+        "source_paths": [
+          "/records/1/release",
+          "/records/0/summary"
+        ],
+        "prior_release_value": "2023-demo.1"
+      }
+    },
+    {
+      "case": "navigate_history_and_derived_target",
+      "tasks": [
+        "13.13",
+        "13.14"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "starting_release": "2024-demo.2",
+        "older_exact_record": "DEMO-WETLAND-2023",
+        "derivation_target": "DEMO-TIDAL-COVER"
+      }
+    },
+    {
+      "case": "import_and_export_a_distinct_fixture_snapshot",
+      "tasks": [
+        "13.14"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "original_records": 7,
+        "roundtrip_records": 7,
+        "snapshot": "catalog-review-fixture-2",
+        "schema_version": "catalog-fixture-1",
+        "tracks": {
+          "A": "A-demo.1",
+          "E": "E-demo.1"
+        }
+      }
+    },
+    {
+      "case": "unresolved_evidence_and_relation_stay_unresolved",
+      "tasks": [
+        "13.12",
+        "13.13"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "unresolved_pointer_has_explicit_message": true,
+        "unknown_relation_target_has_no_navigation": true
+      }
+    },
+    {
+      "case": "unsupported_import_preserves_previous_snapshot",
+      "tasks": [
+        "13.14"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "active_snapshot": "catalog-demo-1",
+        "visible_records": 7,
+        "unsupported_schema_rejected": "catalog-fixture-upcoming"
+      }
+    },
+    {
+      "case": "display_empty_state_and_clear_filters",
+      "tasks": [
+        "13.10",
+        "13.12"
+      ],
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true,
+      "observations": {
+        "empty_matches": [],
+        "restored_records": [
+          "DEMO-BIRD-VISITS",
+          "DEMO-ECO-BIBLIO",
+          "DEMO-PHENOLOGY",
+          "DEMO-WETLAND-2023",
+          "DEMO-WETLAND-2024"
+        ]
+      }
+    },
+    {
+      "case": "basic_narrow_mode_search_and_details",
+      "tasks": [
+        "13.10"
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true,
+      "observations": {
+        "viewport_width": 390,
+        "max_page_width": 390,
+        "interactive_record": [
+          "DEMO-BIRD-VISITS"
+        ]
+      }
+    }
+  ]
+}

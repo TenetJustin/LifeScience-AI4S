@@ -1,0 +1,53 @@
+[
+  {
+    "source_id": "HUMAN-CALCIUM-PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2909433/",
+    "retrieved_at": "2026-12-10T18:35:01+00:00",
+    "status_code": 200,
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2909433/",
+    "content_type": "text/html",
+    "bytes": 169519,
+    "sha256": "30ea714c8c66e69b8b35a9015539930aa5a25c8c68db23889be1a11bfdae8306",
+    "extension": "html",
+    "error": "返回内容的题名和 DOI 对应不同文章，未用于人体吸收证据。",
+    "result": "http_ok_non_target_article",
+    "substitute_anchor_ids": [
+      "CALCIUM-END",
+      "CALCIUM-REPORT"
+    ]
+  },
+  {
+    "source_id": "CALCIUM-ORIGINAL",
+    "url": "https://doi.org/10.1093/jn/135.10.2379",
+    "retrieved_at": "2026-12-10T18:35:42+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "tunnel_http_403_used_indexed_primary_abstract",
+    "substitute_anchor_ids": [
+      "CALCIUM-END",
+      "CALCIUM-REPORT"
+    ]
+  },
+  {
+    "source_id": "ARTERIAL-PUBLISHER",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/cnm.2732",
+    "retrieved_at": "2026-12-10T18:35:01+00:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "http_403_used_publisher_registered_abstract",
+    "substitute_anchor_ids": [
+      "ARTERIAL-CASES",
+      "ARTERIAL-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "ARTERIAL-UQ-PUBLISHER",
+    "url": "https://doi.org/10.1016/j.cma.2020.113030",
+    "retrieved_at": "2026-12-10T18:36:17+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "tunnel_http_403_retrieved_primary_pmc_article",
+    "substitute_anchor_ids": [
+      "UQ-MULTILEVEL",
+      "UQ-ESTIMATOR"
+    ]
+  }
+]

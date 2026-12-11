@@ -1,0 +1,24 @@
+[
+  {
+    "source_id": "WBC-HEALTHY-REF",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22complete%20blood%20count%22%20AND%20TITLE_ABS%3A%22reference%20intervals%22%20AND%20TITLE_ABS%3A%22healthy%20adults%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T21:01:18+00:00",
+    "error": "The read operation timed out",
+    "result": "健康临床参考区间索引读取超时。直接期刊正文证实合格分母及计数尺度。",
+    "substitute_anchor_ids": [
+      "CBC-KENYA-N",
+      "CBC-HAN-DENOM"
+    ]
+  },
+  {
+    "source_id": "WBC-POST-PERSON",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3A%22leukocyte%20count%22%20AND%20TITLE_ABS%3Alongitudinal%20AND%20TITLE_ABS%3Apostpartum%20AND%20TITLE_ABS%3A%22healthy%22%20AND%20OPEN_ACCESS%3AY",
+    "retrieved_at": "2026-12-10T21:01:18+00:00",
+    "error": "The read operation timed out",
+    "result": "产后同一人时间索引读取超时，后续定点原文只确认研究重复测量和人群参考区间。",
+    "substitute_anchor_ids": [
+      "WBC-REPEAT",
+      "WBC-REFERENCE"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "candidate_version": "m1-draft.1",
+  "task": "auxiliary_cross_track_scope_closure",
+  "status": "partial_cases_adjudicated",
+  "g2": "open",
+  "apply_to_tree": false,
+  "targets": [
+    {"node":"A00.01","parent":"A00","current_pointer":"/nodes/2","audit_pointer":"/nodes/2"},
+    {"node":"E00.01","parent":"E00","current_pointer":"/nodes/314","audit_pointer":"/nodes/314"}
+  ],
+  "inherited_conditional_pairs": [
+    {"number":224,"index":223,"a":"A00.01.01","e":"E00.01.01","role":"fact_graph"},
+    {"number":225,"index":224,"a":"A00.01.02","e":"E00.01.02","role":"research_corpus"},
+    {"number":226,"index":225,"a":"A00.01.03","e":"E00.01.03","role":"joint_synthesis"}
+  ],
+  "earlier_r01": {
+    "path":"02_taxonomy/science_review/g2_batch20/proposed_edits.json",
+    "second_level_positions":[1,2,15,16],
+    "preservation":"既有 R01 节点/规则草案及 224–226 关系方案保留，本轮添加作用轴和真实排除依据。"
+  },
+  "scope_axis": {
+    "current_gap":"传统专业学科或宏观知识群的标签未区分辅助资源的入围资格和科学主题。",
+    "candidate_explanation":"按已固定交付的辅助编目作用、分轨跨两个一级科学范围及不可恢复的共同科学用途评估入围；按交付主要研究对象细分可查询科学事实、为共同用途编制的可定位文献语料和有证综合结论。",
+    "required_qualification": [
+      "同一可定位实际交付，科学内容与研究目的可回查。",
+      "按 A 和 E 分开核实至少两个非辅助一级的实质科学内容及其共同研究必要性。",
+      "用版本、组件和既有持久标识做独立拆分对照；如果链接、引用或已发布规则可以重建共同用途，应优先独立编目。",
+      "目录、期刊、术语、专题综合及独立评分不能因覆盖面、引用量、主题标签或共用文件直接变为辅助资产。",
+      "在科学接纳以外单独核发行许可、文献再用范围与访问权。保持两轨独立判定与每轨主链。"
+    ],
+    "new_parent_or_mapping_changes":false
+  },
+  "public_cases": [
+    {"id":"NLM_BIBLIOGRAPHIC_CATALOGUE","role":"bibliographic_index","expected":"reference_role",
+     "public_identity":"NLM Catalog 公共入口","source_ids":["NLM-CATALOG"],
+     "limit":"官方明确交付书刊等书目数据访问。该入口不能为某固定生命科学语料或实体图谱提供内容和范围证明。"},
+    {"id":"MESH_CONTROLLED_INDEX","role":"controlled_vocabulary","expected":"reference_role",
+     "public_identity":"NLM MeSH 官方案例页","source_ids":["MESH-HOME"],
+     "limit":"层级术语服务编目与检索。兼容跨主题索引不等于交付跨域可查询研究事实或综合结论。"},
+    {"id":"PLOS_ONE_JOURNAL_IDENTITY","role":"journal_title","expected":"reference_role",
+     "public_identity":"PLOS ONE / ISSN 1932-6203","source_ids":["PLOS-ABOUT","PLOS-ISSN"],
+     "limit":"出版方明确接受跨学科原创稿件，Crossref 确认期刊实体。刊名或 ISSN 无法证明存在可独立识别、不可拆分的生命科学语料。"},
+    {"id":"CROSSREF_SEARCH_METADATA","role":"bibliographic_index","expected":"reference_role",
+     "public_identity":"Crossref REST API 官方说明","source_ids":["CROSSREF-CATALOGUE-SCOPE"],
+     "limit":"官方接口提供研究书目元数据。丰富的书目字段或引用关系不能自行满足项目的科学图谱范围。"},
+    {"id":"NAP_DRI_ENERGY","role":"thematic_synthesis","expected":"domain_scope",
+     "public_identity":"Dietary Reference Intakes for Energy / DOI 10.17226/26818",
+     "prior_record":"02_taxonomy/science_review/g2_batch19/review.json#/cases/1",
+     "limit":"固定专家综合的对象是能量参考量，多来源证据和多个人群不能替代跨两个一级的实际结论证据。"},
+    {"id":"GEOLIFECLEF_SCORING","role":"evaluation_asset","expected":"independent_evaluation",
+     "public_identity":"GeoLifeCLEF 2024 官方竞赛页",
+     "prior_record":"02_taxonomy/m1/stress_review.json#/cases/17/m1",
+     "limit":"竞赛交付按评测目的复核。独立发布的科学观测或文献参考按实际资产与分发边界单独核实。未访问评测题材文件。"},
+    {"id":"IPBES_NEXUS_V5","role":"joint_synthesis","expected":"coverage_pending",
+     "public_identity":"IPBES Nexus 摘要 v5 / DOI 10.5281/zenodo.15673657",
+     "prior_record":"02_taxonomy/science_review/g2_batch19/review.json#/cases/0",
+     "located":true,"roots_are_verified":false,
+     "limit":"固定综合报告有共同主题，尚缺逐结论分轨证明至少两个一级和拆分后用途不可恢复的证据。"}
+  ],
+  "known_no_access":["EUROPE-PMC-ABOUT","FAO-AGRIS-ABOUT","KEW-POWO-ABOUT"],
+  "shadow_fixtures": [
+    {"id":"C01","role":"fact_graph","located":true,"roots_are_verified":true,"roots":["A06","A14"],"joint":true,"split":"lost","expected":"local_aux_candidate"},
+    {"id":"C02","role":"fact_graph","located":true,"roots_are_verified":true,"roots":["A06","A14"],"joint":true,"split":"restored","expected":"components_separable"},
+    {"id":"C03","role":"research_corpus","located":false,"roots_are_verified":true,"roots":["A06","A14"],"joint":true,"split":"lost","expected":"identity_pending"},
+    {"id":"C04","role":"joint_synthesis","located":true,"roots_are_verified":true,"roots":["E02","E04"],"joint":null,"split":"pending","expected":"joint_purpose_pending"},
+    {"id":"C05","role":"joint_synthesis","located":true,"roots_are_verified":true,"roots":["E02","E04"],"joint":true,"split":"pending","expected":"split_test_pending"},
+    {"id":"C06","role":"fact_graph","located":true,"roots_are_verified":true,"roots":["E04","E04"],"joint":true,"split":"lost","expected":"domain_scope"},
+    {"id":"C07","role":"research_corpus","located":true,"roots_are_verified":true,"roots":["A08","A14"],"joint":true,"split":"lost","expected":"local_aux_candidate"},
+    {"id":"C08","role":"research_corpus","located":true,"roots_are_verified":true,"roots":["E04"],"joint":true,"split":"lost","expected":"domain_scope"},
+    {"id":"C09","role":"evaluation_asset","located":true,"roots_are_verified":true,"roots":["A06","A14"],"joint":true,"split":"lost","expected":"independent_evaluation"},
+    {"id":"C10","role":"controlled_vocabulary","located":true,"roots_are_verified":true,"roots":["E02","E04"],"joint":true,"split":"lost","expected":"reference_role"},
+    {"id":"C11","role":"journal_title","located":true,"roots_are_verified":true,"roots":["A06","A14"],"joint":true,"split":"lost","expected":"reference_role"},
+    {"id":"C12","role":"joint_synthesis","located":true,"roots_are_verified":true,"roots":["A06","A14"],"joint":false,"split":"pending","expected":"no_joint_scientific_use"},
+    {"id":"C13","role":"fact_graph","located":true,"roots_are_verified":false,"roots":["E02","E04"],"joint":true,"split":"lost","expected":"coverage_pending"},
+    {"id":"C14","role":"joint_synthesis","located":true,"roots_are_verified":true,"roots":["E04","A08"],"joint":true,"split":"lost","expected":"coverage_pending"},
+    {"id":"C15","role":"joint_synthesis","located":true,"roots_are_verified":true,"roots":["A00","A06"],"joint":true,"split":"lost","expected":"coverage_pending"},
+    {"id":"C16","role":"role_unconfirmed","located":true,"expected":"purpose_pending"}
+  ],
+  "remaining": [
+    "尚未取得在两轨逐项满足资格的同一真实固定交付，也没有实际按现有关系恢复共同科学用途的对照。",
+    "真实综合图谱、文献语料和知识结论的业务拆分还需要按同版组件、科学引用、权利及恢复结果分别审查。",
+    "不因参考型资源返回拒绝而宣布三条历史映射整体失效，不据影子案例或跨学科宣传关闭 G2。"
+  ]
+}

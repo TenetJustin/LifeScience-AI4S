@@ -1,0 +1,540 @@
+{
+  "task": "14.04",
+  "fixed_commit": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "recommendation": "partial",
+  "g2": "open",
+  "candidate_direct_edges": 644,
+  "candidate_AE": {
+    "A": {
+      "nodes_including_root": 312,
+      "direct_edges": 311,
+      "ancestor_pairs_including_direct": 830,
+      "maximum_depth": 3
+    },
+    "E": {
+      "nodes_including_root": 334,
+      "direct_edges": 333,
+      "ancestor_pairs_including_direct": 1158,
+      "maximum_depth": 4
+    }
+  },
+  "historical_AE": {
+    "A": {
+      "nodes_including_root": 310,
+      "direct_edges": 309,
+      "ancestor_pairs_including_direct": 825,
+      "maximum_depth": 3
+    },
+    "E": {
+      "nodes_including_root": 332,
+      "direct_edges": 331,
+      "ancestor_pairs_including_direct": 1154,
+      "maximum_depth": 4
+    }
+  },
+  "structural_negative_cases": [
+    "missing_parent",
+    "cross_track_parent",
+    "invalid_inherited_id_prefix",
+    "cycle"
+  ],
+  "sampled_edges": [
+    {
+      "scope": "species_reference",
+      "scheme": "A",
+      "parent": "A06.01",
+      "child": "A06.01.03",
+      "definition_pointers": [
+        "/nodes/94/candidate_definition",
+        "/nodes/97/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/94/candidate_inclusion",
+        "/nodes/97/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/94/candidate_exclusion",
+        "/nodes/97/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": false
+    },
+    {
+      "scope": "species_reference",
+      "scheme": "E",
+      "parent": "E02.01.01",
+      "child": "E02.01.01.03",
+      "definition_pointers": [
+        "/nodes/438/candidate_definition",
+        "/nodes/441/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/438/candidate_inclusion",
+        "/nodes/441/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/438/candidate_exclusion",
+        "/nodes/441/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": false
+    },
+    {
+      "scope": "fossil_record",
+      "scheme": "A",
+      "parent": "A06.02",
+      "child": "A06.02.01",
+      "definition_pointers": [
+        "/nodes/98/candidate_definition",
+        "/nodes/99/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/98/candidate_inclusion",
+        "/nodes/99/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/98/candidate_exclusion",
+        "/nodes/99/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": true
+    },
+    {
+      "scope": "fossil_record",
+      "scheme": "E",
+      "parent": "E02.01.02",
+      "child": "E02.01.02.01",
+      "definition_pointers": [
+        "/nodes/442/candidate_definition",
+        "/nodes/443/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/442/candidate_inclusion",
+        "/nodes/443/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/442/candidate_exclusion",
+        "/nodes/443/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": true
+    },
+    {
+      "scope": "ecosystem_response",
+      "scheme": "A",
+      "parent": "A06.04",
+      "child": "A06.04.02",
+      "definition_pointers": [
+        "/nodes/107/candidate_definition",
+        "/nodes/109/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/107/candidate_inclusion",
+        "/nodes/109/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/107/candidate_exclusion",
+        "/nodes/109/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": true
+    },
+    {
+      "scope": "ecosystem_response",
+      "scheme": "E",
+      "parent": "E02.03.01",
+      "child": "E02.03.01.02",
+      "definition_pointers": [
+        "/nodes/457/candidate_definition",
+        "/nodes/459/candidate_definition"
+      ],
+      "inclusion_pointers": [
+        "/nodes/457/candidate_inclusion",
+        "/nodes/459/candidate_inclusion"
+      ],
+      "exclusion_pointers": [
+        "/nodes/457/candidate_exclusion",
+        "/nodes/459/candidate_exclusion"
+      ],
+      "sampled_definitions_have_identical_exclusion_text": true
+    }
+  ],
+  "published_verdict_counts": {
+    "outside_sampled_scopes": 5,
+    "parent_only": 2,
+    "pending_scope_or_release_boundary": 1,
+    "within_child_and_parent": 5
+  },
+  "published_case_reviews": [
+    {
+      "case_id": "WCVP_FROZEN_CHECKLIST",
+      "scope": "species_reference",
+      "sampled_verdict": "within_child_and_parent",
+      "published_candidate_ids": [
+        "A06.01.03",
+        "E02.01.01.03"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch28/review.json",
+      "asset_case_pointer": "/metadata_cases/0",
+      "receipt_file": "02_taxonomy/science_review/g2_batch28/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "WCVP_CHECKLIST_FROZEN",
+          "official_url": "https://api.datacite.org/dois/10.48580/d4dz.v246",
+          "sha256_of_prior_response": "6c5a94a495a30f175bbf93c632541a2ad9efbd9c1d0ea92968f78a193ecb4bbf"
+        },
+        {
+          "source_id": "WCVP_CHECKLIST_FULL",
+          "official_url": "https://api.datacite.org/dois/10.48580/d4dz",
+          "sha256_of_prior_response": "d7127a3a2d1475f609b7211f1286bc17e2c4182261176b327739927ed8967e99"
+        },
+        {
+          "source_id": "WCVP_NATIVE_REGISTRY",
+          "official_url": "https://api.checklistbank.org/dataset/2000",
+          "sha256_of_prior_response": "d0cf7c7820bc1fda939b700f94f119404950a0ba65fbd6ed890563ec10745317"
+        },
+        {
+          "source_id": "WCVP_PAPER",
+          "official_url": "https://api.crossref.org/works/10.1038/s41597-021-00997-6",
+          "sha256_of_prior_response": "33c98d3d7a454d62cceac68d707d66ef75f70d80e7f6449dd2151bc5362b4df8"
+        },
+        {
+          "source_id": "WCVP_PUBLISHER_EDIT10",
+          "official_url": "https://api.datacite.org/dois/10.34885/nswv-8994",
+          "sha256_of_prior_response": "4ca451e1b2e57b50f7a07358538cd94c1a1de55916758f04a937f4df106135dd"
+        }
+      ],
+      "limit": "历史证据支持清单身份和具体导入，未逐条审核各分类阶元。"
+    },
+    {
+      "case_id": "GWDD_V22_REFERENCE_AND_MEASUREMENTS",
+      "scope": "species_reference",
+      "sampled_verdict": "within_child_and_parent",
+      "published_candidate_ids": [
+        "A06.01.03",
+        "E02.01.01.03"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch28/review.json",
+      "asset_case_pointer": "/metadata_cases/1",
+      "receipt_file": "02_taxonomy/science_review/g2_batch28/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "GWDD_VERSION_22",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.20815517",
+          "sha256_of_prior_response": "ad1d72d6b8bea52c7c21694d178508e886ddf1bde01947bebe9fe5313d01cb1e"
+        },
+        {
+          "source_id": "GWDD_VERSION_NATIVE",
+          "official_url": "https://zenodo.org/records/20815517",
+          "sha256_of_prior_response": "1f32d20e898d72c2db7991930222073508242876882d69aa32b2b76efa30ef9f"
+        }
+      ],
+      "limit": "适用于已定位物种级性状参考，个体观测在同包存在，尚未证独立组件，不能把全部记录等同为物种参考。"
+    },
+    {
+      "case_id": "FELID_REDETERMINATION_V1",
+      "scope": "species_reference",
+      "sampled_verdict": "parent_only",
+      "published_candidate_ids": [
+        "A06.01.01",
+        "E02.01.01.01"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch30/review.json",
+      "asset_case_pointer": "/metadata_cases/0",
+      "receipt_file": "02_taxonomy/science_review/g2_batch30/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "FELID_REIDENT_FIGSHARE",
+          "official_url": "https://api.figshare.com/v2/articles/32946590/versions/1",
+          "sha256_of_prior_response": "f14d04e99e1211dcd35fbb99a5895bac470936674c7a39756c58e2c11b27dbca"
+        },
+        {
+          "source_id": "FELID_REIDENT_DOI",
+          "official_url": "https://api.datacite.org/dois/10.6084/m9.figshare.32946590.v1",
+          "sha256_of_prior_response": "cfe40633f64686cac2bbf7784b23d7d4734d110cac8d78632649c0a0c65635c2"
+        }
+      ],
+      "limit": "标本身份复判的直接交付属于明确的分类鉴定，样本没有交付独立物种清单或群体参考汇编。"
+    },
+    {
+      "case_id": "WCVP_STANDARDISED_GEOGRAPHIC_OCCURRENCE",
+      "scope": "species_reference",
+      "sampled_verdict": "outside_sampled_scopes",
+      "published_candidate_ids": [
+        "A06.03.03",
+        "E02.02.01.03"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch28/review.json",
+      "asset_case_pointer": "/metadata_cases/2",
+      "receipt_file": "02_taxonomy/science_review/g2_batch28/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "WCVP_OCCURRENCES_RELEASE",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.24733222",
+          "sha256_of_prior_response": "a3a39463ec675b781778b38546702a008f46f745c1d194515e1666fa8e890dd7"
+        },
+        {
+          "source_id": "WCVP_OCCURRENCES_NATIVE",
+          "official_url": "https://zenodo.org/records/24733222",
+          "sha256_of_prior_response": "52b918a6daf0b9e2d2ffc806ed81b3e39f66b7356d686486a1f9d3bb1eb57236"
+        },
+        {
+          "source_id": "WCVP_OCCURRENCES_GBIF",
+          "official_url": "https://api.datacite.org/dois/10.15468/dd.y9nec5",
+          "sha256_of_prior_response": "3f6da3eb89324b21adda362049603b8c9f5eff1888c6da1576ed621b669106f6"
+        }
+      ],
+      "limit": "独立发行交付地理出现记录，学名关联及使用同名骨干的事实无法改变主交付。"
+    },
+    {
+      "case_id": "RICHNESS_RASTER_IN_MIXED_V2_ARCHIVE",
+      "scope": "species_reference",
+      "sampled_verdict": "pending_scope_or_release_boundary",
+      "published_candidate_ids": [],
+      "review_path": "02_taxonomy/science_review/g2_batch28/review.json",
+      "asset_case_pointer": "/metadata_cases/3",
+      "receipt_file": "02_taxonomy/science_review/g2_batch28/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "RICHNESS_ARCHIVE_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5061/dryad.cjsxksn28",
+          "sha256_of_prior_response": "1b5f3c9596f3ae7c4c4a97d998dd65f42c0d6be68d57e9fc94088bc3e1732dc3"
+        }
+      ],
+      "limit": "档案包含汇总栅格，其独立交付和 E 线对脱离具名物种的群体汇总纳入条件待证。"
+    },
+    {
+      "case_id": "NEOGENE_FOSSIL_OCCURRENCES_V1",
+      "scope": "fossil_record",
+      "sampled_verdict": "within_child_and_parent",
+      "published_candidate_ids": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch29/review.json",
+      "asset_case_pointer": "/metadata_cases/0",
+      "receipt_file": "02_taxonomy/science_review/g2_batch29/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "FOSSIL_ARCHIVE_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5281/zenodo.24168231",
+          "sha256_of_prior_response": "f19358e372ac3b82dfcfc47e60d6bde03249e702b9f6bb7d511bdd2646c689e7"
+        },
+        {
+          "source_id": "FOSSIL_ARCHIVE_NATIVE",
+          "official_url": "https://zenodo.org/records/24168231",
+          "sha256_of_prior_response": "c2f9b5b927b28da27d15b47dec1d0d8f68318d316d3c46e211fb7a473747d0a3"
+        }
+      ],
+      "limit": "固定元数据支持地层时间的化石出现，不逐条确认标本或年龄区间。"
+    },
+    {
+      "case_id": "PANGAEA_FOSSIL_POLLEN_COUNTS",
+      "scope": "fossil_record",
+      "sampled_verdict": "within_child_and_parent",
+      "published_candidate_ids": [
+        "A06.02.01",
+        "E02.01.02.01"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch29/review.json",
+      "asset_case_pointer": "/metadata_cases/1",
+      "receipt_file": "02_taxonomy/science_review/g2_batch29/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "POLLEN_COUNTS_DOI",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.898389",
+          "sha256_of_prior_response": "712f0e2b6a2ddf8be746859df6bbf79038b858856feb5f31d139ecbc71afc372"
+        }
+      ],
+      "limit": "分类单位计数与地质时段是直接交付，现代采集日期单列。独立相对组成发行及原值不混用。"
+    },
+    {
+      "case_id": "PANGAEA_POLLEN_DATING",
+      "scope": "fossil_record",
+      "sampled_verdict": "outside_sampled_scopes",
+      "published_candidate_ids": [],
+      "review_path": "02_taxonomy/science_review/g2_batch29/review.json",
+      "asset_case_pointer": "/metadata_cases/3",
+      "receipt_file": "02_taxonomy/science_review/g2_batch29/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "POLLEN_DATING_DOI",
+          "official_url": "https://api.datacite.org/dois/10.1594/pangaea.909360",
+          "sha256_of_prior_response": "cb0d6f422268f70266a2776d6d7cf578e7335959b2f77acb25f9603231590359"
+        }
+      ],
+      "limit": "单独年代支持发行，链接至化石组不等于直接交付古生物对象。"
+    },
+    {
+      "case_id": "NOAA_TEMPERATURE_12K_ARCHIVE",
+      "scope": "fossil_record",
+      "sampled_verdict": "outside_sampled_scopes",
+      "published_candidate_ids": [],
+      "review_path": "02_taxonomy/science_review/g2_batch29/review.json",
+      "asset_case_pointer": "/metadata_cases/4",
+      "receipt_file": "02_taxonomy/science_review/g2_batch29/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "PALEOTEMP_DATA_CANDIDATE",
+          "official_url": "https://api.datacite.org/dois/10.25921/4ry2-g808",
+          "sha256_of_prior_response": "007cb0867507ae7918f61f390ee173aa69d169e3c60b32620068f734fdd12861"
+        },
+        {
+          "source_id": "PALEOTEMP_PAPER",
+          "official_url": "https://api.crossref.org/works/10.1038/s41597-020-0445-3",
+          "sha256_of_prior_response": "501daf13b6be2b2ce422df8c2ce0a2881693ddda5448dc73beb4501b2d9a8746"
+        }
+      ],
+      "limit": "古温度代用量是物理环境输出，地质背景的存在不构成化石史交付。"
+    },
+    {
+      "case_id": "SAN_NICOLAS_LINKED_RESEARCH_PACKAGE",
+      "scope": "ecosystem_response",
+      "sampled_verdict": "within_child_and_parent",
+      "published_candidate_ids": [
+        "A06.04.02",
+        "E02.03.01.02"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "asset_case_pointer": "/metadata_cases/0",
+      "receipt_file": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "USGS_SAN_NICOLAS_DOI",
+          "official_url": "https://api.datacite.org/dois/10.5066/P9Q6B625",
+          "sha256_of_prior_response": "89281bb32b2e0d6e355986fc1124ba535d0086775b020395fec041e71c3c310c"
+        },
+        {
+          "source_id": "USGS_RELATED_PAPER",
+          "official_url": "https://api.crossref.org/works/10.1073/pnas.2103483119",
+          "sha256_of_prior_response": "6f8846d99cdb9890a75b8051e35df7612b5d5e124dd292b1129853af0436dc84"
+        }
+      ],
+      "limit": "数据登记的自然观测与关联论文支持底质到群落状态的研究问题，未核逐行响应、配对与因果。"
+    },
+    {
+      "case_id": "GLOBAL_FRAG_V1",
+      "scope": "ecosystem_response",
+      "sampled_verdict": "parent_only",
+      "published_candidate_ids": [
+        "A06.04.04",
+        "E02.03.01.04"
+      ],
+      "review_path": "02_taxonomy/science_review/g2_batch21/review.json",
+      "asset_case_pointer": "/cases/0",
+      "receipt_file": "02_taxonomy/science_review/g2_batch21/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "GLOBAL_FRAG_FIGSHARE_V1",
+          "official_url": "https://api.figshare.com/v2/articles/22951232/versions/1",
+          "sha256_of_prior_response": "153846e6631fd042ef8b9d3a1ce31ed386344b6745c57de93b00619ccf69b9ef"
+        },
+        {
+          "source_id": "GLOBAL_FRAG_DATACITE_V1",
+          "official_url": "https://api.datacite.org/dois/10.6084/m9.figshare.22951232.v1",
+          "sha256_of_prior_response": "6c3eb1d8643aeae82ae7c64c692fcdb35f09fddaf2259cd53d99e722a077ff81"
+        }
+      ],
+      "limit": "景观结构指数符合父类的景观格局条目。现有发布元数据未支持目标子类所需的环境量—生物结局联结。"
+    },
+    {
+      "case_id": "NOAA_OISST_V21",
+      "scope": "ecosystem_response",
+      "sampled_verdict": "outside_sampled_scopes",
+      "published_candidate_ids": [],
+      "review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "asset_case_pointer": "/metadata_cases/4",
+      "receipt_file": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "NOAA_OISST_DOI",
+          "official_url": "https://api.datacite.org/dois/10.25921/RE9P-PT57",
+          "sha256_of_prior_response": "03b6db1da4b70962d3c74ce35dcea16d0b1c5fca9131286dc11d2e646a4b85eb"
+        },
+        {
+          "source_id": "NOAA_OISST_OWNER",
+          "official_url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+          "sha256_of_prior_response": "e2ba5cbac3cfd25ecc7654ece7944c9053f5289f4ea98cc22a3ae4cbddc4cace"
+        }
+      ],
+      "limit": "表层海温的固定产品身份已核，未见发布者在同一资产中直接交付生物结局或相关分析。"
+    },
+    {
+      "case_id": "SBC_SUBSTRATE_PACKAGE_138_7",
+      "scope": "ecosystem_response",
+      "sampled_verdict": "outside_sampled_scopes",
+      "published_candidate_ids": [],
+      "review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "asset_case_pointer": "/metadata_cases/3",
+      "receipt_file": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "source_id": "SBC_SUBSTRATE_DOI",
+          "official_url": "https://api.datacite.org/dois/10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+          "sha256_of_prior_response": "df6c3ee491454af5e0b97656f3cc7eeeadc85db71622ff9ba19d7f49f422e946"
+        }
+      ],
+      "limit": "同项目的独立底质包仅有环境量。另一独立发行含群落观测，实际两端配对及联合研究未证。"
+    }
+  ],
+  "synthetic_scope_cases": [
+    {
+      "case_id": "CHILD_CLAUSE_NO_PARENT_SCIENTIFIC_EVIDENCE",
+      "sampled_verdict": "child_clause_without_independent_parent_evidence"
+    },
+    {
+      "case_id": "UNNAMED_AGGREGATED_GROUP",
+      "sampled_verdict": "pending_scope_or_release_boundary"
+    },
+    {
+      "case_id": "TIME_PROXY_WITHOUT_BIOTIC_OBJECT",
+      "sampled_verdict": "outside_sampled_scopes"
+    },
+    {
+      "case_id": "COLOCATED_UNJOINED",
+      "sampled_verdict": "pending_scope_or_release_boundary"
+    },
+    {
+      "case_id": "PAIRED_RESEARCH_RESULT",
+      "sampled_verdict": "within_child_and_parent"
+    },
+    {
+      "case_id": "PURE_PHYSICAL_RESEARCH_USE",
+      "sampled_verdict": "outside_sampled_scopes"
+    }
+  ],
+  "actual_replays": [
+    {
+      "script": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "reference": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+      "matched": true,
+      "stdout_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch21/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch21/verification.json",
+      "matched": true,
+      "stdout_sha256": "d3b1aeedba7571f2c415c81913833eafbfbfe3f9f162bc7cdaab944483493c2d"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch25/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch25/verification.json",
+      "matched": true,
+      "stdout_sha256": "29dbd479ab12797efdf8b3de18713210a5a931513c654c2a3d69dc2a3e159a33"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch28/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch28/verification.json",
+      "matched": true,
+      "stdout_sha256": "3ddf0cdec761468d08ade0b94c3cf4d2c3324cabb5d23ab2fd69d4c3246cb40f"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch29/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch29/verification.json",
+      "matched": true,
+      "stdout_sha256": "0aa1b25fa484b6e7cbcc3e5e0b0cc8892b09666dc16797a759f98f1224194695"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch30/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch30/verification.json",
+      "matched": true,
+      "stdout_sha256": "f2823a3a8c5a8699a1e647edf0e7f9ca77a7a8db0004da8599de1be0a226c357"
+    }
+  ],
+  "unsampled_scientific_verdicts": 0
+}

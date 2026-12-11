@@ -1,0 +1,112 @@
+{
+  "baseline": "f9e5a9112345180d4f1115c71a9680a7bbe7130b",
+  "task": "05.09",
+  "recommendation": "partial",
+  "scope": "自然生态被动及记录式调查、非生物天气状态估计、普通食品成分和公共健康的聚合元数据。",
+  "artifacts": {
+    "humboldt": "01_research/phase_05/specialist_batch15/evidence_receipts.json",
+    "competition": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+    "aggregate": "11_validation/audit_reports/domain_ai_ready_requirements_next/source_receipts.json",
+    "model": "11_validation/audit_reports/phase04_scientific_simulation_next/simulation_evidence.json",
+    "proxy": "02_taxonomy/science_review/g2_batch22/source_receipts.json"
+  },
+  "sources": [
+    {
+      "id": "TDWG-HUMBOLDT",
+      "artifact": "humboldt",
+      "receipt_path": ["sources", 10],
+      "status_field": "status_code",
+      "url": "https://eco.tdwg.org/terms/",
+      "sha256_field": "sha256",
+      "anchor_checks": [
+        [["anchors", 16, "locator"], "#isSurveyTargetFullyReported"],
+        [["anchors", 16, "nearby_text"], "infer absence of detection because all counts of detected dwc:Occurrences matching an eco:SurveyTarget were fully reported"]
+      ],
+      "claim_scope": "志愿生态记录在调查目标、实际调查范围及报告完整性明确时可以报告未检出。仅可推断本次范围未记录检测，物种实际缺席另需证据。"
+    },
+    {
+      "id": "IMAGECLEF-2024",
+      "artifact": "competition",
+      "receipt_path": ["GLC-01"],
+      "status_field": "status",
+      "url": "https://www.imageclef.org/node/317",
+      "sha256_field": "sha256",
+      "anchor_checks": [
+        [["GLC-01", "locators_found", "presence_only"], true],
+        [["GLC-01", "locators_found", "presence_absence"], true]
+      ],
+      "claim_scope": "组织方公开区分仅出现记录和样方调查。仅出现记录没有可回查的覆盖分母，未记录目标不等同样方未检出。"
+    },
+    {
+      "id": "USDA-FDC-LOQ",
+      "artifact": "aggregate",
+      "receipt_path": ["sources", "USDA-FDC-FOUNDATION"],
+      "status_field": "status",
+      "url": "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+      "sha256_field": "sha256",
+      "anchor_checks": [
+        [["sources", "USDA-FDC-FOUNDATION", "anchors", 2], "component values are stored as 0"],
+        [["sources", "USDA-FDC-FOUNDATION", "locator"], "Suggested Citation, Weights and Limits of Quantification"]
+      ],
+      "claim_scope": "2024-04 引用版 Foundation Foods 文档中的原始 0 可伴随另存的定量限表示删失。LOQ 和 LOD 含义各自保留，不能普遍换算成精确零。"
+    },
+    {
+      "id": "CDC-NHANES-WEIGHT",
+      "artifact": "aggregate",
+      "receipt_path": ["sources", "CDC-NHANES-WEIGHTING"],
+      "status_field": "status",
+      "url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx",
+      "sha256_field": "sha256",
+      "anchor_checks": [
+        [["sources", "CDC-NHANES-WEIGHTING", "anchors", 0], "When a sample is weighted in NHANES it is representative of the U.S. civilian noninstitutionalized population."],
+        [["sources", "CDC-NHANES-WEIGHTING", "anchors", 1], "Various sample weights are available on the data release files"]
+      ],
+      "claim_scope": "官方教程支持权重和聚合目标人群的范围。尚无本批个案缺访、拒访或缺字段编码证据，不能推断个体或把无记录当无事件。"
+    },
+    {
+      "id": "ERA5-CDS-UNCERTAINTY",
+      "artifact": "model",
+      "receipt_path": ["sources", "ERA5-PRODUCT"],
+      "status_field": "http_status",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "sha256_field": "source_sha256",
+      "anchor_checks": [
+        [["sources", "ERA5-PRODUCT", "locators", "assimilation", "locator"], "called data assimilation"],
+        [["sources", "ERA5-PRODUCT", "locators", "uncertainty", "locator"], "10-member ensemble"]
+      ],
+      "claim_scope": "同化产品及集合描述支持区分状态估计和模型相关不确定性。集合尺度不能自动解释成实地观察频率或独立误差。"
+    },
+    {
+      "id": "DRYAD-THPI-2",
+      "artifact": "proxy",
+      "receipt_path": ["sources", 10],
+      "status_field": "http_status",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.p8cz8w9kf",
+      "sha256_field": "sha256",
+      "anchor_checks": [
+        [["sources", 10, "observed", "version_number"], "2"],
+        [["sources", 10, "observed", "scope"], "固定人类活动压力指数版次。指标表达地理压力变化、不直接度量自然种群或生境结果。"]
+      ],
+      "claim_scope": "实际发布的人类活动压力空间指标可作为限定代理，代理值与自然种群或生境观测各按本身作用域登记。"
+    }
+  ],
+  "record_layers": {
+    "activity": ["complete", "missed_visit", "not_recorded", "acquisition_failed", "unknown"],
+    "observation": ["explicit_non_detection", "inferred_non_detection", "absent_record", "quantified", "below_limit", "undetermined"],
+    "derived": ["model_uncertainty", "published_proxy", "weighted_aggregate", "pending"]
+  },
+  "required_context": [
+    "采样或报告记录、固定时空与对象、是否完成及范围证据",
+    "是否符合完整报告，明确未检出的原标记或可推导说明",
+    "原始值与编码、阈种、比较符、限制大小及计量单位",
+    "模型版本、误差或概率指标定义及适用参考",
+    "代理和目标终点的区别、实际汇总人群、权重来源、设计和现有分母信息"
+  ],
+  "implicit_zero_for_missing_allowed": false,
+  "formal_data_type_or_classification_assigned": false,
+  "scoped_registry_counts": {"new_network_requests": 0, "payloads_read": 0, "formal_admissions": 0},
+  "limits": [
+    "本轮无实际文件、样本或个体记录复查。实际访问缺失的细分、实验失败及阈值完整性保留待证。",
+    "负结果和不确定性是可横跨主题的证据状态与数据角色。范围尚不足以验收完整 Phase 05.09。"
+  ]
+}

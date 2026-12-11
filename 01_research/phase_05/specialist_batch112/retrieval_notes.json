@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "NATURAL-TUFA-WISCONSIN-OFFICIAL-ARTICLE",
+    "url": "https://wgnhs.wisc.edu/pubshare/GS12-a05.pdf",
+    "retrieved_at": "2026-12-11T01:10:37+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "另一原文页面返回 HTTP 403，未证其具体天然固相观察与水体实测可相配对。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "NATURAL-TUFA-MANITOBA-PUBLISHER",
+    "url": "https://doi.org/10.1016/j.chemgeo.2008.12.024",
+    "retrieved_at": "2026-12-11T01:11:44+00:00",
+    "http_status": null,
+    "diagnostic": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "连接另一授权出版路径时返回 403。该题录无可读作者摘要可确认观测配对。",
+    "substitute_anchor_ids": []
+  },
+  {
+    "source_id": "NATURAL-TUFA-SEASONAL-ISO-OFFICIAL-ARTICLE",
+    "url": "https://www.sav.sk/journals/uploads/09051405GeolCarp_Vol73_No5_485_496.pdf",
+    "retrieved_at": "2026-12-11T01:10:37+00:00",
+    "http_status": 200,
+    "diagnostic": "",
+    "result": "期刊 PDF HTTP 200，但一次已标记的读取仅到缓存上限，未将截断文件视作已核原文。采用可合法打开的完整院所归档。",
+    "substitute_anchor_ids": [
+      "B112-INSTITUTIONAL-ARTICLE-IDENTITY",
+      "B112-PASSIVE-SAMPLING-PAIR-WINDOW"
+    ]
+  }
+]

@@ -1,0 +1,280 @@
+{
+  "baseline": "8c36807a0e40f68a2c81b5d6d4cbb816a151fbec",
+  "task": "04.12",
+  "recommendation": "partial",
+  "scope": "Microsoft Aurora 的 0.1° 普通气象公开研究。只取论文、补充说明、官方卡及书目，不读取任何模型制品、代码或观测载荷。",
+  "documents": {
+    "AURORA-REGISTRY": {
+      "url": "https://huggingface.co/api/models/microsoft/aurora",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_selected_aurora_registry.json",
+      "mtime_beijing": "2026-12-11T07:28:30+08:00",
+      "bytes": 2167,
+      "sha256": "f39103b9c970c5eea3015e7cfd1ac082f020c0b30e44c3bb6ca02048889f431c",
+      "fields": [
+        [
+          [
+            "id"
+          ],
+          "microsoft/aurora"
+        ],
+        [
+          [
+            "sha"
+          ],
+          "a96afd7ee6d65e3bd2d476f3be798a25a56f2296"
+        ],
+        [
+          [
+            "private"
+          ],
+          false
+        ],
+        [
+          [
+            "lastModified"
+          ],
+          "2026-07-23T15:59:31.000Z"
+        ],
+        [
+          [
+            "cardData",
+            "license"
+          ],
+          "mit"
+        ]
+      ]
+    },
+    "AURORA-CARD": {
+      "url": "https://huggingface.co/microsoft/aurora/raw/a96afd7ee6d65e3bd2d476f3be798a25a56f2296/README.md",
+      "status": 200,
+      "format": "text",
+      "cache": "phase04_selected_aurora_card.md",
+      "mtime_beijing": "2026-12-11T07:28:43+08:00",
+      "bytes": 1152,
+      "sha256": "d969382582f6e1eebd21aefe44d776a3ec1b53c351fced08411c3be23def8385",
+      "markers": [
+        "# Aurora: A Foundation Model for the Earth System",
+        "This repository contains model weights for various versions of Aurora",
+        "https://www.nature.com/articles/s41586-025-09005-y",
+        "license: mit"
+      ]
+    },
+    "AURORA-REGISTRATION": {
+      "url": "https://api.crossref.org/works/10.1038/s41586-025-09005-y",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_selected_aurora_doi.json",
+      "mtime_beijing": "2026-12-11T07:28:30+08:00",
+      "bytes": 29365,
+      "sha256": "984911ee6a8dea1ace9895f53aa87f5c9df6aff675c62817502c919fba9ec981",
+      "fields": [
+        [
+          [
+            "message",
+            "DOI"
+          ],
+          "10.1038/s41586-025-09005-y"
+        ],
+        [
+          [
+            "message",
+            "published-online",
+            "date-parts",
+            0
+          ],
+          [
+            2025,
+            5,
+            21
+          ]
+        ],
+        [
+          [
+            "message",
+            "page"
+          ],
+          "1180-1187"
+        ]
+      ]
+    },
+    "AURORA-PAPER": {
+      "url": "https://www.nature.com/articles/s41586-025-09005-y",
+      "status": 200,
+      "format": "html",
+      "cache": "phase04_selected_aurora_nature.html",
+      "mtime_beijing": "2026-12-11T07:28:44+08:00",
+      "bytes": 514437,
+      "sha256": "b3cf46f6758c69a0d57779e2f73d7f96772ce80af8955974c0878b87969ede36",
+      "markers": [
+        "pretraining and includes a mixture of forecasts, analysis data, reanalysis data and climate simulations",
+        "We fine-tune Aurora to 0.1° IFS HRES analysis data, which span 2016–2022",
+        "instead of IFS HRES analysis",
+        "lower RMSE than IFS HRES on 92% of target variables, pressure levels and lead times",
+        "At the shortest lead times, IFS HRES outperforms Aurora for many targets",
+        "in situ measurements of 10-m wind speed and 2-m temperature from the WeatherReal-ISD dataset"
+      ]
+    },
+    "AURORA-SUPPLEMENT": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09005-y/MediaObjects/41586_2025_9005_MOESM1_ESM.pdf",
+      "status": 200,
+      "format": "pdf",
+      "cache": "phase04_selected_aurora_supplement.pdf",
+      "mtime_beijing": "2026-12-11T07:29:40+08:00",
+      "bytes": 11209468,
+      "sha256": "21308425913200688bcf5d9cc51e4ac3aa584602c8e838ce52005454e09e0d93",
+      "page_markers": [
+        [
+          14,
+          "ERA5 0.25↑ → 0.25↑ 1979–2020"
+        ],
+        [
+          15,
+          "HRES-0.1 analysis"
+        ],
+        [
+          15,
+          "2016–2022"
+        ],
+        [
+          16,
+          "HRES-0.1 analysis"
+        ],
+        [
+          16,
+          "2023"
+        ],
+        [
+          17,
+          "For validation while pretraining, we use one year of IFS HRES at 0.25° resolution: 2020"
+        ],
+        [
+          57,
+          "between 2 January 2023 and 19 December 2023"
+        ],
+        [
+          57,
+          "Aurora outperforms IFS HRES for 10 m wind speed forecasts across all lead times up to 10 days"
+        ],
+        [
+          57,
+          "The former includes an additional assimilation step"
+        ]
+      ]
+    },
+    "WEATHERREAL-LOCATOR": {
+      "url": "https://arxiv.org/abs/2409.09371",
+      "status": 200,
+      "format": "html",
+      "cache": "phase04_selected_weatherreal_abs.html",
+      "mtime_beijing": "2026-12-11T07:29:38+08:00",
+      "bytes": 41743,
+      "sha256": "89c49aaf8b1d6e77dc92f3f01b8e723c4ed345d67598ecf90b33162d159712b6",
+      "markers": [
+        "arXiv:2409.09371v1"
+      ]
+    },
+    "WEATHERREAL-V1": {
+      "url": "https://arxiv.org/abs/2409.09371v1",
+      "status": 200,
+      "format": "html",
+      "cache": "phase04_selected_weatherreal_v1.html",
+      "mtime_beijing": "2026-12-11T07:29:59+08:00",
+      "bytes": 41755,
+      "sha256": "bafbf67f0124ebded40a1d4ffaaea8b7ae4da0610f62396b95fdcbd2fc1f8a1b",
+      "markers": [
+        "arXiv:2409.09371v1",
+        "WeatherReal: A Benchmark Based on In-Situ Observations for Evaluating Weather Models"
+      ]
+    }
+  },
+  "registry_paper_connection": {
+    "organization": "Microsoft",
+    "registry_id": "microsoft/aurora",
+    "pinned_card_sha": "a96afd7ee6d65e3bd2d476f3be798a25a56f2296",
+    "publication_doi": "10.1038/s41586-025-09005-y",
+    "publication_online": "2025-05-21",
+    "scope": "固定 README 证明模型家族与发表 DOI 关联。卡记录有多个模型变体，且 registry 的 lastModified 是后续元数据时间。该卡无可验证的论文图5所用制品 SHA 或完整训练成员及数据条款。MIT 卡声明不作为训练资料许可。"
+  },
+  "research_case": {
+    "model_title": "Aurora 0.1° 高分辨率全球天气预测",
+    "pretraining_source_families": [
+      "forecast",
+      "analysis",
+      "reanalysis",
+      "climate simulation"
+    ],
+    "pretraining_validation": {
+      "source": "IFS HRES 0.25°",
+      "year": 2020
+    },
+    "high_resolution_fine_tuning": {
+      "source": "IFS HRES 0.1° analysis",
+      "years_inclusive": [
+        2016,
+        2022
+      ]
+    },
+    "high_resolution_test_split": {
+      "source": "IFS HRES 0.1° analysis",
+      "year": 2023
+    },
+    "author_evaluations": [
+      {
+        "id": "A01",
+        "locator": "Nature § High-resolution weather forecasting, Fig. 5a",
+        "result": "作者报告 92% 的变量、气压层和提前期目标组合的 RMSE 较低，最短提前期仍有多个目标由 HRES 表现更好。",
+        "metric": "RMSE",
+        "authors_reference": "Aurora 采用 IFS HRES 分析作参照，IFS HRES 基线以 HRES T0 作自身参照；不同参考各自保留。",
+        "denominator_scope": "目标组合数，原文注明低层气压受测试资料可得性限制。不是独立地面窗口或台站数。"
+      },
+      {
+        "id": "A02",
+        "locator": "Nature Fig. 5b; supplement PDF 57",
+        "result": "作者报告 WeatherReal-ISD 地面 10 米风速比较在所示最长10天各提前期优于 IFS HRES；其他终点单列。",
+        "metric": "station wind-speed RMSE",
+        "period": [
+          "2023-01-02",
+          "2023-12-19"
+        ],
+        "authors_reference": "WeatherReal-ISD 地面观测；Aurora 从业务分析产品初始化，HRES 取 HRES T0，作者明确前者存在额外同化步骤。",
+        "denominator_scope": "本论文指定发布时点、时间窗与变量。WeatherReal 全库地点数不能充作每项本次评分的有效分母。"
+      }
+    ],
+    "coauthor_relationship": {
+      "between": [
+        "Aurora Nature",
+        "WeatherReal v1"
+      ],
+      "matching_names": [
+        "Jonathan Weyn",
+        "Haiyu Dong",
+        "Kit Thambiratnam"
+      ],
+      "meaning": "WeatherReal 是观测基准资料的公开来源。论文分成不同发表物仍有署名联系，Aurora 图5由该模型论文作者报告，无第三方同设置实跑证据。"
+    },
+    "remaining": {
+      "actual_training_members": null,
+      "forecast_artifact_digest": null,
+      "rights_for_individual_data_sources": null,
+      "station_assimilation_overlap": null,
+      "third_party_same_setting_reproduction": null
+    },
+    "pretraining_documented_source": {
+      "source": "ERA5 0.25°",
+      "years_inclusive": [
+        1979,
+        2020
+      ],
+      "scope": "发布者补充表 C3 中的一项来源，不能从该项重建全部预训练成员"
+    }
+  },
+  "scope_counts": {
+    "public_document_requests": 7,
+    "model_or_data_payloads_read": 0,
+    "code_files_read": 0,
+    "scoring_or_training_runs": 0,
+    "formal_admissions": 0
+  }
+}

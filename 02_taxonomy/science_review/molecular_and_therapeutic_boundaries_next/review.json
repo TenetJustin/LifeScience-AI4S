@@ -1,0 +1,45 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "candidate_version": "m1-draft.1",
+  "status": "review_only",
+  "nodes": {
+    "A02": {
+      "candidate_inclusion": "现有分子科学子域继续按各自主要交付范围。普通天然小分子身份、定量、结构或生化性质是直接科学结果时，区分实测值、相对读数、推断及参考词标识，再按实际观察单位对照具体子节点。",
+      "candidate_exclusion": "以遗传传递、整体生理、疾病临床结局、治疗物质问题、人工构件性能及独立方法测评为主要成果时，按相邻候选领域复核。一般参考材料、数据库词项或方法对照的记录，先核其交付角色及实际观察证据。"
+    },
+    "A13": {
+      "candidate_inclusion": "保留现有以治疗性物质为中心的科学领域。资料以药用物质身份及分类、特定药学性质、质量或药物安全性为直接成果时，区分成分、具体产品、分发版本、监管记录、报告事件和已核准信息。具体科研范围依相应子节点与直接证据。",
+      "candidate_exclusion": "一般生物分子性质、食品成分及独立方法评测按其主要成果分别复核。以患者健康结局、护理服务或全人群健康估计为主的临床与公共卫生成果走相应医学路径，药物为协变量或背景时保留参见。动物诊疗专项与通用工程产品按各自对象及用途另审。"
+    }
+  },
+  "documents": [
+    {"source":"CHEBI-EMBL-OVERVIEW","role":"reference_identity_vocabulary","observation":"官方说明支持化学命名、结构与本体的角色。具体词项或参考身份不能充作一项生物样本实测，也不推断药品身份。"},
+    {"source":"ORANGE-BOOK-FDA","role":"regulatory_product_reference","observation":"官方说明以获批准的药品产品及治疗同等性评价为记录对象，证据范围限该监管资料所描述的产品身份及评价角色。"},
+    {"source":"FDA-ADVERSE-EVENT-OVERVIEW","role":"postmarketing_reporting_context","observation":"旧 FAERS 地址至 AEMS 页，原 FAERS 段仍明确报告式监测用途。该页面的用途声明缺单个结果的病因判定与事件率分母，具体发行版本须另核。"},
+    {"source":"WHO-ATC-TOOLKIT","role":"authority_scope_context","observation":"ATC 为活性物质分组。具体产品与化学参考身份各有登记作用，字段近似不足以建立本项目节点间等价。"}
+  ],
+  "historical_cases": [
+    {"id":"ordinary_sample_metabolite_observation","path":"01_research/phase_05/specialist_batch65/verification.json","decision":"使用普通代谢物的样本级有单位观察及非检出分列作为字段正例；按实际研究用途决定科学归属。"},
+    {"id":"reference_certificate_and_study_roles","path":"11_validation/audit_reports/g2_asset_identity_batch35/verification.json","decision":"区分项目当前证书、历史报告引用和对应实际测量版本，保留未知。"},
+    {"id":"patient_or_population_outcome","path":"02_taxonomy/science_review/health_top_level_boundaries_next/verification.json","decision":"患者直接结果以及人群或服务结果沿医学科学问题审查，与药学对象资料保留关系。"}
+  ],
+  "authority_context": [
+    {"id":"ANZSRC-FOR:3101","label":"Biochemistry and cell biology"},
+    {"id":"ANZSRC-FOR:3205","label":"Medical biochemistry and metabolomics"},
+    {"id":"ANZSRC-FOR:3214","label":"Pharmacology and pharmaceutical sciences"},
+    {"id":"OECD-FORD:1.6","label":"Biological sciences"},
+    {"id":"OECD-FORD:3.1","label":"Basic medicine"}
+  ],
+  "hypothetical_cases": [
+    {"id":"naturally_observed_metabolite_by_sample","role":"natural_molecular_observation","expected":{"A":"A02","E":"E01"}},
+    {"id":"biological_molecule_property_is_output","role":"natural_molecular_observation","expected":{"A":"A02","E":"E01"}},
+    {"id":"identity_ontology_only","role":"context_or_unresolved","expected":{"A":null,"E":null}},
+    {"id":"drug_product_document_as_main_object","role":"therapeutic_product_output","expected":{"A":"A13","E":"E03"}},
+    {"id":"drug_specific_safety_reporting_output","role":"therapeutic_product_output","expected":{"A":"A13","E":"E03"}},
+    {"id":"clinical_recovery_with_drug_covariate","role":"patient_outcome_output","expected":{"A":"A07","E":"E03"}},
+    {"id":"technique_performance_for_assay","role":"independent_method_comparison","expected":{"A":"A10","E":"E06"}},
+    {"id":"multiple_unresolved_drug_and_patient_outputs","role":"context_or_unresolved","expected":{"A":null,"E":null}},
+    {"id":"food_composition_as_primary_context","role":"food_composition_output","expected":{"A":"A14","E":"E04"}}
+  ],
+  "limits": {"g2":"open","formal_changes":0,"automatic_conversion":false,"full_subfield_science_review":false}
+}

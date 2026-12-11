@@ -1,0 +1,315 @@
+{
+  "sources": [
+    {
+      "id": "ALZ_CRITERIA_PUBLISHER",
+      "requested_url": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.13859",
+      "retrieved_utc": "2026-12-10T17:03:12.579202+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "Wiley",
+      "version_or_snapshot": null,
+      "locator": "发表原网页",
+      "scope": "HTTP 403，改用工作组发布页和 NLM 作者摘要。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "ALZ_CRITERIA_NLM_QUERY",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1002%2Falz.13859%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T17:03:12.579905+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1002%2Falz.13859%5Baid%5D&retmode=json",
+      "sha256": "af3021a85b16885c586e6b363dbaeccc703a27dca1ee3033c3425216165b48f0",
+      "bytes": 203,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1002/alz.13859",
+      "locator": "E-Search exact DOI / idlist",
+      "scope": "定位 2024 工作组标准的 PMID。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "38934362"
+        ],
+        "matches": 1
+      }
+    },
+    {
+      "id": "NIA_MCI",
+      "requested_url": "https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/what-mild-cognitive-impairment",
+      "retrieved_utc": "2026-12-10T17:03:12.580383+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/what-mild-cognitive-impairment",
+      "sha256": "a08aeef97904730d6f5e553b92f461b9c0cee63a68bb5eddce6f1c484aa4fdeb",
+      "bytes": 63196,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "美国 NIA",
+      "version_or_snapshot": "网页访问快照",
+      "locator": "What Is Mild Cognitive Impairment? / 认知状态与后续进展",
+      "scope": "说明并非每个 MCI 都发展为痴呆，不能从 MCI 直接断定病因。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "NACC_NP_DOC",
+      "requested_url": "https://naccdata.org/data-collection/forms-documentation/neuropathology",
+      "retrieved_utc": "2026-12-10T17:03:12.580938+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "NACC",
+      "version_or_snapshot": null,
+      "locator": "历史文件定位猜测",
+      "scope": "HTTP 404，经官方站点链接重定位至 NP 数据和表单说明。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "HCAP_HRS",
+      "requested_url": "https://hrsdata.isr.umich.edu/data-products/2016-hcap",
+      "retrieved_utc": "2026-12-10T17:03:12.586886+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "University of Michigan HRS",
+      "version_or_snapshot": null,
+      "locator": "候选登记入口",
+      "scope": "HTTP 404，改用正式发表的研究范围。独立数据版本待核实。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "ICHD_MIGRAINE",
+      "requested_url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+      "retrieved_utc": "2026-12-10T17:03:12.587590+00:00",
+      "http_status": 200,
+      "effective_url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+      "sha256": "ba8bb7cfc3737c84e76c84b1cac22dc60a7d5c4cf332615cc221b957b125d22e",
+      "bytes": 1504093,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "International Headache Society",
+      "version_or_snapshot": "ICHD-3 1.1",
+      "locator": "1.1 Migraine without aura / Description; Diagnostic criteria",
+      "scope": "本病种作为具体临床头痛诊断的权威登记。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "ALZ_CRITERIA_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38934362&retmode=xml",
+      "retrieved_utc": "2026-12-10T17:03:57.287169+00:00",
+      "http_status": 429,
+      "error": "HTTP Error 429: Too Many Requests",
+      "publisher": "NLM Entrez",
+      "version_or_snapshot": null,
+      "locator": "EFetch 正式标准摘要",
+      "scope": "HTTP 429，已切到公开 BioC NLM 摘要。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "HCAP_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36279130&retmode=xml",
+      "retrieved_utc": "2026-12-10T17:03:57.287781+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36279130&retmode=xml",
+      "sha256": "e6fa5242771140375f22fd891da23dc0f4eeaf194a263ced9013699f3ec03582",
+      "bytes": 31097,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed / JAMA Neurology 作者摘要",
+      "version_or_snapshot": "PMID 36279130 / DOI 10.1001/jamaneurol.2022.3543",
+      "locator": "Abstract Objective、Main Outcomes and Measures",
+      "scope": "主要结果为加权美国人群的 MCI 与痴呆患病率。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "36279130",
+        "doi": "10.1001/jamaneurol.2022.3543",
+        "title": "Estimating the Prevalence of Dementia and Mild Cognitive Impairment in the US: The 2016 Health and Retirement Study Harmonized Cognitive Assessment Protocol Project."
+      }
+    },
+    {
+      "id": "NACC_NP_DIRECT",
+      "requested_url": "https://www.naccdata.org/about-nacc-data/neuropathology-data/",
+      "retrieved_utc": "2026-12-10T17:03:57.288340+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.naccdata.org/about-nacc-data/neuropathology-data/",
+      "sha256": "c023c3e58ad7c6e7770b8560f31462c0dd72e152fb859b94730af67476d837da",
+      "bytes": 167735,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "NACC / University of Washington",
+      "version_or_snapshot": "NP 公共说明快照",
+      "locator": "Autopsy data: The Neuropathology Data Set and Brief Data Set",
+      "scope": "实际 NP 数据需申请；表单技术版与数据归档快照不是同一种版本。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "ALZ_CRITERIA_PMC_BIOC",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/38934362/ascii",
+      "retrieved_utc": "2026-12-10T17:04:41.647880+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/38934362/ascii",
+      "sha256": "63e1b18cefc73e1ddaca8be5c8c6c7ad3c7fb04c8d42c9c0694d96c801c9a557",
+      "bytes": 2822,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / Alzheimer’s & Dementia 作者摘要",
+      "version_or_snapshot": "PMID 38934362",
+      "locator": "Title、Abstract、Highlights",
+      "scope": "工作组区分疾病的生物证据与综合征的临床表现，文件范围是 AD 的定义。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "38934362",
+        "title": "Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup."
+      }
+    },
+    {
+      "id": "ALZ_CRITERIA_EPMC",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38934362+AND+SRC%3AMED&resultType=core&format=json&pageSize=2",
+      "retrieved_utc": "2026-12-10T17:04:41.648917+00:00",
+      "error": "The read operation timed out",
+      "publisher": "Europe PMC",
+      "version_or_snapshot": null,
+      "locator": "正式标准的 Europe PMC 查找",
+      "scope": "当次请求超时，改用其他实证。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "ALZ_ORG_CRITERIA",
+      "requested_url": "https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines",
+      "retrieved_utc": "2026-12-10T17:04:41.649525+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines",
+      "sha256": "cb0abb11a4d51c44d7880a1e7ba59979c1dee7f257e650235b2bab7cd2a74aa6",
+      "bytes": 122205,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "Alzheimer’s Association",
+      "version_or_snapshot": "2024-06-27",
+      "locator": "Revised criteria / 2024 version",
+      "scope": "为 AD 特定标准的版本、临床分类和生物学病种范围提供声明。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "NACC_NP_V11_DOC",
+      "requested_url": "https://www.naccdata.org/data-forms-and-documentation/neuropathology-np-v11/",
+      "retrieved_utc": "2026-12-10T17:05:31.426646+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.naccdata.org/data-forms-and-documentation/neuropathology-np-v11/",
+      "sha256": "ee89754ee2c7c00baddf26da89852443374cf14246d026d5bec01e2f20e1ac3c",
+      "bytes": 184201,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "NACC / University of Washington",
+      "version_or_snapshot": "Neuropathology (NP) v11 表单与文档",
+      "locator": "题名及 The Researchers Data Dictionary — NP Data Set",
+      "scope": "说明可定位 v11 文档，不构成任何病人记录固定发布的证据。",
+      "used_for_adjudication": true,
+      "observed": {
+        "kind": "form_documentation",
+        "form_version": "11",
+        "dataset_release_version": null
+      }
+    },
+    {
+      "id": "ARMR_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1111/head.13688",
+      "retrieved_utc": "2026-12-10T17:05:31.427521+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1111/head.13688",
+      "sha256": "cce2e3e33c9bf1c979ea5ae9490394fbb85b3a86babc1bd8d3b5adaefcfd45dd",
+      "bytes": 11324,
+      "content_type": "application/json",
+      "publisher": "Crossref / Headache 出版方",
+      "version_or_snapshot": "10.1111/head.13688",
+      "locator": "message.DOI、title、abstract / Background, Methods",
+      "scope": "原始注册研究摘要明示专业医生记录 ICHD 头痛诊断、报告基线病例范围。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1111/head.13688",
+        "title": "The American Registry for Migraine Research: Research Methods and Baseline Data for an Initial Patient Cohort",
+        "publisher_abstract_available": true
+      }
+    },
+    {
+      "id": "ADPATH_DOI_ESEARCH",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1001%2Farchneur.63.5.665%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T17:05:31.428138+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1001%2Farchneur.63.5.665%5Baid%5D&retmode=json",
+      "sha256": "c9e830d64722967cf1be16d445c05c1f90f4ea871260f216f979db71012409c4",
+      "bytes": 211,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1001/archneur.63.5.665",
+      "locator": "E-Search exact DOI / idlist",
+      "scope": "定位遗忘型 MCI 神经病理原始研究的 PMID。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "16682536"
+        ],
+        "matches": 1
+      }
+    },
+    {
+      "id": "ADPATH_JAMA",
+      "requested_url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/791356",
+      "retrieved_utc": "2026-12-10T17:05:31.428787+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "JAMA Network",
+      "version_or_snapshot": null,
+      "locator": "原论文网页",
+      "scope": "HTTP 403，改用标准 DOI 匹配后的 NLM 作者摘要。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "ADPATH_NLM",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16682536/ascii",
+      "retrieved_utc": "2026-12-10T17:06:05.126802+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16682536/ascii",
+      "sha256": "b2d37ffcbd0c722f3b36010d2d51c6a59b06d4296315bca55d4f12e6d24c32d1",
+      "bytes": 2172,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / Archives of Neurology 作者摘要",
+      "version_or_snapshot": "PMID 16682536",
+      "locator": "Abstract Objective、Participants、Results",
+      "scope": "临床定义的 aMCI 组与对照组分别登记；aMCI 病理结果不等同病因确立。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "16682536",
+        "title": "Neuropathologic features of amnestic mild cognitive impairment."
+      }
+    },
+    {
+      "id": "ADTRAJ_ESEARCH",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1212%2Fwnl.0000000000200304%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T17:06:46.859052+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1212%2Fwnl.0000000000200304%5Baid%5D&retmode=json",
+      "sha256": "6d7f836220e934d6832321e3503d495aa04cb22ccffcb4cd1f67fb0a5964448c",
+      "bytes": 214,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1212/wnl.0000000000200304",
+      "locator": "E-Search exact DOI / idlist",
+      "scope": "区分正式 AD 轨迹研究和同名后续条目。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "35444054"
+        ],
+        "matches": 1
+      }
+    },
+    {
+      "id": "ADTRAJ_NLM_35444054",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/35444054/ascii",
+      "retrieved_utc": "2026-12-10T17:06:46.859696+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/35444054/ascii",
+      "sha256": "35ad1639413a5383f2c59c3f86b12c6aaee38090aff1e119eaa75b6c61719579",
+      "bytes": 2992,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / Neurology 作者摘要",
+      "version_or_snapshot": "PMID 35444054",
+      "locator": "Abstract Background and Objectives、Outcomes",
+      "scope": "NACC 的病理确证 AD 研究组，脑血管共病分层和认知、功能轨迹直接对齐。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "35444054",
+        "title": "Trajectories of Cognitive Decline in Brain Donors With Autopsy-Confirmed Alzheimer Disease and Cerebrovascular Disease."
+      }
+    }
+  ]
+}

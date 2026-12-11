@@ -1,0 +1,149 @@
+{
+  "G50-ORGANIZER": {
+    "method": "GET",
+    "url": "https://www.imageclef.org/node/317",
+    "retrieved_at": "2026-12-11T08:26:39+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "listed_content_length": null,
+    "metadata_bytes": 20220,
+    "metadata_sha256": "9614047f011817c4423088d537c8a09e12bee405abe3ccba4af0ff7f1dc19994",
+    "observed": {
+      "mentions_presence_only": true,
+      "names_presence_only_source": true,
+      "contains_gbif_download_doi": false,
+      "mentions_presence_absence": true,
+      "names_environmental_inputs": true
+    }
+  },
+  "G50-CEUR": {
+    "method": "GET",
+    "url": "https://ceur-ws.org/Vol-3740/",
+    "retrieved_at": "2026-12-11T08:26:39+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "listed_content_length": "214830",
+    "metadata_bytes": 214830,
+    "metadata_sha256": "8ff253597c5a973d96489e774f7f3ab3e7f602937de1f535e8485705c6a5bc24",
+    "observed": {
+      "overview_links": [
+        {
+          "href": "paper-186.pdf",
+          "title": "Overview of GeoLifeCLEF 2024: Species Composition Prediction with High Spatial Resolution at Continental Scale using Remote Sensing"
+        }
+      ],
+      "cc_by_4_link": true,
+      "author_paper_copyright": true,
+      "editors_collection_copyright": true
+    }
+  },
+  "G50-PAPER-HEAD": {
+    "method": "HEAD",
+    "url": "https://ceur-ws.org/Vol-3740/paper-186.pdf",
+    "retrieved_at": "2026-12-11T08:26:39+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/pdf",
+    "listed_content_length": "16954853"
+  },
+  "G50-HAL": {
+    "method": "GET",
+    "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-04720817&fl=title_s%2CdocType_s%2CdoiId_s%2ChalId_s%2Cversion_i%2CpublicationDate_s%2CsubmittedDate_s%2CreleasedDate_s%2Curi_s%2Clicence_s%2CconferenceTitle_s&rows=4",
+    "retrieved_at": "2026-12-11T08:26:39+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "listed_content_length": null,
+    "metadata_bytes": 699,
+    "metadata_sha256": "1204947780a2d6a26f2c676830dd1a177d7f91b71019ec45908fea900d60e7cc",
+    "observed": {
+      "hits": 1,
+      "records": [
+        {
+          "title_s": [
+            "Overview of GeoLifeCLEF 2024: Species Composition Prediction with High Spatial Resolution at Continental Scale using Remote Sensing"
+          ],
+          "conferenceTitle_s": "15. Conference and Labs of the Evaluation Forum (CLEF 2024)",
+          "halId_s": "hal-04720817",
+          "uri_s": "https://hal.inrae.fr/hal-04720817v1",
+          "version_i": 1,
+          "docType_s": "COMM",
+          "submittedDate_s": "2024-10-04 09:18:38",
+          "releasedDate_s": "2024-10-04 09:21:33",
+          "publicationDate_s": "2024-09-09",
+          "licence_s": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "G50-DATACITE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%22GeoLifeCLEF+2024%22&page%5Bsize%5D=8",
+    "retrieved_at": "2026-12-11T08:26:40+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "listed_content_length": null,
+    "metadata_bytes": 3659,
+    "metadata_sha256": "cbe076709b5a1a023e932abb46fbaa02dbad4b6bce35053dba556c57dc16faea",
+    "observed": {
+      "hits": 1,
+      "records": [
+        {
+          "doi": "10.48550/arxiv.2407.06326",
+          "titles": [
+            {
+              "title": "Tile Compression and Embeddings for Multi-Label Classification in GeoLifeCLEF 2024"
+            }
+          ],
+          "types": {
+            "schemaOrg": "CreativeWork",
+            "resourceTypeGeneral": "Preprint",
+            "citeproc": "article",
+            "bibtex": "misc",
+            "ris": "GEN",
+            "resourceType": "Article"
+          },
+          "version": "1"
+        }
+      ]
+    }
+  },
+  "G50-GBIF-CATALOGUE": {
+    "method": "GET",
+    "url": "https://api.gbif.org/v1/dataset/search?q=GeoLifeCLEF&limit=10",
+    "retrieved_at": "2026-12-11T08:26:40+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json",
+    "listed_content_length": "78",
+    "metadata_bytes": 78,
+    "metadata_sha256": "b3ddbf4525f2ddd0727b0ddd0bb330e50f2b66adb23d76d8fc2f2cbaee813b0c",
+    "observed": {
+      "hits": 0,
+      "records": []
+    }
+  },
+  "G50-GBIF-TERMS": {
+    "method": "GET",
+    "url": "https://www.gbif.org/terms/data-user",
+    "retrieved_at": "2026-12-11T08:26:41+08:00",
+    "redirect_followed": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy",
+    "proxy_reason": null
+  },
+  "G50-COMPETITION-API": {
+    "method": "HEAD",
+    "url": "https://www.kaggle.com/api/v1/competitions/data/list/geolifeclef-2024",
+    "retrieved_at": "2026-12-11T08:26:41+08:00",
+    "redirect_followed": false,
+    "status": 404,
+    "location": null,
+    "server": "envoy",
+    "proxy_reason": null
+  }
+}

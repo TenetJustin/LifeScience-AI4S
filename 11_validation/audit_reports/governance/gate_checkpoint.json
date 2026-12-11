@@ -1,0 +1,46 @@
+{
+  "evaluated_on": "2026-12-10",
+  "evaluated_by": "Codex",
+  "authority_decision": "D-025",
+  "reevaluation_decision": "D-026",
+  "baselines": {
+    "main": "5a992b93b68ff128e45ea21f2fa84ceb911510ef",
+    "m1": "f0cefa60a968b017950a774f941921c3d1b95649",
+    "phase05": "c010c2ab1d4e62a3147fcceab1cf10e9f2070ad0",
+    "phase08a_11_12_14": "ea95b1f647606ce30d69e68cfe1254a6619ce14c"
+  },
+  "gates": [
+    {
+      "id": "G2",
+      "status": "open",
+      "criteria": "MASTER_PLAN.md Phase 03、Phase 05 及第四节的科学定义、层级、数据类型与可验证分类路径",
+      "available": ["11_validation/audit_reports/m1/engineering.json", "11_validation/audit_reports/governance/m1_intake.json", "11_validation/audit_reports/phase_05_specialist/verification.json"],
+      "unmet": ["修订后双轨有效范围、独立反例与实际资产归属的科学复核", "候选数据类型和专业证据的独立准入"],
+      "dependent_execution": "Phase 06 正式编码及研究基线冻结"
+    },
+    {
+      "id": "G3",
+      "status": "open",
+      "criteria": "MASTER_PLAN.md Phase 06–08 的编码、属性及真实数据试点验收",
+      "available": ["01_research/gpt_independent_08a_11_12_14/phase-08a.md", "07_evidence/governance/source_rechecks.json"],
+      "unmet": ["正式分类、编码与适用元数据版本", "获准真实数据的独立双轨编目及检索、筛选、关系测试"],
+      "dependent_execution": "Phase 09/10 的全面数据资源搜索与标注"
+    },
+    {
+      "id": "G4",
+      "status": "open",
+      "criteria": "MASTER_PLAN.md Phase 14 真实研究内容与数据资产验收",
+      "available": ["01_research/gpt_independent_08a_11_12_14/evaluation-protocol.json", "11_validation/audit_reports/governance/phase14_recheck.json"],
+      "unmet": ["可复查的实际资产库及原型", "独立确认集与完整科学、质量、合规和场景回归"],
+      "dependent_execution": "Phase 15/16 成果定稿"
+    },
+    {
+      "id": "G5",
+      "status": "open",
+      "criteria": "MASTER_PLAN.md Phase 16 交付成果、来源数字一致及可打开性",
+      "available": ["MASTER_PLAN.md", "08_governance/CRITICAL_PATH.md"],
+      "unmet": ["G4 验收", "正式交付包与可复现最终检查", "缺失的历史嵌入交付细目需依据原始任务要求核对"],
+      "dependent_execution": "转交项目负责人最终验收"
+    }
+  ]
+}

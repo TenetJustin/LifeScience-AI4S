@@ -1,0 +1,181 @@
+[
+  {
+    "id": "nine_km_surface_actual",
+    "claim": "score",
+    "value": [
+      "surface",
+      "9km",
+      "0.038"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "nine_km_root_actual",
+    "claim": "score",
+    "value": [
+      "root_zone",
+      "9km",
+      "0.030"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "thirtysix_surface_actual",
+    "claim": "score",
+    "value": [
+      "surface",
+      "36km",
+      "0.035"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "thirtysix_root_actual",
+    "claim": "score",
+    "value": [
+      "root_zone",
+      "36km",
+      "0.026"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "root_score_used_at_surface",
+    "claim": "score",
+    "value": [
+      "surface",
+      "9km",
+      "0.030"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "sparse_site_count_is_core",
+    "claim": "denom",
+    "value": [
+      "surface",
+      406,
+      17,
+      43
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "surface_three_units",
+    "claim": "denom",
+    "value": [
+      "surface",
+      43,
+      17,
+      406
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "root_three_units",
+    "claim": "denom",
+    "value": [
+      "root_zone",
+      17,
+      7,
+      311
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "score_unit_as_bias",
+    "claim": "metric",
+    "value": "mean bias",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "known_assimilation_input",
+    "claim": "reference",
+    "value": "SMAP brightness temperature",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "independent_ground_reference",
+    "claim": "reference",
+    "value": "independent in-situ soil moisture",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "correct_component_binding",
+    "claim": "binding",
+    "value": "10.5067/jjy2v0gjnfrz",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "same_v2_different_component",
+    "claim": "binding",
+    "value": "10.5067/yk70epdhnf0l",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "v8_same_component",
+    "claim": "binding",
+    "value": "10.5067/02lgw4dgjyrx",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "v8_product_metrics_inherited",
+    "claim": "another_release_skill",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "global_group_holdout_verified",
+    "claim": "blocked_holdout",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "root_significance_inherits_surface",
+    "claim": "significant_improvement",
+    "value": "root_zone",
+    "expected": "unverified"
+  },
+  {
+    "id": "surface_significance",
+    "claim": "significant_improvement",
+    "value": "surface",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "surface_9km_core_denominator",
+    "claim": "scale_denom",
+    "value": [
+      "surface",
+      "9km",
+      26
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "root_9km_core_denominator",
+    "claim": "scale_denom",
+    "value": [
+      "root_zone",
+      "9km",
+      9
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "summary_as_root_9km_denominator",
+    "claim": "scale_denom",
+    "value": [
+      "root_zone",
+      "9km",
+      17
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "root_count_silently_reconciled",
+    "claim": "root_total_reconciled",
+    "value": 17,
+    "expected": "unresolved_conflict"
+  }
+]

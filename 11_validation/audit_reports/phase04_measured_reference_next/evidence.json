@@ -1,0 +1,129 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "journal_registry",
+      "url": "https://api.crossref.org/works/10.1016/j.envint.2019.104909",
+      "status": 200,
+      "bytes": 32631,
+      "sha256": "29609dc164ab63c6e1dad3a55c4d7ce26de71f512b32eaa092eedfd3036d903e",
+      "cache_name": "phase04_measured_pm_crossref.json",
+      "observed_at": "2026-12-11T08:38:08+08:00"
+    },
+    {
+      "id": "author_manuscript",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7063579/",
+      "status": 200,
+      "bytes": 291670,
+      "sha256": "bb1f9b29a69a4ccca7a29dd8ae4a17bbe126d7e67f3a36ecc94af9f5d25fadf2",
+      "cache_name": "phase04_measured_pm_pmc.html",
+      "observed_at": "2026-12-11T08:38:23+08:00"
+    },
+    {
+      "id": "library_registry",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.envint.2019.104909&format=json",
+      "status": 200,
+      "bytes": 1155,
+      "sha256": "e2c0c0cec72908f600fd2ace279fc71ba847ecb6f810e7992912e32ca0109407",
+      "cache_name": "phase04_measured_pm_epmc.json",
+      "observed_at": "2026-12-11T08:38:00+08:00"
+    },
+    {
+      "id": "measurements_catalog",
+      "url": "https://www.epa.gov/aqs",
+      "status": 200,
+      "bytes": 55367,
+      "sha256": "db1d1209716550456fc9ff6ada65fac6c6455438843909ba846c6f270b184ae8",
+      "cache_name": "phase04_measured_pm_epa.html",
+      "observed_at": "2026-12-11T08:38:08+08:00"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "url": "https://doi.org/10.1016/j.envint.2019.104909",
+      "status": "HTTP 000 at redirect, proxy CONNECT 403",
+      "detail": "publisher-link tunnel failed after DOI redirect",
+      "alternative": "journal_registry and author_manuscript"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7063579/fullTextXML",
+      "status": 500,
+      "detail": "Internal Server Error response; root cause unverified",
+      "alternative": "author_manuscript"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A7063579&metadataPrefix=pmc",
+      "status": 400,
+      "detail": "cannotDisseminateFormat for requested prefix",
+      "alternative": "author_manuscript"
+    }
+  ],
+  "identity": {
+    "doi": "10.1016/j.envint.2019.104909",
+    "journal": "Environment International",
+    "volume": "130",
+    "article_number": "104909",
+    "journal_registry_issue_month": "2019-09",
+    "manuscript_citation_date": "2019-07-01",
+    "pmcid": "PMC7063579",
+    "nihmsid": "NIHMS1568559",
+    "read_version": "author manuscript deposited in NIH PMC"
+  },
+  "question": "Estimate daily near-surface fine particulate concentration from monitored and spatial predictors at unobserved grid cells",
+  "data_roles": {
+    "monitor_daily": {
+      "role": "measured_target_and_validation_reference",
+      "unit": "monitor-day",
+      "value_dimension": "24h averaged near-surface concentration in micrograms per cubic metre",
+      "years": [
+        2000,
+        2015
+      ],
+      "study_all_monitoring_sites": 2156
+    },
+    "satellite_aod": {
+      "role": "vertical-column optical input proxy",
+      "unit": "satellite retrieval, not monitor-day near-surface concentration"
+    },
+    "chemistry_transport": {
+      "role": "simulation-based predictor",
+      "unit": "model grid and time"
+    },
+    "lagged_monitor_input": {
+      "role": "monitor-derived predictor",
+      "feature_sources_by_test_fold_verified": false
+    },
+    "daily_grid_1km": {
+      "role": "primary model-derived estimate",
+      "unit": "1 km grid cell-day"
+    },
+    "downscaled_grid_100m": {
+      "role": "derived downscaled model estimate",
+      "unit": "100 m grid cell-day",
+      "independent_measurement_validation_verified": false
+    }
+  },
+  "evaluation": {
+    "owner": "paper authors",
+    "split_group": "monitoring site",
+    "folds": 10,
+    "time_holdout_verified": false,
+    "contiguous_region_holdout_verified": false,
+    "external_reproduction_verified": false,
+    "main_daily_overall": {
+      "r2": "0.860",
+      "rmse": "2.786",
+      "unit": "ug/m3",
+      "table": 1
+    },
+    "main_spatial_r2": "0.894",
+    "main_temporal_r2": "0.847",
+    "season_summary_table": 3,
+    "seasonally_grouped_stats": {
+      "Autumn": "0.901",
+      "Winter": "0.825"
+    },
+    "season_group_role": "performance stratification, not held-out season"
+  }
+}

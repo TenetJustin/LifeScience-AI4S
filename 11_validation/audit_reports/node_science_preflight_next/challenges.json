@@ -1,0 +1,81 @@
+{
+  "fixed_commit": "3a14f5548af42c9dff40655c688a22359dc72e5e",
+  "sample_method": "选取此前分别审查过、尚未按同一观测单位与相邻目的框架联合质询的四组安全宏观生态及非敏感公开人群统计节点。",
+  "challenges": [
+    {
+      "batch": 31,
+      "mapping_number": 95,
+      "topic": "水生生态系统过程及物质能量循环",
+      "A": {"parent": "A06.04", "node": "A06.04.01", "neighbor": "A06.04.02"},
+      "E": {"parent": "E02.03.01", "node": "E02.03.01.01", "neighbor": "E02.03.01.02"},
+      "observational_unit": "在受界定的生态系统、观测范围和时间窗口内区分生物过程速率估计、点位浓度、界面净通量或区域储量。",
+      "parent_and_neighbor": "生物过程及循环落在生态系统父类。第96条相邻主题要求环境变量与生物结局是直接研究关系。配套水质既不自动形成生物结局，也不改变过程率研究的主交付。",
+      "independent_verdict": "支持有生物过程率产出的局部候选。模型估计与直接观测分开；汇总界面交换、物理储量和浓度不直接支持生态生物过程归类。",
+      "open_challenge": "净海气交换的已发布量未绑定独立生物过程贡献；待审的是归因依据、界面和时间覆盖、分母及过程分项。E 的排除范围宜增加纯物理对照。",
+      "cases": [
+        {"id":"USGS_STREAM_METABOLISM_2007_2017","role_field":"evidence_role","role":"modeled_biological_ecosystem_process","use":"bounded_support","checks":{"/quantity_roles/0":"ecosystem_production_rate_estimate","/quantity_roles/1":"ecosystem_respiration_rate_estimate"}},
+        {"id":"NEON_WATER_QUALITY_RELEASE_2025","role_field":"evidence_role","role":"observed_environmental_input","use":"distinct_quantity_counterexample","checks":{"/quantity_roles/0":"concentration_and_other_point_water_quality_measures"}},
+        {"id":"SEAFLUX_2021_04_03","role_field":"evidence_role","role":"harmonized_exchange_estimate","use":"unresolved_process_attribution","checks":{"/quantity_roles/0":"net_sea_air_flux_estimate"}},
+        {"id":"NOAA_OCEAN_HEAT_ACCESSION","role_field":"evidence_role","role":"aggregated_ocean_physical_estimates","use":"distinct_quantity_counterexample","checks":{"/quantity_roles/0":"physical_heat_content"}}
+      ]
+    },
+    {
+      "batch": 34,
+      "mapping_number": 62,
+      "topic": "野生动物移动、动作模式与交流",
+      "A": {"parent": "A04.03", "node": "A04.03.01", "neighbor": "A04.03.03"},
+      "E": {"parent": "E01.08.02", "node": "E01.08.02.01", "neighbor": "E01.08.02.03"},
+      "observational_unit": "个体重复定位轨迹、自然群体起飞等可辨事件及季节活动范围聚合是三个统计单位。",
+      "parent_and_neighbor": "可观察动作可进入行为父类。若独立发布的主问题是发声身份与社交信号，则转核交流相邻节点，动作只是观察语境。聚合范围图无法提供个体记录。",
+      "independent_verdict": "两个子定义都以‘个体’开头。此前以自然群体动作作为局部候选，只证明存在群体行为问题。需要解释是否接纳群体事件以及如何与空间聚类划界。",
+      "open_challenge": "灰雁关联预印本与归档 v6 未实现精确版次绑定。小组起飞记录缺可回查的分组及个体记录层，不能据题录确证子节点或个体轨迹。",
+      "cases": [
+        {"id":"ROE_MOVEMENT_REPOSITORY_1_4","role_field":"role","role":"repository_metadata_movement_subject_only","use":"pending_observational_unit","checks":{"/individual_trajectory_verified":false}},
+        {"id":"GOOSE_GROUP_FLIGHT_ARCHIVE_V6","role_field":"role","role":"naturally_observed_group_movement_event","use":"candidate_scope_tension","checks":{"/individual_trajectory_verified":false,"/population_flow_verified":false}},
+        {"id":"GOOSE_CALLS_ARCHIVE_V2","role_field":"role","role":"individual_vocal_identity_and_social_signals","use":"neighboring_scientific_purpose","checks":{"/paths/0":"A04.03.03","/paths/1":"E01.08.02.03"}},
+        {"id":"USGS_MIGRATION_MAPS_VOLUME5","role_field":"role","role":"aggregated_migration_and_seasonal_range_geography","use":"distinct_quantity_counterexample","checks":{"/individual_trajectory_verified":false,"/population_flow_verified":false}}
+      ]
+    },
+    {
+      "batch": 35,
+      "mapping_number": 136,
+      "topic": "医疗服务使用、可及性及服务相关结局",
+      "A": {"parent": "A07.10", "node": "A07.10.03", "neighbor": "A07.10.01"},
+      "E": {"parent": "E03.03.03", "node": "E03.03.03.03", "neighbor": "E03.03.03.01"},
+      "cross_branch_contrast": ["A07.09.01", "E03.05.01.01"],
+      "observational_unit": "医疗事件、去重患者、家庭回答和住民范围的人群率分别计量；只在来源明确提供人数时才按人计。",
+      "parent_and_neighbor": "实际医疗使用、可及性和服务相关比较可落医疗服务父类。若主要交付是患者功能恢复，继续核同级康复目的；行政记录来源不是‘行政管理本身’。住民死因或疾病率按跨分支研究目的另外判断。",
+      "independent_verdict": "服务利用与家庭可及性均支持子范围，保留各自分母。可避免死亡的政策性质不足以建立服务暴露或健康效果。",
+      "open_challenge": "费用导致延迟与未获取是两个不同的登记概念。发布主页面不可打开，固定导出、分母和参考期待证。没有证据把观察性死亡率形成服务因果。",
+      "cases": [
+        {"id":"NHS_HES_INPATIENT_ACTIVITY_2023_24","role_field":"role","role":"service_activity_statistical_release","use":"bounded_support","checks":{"/output_unit":"episodes_not_unique_patients","/verified_service_effect":false}},
+        {"id":"NHIS_FAMILY_UNMET_COST_2013_2018","role_field":"role","role":"fixed_family_access_survey_aggregation","use":"bounded_support","checks":{"/output_unit":"family_survey_response","/verified_service_effect":false}},
+        {"id":"DQS_DELAY_COST_TOPIC","role_field":"role","role":"registered_delay_topic_release_unavailable","use":"pending_observational_unit","checks":{"/output_unit":null,"/fixed_publication":false}},
+        {"id":"ONS_AVOIDABLE_MORTALITY_2023","role_field":"role","role":"published_population_indicator_with_health_service_relevance","use":"distinct_quantity_counterexample","checks":{"/output_unit":"classified_causes_and_population_rates","/verified_service_effect":false}}
+      ]
+    },
+    {
+      "batch": 36,
+      "mapping_number": 151,
+      "topic": "非感染性人群疾病发生、患病与分布",
+      "A": {"parent": "A07.09", "node": "A07.09.01", "neighbor": "A07.09.02"},
+      "E": {"parent": "E03.05.01", "node": "E03.05.01.01", "neighbor": "E03.05.01.02"},
+      "cross_branch_contrast": ["A07.10.03", "E03.03.03.03"],
+      "observational_unit": "期间新诊断可能按原发事件计数，时点患病按已诊断且指定日存活的人计，诊所登记患病率以名单人数计。",
+      "parent_and_neighbor": "已发布的人群分布及率属于公共卫生和流行病学上位范围。本批只核查非感染性汇总，不由一个登记来源推定第151条与同级持续监测为同义。服务绩效在另一个父组，按实际组件和目的核验。",
+      "independent_verdict": "新诊断、时点患病以及诊所注册患病率可共享人群规律主题，但各指标、时点和分母不可互换。QOF 同时包含登记患病率和服务指标，只能对有证组件裁定。",
+      "open_challenge": "癌症登记人口分母更正未核具体精确文件及更正值；QOF 需核定登记分母缺失的诊所及服务绩效组件的实际文件，缺分母不能补为全住民或用其他诊所资料代替。",
+      "cases": [
+        {"id":"ENGLAND_CANCER_REGISTRATION_2022","role_field":"role","role":"fixed_population_incident_diagnoses_release","use":"bounded_support","checks":{"/unit":"new_registered_cancer_diagnoses","/population_scope":"age_and_region_specific_population"}},
+        {"id":"SEER_CSR_1975_2018_INCIDENCE_PREVALENCE","role_field":"role","role":"fixed_report_with_distinct_population_quantities","use":"bounded_support","checks":{"/unit":"independent_incidence_and_prevalence_definitions"}},
+        {"id":"NHS_QOF_REGISTERED_PREVALENCE_2023_24","role_field":"role","role":"fixed_registered_population_prevalence_and_service_indicators","use":"component_scoped_support_and_pending_competition","checks":{"/unit":"people_on_condition_register","/population_scope":"people_on_gp_practice_lists"}}
+      ]
+    }
+  ],
+  "synthetic_cross_checks": [
+    {"id":"SOFT-NET-EXCHANGE-WITHOUT-BIOTIC-BOUNDARY","declared_outputs":["net_exchange_only"],"expected":"hold_ecological_process_evidence"},
+    {"id":"SOFT-GROUP-MOTION-WITHOUT-INDIVIDUAL-IDENTITY","declared_outputs":["group_behavior_event"],"expected":"hold_individual_trajectory_inference"},
+    {"id":"SOFT-MIXED-PREVALENCE-AND-SERVICE","declared_outputs":["registered_prevalence","service_performance"],"expected":"retain_cross_purpose_component_candidates"},
+    {"id":"SOFT-MORTALITY-WITHOUT-CARE-LINK","declared_outputs":["population_mortality"],"expected":"hold_care_effect_inference"}
+  ]
+}

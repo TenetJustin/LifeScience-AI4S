@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "TUMOUR-OXYGEN-PRIMARY-AACR-PUBLISHER",
+    "url": "https://cancerres.aacrjournals.org/content/51/12/3316",
+    "retrieved_at": "2026-12-11T01:52:40+00:00",
+    "http_status": 403,
+    "diagnostic": "Forbidden",
+    "result": "出版者直接文章入口返回 HTTP 403，采用与同一 PMID 相联的法定公共作者摘要。未获取受限正文。",
+    "substitute_anchor_ids": [
+      "B122-DIRECT-TISSUE-ENDPOINT",
+      "B122-OXYGENATION-ISSUE-PROVENANCE"
+    ]
+  },
+  {
+    "source_id": "TUMOUR-OXYGEN-PRIMARY-PUBLIC-CATALOG",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2040005/",
+    "retrieved_at": "2026-12-11T01:52:40+00:00",
+    "http_status": 203,
+    "diagnostic": "",
+    "result": "PubMed 交互式入口 HTTP 203，未提供可用摘要。NIH 的正式书目响应可回查作者原摘要。",
+    "substitute_anchor_ids": [
+      "B122-OXYGENATION-ISSUE-PROVENANCE",
+      "B122-OXYGENATION-ARCHIVE-CROSSID"
+    ]
+  },
+  {
+    "source_id": "TUMOUR-BREAST-ORGYGEN-PUBLIC-DOI-QUERY",
+    "url": "https://api.crossref.org/works?query.title=Oxygenation%20of%20human%20tumors%20evaluation%20of%20tissue%20oxygen%20distribution%20in%20breast%20cancers&rows=5",
+    "retrieved_at": "2026-12-11T01:51:47+00:00",
+    "http_status": 429,
+    "diagnostic": "Too Many Requests",
+    "result": "早期题名检索 HTTP 429，改从正式原文 PMID 与出版档案固定身份。",
+    "substitute_anchor_ids": [
+      "B122-OXYGENATION-ISSUE-PROVENANCE"
+    ]
+  }
+]

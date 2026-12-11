@@ -1,0 +1,23 @@
+{
+  "result": "passed_inbo_v17_public_documentation_boundary_replay",
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "dreq": "DREQ-0234",
+  "source_responses": 7,
+  "versioned_publisher_eml_matches_prior": true,
+  "confirmed_release_occurrence_counts_and_states": true,
+  "release_specific_field_dictionary_verified": false,
+  "simultaneous_event_execution_and_multitaxon_frame_verified": false,
+  "unknown_missingness_not_converted_to_absence": true,
+  "synthetic_fixtures": {
+    "explicit_count_in_versioned_metadata_only": "hold_execution_and_frame",
+    "known_event_no_common_frame": "hold_common_frame",
+    "dataset_level_taxa_and_scheduled_event": "hold_execution_and_frame",
+    "event_and_frame_count_not_defined": "hold_count_or_status",
+    "event_frame_and_positive_count_missing_policy_unknown": "positive_count_scope_only",
+    "bound_event_frame_count_and_missingness": "direct_count_and_missing_policy_ready_for_review",
+    "registry_projection_has_no_version_suffix": "hold_release_binding",
+    "common_frame_present_but_execution_unknown": "hold_event_execution"
+  },
+  "formal_admissions": 0,
+  "g2": "open"
+}

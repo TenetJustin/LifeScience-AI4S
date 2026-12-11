@@ -1,0 +1,107 @@
+{
+  "baseline": "9a815858aaa8d81b9b147bb6d9b4c5402e891561",
+  "task": "05.06",
+  "recommendation": "partial",
+  "sources": {
+    "documentary_cases": 4,
+    "source_locators_verified": 15,
+    "actual_observation_links_verified": 0
+  },
+  "fixture_results": {
+    "synthetic_tests_passed": 18,
+    "synthetic_edge_metrics": {
+      "valid_distinct_edges": 2,
+      "duplicate_rows": 1,
+      "conflicting_rows": 2
+    },
+    "cases": [
+      {
+        "id": "PAIR-01",
+        "synthetic_result": "candidate_study_link"
+      },
+      {
+        "id": "PAIR-02",
+        "synthetic_result": "event_scope_mismatch"
+      },
+      {
+        "id": "PAIR-03",
+        "synthetic_result": "bibliographic_association"
+      },
+      {
+        "id": "PAIR-04",
+        "synthetic_result": "described_combination"
+      },
+      {
+        "id": "PAIR-05",
+        "synthetic_result": "release_scope_mismatch"
+      },
+      {
+        "id": "PAIR-06",
+        "synthetic_result": "object_scope_mismatch"
+      },
+      {
+        "id": "PAIR-07",
+        "synthetic_result": "reference_frame_mismatch"
+      },
+      {
+        "id": "PAIR-08",
+        "synthetic_result": "reference_frame_pending"
+      },
+      {
+        "id": "PAIR-09",
+        "synthetic_result": "observation_window_mismatch"
+      },
+      {
+        "id": "PAIR-10",
+        "synthetic_result": "observation_window_pending"
+      },
+      {
+        "id": "PAIR-11",
+        "synthetic_result": "candidate_registered_observation"
+      },
+      {
+        "id": "PAIR-12",
+        "synthetic_result": "candidate_annual_window_link"
+      },
+      {
+        "id": "PAIR-13",
+        "synthetic_result": "bounded_historical_context"
+      },
+      {
+        "id": "PAIR-14",
+        "synthetic_result": "preserve_derived_reference"
+      },
+      {
+        "id": "PAIR-15",
+        "synthetic_result": "reference_independence_pending"
+      },
+      {
+        "id": "PAIR-16",
+        "synthetic_result": "candidate_independent_reference"
+      },
+      {
+        "id": "PAIR-17",
+        "synthetic_result": "bibliographic_association"
+      },
+      {
+        "id": "PAIR-18",
+        "synthetic_result": "release_scope_mismatch"
+      }
+    ]
+  },
+  "dreq": {
+    "retained_candidate_ids": [
+      "DREQ-0242",
+      "DREQ-0339",
+      "DREQ-0340",
+      "DREQ-0420"
+    ],
+    "formal_admissions": 0
+  },
+  "scope_counts": {
+    "network_calls": 0,
+    "scientific_payloads_acquired": 0,
+    "actual_record_links_verified": 0,
+    "formal_admissions": 0
+  }
+}

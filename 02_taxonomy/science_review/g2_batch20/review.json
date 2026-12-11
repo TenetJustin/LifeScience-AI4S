@@ -1,0 +1,601 @@
+{
+  "baseline": "03da6c549369b3819bb3fb577b391750a90ea8ac",
+  "rule": "R01",
+  "sibling_basis": "主要交付角色与直接科学用途",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "prior_group": {
+    "rule": "R01",
+    "parents": {
+      "A00": 1,
+      "A00.01": 3,
+      "E00": 1,
+      "E00.01": 3
+    },
+    "proposal": "综合资产只有真实跨一级且不可合理拆分才可入00；图谱=测量或观测集合，语料=文献文本集合，知识资源=显式结构化科学事实/关系；不可拆混合资产定位共同父级，未知不入00。综合科学图谱如Digital Ageing Atlas仍有衰老中心，不能单凭多尺度直接进00。"
+  },
+  "prior_mappings": {
+    "224": {
+      "row": 224,
+      "a": "A00.01.01",
+      "e": "E00.01.01",
+      "base_relation": "equivalent",
+      "candidate_kind": "PO",
+      "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "source_comment": 7588315569,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "overlap_candidate",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+          "candidate_inclusion": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+          "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A00.01",
+          "A00",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+          "candidate_inclusion": "具有跨专业内容且无法合理拆分的多主题图谱集合。",
+          "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E00.01",
+          "E00",
+          "E-ROOT"
+        ]
+      }
+    },
+    "225": {
+      "row": 225,
+      "a": "A00.01.02",
+      "e": "E00.01.02",
+      "base_relation": "equivalent",
+      "candidate_kind": "PO",
+      "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "source_comment": 7588315569,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "overlap_candidate",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+          "candidate_inclusion": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+          "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A00.01",
+          "A00",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+          "candidate_inclusion": "跨生命科学知识域且按同一语料用途组织的文献组合。",
+          "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E00.01",
+          "E00",
+          "E-ROOT"
+        ]
+      }
+    },
+    "226": {
+      "row": 226,
+      "a": "A00.01.03",
+      "e": "E00.01.03",
+      "base_relation": "equivalent",
+      "candidate_kind": "PO",
+      "scope_condition": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "source_comment": 7588315569,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "overlap_candidate",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+          "candidate_inclusion": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+          "candidate_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A00.01",
+          "A00",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+          "candidate_inclusion": "同时支撑多主题科学事实及语义关系的综合知识资产。",
+          "candidate_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E00.01",
+          "E00",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "role_suffixes": {
+    "fact_graph": "01",
+    "text_corpus": "02",
+    "evidence_synthesis": "03"
+  },
+  "cases": [
+    {
+      "id": "S10-3D-HUMAN-EMBRYO-ATLAS",
+      "batch": 13,
+      "source_ids": [
+        "EMBRYO_PROJECT",
+        "EMBRYO_CROSSREF"
+      ],
+      "role": "observation_atlas",
+      "disposition": {
+        "A": "same_scientific_theme_in_both",
+        "E": "same_scientific_theme_in_both"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "多胚体三维解剖和相对空间关系仍是整胚发育观测，原专题候选为 A03.03.02 与 E01.06.01.02，未核发布版本。"
+    },
+    {
+      "id": "OPENBIODIV_FACTS",
+      "batch": 17,
+      "source_ids": [
+        "OPENBIODIV_PRIMARY"
+      ],
+      "role": "fact_graph",
+      "disposition": {
+        "A": "same_scientific_theme_in_both",
+        "E": "same_scientific_theme_in_both"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "科学事实图谱服务生物多样性主题，不能凭文献、分类骨干两类来源入 00。图谱发行待证。"
+    },
+    {
+      "id": "KWG_SEED",
+      "batch": 17,
+      "source_ids": [
+        "KWG_SEED_FIGSHARE_META",
+        "KWG_NATIVE_ARTICLE"
+      ],
+      "role": "fact_graph",
+      "disposition": {
+        "A": "scope_and_loss_undemonstrated",
+        "E": "scope_and_loss_undemonstrated"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "实际识别为 Seed Graph Repository v1。设计论文描述跨源整合，但未实证该版分轨覆盖与拆分后的用途。"
+    },
+    {
+      "id": "S2ORC_20200705",
+      "batch": 18,
+      "source_ids": [
+        "S2ORC_OFFICIAL_VERSION",
+        "S2ORC_PRIMARY"
+      ],
+      "role": "text_corpus",
+      "disposition": {
+        "A": "life_science_release_not_established",
+        "E": "life_science_release_not_established"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "是实际学术语料发行，生命科学独立子集及共同编制用途仍待证。"
+    },
+    {
+      "id": "BIOASQ_13B",
+      "batch": 18,
+      "source_ids": [
+        "BIOASQ_DATA"
+      ],
+      "role": "benchmark",
+      "disposition": {
+        "A": "other_deliverable",
+        "E": "other_deliverable"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "问答、参考答案和证据组件共同形成评测训练数据，独立文本交付另审。"
+    },
+    {
+      "id": "IPBES_NEXUS_V5",
+      "batch": 19,
+      "source_ids": [
+        "IPBES_VERSION_NATIVE",
+        "IPBES_SPECIFIC"
+      ],
+      "role": "evidence_synthesis",
+      "disposition": {
+        "A": "scope_and_loss_undemonstrated",
+        "E": "scope_and_loss_undemonstrated"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "报告确有联合证据综合角色，v5 与概念 DOI 准确区分；逐结论分轨及拆分恢复待证。"
+    },
+    {
+      "id": "NAP_DRI_ENERGY",
+      "batch": 19,
+      "source_ids": [
+        "NAP_DRI_CATALOGUE",
+        "NAP_DRI_DOI"
+      ],
+      "role": "evidence_synthesis",
+      "disposition": {
+        "A": "same_scientific_theme_in_both",
+        "E": "same_scientific_theme_in_both"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "报告围绕能量摄入参考知识，专家共识与多来源不能推出跨一级。"
+    },
+    {
+      "id": "CHINA_CHECKLIST_2023",
+      "batch": 19,
+      "source_ids": [
+        "COL_GBIF_RECORD"
+      ],
+      "role": "taxonomy_reference",
+      "disposition": {
+        "A": "other_deliverable",
+        "E": "other_deliverable"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "物种名录和分类关系是专业参考资料。"
+    },
+    {
+      "id": "S13-AGROVOC-CONTROLLED-VOCAB",
+      "batch": 12,
+      "source_ids": [
+        "AGROVOC_HOME",
+        "AGROVOC_RELEASES"
+      ],
+      "role": "vocabulary",
+      "disposition": {
+        "A": "other_deliverable",
+        "E": "other_deliverable"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "跨主题词表是术语组织的发布，不以术语覆盖代替领域事实综合。"
+    },
+    {
+      "id": "CENTRAL_INDEX",
+      "batch": 19,
+      "source_ids": [
+        "CENTRAL_OWNER"
+      ],
+      "role": "index",
+      "disposition": {
+        "A": "other_deliverable",
+        "E": "other_deliverable"
+      },
+      "under_00": {
+        "A": false,
+        "E": false
+      },
+      "limit": "试验报告书目索引向领域研究提供导航，主要交付没有可审的综合结论。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "A_ONLY_GRAPH_ROOT_GRANULARITY",
+      "roles": [
+        "fact_graph"
+      ],
+      "roots": {
+        "A": [
+          "A08",
+          "A14"
+        ],
+        "E": [
+          "E04"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [],
+      "expected": {
+        "A": "A00.01.01",
+        "E": "domain_candidate"
+      },
+      "note": "A 将农业与食品分在两个一级，E 将这两个对象放在 E04。"
+    },
+    {
+      "id": "BOTH_CROSS_THEME_TEXT",
+      "roles": [
+        "text_corpus"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [
+        "json",
+        "xml"
+      ],
+      "expected": {
+        "A": "A00.01.02",
+        "E": "E00.01.02"
+      },
+      "note": "已独立发布的共同科学用途语料，容器格式不影响角色。"
+    },
+    {
+      "id": "SYNTHESIS_WITH_GRAPH_RENDER",
+      "roles": [
+        "evidence_synthesis"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [
+        "report",
+        "rdf_view"
+      ],
+      "expected": {
+        "A": "A00.01.03",
+        "E": "E00.01.03"
+      },
+      "note": "以综合结论及证据为主体，配图仅用于呈现。"
+    },
+    {
+      "id": "TOPICAL_OBSERVATION_ATLAS_IN_GRAPH_CONTAINER",
+      "roles": [
+        "observation_atlas"
+      ],
+      "roots": {
+        "A": [
+          "A03"
+        ],
+        "E": [
+          "E01"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [
+        "3d",
+        "rdf"
+      ],
+      "expected": {
+        "A": "domain_candidate",
+        "E": "domain_candidate"
+      },
+      "note": "观测内容本身局限于同一跨结构的专题。"
+    },
+    {
+      "id": "UNDIVIDABLE_MULTIDOMAIN_OBSERVATION_GAP",
+      "roles": [
+        "observation_atlas"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [],
+      "expected": {
+        "A": "A00.01",
+        "E": "E00.01"
+      },
+      "note": "跨多一级观测的用途均已证且拆分有损失，当前规则无对等叶，父级只记录候选与缺口。"
+    },
+    {
+      "id": "INSEPARABLE_MIXED_CO_PRIMARY",
+      "roles": [
+        "fact_graph",
+        "evidence_synthesis"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [],
+      "expected": {
+        "A": "A00.01",
+        "E": "E00.01"
+      },
+      "note": "共同主体角色已证且确实不可拆解。不得任选叶。"
+    },
+    {
+      "id": "RESTORABLE_MIXED",
+      "roles": [
+        "fact_graph",
+        "evidence_synthesis"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "restored",
+      "formats": [],
+      "expected": {
+        "A": "consider_independent_components",
+        "E": "consider_independent_components"
+      },
+      "note": "组件由稳定引用连接，原共同用途可恢复。"
+    },
+    {
+      "id": "UNKNOWN_RECOVERY",
+      "roles": [
+        "evidence_synthesis"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "unknown",
+      "formats": [],
+      "expected": {
+        "A": "hold_recovery_unverified",
+        "E": "hold_recovery_unverified"
+      },
+      "note": "跨领域不推出不可合理拆分。"
+    },
+    {
+      "id": "UNFIXED_RELEASE",
+      "roles": [
+        "fact_graph"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": false,
+      "recovery_after_split": "lost",
+      "formats": [],
+      "expected": {
+        "A": "hold_identity_unverified",
+        "E": "hold_identity_unverified"
+      },
+      "note": "假设其他门槛满足仍不能以主页或概念 DOI 当版本。"
+    },
+    {
+      "id": "INDEX_RDF_SERIALIZATION",
+      "roles": [
+        "index"
+      ],
+      "roots": {
+        "A": [
+          "A06",
+          "A07"
+        ],
+        "E": [
+          "E02",
+          "E03"
+        ]
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [
+        "rdf"
+      ],
+      "expected": {
+        "A": "other_deliverable",
+        "E": "other_deliverable"
+      },
+      "note": "有 RDF 的书目覆盖不是领域事实。"
+    },
+    {
+      "id": "UNRESOLVED_SCIENTIFIC_ROOTS",
+      "roles": [
+        "evidence_synthesis"
+      ],
+      "roots": {
+        "A": [],
+        "E": []
+      },
+      "identity_fixed": true,
+      "recovery_after_split": "lost",
+      "formats": [],
+      "expected": {
+        "A": "hold_scope_unverified",
+        "E": "hold_scope_unverified"
+      },
+      "note": "不能把不确定归入父级。"
+    }
+  ],
+  "unresolved": [
+    "既有原证没有任何案例满足两轨全部辅助类门槛。仍缺版本化单轨差异和双轨归属的直接结论、拆分恢复复核。",
+    "跨一级且不可拆分的纯观测图集只能在父级登记结构缺口候选。科学证据充分时再决定是否给专门叶。",
+    "旧 R01 的「图谱=观测」可作为术语设计备选，但要明确将事实图谱与综合判断如何并列，且必须同时重新审第 224 和第 226 条。不能在旧提案和新候选之间静默切换。",
+    "E 的「有明确主问题」与 A 的「已有明确中心主题」建议统一收窄到本轨单一一级可充分承载的中心主题，当前只保存候选。"
+  ]
+}

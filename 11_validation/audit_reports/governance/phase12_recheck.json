@@ -1,0 +1,175 @@
+{
+  "evidence_scope": "synthetic_fixture_only",
+  "executed_at": "2026-12-10T14:46:33+00:00",
+  "python": "3.12.14",
+  "fixtures_sha256": "cb32b960914c7eaa9bfc345ab68f77464666d80db0b2130aec0928e168e6b080",
+  "runner_sha256": "ddba97e366e838a5c58e6b3c474ef34dd9ee6dd577bbd69406a517b9c372a9e0",
+  "passed": 17,
+  "total": 17,
+  "cases": [
+    {
+      "id": "T01-T02-T04-T05-base",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T01-condition-pending",
+      "expected": [
+        "use_not_authorized"
+      ],
+      "observed": [
+        "use_not_authorized"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T01-rights-conflict",
+      "expected": [
+        "use_not_authorized"
+      ],
+      "observed": [
+        "use_not_authorized"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T01-conditional-without-resignoff",
+      "expected": [
+        "use_not_authorized"
+      ],
+      "observed": [
+        "use_not_authorized"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T01-no-rights-evidence",
+      "expected": [
+        "missing_rights_evidence"
+      ],
+      "observed": [
+        "missing_rights_evidence"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02-shared-group",
+      "expected": [
+        "group_cross_split"
+      ],
+      "observed": [
+        "group_cross_split"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02-cross-split-hash",
+      "expected": [
+        "exact_duplicate_cross_split"
+      ],
+      "observed": [
+        "exact_duplicate_cross_split"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02-cross-split-derivative",
+      "expected": [
+        "group_cross_split",
+        "lineage_cross_split"
+      ],
+      "observed": [
+        "group_cross_split",
+        "lineage_cross_split"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02-missing-group-key",
+      "expected": [
+        "missing_group_key"
+      ],
+      "observed": [
+        "missing_group_key"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T04-test-fitted",
+      "expected": [
+        "fit_outside_train"
+      ],
+      "observed": [
+        "fit_outside_train"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T04-future-feature",
+      "expected": [
+        "future_feature"
+      ],
+      "observed": [
+        "future_feature"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05-scope-mismatch",
+      "expected": [
+        "specimen_scope_mismatch"
+      ],
+      "observed": [
+        "specimen_scope_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05-no-transform",
+      "expected": [
+        "missing_transform_version"
+      ],
+      "observed": [
+        "missing_transform_version"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05-outside-window",
+      "expected": [
+        "alignment_time_exceeded"
+      ],
+      "observed": [
+        "alignment_time_exceeded"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05-at-window-boundary",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T05-without-key-evidence",
+      "expected": [
+        "missing_alignment_key"
+      ],
+      "observed": [
+        "missing_alignment_key"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05-competing-one-to-one",
+      "expected": [
+        "one_to_one_violation"
+      ],
+      "observed": [
+        "one_to_one_violation"
+      ],
+      "passed": true
+    }
+  ]
+}

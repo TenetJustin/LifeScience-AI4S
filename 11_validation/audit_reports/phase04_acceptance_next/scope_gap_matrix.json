@@ -1,0 +1,243 @@
+{
+  "baseline": "8022d4da6bb323c375c28c67998388efd4069b7b",
+  "master_task": "04.15",
+  "review_recommendation": "partial",
+  "scope": "五项公开规范的固定版本交叉对照及一个神经影像领域剖面。结论仅针对列明的可表达字段和项目验证需求。",
+  "primary_sources": {
+    "datacite": {
+      "publisher": "DataCite",
+      "title": "DataCite Metadata Schema 4.6 XSD",
+      "version": "4.6",
+      "official_url": "https://schema.datacite.org/meta/kernel-4.6/metadata.xsd",
+      "received_at": "2026-12-11T00:08:36+08:00",
+      "http_status": 200,
+      "bytes": 42288,
+      "sha256": "11341a599b41edd0f92145df8863d43e9067c6aea9ed6fcd549d1340ace0c522",
+      "locator_kind": "xs:element/@name",
+      "locators": [
+        "identifier",
+        "version",
+        "relatedIdentifiers",
+        "rightsList",
+        "sizes",
+        "formats"
+      ]
+    },
+    "dcat": {
+      "publisher": "W3C",
+      "title": "Data Catalog Vocabulary (DCAT) Version 3",
+      "version": "2024-08-22 Recommendation",
+      "official_url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "received_at": "2026-12-11T00:08:36+08:00",
+      "http_status": 200,
+      "bytes": 664822,
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb",
+      "locator_kind": "HTML id",
+      "locators": [
+        "Property:resource_version",
+        "Property:dataset_distribution",
+        "Property:dataset_temporal",
+        "Property:distribution_access_url",
+        "Property:distribution_download_url",
+        "Property:distribution_license",
+        "Property:distribution_access_rights",
+        "Property:distribution_has_policy",
+        "Property:distribution_checksum"
+      ]
+    },
+    "prov": {
+      "publisher": "W3C",
+      "title": "PROV-O: The PROV Ontology",
+      "version": "2013-04-30 Recommendation",
+      "official_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "received_at": "2026-12-11T00:08:36+08:00",
+      "http_status": 200,
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "locator_kind": "HTML id",
+      "locators": [
+        "Entity",
+        "Activity",
+        "wasDerivedFrom",
+        "wasGeneratedBy",
+        "used"
+      ]
+    },
+    "bids": {
+      "publisher": "BIDS",
+      "title": "BIDS Specification - Common principles",
+      "version": "1.10.1",
+      "official_url": "https://bids-specification.readthedocs.io/en/v1.10.1/common-principles.html",
+      "received_at": "2026-12-11T00:08:36+08:00",
+      "http_status": 200,
+      "bytes": 137365,
+      "sha256": "9d5f088426cb8aa9be2a346fcfcc2139fd4ab3211bea33a3659d24fbdb40f6e8",
+      "locator_kind": "HTML id",
+      "locators": [
+        "definitions",
+        "filesystem-structure",
+        "source-vs-raw-vs-derived-data",
+        "units"
+      ]
+    },
+    "croissant": {
+      "publisher": "MLCommons",
+      "title": "Croissant Format Specification",
+      "version": "1.0",
+      "official_url": "https://docs.mlcommons.org/croissant/docs/croissant-spec.html",
+      "received_at": "2026-12-11T00:08:36+08:00",
+      "http_status": 200,
+      "bytes": 179898,
+      "sha256": "17efd81c21a5be46690ac0ad9503d4c5bf18ff79321c5fe15b24ef402546fd60",
+      "locator_kind": "HTML id",
+      "locators": [
+        "dataset-versioningcheckpoints",
+        "fileobject",
+        "recordset",
+        "field",
+        "splits"
+      ]
+    }
+  },
+  "classification_source_context": {
+    "audit": "../authority_acceptance_next/README.md",
+    "reused_positions": [
+      "GB/T 13745—2009 §1",
+      "Frascati Manual 2015 §§2.42–2.45, Table 2.2"
+    ]
+  },
+  "project_schema_check": {
+    "path": "01_research/phase_07a/m1/dataset.schema.json",
+    "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+    "resolved_pointers": [
+      "#/properties/content/properties/origin_types",
+      "#/properties/content/properties/generation_method",
+      "#/properties/distributions",
+      "#/properties/quality",
+      "#/properties/uncertainty",
+      "#/properties/ai_uses/items/properties/qualification",
+      "#/properties/ai_uses/items/properties/context",
+      "#/properties/access_policy_ids"
+    ],
+    "evidence_level": "verified_structure"
+  },
+  "findings": [
+    {
+      "id": "GAP-01",
+      "need": "发布与实际文件身份",
+      "primary_locators": [
+        "datacite:identifier",
+        "datacite:version",
+        "dcat:Property:dataset_distribution",
+        "dcat:Property:distribution_checksum",
+        "dcat:Property:distribution_access_url",
+        "dcat:Property:distribution_download_url",
+        "croissant:fileobject"
+      ],
+      "expressible": "资源标识、版本、分发、直接文件定位和摘要可以分别声明。普通访问页可能需要交互或另一次请求。",
+      "project_requirement": "把源标识、发布标识、分发和文件键分开保存。在取得获准文件后计算哈希并对照声明，页链接只作为有边界的访问证据。",
+      "rejection_example": "拒绝用 DOI 或分发入口声称实际取得文件。"
+    },
+    {
+      "id": "GAP-02",
+      "need": "观测单元与粒度",
+      "primary_locators": [
+        "dcat:Property:dataset_temporal",
+        "bids:definitions",
+        "bids:units",
+        "croissant:recordset"
+      ],
+      "expressible": "DCAT 可以描述资产覆盖期。BIDS 为适用资料中的对象、会话和数据类型提供专门定义，Croissant 可表达记录主键。",
+      "project_requirement": "科学观测单元及观测时刻须由专业证据绑定到记录键。说明对象、会话、重复采集和覆盖期各自的粒度。",
+      "rejection_example": "拒绝以常量覆盖期替代每次观测时间，也拒绝从记录唯一键推定科学对象。"
+    },
+    {
+      "id": "GAP-03",
+      "need": "多模态配对",
+      "primary_locators": [
+        "bids:filesystem-structure",
+        "croissant:recordset",
+        "croissant:field",
+        "prov:Entity"
+      ],
+      "expressible": "专业命名和数据外键可以表达候选关联，有助于定位同一记录、对象或会话。",
+      "project_requirement": "为配对增加配对单位、基数及空间和时间容差，保留来源和实际配对结果。",
+      "rejection_example": "拒绝将同一受试对象的两项采集直接视作同步或已配准。"
+    },
+    {
+      "id": "GAP-04",
+      "need": "原始、观测、派生与参考真值",
+      "primary_locators": [
+        "bids:source-vs-raw-vs-derived-data",
+        "prov:wasDerivedFrom",
+        "prov:wasGeneratedBy",
+        "prov:used"
+      ],
+      "expressible": "BIDS 区分 source、raw 和 derived。PROV-O 表达实体的派生与生成活动，不从关系类型推导科学角色。",
+      "project_requirement": "为组件标注观测、人工标注、模型预测或仿真等来源类型，参考真值和标注独立性另附证据。",
+      "rejection_example": "拒绝在无额外依据时将模型分割结果当作独立地面真值。"
+    },
+    {
+      "id": "GAP-05",
+      "need": "训练、验证及评测独立性",
+      "primary_locators": [
+        "croissant:splits",
+        "croissant:recordset",
+        "croissant:dataset-versioningcheckpoints"
+      ],
+      "expressible": "可以声明拆分及适用记录集合。拆分名和不同文件并不足以说明对象层面的独立性。",
+      "project_requirement": "冻结成员和使用版本，说明拆分单位、组键、时间截点及近重复策略，实际检查跨拆分共享对象。",
+      "rejection_example": "相同对象跨训练和测试时应触发复核，即使样本文件名不同。"
+    },
+    {
+      "id": "GAP-06",
+      "need": "用途授权及访问边界",
+      "primary_locators": [
+        "datacite:rightsList",
+        "dcat:Property:distribution_license",
+        "dcat:Property:distribution_access_rights",
+        "dcat:Property:distribution_has_policy"
+      ],
+      "expressible": "可以描述资源或分发许可、访问权及政策。资产可访问、存在元数据许可与实际用途获准分别有各自的证据。",
+      "project_requirement": "绑定具体发布与分发，按场景评价训练、评测和再分发许可，保留未知、冲突和受控条件。",
+      "rejection_example": "拒绝单凭分发 HTTP 200 推定具备模型训练权。"
+    },
+    {
+      "id": "GAP-07",
+      "need": "负例、未测与不确定性",
+      "primary_locators": [
+        "croissant:field",
+        "bids:units",
+        "prov:Entity"
+      ],
+      "expressible": "通用字段、单位或溯源表达可承载局部信息，但所核对的通用字段不足以统一各实验的有效负例和测得不确定性。",
+      "project_requirement": "专业类型分别定义负例、未测、不适用、未核验、删失和已测零值，明确来源与方法单位。",
+      "rejection_example": "拒绝将空值、低于检出限和确认阴性汇总为同一标记。"
+    },
+    {
+      "id": "GAP-08",
+      "need": "活动溯源和实际可重跑",
+      "primary_locators": [
+        "prov:Activity",
+        "prov:used",
+        "prov:wasGeneratedBy",
+        "croissant:dataset-versioningcheckpoints",
+        "dcat:Property:distribution_checksum"
+      ],
+      "expressible": "活动可关联使用和生成实体，规范可表达版本和文件校验。",
+      "project_requirement": "把已获取输入、生成软件版本、审批用途及输出摘要绑定到实际执行记录，另验重放和异常处理。",
+      "rejection_example": "拒绝以一条活动边替代实际输入版本和输出摘要的重跑记录。"
+    }
+  ],
+  "open_conditions": [
+    "尚未完整覆盖其他专业剖面以及所有 Phase 04 已列代表性 AI 研究范式。",
+    "尚无实际获准样本的跨域对照，无法判断这些信息在实际发布中的缺失率。",
+    "04.12–04.14 的具体模型材料、事实提取以及模型到科学问题的跨域映射需要独立交付。"
+  ],
+  "verification": {
+    "official_http_200": 5,
+    "primary_locators_confirmed": 29,
+    "project_schema_pointers_resolved": 8,
+    "requirements_reviewed": 8
+  }
+}

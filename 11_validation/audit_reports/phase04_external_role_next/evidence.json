@@ -1,0 +1,126 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "task": "04.13",
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.nature.com/articles/s41586-024-07145-1",
+      "status": 200,
+      "observed_at": "2026-12-11T08:23:36+08:00",
+      "bytes": 437541,
+      "sha256": "3ea18ae227ba3a07fd4fbb3901657f08c8bb9f5558653c534ad532c156381167",
+      "cache_name": "phase04_external_flood_nature.html"
+    },
+    {
+      "id": "article_registry",
+      "url": "https://api.crossref.org/works/10.1038/s41586-024-07145-1",
+      "status": 200,
+      "observed_at": "2026-12-11T08:23:37+08:00",
+      "bytes": 21723,
+      "sha256": "0beae670530cf6c0cc7b8acf52871c22654fdd6ad0fde610124e37bbf7e319eb",
+      "cache_name": "phase04_external_flood_crossref.json"
+    },
+    {
+      "id": "archive",
+      "url": "https://zenodo.org/api/records/10397664",
+      "status": 200,
+      "observed_at": "2026-12-11T08:24:03+08:00",
+      "bytes": 5706,
+      "sha256": "4567d833e5d49ccfeed5ffe40e939afd85d175d73eb6f0b1c4b16f16f7ad3fb9",
+      "cache_name": "phase04_external_flood_zenodo_released.json"
+    },
+    {
+      "id": "archive_registry",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.10397664",
+      "status": 200,
+      "observed_at": "2026-12-11T08:24:03+08:00",
+      "bytes": 7929,
+      "sha256": "1150b3d36503c14dcbcc5bdfee6f3e09fb30f28b690be499579549df7d5b91e2",
+      "cache_name": "phase04_external_flood_zenodo_doi.json"
+    }
+  ],
+  "article": {
+    "title": "Global prediction of extreme floods in ungauged watersheds",
+    "doi": "10.1038/s41586-024-07145-1",
+    "publisher": "Nature",
+    "published": "2024-03-20",
+    "volume": "627",
+    "pages": "559-563"
+  },
+  "task_roles": {
+    "input_families": [
+      "ECMWF IFS HRES forecasts",
+      "ECMWF ERA5-Land reanalysis",
+      "NOAA CPC gauge-based precipitation estimate",
+      "NASA IMERG satellite-based precipitation estimate",
+      "geophysical catchment attributes"
+    ],
+    "target_and_evaluation_reference": {
+      "id": "GRDC streamflow measurements",
+      "publisher": "Global Runoff Data Center",
+      "role": "measured flow"
+    },
+    "output": "modelled streamflow discharge forecast, with derived event assessment",
+    "comparator": {
+      "id": "GloFAS v4",
+      "role": "model-derived comparative baseline",
+      "fully_held_out": false
+    },
+    "heldout": {
+      "basis": "author_within_study",
+      "temporal_buffer_years": 1,
+      "overall_range": [
+        1984,
+        2021
+      ],
+      "main_spatial_folds": 10,
+      "additional_spatial_folds": {
+        "continent": 6,
+        "climate_zone": 13,
+        "terminal_watershed_groups": 8
+      },
+      "additional_evaluation_window": [
+        2014,
+        2021
+      ],
+      "additional_evaluation_population": 4089,
+      "calibrated_comparator_subset": 1144,
+      "training_member_export_verified": false,
+      "independent_replication_verified": false,
+      "gauge_count_methods": 5680,
+      "gauge_count_ext_data_6_caption": 5860,
+      "training_gauge_count_reconciled": false
+    },
+    "measured_result": {
+      "source": "Fig. 3 and Forecast lead time (main, randomized spatial folds)",
+      "performance_role": "author-reported F1 comparison",
+      "return_period_years": 2,
+      "ai_lead_days": 5,
+      "comparison_lead_days": 0,
+      "n": 2162,
+      "p": "0.98",
+      "effect_size_d": "0.0002",
+      "equivalence_test_reported": false
+    },
+    "grouped_result": {
+      "source": "Extended Data Figs. 8–9 and Methods / Metrics",
+      "reporting_role": "author-reported external-group holdout in the same study",
+      "original_metric_labels": [
+        "KGE",
+        "NSE",
+        "Alpha-NSE"
+      ],
+      "exact_number_independently_recomputed": false
+    }
+  },
+  "archive": {
+    "release_doi": "10.5281/zenodo.10397664",
+    "concept_doi": "10.5281/zenodo.8139379",
+    "license": "cc-by-4.0",
+    "record_version_label": null,
+    "publication_date": "2023-12-17",
+    "archive_role": "predictions, benchmark outputs and trained model artifacts per paper",
+    "input_redistribution_rights_disclosed": false,
+    "input_payload_downloaded": false
+  }
+}

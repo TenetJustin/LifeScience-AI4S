@@ -1,0 +1,494 @@
+{
+  "task": "14.05",
+  "fixed_commit": "1810b2fb54ee49c1b11b1025b86486a59a20442c",
+  "tree_sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+  "recommendation": "partial",
+  "g2": "open",
+  "scientific_checks_scope": "仅核定四个自然生态家族中的指定主题，源文件中的其他节点只参与 ID 和规范化文本计数。",
+  "scoped_families": {
+    "natural_population_community": {
+      "A": "A06.03",
+      "E": "E02.02.01"
+    },
+    "natural_ecosystem_process": {
+      "A": "A06.04",
+      "E": "E02.03.01"
+    }
+  },
+  "structural_counts": {
+    "A": {
+      "nodes_including_root": 312,
+      "immediate_parent_groups": 88,
+      "comparable_groups": 87,
+      "single_child_groups": 1,
+      "sibling_pairs": 541,
+      "mixed_recorded_basis_groups": [
+        "A03",
+        "A03.02",
+        "A07.05",
+        "A09.01",
+        "A09.04"
+      ],
+      "missing_recorded_basis_children": 0,
+      "groups_with_prior_issue_flags": 32,
+      "members_with_prior_issue_flags": 66,
+      "duplicate_field_group_counts": {
+        "name_zh": 0,
+        "name_en": 0,
+        "candidate_definition": 0,
+        "definition_original": 0,
+        "candidate_inclusion": 0,
+        "candidate_exclusion": 71,
+        "family_boundary": 73
+      }
+    },
+    "E": {
+      "nodes_including_root": 334,
+      "immediate_parent_groups": 111,
+      "comparable_groups": 109,
+      "single_child_groups": 2,
+      "sibling_pairs": 421,
+      "mixed_recorded_basis_groups": [
+        "E01",
+        "E01.05",
+        "E01.05.02",
+        "E01.07.03",
+        "E03.02.02",
+        "E05",
+        "E05.02",
+        "E05.02.01",
+        "E05.02.02",
+        "E05.03"
+      ],
+      "missing_recorded_basis_children": 0,
+      "groups_with_prior_issue_flags": 58,
+      "members_with_prior_issue_flags": 133,
+      "duplicate_field_group_counts": {
+        "name_zh": 0,
+        "name_en": 0,
+        "candidate_definition": 0,
+        "definition_original": 0,
+        "candidate_inclusion": 0,
+        "candidate_exclusion": 96,
+        "family_boundary": 103
+      }
+    }
+  },
+  "real_case_checks": [
+    {
+      "id": "BBS_2025_RAW",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch23/review.json",
+      "prior_review_pointer": "/metadata_cases/2",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+      "sources": [
+        {
+          "id": "USGS_BBS_DATA_2025",
+          "url": "https://api.datacite.org/dois/10.5066/P14SNUV4",
+          "response_sha256": "f0eef85766050449b2c28a417e9165c83be05eeb5dce53123e1f418bc4c303f9"
+        }
+      ],
+      "verdict": "insufficient_for_sampled_primary_role",
+      "candidate_nodes": {
+        "A": [],
+        "E": []
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "BBS_2025_ANALYSIS",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch23/review.json",
+      "prior_review_pointer": "/metadata_cases/3",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+      "sources": [
+        {
+          "id": "USGS_BBS_ANALYSIS_2025",
+          "url": "https://api.datacite.org/dois/10.5066/P13NU2PR",
+          "response_sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea"
+        }
+      ],
+      "verdict": "one_role_supported",
+      "candidate_nodes": {
+        "A": [
+          "A06.03.01"
+        ],
+        "E": [
+          "E02.02.01.01"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "BIOTIME_PINNED_ASSEMBLAGE",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch24/review.json",
+      "prior_review_pointer": "/published_cases/0",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch24/source_receipts.json",
+      "sources": [
+        {
+          "id": "BIOTIME_V2_SPECIFIC",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+          "response_sha256": "32c6fd1fea1e868e6989a19a661be9d28466ef652db786956de5cdd0650715f4"
+        },
+        {
+          "id": "BIOTIME_V2_CONCEPT",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.10932823",
+          "response_sha256": "2b630be88dd9d47153849c23584b1cc34345ef9c2f60c306b08817eb8fed63c5"
+        },
+        {
+          "id": "BIOTIME_V2_ZENODO",
+          "url": "https://zenodo.org/records/15222193",
+          "response_sha256": "189509cbfae7aed8ec0f7fa579ff137d5917dc73e7dc60685372b356f031a91e"
+        },
+        {
+          "id": "BIOTIME_MATCHED_ARTICLE_QUERY",
+          "url": "https://api.crossref.org/works?query.title=BioTIME%202.0%3A%20expanding%20and%20improving%20a%20database%20of%20biodiversity%20time%20series&rows=3",
+          "response_sha256": "48251a029256fcbf1f9c344ef3c94598613bc284b975205a1c5dfba1addbe2dd"
+        }
+      ],
+      "verdict": "one_role_supported",
+      "candidate_nodes": {
+        "A": [
+          "A06.03.02"
+        ],
+        "E": [
+          "E02.02.01.02"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "GAP_HABITAT_CONUS_2001",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch21/review.json",
+      "prior_review_pointer": "/cases/3",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch21/source_receipts.json",
+      "sources": [
+        {
+          "id": "USGS_GAP_HABITAT",
+          "url": "https://www.usgs.gov/data/us-geological-survey-gap-analysis-project-species-habitat-maps-conus2001",
+          "response_sha256": "49044b68dc03c5f1e8da020b79132a681e9b53615e876d30aa7e74ab99490b3b"
+        },
+        {
+          "id": "USGS_GAP_HABITAT_DOI",
+          "url": "https://api.datacite.org/dois/10.5066/F7V122T2",
+          "response_sha256": "fb5bbb67a1b5fce09eb6eb58f406ffca16439b41c8f9c7edd610d2246a58438d"
+        }
+      ],
+      "verdict": "one_role_supported",
+      "candidate_nodes": {
+        "A": [
+          "A06.03.03"
+        ],
+        "E": [
+          "E02.02.01.03"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "GLOBAL_FRAG_V1",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch21/review.json",
+      "prior_review_pointer": "/cases/0",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch21/source_receipts.json",
+      "sources": [
+        {
+          "id": "GLOBAL_FRAG_FIGSHARE_V1",
+          "url": "https://api.figshare.com/v2/articles/22951232/versions/1",
+          "response_sha256": "153846e6631fd042ef8b9d3a1ce31ed386344b6745c57de93b00619ccf69b9ef"
+        },
+        {
+          "id": "GLOBAL_FRAG_DATACITE_V1",
+          "url": "https://api.datacite.org/dois/10.6084/m9.figshare.22951232.v1",
+          "response_sha256": "6c3eb1d8643aeae82ae7c64c692fcdb35f09fddaf2259cd53d99e722a077ff81"
+        }
+      ],
+      "verdict": "one_role_supported",
+      "candidate_nodes": {
+        "A": [
+          "A06.04.04"
+        ],
+        "E": [
+          "E02.03.01.04"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "SAN_NICOLAS_LINKED_RESEARCH_PACKAGE",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "prior_review_pointer": "/metadata_cases/0",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "id": "USGS_SAN_NICOLAS_DOI",
+          "url": "https://api.datacite.org/dois/10.5066/P9Q6B625",
+          "response_sha256": "89281bb32b2e0d6e355986fc1124ba535d0086775b020395fec041e71c3c310c"
+        },
+        {
+          "id": "USGS_RELATED_PAPER",
+          "url": "https://api.crossref.org/works/10.1073/pnas.2103483119",
+          "response_sha256": "6f8846d99cdb9890a75b8051e35df7612b5d5e124dd292b1129853af0436dc84"
+        }
+      ],
+      "verdict": "one_role_supported",
+      "candidate_nodes": {
+        "A": [
+          "A06.04.02"
+        ],
+        "E": [
+          "E02.03.01.02"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "SALISH_V1_STUDY_AND_RECOVERY",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "prior_review_pointer": "/metadata_cases/1",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "id": "SALISH_RECOVERY_DOI",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+          "response_sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677"
+        },
+        {
+          "id": "SALISH_RECOVERY_ZENODO",
+          "url": "https://zenodo.org/records/14537845",
+          "response_sha256": "a7e245364b8eda7d5dc6cd0be7116f8f469f820c5804aa30846334325412e9b1"
+        },
+        {
+          "id": "SALISH_PAPER_QUERY",
+          "url": "https://api.crossref.org/works?query.title=Geographic%20variability%20of%20floating%20kelp%20recovery%20after%20a%20marine%20heatwave%20event%20in%20the%20Salish%20Sea%20and%20adjacent%20open%20coast&rows=2",
+          "response_sha256": "31ffb777b12d688d84d03cba3c5184aba3886bb58e0f99379dd11fd37b451161"
+        }
+      ],
+      "verdict": "cross_family_competition",
+      "candidate_nodes": {
+        "A": [
+          "A06.04.02",
+          "A06.05.02"
+        ],
+        "E": [
+          "E02.03.01.02",
+          "E02.03.02.02"
+        ]
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    },
+    {
+      "id": "SBC_SUBSTRATE_PACKAGE_138_7",
+      "source_scope": "pinned_recorded_publication_metadata",
+      "prior_review_path": "02_taxonomy/science_review/g2_batch25/review.json",
+      "prior_review_pointer": "/metadata_cases/3",
+      "source_receipt_path": "02_taxonomy/science_review/g2_batch25/source_receipts.json",
+      "sources": [
+        {
+          "id": "SBC_SUBSTRATE_DOI",
+          "url": "https://api.datacite.org/dois/10.6073/pasta/a5e53c4a605466e5f01324180cd2b70e",
+          "response_sha256": "df6c3ee491454af5e0b97656f3cc7eeeadc85db71622ff9ba19d7f49f422e946"
+        }
+      ],
+      "verdict": "insufficient_for_sampled_primary_role",
+      "candidate_nodes": {
+        "A": [],
+        "E": []
+      },
+      "same_family_competing_pairs": {
+        "A": [],
+        "E": []
+      }
+    }
+  ],
+  "synthetic_case_checks": {
+    "scoped_role_cases": [
+      {
+        "id": "SHARED_ECO_SCOPE",
+        "verdict": "one_role_supported",
+        "candidate_nodes": {
+          "A": [
+            "A06.03.02"
+          ],
+          "E": [
+            "E02.02.01.02"
+          ]
+        },
+        "same_family_competing_pairs": {
+          "A": [],
+          "E": []
+        }
+      },
+      {
+        "id": "SAME_FAMILY_ENV_AND_LANDSCAPE",
+        "verdict": "same_family_axis_conflict",
+        "candidate_nodes": {
+          "A": [
+            "A06.04.02",
+            "A06.04.04"
+          ],
+          "E": [
+            "E02.03.01.02",
+            "E02.03.01.04"
+          ]
+        },
+        "same_family_competing_pairs": {
+          "A": [
+            [
+              "A06.04.02",
+              "A06.04.04"
+            ]
+          ],
+          "E": [
+            [
+              "E02.03.01.02",
+              "E02.03.01.04"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "SAME_FAMILY_POPULATION_AND_RANGE",
+        "verdict": "same_family_axis_conflict",
+        "candidate_nodes": {
+          "A": [
+            "A06.03.01",
+            "A06.03.03"
+          ],
+          "E": [
+            "E02.02.01.01",
+            "E02.02.01.03"
+          ]
+        },
+        "same_family_competing_pairs": {
+          "A": [
+            [
+              "A06.03.01",
+              "A06.03.03"
+            ]
+          ],
+          "E": [
+            [
+              "E02.02.01.01",
+              "E02.02.01.03"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "CROSS_FAMILY_ENV_AND_RECOVERY",
+        "verdict": "cross_family_competition",
+        "candidate_nodes": {
+          "A": [
+            "A06.04.02",
+            "A06.05.02"
+          ],
+          "E": [
+            "E02.03.01.02",
+            "E02.03.02.02"
+          ]
+        },
+        "same_family_competing_pairs": {
+          "A": [],
+          "E": []
+        }
+      },
+      {
+        "id": "MISSING_PRIMARY_OUTCOME",
+        "verdict": "insufficient_for_sampled_primary_role",
+        "candidate_nodes": {
+          "A": [],
+          "E": []
+        },
+        "same_family_competing_pairs": {
+          "A": [],
+          "E": []
+        }
+      }
+    ],
+    "structural_detector_fixture": {
+      "scheme": "A",
+      "parent_id": "demo-parent",
+      "children": [
+        "demo-1",
+        "demo-2"
+      ],
+      "pair_count": 1,
+      "recorded_basis_variants": 2,
+      "blank_recorded_basis": [],
+      "existing_issue_marked_children": [],
+      "duplicate_normalized_field_clusters": {
+        "name_zh": [
+          [
+            "demo-1",
+            "demo-2"
+          ]
+        ],
+        "candidate_definition": [
+          [
+            "demo-1",
+            "demo-2"
+          ]
+        ]
+      }
+    }
+  },
+  "prior_offline_replays": [
+    {
+      "script": "11_validation/audit_reports/taxonomy_topology_audit_next/verify.py",
+      "reference": "11_validation/audit_reports/taxonomy_topology_audit_next/verification.json",
+      "matches_expected_bytes": true,
+      "stdout_sha256": "a51cd63367ca2f2b31fb6df71d36b4b1340f49fcf9738365281c3a1542a7b4ee"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch21/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch21/verification.json",
+      "matches_expected_bytes": true,
+      "stdout_sha256": "d3b1aeedba7571f2c415c81913833eafbfbfe3f9f162bc7cdaab944483493c2d"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch23/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch23/verification.json",
+      "matches_expected_bytes": true,
+      "stdout_sha256": "f4252a867351e1fd1479a24433f6e776907765d5425b3602162dbf57504dbe84"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch24/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch24/verification.json",
+      "matches_expected_bytes": true,
+      "stdout_sha256": "8a59ddd4a3f85362234c454df97771849aa967d0fe24a2075f9502e82282b5fe"
+    },
+    {
+      "script": "02_taxonomy/science_review/g2_batch25/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch25/verification.json",
+      "matches_expected_bytes": true,
+      "stdout_sha256": "29dbd479ab12797efdf8b3de18713210a5a931513c654c2a3d69dc2a3e159a33"
+    }
+  ],
+  "formal_verdicts_on_unsampled_groups": 0
+}

@@ -1,0 +1,176 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "g2": "open",
+  "candidate_tree": "02_taxonomy/m1/candidate_nodes.json",
+  "overlay_path": "02_taxonomy/science_review/livestock_environment_overlay_next/",
+  "pinned_files": {
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/science_review/livestock_environment_overlay_next/verify.py": "ae352523ab06445354075df64d0cc3ae3762d08e728276ebefed224d5b405937",
+    "02_taxonomy/science_review/livestock_environment_overlay_next/candidate_patch.json": "603bfd05e8ee47fdbc9340b7c46263f5c452e48308191321ae18e23eeb35e4ab",
+    "02_taxonomy/science_review/livestock_environment_overlay_next/verification.json": "5873868f7a228edd17be78524b29daae38642595000de8eb84661cd22513046f",
+    "02_taxonomy/science_review/g2_batch56/review.json": "2c21244ce4e8aa5939b08c4997c5c6a5d658382c9f8423c1cba94d3ffe9495e0"
+  },
+  "pinned_parent_paths": {
+    "A08.04": "A08",
+    "A08.04.02": "A08.04",
+    "A08.04.03": "A08.04",
+    "E04.05": "E04",
+    "E04.05.01": "E04.05",
+    "E04.05.01.02": "E04.05.01",
+    "E04.05.02": "E04.05"
+  },
+  "mapping_path": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "protected_mappings": {
+    "176": {
+      "a": "A08.04.01",
+      "e": "E04.05.01.01",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "177": {
+      "a": "A08.04.02",
+      "e": "E04.05.01.02",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "178": {
+      "a": "A08.04.03",
+      "e": "E04.05.02",
+      "proposed_relation": "broader_than_candidate",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "publication_cases": [
+    {
+      "id": "MODEL_OF_OBSERVED_RECEIVER_TRENDS",
+      "source": "MF_CROSSREF",
+      "doi": "10.1071/mf21086",
+      "publication_role": "primary_research_article_reporting_aggregate_results_from_passive_observations",
+      "observed_receiver": "river_water_quality_aggregate_trends_derived_from_regular_observations",
+      "stated_purpose": "比较农业土地利用和气候变化与实际河流水质趋势的关系。",
+      "explicit_animal_production_variable": "牧业牲畜的载畜强度被明确纳入观测水质趋势的联合模型分析，另有林地和气候解释量。",
+      "scientific_caveat": "确认为动物生产关联分析的实例。摘要没有给可单独核验的畜牧效应方向、量或因果结论；未查看监测记录或独立数据发行。",
+      "overlay_inputs": {
+        "case": "published_observational_trends_with_livestock_variable",
+        "principal": "receiver_water",
+        "receiving_observation": true,
+        "production_analysis": true,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "overlay_expected": "surface_water_association_candidate",
+      "review_route": "bounded_joint_observational_analysis",
+      "accepted_dataset": false,
+      "changes_formal_assignment": false
+    },
+    {
+      "id": "DAIRY_MONITORING_PURPOSE_WITHOUT_VERIFIED_PAIRING",
+      "source": "DAIRY_OLDER_CROSSREF",
+      "doi": "10.1080/00288330.2006.9517407",
+      "publication_role": "primary_research_article_reporting_monitored_receiver_status",
+      "observed_receiver": "reported_average_river_water_quality_trend",
+      "stated_purpose": "明确为奶牛生产影响与低地河流水质的长期监测。",
+      "explicit_animal_production_variable": null,
+      "scientific_caveat": "摘要报告1995–2004平均水质整体变化不大。研究目的和已报告状态均可确认；未从摘要确认生产变量和所述状态的共同分析。",
+      "overlay_inputs": {
+        "case": "published_dairy_study_with_no_verified_joint_analysis",
+        "principal": "receiver_water",
+        "receiving_observation": true,
+        "production_analysis": false,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "overlay_expected": "general_water_status_or_pending",
+      "review_route": "paired_analysis_not_confirmed",
+      "accepted_dataset": false,
+      "changes_formal_assignment": false
+    }
+  ],
+  "both_track_candidates": [
+    "A08.04.02",
+    "E04.05.01.02"
+  ],
+  "rule_resolution": "只有同一出版记录同时明确生产分析问题、实际受体环境观测及生产变量与该结果的共同分析，才支持双轨候选范围。文章题录可验证科学主题与结果角色；独立数据集仍须单独查版本和交付。",
+  "synthetic_replay": [
+    {
+      "fixture": {
+        "case": "unobserved_production_model",
+        "principal": "receiver_water",
+        "receiving_observation": false,
+        "production_analysis": true,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "expected": "receiving_observation_pending"
+    },
+    {
+      "fixture": {
+        "case": "land_use_context_unconfirmed",
+        "principal": "receiver_water",
+        "receiving_observation": true,
+        "production_analysis": true,
+        "purpose_confirmed": false,
+        "fixed_identity": true
+      },
+      "expected": "production_question_pending"
+    },
+    {
+      "fixture": {
+        "case": "model_link_missing",
+        "principal": "receiver_water",
+        "receiving_observation": true,
+        "production_analysis": false,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "expected": "general_water_status_or_pending"
+    },
+    {
+      "fixture": {
+        "case": "withdrawal_only",
+        "principal": "resource",
+        "receiving_observation": false,
+        "production_analysis": true,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "expected": "resource_use"
+    },
+    {
+      "fixture": {
+        "case": "similarly_named_uncertain_release",
+        "principal": "receiver_water",
+        "receiving_observation": true,
+        "production_analysis": true,
+        "purpose_confirmed": true,
+        "fixed_identity": false
+      },
+      "expected": "identity_pending"
+    },
+    {
+      "fixture": {
+        "case": "same_question_outside_surface_water",
+        "principal": "receiver_soil",
+        "receiving_observation": true,
+        "production_analysis": true,
+        "purpose_confirmed": true,
+        "fixed_identity": true
+      },
+      "expected": "outside_scoped_extension"
+    }
+  ],
+  "unverified": [
+    "独立动物生产效应的方向和因果归属",
+    "具体科学数据集、版本、许可证和样本可复核性",
+    "土壤、空气和 300307 全范围",
+    "分类关卡和 A/E 等价"
+  ],
+  "candidate_fields_changed": 0,
+  "formal_mapping_changes": 0,
+  "scientific_payloads_fetched": 0,
+  "formal_node_closures": 0,
+  "formal_acceptance": false
+}

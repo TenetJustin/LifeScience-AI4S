@@ -1,0 +1,169 @@
+{
+  "W58-ESA": {
+    "method": "GET",
+    "url": "https://esa-worldcover.org/en/data-access",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:57+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 47499,
+    "metadata_sha256": "cc0f4f8a658cdfc117240a8ee618b134d554eaa35e3a0c55eed2c5f36cd9bffc",
+    "observed": {
+      "validation_report_links": [
+        {
+          "href": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/docs/WorldCover_PVR_V1.1.pdf",
+          "label": "Product Validation Report V1.0"
+        },
+        {
+          "href": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+          "label": "Product Validation Report V2.0."
+        }
+      ],
+      "has_worldcover_2021_v200_label": true,
+      "states_independent_statistical_and_spatial_roles": true,
+      "links_dataset_license": true,
+      "dataset_acknowledgement_required": true,
+      "footer_terms_links": [
+        "https://vito.be/en/terms-and-conditions-use"
+      ]
+    }
+  },
+  "W58-VITO-TERMS": {
+    "method": "GET",
+    "url": "https://vito.be/en/terms-and-conditions-use",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:57+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 64011,
+    "metadata_sha256": "feaee45ba4d7343b5a2481693213a012ebb22433ab5c944d26e3cea8da50f1e1",
+    "observed": {
+      "website_intellectual_property_clause": true,
+      "mentions_worldcover": false,
+      "mentions_named_report": false
+    }
+  },
+  "W58-PVR2": {
+    "method": "HEAD",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PVR_V2.0.pdf",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:57+08:00",
+    "status": 200,
+    "content_type": "application/pdf",
+    "headers": {
+      "Content-Length": "2671365",
+      "Last-Modified": "Sat, 29 Oct 2022 20:30:32 GMT",
+      "ETag": "\"ff619e1d197cc3c825b2dc6156ca2c15\"",
+      "x-amz-checksum-sha256": null,
+      "x-amz-version-id": null,
+      "x-amz-meta-license": null
+    }
+  },
+  "W58-PVR1-CURRENT": {
+    "method": "HEAD",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/docs/WorldCover_PVR_V1.1.pdf",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:57+08:00",
+    "status": 200,
+    "content_type": "application/pdf",
+    "headers": {
+      "Content-Length": "3722635",
+      "Last-Modified": "Tue, 25 Oct 2022 13:30:55 GMT",
+      "ETag": "\"8a44de26fe5ba7fc67bf7c23e81da7bc\"",
+      "x-amz-checksum-sha256": null,
+      "x-amz-version-id": null,
+      "x-amz-meta-license": null
+    }
+  },
+  "W58-PVR1-OLD": {
+    "method": "HEAD",
+    "url": "https://worldcover2020.esa.int/data/docs/WorldCover_PVR_V1.1.pdf",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:57+08:00",
+    "status": 503,
+    "location": null,
+    "server": "envoy"
+  },
+  "W58-MAP-DOI": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:58+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 32112,
+    "metadata_sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276",
+    "observed": {
+      "doi": "10.5281/zenodo.7254221",
+      "titles": [
+        {
+          "title": "ESA WorldCover 10 m 2021 v200"
+        }
+      ],
+      "version": "v200",
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "dates": [
+        {
+          "date": "2022-10-28",
+          "dateType": "Issued"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Open Access",
+          "rightsUri": "info:eu-repo/semantics/openAccess"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.7254220",
+          "relatedIdentifierType": "DOI"
+        }
+      ]
+    }
+  },
+  "W58-REPORT-DATACITE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%22WorldCover+Product+Validation+Report%22&page%5Bsize%5D=6",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:58+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 189,
+    "metadata_sha256": "fce832793b0a23fe7b1bfabf6abfcb8518ac0268095ef19072ab284844639533",
+    "observed": {
+      "query": "titles.title:\"WorldCover Product Validation Report\"",
+      "total": 0,
+      "returned_count": 0
+    }
+  },
+  "W58-REPORT-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works?query.title=WorldCover+Product+Validation+Report+V2.0&rows=4&select=DOI%2Ctitle%2Ctype%2Crelation",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T09:27:58+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 955,
+    "metadata_sha256": "15f7619609fc845eb5931a6c3fbecaf6fb74423ba9aae02524228ff60fbc6643",
+    "observed": {
+      "query": "WorldCover Product Validation Report V2.0",
+      "returned_count": 4,
+      "matching_dois": []
+    }
+  }
+}

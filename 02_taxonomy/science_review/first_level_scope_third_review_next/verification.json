@@ -1,0 +1,138 @@
+{
+  "baseline": "e0a697ccf3c3c8ae3abe00ec74777bb6eab9c0f4",
+  "previous_projection": "02_taxonomy/science_review/first_level_scope_extension_next/verification.json",
+  "previous_projection_sha256": "0faaeab9a02dc2f734d958aa8fd71d82be3d5974555b69a31ed48021239a49ed",
+  "canonical_top_level_nodes": 22,
+  "inherited_candidates": [
+    "A00",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A10",
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E06"
+  ],
+  "new_candidates": [
+    "A02",
+    "A03",
+    "A13",
+    "A14"
+  ],
+  "reviewed_candidate_node_count": 17,
+  "new_candidate_field_count": 10,
+  "cumulative_candidate_field_count": 42,
+  "other_top_level_nodes_waiting": [
+    "A01",
+    "A09",
+    "A11",
+    "A12",
+    "E05"
+  ],
+  "source_manifests": {
+    "molecular_and_therapeutic": {
+      "source": "02_taxonomy/science_review/molecular_and_therapeutic_boundaries_next/preview.json",
+      "source_sha256": "f5e95fa3d21836eb955d21b02c6e66aaf10d977c6d6f09cb783d75e0e69f3b3a",
+      "receipt": "02_taxonomy/science_review/molecular_and_therapeutic_boundaries_next/verification.json",
+      "receipt_sha256": "792cbae71bf96e71020db5715de2de9fe89c6a81cd0ae4f41e1602b74eb1afc2"
+    },
+    "development": {
+      "source": "02_taxonomy/science_review/g2_batch42/proposed_edits.json",
+      "source_sha256": "9f7448b21cfc3c97c3b07f2fd9c646b634c9bb33b3327dd696a2ee7cf41a8841",
+      "receipt": "02_taxonomy/science_review/g2_batch42/verification.json",
+      "receipt_sha256": "fcb716d072d1b4e7952618ae1617cf8a0542c1e999cd3943fbefa019c6646666"
+    },
+    "food": {
+      "source": "11_validation/audit_reports/food_top_level_boundaries_next/scope_candidates.json",
+      "source_sha256": "44adf20b12edf7dc73973fcb3873bea32c62ecab1a60dd6b147599a5a13778ed",
+      "receipt": "11_validation/audit_reports/food_top_level_boundaries_next/verification.json",
+      "receipt_sha256": "e6c21883a977f93d12e70c33f418426726a17e59bd9a442597fc92b4017766ac"
+    }
+  },
+  "new_candidate_fields": {
+    "A02": {
+      "candidate_exclusion": {
+        "review_group": "molecular_and_therapeutic",
+        "canonical_before": "研究生物分子的性质、组成、结构、相互作用及生化反应。排除具有明确药物应用目标的分子研究及人工工程化分子性能研究。",
+        "earlier_unadopted": "遗传传递、专用治疗分子及人工工程性能",
+        "candidate_value": "以遗传传递、整体生理、疾病临床结局、治疗物质问题、人工构件性能及独立方法测评为主要成果时，按相邻候选领域复核。一般参考材料、数据库词项或方法对照的记录，先核其交付角色及实际观察证据。"
+      },
+      "candidate_inclusion": {
+        "review_group": "molecular_and_therapeutic",
+        "canonical_before": "分子生物学、生物化学与生物物理学相关科学研究数据资产",
+        "earlier_unadopted": "生物分子组成、构象、功能、生化反应",
+        "candidate_value": "现有分子科学子域继续按各自主要交付范围。普通天然小分子身份、定量、结构或生化性质是直接科学结果时，区分实测值、相对读数、推断及参考词标识，再按实际观察单位对照具体子节点。"
+      }
+    },
+    "A03": {
+      "candidate_definition": {
+        "review_group": "development",
+        "canonical_before": "研究细胞状态、细胞命运、生命发育过程及自然组织的形成和协作。",
+        "earlier_unadopted": "研究细胞状态、细胞命运、生命发育过程及自然组织的形成和协作。",
+        "candidate_value": "研究细胞状态与命运、自然生命发育，以及组织和器官的形成、形态、空间组织与协作。"
+      },
+      "candidate_exclusion": {
+        "review_group": "development",
+        "canonical_before": "研究细胞状态、细胞命运、生命发育过程及自然组织的形成和协作。",
+        "earlier_unadopted": "整体生理、专病、免疫专项、人工组织工程",
+        "candidate_value": "以正常器官功能、临床诊断及病例结局或独立方法评测为直接交付的资料分别按 A04、A07 或 A10 审查。器官尺寸、解剖标签和影像模态作为输入时按主要结果判定。完整生命历程、植物专题、免疫专门结果及人工组织主题沿各自已登记范围另审。没有可定位组件的混合研究保持待定。"
+      },
+      "candidate_inclusion": {
+        "review_group": "development",
+        "canonical_before": "细胞、发育与组织生物学相关科学研究数据资产",
+        "earlier_unadopted": "细胞状态、命运、发育、自然组织形成",
+        "candidate_value": "收录以细胞或组织状态、器官或组织的形态形成及发育阶段差异为主要科学结果的资料。正常器官形态参考须记录实际解剖层级和参考阶段。整胚图谱的内部标注保留其来源。横断面阶段对照和同一对象的纵向观测分别标记。"
+      }
+    },
+    "A13": {
+      "candidate_exclusion": {
+        "review_group": "molecular_and_therapeutic",
+        "canonical_before": "研究治疗性物质的发现、性质、作用机制、安全性、制剂及药物相关科学过程。",
+        "earlier_unadopted": "一般分子化学、综合临床结局、动物诊疗专项",
+        "candidate_value": "一般生物分子性质、食品成分及独立方法评测按其主要成果分别复核。以患者健康结局、护理服务或全人群健康估计为主的临床与公共卫生成果走相应医学路径，药物为协变量或背景时保留参见。动物诊疗专项与通用工程产品按各自对象及用途另审。"
+      },
+      "candidate_inclusion": {
+        "review_group": "molecular_and_therapeutic",
+        "canonical_before": "药学与治疗科学相关科学研究数据资产",
+        "earlier_unadopted": "治疗物质发现、药理、药代、安全、制剂",
+        "candidate_value": "保留现有以治疗性物质为中心的科学领域。资料以药用物质身份及分类、特定药学性质、质量或药物安全性为直接成果时，区分成分、具体产品、分发版本、监管记录、报告事件和已核准信息。具体科研范围依相应子节点与直接证据。"
+      }
+    },
+    "A14": {
+      "candidate_definition": {
+        "review_group": "food",
+        "canonical_before": "研究食品生物及化学组成、营养属性、安全、品质、加工过程和保藏机制。",
+        "earlier_unadopted": "研究食品生物及化学组成、营养属性、安全、品质、加工过程和保藏机制。",
+        "candidate_value": "研究食品的生物及化学组成、营养属性、安全、品质、加工过程和保藏机制。对已核的组成与品质范围，以可回查的食品身份、条目、样品或批次及其主要科学结果界定研究对象。"
+      },
+      "candidate_exclusion": {
+        "review_group": "food",
+        "canonical_before": "研究食品生物及化学组成、营养属性、安全、品质、加工过程和保藏机制。",
+        "earlier_unadopted": "人群健康结局、农业初级生产、通用工业制造",
+        "candidate_value": "以农业初级产量、人群膳食行为、临床或人群健康结果、通用工业制造为主要交付时，按实际观测对象判断。食品名称、分类码和营养或等级声明不足以证明成分实测。并列多个主要结果且独立分发未证时，保留竞争归属。"
+      },
+      "candidate_inclusion": {
+        "review_group": "food",
+        "canonical_before": "食品科学相关科学研究数据资产",
+        "earlier_unadopted": "食品成分、品质、安全、加工及保藏",
+        "candidate_value": "收录直接交付可定位食品条目、样品或批次的可食部成分、营养含量和实际品质记录。标明观测、参考或声明的出处与量测基准，食品分类编码和等级规范按参考角色记录。其他既有食品分支按各自专业范围和证据审查。"
+      }
+    }
+  },
+  "rejected_synthetic_controls": [
+    "reject_overlapping_update",
+    "reject_authority_scope_spill",
+    "reject_stale_candidate"
+  ],
+  "limits": {
+    "g2": "open",
+    "official_changes": 0,
+    "automatic_conversion": false,
+    "exact_cross_track_equivalences": 0
+  }
+}

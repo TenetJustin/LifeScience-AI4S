@@ -1,0 +1,235 @@
+{
+  "baseline": "db01baf63706ad4f15d064243b1edd306586d7ed",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "mapping_row": 178,
+  "original_mapping": {
+    "row": 178,
+    "a": "A08.04.03",
+    "e": "E04.05.02",
+    "base_relation": "overlaps",
+    "candidate_kind": "AB",
+    "scope_condition": "A含持续性监测及评价，E优化是较窄候选；须为非优化A范围另找E入口，不能将监测说成优化。",
+    "source_comment": 7588314363,
+    "supplemental_comment": 7588419648,
+    "proposed_relation": "broader_than_candidate",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "对农业生产资源、持续性及管理策略的综合评价。",
+        "candidate_inclusion": "对农业生产资源、持续性及管理策略的综合评价。",
+        "candidate_exclusion": "无生产目标的野外生态、通用生物工程和纯遥感方法。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A08.04",
+        "A08",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+        "candidate_inclusion": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+        "candidate_exclusion": "无生产问题的生态环境，纯物理环境与通用监测方法。"
+      },
+      "proposal": {
+        "candidate_definition": "以农业资源利用、经营管理和可持续生产系统的方案比较与优化为主要问题。",
+        "candidate_inclusion": "生产管理方案、优化指标、环境与生产约束下的综合评价。",
+        "candidate_exclusion": "仅描述土壤环境或日常生产监测、通用软件、纯自然生态。"
+      },
+      "ancestors": [
+        "E04.05",
+        "E04",
+        "E-ROOT"
+      ]
+    }
+  },
+  "fixed_nodes": {
+    "A08.04.03": {
+      "parent_id": "A08.04",
+      "candidate_definition": "对农业生产资源、持续性及管理策略的综合评价。",
+      "candidate_inclusion": "对农业生产资源、持续性及管理策略的综合评价。",
+      "candidate_exclusion": "无生产目标的野外生态、通用生物工程和纯遥感方法。"
+    },
+    "E04.05.02": {
+      "parent_id": "E04.05",
+      "candidate_definition": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+      "candidate_inclusion": "聚焦农业生产系统优化；本轨适用限已核对的直接科学结果。跨轨原定义为「对农业生产资源、持续性及管理策略的综合评价。」，其范围差异另审。",
+      "candidate_exclusion": "无生产问题的生态环境，纯物理环境与通用监测方法。"
+    },
+    "A08.04": {
+      "parent_id": "A08",
+      "candidate_definition": "农业生产语境中的土壤、水肥、农田生态和管理优化。",
+      "candidate_inclusion": "农业生产语境中的土壤、水肥、农田生态和管理优化。",
+      "candidate_exclusion": "无生产目标的野外生态、通用生物工程和纯遥感方法。"
+    },
+    "E04.05": {
+      "parent_id": "E04",
+      "candidate_definition": "农业土壤水分资源、农田生态与可持续生产系统。",
+      "candidate_inclusion": "农业土壤水分资源、农田生态与可持续生产系统。",
+      "candidate_exclusion": "无生产问题的生态环境，纯物理环境与通用监测方法。"
+    }
+  },
+  "actual_cases": [
+    {
+      "id": "ERR217_PRECISION_AND_FARM_PROFIT",
+      "edition": "USDA ERS ERR-217",
+      "issued": "2016-10-18",
+      "sources": [
+        "USDA_ERS_ERR217"
+      ],
+      "deliverable": "agricultural_management_and_associated_output",
+      "candidate_a": [
+        "A08.04.03"
+      ],
+      "candidate_e": [
+        "E04.05.02"
+      ],
+      "e_status": "limited_management_outcome_overlap",
+      "limit": "报告用2010年农业资料考察精准农业采用及收益之间的关系。生产系统结果与管理问题同时明确。E侧只支持面向既定生产目标的管理结果评估这一局部重叠。未由关联得出因果、全局最优、独立数据文件版本或一般效应。",
+      "asset_payload_verified": false,
+      "exact_data_file_version": null
+    },
+    {
+      "id": "EIB248_PRECISION_ADOPTION",
+      "edition": "USDA ERS EIB-248",
+      "issued": "2023-02-22",
+      "sources": [
+        "USDA_ERS_EIB248"
+      ],
+      "deliverable": "observed_adoption_and_use_trends",
+      "candidate_a": [
+        "A08.04.03"
+      ],
+      "candidate_e": [],
+      "e_status": "no_optimization_output",
+      "limit": "该正式发布主要追踪精准农业采用。可作A侧精准管理现状评价与背景资料。采用比例单列，不填生产收益或持续性改善。E叶仍待合适独立入口。",
+      "asset_payload_verified": false,
+      "exact_data_file_version": null
+    },
+    {
+      "id": "CROP_YIELD_RESPONSES_CLIMATE_2026",
+      "edition": "Nature Communications online paper DOI 10.1038/s41467-026-79786-x",
+      "issued": "2026-12-05",
+      "sources": [
+        "YIELD_CLIMATE_2026_PUBLISHER",
+        "YIELD_CLIMATE_2026_REGISTRY"
+      ],
+      "deliverable": "agricultural_system_risk_and_yield_response",
+      "candidate_a": [
+        "A08.04.03"
+      ],
+      "candidate_e": [],
+      "e_status": "e_leaf_not_established",
+      "limit": "以农业系统在气候波动前后产量异常与脆弱性为研究结果，支持A较宽候选。产量响应分析保留其观察和推断依据。不用此研究证实实施管理选择、资源优化或经干预证实的恢复能力。",
+      "asset_payload_verified": false,
+      "exact_data_file_version": null
+    },
+    {
+      "id": "DEFRA_CROP_CHAPTER_2024",
+      "edition": "Agriculture in the United Kingdom 2024, chapter 7",
+      "issued": "2025-07-10",
+      "sources": [
+        "DEFRA_AUK_CROPS2024"
+      ],
+      "deliverable": "routine_crop_production_monitoring",
+      "candidate_a": [],
+      "candidate_e": [],
+      "e_status": "routine_other_scope",
+      "limit": "可定位的供给、产量和利用统计属于农业资料。若无明确生产系统或管理评价结果则不把整张表归入该窄对应。",
+      "asset_payload_verified": false,
+      "exact_data_file_version": null
+    },
+    {
+      "id": "DEFRA_RESILIENCE_ADVICE_PUBLICATION",
+      "edition": "Farming Resilience Fund service guidance",
+      "issued": "2022-02-14",
+      "sources": [
+        "DEFRA_FARM_ADVICE_POLICY"
+      ],
+      "deliverable": "programme_guidance",
+      "candidate_a": [],
+      "candidate_e": [],
+      "e_status": "policy_context_only",
+      "limit": "页面交付是经营咨询计划说明。‘resilience’名称和行政发布不证明生产系统指标、因果或优化成效。",
+      "asset_payload_verified": false,
+      "exact_data_file_version": null
+    }
+  ],
+  "historical_refs": [
+    {
+      "path": "11_validation/audit_reports/traditional_emerging_scope_extension_next/README.md",
+      "role": "ANZSRC 300207 相关性参见，未申张统计结果与学科等价。"
+    },
+    {
+      "path": "02_taxonomy/science_review/g2_batch43/review.json",
+      "role": "SciPy 通用工具与农业系统结果应分别审查。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "MANAGEMENT_LINKED_TO_OBSERVED_FARM_RESULT",
+      "role": "management_result",
+      "fixed": true,
+      "expected": "shared_candidate_effect_not_assumed"
+    },
+    {
+      "id": "ADOPTION_SURVEY_WITH_NO_RESULT",
+      "role": "adoption",
+      "fixed": true,
+      "expected": "A_description_E_leaf_pending"
+    },
+    {
+      "id": "YIELD_ANOMALIES_WITH_NO_MANAGEMENT_COMPARISON",
+      "role": "production_vulnerability",
+      "fixed": true,
+      "expected": "A_resilience_E_leaf_pending"
+    },
+    {
+      "id": "GENERAL_CROP_YEARBOOK",
+      "role": "routine_production",
+      "fixed": true,
+      "expected": "routine_agrarian_data_separate"
+    },
+    {
+      "id": "RESOURCE_MONITOR_WITHOUT_FARM_RESULT",
+      "role": "ambient_input",
+      "fixed": true,
+      "expected": "retain_environment_or_input_scope"
+    },
+    {
+      "id": "MODEL_SCORE_ONLY",
+      "role": "method_score",
+      "fixed": true,
+      "expected": "independent_method_scope"
+    },
+    {
+      "id": "RESILIENCE_PLAN_TITLE",
+      "role": "policy",
+      "fixed": true,
+      "expected": "policy_context_only"
+    },
+    {
+      "id": "COISSUED_MANAGEMENT_LABEL_AND_RESULT_NO_LINK",
+      "role": "ungrounded_mixed",
+      "fixed": true,
+      "expected": "hold_component_mapping"
+    },
+    {
+      "id": "STRATEGY_LABEL_WITHOUT_FIXED_RELEASE",
+      "role": "management_result",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "unresolved": [
+    "未核管理数据记录和输出文件、策略具体有效性、精确地理范围或可重复计算。",
+    "未明确 E 轨非优化的生产韧性或精准采用监测的统一末端入口。不能把父级作为正式叶路径。",
+    "现有实际论文支持条件性相交及局部不同，不能证明候选全集、算法、因果及实际最优。"
+  ]
+}

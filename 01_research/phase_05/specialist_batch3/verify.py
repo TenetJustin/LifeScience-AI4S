@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Verify the evidence-only Phase 05 medical/pharmacy review batch."""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+BATCH = Path(__file__).resolve().parent
+INPUT = BATCH.parent / "specialist" / "registry.jsonl"
+PREVIOUS = BATCH.parent / "specialist_batch2" / "adjudications.psv"
+BASELINE = "caaa3510aca294a5894c30458e582e1252cbe34b"
+DISPOSITIONS = {
+    "independent_data_type_candidate",
+    "linked_composite_if_independently_delivered",
+    "split_by_observation_unit_or_evidence",
+    "metadata_or_reference_entity",
+    "semantic_or_evidence_relation",
+}
+EVIDENCE_STATES = {"focused_scope_candidate", "limited_evidence_pending"}
+
+
+def check(condition, label):
+    if not condition:
+        raise ValueError(label)
+
+
+def run():
+    base_bytes = INPUT.read_bytes()
+    original = {row["demand_id"]: row for row in map(json.loads, base_bytes.splitlines())}
+    with (BATCH / "adjudications.psv").open(encoding="utf-8", newline="") as file:
+        rows = list(csv.DictReader(file, delimiter="|"))
+    with PREVIOUS.open(encoding="utf-8", newline="") as file:
+        previous = {row["demand_id"] for row in csv.DictReader(file, delimiter="|")}
+    check(previous.isdisjoint(row["demand_id"] for row in rows), "earlier adjudicated IDs")
+    receipts = json.loads((BATCH / "evidence_receipts.json").read_text(encoding="utf-8"))
+    sources = {entry["source_id"]: entry for entry in receipts["sources"]}
+    anchors = {entry["id"]: entry for entry in receipts["anchors"]}
+    check(receipts["baseline"] == BASELINE and len(original) == 698, "baseline")
+    check(len(rows) == len({row["demand_id"] for row in rows}), "unique DREQ IDs")
+    check(len(sources) == len(receipts["sources"]) and len(anchors) == len(receipts["anchors"]), "unique evidence IDs")
+    for source in sources.values():
+        check(source["status_code"] == 200 and source["bytes"] > 0, source["source_id"])
+        check(re.fullmatch(r"[0-9a-f]{64}", source["sha256"]), source["source_id"])
+        check(source["effective_url"].startswith("https://") and source["edition"], source["source_id"])
+    for anchor in anchors.values():
+        check(anchor["source_id"] in sources and anchor["locator"] and anchor["nearby_text"], anchor["id"])
+    anchor_ids_used = set()
+    domain_states = Counter()
+    changes = []
+    for row in rows:
+        demand_id = row["demand_id"]
+        check(all(value and value.strip() for value in row.values()), f"empty field {demand_id}")
+        initial = original[demand_id]
+        check(initial["domain"] in {"A07", "A13"}, demand_id)
+        check(initial["evidence_state"] == "source_locator_with_bounded_scope", demand_id)
+        check(initial["admission"] == "candidate_only", demand_id)
+        check(row["type_disposition"] in DISPOSITIONS, demand_id)
+        check(row["evidence_state"] in EVIDENCE_STATES, demand_id)
+        domain_states.update([(initial["domain"], row["evidence_state"])])
+        anchor_ids = row["source_anchor_ids"].split(",")
+        check(len(anchor_ids) == len(set(anchor_ids)) and set(anchor_ids) <= anchors.keys(), demand_id)
+        anchor_ids_used.update(anchor_ids)
+        if row["type_disposition"] != initial["type_disposition"]:
+            changes.append(
+                {"demand_id": demand_id, "prior": initial["type_disposition"], "proposed": row["type_disposition"]}
+            )
+    check(anchor_ids_used == set(anchors), "all anchors mapped to questions")
+    check({entry["source_id"] for entry in anchors.values()} == set(sources), "all sources used")
+    check(len(rows) == 17, "review batch size")
+    check(sum(row["evidence_state"] == "focused_scope_candidate" for row in rows) == 15, "focused items")
+    summary = {
+        "baseline": BASELINE,
+        "input_registry_sha256": hashlib.sha256(base_bytes).hexdigest(),
+        "reviewed_rows": len(rows),
+        "sources": len(sources),
+        "anchor_count": len(anchors),
+        "by_domain_and_evidence_state": {
+            domain: {state: count for (d, state), count in sorted(domain_states.items()) if d == domain}
+            for domain in ("A07", "A13")
+        },
+        "disposition_changes": changes,
+        "pending_evidence": [row["demand_id"] for row in rows if row["evidence_state"] == "limited_evidence_pending"],
+        "formal_admissions": 0,
+        "g2": "open",
+        "status": "structure_ids_receipts_cross_references_verified",
+    }
+    return summary
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="update the stored deterministic summary")
+    args = parser.parse_args()
+    output = json.dumps(run(), ensure_ascii=False, indent=2) + '\n'
+    if args.write:
+        (BATCH / "verification.json").write_text(output, encoding="utf-8")
+    else:
+        check((BATCH / "verification.json").read_text(encoding="utf-8") == output, "stored summary differs")
+    print(output, end="")

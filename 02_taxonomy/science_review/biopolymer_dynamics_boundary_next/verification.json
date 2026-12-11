@@ -1,0 +1,62 @@
+{
+  "baseline": "522949b5f52a1d10c98dbf1425697962caf42350",
+  "mapping_row": 29,
+  "phase03_relation": null,
+  "m1_relation": "equivalent",
+  "phase03_gpt_relation": "equivalent",
+  "current_proposal": "conditional_same_scope",
+  "proposed_scope_change": {
+    "before": "共同构象动态；轨迹、构象集合、时间证据区别，方法本身另编。",
+    "after": "候选共同范围限科学主结果直接描述生物分子的构象变化或动态。分别标注固定结构、条件构象集合、具有已知模拟时钟的变化、以及另有独立现实时间依据的观测。混合交付按主要科学结果与可独立分发的组成另审。模型表现、通用物理参照和单一静态结构不据此推入动态主类。"
+  },
+  "ancestry": {
+    "A02.03.03": [
+      "A02.03",
+      "A02",
+      "A-ROOT"
+    ],
+    "E01.04.02": [
+      "E01.04",
+      "E01",
+      "E-ROOT"
+    ]
+  },
+  "observed_roles": {
+    "PREPRINT_SIMULATED_STRUCTURE_CHANGE": "conditional_common_scope_for_simulation",
+    "JOURNAL_MULTIROLE_EVIDENCE": "review_primary_scientific_and_methodological_roles",
+    "CELLULOSE_STATIC_STRUCTURE": "refer_to_static_biomolecular_structure",
+    "LIQUID_WATER_AS_REFERENCE": "external_physical_reference"
+  },
+  "synthetic_roles": 5,
+  "source_states": {
+    "transport_failure": 5,
+    "verified_archive_identity": 1,
+    "verified_journal_author_abstract": 2,
+    "verified_journal_registration": 3,
+    "verified_preprint_author_abstract": 1,
+    "verified_preprint_registration": 1,
+    "verified_supplement_registration": 1
+  },
+  "authority_context": {
+    "ANZSRC-FOR:310112": {
+      "label": "Structural biology (incl. macromolecular modelling)",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 130 / 310112",
+      "evidence_id": "ANZSRC-FOR-XLSX"
+    }
+  },
+  "rejected_controls": [
+    "restricted_site_cannot_establish_result",
+    "simulation_cannot_claim_measured_trajectory",
+    "unordered_ensemble_cannot_claim_dynamic_role",
+    "unrelated_or_unregistered_asset"
+  ],
+  "limits": {
+    "g2": "open",
+    "formal_acceptance": false,
+    "automatic_conversion": false,
+    "formal_classification_assignments": 0,
+    "registered_archive_payloads_fetched": 0,
+    "biological_time_directly_verified": false
+  }
+}

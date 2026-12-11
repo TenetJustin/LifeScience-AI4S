@@ -1,0 +1,232 @@
+{
+  "baseline": "a691ee78eeceeec18eac2111050a41e596e02d50",
+  "g2": "open",
+  "formal_acceptance": false,
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "baseline_first_level_fields": {
+    "A08": {
+      "candidate_definition": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。",
+      "candidate_inclusion": "农业、林牧渔业与兽医学相关科学研究数据资产",
+      "candidate_exclusion": "研究农业生物资源利用、育种、生产、非人类动物健康以及农业环境和可持续生产。"
+    },
+    "E04": {
+      "candidate_definition": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。",
+      "candidate_inclusion": "农业、动物健康与食品生命科学相关科学研究数据资产",
+      "candidate_exclusion": "研究生物资源的遗传改良、生产利用、农业生态、动物健康和食品科学问题。"
+    }
+  },
+  "current_cases": [
+    {
+      "id": "AUK2024_CROPS_CHAPTER7",
+      "edition": "Agriculture in the United Kingdom 2024, chapter 7",
+      "issued": "2025-07-10",
+      "report_year": 2024,
+      "source_ids": [
+        "DEFRA_AUK2024_ISSUE",
+        "DEFRA_CROPS_CHAPTER7"
+      ],
+      "main_evidence": "harvested_crop_as_production",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "candidate_child_groups": [
+        "A08.01",
+        "E04.02"
+      ],
+      "limit": "表列生产、生产价值、供应和用途。归属先看可独立定位的作物产出组件。独立贸易及供应平衡另按其对象审查。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "AUK2024_LIVESTOCK_CHAPTER8",
+      "edition": "Agriculture in the United Kingdom 2024, chapter 8",
+      "issued": "2025-07-10",
+      "report_year": 2024,
+      "source_ids": [
+        "DEFRA_AUK2024_ISSUE",
+        "DEFRA_LIVESTOCK_CHAPTER8"
+      ],
+      "main_evidence": "livestock_production_output",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "candidate_child_groups": [
+        "A08.05",
+        "E04.03"
+      ],
+      "limit": "表 8.1a 统计畜产生产。统计产品产量与屠后食品加工效果、动物疾病结局分别判定。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "FORESTRY_2025_ROUNDWOOD_COMPONENT",
+      "edition": "Forestry Statistics 2025, chapter 2",
+      "issued": "2025-09-25",
+      "report_year": 2025,
+      "source_ids": [
+        "FOREST_RESEARCH_2025_INDEX",
+        "FOREST_RESEARCH_TIMBER_2025"
+      ],
+      "main_evidence": "roundwood_harvest_or_supply_as_output",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "candidate_child_groups": [
+        "A08.08",
+        "E04.03"
+      ],
+      "limit": "英国原木供给是生产利用口径。森林自然碳交换、生物量和木材加工品另审。年刊版次与具体统计年份须按指标分别解释。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "SCOTLAND_AQUACULTURE_2024",
+      "edition": "Scottish Fish Farm Production Survey 2024, ISBN 9781806432561",
+      "issued": "2025-10-28",
+      "report_year": 2024,
+      "source_ids": [
+        "MARINE_SCOTLAND_AQUACULTURE_2024"
+      ],
+      "main_evidence": "farm_production_from_authorised_business_survey",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "candidate_child_groups": [
+        "A08.07",
+        "E04.03"
+      ],
+      "limit": "说明可核养殖产出统计和受访单位范围。就业与产值保持其独立统计语义。观察角色与自然种群动态、海捕上岸分开。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "UK_COMMERCIAL_FISH_LANDINGS_2024",
+      "edition": "UK Sea Fisheries Statistics 2024, Section 2",
+      "issued": "2025-12-02",
+      "report_year": 2024,
+      "source_ids": [
+        "FISHERIES_MMO_2024_LANDINGS"
+      ],
+      "main_evidence": "commercial_landings_record",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "candidate_child_groups": [
+        "A08.07",
+        "E04.03"
+      ],
+      "limit": "野生水产的商业捕获上岸量是捕捞利用统计，渔业商业记录不提供自然种群丰度或养殖产量。V2 仅为页面所列文件名，文件版本内容与更正数值待核。",
+      "asset_payload_verified": false
+    },
+    {
+      "id": "WILD_BIRD_FARMLAND_WOODLAND_TRENDS",
+      "edition": "Wild bird populations in the UK and England, 1970 to 2025",
+      "issued": "2026-10-13",
+      "observation_window": [
+        1970,
+        2025
+      ],
+      "source_ids": [
+        "DEFRA_WILD_BIRDS_FIXED_2026"
+      ],
+      "main_evidence": "survey_derived_wild_population_indices",
+      "scope_paths": [
+        "A06",
+        "E02"
+      ],
+      "candidate_child_groups": [],
+      "limit": "农田或林地是指数的生境分组。主要交付为多物种调查得出的种群趋势指标，实际观测和派生指数分开。未凭指数判断具体活动的因果、农业产出或管理绩效。",
+      "asset_payload_verified": false
+    }
+  ],
+  "prior_cases": [
+    {
+      "id": "S17-AMERIFLUX-US-HA1",
+      "path": "02_taxonomy/science_review/g2_batch7/review.json",
+      "scope_paths": [
+        "A06",
+        "E02"
+      ],
+      "limit": "沿用生物地球化学生态候选的森林碳交换，未主张产林木材产出。"
+    },
+    {
+      "id": "S17-FAO-ROUNDWOOD-PRODUCTION",
+      "path": "02_taxonomy/science_review/g2_batch7/review.json",
+      "scope_paths": [
+        "A08",
+        "E04"
+      ],
+      "limit": "沿用 FAO 原木生产条目的产出判据，原始文件仍未核。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "COMPONENT_CROP_HARVEST_WITH_WEATHER_COVARIATE",
+      "primary": "production",
+      "fixed": true,
+      "expected": "A08_E04_production"
+    },
+    {
+      "id": "SAME_FIELD_WILD_BIRD_TREND",
+      "primary": "natural_ecology",
+      "fixed": true,
+      "expected": "A06_E02_natural_process"
+    },
+    {
+      "id": "WILD_FISH_COMMERCIAL_LANDINGS",
+      "primary": "commercial_landings",
+      "fixed": true,
+      "expected": "A08_E04_fishery_use"
+    },
+    {
+      "id": "WILD_FISH_ABUNDANCE_NO_PRODUCTION_OBJECTIVE",
+      "primary": "natural_ecology",
+      "fixed": true,
+      "expected": "A06_E02_natural_process"
+    },
+    {
+      "id": "FOREST_WOOD_OUTPUT",
+      "primary": "production",
+      "fixed": true,
+      "expected": "A08_E04_production"
+    },
+    {
+      "id": "CARBON_EXCHANGE_IN_PRODUCTION_FOREST",
+      "primary": "natural_ecology",
+      "fixed": true,
+      "expected": "A06_E02_natural_process"
+    },
+    {
+      "id": "SEPARATE_PROCESSING_OR_FOOD_RESULT",
+      "primary": "food_science",
+      "fixed": true,
+      "expected": "A14_E04_inherited_food_boundary"
+    },
+    {
+      "id": "UNSEPARATED_MIXED_REPORT",
+      "primary": "coequal",
+      "fixed": true,
+      "expected": "hold_component_primary"
+    },
+    {
+      "id": "TIMBER_PATH_REDIRECTS_TO_ANOTHER_EDITION",
+      "primary": "production",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "verified_scope": [
+    "crop_or_livestock_production_component",
+    "roundwood_harvest_and_supply_component",
+    "aquaculture_and_commercial_landings_distinguished",
+    "natural_wild_population_index"
+  ],
+  "inherited_unreviewed": [
+    "育种及相关机制、动物医疗与保护子域保留先前研究范围，本批只核统计或自然生态。",
+    "E04 食品范围及 A14 独立一级沿用现树，未用原料统计证明加工或食品科学子域。",
+    "未核农林水产作业、具体农业生态管理、精确地点或任何底层数据版本。",
+    "生产和自然生态混合报告主类在组件边界不明时仍待证。"
+  ]
+}

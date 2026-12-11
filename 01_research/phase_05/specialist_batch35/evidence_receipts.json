@@ -1,0 +1,147 @@
+{
+  "baseline": "800850c73f32204cad938a9bfcb590c94337f0f1",
+  "sources": [
+    {
+      "source_id": "PUP-NORFOLK",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152034/",
+      "retrieved_at": "2026-12-10T18:57:10+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152034/",
+      "content_type": "text/html",
+      "bytes": 216220,
+      "sha256": "ec2cbb8443b7f6440674ac91be5ce0bb105b4d1b7e6335cc65d95313a8226abd",
+      "extension": "html",
+      "publisher": "MDPI",
+      "edition": "Animals 11(5):1380 (2021-05-12), doi:10.3390/ani11051380",
+      "access_scope": "实际获取的公开期刊原文页面，保存回执与作用范围。"
+    },
+    {
+      "source_id": "PUP-YORK",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468749/",
+      "retrieved_at": "2026-12-10T18:57:10+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468749/",
+      "content_type": "text/html",
+      "bytes": 130299,
+      "sha256": "2a0535bdddbb3eecbcd2981eeafebe7723b24e0173ac092ff6488dc47e72ec38",
+      "extension": "html",
+      "publisher": "Cambridge University Press",
+      "edition": "Journal of Nutritional Science 6:e26 (2017-05-24), doi:10.1017/jns.2017.26",
+      "access_scope": "实际获取的公开期刊原文页面，保存回执与作用范围。"
+    },
+    {
+      "source_id": "DAIRY-OBS",
+      "url": "https://aab.copernicus.org/articles/69/709/2026/",
+      "retrieved_at": "2026-12-10T18:56:35+00:00",
+      "status_code": 200,
+      "effective_url": "https://aab.copernicus.org/articles/69/709/2026/",
+      "content_type": "text/html",
+      "bytes": 225339,
+      "sha256": "03dbdb9e8090cc9a7143eb96273446436463aba70578830b561bed9750a9969b",
+      "extension": "html",
+      "publisher": "Copernicus Publications",
+      "edition": "Archives Animal Breeding 69:709–719 (2026-11-19), doi:10.5194/aab-69-709-2026",
+      "access_scope": "实际获取的公开期刊原文页面，保存回执与作用范围。"
+    },
+    {
+      "source_id": "HORSE-MORPH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11462137/",
+      "retrieved_at": "2026-12-10T18:56:35+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11462137/",
+      "content_type": "text/html",
+      "bytes": 193967,
+      "sha256": "a35a319d3d6e5767ceb42b46f221043963098983fc9125a159e551d9709946e8",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "Veterinary Medicine and Science 10(6):e70024 (2024-10-09), doi:10.1002/vms3.70024",
+      "access_scope": "实际获取的公开期刊原文页面，保存回执与作用范围。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "NORFOLK-DIET",
+      "source_id": "PUP-NORFOLK",
+      "locator": "2.2. Diet Management, first sentence",
+      "nearby_text": "from multiple batches",
+      "interpretation": "正文说明该项研究使用同一有名商业日粮，涉及多个批次。日粮身份可确定，批号和动物摄食记录的匹配未知。"
+    },
+    {
+      "id": "NORFOLK-ASSAY",
+      "source_id": "PUP-NORFOLK",
+      "locator": "2.2. Diet Management, sentence on analysis",
+      "nearby_text": "Diets underwent nutritional analysis",
+      "interpretation": "实际检测的对象为研究日粮，无需以产品标签补足化验。"
+    },
+    {
+      "id": "NORFOLK-COMPOSITION",
+      "source_id": "PUP-NORFOLK",
+      "locator": "2.2. Diet Management, composition summary",
+      "nearby_text": "the average nutrient composition of the diets fed",
+      "interpretation": "文中给出的报告层级为实际饲用日粮的平均组分。批次检测记录及批次间差异仍未核。"
+    },
+    {
+      "id": "NORFOLK-ACTUAL",
+      "source_id": "PUP-NORFOLK",
+      "locator": "2.3. Bodyweight Management, first sentence",
+      "nearby_text": "Food intake was recorded immediately following each meal",
+      "interpretation": "记录用于动物实测摄食。下文界定了供食量与拒食量之差，源文另含由测量推导的能量值。"
+    },
+    {
+      "id": "NORFOLK-WEIGHT",
+      "source_id": "PUP-NORFOLK",
+      "locator": "2.3. Bodyweight Management, weekly bodyweight outcome",
+      "nearby_text": "Bodyweight was measured once per week",
+      "interpretation": "体重是每周直接测量的身体表型。正文定位未标明每个体重与具体摄食窗的匹配。"
+    },
+    {
+      "id": "YORK-PRIOR-INTAKE",
+      "source_id": "PUP-YORK",
+      "locator": "Experimental design, paragraph on actual measured intake and allocation",
+      "nearby_text": "amounts consumed during the previous week",
+      "interpretation": "前周摄入用来确定后续的计划喂量，不能据此宣布已经按明确时间顺序配对后续身体表型。"
+    },
+    {
+      "id": "YORK-WEIGHT",
+      "source_id": "PUP-YORK",
+      "locator": "Experimental design, paragraph on weight and nutritional status",
+      "nearby_text": "Body weight was recorded weekly",
+      "interpretation": "周体重是另一直接结果测量。源文不提供可回查的暴露窗到后续体重配对。"
+    },
+    {
+      "id": "DAIRY-STAGE",
+      "source_id": "DAIRY-OBS",
+      "locator": "2.1 Study design, setting, and reporting framework",
+      "nearby_text": "This longitudinal observational study evaluated the same cohort",
+      "interpretation": "同一奶牛群在不同实际生理阶段观察，动物阶段可用于划分测量时窗。"
+    },
+    {
+      "id": "DAIRY-COW-ID",
+      "source_id": "DAIRY-OBS",
+      "locator": "2.8 Statistical analysis, repeated measures",
+      "nearby_text": "incorporating cow identity as a random effect",
+      "interpretation": "定义了重复测量以牛个体为组。模型考虑同一动物的相关性，不代表本次取到个体表。"
+    },
+    {
+      "id": "DAIRY-METABOLITES",
+      "source_id": "DAIRY-OBS",
+      "locator": "2.7 Adipokine, thyroid-metabolic, and oxidative measurements, and 3 Results",
+      "nearby_text": "NEFA, BHBA, and glucose were measured",
+      "interpretation": "血清代谢物系实测指标。结果保留原文浓度单位和身体状态分组。"
+    },
+    {
+      "id": "HORSE-MORPH-SCOPE",
+      "source_id": "HORSE-MORPH",
+      "locator": "Abstract / Objective and Study design",
+      "nearby_text": "blood samples in horses with varying adiposity levels",
+      "interpretation": "实际采集了体况不同的马的血液数据，横截面设计与奶牛随访独立。"
+    },
+    {
+      "id": "HORSE-MORPH-BCS",
+      "source_id": "HORSE-MORPH",
+      "locator": "Abstract / Methods, Results and Table 2",
+      "nearby_text": "based on their body condition score",
+      "interpretation": "体况评分与血中指标是同一动物上的不同观察角色，不能代替直接消化指标。"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "baseline": "c72b4a9adca94504c29cc4ef2cc481d89ecc9165",
+  "scope": "repository_attested_operations_through_the_baseline",
+  "events": [
+    {
+      "id": "OPS-REQUESTS",
+      "stage": "source_retrieval",
+      "tool_ids": ["curl", "python"],
+      "operation": "并行取权威 API、PDF 与国内标准网页，并校验文件操作和拒绝案例。",
+      "scope_limit": "首轮执行环境观测，不能推出后续所有网站都可访问。",
+      "checks": [
+        {"path": "11_validation/audit_reports/phase_00_capabilities.json", "pointer": "/parallel_https_requests/json_api/http_status", "equals": "200"},
+        {"path": "11_validation/audit_reports/phase_00_capabilities.json", "pointer": "/parallel_https_requests/official_pdf/http_status", "equals": "200"},
+        {"path": "11_validation/audit_reports/phase_00_capabilities.json", "pointer": "/parallel_https_requests/domestic_html/http_status", "equals": "200"},
+        {"path": "11_validation/audit_reports/phase_00_capabilities.json", "pointer": "/negative_check/rejected_as_expected", "equals": "Wrong PDF signature"}
+      ]
+    },
+    {
+      "id": "OPS-OCR",
+      "stage": "source_retrieval",
+      "tool_ids": ["tesseract", "pdftotext", "python"],
+      "operation": "按原始载体选择文本提取、机器解析或双遍 OCR，然后用可定位原件核对。",
+      "scope_limit": "机器候选、两遍一致与目视确认各有证据状态；节选保留未覆盖范围。",
+      "checks": [
+        {"path": "12_logs/codex_execution/01.10.md", "contains": "pdftotext -layout"},
+        {"path": "12_logs/codex_execution/01.10.md", "contains": "105 个国标预览页和 27 张基金委代码图运行 Tesseract PSM 6 与 11"},
+        {"path": "12_logs/codex_execution/01.10.md", "contains": "首次尝试未加载 TSV 输出设置"}
+      ]
+    },
+    {
+      "id": "OPS-NORMALIZE",
+      "stage": "data_processing",
+      "tool_ids": ["python"],
+      "operation": "把多标准代码、节点、关系和证据键转为可机器读取的表，重建审查发现的列和标识风险。",
+      "scope_limit": "这里的节点和边是标准结构化快照的计数，不能作为正式 A/E 树或真实资产数量。",
+      "checks": [
+        {"path": "12_logs/codex_execution/01.10-normalization.json", "pointer": "/nodes", "equals": 254400},
+        {"path": "12_logs/codex_execution/01.10-normalization.json", "pointer": "/edges", "equals": 331220},
+        {"path": "12_logs/codex_execution/01.10.md", "contains": "位置与描述符单独建表"}
+      ]
+    },
+    {
+      "id": "OPS-DREQ",
+      "stage": "data_processing",
+      "tool_ids": ["codex", "python"],
+      "operation": "保留原始候选需求身份，逐行记录定义和范围证据，再跨批排重。",
+      "scope_limit": "范围补证、正式类型准入及 G2 签核分别列出。",
+      "checks": [
+        {"path": "11_validation/audit_reports/phase_05_specialist/verification.json", "pointer": "/original_demand_ids_preserved", "equals": 698},
+        {"path": "11_validation/audit_reports/g2_scope_coverage_batch39.json", "pointer": "/supplemental_scopes_verified_by_adjudications", "equals": 220},
+        {"path": "11_validation/audit_reports/g2_scope_coverage_batch39.json", "pointer": "/formal_type_admissions_counted", "equals": false}
+      ]
+    },
+    {
+      "id": "OPS-HANDOFF",
+      "stage": "engineering",
+      "tool_ids": ["git", "github", "python"],
+      "operation": "将研究输出和证据索引通过版本化 Git 分支汇合，区分仓库内与外置资料。",
+      "scope_limit": "同一提交可追溯；可访问、可再分发及证据完整性分开核验。",
+      "checks": [
+        {"path": "12_logs/codex_execution/github_migration.md", "contains": "公开文件中登记版本、URL、SHA-256、字节数和工作区定位"},
+        {"path": "11_validation/audit_reports/phase_git_handoff_integrity.json", "pointer": "/result", "equals": "pass_with_external_evidence"},
+        {"path": "11_validation/audit_reports/phase_git_handoff_integrity.json", "pointer": "/task_ids", "equals": 256}
+      ]
+    },
+    {
+      "id": "OPS-COLLABORATE",
+      "stage": "collaboration",
+      "tool_ids": ["gpt", "codex", "github"],
+      "operation": "接收独立研究、引用固定 PR 与审查证据，保留候选提案和审批状态。",
+      "scope_limit": "已留存的协作过程不能代表全部对话、所有模型调用或自动转换授权。",
+      "checks": [
+        {"path": "12_logs/codex_execution/governance/EXECUTION.md", "contains": "核对并接收 PR #2 的 8 条审查评论"},
+        {"path": "11_validation/audit_reports/governance/checkpoint_verification.json", "pointer": "/authorized_automatic_conversions", "equals": 0}
+      ]
+    },
+    {
+      "id": "OPS-SCHEMAS",
+      "stage": "engineering",
+      "tool_ids": ["python", "jsonschema"],
+      "operation": "复跑元数据迁移、单主分类边界和字典版本，对候选字段与枚举进行对账。",
+      "scope_limit": "通用结构覆盖不会自动证明科学量纲、实物质量或实际权限。",
+      "checks": [
+        {"path": "12_logs/codex_execution/m1/metadata_tests.json", "pointer": "/original_cases/passed", "equals": 35},
+        {"path": "12_logs/codex_execution/m1/metadata_tests.json", "pointer": "/migrated_cases/passed", "equals": 35},
+        {"path": "11_validation/audit_reports/machine_dictionary_release_next/verification.json", "pointer": "/schema_reference_occurrences", "equals": 71},
+        {"path": "01_research/phase_07a/m1/validate.py", "contains": "Draft202012Validator"}
+      ]
+    },
+    {
+      "id": "OPS-PROTOTYPE",
+      "stage": "engineering",
+      "tool_ids": ["chromium", "playwright", "python"],
+      "operation": "通过本地浏览器按真实控件完成默认入口、分轨切换、证据回查和文件回转。",
+      "scope_limit": "浏览器事件真实执行，输入是合成夹具，未办理真实科研用户验收。",
+      "checks": [
+        {"path": "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json", "pointer": "/passed", "equals": 11},
+        {"path": "11_validation/audit_reports/dataset_catalog_prototype_next/verification.json", "pointer": "/real_user_acceptance_sessions", "equals": 0}
+      ]
+    },
+    {
+      "id": "OPS-UNITS",
+      "stage": "engineering",
+      "tool_ids": ["python", "git", "jsonschema"],
+      "operation": "保留反例、修复可选数量校验，并用固定前版与候选回归发现额外边界。",
+      "scope_limit": "80 项工程断言分布在 40 个场景和两个剖面，不等于真实资产样本数。",
+      "checks": [
+        {"path": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json", "pointer": "/historical_unit_cases", "equals": 11},
+        {"path": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json", "pointer": "/passed", "equals": 80},
+        {"path": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json", "pointer": "/formal_unit_profile_approved", "equals": false}
+      ]
+    }
+  ],
+  "tools": {
+    "gpt": {"name": "ChatGPT 研究协作", "use": "提供已归档的候选和独立论证；进入证据库前校对原件与范围。"},
+    "codex": {"name": "Codex 主执行和专项", "use": "组织获取、逐页证据复核、结构转换、独立回归及版本化交接。"},
+    "python": {"name": "Python", "use": "解析、校验、字节和结构对账，完整输出异常和待证。"},
+    "curl": {"name": "curl", "use": "可回查的公开 HTTPS 文档和元数据请求。"},
+    "pdftotext": {"name": "pdftotext", "use": "提取正式 PDF 文本，原文版次和页位独立记录。"},
+    "tesseract": {"name": "Tesseract OCR", "use": "版面定位和机器识别；采用已核图像复核对抗错位。"},
+    "git": {"name": "Git", "use": "固定提交、保全候选路径和数据发行的历史前后值。"},
+    "github": {"name": "GitHub", "use": "证据复核、PR 阶段记录和项目基线同步。"},
+    "jsonschema": {"name": "jsonschema", "use": "复查结构规则及研究版本兼容性，再独立检查超出形态的语义。"},
+    "playwright": {"name": "Playwright", "use": "驱动并复验实际的本地浏览器交互。"},
+    "chromium": {"name": "Chromium", "use": "运行合成目录的实际桌面和窄屏流程。"}
+  }
+}

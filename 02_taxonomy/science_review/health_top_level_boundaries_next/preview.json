@@ -1,0 +1,118 @@
+{
+  "baseline": "07cb124ce765d277cece1598f916a35cef514774",
+  "candidate_fields": {
+    "A07": {
+      "candidate_exclusion": {
+        "before": "研究人类疾病、健康、诊断、临床干预、康复及人群健康结局。区分疾病专项研究与一般生命科学机制，并与 A13 药物科学明确分工。",
+        "candidate": "一般生命机制、正常整体生理和直接自然行为按其实际内容走相邻学科。以治疗物质本身为主的药学资产走 A13 候选，以工具性能或独立评测任务为主的资产走 A10 候选。动物临床、非人野外观察与环境测量分别按实际对象登记，有人类健康直接结果或明确关系时再按人群健康证据审查。",
+        "earlier_unadopted_candidate": "通用机制、动物诊疗、药物自身性质主结果",
+        "earlier_source": "02_taxonomy/science_review/proposal_scope.json"
+      },
+      "candidate_inclusion": {
+        "before": "医学与健康科学相关科学研究数据资产",
+        "candidate": "以人类疾病机制、健康状态、诊疗和康复结果、照护活动及人群健康指标为直接科学交付。按实际对象、结果及观察单位选择专科、服务或人群分支。临床疗效或健康结局可保留具体药物作为输入和出处。",
+        "earlier_unadopted_candidate": "人类疾病、临床、人群健康结局",
+        "earlier_source": "02_taxonomy/science_review/proposal_scope.json"
+      }
+    },
+    "E03": {
+      "candidate_exclusion": {
+        "before": "研究人类疾病及健康的形成机制、临床表现、诊疗、治疗物质、健康干预及人群健康规律。",
+        "candidate": "无明确人类临床健康问题的一般生命机制和自然功能走 E01 候选；自然种群、群落及环境过程走 E02 候选。研究工具表现、独立基准评测和方法有效性走 E06 候选，通用装置性能或无医学主题的工业制造按实际工程路径复核。资料同时涉及多个角色时以已核实的独立交付或主要科学结果判断。",
+        "earlier_unadopted_candidate": "通用机制、动物专项、无医学主题工业制造",
+        "earlier_source": "02_taxonomy/science_review/proposal_scope.json"
+      },
+      "candidate_inclusion": {
+        "before": "医学、药学与人类健康科学相关科学研究数据资产",
+        "candidate": "以人类健康与疾病机制、临床诊疗与照护、治疗物质或人群健康为主要成果。直接临床结局、医疗服务和人群分布各保留自己的观察单位和分母。以人类治疗用途为主要交付的药学研究保留 E03.04 候选。",
+        "earlier_unadopted_candidate": "人类疾病、药物、人群健康和医学干预",
+        "earlier_source": "02_taxonomy/science_review/proposal_scope.json"
+      }
+    }
+  },
+  "authority_context": {
+    "ANZSRC-FOR:4202": {
+      "label": "Epidemiology",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1087 / 4202 / definition in Table 4",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "relationship": "context_for_scope"
+    },
+    "ANZSRC-FOR:4203": {
+      "label": "Health services and systems",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1099 / 4203 / definition in Table 4",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "relationship": "context_for_scope"
+    },
+    "ANZSRC-FOR:4206": {
+      "label": "Public health",
+      "version": "ANZSRC 2020 / 2025-10-24",
+      "locator": "Table 3 row 1135 / 4206 / definition in Table 4",
+      "evidence_id": "ANZSRC-FOR-XLSX",
+      "relationship": "context_for_scope"
+    },
+    "OECD-FORD:3.2": {
+      "label": "Clinical medicine",
+      "version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 3.2",
+      "evidence_id": "FORD-2015",
+      "relationship": "context_for_scope"
+    },
+    "OECD-FORD:3.3": {
+      "label": "Health sciences",
+      "version": "Frascati Manual 2015",
+      "locator": "Table 2.2. Fields of R&D classification / 3.3",
+      "evidence_id": "FORD-2015",
+      "relationship": "context_for_scope"
+    }
+  },
+  "synthetic_pending_or_scope_cases": {
+    "direct_specialty_clinical_result": {
+      "A": "A07",
+      "E": "E03"
+    },
+    "population_prevalence_research": {
+      "A": "A07",
+      "E": "E03"
+    },
+    "actual_human_care_utilization": {
+      "A": "A07",
+      "E": "E03"
+    },
+    "healthy_normal_function": {
+      "A": "A04",
+      "E": "E01"
+    },
+    "treatment_substance_only": {
+      "A": "A13",
+      "E": "E03"
+    },
+    "method_performance": {
+      "A": "A10",
+      "E": "E06"
+    },
+    "natural_environment_observations_only": {
+      "A": "A06",
+      "E": "E02"
+    },
+    "environmental_exposure_linked_to_human_endpoint": {
+      "A": "A07",
+      "E": "E03"
+    },
+    "discordant_mixed_supplement": {
+      "A": null,
+      "E": null
+    },
+    "clinical_source_title_only": {
+      "A": null,
+      "E": null
+    }
+  },
+  "limits": {
+    "g2": "open",
+    "formal_changes": 0,
+    "automatic_conversion": false,
+    "independent_check_of_full_specialty_coverage": false
+  }
+}

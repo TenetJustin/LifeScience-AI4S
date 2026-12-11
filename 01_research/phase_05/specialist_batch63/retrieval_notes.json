@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "IMMUNE-NORMAL-PREG",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=TITLE_ABS%3Aimmunoglobulins%20AND%20TITLE_ABS%3A%22normal%20pregnancy%22%20AND%20TITLE_ABS%3Aserum",
+    "retrieved_at": "2026-12-10T21:24:12+00:00",
+    "error": "The read operation timed out",
+    "result": "正常生理期血清的早期索引读取超时。随后核到明确产后复访的正式摘要。",
+    "substitute_anchor_ids": [
+      "SERUM-LONG-HEALTHY"
+    ]
+  },
+  {
+    "source_id": "IMMUNE-NORMAL-DOI",
+    "url": "https://doi.org/10.1016/0002-9378(71)90275-4",
+    "retrieved_at": "2026-12-10T21:24:59+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "result": "另一候选血清研究的出版方链接网络隧道返回 HTTP 403，未用题名补齐观察范围。",
+    "substitute_anchor_ids": [
+      "SERUM-LONG-READOUT"
+    ]
+  },
+  {
+    "source_id": "WBC-PRECONCEPTION-TITLE",
+    "url": "https://api.crossref.org/works?rows=5&filter=type:journal-article&query.title=Comprehensive%20reference%20intervals%20for%20white%20blood%20cell%20counts%20during%20pregnancy%20before%20conception%20postpartum",
+    "retrieved_at": "2026-12-10T21:24:59+00:00",
+    "status_code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "result": "白细胞参考研究的书目查询返回 HTTP 429。正式原文通过 PMC 获取，核过实际基线纳入及结果层级。",
+    "substitute_anchor_ids": [
+      "WBC-REAL-WINDOWS",
+      "WBC-AT-LEAST-ONE"
+    ]
+  },
+  {
+    "source_id": "IMMUNE-CERVICAL-DOI",
+    "url": "https://doi.org/10.1515/jpm.2001.005",
+    "retrieved_at": "2026-12-10T21:27:08+00:00",
+    "status_code": 202,
+    "effective_url": "https://www.degruyterbrill.com:443/document/doi/10.1515/JPM.2001.005/html",
+    "content_type": "text/html",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "extension": "html",
+    "result": "期刊入口返回 HTTP 202 且无正文内容。已由 Europe PMC 正式摘要确认单次两介质的范围。",
+    "substitute_anchor_ids": [
+      "CERVICAL-SINGLE",
+      "CERVICAL-SERUM"
+    ],
+    "error": "HTTP 202 with zero response bytes"
+  }
+]

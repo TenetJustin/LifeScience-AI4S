@@ -1,0 +1,146 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "old_scope": {
+    "A09": {
+      "candidate_definition": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。",
+      "candidate_inclusion": "生物技术与生物工程相关科学研究数据资产",
+      "candidate_exclusion": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。"
+    },
+    "E05": {
+      "candidate_definition": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。",
+      "candidate_inclusion": "生物设计、工程与制造科学相关科学研究数据资产",
+      "candidate_exclusion": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。"
+    }
+  },
+  "new_cases": [
+    {
+      "id": "SCIPY_1_PAPER",
+      "doi": "10.1038/s41592-019-0686-2",
+      "issued": "2020-02-03",
+      "source_ids": [
+        "SCIPY_NATURE_METHODS",
+        "SCIPY_AUTHOR_ABSTRACT"
+      ],
+      "identity": "SciPy 1.0 peer-reviewed publication",
+      "observed_role": "general_scientific_tool",
+      "qualifies_as_life_engineering_performance": false,
+      "candidate_lifescience_paths": [],
+      "underlying_asset_version": null,
+      "limit": "本文说明通用计算软件，正式论文不等于核实某个安装包的二进制或某项生命科学应用。可用于工具参见，独立生命用途从项目成果另核。"
+    },
+    {
+      "id": "IAPWS_WATER_VISCOSITY_R12_08",
+      "doi": "10.1063/1.3088050",
+      "issued": "2009-04-21",
+      "source_ids": [
+        "IAPWS_ORDINARY_WATER_R12_08",
+        "NIST_ORDINARY_WATER_2009",
+        "ORDINARY_WATER_2009_REGISTRATION"
+      ],
+      "identity": "IAPWS R12-08 ordinary water reference and its original technical publication",
+      "observed_role": "nonbiological_fluid_property_reference",
+      "qualifies_as_life_engineering_performance": false,
+      "candidate_lifescience_paths": [],
+      "underlying_asset_version": null,
+      "limit": "普通水物性参考与应用系统效果是不同科学对象。2008 年采纳、2012 年编辑变动、2018 年网页发布日期，与 2009 年论文发行分别保存。未核 PDF 的确切封装或应用性能数据。"
+    }
+  ],
+  "prior_cases": [
+    {
+      "id": "NATURAL_BEAR_HIBERNATION_PHYSIOLOGY_2023",
+      "batch": 40,
+      "observed_role": "natural_whole_animal_observation",
+      "expected_root_paths": [
+        "A04",
+        "E01"
+      ],
+      "qualifies_as_life_engineering_performance": false
+    },
+    {
+      "id": "ANIMALTRACK_JOURNAL_BENCHMARK",
+      "batch": 40,
+      "observed_role": "independent_research_benchmark",
+      "expected_root_paths": [
+        "A10",
+        "E06"
+      ],
+      "qualifies_as_life_engineering_performance": false
+    },
+    {
+      "id": "WILD_BIRD_FARMLAND_WOODLAND_TRENDS",
+      "batch": 41,
+      "observed_role": "natural_population_observation_derived_index",
+      "expected_root_paths": [
+        "A06",
+        "E02"
+      ],
+      "qualifies_as_life_engineering_performance": false
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "GENERAL_SOFTWARE_WITH_SCIENCE_KEYWORDS",
+      "observed_role": "general_tool",
+      "fixed": true,
+      "expected": "tool_reference_or_review_its_own_role"
+    },
+    {
+      "id": "INDEPENDENT_BENCHMARK_USING_BIOLOGICAL_CONTENT",
+      "observed_role": "independent_benchmark",
+      "fixed": true,
+      "expected": "A10_E06_only_if_direct_life_science_method"
+    },
+    {
+      "id": "NATURAL_OBSERVATION_WITH_INSTRUMENT_CONTEXT",
+      "observed_role": "natural_observation",
+      "fixed": true,
+      "expected": "review_natural_scientific_output"
+    },
+    {
+      "id": "ORDINARY_WATER_REFERENCE_PROPERTY",
+      "observed_role": "purely_physical",
+      "fixed": true,
+      "expected": "retain_nonlife_reference"
+    },
+    {
+      "id": "PHYSICAL_PROPERTY_AS_REPORTED_BACKGROUND",
+      "observed_role": "input_only",
+      "fixed": true,
+      "expected": "retain_background_without_primary_path"
+    },
+    {
+      "id": "GENERIC_APPLICATION_LABEL_AND_UNKNOWN_RESULT",
+      "observed_role": "mixed_or_unknown",
+      "fixed": true,
+      "expected": "hold_primary_classification"
+    },
+    {
+      "id": "MULTIPLE_RESULTS_WITHOUT_COMPONENT_ID",
+      "observed_role": "mixed_or_unknown",
+      "fixed": true,
+      "expected": "hold_primary_classification"
+    },
+    {
+      "id": "HISTORICAL_DATASET_URL_RETURNS_GENERIC_PORTAL",
+      "observed_role": "benchmark_identity_missing",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "evidence_supported_roles": [
+    "generic_tool",
+    "independent_research_benchmark",
+    "natural_observation",
+    "ordinary_nonbiological_fluid_property"
+  ],
+  "positive_performance_cases": 0,
+  "unresolved": [
+    "两轨原定义与排除文本的重复已定位。本批只提供反例支持的局部排除语句，其余范围仍待审。",
+    "未创建或评价具体生命工程正例。通用工具、自然观测和普通水物性可以作为中性输入或参见，也可能有独立用途。必须先证实际数据身份和主要科学交付。",
+    "同版合发且角色无法分开的资料保留主归待证。公开网站、门户或出版题录不替代底层发布身份。"
+  ]
+}

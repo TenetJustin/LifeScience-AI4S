@@ -1,0 +1,135 @@
+{
+  "neon_release": {
+    "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+    "effective_url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:56+08:00",
+    "bytes": 55716,
+    "sha256": "67d297cfdc0bcb08ebb1c492ec9625d6580723e3356e9f9243acf21f4cba9ecd",
+    "anchors": {
+      "release": "RELEASE-2026",
+      "generation_date": "2026-01-23T00:07:49Z",
+      "target_product": {
+        "product_code": "DP1.10055.001",
+        "doi_link": "https://doi.org/10.48443/p75s-7p48"
+      },
+      "registered_release_artifacts": [
+        {
+          "name": "manifest-available-20260123T000738Z.json",
+          "type": "MANIFEST_AVAILABLE",
+          "manifest_md5_declared_by_neon": "33c04c0f24dba030d3082acf704e2c56"
+        }
+      ]
+    }
+  },
+  "neon_product": {
+    "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026/products/DP1.10055.001",
+    "effective_url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026/products/DP1.10055.001",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:56+08:00",
+    "bytes": 438966,
+    "sha256": "b87ec39e3a5fecd611fe2e91b616401117765ac38b0fa95208c7493875f5c09e",
+    "anchors": {
+      "product_code": "DP1.10055.001",
+      "public_release_links": [
+        {
+          "release": "RELEASE-2026",
+          "generationDate": "2026-01-23T00:07:49Z",
+          "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+          "productDoi": {
+            "generationDate": "2026-01-23T01:10:15Z",
+            "url": "https://doi.org/10.48443/p75s-7p48"
+          }
+        }
+      ],
+      "spec_count": 5,
+      "named_variable_dictionary_specs": 0,
+      "reader_documents": [
+        {
+          "title": "NEON User Guide to Plant Phenology Observations (DP1.10055.001)",
+          "url": "https://data.neonscience.org/api/v0/documents/NEON_phenology_userGuide_vG"
+        },
+        {
+          "title": "Quick Start Guide for Plant phenology observations (DP1.10055.001)",
+          "url": "https://data.neonscience.org/api/v0/documents/quick-start-guides/NEON.QSG.DP1.10055.001v2"
+        }
+      ]
+    }
+  },
+  "neon_quick_start": {
+    "url": "https://data.neonscience.org/api/v0/documents/quick-start-guides/NEON.QSG.DP1.10055.001v2",
+    "effective_url": "https://data.neonscience.org/api/v0/documents/quick-start-guides/NEON.QSG.DP1.10055.001v2",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:56+08:00",
+    "bytes": 195869,
+    "sha256": "3539b6fe71abfc3866f3bd287925f6d6c0643dfdda037b31ce0462b73dcbe186",
+    "anchors": {
+      "doc_id": "NEON.QSG.DP1.10055.001v2",
+      "phenophase_status_intensity_table_named": true,
+      "separate_column_definition_artifact_named": true,
+      "individual_link_key_named": true
+    }
+  },
+  "neon_interface": {
+    "url": "https://raw.githubusercontent.com/NEONScience/neon-data-api/refs/heads/main/packages/docs-app-swagger/src/swagger.json",
+    "effective_url": "https://raw.githubusercontent.com/NEONScience/neon-data-api/refs/heads/main/packages/docs-app-swagger/src/swagger.json",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:56+08:00",
+    "bytes": 116147,
+    "sha256": "1d7e074e600427c6e75043870ff02537e738fca04303f82cae0fc53a55a5083f",
+    "anchors": {
+      "official_spec_version": "0.12.0",
+      "tested_get_paths": {
+        "/releases/{releaseTag}/products/{productCode}": {
+          "releaseTag": true,
+          "productCode": true
+        },
+        "/releases/{releaseTag}/data/{productCode}/{siteCode}/{year-month}": {
+          "releaseTag": true,
+          "productCode": true,
+          "siteCode": true,
+          "year-month": true
+        }
+      },
+      "named_variables_or_dictionary_path": false
+    }
+  },
+  "dryad_dataset": {
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.x69p8czjq",
+    "effective_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.x69p8czjq",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:56+08:00",
+    "bytes": 7447,
+    "sha256": "fc59e007fc868c5ca38a2764be41aa13972a8e0cae018d6af01b0a793268a508",
+    "anchors": {
+      "version": 3,
+      "curation_status": "Published",
+      "version_status": "submitted",
+      "publication_date": "2022-05-17",
+      "visibility": "public",
+      "doi_identifier": "doi:10.5061/dryad.x69p8czjq",
+      "fixed_version_path": "/api/v2/versions/178529"
+    }
+  },
+  "dryad_fixed_version": {
+    "url": "https://datadryad.org/api/v2/versions/178529",
+    "effective_url": "https://datadryad.org/api/v2/versions/178529",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:13:57+08:00",
+    "bytes": 7405,
+    "sha256": "c2d606ccd443f554d48cb88aeaba19c4d02e37c3a6cc0a1c67e11cb2fa87160b",
+    "anchors": {
+      "version": 3,
+      "curation_status": "Published",
+      "version_status": "submitted",
+      "publication_date": "2022-05-17",
+      "visibility": "public",
+      "versioned_usage_notes": {
+        "missing_values_explicit": true,
+        "associated_analysis_estimates_some_missing_phenophase_values": true,
+        "analysis_inclusion_flag_named": true,
+        "yes_no_describes_analysis_inclusion": true
+      }
+    }
+  }
+}

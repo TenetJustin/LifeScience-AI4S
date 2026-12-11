@@ -1,0 +1,111 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "sources": [
+    {
+      "source_id": "SO-GFF3-PINNED",
+      "url": "https://raw.githubusercontent.com/The-Sequence-Ontology/Specifications/fe73505276dd324bf6a55773f3413fe2bed47af4/gff3.md",
+      "retrieved_at": "2026-12-11T08:38:38+08:00",
+      "status_code": 200,
+      "effective_url": "https://raw.githubusercontent.com/The-Sequence-Ontology/Specifications/fe73505276dd324bf6a55773f3413fe2bed47af4/gff3.md",
+      "content_type": "text/plain",
+      "bytes": 60468,
+      "sha256": "d451d5e985add1a413ed9d9f4a429fb841e52ecb8e040545eb5e93a12494465d",
+      "publisher": "Sequence Ontology Specifications",
+      "edition": "GFF3 规范文档 1.26",
+      "publication_date": "2020-08-18",
+      "repository_commit": "fe73505276dd324bf6a55773f3413fe2bed47af4",
+      "branch_bytes_matched": true,
+      "revision_record_url": "https://github.com/The-Sequence-Ontology/Specifications/commit/fe73505276dd324bf6a55773f3413fe2bed47af4"
+    },
+    {
+      "source_id": "NCBI-GFF3-REGISTRY",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/file-formats/annotation-files/about-ncbi-gff3/",
+      "retrieved_at": "2026-12-11T08:38:12+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/file-formats/annotation-files/about-ncbi-gff3/",
+      "content_type": "text/html",
+      "bytes": 143087,
+      "sha256": "969d3a5ed183935d9301ab4d61ef8baedab561a99d39cafdc15a760617a6705d",
+      "publisher": "NCBI",
+      "edition": "NCBI Datasets 官方 GFF3 格式说明；含对 GFF3 的发行扩展字段，网页独立版本和发表日未核",
+      "publication_date": null
+    },
+    {
+      "source_id": "GENCODE-TRANSCRIPT-REF",
+      "url": "https://www.gencodegenes.org/pages/data_format.html",
+      "retrieved_at": "2026-12-11T08:38:12+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.gencodegenes.org/pages/data_format.html",
+      "content_type": "text/html",
+      "bytes": 19065,
+      "sha256": "e6ca5d606a6ed9939cf01a4b8bac691e89ac611d0b231951e5ecacdb77a0522e",
+      "publisher": "GENCODE Consortium",
+      "edition": "GENCODE 官方数据格式说明；对应 GTF 注释字段，独立版本及发表日未核",
+      "publication_date": null
+    },
+    {
+      "source_id": "GENCODE-TSL-REFERENCE",
+      "url": "https://www.gencodegenes.org/pages/faq.html",
+      "retrieved_at": "2026-12-11T08:38:38+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.gencodegenes.org/pages/faq.html",
+      "content_type": "text/html",
+      "bytes": 13064,
+      "sha256": "40f97261467f0429732ffa52397e47f3d677aee045ebffb3d2e4ddf207ad7759",
+      "publisher": "GENCODE Consortium",
+      "edition": "GENCODE 官方 GTF/GFF3 常见问题页；独立版本及发表日未核",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B105-SO-FEATURE",
+      "source_id": "SO-GFF3-PINNED",
+      "locator": "GFF3 fields / 参考对象、区段界限与方向列",
+      "nearby_text": "seqid / positive 1-based integer coordinates / strand",
+      "interpretation": "参考对象、位置表示约定及方向分别有明确格式字段；未保存坐标值。"
+    },
+    {
+      "id": "B105-SO-PARENT",
+      "source_id": "SO-GFF3-PINNED",
+      "locator": "第九列属性 / Parent",
+      "nearby_text": "A feature may have multiple parents",
+      "interpretation": "正式格式支持父项包含关系及多父项；不得以应用侧树约束压缩原始关系。"
+    },
+    {
+      "id": "B105-NCBI-ASSEMBLY",
+      "source_id": "NCBI-GFF3-REGISTRY",
+      "locator": "Directives / 组装识别扩展字段",
+      "nearby_text": "#!genome-build-accession / Assembly accession.version",
+      "interpretation": "NCBI 正式记录定义带版本的参考组装身份；注释和组装各自的版本或出处分开核查。"
+    },
+    {
+      "id": "B105-NCBI-ANNOTATION",
+      "source_id": "NCBI-GFF3-REGISTRY",
+      "locator": "Directives / 注释扩展字段",
+      "nearby_text": "#!annotation-date / #!annotation-source",
+      "interpretation": "注释日期与来源各有独立的发行元数据语义，无法核验的字段不补值。"
+    },
+    {
+      "id": "B105-GC-ID",
+      "source_id": "GENCODE-TRANSCRIPT-REF",
+      "locator": "Attributes / transcript_id and transcript_type",
+      "nearby_text": "transcript_id / transcript_type",
+      "interpretation": "转录本身份和类型是目录注释的专用字段。"
+    },
+    {
+      "id": "B105-GC-VERSION",
+      "source_id": "GENCODE-TRANSCRIPT-REF",
+      "locator": "Attributes / identifier version note",
+      "nearby_text": "version number was appended",
+      "interpretation": "发布者有定义的注释标识版本管理规则，未核定具体对象。"
+    },
+    {
+      "id": "B105-GC-TIER",
+      "source_id": "GENCODE-TSL-REFERENCE",
+      "locator": "FAQ / What does the transcript support level mean in the GTF/GFF3?",
+      "nearby_text": "how well supported a transcript model is",
+      "interpretation": "支持等级描述参考模型已有支持程度，不能作为该样本的事件观测。"
+    }
+  ]
+}

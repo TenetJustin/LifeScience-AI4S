@@ -1,0 +1,100 @@
+{
+  "baseline": "8a125893bb43afdc23e9fa00577d64372306365a",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "ONS_WOODLAND_NATURAL_CAPITAL_2024",
+      "requested_url": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/woodlandnaturalcapitalaccountsuk/2024",
+      "retrieved_utc": "2026-12-10T23:39:16.531297+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/woodlandnaturalcapitalaccountsuk/2024",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 125977,
+      "sha256": "1dc226abcd945995549f3ea0d6d7fbe82306e3d21dca67406833078f2a19be49",
+      "locator": "ONS 2024 固定刊的显示发行日期、林地生态章节、NFI 指标出处及木材价值结果",
+      "anchors": [
+        "15 May 2024",
+        "Woodland condition indicators",
+        "Summary of National Forest Inventory compositional",
+        "timber and woodfuel",
+        "Woodland asset value"
+      ],
+      "observed": {
+        "role": "official_mixed_woodland_accounting_bulletin",
+        "edition": "Woodland natural capital accounts, UK 2024",
+        "issued_civil_date": "2024-05-15",
+        "components": [
+          "woodland_ecological_condition_indicators",
+          "wood_and_fuel_provision_value",
+          "broader_woodland_asset_value"
+        ]
+      }
+    },
+    {
+      "id": "FORESTRY2025_ROOT",
+      "requested_url": "https://www.forestresearch.gov.uk/tools-and-resources/statistics/publications/forestry-statistics/forestry-statistics-2025/",
+      "retrieved_utc": "2026-12-10T23:39:16.531921+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.forestresearch.gov.uk/tools-and-resources/statistics/publications/forestry-statistics/forestry-statistics-2025/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 157331,
+      "sha256": "6f56dafd29a092fb0e618c122b089629a2c3d16cbc9adf0c2cdc8710b4ca03e1",
+      "locator": "Forest Research 2025 年刊版本及木材、碳的独立官方章节",
+      "anchors": [
+        "Forestry Statistics 2025",
+        "Chapter 2 – UK-Grown Timber",
+        "Chapter 4 – Carbon"
+      ],
+      "observed": {
+        "role": "official_annual_publication_index",
+        "edition": "Forestry Statistics 2025",
+        "issued_civil_date": "2025-09-25",
+        "chapters": {
+          "2": "UK-Grown Timber",
+          "4": "Carbon"
+        }
+      }
+    },
+    {
+      "id": "FORESTRY2025_CARBON",
+      "requested_url": "https://www.forestresearch.gov.uk/tools-and-resources/statistics/publications/forestry-statistics/forestry-statistics-2025/2025-4-carbon/",
+      "retrieved_utc": "2026-12-10T23:39:16.532531+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.forestresearch.gov.uk/tools-and-resources/statistics/publications/forestry-statistics/forestry-statistics-2025/2025-4-carbon/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 157611,
+      "sha256": "fc34b1523cf2195850c309937045e31ca54c2ad53af927348e1d4d691878b140",
+      "locator": "第4章官方出版页的库存、固碳和 Woodland Carbon Code 分列",
+      "anchors": [
+        "Forest Carbon Stocks",
+        "carbon sequestration",
+        "the Woodland Carbon Code",
+        "the statistics presented in this chapter have been previously released"
+      ],
+      "observed": {
+        "role": "published_carbon_accounting_components",
+        "chapter": 4,
+        "edition": "Forestry Statistics 2025",
+        "issued_civil_date": "2025-09-25",
+        "components": [
+          "forest_carbon_stocks",
+          "carbon_sequestration",
+          "woodland_carbon_code"
+        ],
+        "study_payload_verified": false
+      }
+    }
+  ],
+  "unlocated_metadata": [
+    {
+      "id": "UNBOUND_FORESTRY_KPI_GOV_URL",
+      "requested_url": "https://www.gov.uk/government/statistics/forestry-commission-key-performance-indicators-report-2024-2025",
+      "retrieved_utc": "2026-12-10T23:39:16.532904+00:00",
+      "http_status": 404,
+      "effective_url": "https://www.gov.uk/government/statistics/forestry-commission-key-performance-indicators-report-2024-2025",
+      "error": "HTTP Error 404: Not Found",
+      "scope": "本地址不能固定拟查绩效发布；下述其他官方数据不替代该发布身份。"
+    }
+  ],
+  "extent": "仅记录公开年刊和统计公报的发布日期、章节及指标名称。未下载统计表、样区或记录级数据。"
+}

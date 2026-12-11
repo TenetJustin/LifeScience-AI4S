@@ -1,0 +1,146 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "paper_identity_matches": true,
+    "actual_release_bound": true,
+    "published_area_split": true,
+    "fold_members_observed": true,
+    "overlap_and_neighbours_checked": true,
+    "target_domain_separate": true,
+    "baseline_label_access_matched": true,
+    "no_evaluation_label_training": true,
+    "score_scope_and_metric_match": true,
+    "test_labels_available": true,
+    "effective_source_rights_agree": true,
+    "upstream_image_terms_verified": true,
+    "specific_use_authorized": true
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "claim": "paper_split",
+      "overrides": {},
+      "expected": "published_spatial_split"
+    },
+    {
+      "id": "T02",
+      "claim": "paper_split",
+      "overrides": {
+        "paper_identity_matches": false
+      },
+      "expected": "pending:paper_identity_matches"
+    },
+    {
+      "id": "T03",
+      "claim": "actual_spatial_split",
+      "overrides": {},
+      "expected": "candidate_for_spatial_independence_review"
+    },
+    {
+      "id": "T04",
+      "claim": "actual_spatial_split",
+      "overrides": {
+        "fold_members_observed": false
+      },
+      "expected": "pending:fold_members_observed"
+    },
+    {
+      "id": "T05",
+      "claim": "actual_spatial_split",
+      "overrides": {
+        "overlap_and_neighbours_checked": false
+      },
+      "expected": "pending:overlap_and_neighbours_checked"
+    },
+    {
+      "id": "T06",
+      "claim": "actual_spatial_split",
+      "overrides": {
+        "actual_release_bound": false
+      },
+      "expected": "pending:actual_release_bound"
+    },
+    {
+      "id": "T07",
+      "claim": "target_transfer",
+      "overrides": {},
+      "expected": "candidate_for_transfer_review"
+    },
+    {
+      "id": "T08",
+      "claim": "target_transfer",
+      "overrides": {
+        "target_domain_separate": false
+      },
+      "expected": "pending:target_domain_separate"
+    },
+    {
+      "id": "T09",
+      "claim": "target_transfer",
+      "overrides": {
+        "baseline_label_access_matched": false
+      },
+      "expected": "pending:baseline_label_access_matched"
+    },
+    {
+      "id": "T10",
+      "claim": "target_transfer",
+      "overrides": {
+        "no_evaluation_label_training": null
+      },
+      "expected": "pending:no_evaluation_label_training"
+    },
+    {
+      "id": "T11",
+      "claim": "metric_replay",
+      "overrides": {},
+      "expected": "candidate_for_metric_replay"
+    },
+    {
+      "id": "T12",
+      "claim": "metric_replay",
+      "overrides": {
+        "test_labels_available": false
+      },
+      "expected": "pending:test_labels_available"
+    },
+    {
+      "id": "T13",
+      "claim": "metric_replay",
+      "overrides": {
+        "score_scope_and_metric_match": false
+      },
+      "expected": "pending:score_scope_and_metric_match"
+    },
+    {
+      "id": "T14",
+      "claim": "permission",
+      "overrides": {},
+      "expected": "candidate_for_rights_review"
+    },
+    {
+      "id": "T15",
+      "claim": "permission",
+      "overrides": {
+        "effective_source_rights_agree": false
+      },
+      "expected": "pending:effective_source_rights_agree"
+    },
+    {
+      "id": "T16",
+      "claim": "permission",
+      "overrides": {
+        "upstream_image_terms_verified": false
+      },
+      "expected": "pending:upstream_image_terms_verified"
+    },
+    {
+      "id": "T17",
+      "claim": "permission",
+      "overrides": {
+        "specific_use_authorized": false
+      },
+      "expected": "pending:specific_use_authorized"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "baseline": "f9b63038907b83980ac9e41fffe893c5195e274a",
+  "candidates_prepared": [
+    "DREQ-0190",
+    "DREQ-0234"
+  ],
+  "release_evidence_scope": "public_metadata_and_guides_only",
+  "evidence_sha256": {
+    "01_research/phase_05/specialist/registry.jsonl": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+    "02_taxonomy/science_review/mapping_proposals.jsonl": "933c97d53efafe540c6c5bea8090d1a3ec74236bbb6abbf8c227fbd182b992c5",
+    "02_taxonomy/science_review/g2_batch63/review.json": "ebdc2cf85e48b376c24d42a097720af4a6a3661fd9f8de009df9d265a2ca9cdc",
+    "02_taxonomy/science_review/g2_batch63/verification.json": "58062cbab7a3ff51e1e12f82405bae89c095fa89fb1aeec1f45328d3103c5221",
+    "11_validation/audit_reports/g2_macro_type_admission_screen_next/review.json": "255a9bb897bed28b14b7a80e15a6d8b8bffc6491c61af67812f321ac0336f465",
+    "02_taxonomy/science_review/g2_batch62/review.json": "2874944280c12da39d2570952b7ea3dd2ca61e1866502c3697de9583abc3dee0",
+    "02_taxonomy/science_review/g2_batch59/review.json": "25919321636b696295795e44d38ca621681d99c917ba47174519e1f068309bc6",
+    "02_taxonomy/science_review/g2_batch60/review.json": "1a778b19d053336df2b86a56861f249f404fb38d00a5d2bffe30d3c774d7d847",
+    "02_taxonomy/science_review/g2_batch62/verification.json": "39dfb5be2998541d3879e8bded1745eccb83203e5f55a3dc35f4a4e0ea7a811d"
+  },
+  "review_completed": false,
+  "candidate_merge_authorized": false,
+  "fixtures": {
+    "dated_plant_explicit_no": "bounded_independent_review",
+    "dated_plant_uncertainty": "bounded_independent_review",
+    "plant_no_visit": "retain_original_unknown_or_unverified_state",
+    "plant_modelled_start": "separate_scientific_scope",
+    "plant_missing_observation_day": "hold_release_or_observation_key",
+    "numeric_pheno_count_is_not_event_count": "outside_this_review",
+    "event_taxon_observed_count": "bounded_independent_review",
+    "count_without_fixed_publication": "hold_release_or_observation_key",
+    "bare_numeric_zero": "retain_original_unknown_or_unverified_state",
+    "confirmed_non_detection": "separate_scientific_scope",
+    "published_cross_event_matrix": "separate_scientific_scope",
+    "absence_of_row": "retain_original_unknown_or_unverified_state"
+  },
+  "formal_type_admissions": 0,
+  "g2": "open",
+  "passed": true
+}

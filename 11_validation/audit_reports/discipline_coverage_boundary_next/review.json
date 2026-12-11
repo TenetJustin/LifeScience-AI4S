@@ -1,0 +1,89 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "version": "m1-draft.1",
+  "task": "14.01",
+  "status": "scoped_preparatory_coverage",
+  "g2": "open",
+  "original_criterion": "检查生命科学学科覆盖完整性",
+  "related_task_14_02_at_baseline": "partial",
+  "apply_to_project": false,
+  "scope": "三个自然动物或农业公开科目，仅核目录角色、观察范围、现行候选父子位置和定点缺证。",
+  "categories": [
+    {
+      "code":"310901",
+      "title":"Animal behaviour",
+      "parent_authority":"3109",
+      "code_cell":"Table 3!C207",
+      "title_cell":"Table 3!D207",
+      "phase01_line":197,
+      "paths":[
+        {"index":75,"node":"A04.03.01","parent":"A04.03"},
+        {"index":407,"node":"E01.08.02.01","parent":"E01.08.02"}
+      ],
+      "metadata_source":"GEESE-DOI",
+      "case_role":"natural_group_movement",
+      "coverage":"bounded_direct_role_present",
+      "known_gap":"该固定档案仅支持自然群体运动在两轨的局部路径。既有 E/A 行为主题覆盖仍不能外推到整个动物行为科目。",
+      "prior_candidate_review":"02_taxonomy/science_review/g2_batch34/review.json#/metadata_cases/1",
+      "authority_boundary":"3109 组把目的为初级生产的动物研究导向 3003，依实际研究目的区分。"
+    },
+    {
+      "code":"300306",
+      "title":"Animal welfare",
+      "parent_authority":"3003",
+      "code_cell":"Table 3!C42",
+      "title_cell":"Table 3!D42",
+      "phase01_line":32,
+      "paths":[
+        {"index":190,"node":"A08.05.03","parent":"A08.05"},
+        {"index":562,"node":"E04.03.01.02","parent":"E04.03.01"}
+      ],
+      "metadata_source":"UK-AWC",
+      "case_role":"institutional_advice",
+      "coverage":"named_within_combined_topic_actual_observation_pending",
+      "known_gap":"两轨叶标签均带福利，但与动物生产等结果同处组合叶。英国委员会公页确认咨询职责，其题录和政策工作不能提供已观测的动物状态或福利结果。此轮未核实该位置的固定结果级资产。",
+      "authority_boundary":"300306 是 3003 下独立科目。项目组合叶不自动等同原科目，也不能以行政角色证实科学观察。"
+    },
+    {
+      "code":"300307",
+      "title":"Environmental studies in animal production",
+      "parent_authority":"3003",
+      "code_cell":"Table 3!C43",
+      "title_cell":"Table 3!D43",
+      "phase01_line":33,
+      "paths":[
+        {"index":185,"node":"A08.04.02","parent":"A08.04"},
+        {"index":577,"node":"E04.05.01.02","parent":"E04.05.01"}
+      ],
+      "adjacent_parent_paths":[
+        {"index":187,"node":"A08.05","parent":"A08"},
+        {"index":560,"node":"E04.03.01","parent":"E04.03"}
+      ],
+      "metadata_source":"USGS-LIVESTOCK-WATER",
+      "case_role":"animal_production_resource_use",
+      "coverage":"dedicated_result_scope_missing_from_reviewed_paths",
+      "known_gap":"所查农业环境叶的现行定义明确为农田系统。USGS 说明能够定位畜牧用水这一资源统计角色，但不能导出动物生产环境过程或环境效应，不能强归农田过程叶。两轨动物生产上位入口均存在，专门的环境结果在现行所查路径范围未能落实。",
+      "authority_boundary":"300307 作为动物生产的环境科目，而非 general field ecology 的自动同义。"
+    }
+  ],
+  "unresolved_source_attempts": [
+    {"source":"EUROBAROMETER-ALTERNATIVE","actual":"http_200_scope_unconfirmed","effect":"不据仅返回通用页面的端点确认调查主题，用另一个已证治理文档作为负对照。"},
+    {"source":"WOAH-ALTERNATIVE","actual":"http_403","effect":"访问受阻，不用于质量或动物状态的真实正例。"}
+  ],
+  "role_examples":[
+    {"id":"R01","role":"natural_group_movement","expected":"bounded_direct_role_present"},
+    {"id":"R02","role":"production_activity_only","expected":"adjacent_production_context"},
+    {"id":"R03","role":"institutional_advice","expected":"policy_context_only"},
+    {"id":"R04","role":"animal_welfare_observation_scope_unknown","expected":"fixed_scientific_scope_pending"},
+    {"id":"R05","role":"animal_production_resource_use","expected":"resource_use_not_environmental_effect"},
+    {"id":"R06","role":"measured_agricultural_environment_not_located","expected":"fixed_scientific_scope_pending"},
+    {"id":"R07","role":"field_environmental_outcome","expected":"adjacent_field_scope"},
+    {"id":"R08","role":"scientific_topic_name_only","expected":"identity_pending"},
+    {"id":"R09","role":"multiple_primary_roles_unseparated","expected":"competition_pending"}
+  ],
+  "remaining": [
+    "三项均在 Phase 01 已收录，本轮不把目录标题或未记录精确链接判断成项目全域缺失。",
+    "福利结果、动物生产实际环境效应及两轨专门父级分界仍需独立正式交付。当前不批准权威等价、不增补正式节点。",
+    "14.01 的全面分组覆盖和 14.02 当前专项研究仍是独立任务，G2 保留开放。"
+  ]
+}

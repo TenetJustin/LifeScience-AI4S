@@ -1,0 +1,118 @@
+{
+  "baseline": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "run_mode": "existing_offline_entry_points",
+  "live_commands_executed": 0,
+  "payload_transfers": 0,
+  "runtime": {
+    "python": "3.12.14",
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0"
+  },
+  "commands": [
+    {
+      "id": "worldcover_precheck",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/asset_pilot_precheck/precheck.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 531,
+      "stderr_bytes": 0,
+      "stdout_sha256": "3d76574de9d74ff85256c2dfad60e0845f7ec7560550d242868951217f92d14e",
+      "expected_sha256": "3d76574de9d74ff85256c2dfad60e0845f7ec7560550d242868951217f92d14e",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.063697+00:00"
+    },
+    {
+      "id": "dataset_identity",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/dataset_identity_review_next/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 683,
+      "stderr_bytes": 0,
+      "stdout_sha256": "231f6fccf7d33463c6ea97c543c2dc955ef01d282928d60cbb390416fe021021",
+      "expected_sha256": "231f6fccf7d33463c6ea97c543c2dc955ef01d282928d60cbb390416fe021021",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.092859+00:00"
+    },
+    {
+      "id": "rights_scope",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/rights_scope_independent_next/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 640,
+      "stderr_bytes": 0,
+      "stdout_sha256": "58adb62b9f857542ecef34ff80b0cb69661b7eb09175a4fd2186301fb96edaa1",
+      "expected_sha256": "58adb62b9f857542ecef34ff80b0cb69661b7eb09175a4fd2186301fb96edaa1",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.079330+00:00"
+    },
+    {
+      "id": "ipbes_release",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/g2_asset_identity_batch20/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 551,
+      "stderr_bytes": 0,
+      "stdout_sha256": "c49eca06a3a5447c3714499b6f0f0f5fe6e2acf8f242102c1de31dd131710831",
+      "expected_sha256": "c49eca06a3a5447c3714499b6f0f0f5fe6e2acf8f242102c1de31dd131710831",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.078993+00:00"
+    },
+    {
+      "id": "ecology_release",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/g2_asset_identity_batch22/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 637,
+      "stderr_bytes": 0,
+      "stdout_sha256": "03b1fbd3f96129cd104d5fc81235abc6c9ab8a7c682ae612a2204c6d2f5e730d",
+      "expected_sha256": "03b1fbd3f96129cd104d5fc81235abc6c9ab8a7c682ae612a2204c6d2f5e730d",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.174544+00:00"
+    },
+    {
+      "id": "field_schema",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/field_schema_audit_next/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 30808,
+      "stderr_bytes": 0,
+      "stdout_sha256": "a3819e3e53f6e54b6aaf38b6d89800a259fcd0a971d7380c1d5a811cac4bf6ff",
+      "expected_sha256": "a3819e3e53f6e54b6aaf38b6d89800a259fcd0a971d7380c1d5a811cac4bf6ff",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:52.310305+00:00"
+    },
+    {
+      "id": "catalog_query",
+      "argv": [
+        "python",
+        "-B",
+        "11_validation/audit_reports/catalog_query_contract_next/verify.py"
+      ],
+      "return_code": 0,
+      "stdout_bytes": 961,
+      "stderr_bytes": 0,
+      "stdout_sha256": "33926bb1620fead09d18a5ef8433178aff45ce71534656043ec68519e013fcdf",
+      "expected_sha256": "33926bb1620fead09d18a5ef8433178aff45ce71534656043ec68519e013fcdf",
+      "byte_equal_to_git_snapshot": true,
+      "recorded_at_utc": "2026-12-10T19:49:43.112842+00:00"
+    }
+  ]
+}

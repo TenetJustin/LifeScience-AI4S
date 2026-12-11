@@ -1,0 +1,190 @@
+{
+  "base": "763ad1a7f47398a0f6e035f47cd6ad86e6fc9dd7",
+  "scope": "open_and_credentialed_synthetic_governance_review",
+  "official_sources_verified": 7,
+  "passed": 22,
+  "total": 22,
+  "cases": [
+    {
+      "case": "open_acquisition_with_independent_rights",
+      "status": "matched_for_review",
+      "access_state": "matched",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "public_metadata_scope_does_not_require_payload_credentials",
+      "status": "matched_for_review",
+      "access_state": "matched",
+      "rights_state": "matched",
+      "output_state": "matched",
+      "passed": true
+    },
+    {
+      "case": "public_metadata_access_is_not_a_payload_observation",
+      "status": "pending_review",
+      "access_state": "pending_scoped_access_observation",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "open_access_alone_is_not_training_permission",
+      "status": "pending_review",
+      "access_state": "matched",
+      "rights_state": "pending_exact_action_decision",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "controlled_research_needs_fresh_qualifications_and_exact_scope",
+      "status": "matched_for_review",
+      "access_state": "matched",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "credentials_and_dua_do_not_authorize_raw_redistribution",
+      "status": "pending_review",
+      "access_state": "matched",
+      "rights_state": "pending_exact_action_decision",
+      "output_state": "matched",
+      "passed": true
+    },
+    {
+      "case": "explicit_redistribution_denial_cannot_be_eclipsed_by_access",
+      "status": "blocked",
+      "access_state": "matched",
+      "rights_state": "blocked_by_scoped_decision",
+      "output_state": "matched",
+      "passed": true
+    },
+    {
+      "case": "same_project_different_data_edition_requires_separate_dua",
+      "status": "pending_review",
+      "access_state": "pending_same_release_and_purpose_dua",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "purpose_change_requires_separate_dua",
+      "status": "pending_review",
+      "access_state": "pending_same_release_and_purpose_dua",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "cannot_reuse_another_researchers_credentials",
+      "status": "pending_review",
+      "access_state": "pending_principal_credentials",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "qualification_for_another_service_is_not_valid_here",
+      "status": "pending_review",
+      "access_state": "credential_pending_principal_or_service_scope",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "training_evidence_freshness_is_checked",
+      "status": "pending_review",
+      "access_state": "training_pending_evidence_recheck",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "dua_effective_term_is_independent_of_review_deadline",
+      "status": "pending_review",
+      "access_state": "dua_pending_effectiveness_renewal",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "review_deadline_without_timezone_remains_unresolved",
+      "status": "pending_review",
+      "access_state": "training_pending_evidence_recheck",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "unknown_access_not_defaulted_open",
+      "status": "pending_review",
+      "access_state": "pending_access_mode",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "open_release_still_requires_attribution_and_reuse_review",
+      "status": "pending_review",
+      "access_state": "matched",
+      "rights_state": "pending_decision_or_conditions",
+      "output_state": "matched",
+      "passed": true
+    },
+    {
+      "case": "changed_environment_needs_rights_recheck",
+      "status": "pending_review",
+      "access_state": "matched",
+      "rights_state": "pending_exact_action_decision",
+      "output_state": "not_requested",
+      "passed": true
+    },
+    {
+      "case": "rights_reviewer_does_not_replace_output_reviewer",
+      "status": "pending_review",
+      "access_state": "covered_by_separate_output_and_rights_review",
+      "rights_state": "matched",
+      "output_state": "pending_review_authority",
+      "passed": true
+    },
+    {
+      "case": "approved_research_does_not_supply_derived_output_lineage",
+      "status": "pending_review",
+      "access_state": "covered_by_separate_output_and_rights_review",
+      "rights_state": "matched",
+      "output_state": "pending_output_input_lineage",
+      "passed": true
+    },
+    {
+      "case": "explicit_aggregate_and_lineage_review_matches_without_implying_access",
+      "status": "matched_for_review",
+      "access_state": "covered_by_separate_output_and_rights_review",
+      "rights_state": "matched",
+      "output_state": "matched",
+      "passed": true
+    },
+    {
+      "case": "output_permission_cannot_follow_to_new_recipients",
+      "status": "pending_review",
+      "access_state": "covered_by_separate_output_and_rights_review",
+      "rights_state": "matched",
+      "output_state": "pending_exact_action_decision",
+      "passed": true
+    },
+    {
+      "case": "access_embargo_is_independent_of_rights_record",
+      "status": "blocked",
+      "access_state": "blocked_for_current_access",
+      "rights_state": "matched",
+      "output_state": "not_requested",
+      "passed": true
+    }
+  ],
+  "actual_external_notifications": 0,
+  "actual_access_or_authorization_changes": 0,
+  "real_payloads_read": 0,
+  "g2": "open",
+  "g3": "open"
+}

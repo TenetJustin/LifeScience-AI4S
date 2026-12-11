@@ -1,0 +1,46 @@
+{
+  "scope": "六条自然生态父子边。对其他节点只核 ID、祖先链及路径一致性。",
+  "scope_pairs": {
+    "species_reference": {
+      "A": ["A06.01", "A06.01.03"], "E": ["E02.01.01", "E02.01.01.03"],
+      "child_required": ["species_identity_reference"],
+      "parent_support_any": ["taxonomy_and_biodiversity_scope", "taxonomic_identification_primary"],
+      "remaining_question": "A 的具名物种可追溯性较清楚。E 收录中的群体身份汇总若缺具名物种，满足子类和父类的最低证据仍待核。"
+    },
+    "fossil_record": {
+      "A": ["A06.02", "A06.02.01"], "E": ["E02.01.02", "E02.01.02.01"],
+      "child_required": ["paleobiological_object", "geological_time", "paleobiological_output"],
+      "parent_support_any": ["past_life_history_primary"],
+      "remaining_question": "已核到化石观测和深时生物记录；生命早期起源与只交付定年或气候代用量的界限需显式记录。"
+    },
+    "ecosystem_response": {
+      "A": ["A06.04", "A06.04.02"], "E": ["E02.03.01", "E02.03.01.02"],
+      "child_required": ["environment_measurement", "biological_outcome", "documented_ecological_link"],
+      "parent_support_any": ["biotic_environment_ecosystem_scope", "landscape_structure_primary"],
+      "remaining_question": "E 的正面条件要求生态生物对象，但父子排除项都未像 A 显式列纯物理发行。应用时以正面条件否决，不因环境变量同现而认为有生物响应。"
+    }
+  },
+  "published_cases": [
+    {"scope": "species_reference", "batch": 28, "id": "WCVP_FROZEN_CHECKLIST", "facts": ["species_identity_reference", "taxonomy_and_biodiversity_scope"], "expected": "within_child_and_parent", "limit": "历史证据支持清单身份和具体导入，未逐条审核各分类阶元。"},
+    {"scope": "species_reference", "batch": 28, "id": "GWDD_V22_REFERENCE_AND_MEASUREMENTS", "facts": ["species_identity_reference", "taxonomy_and_biodiversity_scope"], "expected": "within_child_and_parent", "limit": "适用于已定位物种级性状参考，个体观测在同包存在，尚未证独立组件，不能把全部记录等同为物种参考。"},
+    {"scope": "species_reference", "batch": 30, "id": "FELID_REDETERMINATION_V1", "facts": ["taxonomic_identification_primary"], "expected": "parent_only", "limit": "标本身份复判的直接交付属于明确的分类鉴定，样本没有交付独立物种清单或群体参考汇编。"},
+    {"scope": "species_reference", "batch": 28, "id": "WCVP_STANDARDISED_GEOGRAPHIC_OCCURRENCE", "facts": ["geographic_occurrence_primary"], "expected": "outside_sampled_scopes", "limit": "独立发行交付地理出现记录，学名关联及使用同名骨干的事实无法改变主交付。"},
+    {"scope": "species_reference", "batch": 28, "id": "RICHNESS_RASTER_IN_MIXED_V2_ARCHIVE", "facts": ["aggregate_richness_without_species_anchors"], "unresolved": true, "expected": "pending_scope_or_release_boundary", "limit": "档案包含汇总栅格，其独立交付和 E 线对脱离具名物种的群体汇总纳入条件待证。"},
+    {"scope": "fossil_record", "batch": 29, "id": "NEOGENE_FOSSIL_OCCURRENCES_V1", "facts": ["paleobiological_object", "geological_time", "paleobiological_output", "past_life_history_primary"], "expected": "within_child_and_parent", "limit": "固定元数据支持地层时间的化石出现，不逐条确认标本或年龄区间。"},
+    {"scope": "fossil_record", "batch": 29, "id": "PANGAEA_FOSSIL_POLLEN_COUNTS", "facts": ["paleobiological_object", "geological_time", "paleobiological_output", "past_life_history_primary"], "expected": "within_child_and_parent", "limit": "分类单位计数与地质时段是直接交付，现代采集日期单列。独立相对组成发行及原值不混用。"},
+    {"scope": "fossil_record", "batch": 29, "id": "PANGAEA_POLLEN_DATING", "facts": ["geological_time"], "expected": "outside_sampled_scopes", "limit": "单独年代支持发行，链接至化石组不等于直接交付古生物对象。"},
+    {"scope": "fossil_record", "batch": 29, "id": "NOAA_TEMPERATURE_12K_ARCHIVE", "facts": ["geological_time", "physical_environment_only"], "expected": "outside_sampled_scopes", "limit": "古温度代用量是物理环境输出，地质背景的存在不构成化石史交付。"},
+    {"scope": "ecosystem_response", "batch": 25, "id": "SAN_NICOLAS_LINKED_RESEARCH_PACKAGE", "facts": ["environment_measurement", "biological_outcome", "documented_ecological_link", "biotic_environment_ecosystem_scope"], "expected": "within_child_and_parent", "limit": "数据登记的自然观测与关联论文支持底质到群落状态的研究问题，未核逐行响应、配对与因果。"},
+    {"scope": "ecosystem_response", "batch": 21, "id": "GLOBAL_FRAG_V1", "facts": ["landscape_structure_primary"], "expected": "parent_only", "limit": "景观结构指数符合父类的景观格局条目。现有发布元数据未支持目标子类所需的环境量—生物结局联结。"},
+    {"scope": "ecosystem_response", "batch": 25, "id": "NOAA_OISST_V21", "facts": ["environment_measurement", "physical_environment_only"], "expected": "outside_sampled_scopes", "limit": "表层海温的固定产品身份已核，未见发布者在同一资产中直接交付生物结局或相关分析。"},
+    {"scope": "ecosystem_response", "batch": 25, "id": "SBC_SUBSTRATE_PACKAGE_138_7", "facts": ["environment_measurement", "physical_environment_only"], "expected": "outside_sampled_scopes", "limit": "同项目的独立底质包仅有环境量。另一独立发行含群落观测，实际两端配对及联合研究未证。"}
+  ],
+  "synthetic_cases": [
+    {"scope": "species_reference", "id": "CHILD_CLAUSE_NO_PARENT_SCIENTIFIC_EVIDENCE", "facts": ["species_identity_reference"], "expected": "child_clause_without_independent_parent_evidence"},
+    {"scope": "species_reference", "id": "UNNAMED_AGGREGATED_GROUP", "facts": ["aggregate_richness_without_species_anchors"], "unresolved": true, "expected": "pending_scope_or_release_boundary"},
+    {"scope": "fossil_record", "id": "TIME_PROXY_WITHOUT_BIOTIC_OBJECT", "facts": ["geological_time", "physical_environment_only"], "expected": "outside_sampled_scopes"},
+    {"scope": "ecosystem_response", "id": "COLOCATED_UNJOINED", "facts": ["environment_measurement", "biological_outcome"], "unresolved": true, "expected": "pending_scope_or_release_boundary"},
+    {"scope": "ecosystem_response", "id": "PAIRED_RESEARCH_RESULT", "facts": ["environment_measurement", "biological_outcome", "documented_ecological_link", "biotic_environment_ecosystem_scope"], "expected": "within_child_and_parent"},
+    {"scope": "ecosystem_response", "id": "PURE_PHYSICAL_RESEARCH_USE", "facts": ["environment_measurement", "physical_environment_only"], "expected": "outside_sampled_scopes"}
+  ]
+}

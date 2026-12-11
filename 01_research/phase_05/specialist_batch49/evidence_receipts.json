@@ -1,0 +1,119 @@
+{
+  "baseline": "8e37f8ee93440ccdec97706537a35ecc721b1c5b",
+  "sources": [
+    {
+      "source_id": "CONE-SUBCELL-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261632/",
+      "retrieved_at": "2026-12-10T20:10:33+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261632/",
+      "content_type": "text/html",
+      "bytes": 278407,
+      "sha256": "a289899f4d73a604e1e73be575ef8ceeea9cb7a8603b1ff06f624b213de54bc7",
+      "extension": "html",
+      "publisher": "ARVO",
+      "edition": "Investigative Ophthalmology & Visual Science 55(12), 2014-12-09, doi:10.1167/iovs.14-14907",
+      "access_scope": "通过 PMC 实际取得的正式原文 HTML，保存回执与公开科学口径。没有获取图像和临床记录。"
+    },
+    {
+      "source_id": "RED-CELL-OPT-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792142/",
+      "retrieved_at": "2026-12-10T20:08:32+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792142/",
+      "content_type": "text/html",
+      "bytes": 229822,
+      "sha256": "c740f9a7e3be4587b559c1b775d6e60a08ce86fadca9ebd7d94d939c60a05466",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Scientific Reports 6:15873, 2016-03-15, doi:10.1038/srep15873",
+      "access_scope": "通过 PMC 实际取得的正式原文 HTML，保存回执与公开科学口径。没有获取图像和临床记录。"
+    },
+    {
+      "source_id": "RED-CELL-EKT-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490132/",
+      "retrieved_at": "2026-12-10T20:09:21+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490132/",
+      "content_type": "text/html",
+      "bytes": 216845,
+      "sha256": "3f81c121b739e00256257e271d81bc76a27228cbdd20ae694f83e23135746e61",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "Cardiovascular Diabetology 23:370, 2024-10-18, doi:10.1186/s12933-024-02453-2",
+      "access_scope": "通过 PMC 实际取得的正式原文 HTML，保存回执与公开科学口径。没有获取图像和临床记录。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "CONE-TARGET",
+      "source_id": "CONE-SUBCELL-PMC",
+      "locator": "Abstract / Purpose, measurement resolution",
+      "nearby_text": "within single cone photoreceptors",
+      "interpretation": "论文限定直接观察对象到单个感光细胞，不能把组织层统计量替换为这个观察单位。"
+    },
+    {
+      "id": "CONE-3D",
+      "source_id": "CONE-SUBCELL-PMC",
+      "locator": "Abstract / Methods, cell identity and three-dimensional localization",
+      "nearby_text": "identified and segmented in three dimensions",
+      "interpretation": "相对位置引用同一个实际锥细胞的三维几何。"
+    },
+    {
+      "id": "CONE-DISTANCES",
+      "source_id": "CONE-SUBCELL-PMC",
+      "locator": "Abstract / Methods, measured distances between the bands",
+      "nearby_text": "were also measured in each cell",
+      "interpretation": "论文沿同一细胞轴量取已定位的条带间距。光学峰和组织身份应分列。"
+    },
+    {
+      "id": "CONE-SCALE",
+      "source_id": "CONE-SUBCELL-PMC",
+      "locator": "Abstract / Methods, independent verification of axial scale",
+      "nearby_text": "depth scale (physical length per pixel)",
+      "interpretation": "深度有明确物理长度转换。论文在同一段说明两条独立校准证据。"
+    },
+    {
+      "id": "CONE-UNCERTAINTY",
+      "source_id": "CONE-SUBCELL-PMC",
+      "locator": "Discussion / Interpretation of Band 2 Thickness",
+      "nearby_text": "sources of error in our measurements",
+      "interpretation": "源文说明测量偏差与信号来源，保存限制和版本即可，无需重复成像操作。"
+    },
+    {
+      "id": "RBC-SINGLE-DI",
+      "source_id": "RED-CELL-OPT-PMC",
+      "locator": "Abstract / direct measured cell response",
+      "nearby_text": "Deformability index (DI) calculated",
+      "interpretation": "单红细胞实测响应生成形变指数，关联系统记录实际测量。"
+    },
+    {
+      "id": "RBC-SINGLE-TABLE",
+      "source_id": "RED-CELL-OPT-PMC",
+      "locator": "Results / Table 2, groups and deformability index",
+      "nearby_text": "RBC deformability indices",
+      "interpretation": "按临床来源分组汇总由实测派生的功能指标。组汇总与单细胞值保持区分。"
+    },
+    {
+      "id": "RBC-OUTPATIENT",
+      "source_id": "RED-CELL-EKT-PMC",
+      "locator": "Abstract / Methods, outpatient study design",
+      "nearby_text": "outpatient cross-sectional study",
+      "interpretation": "糖尿病人群及非糖尿病比较组。每个血样不能被看成一只红细胞。"
+    },
+    {
+      "id": "RBC-ELONGATION",
+      "source_id": "RED-CELL-EKT-PMC",
+      "locator": "Methods / Shear stress gradient ektacytometry, reported endpoint definitions",
+      "nearby_text": "maximum elongation index",
+      "interpretation": "伸长指数是从实际响应形成的群体指标。区分曲线和派生指标的含义。"
+    },
+    {
+      "id": "RBC-CURVE",
+      "source_id": "RED-CELL-EKT-PMC",
+      "locator": "Results / Figure 2, aggregate deformability curve label",
+      "nearby_text": "RBC deformability curves of mean elongation indices",
+      "interpretation": "实际样本响应可汇总为均值曲线，不能把曲线点分配为某一个细胞真实值。"
+    }
+  ]
+}

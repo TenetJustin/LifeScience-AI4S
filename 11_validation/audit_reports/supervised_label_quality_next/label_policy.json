@@ -1,0 +1,46 @@
+{
+  "base": "2bbf0e9ba65d545adc734f1064cc51f0829a7aea",
+  "policy_version": "12.03-0.1.0-draft",
+  "task_id": "12.03",
+  "scope": "non_sensitive_public_specifications_and_synthetic_metadata_only",
+  "inherits": ["11.02 specialist quality metrics", "12.09 observation leakage and exposure checks"],
+  "reference_roles": ["adjudicated_reference", "observed_reference"],
+  "training_only_roles": ["weak_proxy", "model_prediction"],
+  "groups": {
+    "clinical_segmentation": {
+      "annotation_unit": "versioned image instance, frame, coordinate reference and segment",
+      "subject_keys": ["image_instance", "frame", "coordinate_reference", "segment_id"],
+      "evidence": ["DICOM-SEG", "DICOM-SEGATTR", "DICOM-SEGMACRO"],
+      "split_dependency": "pseudo-identity patient/case and image series lineage for the declared task, with external site scope documented separately",
+      "label_boundary": "DICOM algorithm origin and geometry are required provenance; expert suitability, cohort and reviewer agreement are separate claims."
+    },
+    "ecological_map": {
+      "annotation_unit": "pinned map grid cell or documented area support, reference date and class legend",
+      "subject_keys": ["grid_cell", "spatial_support", "reference_date", "legend_version"],
+      "evidence": ["ESA-WC-PVR2"],
+      "split_dependency": "documented spatial blocks and acquisition/source lineage within the target year or defined temporal interval",
+      "label_boundary": "Publisher prediction map stands apart from independent interpretation or measurement. Compare matched spatial and temporal support, validated legend and authorized reference source."
+    },
+    "ecological_station_day": {
+      "annotation_unit": "station, date, measured variable and source edition",
+      "subject_keys": ["station_id", "date", "phenomenon", "source_edition"],
+      "evidence": ["NOAA-GHCND"],
+      "split_dependency": "station lineage and time windows aligned with the specified forecast or interpolation task",
+      "label_boundary": "Keep original value, measurement units, source and quality flags. Absence of a QA flag does not independently establish target accuracy."
+    },
+    "scientific_item_rubric": {
+      "annotation_unit": "versioned question/item and rubric tied to a documented source family",
+      "subject_keys": ["item_id", "question_version", "rubric_version", "source_family"],
+      "evidence": ["NIST-AI-RMF", "SKLEARN-GROUP-CV"],
+      "split_dependency": "preserve papers and revisions, template transformations, paraphrase and other comparable source lineage within one side of a split",
+      "label_boundary": "Document eligible reference answers and acceptance rubric, reviewer independence, ambiguities and adjudication. Model-generated answers alone are weak evidence."
+    }
+  },
+  "review_contract": {
+    "human_reference": "Make annotator protocol, qualifications and distinct first annotations auditable. Keep unresolved and discordant outcomes separate from any subsequent adjudicated label.",
+    "measurement_reference": "Document authoritative observation, measurement or annotation method, source validity and unit. Confirm noise and measurement suitability separately.",
+    "training_boundary": "Potential weak targets require a predeclared training-only strategy and permitted use. Unknown labels stay out of the supervised target set.",
+    "formal_test_boundary": "Require suitable independently defined label reference, a frozen test rubric and scope, audited observation and source separation, and evidence about model exposure. Unknown risk remains pending.",
+    "threshold_policy": "Predeclare eligible units, noise tolerance, agreement statistic, minimum per-stratum reference count and target metric from the intended task. No universal threshold or real-world agreement is inferred here."
+  }
+}

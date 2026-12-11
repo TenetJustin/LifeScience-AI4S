@@ -1,0 +1,143 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "capture_scope": "Authoritative source and research-method evidence only; no release of payload or formal type admission.",
+  "sources": [
+    {
+      "source_id": "APPLE-CRIMSON",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178324/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178324/",
+      "retrieved_at": "2026-12-10T18:35:37+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 293299,
+      "sha256": "c90b0ba852ca906212c018656bc0fb499a9e5dfcebc7d6567be41192ef011e59",
+      "extension": "html",
+      "edition": "Foods 12(9):1876, 2023, DOI 10.3390/foods12091876, PMC10178324",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "CEREAL-LABEL-STUDY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357527/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357527/",
+      "retrieved_at": "2026-12-10T18:36:49+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 205186,
+      "sha256": "6bc33078748fd184b815c173600b352021fb78264adf9f494e6ef8aa477b5003",
+      "extension": "html",
+      "edition": "Nutrients 16(16):2701, 2024, DOI 10.3390/nu16162701, PMC11357527",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "REVIEW-PROSPECTIVE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11230876/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11230876/",
+      "retrieved_at": "2026-12-10T18:36:49+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 173637,
+      "sha256": "171d37a626e0f5aedad4ff7f291897a582c19a403ca935dd37e9efb7c155406a",
+      "extension": "html",
+      "edition": "Journal of Epidemiology, DOI 10.2188/jea.je20230227, PMC11230876",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "REVIEW-RETROSPECTIVE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12657655/",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12657655/",
+      "retrieved_at": "2026-12-10T18:36:49+00:00",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195856,
+      "sha256": "9278a169a386484285d10a39a416f0dc71079d6b9d5c2d20cb95902131363736",
+      "extension": "html",
+      "edition": "Research Synthesis Methods, DOI 10.1017/rsm.2025.10025, PMC12657655",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "REVIEW-ORIGINAL-DIRECTORY",
+      "url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output/simulations_original_datasets",
+      "effective_url": "https://api.github.com/repos/isa-sp/SR_semi-automated_screening/contents/output/simulations_original_datasets",
+      "retrieved_at": "2026-12-10T18:37:57+00:00",
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1308823,
+      "sha256": "31fd0fadfa191c5aae9eaccb9ecc4eaaadf083ddce6dc8f60c0c44520bfdd888",
+      "extension": "json",
+      "edition": "Study-declared GitHub simulation output directory metadata snapshot",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "APPLE-SAMPLE-GROUP",
+      "source_id": "APPLE-CRIMSON",
+      "locator": "§2.1.1 Plant Material, harvest identity and fresh reference",
+      "nearby_text": "The fresh reference sample",
+      "verified_scope": "普通水果有共同采收来源及 fresh 参照，按照研究分组登记。"
+    },
+    {
+      "id": "APPLE-OBSERVATION-WINDOWS",
+      "source_id": "APPLE-CRIMSON",
+      "locator": "§2.1.1 Plant Material, intermediate group",
+      "nearby_text": "An intermediate evaluation of a representative sample set was carried out",
+      "verified_scope": "中间窗口为代表性子样组，与个体重复轨迹分开。"
+    },
+    {
+      "id": "APPLE-PUBLISHED-QUALITY",
+      "source_id": "APPLE-CRIMSON",
+      "locator": "§3.1 Table 1 caption",
+      "nearby_text": "Physical and chemical quality attributes of Crimson Crisp apples at harvest",
+      "verified_scope": "原结果表有采收基线及两个后续窗口的品质变量；不提取实际数值或操作条件。"
+    },
+    {
+      "id": "APPLE-SENSORY-SCOPE",
+      "source_id": "APPLE-CRIMSON",
+      "locator": "§2.1.1 Plant Material and §2.4 Sensory Analysis",
+      "nearby_text": "The comprehensive analysis (i.e., quality attributes, volatile and sensory analysis) of the fruits was performed",
+      "verified_scope": "感官属于末窗综合评价，不能补为完整的多窗感官轨迹。"
+    },
+    {
+      "id": "CEREAL-LABEL-OBSERVATION",
+      "source_id": "CEREAL-LABEL-STUDY",
+      "locator": "§2 Materials and Methods, market sampling and capture",
+      "nearby_text": "Each pack was photographed in its entirety and all the relevant data were then processed.",
+      "verified_scope": "真实产品包装在样本框内被观察，包装证据为产品级。"
+    },
+    {
+      "id": "CEREAL-COMPOSITION-ROLE",
+      "source_id": "CEREAL-LABEL-STUDY",
+      "locator": "§2.2 Nutri-Score and §2.3 EU Nutrient Profile Model",
+      "nearby_text": "from the nutritional values in the table of nutrition facts.",
+      "verified_scope": "属性来自包装营养声明，派生评分另证，不能充实测组成或储藏表现。"
+    },
+    {
+      "id": "REVIEW-PROSPECTIVE-HUMAN",
+      "source_id": "REVIEW-PROSPECTIVE",
+      "locator": "Methods, Conventional citation screening",
+      "nearby_text": "At least two independent reviewers assessed the relevance of each publication based on the title and abstract.",
+      "verified_scope": "既有前瞻研究使用人工文献判断；不抽取实际判断、程序或医学资料。"
+    },
+    {
+      "id": "REVIEW-PROSPECTIVE-ACCESS",
+      "source_id": "REVIEW-PROSPECTIVE",
+      "locator": "Availability of data and material",
+      "nearby_text": "available from the corresponding author upon reasonable request.",
+      "verified_scope": "研究数据请求机制有明示，实际单运行的逐事件记录未直接获取。"
+    },
+    {
+      "id": "REVIEW-SIMULATION-SOURCE",
+      "source_id": "REVIEW-RETROSPECTIVE",
+      "locator": "Data availability statement",
+      "nearby_text": "The code and data of our study are available at",
+      "verified_scope": "仅核对作者公开的研究归档链接，区分回顾模拟和实际人审记录。"
+    },
+    {
+      "id": "REVIEW-SIMULATION-FILE-LIST",
+      "source_id": "REVIEW-ORIGINAL-DIRECTORY",
+      "locator": "GitHub Contents API, output/simulations_original_datasets, path/type/sha",
+      "nearby_text": "output/simulations_original_datasets/",
+      "verified_scope": "出处公开目录列出真实文件元数据；未读取文件内容，未核实其中的事件顺序、回放标签或人工记录。"
+    }
+  ]
+}

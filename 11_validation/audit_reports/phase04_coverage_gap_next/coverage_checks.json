@@ -1,0 +1,231 @@
+{
+  "baseline": "8a3453d30487912f45d4e1ba0f68fdd4d4bcc3a0",
+  "master_task": "04.15",
+  "review_recommendation": "partial",
+  "scope": "目录、气候和地理元数据、指标时序、配对、谱系、再分析与评测参考",
+  "primary_sources": {
+    "CF-1.11": {
+      "title": "CF Climate and Forecast Metadata Conventions",
+      "version": "1.11 (2023-12-05)",
+      "official_url": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.11/cf-conventions.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:24:22+08:00",
+      "bytes": 825070,
+      "sha256": "93d0abfa2cd4cabac97e6c87a02369ba2dc1fe0bbab0544fb3ef6bb0ef56b080",
+      "locators": {
+        "file_sources": "id=\"description-of-file-contents\"",
+        "source_semantics": "The method of production of the original data",
+        "time": "id=\"time-coordinate\"",
+        "statistic": "id=\"cell-methods\"",
+        "features": "id=\"discrete-sampling-geometries\""
+      }
+    },
+    "ISO-GMD-20070417": {
+      "title": "ISO/TS 19139 geographic metadata XML implementation archived by OGC",
+      "version": "OGC schema archive path 20070417",
+      "official_url": "https://schemas.opengis.net/iso/19139/20070417/gmd/metadataEntity.xsd",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:24:22+08:00",
+      "bytes": 5877,
+      "sha256": "e780e56e534c58140df94625293f535827b966a662b01014802288c349f31a3a",
+      "locators": {
+        "identifier": "name=\"fileIdentifier\"",
+        "hierarchy": "name=\"parentIdentifier\"",
+        "dataset_uri": "name=\"dataSetURI\"",
+        "identification": "name=\"identificationInfo\"",
+        "distribution": "name=\"distributionInfo\""
+      }
+    },
+    "ISO-LINEAGE-20070417": {
+      "title": "ISO/TS 19139 geographic data quality and lineage XML implementation",
+      "version": "OGC schema archive path 20070417",
+      "official_url": "https://schemas.opengis.net/iso/19139/20070417/gmd/dataQuality.xsd",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:24:41+08:00",
+      "bytes": 30936,
+      "sha256": "a1c97293e7966bf67ad4635894a5479c3e3f7044ad6253d3e87b74b3c34739cb",
+      "locators": {
+        "lineage": "name=\"LI_Lineage\"",
+        "process_step": "name=\"processStep\"",
+        "source": "name=\"LI_Source\""
+      }
+    },
+    "SOSA-2017": {
+      "title": "W3C Semantic Sensor Network Ontology Recommendation",
+      "version": "2017-10-19",
+      "official_url": "https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:24:22+08:00",
+      "bytes": 673275,
+      "sha256": "f563c81c267c36d9a59a163c0a1cafcd75a0eedb5664e20a778fed8547fee31f",
+      "locators": {
+        "observation": "id=\"SOSAObservation\"",
+        "feature": "id=\"SOSAhasFeatureOfInterest\"",
+        "phenomenon_time": "id=\"SOSAphenomenonTime\"",
+        "result_time": "id=\"SOSAresultTime\""
+      }
+    },
+    "ERA5-CDS": {
+      "title": "Copernicus ERA5 hourly data on single levels",
+      "version": "live product catalogue snapshot",
+      "official_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:24:22+08:00",
+      "bytes": 433522,
+      "sha256": "6ecb5d7706634692014844bf5707e705da7106645ecf6c3fa79719ce433a4f19",
+      "locators": {
+        "assimilation": "called data assimilation",
+        "edition": "called ERA5T",
+        "uncertainty": "10-member ensemble"
+      }
+    }
+  },
+  "current_project_fields": {
+    "CORE": {
+      "path": "01_research/phase_07a/m1/dataset.schema.json",
+      "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+      "resolved_pointers": [
+        "/properties/research_context/properties/observation_unit",
+        "/properties/research_context/properties/temporal_scope",
+        "/properties/content/properties/origin_types",
+        "/properties/content/properties/generation_method",
+        "/properties/ai_uses/items/properties/role",
+        "/properties/ai_uses/items/properties/qualification",
+        "/properties/ai_uses/items/properties/context",
+        "/properties/distributions/items/properties"
+      ]
+    },
+    "REL": {
+      "path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+      "sha256": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+      "resolved_pointers": [
+        "/properties/subject",
+        "/properties/object",
+        "/properties/context",
+        "/properties/predicate",
+        "/properties/epistemic_type"
+      ]
+    },
+    "RUN": {
+      "path": "11_validation/audit_reports/run_bindings_next/run_bindings.schema.json",
+      "sha256": "35176bbd02d3eb099564dae10aa54a0ad5f635c114b138c51ead7148e9f2a9ae",
+      "resolved_pointers": [
+        "/properties/inputs/items/properties/asset/properties/release_id",
+        "/properties/inputs/items/properties/asset/properties/component_id",
+        "/properties/inputs/items/properties/asset/properties/sha256",
+        "/properties/inputs/items/properties/role"
+      ]
+    }
+  },
+  "targeted_followups": [
+    {
+      "id": "COVERAGE-01",
+      "old_gaps": [
+        "GAP-01"
+      ],
+      "model_mappings": [
+        "P04-MAP-01",
+        "P04-MAP-04",
+        "P04-MAP-05"
+      ],
+      "scientific_need": "将目录描述、实际发行和可取组件分开。",
+      "published_standard_support": "ISO/TS 19139 实现可以表达元数据标识、父标识、数据 URI、资源身份及分发。",
+      "project_current_support": "现有 M1 有发布、分发字段，候选运行绑定可要求确切发行版、组件和 SHA-256。",
+      "remaining_gap": "真实版本和字节的独立回执。只有目录或系列标识时不能确认分片身份或资格。",
+      "gap_kind": "scope_and_evidence",
+      "counterexample": "两个不同组件沿用同一目录 URI，字段本身不能确定被用于运行的分片。",
+      "sources": [
+        "ISO-GMD-20070417:identifier",
+        "ISO-GMD-20070417:hierarchy",
+        "ISO-GMD-20070417:dataset_uri",
+        "ISO-GMD-20070417:identification",
+        "ISO-GMD-20070417:distribution"
+      ]
+    },
+    {
+      "id": "COVERAGE-02",
+      "old_gaps": [
+        "GAP-02",
+        "GAP-03"
+      ],
+      "model_mappings": [
+        "P04-MAP-01",
+        "P04-MAP-02",
+        "P04-MAP-04"
+      ],
+      "scientific_need": "确认同单元且有时间空间依据的实际观测对。",
+      "published_standard_support": "CF 可表达坐标、观测几何与聚合方式，SOSA 区分现象适用时间、结果完成时间和观测对象。",
+      "project_current_support": "现有字典提供观测单元、时间范围与关系语境，P08-A 有配对负例规则。",
+      "remaining_gap": "通用字段中的观测单位和时段描述主要为字符串。把实际配对键、时间容差、粒度、基数和失败项放在适用剖面或逐对象测试记录。",
+      "gap_kind": "profile_and_pairing_validation",
+      "counterexample": "两分量记录同站、同结果时间，但一个按整时平均而另一个为即时读数。缺少同条件与同范围证明，不升级为同次观测配对。",
+      "sources": [
+        "CF-1.11:time",
+        "CF-1.11:statistic",
+        "CF-1.11:features",
+        "SOSA-2017:observation",
+        "SOSA-2017:feature",
+        "SOSA-2017:phenomenon_time",
+        "SOSA-2017:result_time"
+      ]
+    },
+    {
+      "id": "COVERAGE-03",
+      "old_gaps": [
+        "GAP-01",
+        "GAP-08"
+      ],
+      "model_mappings": [
+        "P04-MAP-05",
+        "P04-MAP-06",
+        "P04-MAP-08"
+      ],
+      "scientific_need": "将派生来源证明与实际运行输入、版本和文件绑定。",
+      "published_standard_support": "ISO 19139 谱系可以记录源与处理步骤，CF 的 source/history 可以描述来源与处理历史。",
+      "project_current_support": "M1 候选入口在结构化绑定时已要求具体发行、组件、哈希、运行和独立回执。主线既有复验成功。",
+      "remaining_gap": "异构来源记录的落库、原始输入哈希验证、实际运行印证和授权真实性仍依相应用途逐项检查。",
+      "gap_kind": "existing_engineering_coverage_real_evidence_pending",
+      "counterexample": "既有目录谱系和活动名称存在，但哈希匹配到另一文件或缺少独立输入回执，不能声称重跑一致。",
+      "sources": [
+        "ISO-LINEAGE-20070417:lineage",
+        "ISO-LINEAGE-20070417:process_step",
+        "ISO-LINEAGE-20070417:source",
+        "CF-1.11:file_sources",
+        "CF-1.11:source_semantics"
+      ]
+    },
+    {
+      "id": "COVERAGE-04",
+      "old_gaps": [
+        "GAP-04"
+      ],
+      "model_mappings": [
+        "P04-MAP-05",
+        "P04-MAP-06"
+      ],
+      "scientific_need": "分离数据生成机制、作为评测所扮演的角色及独立性。",
+      "published_standard_support": "CF 允许声明原始数据的生产方式。ERA5 官方说明指出再分析使用模型与观测同化并有版本及不确定性。文献在特定评价中可将它用作比较参考。",
+      "project_current_support": "已有字典将 origin_types、generation_method、用途 role 和证据等级分开。reference 与 ground_truth 是不同角色值。",
+      "remaining_gap": "当前所引字典字段可表达大类和文本方法。特定再分析、观测同化及评测角色间的组合约束需要在适用剖面和证据核验条件中按试点验证。",
+      "gap_kind": "scientific_semantics_and_acceptance",
+      "counterexample": "由 ERA5 训练且使用同类 ERA5 输出评估的模型，可以报告同一试验内的参照吻合。不能把 ERA5 产品直接作为独立的地面实测。",
+      "sources": [
+        "CF-1.11:source_semantics",
+        "ERA5-CDS:assimilation",
+        "ERA5-CDS:edition",
+        "ERA5-CDS:uncertainty"
+      ]
+    }
+  ],
+  "existing_run_binding_replay": {
+    "artifact": "../run_bindings_integration_next/verification.json",
+    "byte_for_byte_match": true,
+    "draft_cases_passed": 19,
+    "integrated_cases_passed": 23
+  },
+  "unmet": [
+    "本批只复核列明的专业规范与公开产品，其他科研范式和数据缺失率未作验收。",
+    "条件建议需在后续正式专业剖面和真实数据试点验证。",
+    "未取得任何数据载荷，无新增实际授权、类型准入或关卡决定。"
+  ]
+}

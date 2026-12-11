@@ -1,0 +1,350 @@
+{
+  "baseline": "0862b18b4792aef9af4f72a0e50bbc50625b33b9",
+  "master_task": "04.14",
+  "review_recommendation": "partial",
+  "mapping_state": "candidate_only",
+  "historical_prefix": {
+    "evidence_id": "GPT-PHASE04",
+    "sha256": "e0d13bc557843b679573b8635454eca9733f81c9e1965c985b18a34db819e846",
+    "bytes": 39997,
+    "inherited": "§7.3 已读的证据、上下文、溯源及置信语义",
+    "history_status": "prefix_ends_mid_table; full_matrix_and_tail_not_recovered"
+  },
+  "evidence_packages": {
+    "mm": {
+      "path": "phase04_multimodal_next/multimodal_evidence.json",
+      "sources_key": "sources"
+    },
+    "model": {
+      "path": "phase04_model_cards_next/model_evidence.json",
+      "sources_key": "sources"
+    },
+    "sim": {
+      "path": "phase04_scientific_simulation_next/simulation_evidence.json",
+      "sources_key": "sources"
+    },
+    "kg": {
+      "path": "phase04_knowledge_methods_next/knowledge_evidence.json",
+      "sources_key": "primary_sources"
+    },
+    "agent": {
+      "path": "phase04_agent_methods_next/evaluation_records.json",
+      "sources_key": "sources"
+    },
+    "bench": {
+      "path": "phase04_benchmark_next/benchmark_evidence.json",
+      "sources_key": "sources"
+    }
+  },
+  "new_public_metadata_receipts": [
+    {
+      "id": "mimic",
+      "version": "2.1.0",
+      "doi": "10.13026/4jqj-jw95",
+      "scope": "复查公开题录和资质/DUA 条件，未取文件。",
+      "http_status": 200,
+      "url": "https://physionet.org/content/mimic-cxr/2.1.0/",
+      "retrieved_at": "2026-12-11T01:14:15+08:00",
+      "bytes": 57676,
+      "sha256": "b9d63804fb161d0f6fc4d24e728395a0c885c9720c6e6f7b19cdb1cfbae7e524"
+    },
+    {
+      "id": "worldcover",
+      "version": "v200",
+      "doi": "10.5281/zenodo.7254221",
+      "scope": "复查发行 DOI，未取分片。",
+      "http_status": 200,
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "retrieved_at": "2026-12-11T01:14:15+08:00",
+      "bytes": 32112,
+      "sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276"
+    }
+  ],
+  "mappings": [
+    {
+      "mapping_id": "P04-MAP-01",
+      "model_or_framework": "BioViL · 医学影像",
+      "scientific_question": "报告中某一短语是否能在同次检查图像的有证位置定位？",
+      "ai_task": "静态跨模态匹配及局部定位",
+      "observation_unit": "检查级的一份报告和一幅或多幅图像，另有区域标签",
+      "minimum_data_needs": [
+        "影像和报告的固定版本",
+        "检查键、配对基数及区域参考来源"
+      ],
+      "independence_requirement": "按患者和检查分组，区分全局配对、区域标注及独立临床参照。",
+      "ineligible_claim": "整体图文命中不足以证明局部定位或临床独立性。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0340",
+          "role": "component",
+          "scope": "检查图文对是组合的一个组件，独立参考另证。"
+        },
+        {
+          "demand_id": "DREQ-0339",
+          "role": "component",
+          "scope": "区域标签需独立定位并验证语义。"
+        }
+      ],
+      "pilot_references": [
+        {
+          "case_id": "P08A-05",
+          "role": "metadata",
+          "scope": "实际复核资质限制，仅用于准备。"
+        }
+      ],
+      "evidence": [
+        "mm/BIOVIL/evaluation",
+        "mm/MIMIC-CXR/study",
+        "mm/MIMIC-CXR/access"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-02",
+      "model_or_framework": "BioViL-T · 医学影像",
+      "scientific_question": "既往情况如何帮助解释当前检查，缺历史时怎样判定？",
+      "ai_task": "历史条件下的对照、检索或报告生成",
+      "observation_unit": "同一患者的两个不同检查时点及当前图文关系",
+      "minimum_data_needs": [
+        "当前检查图文对",
+        "既往记录与时间顺序",
+        "缺失状态和变化参照"
+      ],
+      "independence_requirement": "排除病例组重叠和未来可见资料，不能以目录版本反推训练实际成员。",
+      "ineligible_claim": "不能把历史和当前图像视为同一瞬时配对。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0340",
+          "role": "temporal_extension",
+          "scope": "区分当前检查配对和可缺失的历史条件。"
+        }
+      ],
+      "pilot_references": [
+        {
+          "case_id": "P08A-05",
+          "role": "metadata",
+          "scope": "题录版本不证明论文使用同一发行件。"
+        }
+      ],
+      "evidence": [
+        "mm/BIOVILT/prior_reports",
+        "mm/BIOVILT/retrieval",
+        "mm/BIOVILT-CARD/data"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-03",
+      "model_or_framework": "BiomedCLIP · 开放科研图文",
+      "scientific_question": "给定科研图注能否检索对应图片？",
+      "ai_task": "跨模态检索、科研图片分类或视觉问答",
+      "observation_unit": "论文图片—图注配对，论文是上层分组",
+      "minimum_data_needs": [
+        "图片—图注关系",
+        "来源标识和版本",
+        "用途条款",
+        "训练与留出角色"
+      ],
+      "independence_requirement": "作者同源留出评测只按母资源及任务解释，训练具体成员未核验。",
+      "ineligible_claim": "论文配图不等于一次临床检查，普通图注无法替代结构化科学论断。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0338",
+          "role": "counterexample",
+          "scope": "论文配图与临床影像检查并非同类观测。"
+        },
+        {
+          "demand_id": "DREQ-0695",
+          "role": "counterexample",
+          "scope": "图注本身不证明已有可定位证据标注。"
+        }
+      ],
+      "pilot_references": [],
+      "evidence": [
+        "model/AUTHORS-V3/id=\"Sx2.SSx1.SSS0.Px1\"",
+        "model/AUTHORS-V3/id=\"Sx2.SSx2\"",
+        "model/MODEL-CARD/### Intended Use"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-04",
+      "model_or_framework": "TreeSatAI 模型对照 · 生态遥感",
+      "scientific_question": "同空间范围不同传感器能否帮助判定林分类型？",
+      "ai_task": "航空、雷达与光学的图块融合分类",
+      "observation_unit": "空间图块与标签参考年份",
+      "minimum_data_needs": [
+        "图块范围",
+        "传感器观测时间",
+        "空间关联关系",
+        "标签年份与来源"
+      ],
+      "independence_requirement": "核验地域及林分分组、年份和分辨率差异，分开保存概念和发行 DOI。",
+      "ineligible_claim": "空间对齐不证明同秒测量或同株，林分标签也不是作物状态数据。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0420",
+          "role": "analogy",
+          "scope": "借鉴时空配对，林分对象不自动落到作物状态。"
+        }
+      ],
+      "pilot_references": [
+        {
+          "case_id": "P08A-01",
+          "role": "analogy",
+          "scope": "试点要求的同株同事件与空间图块不同。"
+        }
+      ],
+      "evidence": [
+        "mm/TREES-PAPER/sample",
+        "mm/TREES-PAPER/timing",
+        "mm/TREES-VERSION/version_edges"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-05",
+      "model_or_framework": "GraphCast · 环境预测",
+      "scientific_question": "用什么初始状态和参考，才能量化指定时空的预测技能？",
+      "ai_task": "有提前期的时序预测与技能估计",
+      "observation_unit": "网格、变量、初始时刻及目标时刻对应的一次预测",
+      "minimum_data_needs": [
+        "初始化和参考版本",
+        "位置、变量及提前期",
+        "参考来源与训练关系"
+      ],
+      "independence_requirement": "ERA5 是被披露的同化参考，独立直接观测需要另外取得。",
+      "ineligible_claim": "同化参考不能直接作独立实测，预测得分不支持条件干预的因果结论。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0242",
+          "role": "analogy",
+          "scope": "借鉴时间对齐与来源区分，天气格点不自动纳入生态观测。"
+        },
+        {
+          "demand_id": "DREQ-0534",
+          "role": "counterexample",
+          "scope": "没有独立实测时不能视为达标。"
+        }
+      ],
+      "pilot_references": [
+        {
+          "case_id": "P08A-09",
+          "role": "analogy",
+          "scope": "用于区分地图预测、输入质量和独立验证。仅复查 WorldCover 发行版。"
+        }
+      ],
+      "evidence": [
+        "sim/GRAPHCAST/source_ground_truth",
+        "sim/GRAPHCAST/verify",
+        "sim/ERA5-PRODUCT/assimilation"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-06",
+      "model_or_framework": "NeuralGCM · 环境仿真",
+      "scientific_question": "给定外部条件时，过程模拟在哪个范围内稳定和可检验？",
+      "ai_task": "混合物理及机器学习模拟与条件情景比较",
+      "observation_unit": "版本化模拟配置、成员和输出区间",
+      "minimum_data_needs": [
+        "运行版本和边界条件",
+        "初态、对照与有效时窗",
+        "失败与成功成员及观察参照"
+      ],
+      "independence_requirement": "按运行目的和设置解释技能与稳定性，外推另需验证。",
+      "ineligible_claim": "模拟时间序列不能与现场观测合并为同种证据。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0242",
+          "role": "analogy",
+          "scope": "现场时序与情景模型结果应单独识别。"
+        },
+        {
+          "demand_id": "DREQ-0524",
+          "role": "analogy",
+          "scope": "可复用运行和对照结构，因果证据仍需核验。"
+        }
+      ],
+      "pilot_references": [
+        {
+          "case_id": "P08A-08",
+          "role": "analogy",
+          "scope": "用于准备模拟、估计和实测的负例。"
+        }
+      ],
+      "evidence": [
+        "sim/NEURALGCM/climate",
+        "sim/NEURALGCM/stability",
+        "sim/NEURALGCM/drift",
+        "sim/IPCC-AR6-WGI/projection"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-07",
+      "model_or_framework": "VERISCI / SciFact-Open · 文献推理",
+      "scientific_question": "某一材料在什么范围内支持、反驳或不足以判断指定陈述？",
+      "ai_task": "资料召回、原文定位及相对判断",
+      "observation_unit": "科研陈述与证据文本跨度的成对记录",
+      "minimum_data_needs": [
+        "版本化语料和陈述",
+        "原文位置、语境与关系方向",
+        "候选池及未标注状态"
+      ],
+      "independence_requirement": "检索遗漏、未标注与反驳各自保留。模型推断仍需要独立的证据复核。",
+      "ineligible_claim": "不能从书目关联自动生成已证科学事实。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0695",
+          "role": "component",
+          "scope": "可支持陈述及文本跨度标注。"
+        },
+        {
+          "demand_id": "DREQ-0698",
+          "role": "component",
+          "scope": "可支持断言—证据方向及语境的结构定义。"
+        }
+      ],
+      "pilot_references": [],
+      "evidence": [
+        "kg/SCIFACT/retrieve_and_locate",
+        "kg/SCIFACT/label",
+        "kg/SCIFACT-OPEN/pooling",
+        "kg/SCIFACT-OPEN/nei"
+      ]
+    },
+    {
+      "mapping_id": "P04-MAP-08",
+      "model_or_framework": "ScienceAgentBench / CORE-Bench · 科研程序评测",
+      "scientific_question": "生成的分析程序是否达到科学任务目标，且能否重跑？",
+      "ai_task": "程序成功评价与计算复现",
+      "observation_unit": "一个任务及来源项目组下的一次运行",
+      "minimum_data_needs": [
+        "任务、输入及工具版本",
+        "运行事件及输出",
+        "成功条件、对照和有效分母"
+      ],
+      "independence_requirement": "按源论文和项目组审查拆分及训练暴露。",
+      "ineligible_claim": "基准参考程序是评测组件，不直接成为科学观察或真实训练语料。",
+      "dreq_references": [
+        {
+          "demand_id": "DREQ-0550",
+          "role": "component",
+          "scope": "运行事件与可复查证据的粒度一致。"
+        },
+        {
+          "demand_id": "DREQ-0542",
+          "role": "component",
+          "scope": "可拟登记任务和参考，独立证据仍需单独审查。"
+        }
+      ],
+      "pilot_references": [],
+      "evidence": [
+        "agent/sab/S2.SS1",
+        "agent/sab/S2.SS3",
+        "bench/CORE/unit",
+        "bench/CORE/test_ci"
+      ]
+    }
+  ],
+  "outstanding": [
+    "跨专业代表性模型库需继续覆盖。",
+    "训练实际成员、实际评测独立性及真实试点仍未验收。",
+    "候选关系仅提供研究支持，无正式资产或类型准入。"
+  ]
+}

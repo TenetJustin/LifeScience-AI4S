@@ -1,0 +1,444 @@
+{
+  "baseline": "a7e434fe8f1184a7651a98f993ca2a2826a3c628",
+  "captured_at": "2026-12-11T07:48:32+08:00",
+  "redirects_followed": false,
+  "site_collection_or_file_body_requests": 0,
+  "sources": [
+    {
+      "id": "COMPONENT_PRODUCT",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/products/DP4.00067.001",
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP4.00067.001",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 21290,
+      "metadata_sha256": "a2ad9a3a0a0e2660bbbc9418489e19967ee16b781a700ac7d811e4389ca1ab14",
+      "observed": {
+        "productCode": "DP4.00067.001",
+        "productName": "Carbon dioxide flux",
+        "productStatus": "FUTURE",
+        "selected_frozen_releases": [],
+        "all_reported_release_count": 0,
+        "publisher_estimated_flux": true,
+        "publisher_identifies_bundle": true,
+        "publisher_says_no_standalone_download": true
+      }
+    },
+    {
+      "id": "BUNDLE_PRODUCT",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/products/DP4.00200.001",
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP4.00200.001",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 507017,
+      "metadata_sha256": "380fac686fafb2474cbb7d17edb4261f06e1d98f6b4f2f2d3648a87bb5c7a0ab",
+      "observed": {
+        "productCode": "DP4.00200.001",
+        "productName": "Bundled data products - eddy covariance",
+        "productStatus": "ACTIVE",
+        "selected_frozen_releases": [
+          {
+            "release": "RELEASE-2025",
+            "generationDate": "2025-01-29T00:07:30Z",
+            "productDoi": {
+              "generationDate": "2025-01-29T01:02:59Z",
+              "url": "https://doi.org/10.48443/r7zp-y487"
+            }
+          },
+          {
+            "release": "RELEASE-2026",
+            "generationDate": "2026-01-23T00:07:49Z",
+            "productDoi": {
+              "generationDate": "2026-01-23T01:10:15Z",
+              "url": "https://doi.org/10.48443/xymh-2v16"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACCESS_AND_PERMISSION_CHANGE",
+      "method": "GET",
+      "url": "https://www.neonscience.org/impact/observatory-blog/logins-required-and-data-licensing-updated",
+      "effective_url": "https://www.neonscience.org/impact/observatory-blog/logins-required-and-data-licensing-updated",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "61792",
+        "ETag": "\"1796943895\"",
+        "Last-Modified": "Thu, 10 Dec 2026 23:04:55 GMT",
+        "Location": null
+      },
+      "metadata_bytes": 61792,
+      "metadata_sha256": "f442cee1e96610e76f471dc9eccc4051b0eb3d977d5668fd5e07b5bfac7f887a",
+      "observed": {
+        "published_on_june_30_2026": true,
+        "sign_in_or_token_for_download": true,
+        "cc0_changes_to_cc_by_4": true
+      }
+    },
+    {
+      "id": "PRE_CHANGE_COPY_SCOPE",
+      "method": "GET",
+      "url": "https://www.neonscience.org/impact/observatory-blog/getting-started-what-new-users-should-know-about-neon-data",
+      "effective_url": "https://www.neonscience.org/impact/observatory-blog/getting-started-what-new-users-should-know-about-neon-data",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "74835",
+        "ETag": "\"1796946450\"",
+        "Last-Modified": "Thu, 10 Dec 2026 23:47:30 GMT",
+        "Location": null
+      },
+      "metadata_bytes": 74835,
+      "metadata_sha256": "306ebd629d2c510528d248e36891669c3617df651bb249fb6d8f9ff9596ad316",
+      "observed": {
+        "old_obtained_copies_retain_cc0": true,
+        "downloaded_copies_new_attribution": true
+      }
+    },
+    {
+      "id": "RELEASE_2025",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+      "effective_url": "https://data.neonscience.org/api/v0/releases/RELEASE-2025",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 41578,
+      "metadata_sha256": "9edd910b2ce6690eab0dae9e9d551bb94f9f3f4d9661fb05b591110b373609c1",
+      "observed": {
+        "release": "RELEASE-2025",
+        "generationDate": "2025-01-29T00:07:30Z",
+        "selected_products": [
+          {
+            "productCode": "DP4.00200.001",
+            "productName": "Bundled data products - eddy covariance",
+            "productDoi": "https://doi.org/10.48443/r7zp-y487"
+          }
+        ]
+      }
+    },
+    {
+      "id": "REGISTRY_2025",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48443/r7zp-y487",
+      "effective_url": "https://api.datacite.org/dois/10.48443/r7zp-y487",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "ETag": "W/\"a90357f74c7d582da911776b8b49f6ca\"",
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 51538,
+      "metadata_sha256": "a90357f74c7d582da911776b8b49f6cadd12d59cfa2f2e3a98e826eca3ccc8a8",
+      "observed": {
+        "doi": "10.48443/r7zp-y487",
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "Bundled data products - eddy covariance (DP4.00200.001)"
+          },
+          {
+            "lang": "en-US",
+            "title": "RELEASE-2025",
+            "titleType": "Subtitle"
+          }
+        ],
+        "version": "RELEASE-2025",
+        "dates": [
+          {
+            "date": "2016-12-01/2024-06-30",
+            "dateType": "Collected",
+            "dateInformation": "Date range covering data collection dates in this release"
+          },
+          {
+            "date": "2025-01-28",
+            "dateType": "Issued",
+            "dateInformation": "Date that this release was published"
+          }
+        ],
+        "rightsList": [
+          {
+            "lang": "en-US",
+            "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0 1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [],
+        "url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2025"
+      }
+    },
+    {
+      "id": "BUNDLE_PAGE_2025",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2025",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2025",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 28374,
+      "metadata_sha256": "129f75c4249badf5c89cdfa04c46033e07f39d33ff20d00df8275769b6d5bbb1",
+      "observed": {
+        "datasets": [
+          {
+            "@type": "Dataset",
+            "identifier": "https://doi.org/10.48443/r7zp-y487",
+            "name": "NEON (National Ecological Observatory Network) Bundled data products - eddy covariance (DP4.00200.001), RELEASE-2025",
+            "version": "RELEASE-2025",
+            "license": "https://spdx.org/licenses/CC-BY-4.0",
+            "url": "https://doi.org/10.48443/r7zp-y487"
+          }
+        ]
+      }
+    },
+    {
+      "id": "COMPONENT_PAGE_2025",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2025",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2025",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 28294,
+      "metadata_sha256": "3b98412b3a883d71118e9dc69c87b0ed9d2d57ecc5de619ae45bb0808c2e3ebc",
+      "observed": {
+        "datasets": [
+          {
+            "@type": "Dataset",
+            "identifier": "https://doi.org/10.48443/r7zp-y487",
+            "name": "NEON (National Ecological Observatory Network) Carbon dioxide flux (DP4.00067.001), RELEASE-2025",
+            "version": "RELEASE-2025",
+            "license": "https://spdx.org/licenses/CC-BY-4.0",
+            "url": "https://doi.org/10.48443/r7zp-y487"
+          }
+        ]
+      }
+    },
+    {
+      "id": "COMPONENT_HEAD_2025",
+      "method": "HEAD",
+      "url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2025",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2025",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "DOI_HEAD_2025",
+      "method": "HEAD",
+      "url": "https://doi.org/10.48443/r7zp-y487",
+      "effective_url": "https://doi.org/10.48443/r7zp-y487",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2025"
+      }
+    },
+    {
+      "id": "RELEASE_2026",
+      "method": "GET",
+      "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+      "effective_url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 55716,
+      "metadata_sha256": "686fd20e46c725657f93998125dc423b6888f3b4da34b047e25d27043f9334f0",
+      "observed": {
+        "release": "RELEASE-2026",
+        "generationDate": "2026-01-23T00:07:49Z",
+        "selected_products": [
+          {
+            "productCode": "DP4.00200.001",
+            "productName": "Bundled data products - eddy covariance",
+            "productDoi": "https://doi.org/10.48443/xymh-2v16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "REGISTRY_2026",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48443/xymh-2v16",
+      "effective_url": "https://api.datacite.org/dois/10.48443/xymh-2v16",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "ETag": "W/\"609be01c71f735c86217ad807688b35d\"",
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 51612,
+      "metadata_sha256": "609be01c71f735c86217ad807688b35dd83188d97c3e1b0ac6dc80aa58bc781a",
+      "observed": {
+        "doi": "10.48443/xymh-2v16",
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "Bundled data products - eddy covariance (DP4.00200.001)"
+          },
+          {
+            "lang": "en-US",
+            "title": "RELEASE-2026",
+            "titleType": "Subtitle"
+          }
+        ],
+        "version": "RELEASE-2026",
+        "dates": [
+          {
+            "date": "2016-12-01/2025-06-30",
+            "dateType": "Collected",
+            "dateInformation": "Date range covering data collection dates in this release"
+          },
+          {
+            "date": "2026-01-22",
+            "dateType": "Issued",
+            "dateInformation": "Date that this release was published"
+          }
+        ],
+        "rightsList": [
+          {
+            "lang": "en-US",
+            "rightsUri": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0 1.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "relatedIdentifiers": [],
+        "url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2026"
+      }
+    },
+    {
+      "id": "BUNDLE_PAGE_2026",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2026",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2026",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 28374,
+      "metadata_sha256": "cda3defa7fd155adb7aca551ccc1d85d9fe6a51a62dbafebf2c9716da1dd6f73",
+      "observed": {
+        "datasets": [
+          {
+            "@type": "Dataset",
+            "identifier": "https://doi.org/10.48443/xymh-2v16",
+            "name": "NEON (National Ecological Observatory Network) Bundled data products - eddy covariance (DP4.00200.001), RELEASE-2026",
+            "version": "RELEASE-2026",
+            "license": "https://spdx.org/licenses/CC-BY-4.0",
+            "url": "https://doi.org/10.48443/xymh-2v16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "COMPONENT_PAGE_2026",
+      "method": "GET",
+      "url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2026",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2026",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_bytes": 28294,
+      "metadata_sha256": "2670d68f4db194662a3185cbb0213afc56ab668f6042246d2274026f3d50d34e",
+      "observed": {
+        "datasets": [
+          {
+            "@type": "Dataset",
+            "identifier": "https://doi.org/10.48443/xymh-2v16",
+            "name": "NEON (National Ecological Observatory Network) Carbon dioxide flux (DP4.00067.001), RELEASE-2026",
+            "version": "RELEASE-2026",
+            "license": "https://spdx.org/licenses/CC-BY-4.0",
+            "url": "https://doi.org/10.48443/xymh-2v16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "COMPONENT_HEAD_2026",
+      "method": "HEAD",
+      "url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2026",
+      "effective_url": "https://data.neonscience.org/data-products/DP4.00067.001/RELEASE-2026",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "DOI_HEAD_2026",
+      "method": "HEAD",
+      "url": "https://doi.org/10.48443/xymh-2v16",
+      "effective_url": "https://doi.org/10.48443/xymh-2v16",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": "https://data.neonscience.org/data-products/DP4.00200.001/RELEASE-2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "baseline": "d05e2d69328a0627fbbcd667012827f329df6fb9",
+  "research_payload_requests": 0,
+  "form_submissions": 0,
+  "sources": [
+    {
+      "id": "BIOTIME_PROJECT",
+      "method": "GET",
+      "url": "https://biotime.st-andrews.ac.uk/",
+      "retrieved_utc": "2026-12-10T19:38:49.886328+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "metadata_bytes": 6787,
+      "metadata_sha256": "f6a1a23a089f368eda3e7d625ee5d83d92dc01bb4989d1d2ca3b351f80f3b10c",
+      "observed": {
+        "anchors": [
+          "Global database of assemblage time series",
+          "BioTIME 2.0",
+          "10.1111/geb.70003"
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_TERMS",
+      "method": "GET",
+      "url": "https://biotime.st-andrews.ac.uk/usageGuidelines.php",
+      "retrieved_utc": "2026-12-10T19:38:49.887168+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "metadata_bytes": 11371,
+      "metadata_sha256": "f54543ebe25a006b69ca6f2e764fe032ebafcfdb9e842b898923408da68eb2c5",
+      "observed": {
+        "anchors": [
+          "Cite our database as well as the relevant citations for the individual studies you use",
+          "you will find the licences for each study in the metadata table",
+          "Each individual study is associated with a specific Open Data or Creative Commons licences"
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_CRAN",
+      "method": "GET",
+      "url": "https://cran.r-project.org/web/packages/BioTIMEr/index.html",
+      "retrieved_utc": "2026-12-10T19:38:49.887818+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11753",
+        "ETag": "\"2de9-66221e84deda3\""
+      },
+      "metadata_bytes": 11753,
+      "metadata_sha256": "75ba1a7e2b3c51724dcc4bf64b200d1c53ff6f9929d54a098c4a7d2a3000bc09",
+      "observed": {
+        "anchors": [
+          "BioTIMEr",
+          "Version: 0.3.2",
+          "DOI: 10.32614/CRAN.package.BioTIMEr",
+          "License: MIT + file LICENSE",
+          "It also includes a sample subset of both the query and meta data"
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15222193/versions",
+      "retrieved_utc": "2026-12-10T19:38:49.888338+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "18520"
+      },
+      "metadata_bytes": 18520,
+      "metadata_sha256": "3b1aa7a4d5f4c66b32c49ba285dbb3e140d2364bc0d3e7aa70f0d9ab3f377ec8",
+      "observed": {
+        "releases": [
+          {
+            "title": "BioTIME 2.0: expanding and improving a database of biodiversity time series",
+            "doi": "10.5281/zenodo.15222193",
+            "concept": "10.5281/zenodo.10932823",
+            "metadata_version": null,
+            "internal_revision": 4,
+            "issued": "2025-04-15",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "BIB_biotime_v2_15April25.csv.txt",
+                "bytes": 635957,
+                "repository_md5": "md5:d20cc51252bc18309ed0e82b711d131b",
+                "url": "https://zenodo.org/api/records/15222193/files/BIB_biotime_v2_15April25.csv.txt/content"
+              },
+              {
+                "name": "biotime_v2_metadata_15April25.csv",
+                "bytes": 2545416,
+                "repository_md5": "md5:3daed71ed554888309f9f2443a847bea",
+                "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_metadata_15April25.csv/content"
+              },
+              {
+                "name": "references_biotime_v2_15April25.csv",
+                "bytes": 647723,
+                "repository_md5": "md5:3c963064177e4369ccb730cee536651e",
+                "url": "https://zenodo.org/api/records/15222193/files/references_biotime_v2_15April25.csv/content"
+              },
+              {
+                "name": "biotime_v2_query_15April25.rds",
+                "bytes": 173851491,
+                "repository_md5": "md5:2fed9f6c8028d4c44d80769c594be056",
+                "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_query_15April25.rds/content"
+              },
+              {
+                "name": "biotime_v2_sql_15April25.sql",
+                "bytes": 1183809389,
+                "repository_md5": "md5:2d46a6aa3edd9e42aa57ab980f42f9bb",
+                "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_sql_15April25.sql/content"
+              }
+            ]
+          },
+          {
+            "title": "BioTIME 2.0: expanding and improving a database of biodiversity time series",
+            "doi": "10.5281/zenodo.14514183",
+            "concept": "10.5281/zenodo.10932823",
+            "metadata_version": null,
+            "internal_revision": 4,
+            "issued": "2024-12-18",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "bioTIME2_meta_18_12_2024.csv",
+                "bytes": 2581921,
+                "repository_md5": "md5:31474eb3f46ba1d97e7416ab4dd1260d",
+                "url": "https://zenodo.org/api/records/14514183/files/bioTIME2_meta_18_12_2024.csv/content"
+              },
+              {
+                "name": "global_query_public.rds",
+                "bytes": 199690878,
+                "repository_md5": "md5:5f82b52ff97c320d1c2eddd876d76595",
+                "url": "https://zenodo.org/api/records/14514183/files/global_query_public.rds/content"
+              },
+              {
+                "name": "biotime2_18_12_2024.sql",
+                "bytes": 1173839022,
+                "repository_md5": "md5:d0d5db210a50e663bab87c00cd79b60c",
+                "url": "https://zenodo.org/api/records/14514183/files/biotime2_18_12_2024.sql/content"
+              },
+              {
+                "name": "BT2_citations_public.csv",
+                "bytes": 937108,
+                "repository_md5": "md5:2d6ed92439c05d5ee44688339eaf4108",
+                "url": "https://zenodo.org/api/records/14514183/files/BT2_citations_public.csv/content"
+              }
+            ]
+          },
+          {
+            "title": "BioTIME 2.0: expanding and improving a database of biodiversity time series",
+            "doi": "10.5281/zenodo.14513937",
+            "concept": "10.5281/zenodo.10932823",
+            "metadata_version": null,
+            "internal_revision": 4,
+            "issued": "2024-12-18",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "bioTIME2_meta_18_12_2024.csv",
+                "bytes": 2581921,
+                "repository_md5": "md5:31474eb3f46ba1d97e7416ab4dd1260d",
+                "url": "https://zenodo.org/api/records/14513937/files/bioTIME2_meta_18_12_2024.csv/content"
+              },
+              {
+                "name": "global_query_public.rds",
+                "bytes": 199690878,
+                "repository_md5": "md5:5f82b52ff97c320d1c2eddd876d76595",
+                "url": "https://zenodo.org/api/records/14513937/files/global_query_public.rds/content"
+              },
+              {
+                "name": "BT2_citations.csv",
+                "bytes": 957221,
+                "repository_md5": "md5:fc6d2a1adab3c692e3a095cae83908e5",
+                "url": "https://zenodo.org/api/records/14513937/files/BT2_citations.csv/content"
+              },
+              {
+                "name": "biotime2_18_12_2024.sql",
+                "bytes": 1173839022,
+                "repository_md5": "md5:d0d5db210a50e663bab87c00cd79b60c",
+                "url": "https://zenodo.org/api/records/14513937/files/biotime2_18_12_2024.sql/content"
+              }
+            ]
+          },
+          {
+            "title": "BioTIME 2.0: expanding and improving a database of biodiversity time series",
+            "doi": "10.5281/zenodo.10932824",
+            "concept": "10.5281/zenodo.10932823",
+            "metadata_version": null,
+            "internal_revision": 6,
+            "issued": "2024-04-05",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "metadataBTv2_April_2024.csv",
+                "bytes": 2455524,
+                "repository_md5": "md5:ddc5eb6110953f6083267e30b068b6bd",
+                "url": "https://zenodo.org/api/records/10932824/files/metadataBTv2_April_2024.csv/content"
+              },
+              {
+                "name": "BTv2_April_2024.sql",
+                "bytes": 1341692351,
+                "repository_md5": "md5:77e81a92e3f5d18c3ab1863fd391235e",
+                "url": "https://zenodo.org/api/records/10932824/files/BTv2_April_2024.sql/content"
+              },
+              {
+                "name": "queryBTv2_April_2024.rds",
+                "bytes": 197609374,
+                "repository_md5": "md5:ce990ec109390bc8ad216d899706418b",
+                "url": "https://zenodo.org/api/records/10932824/files/queryBTv2_April_2024.rds/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.10932823",
+      "retrieved_utc": "2026-12-10T19:38:49.889306+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"2b630be88dd9d47153849c23584b1cc3\""
+      },
+      "metadata_bytes": 6946,
+      "metadata_sha256": "2b630be88dd9d47153849c23584b1cc34345ef9c2f60c306b08817eb8fed63c5",
+      "observed": {
+        "doi": "10.5281/zenodo.10932823",
+        "version": null,
+        "dates": [
+          {
+            "date": "2025-04-15",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.10932824",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.14513937",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.14514183",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15222193",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1111/geb.70003",
+      "retrieved_utc": "2026-12-10T19:38:49.889848+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 162745,
+      "metadata_sha256": "7ce02d0a5728ecc214843ddd69dd4e01b14718cf8064fd3e0089872f77daaea4",
+      "observed": {
+        "DOI": "10.1111/geb.70003",
+        "title": [
+          "BioTIME 2.0: Expanding and Improving a Database of Biodiversity Time Series"
+        ],
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              14
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              5
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  5,
+                  14
+                ]
+              ],
+              "date-time": "2025-05-14T00:00:00Z",
+              "timestamp": 1747180800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 13,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "relation": {}
+      }
+    },
+    {
+      "id": "BIOTIME_PUBLISHER",
+      "method": "GET",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/geb.70003",
+      "retrieved_utc": "2026-12-10T19:38:49.890897+00:00",
+      "status": 403
+    },
+    {
+      "id": "BIOTIME_CSV_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_metadata_15April25.csv/content",
+      "retrieved_utc": "2026-12-10T19:38:49.900000+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "2545416"
+      }
+    },
+    {
+      "id": "BIOTIME_SQL_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_sql_15April25.sql/content",
+      "retrieved_utc": "2026-12-10T19:38:50.089260+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "1183809389"
+      }
+    },
+    {
+      "id": "DOPI_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15224385/versions",
+      "retrieved_utc": "2026-12-10T19:38:50.264302+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "35631"
+      },
+      "metadata_bytes": 35631,
+      "metadata_sha256": "7b1c6874567731825a8993f28b91c88d48924e22629c624a5257487be1b6c6e0",
+      "observed": {
+        "releases": [
+          {
+            "title": "DoPI The Database of Pollinator Interactions",
+            "doi": "10.5281/zenodo.22876365",
+            "concept": "10.5281/zenodo.15224384",
+            "metadata_version": "2.0",
+            "internal_revision": 5,
+            "issued": "2026-09-21",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "DoPI_dataset_2.0.csv",
+                "bytes": 384896230,
+                "repository_md5": "md5:d1c76fc0fd4df6a6828550c5866e4af1",
+                "url": "https://zenodo.org/api/records/22876365/files/DoPI_dataset_2.0.csv/content"
+              },
+              {
+                "name": "README.md",
+                "bytes": 20002,
+                "repository_md5": "md5:cf464d2de88a5dea02171be54f9c656e",
+                "url": "https://zenodo.org/api/records/22876365/files/README.md/content"
+              }
+            ]
+          },
+          {
+            "title": "The Database of Pollinator Interactions (DoPI) Dataset",
+            "doi": "10.5281/zenodo.15224385",
+            "concept": "10.5281/zenodo.15224384",
+            "metadata_version": "1.0",
+            "internal_revision": 7,
+            "issued": "2025-04-15",
+            "license": "cc-by-4.0",
+            "access": "open",
+            "files": [
+              {
+                "name": "ecy3801-sup-0001-data_s1(3).zip",
+                "bytes": 3081947,
+                "repository_md5": "md5:e212685376b28a8f0d2118cbaff567ff",
+                "url": "https://zenodo.org/api/records/15224385/files/ecy3801-sup-0001-data_s1(3).zip/content"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOPI_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15224384",
+      "retrieved_utc": "2026-12-10T19:38:50.356094+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"0c7e16e56ef0dc7384e39f28a6813f49\""
+      },
+      "metadata_bytes": 32787,
+      "metadata_sha256": "0c7e16e56ef0dc7384e39f28a6813f49c2448a673bf1f6b517f889a1034bc4c5",
+      "observed": {
+        "doi": "10.5281/zenodo.15224384",
+        "version": "2.0",
+        "dates": [
+          {
+            "date": "2026-09-21",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2019",
+            "dateType": "Available"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsMetadataFor",
+            "relatedIdentifier": "10.1002/ecy.3801",
+            "resourceTypeGeneral": "Text",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.15224385",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.22876365",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOPI_ARTICLE",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1002/ecy.3801",
+      "retrieved_utc": "2026-12-10T19:38:50.658250+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "metadata_bytes": 6289,
+      "metadata_sha256": "f1d09bb9fe154f7708a82c81a9f7c40bfcad0d57baa9d4b971fdac8e8caeec7c",
+      "observed": {
+        "DOI": "10.1002/ecy.3801",
+        "title": [
+          "DoPI: The Database of Pollinator Interactions"
+        ],
+        "type": "journal-article",
+        "published-online": {
+          "date-parts": [
+            [
+              2022,
+              8,
+              29
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              11
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  8,
+                  29
+                ]
+              ],
+              "date-time": "2022-08-29T00:00:00Z",
+              "timestamp": 1661731200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "relation": {}
+      }
+    },
+    {
+      "id": "DOPI_PUBLISHER",
+      "method": "GET",
+      "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3801",
+      "retrieved_utc": "2026-12-10T19:38:50.747759+00:00",
+      "status": 403
+    },
+    {
+      "id": "DOPI_ZIP_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/15224385/files/ecy3801-sup-0001-data_s1(3).zip/content",
+      "retrieved_utc": "2026-12-10T19:38:50.755839+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "3081947"
+      }
+    },
+    {
+      "id": "BIOTIME_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15222193",
+      "retrieved_utc": "2026-12-10T19:38:50.808477+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "5577",
+        "ETag": "\"4\""
+      },
+      "metadata_bytes": 5577,
+      "metadata_sha256": "024af8c26c8042e1ab994c244a1da44245718039b2c41b4ed1a668bddf00576b",
+      "observed": {
+        "title": "BioTIME 2.0: expanding and improving a database of biodiversity time series",
+        "doi": "10.5281/zenodo.15222193",
+        "concept": "10.5281/zenodo.10932823",
+        "metadata_version": null,
+        "internal_revision": 4,
+        "issued": "2025-04-15",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "files": [
+          {
+            "name": "BIB_biotime_v2_15April25.csv.txt",
+            "bytes": 635957,
+            "repository_md5": "md5:d20cc51252bc18309ed0e82b711d131b",
+            "url": "https://zenodo.org/api/records/15222193/files/BIB_biotime_v2_15April25.csv.txt/content"
+          },
+          {
+            "name": "biotime_v2_metadata_15April25.csv",
+            "bytes": 2545416,
+            "repository_md5": "md5:3daed71ed554888309f9f2443a847bea",
+            "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_metadata_15April25.csv/content"
+          },
+          {
+            "name": "references_biotime_v2_15April25.csv",
+            "bytes": 647723,
+            "repository_md5": "md5:3c963064177e4369ccb730cee536651e",
+            "url": "https://zenodo.org/api/records/15222193/files/references_biotime_v2_15April25.csv/content"
+          },
+          {
+            "name": "biotime_v2_query_15April25.rds",
+            "bytes": 173851491,
+            "repository_md5": "md5:2fed9f6c8028d4c44d80769c594be056",
+            "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_query_15April25.rds/content"
+          },
+          {
+            "name": "biotime_v2_sql_15April25.sql",
+            "bytes": 1183809389,
+            "repository_md5": "md5:2d46a6aa3edd9e42aa57ab980f42f9bb",
+            "url": "https://zenodo.org/api/records/15222193/files/biotime_v2_sql_15April25.sql/content"
+          }
+        ],
+        "description_anchors": [
+          "abundance estimates for species in sample events of ecological assemblages through time",
+          "second version of the BioTIME database",
+          "SQL file of the database",
+          "RDS file of the query combining raw data with species names",
+          "csv file for metadata information",
+          "csv file of citations",
+          "text file of BIB text citations",
+          "R package (BioTIMEr)"
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_NATIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15222193",
+      "retrieved_utc": "2026-12-10T19:38:50.809302+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "75935"
+      },
+      "metadata_bytes": 75935,
+      "metadata_sha256": "189509cbfae7aed8ec0f7fa579ff137d5917dc73e7dc60685372b356f031a91e",
+      "observed": {
+        "label": "Published April 15, 2025 | Version v4",
+        "version_label": "v4"
+      }
+    },
+    {
+      "id": "BIOTIME_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+      "retrieved_utc": "2026-12-10T19:38:50.847884+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"32c6fd1fea1e868e6989a19a661be9d2\""
+      },
+      "metadata_bytes": 6352,
+      "metadata_sha256": "32c6fd1fea1e868e6989a19a661be9d28466ef652db786956de5cdd0650715f4",
+      "observed": {
+        "doi": "10.5281/zenodo.15222193",
+        "version": null,
+        "dates": [
+          {
+            "date": "2025-04-15",
+            "dateType": "Issued"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.10932823",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOPI1_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/15224385",
+      "retrieved_utc": "2026-12-10T19:38:50.948108+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "14202",
+        "ETag": "\"7\""
+      },
+      "metadata_bytes": 14202,
+      "metadata_sha256": "949d80f0c42d42d889533fb5ef1b9b244957eb974e3c3e11a5f25794c0a1f516",
+      "observed": {
+        "title": "The Database of Pollinator Interactions (DoPI) Dataset",
+        "doi": "10.5281/zenodo.15224385",
+        "concept": "10.5281/zenodo.15224384",
+        "metadata_version": "1.0",
+        "internal_revision": 7,
+        "issued": "2025-04-15",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "files": [
+          {
+            "name": "ecy3801-sup-0001-data_s1(3).zip",
+            "bytes": 3081947,
+            "repository_md5": "md5:e212685376b28a8f0d2118cbaff567ff",
+            "url": "https://zenodo.org/api/records/15224385/files/ecy3801-sup-0001-data_s1(3).zip/content"
+          }
+        ],
+        "description_anchors": [
+          "Both direct observations and inferred observations via pollen analysis",
+          "strength of evidence that the floral visitor was a pollinator (rather than a flower visitor)",
+          "Each record in the database is associated with a source publication"
+        ]
+      }
+    },
+    {
+      "id": "DOPI1_NATIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/records/15224385",
+      "retrieved_utc": "2026-12-10T19:38:50.949203+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "148758"
+      },
+      "metadata_bytes": 148758,
+      "metadata_sha256": "64c4a93ea4ece44e0d8333aa402e71285a0aa19c8311ff423634316a790beb13",
+      "observed": {
+        "label": "Published April 15, 2025 | Version 1.0",
+        "version_label": "1.0"
+      }
+    },
+    {
+      "id": "DOPI1_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+      "retrieved_utc": "2026-12-10T19:38:51.011355+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"17ab2cb29ac5ed1daf274ee660994bd8\""
+      },
+      "metadata_bytes": 24328,
+      "metadata_sha256": "17ab2cb29ac5ed1daf274ee660994bd853c5942261d5bc335b2f9155ced621a1",
+      "observed": {
+        "doi": "10.5281/zenodo.15224385",
+        "version": "1.0",
+        "dates": [
+          {
+            "date": "2025-04-15",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2019",
+            "dateType": "Available"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsMetadataFor",
+            "relatedIdentifier": "10.1002/ecy.3801",
+            "resourceTypeGeneral": "Text",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.15224384",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOPI2_ARCHIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/22876365",
+      "retrieved_utc": "2026-12-10T19:38:51.037654+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "21290",
+        "ETag": "\"5\""
+      },
+      "metadata_bytes": 21290,
+      "metadata_sha256": "b2e854fa85ba39f932589b3f1502e5a6c072545c66c5cad9288901421db8cc24",
+      "observed": {
+        "title": "DoPI The Database of Pollinator Interactions",
+        "doi": "10.5281/zenodo.22876365",
+        "concept": "10.5281/zenodo.15224384",
+        "metadata_version": "2.0",
+        "internal_revision": 5,
+        "issued": "2026-09-21",
+        "license": "cc-by-4.0",
+        "access": "open",
+        "files": [
+          {
+            "name": "DoPI_dataset_2.0.csv",
+            "bytes": 384896230,
+            "repository_md5": "md5:d1c76fc0fd4df6a6828550c5866e4af1",
+            "url": "https://zenodo.org/api/records/22876365/files/DoPI_dataset_2.0.csv/content"
+          },
+          {
+            "name": "README.md",
+            "bytes": 20002,
+            "repository_md5": "md5:cf464d2de88a5dea02171be54f9c656e",
+            "url": "https://zenodo.org/api/records/22876365/files/README.md/content"
+          }
+        ],
+        "description_anchors": []
+      }
+    },
+    {
+      "id": "DOPI2_NATIVE",
+      "method": "GET",
+      "url": "https://zenodo.org/records/22876365",
+      "retrieved_utc": "2026-12-10T19:38:51.102370+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "193360"
+      },
+      "metadata_bytes": 193360,
+      "metadata_sha256": "05d1dd98b75eb4e8e4349f9a57627855934fe011ba7fd33e38f31dc8daabe664",
+      "observed": {
+        "label": "Published September 21, 2026 | Version 2.0",
+        "version_label": "2.0"
+      }
+    },
+    {
+      "id": "DOPI2_DOI",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22876365",
+      "retrieved_utc": "2026-12-10T19:38:51.141557+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": "W/\"2023bac97d019d7a417f8bb59802074d\""
+      },
+      "metadata_bytes": 32819,
+      "metadata_sha256": "2023bac97d019d7a417f8bb59802074d7ae015812e633394f63a916a90c74332",
+      "observed": {
+        "doi": "10.5281/zenodo.22876365",
+        "version": "2.0",
+        "dates": [
+          {
+            "date": "2026-09-21",
+            "dateType": "Issued"
+          },
+          {
+            "date": "2019",
+            "dateType": "Available"
+          }
+        ],
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsMetadataFor",
+            "relatedIdentifier": "10.1002/ecy.3801",
+            "resourceTypeGeneral": "Text",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.15224384",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "BIOTIME_PRIOR_10932824",
+      "method": "GET",
+      "url": "https://zenodo.org/records/10932824",
+      "retrieved_utc": "2026-12-10T19:38:51.274718+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "64702"
+      },
+      "metadata_bytes": 64702,
+      "metadata_sha256": "9eef3d442f475a8965c092fbf38e314c1432a94018ea27b2380515a80e5d86fe",
+      "observed": {
+        "label": "Published April 5, 2024 | Version v1",
+        "version_label": "v1"
+      }
+    },
+    {
+      "id": "BIOTIME_PRIOR_14513937",
+      "method": "GET",
+      "url": "https://zenodo.org/records/14513937",
+      "retrieved_utc": "2026-12-10T19:38:51.491968+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "67255"
+      },
+      "metadata_bytes": 67255,
+      "metadata_sha256": "9e9e5f246b0a6cfef87c1e9d3cc022685bd0690a5e71d161f233859e7b118599",
+      "observed": {
+        "label": "Published December 18, 2024 | Version v2",
+        "version_label": "v2"
+      }
+    },
+    {
+      "id": "BIOTIME_PRIOR_14514183",
+      "method": "GET",
+      "url": "https://zenodo.org/records/14514183",
+      "retrieved_utc": "2026-12-10T19:38:51.520345+00:00",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "67384"
+      },
+      "metadata_bytes": 67384,
+      "metadata_sha256": "888487b198feae8978fa25b2d5550d44480c431c67ea4a533dfe639f5d47d016",
+      "observed": {
+        "label": "Published December 18, 2024 | Version v3",
+        "version_label": "v3"
+      }
+    }
+  ]
+}

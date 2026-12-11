@@ -1,0 +1,76 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "sources": [
+    {
+      "id": "WOODY_LEAF_SHAPE_2024_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.1093/jpe/rtae091",
+      "retrieved_utc": "2026-12-10T23:56:17.252135+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1093/jpe/rtae091",
+      "content_type": "application/json",
+      "bytes": 34391,
+      "sha256": "2b8152a003fe59e52d5aff33c71e2100b203c09619d51d3cd0b9c1509787cf58",
+      "locator": "Journal of Plant Ecology 正式 DOI、卷期与原摘要的标本来源及叶形统计对象",
+      "anchors": [
+        "leaf morphology",
+        "specimen data from the iDigBio and GBIF databases",
+        "inter- and intra-individual variability of traits"
+      ],
+      "observed": {
+        "doi": "10.1093/jpe/rtae091",
+        "online": "2024-09-22",
+        "print_issue": "2024-12-01",
+        "volume": "17",
+        "issue": "6",
+        "observed_role": "organ_shape_metrics_from_specimen_records",
+        "same_organ_repeated_development_verified": false
+      }
+    },
+    {
+      "id": "HERBARIUM_FIELD_FLOWERING_2015_REGISTRY",
+      "requested_url": "https://api.crossref.org/works/10.3732/ajb.1500237",
+      "retrieved_utc": "2026-12-10T23:56:17.253594+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.3732/ajb.1500237",
+      "content_type": "application/json",
+      "bytes": 9779,
+      "sha256": "75ed62d4bcb423aada6047396e26a7e1aa8589a33d686eb38feb5e2bcc970769",
+      "locator": "American Journal of Botany 正式 DOI、卷期及与现场记录比较的作者原摘要",
+      "anchors": [
+        "compared flowering phenology determined from field observations",
+        "herbarium collections"
+      ],
+      "observed": {
+        "doi": "10.3732/ajb.1500237",
+        "online": "2015-10-08",
+        "print_issue": "2015-10",
+        "volume": "102",
+        "issue": "10",
+        "observed_role": "flowering_phenology_comparison_from_archives_and_field_series",
+        "paired_same_individual_series_verified": false
+      }
+    }
+  ],
+  "blocked_access": [
+    {
+      "id": "WOODY_LEAF_SHAPE_2024_PUBLISHER",
+      "requested_url": "https://doi.org/10.1093/jpe/rtae091",
+      "retrieved_utc": "2026-12-10T23:56:17.253018+00:00",
+      "http_status": 403,
+      "effective_url": "https://academic.oup.com/jpe/article/doi/10.1093/jpe/rtae091/7764040",
+      "error": "HTTP Error 403: Forbidden",
+      "fallback_id": "WOODY_LEAF_SHAPE_2024_REGISTRY"
+    },
+    {
+      "id": "HERBARIUM_FIELD_FLOWERING_2015_PUBLISHER",
+      "requested_url": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.1500237",
+      "retrieved_utc": "2026-12-10T23:56:17.253997+00:00",
+      "http_status": 403,
+      "effective_url": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.1500237",
+      "error": "HTTP Error 403: Forbidden",
+      "fallback_id": "HERBARIUM_FIELD_FLOWERING_2015_REGISTRY"
+    }
+  ],
+  "asset_payloads_fetched": 0,
+  "scope": "原作者摘要和正式题录小范围取证。仅提取自然叶形、开花物候和资料单位。未取图像或地理、个体及标本记录。"
+}

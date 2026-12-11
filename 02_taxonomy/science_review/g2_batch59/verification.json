@@ -1,0 +1,53 @@
+{
+  "result": "passed_event_count_occurrence_and_population_peer_boundary_replay",
+  "baseline": "b0349fca23a58585c837fd567f76f5334196ceea",
+  "dreq": "DREQ-0234",
+  "official_metadata_endpoints": 8,
+  "matched_fixed_records": {
+    "10.15468/wwrgcd": "1.7",
+    "10.15468/ezfbee": "1.10"
+  },
+  "publication_comparable_matrix_verified": false,
+  "row90_candidate_condition_unchanged": true,
+  "resource_rights_conflict_recorded": true,
+  "synthetic_fixtures": {
+    "identified_event_taxa_observed_counts": {
+      "route": "candidate_event_observed_count",
+      "presence_state": "present_as_recorded"
+    },
+    "explicit_event_nondetection": {
+      "route": "candidate_event_explicit_status",
+      "presence_state": "nondetection_as_recorded"
+    },
+    "explicit_status_without_matrix_denominator": {
+      "route": "candidate_event_explicit_status",
+      "presence_state": "nondetection_as_recorded"
+    },
+    "absent_row_not_nondetection": {
+      "route": "candidate_event_unknown_status",
+      "presence_state": "unknown"
+    },
+    "same_area_taxa_missing_event": {
+      "route": "hold_event_identity",
+      "presence_state": "unknown"
+    },
+    "opportunistic_occurrence": {
+      "route": "review_occurrence_distribution",
+      "presence_state": "present_as_recorded"
+    },
+    "separate_species_trends": {
+      "route": "review_separate_population_trends",
+      "presence_state": "unknown"
+    },
+    "cross_event_matrix_without_comparison_frame": {
+      "route": "hold_comparable_matrix",
+      "presence_state": "unknown"
+    },
+    "coevent_not_interaction": {
+      "route": "hold_interaction_evidence",
+      "presence_state": "unknown"
+    }
+  },
+  "formal_type_admissions": 0,
+  "g2": "open"
+}

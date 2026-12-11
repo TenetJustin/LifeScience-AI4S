@@ -1,0 +1,24 @@
+{
+  "result": "passed_population_index_and_observation_boundary_replay",
+  "baseline": "528cf064b0522b27aa2b0218fec2d728a93b795c",
+  "mapping_row": 89,
+  "relation": "conditional_same_scope",
+  "candidate_fields_replayed": 1,
+  "patch_on_repository": "not_applied",
+  "published_boundary_cases": 5,
+  "absolute_population_or_direct_demographic_effects_verified": 0,
+  "synthetic_fixtures": {
+    "FIXED_CONSPECIFIC_COUNT_ESTIMATE": "population_observation_scope",
+    "MANY_SPECIES_BUT_INDEX_PER_SPECIES": "population_relative_index_scope",
+    "DERIVED_SPECIES_TREND_ONLY": "population_trend_without_process",
+    "OCCUPANCY_OR_PRESENCE_ONLY": "different_distribution_scope",
+    "CROSS_SPECIES_COMPOSITE": "separate_composite_scope",
+    "COVERAGE_METADATA": "metadata_not_population_observation",
+    "UNKNOWN_FIXED_INPUT": "hold_release"
+  },
+  "source_receipts": 15,
+  "used_source_receipts": 11,
+  "asset_payloads_fetched": 0,
+  "formal_acceptance": false,
+  "g2": "open"
+}

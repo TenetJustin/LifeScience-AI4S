@@ -1,0 +1,245 @@
+{
+  "baseline": "a94b822d59341980d6df68a0920a4e8435254f30",
+  "master_task": "04.07",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "scope": "安全医学与生态多模态案例，独立观测、医学图像体现和文本、真实配对、衍生标签、历史条件与跨传感器对齐。",
+  "observed_acquisition_boundary": "实际访问仅限官方论文、题录、规范和模型卡。未请求临床载荷、模型文件或生态文件。元数据规定需资质的临床资产保持相同可达状态。",
+  "research_records": [
+    {
+      "id": "P04-MM-01",
+      "role": "source_linked_image_text",
+      "example": "MIMIC-CXR 2.1.0",
+      "unit_and_relation": "一次影像检查 study 对应一份报告及一幅或多幅影像。一份报告不能按影像张数当作多个完全独立文本观测。来源关系限于检查级。",
+      "reject": "共享患者不证明是同一次检查，公开题录不证明取得载荷。",
+      "evidence": [
+        "MIMIC-CXR:study",
+        "MIMIC-CXR:access",
+        "MIMIC-CXR:release",
+        "MIMIC-CXR:doi",
+        "MIMIC-JPG:keys"
+      ]
+    },
+    {
+      "id": "P04-MM-02",
+      "role": "observation_and_derived_annotation",
+      "example": "MIMIC-CXR-JPG 2.1.0 与 BIDS 个体、会话、采集区分",
+      "unit_and_relation": "图像用于观察。机器派生标签源自关联报告，是同一资产的标注组件。BIDS 的受试者、会话和采集可辅助管理观测粒度，但标识同目录不能验证同步、独立或同一空间。",
+      "reject": "将任意报告派生标签作独立医学观察。PhysioNet 单独登记人工标注子集，须按实际注释来源另判用途。",
+      "evidence": [
+        "MIMIC-JPG:labels",
+        "MIMIC-JPG:manual_test",
+        "MIMIC-JPG:access",
+        "MIMIC-JPG:doi",
+        "BIDS:definitions",
+        "BIDS:file_structure",
+        "BIDS:data_role"
+      ]
+    },
+    {
+      "id": "P04-MM-03",
+      "role": "static_cross_modal_model_and_localization",
+      "example": "BioViL / MS-CXR",
+      "unit_and_relation": "影像与文本的全局配对支持跨模态表示，局部短语定位需另有图像区域—短语标注。论文的 MS-CXR 源自 MIMIC-CXR。",
+      "reject": "用同源局部定位评测声称覆盖另一个中心，或以全局检索命中推断局部定位准确。",
+      "evidence": [
+        "BIOVIL:task",
+        "BIOVIL:evaluation",
+        "BIOVIL:data"
+      ]
+    },
+    {
+      "id": "P04-MM-04",
+      "role": "temporally_conditioned_model_and_downstream_tasks",
+      "example": "BioViL-T",
+      "unit_and_relation": "当前图像和报告构成当前检查配对，另有可缺失的历史影像或报告。报告生成、历史条件下变化判断、从已有报告检索是不同目标。",
+      "reject": "把当前和历史的信息当成同一瞬时观察。论文 MIMIC-CXR v2 的引用不据此精确绑定当前目录 v2.1.0 或实际成员。",
+      "evidence": [
+        "BIOVILT:model",
+        "BIOVILT:prior_reports",
+        "BIOVILT:datasets",
+        "BIOVILT:time",
+        "BIOVILT:retrieval",
+        "BIOVILT-CARD:tasks",
+        "BIOVILT-CARD:data",
+        "BIOVILT-CARD:use"
+      ]
+    },
+    {
+      "id": "P04-MM-05",
+      "role": "spatially_matched_multisensor_fusion",
+      "example": "TreeSatAI v1.0.1",
+      "release_doi": "10.5281/zenodo.6780578",
+      "concept_doi": "10.5281/zenodo.6598390",
+      "unit_and_relation": "航空、雷达及光学传感器对照林分空间片，林业参考标签描述林分类型及参考时期。采集时间须与标签有效年份对应，不等于同秒或单株观测。",
+      "reject": "将相邻地块、跨季节影像、标签年份或概念 DOI 自动视为已固定的同一观测和发布。",
+      "evidence": [
+        "TREES-PAPER:sample",
+        "TREES-PAPER:labels",
+        "TREES-PAPER:timing",
+        "TREES-PAPER:concept_doi",
+        "TREES-PAPER:compare",
+        "TREES-CONCEPT:doi",
+        "TREES-CONCEPT:version_edges",
+        "TREES-VERSION:doi",
+        "TREES-VERSION:version",
+        "TREES-VERSION:version_edges"
+      ]
+    }
+  ],
+  "general_decisions": [
+    "先指定科学单元和版本，再确认实体/空间/时间一致性的来源、配对粒度、实际基数和缺失规则。",
+    "在导入或评测时把源观察、报告陈述、自动衍生与独立标签作为独立角色，避免把同来源的内容当作独立真值。",
+    "评测应报告数据来源是否同源，以及患者或地点组重叠、时间泄漏情况。训练实际成员不明时只报告来源关系，不报告独立验证已通过。",
+    "采用不同任务的指标。图文匹配、图像区域定位、时序对照、检索、生成和分类的结论分别审查。"
+  ],
+  "sources": {
+    "MIMIC-CXR": {
+      "title": "PhysioNet MIMIC-CXR Database",
+      "version": "2.1.0",
+      "url": "https://physionet.org/content/mimic-cxr/2.1.0/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:02:40+08:00",
+      "source_bytes": 57676,
+      "source_sha256": "b9d63804fb161d0f6fc4d24e728395a0c885c9720c6e6f7b19cdb1cfbae7e524",
+      "locators": {
+        "study": "A collection of images associated with a single report",
+        "access": "Only credentialed users who sign the DUA can access the files.",
+        "release": "Deidentified providers were added",
+        "doi": "10.13026/4jqj-jw95"
+      },
+      "format": "html"
+    },
+    "MIMIC-JPG": {
+      "title": "PhysioNet MIMIC-CXR-JPG",
+      "version": "2.1.0",
+      "url": "https://physionet.org/content/mimic-cxr-jpg/2.1.0/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:02:40+08:00",
+      "source_bytes": 76187,
+      "source_sha256": "bd3fdd8f388b3055c518657e7aa0cb367e90ca2828d42037423595b21bb3dee6",
+      "locators": {
+        "labels": "structured labels for the provided JPG images derived from the associated free-text radiology report",
+        "keys": "mimic-cxr-2.0.0-split.csv.gz file contains:",
+        "manual_test": "mimic-cxr-2.1.0-test-set-labeled.csv file contains annotated labels",
+        "access": "Only credentialed users who sign the DUA can access the files.",
+        "doi": "10.13026/jsn5-t979"
+      },
+      "format": "html"
+    },
+    "BIOVIL": {
+      "title": "Making the Most of Text Semantics to Improve Biomedical Vision–Language Processing",
+      "version": "arXiv:2204.09817v4",
+      "url": "https://arxiv.org/html/2204.09817v4",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:03:05+08:00",
+      "source_bytes": 437927,
+      "source_sha256": "e0cfd4ffa22576c03cf77e70ae89ef9b3b2415f389547178b902cf4daefe48dd",
+      "locators": {
+        "task": "id=\"S2.SS2\"",
+        "evaluation": "id=\"S3.SS1\"",
+        "data": "id=\"S4.SS1.SSS0.Px1\""
+      },
+      "format": "html"
+    },
+    "BIOVILT": {
+      "title": "Learning to Exploit Temporal Structure for Biomedical Vision–Language Processing",
+      "version": "arXiv:2301.04558v2",
+      "url": "https://arxiv.org/html/2301.04558v2",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:03:05+08:00",
+      "source_bytes": 523371,
+      "source_sha256": "8111cc2b0d20d832754d72eb58fff22c2916e1a71a8755a5ef8020886ad25944",
+      "locators": {
+        "model": "id=\"S3\"",
+        "prior_reports": "id=\"S3.SS3.SSS0.Px1\"",
+        "datasets": "id=\"S4.SS0.SSS0.Px2\"",
+        "time": "Subjects in the MIMIC-CXR dataset often have multiple associated studies",
+        "retrieval": "we retrieve its semantically closest report from the training"
+      },
+      "format": "html"
+    },
+    "BIOVILT-CARD": {
+      "title": "Microsoft BioViL-T model card",
+      "version": "692f09e9be1bfe5fdd5f3efdd0e1eca7d2c10b23",
+      "url": "https://huggingface.co/microsoft/BiomedVLP-BioViL-T/raw/692f09e9be1bfe5fdd5f3efdd0e1eca7d2c10b23/README.md",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:03:41+08:00",
+      "source_bytes": 12722,
+      "source_sha256": "24fd9534b62368919f5cdc144e473d1611fad4347994ac634a9e8dc1acfc4965",
+      "locators": {
+        "tasks": "# BioViL-T",
+        "data": "## Data",
+        "use": "## Model Use"
+      },
+      "format": "text"
+    },
+    "BIDS": {
+      "title": "Brain Imaging Data Structure Common principles",
+      "version": "1.10.1",
+      "url": "https://bids-specification.readthedocs.io/en/v1.10.1/common-principles.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:02:40+08:00",
+      "source_bytes": 137365,
+      "source_sha256": "9d5f088426cb8aa9be2a346fcfcc2139fd4ab3211bea33a3659d24fbdb40f6e8",
+      "locators": {
+        "definitions": "id=\"definitions\"",
+        "file_structure": "id=\"filesystem-structure\"",
+        "data_role": "id=\"source-vs-raw-vs-derived-data\""
+      },
+      "format": "html"
+    },
+    "TREES-PAPER": {
+      "title": "TreeSatAI Benchmark Archive original paper",
+      "version": "10.5194/essd-15-681-2023",
+      "url": "https://essd.copernicus.org/articles/15/681/2023/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:02:40+08:00",
+      "source_bytes": 327171,
+      "source_sha256": "e8b759d2638cf6463743f7366a4b9ca34a4c6318bc78c4bf17f24c85efecb50a",
+      "locators": {
+        "sample": "id=\"Ch1.S2.SS4\"",
+        "labels": "For label extraction, we used forest administration data",
+        "timing": "the timestamp of all the patches must fit the respective label year",
+        "concept_doi": "10.5281/zenodo.6598390",
+        "compare": "uni-sensor and multi-sensor"
+      },
+      "format": "html"
+    },
+    "TREES-CONCEPT": {
+      "title": "TreeSatAI concept DOI",
+      "version": "10.5281/zenodo.6598390",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6598390",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:03:31+08:00",
+      "source_bytes": 34056,
+      "source_sha256": "93be9595a4b22d0908d1c25bbbc73e1cd073abf86179311e294c4f045ef76eba",
+      "locators": {
+        "doi": "data.attributes.doi",
+        "version_edges": "data.attributes.relatedIdentifiers"
+      },
+      "format": "json"
+    },
+    "TREES-VERSION": {
+      "title": "TreeSatAI release DOI",
+      "version": "1.0.1",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6780578",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T01:03:41+08:00",
+      "source_bytes": 33616,
+      "source_sha256": "c008d6e810aed6fa36fb6fc2f6441dec2053f19dde76178ee923059743b12135",
+      "locators": {
+        "doi": "data.attributes.doi",
+        "version": "data.attributes.version",
+        "version_edges": "data.attributes.relatedIdentifiers"
+      },
+      "format": "json"
+    }
+  },
+  "verification": {
+    "source_http_200": 9,
+    "locators_verified": 33,
+    "research_records": 5,
+    "asset_payloads_acquired": 0,
+    "model_runs": 0
+  }
+}

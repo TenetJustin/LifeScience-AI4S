@@ -1,0 +1,90 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "source_records": [
+    {
+      "id": "MF_CROSSREF",
+      "url": "https://api.crossref.org/works/10.1071/mf21086",
+      "role": "publisher_deposited_abstract",
+      "http_status": 200,
+      "publisher": "CSIRO Publishing",
+      "date_online_registered": [
+        2021,
+        9,
+        30
+      ],
+      "date_print_registered": [
+        2021,
+        12,
+        15
+      ],
+      "publication_type": "journal-article",
+      "doi": "10.1071/mf21086",
+      "issue": "1",
+      "volume": "73",
+      "exact_dataset_version": null,
+      "source_response_bytes": 28679,
+      "source_sha256": "282d7035dffd0cd999d2e5883c691d5c19ad75eaed6471bf67fc93d8545a084a",
+      "fetched_utc": "2026-12-11T00:45:21+00:00",
+      "constraints": "Only selected safe abstract locators and bibliographic fields used. Full text and data were not accessed.",
+      "safe_locators": [
+        "stocking intensity associated with pastoral livestock",
+        "regular observations",
+        "some land use indicators"
+      ],
+      "publisher_landing_url": "https://connectsci.au/mf/article/73/1/1/60882/Attribution-of-river-water-quality-trends-to",
+      "source_response_committed": false
+    },
+    {
+      "id": "DAIRY_OLDER_CROSSREF",
+      "url": "https://api.crossref.org/works/10.1080/00288330.2006.9517407",
+      "role": "publisher_deposited_abstract",
+      "http_status": 200,
+      "publisher": "Wiley",
+      "date_online_registered": [
+        2010,
+        3,
+        30
+      ],
+      "date_print_registered": [
+        2006,
+        3
+      ],
+      "publication_type": "journal-article",
+      "doi": "10.1080/00288330.2006.9517407",
+      "issue": "1",
+      "volume": "40",
+      "exact_dataset_version": null,
+      "source_response_bytes": 13000,
+      "source_sha256": "53a258c4746aa63dbecdc6add70a31f8ee7926c7533e9d1db4bf57eea5f34c63",
+      "fetched_utc": "2026-12-11T00:45:21+00:00",
+      "constraints": "Only selected safe abstract locators and bibliographic fields used. Full text and data were not accessed.",
+      "safe_locators": [
+        "a study of dairy farming influences on lowland stream quality",
+        "average water quality"
+      ],
+      "publisher_landing_url": "https://rsnz.onlinelibrary.wiley.com/doi/10.1080/00288330.2006.9517407",
+      "source_response_committed": false
+    }
+  ],
+  "science_payloads_fetched": 0,
+  "observed_publisher_access": [
+    {
+      "url": "https://connectsci.au/mf/article/73/1/1/60882/Attribution-of-river-water-quality-trends-to",
+      "status": "HTTP 403",
+      "resolved_by": "MF_CROSSREF",
+      "coverage": "publisher-deposited abstract only"
+    },
+    {
+      "url": "https://rsnz.onlinelibrary.wiley.com/doi/10.1080/00288330.2006.9517407",
+      "status": "HTTP 403",
+      "resolved_by": "DAIRY_OLDER_CROSSREF",
+      "coverage": "publisher-deposited abstract only"
+    },
+    {
+      "url": "https://www.publish.csiro.au/mf/MF21086",
+      "status": "HTTP 404",
+      "resolved_by": "MF_CROSSREF",
+      "coverage": "publisher-deposited abstract only"
+    }
+  ]
+}

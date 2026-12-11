@@ -1,0 +1,79 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "scope": "candidate_type_review_from_fixed_public_metadata_only",
+  "cases": [
+    {
+      "id": "P07B-ECG",
+      "demand_id": "DREQ-0291",
+      "reference": "PTB-XL 1.0.3",
+      "release": "1.0.3",
+      "doi": "10.13026/kfzx-aw45",
+      "scientific_unit": "单份心电记录及同一 ecg_id 的声明标签",
+      "public_role": "waveform_with_linked_ecg_statement",
+      "candidate_disposition": "supports_narrow_linked_composite",
+      "supported": [
+        "心电测量和报告声明可用同一 ecg_id 关联",
+        "存在诊断、形态、节律三类声明",
+        "源记录区分自动初始报告和人工审核",
+        "患者折标签用于设计分组复核"
+      ],
+      "held": [
+        "标签不自动代表独立临床确诊",
+        "记录日期经过偏移，跨来源时间对齐待证",
+        "仅凭推荐划分不能证实实际输入没有泄漏"
+      ],
+      "sources": [
+        "physionet-ptbxl-103",
+        "datacite-ptbxl-103"
+      ]
+    },
+    {
+      "id": "P07B-OAI",
+      "demand_id": "DREQ-0306",
+      "reference": "Osteoarthritis Initiative",
+      "release": null,
+      "doi": null,
+      "scientific_unit": "可定位到访视的成像记录及独立的功能量表或直接功能观察",
+      "public_role": "cohort_context",
+      "candidate_disposition": "modality_split_supported_release_linkage_unconfirmed",
+      "supported": [
+        "部分访视按研究介绍收集膝关节成像、检查和问卷",
+        "可计划按各端来源区分影像和功能观察"
+      ],
+      "held": [
+        "未核实际交付版本或可解析的文件清单",
+        "未核标签所对应的受试者、访视、侧别和记录粒度",
+        "当前 NDA 页面仅加载应用壳，无法确认具体资产和授权"
+      ],
+      "sources": [
+        "oai-niams",
+        "oai-nda-portal"
+      ]
+    }
+  ],
+  "counterexamples": [
+    {
+      "id": "ecg_text_as_external_truth",
+      "disposition": "reject_reference_truth",
+      "explanation": "机器初始报告来自待评价波形，需与人工复核和外部临床诊断分别记录。"
+    },
+    {
+      "id": "ecg_zero_as_negative",
+      "disposition": "reject_unknown_as_absence",
+      "explanation": "源页说明可能性字段的零可表示未知。"
+    },
+    {
+      "id": "oai_same_visit_as_exact_alignment",
+      "disposition": "reject_unverified_pair",
+      "explanation": "访视同名未确立文件存在、患者、侧别和实际对时。"
+    },
+    {
+      "id": "oai_study_home_as_release",
+      "disposition": "reject_study_as_versioned_package",
+      "explanation": "研究信息页支持研究背景，具体版本、分发与使用条件另验。"
+    }
+  ],
+  "formal_admissions": 0,
+  "G2": "open",
+  "data_payloads_fetched": 0
+}

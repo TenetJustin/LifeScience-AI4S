@@ -1,0 +1,82 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "sources": [
+    {
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730405/",
+      "retrieved_at": "2026-12-11T09:18:11+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730405/",
+      "content_type": "text/html",
+      "bytes": 366984,
+      "sha256": "7c5a58c18fe7427a805d123ff84cd3440d0e2acf682627c579cfb5bd67f3f63e",
+      "publisher": "Nature Food，经美国 NCBI PMC 提供原始论文",
+      "edition": "2023 正式出版版 10.1038/s43016-023-00885-9 / PMC10730405",
+      "publication_date": "2023-12-19"
+    },
+    {
+      "source_id": "FOOD-COUNTDOWN-PUBLICATIONS",
+      "url": "https://www.foodcountdown.org/publications",
+      "retrieved_at": "2026-12-11T09:18:47+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.foodcountdown.org/publications",
+      "content_type": "text/html",
+      "bytes": 85703,
+      "sha256": "787278a2d23d2148138a7dc9de29b55080ac47257cdfd6fc076ae672923b94e0",
+      "publisher": "Food Systems Countdown Initiative",
+      "edition": "官方出版索引 / 2023 条目；未核网页独立版本及发布日期",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B115-FSCI-PUBLICATION",
+      "source_id": "FOOD-COUNTDOWN-PUBLICATIONS",
+      "locator": "Publications / 2023 collection",
+      "nearby_text": "The State of Food Systems Worldwide in the Countdown to 2030",
+      "interpretation": "项目发布机构的簿记页索引同一正式论文。"
+    },
+    {
+      "id": "B115-FSCI-SCOPES",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "正文 / 监测框架主题定义",
+      "nearby_text": "diets, nutrition and health / environment, natural resources and production",
+      "interpretation": "作者明确并置两类独立主题及使用范围。主题名称未作为双轨正式映射。"
+    },
+    {
+      "id": "B115-FSCI-PRODUCTION",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "Extended Data Table / 生产统计来源说明",
+      "nearby_text": "agricultural production component of the food system",
+      "interpretation": "农业生产有关统计作为一个独立主题。"
+    },
+    {
+      "id": "B115-FSCI-NUTRITION",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "正文 / 饮食营养主题的指标说明",
+      "nearby_text": "minimum dietary diversity for women and children",
+      "interpretation": "作者明确采用人群膳食多样性指标而非以农业产出代替人群读数。"
+    },
+    {
+      "id": "B115-FSCI-YEAR",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "正文 / 国家与指标年份的说明",
+      "nearby_text": "specific year for each country–indicator data point",
+      "interpretation": "同国各指标各自有参考年份，不能自动并作同年记录。"
+    },
+    {
+      "id": "B115-FSCI-JOINT",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "Results / 指标联合比较及补图说明",
+      "nearby_text": "we calculated a Spearman rank correlation matrix",
+      "interpretation": "研究实际报告跨指标分析。该分析本身不检验分档后能否复现。"
+    },
+    {
+      "id": "B115-FSCI-NO-INDEX",
+      "source_id": "FOOD-COUNTDOWN-PRIMARY",
+      "locator": "同段 / 作者的指标关系解释限制",
+      "nearby_text": "we do not intend to create a single index",
+      "interpretation": "作者明确分别保留多指标语义。相关程度不能作为冗余或不可拆性判据。"
+    }
+  ]
+}

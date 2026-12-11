@@ -1,0 +1,33 @@
+{
+  "base": "763ad1a7f47398a0f6e035f47cd6ad86e6fc9dd7",
+  "policy_version": "11.09-0.1.0-draft",
+  "scope": "open_and_credentialed_synthetic_governance_review",
+  "task_id": "11.09",
+  "resource_scope": ["asset_id", "release_id", "component_id"],
+  "decision_scope": ["asset_id", "release_id", "component_id", "action", "purpose", "principal", "environment", "destination"],
+  "actions": {
+    "public_catalog": {"access_channel": "public_metadata", "requires_output_review": true},
+    "acquire": {"access_channel": "payload", "requires_output_review": false},
+    "internal_research": {"access_channel": "payload", "requires_output_review": false},
+    "train": {"access_channel": "payload", "requires_output_review": false},
+    "evaluate": {"access_channel": "payload", "requires_output_review": false},
+    "redistribute_raw": {"access_channel": "payload", "requires_output_review": true},
+    "release_aggregate": {"access_channel": "derived_output", "requires_output_review": true},
+    "release_weights": {"access_channel": "derived_output", "requires_output_review": true}
+  },
+  "role_responsibilities": {
+    "operator": "Supplies the specific proposed action, destination, workload and accountable principal.",
+    "asset_steward": "Binds publisher identity, precise release and component to the access observation and authority references.",
+    "rights_reviewer": "Signs the decision for that action and scope, including applicable use, recipient, environment and terms.",
+    "output_reviewer": "Signs review of the exact metadata fields, raw or derived material, output channel, input lineage and intended recipients.",
+    "executor": "Consumes an applicable institutional decision in an authorized environment and keeps evidence of actual action."
+  },
+  "method_sources": ["PHYSIONET-MIMIC31", "PHYSIONET-MIMIC-DUA31", "PHYSIONET-MIMIC-LIC31", "PHYSIONET-CITI", "ESA-WORLDCOVER", "DATACITE-WC200", "CC-BY-4"],
+  "required_evidence_fields": ["evidence_id", "locator", "verified_at", "review_due"],
+  "time_boundary": "Review deadline describes evidence freshness. A sourced validity or termination boundary, if applicable, is maintained separately.",
+  "prohibitions": [
+    "Do not infer licensed reuse from successful access or public metadata.",
+    "Do not infer raw redistribution, external upload, released model weights or any other output right from credentialing or research access.",
+    "Do not borrow evidence from a different person, intent, environment, destination, component or release."
+  ]
+}

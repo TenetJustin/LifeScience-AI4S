@@ -1,0 +1,27 @@
+{
+  "baseline": "84eaf727bad9cda65232a0d6c3aee89d8f3a2bd4",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 225,
+      "field": "scope_condition",
+      "before": "A/E 一级领域粒度不同，按两轨各自核对跨一级及不可拆分判据；候选部分重叠待实证。",
+      "after": "分别核验一个可定位的语料发布单元及其版本、内容模态和编制目的。每轨核对纳入作品中至少两个一级生命科学领域。核实交付内容中的原文或摘要等文本对象，以及共同的采样、标注或科学分析用途。记录按主题拆分后，已发布的选择规则、标识与关系是否足以恢复共同用途；覆盖面大、文件合并和可检索性不足以推断不可拆分。通用书目索引、未经核实的跨学科语料下游子集与独立问答评测分别记录。两轨按各自证据判断，保留候选部分重叠，不能自动转换。"
+    }
+  ],
+  "neighbor_proposals": [
+    {
+      "batch": "../g2_batch17/proposed_edits.json",
+      "mapping": 224,
+      "same_field": false,
+      "note": "同属综合科学资料辅助分支，上一轮处理事实图谱，本轮处理可交付的文本语料。"
+    },
+    {
+      "batch": "../g2_batch12/proposed_edits.json",
+      "issue": "S13",
+      "same_field": false,
+      "note": "方法及综合图谱节点田野范围有邻接，但 225 及两个语料叶均没有前批同位变更。"
+    }
+  ]
+}

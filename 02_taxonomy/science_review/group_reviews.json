@@ -1,0 +1,1300 @@
+{
+  "base": "f0cefa60a968b017950a774f941921c3d1b95649",
+  "sibling_groups": [
+    {
+      "rule": "R01",
+      "parents": {
+        "A00": 1,
+        "A00.01": 3,
+        "E00": 1,
+        "E00.01": 3
+      },
+      "proposal": "综合资产只有真实跨一级且不可合理拆分才可入00；图谱=测量或观测集合，语料=文献文本集合，知识资源=显式结构化科学事实/关系；不可拆混合资产定位共同父级，未知不入00。综合科学图谱如Digital Ageing Atlas仍有衰老中心，不能单凭多尺度直接进00。"
+    },
+    {
+      "rule": "R02",
+      "parents": {
+        "A01.02": 3,
+        "E01.01": 1,
+        "E01.01.02": 3
+      },
+      "proposal": "基因组组织/遗传变异/性状机制以直接结果为准；位点记录按变异规模区分，独立相位块或单倍型组合另归单倍型；混合小变异和SV父级复合。1000 Genomes Phase 3 phased VCF是反例，相位化字段不能使位点表变成单倍型专集。"
+    },
+    {
+      "rule": "R03",
+      "parents": {
+        "A01.03": 1,
+        "E01.01.03": 1,
+        "A06.02": 1,
+        "E02.01.02": 1
+      },
+      "proposal": "遗传传递/分离规律、数量性状关联、具体功能测量分别归类；变异频率本身不等于演化推断。群体结构/遗传历史与自然选择效应也有交叉，按所检验的主要科学问题及独立输出区分，通用多目标演化发布父级归类。"
+    },
+    {
+      "rule": "R04",
+      "parents": {
+        "A02.01": 1,
+        "A02.03": 2,
+        "E01.02.02": 1,
+        "E01.04": 1,
+        "E01.04.01": 2
+      },
+      "proposal": "RNA化学、加工及表达读出与RNA空间坐标区分；将核酸主题的“RNA结构”限定为与分子性质/信息功能不可分的研究，独立三维结构与复合物统一归结构节点；静态构象、复合物结合界面和动力学轨迹分别编目。PDB明确覆盖DNA、RNA与蛋白。"
+    },
+    {
+      "rule": "R05",
+      "parents": {
+        "A03.02": 2,
+        "E01.05.02": 4,
+        "A04.04": 1,
+        "E01.07.02": 2
+      },
+      "proposal": "区分细胞过程（周期/衰老/死亡）、信号调控、专门实验干预、一般自然动态；同一干预的多剂量/多时点不是联合轴，联合独立处理必须由设计判定；整体衰老/节律/应激按主要终点，年龄或时间字段只是上下文；专门机制与扰动响应同时存在时选择直接研究问题，真实复合保留父级。Tahoe为化学干预图谱；AnAge以整体生命史及比较为主。"
+    },
+    {
+      "rule": "R06",
+      "parents": {
+        "A03": 1,
+        "A03.03": 4,
+        "E01": 2,
+        "E01.06": 2,
+        "E01.06.01": 4,
+        "E01.06.02": 3
+      },
+      "proposal": "细胞组成与状态、专门细胞过程、自然发育、成熟组织系统分别裁决。全胚发育图谱与器官特异发布不同；生殖细胞/受精、干细胞/命运、全胚、器官形成分别按直接终点；组织空间图谱与组织功能协调、跨组学系统读出区分。E01.06.02.03须限定多细胞/组织层级；独立单细胞系统多组学须有E01.05入口；放射生物学由直接辐射问题优先，其他尺度参见。"
+    },
+    {
+      "rule": "R07",
+      "parents": {
+        "A05": 2,
+        "A05.01": 3,
+        "A05.02": 1,
+        "A05.03": 2,
+        "E01.07": 5,
+        "E01.07.01": 4,
+        "E01.07.03": 3,
+        "E01.07.04": 3,
+        "E01.07.05": 2
+      },
+      "proposal": "一般器官生理优先通用机制，类群节点限类群特有或整体性描述；光合/植物生长繁殖/防御依据主要现象，排除专门发育和农业生产；跨脊椎和无脊椎综合描述 vs 为比较分析建设的资源，不能把多个物种的数量视为比较设计；比较解剖/生命史按直接对比结果，单一大类群内也可比较物种。AnAge明确为比较研究建设；其物种记录为参考，独立演化分析另归演化。"
+    },
+    {
+      "rule": "R08",
+      "parents": {
+        "A07": 2,
+        "A07.04": 7,
+        "A07.05": 2,
+        "A07.06": 3,
+        "E03.02": 2,
+        "E03.02.01": 7,
+        "E03.02.02": 2,
+        "E03.02.03": 3
+      },
+      "proposal": "疾病主题优先于患者年龄、科室和测量模态；生命周期仅当阶段特异问题、干预或结果为中心，年龄入组不充分；妇产/生殖医学可有非阶段性疾病，E父节点需改名为生殖及生命周期医学或明确纳入。器官多系统不可拆父级，精神与神经以主诊断与研究问题，病因未知不能作非退行性事实。"
+    },
+    {
+      "rule": "R09",
+      "parents": {
+        "A07.07": 1,
+        "A07.08": 1,
+        "E03.03.01": 1,
+        "E03.03.02": 1
+      },
+      "proposal": "围术期与麻醉以麻醉/围手术生理和安全为主；手术操作与效果、急重症单独。跨专科病历全包及具明确独立范围的重症模块分开；临床诊断应用与算法性能区分。MIMIC-IV 3.1官方hosp/icu模块为反例；原包受限，分类不授予衍生物发布权。"
+    },
+    {
+      "rule": "R10",
+      "parents": {
+        "A08": 2,
+        "A08.01": 3,
+        "A08.08": 3,
+        "E04": 2,
+        "E04.02": 2,
+        "E04.02.01": 4,
+        "E04.02.02": 3,
+        "E04.03": 1,
+        "E04.03.03": 2
+      },
+      "proposal": "生产问题优先而非栽培物种；遗传改良/生产性状测量/带明确环境与基因型配对的农艺资产区分，G2F为联合交付；园艺与一般作物须依据生产系统；抗性试验可同时有病原和防治因素，以主要输出区分病害、害虫/杂草、防治效果；林木/草地经营结果与自然生态区分，跨林草改良留共同上级。"
+    },
+    {
+      "rule": "R11",
+      "parents": {
+        "A09.04": 1,
+        "E05": 2,
+        "E05.02": 3,
+        "E05.02.01": 2,
+        "E05.02.02": 3,
+        "E05.03": 2,
+        "E05.03.01": 1
+      },
+      "proposal": "人工系统对象/性能优先，遗传线路本身、整体人工组装细胞、既有工程细胞、代谢/生产型菌株和组织/类器官按直接独立评价单元分；材料本体性质与组织工程联合功能分开。E05.03.01只有一个子节点且名称近同，保留历史ID并评估合并或新增真正必要的细分。不能根据synthetic cell词决定主归。"
+    },
+    {
+      "rule": "R12",
+      "parents": {
+        "A10.04": 1,
+        "A10.05": 1,
+        "E06.03.01": 1,
+        "E06.03.02": 1
+      },
+      "proposal": "模型训练研究/能力评测/可解释性可靠性泛化的交集以直接被测对象和研究问题裁决；专门泛化/校准研究与常规通用评分区分。Agent工作任务、工作流自动化、主动学习实验设计也可交叉，以主要被测系统/选样方法/执行过程及发布边界裁决，LAB-Bench和GeoLifeCLEF仅评测交付入方法。"
+    },
+    {
+      "rule": "R13",
+      "parents": {
+        "A10": 1,
+        "A10.06": 3,
+        "E06": 1,
+        "E06.04": 2,
+        "E06.04.01": 2
+      },
+      "proposal": "科研方法树按主要被评价的操作或资产功能，术语/本体建模、元数据标准与溯源、质量及复用评价分别归类；业务使用已有术语不等于知识工程，领域事实图谱按主题；工具调用接口和源码不自动作为科研数据集。"
+    },
+    {
+      "rule": "R14",
+      "parents": {
+        "A11.02": 3,
+        "E01.09": 1,
+        "E01.09.02": 3
+      },
+      "proposal": "先天、适应性和跨机制系统调控依据主问题；B/T谱系状态、功能与受体谱区分，AIRR Ig/TCR重排序列不因单一谱系而改归；免疫记忆需明确主问题或另立主题建议，禁止仅凭受体序列推断功能或记忆状态。"
+    },
+    {
+      "rule": "R15",
+      "parents": {
+        "A12": 1,
+        "A12.04": 3,
+        "E02.02": 1,
+        "E02.02.02": 3
+      },
+      "proposal": "个体微生物机制与群落生态区分；群落组成/丰度、群落功能互作动态、宿主/环境关联按直接结果，单纯宿主变量是上下文。通用非微生物群落节点须排除主要微生物组资源，混合跨界群落可留共同父级。专病/生产结果转对应专业；健康人源并不自动医学。"
+    },
+    {
+      "rule": "R16",
+      "parents": {
+        "E02": 1,
+        "E02.03": 2,
+        "E02.03.01": 4,
+        "E02.03.02": 3
+      },
+      "proposal": "种群群落及生态系统过程尺度不严格互斥，按研究直接结果；生态系统通量/环境响应/污染毒性/景观格局分别区分；自然变化描述与明确保护恢复措施、效果评估区分，保护是目标不是所有多样性数据的用途。Darwin Core调查事件、物种出现、测量事实分别有定义；未检测不是未调查。"
+    },
+    {
+      "rule": "R17",
+      "parents": {
+        "E03": 1,
+        "E03.01": 3,
+        "E03.01.01": 3,
+        "E03.01.02": 3,
+        "E03.01.03": 3
+      },
+      "proposal": "疾病机制主领域与专科、临床过程、药物、人群健康需明确优先规则；癌症及感染分支自身也含诊疗/预后，父标签不可只暗示机制。建议把E03.01改为“通用及重大疾病专题”，特定癌症/感染机制与临床结局按病种专题优先；跨病种一般病理、医学遗传、跨病生物标志物区分，罕见病不等于遗传病；肿瘤微环境与分子机制按主要输出；感染机制/诊断/干预效果各自限定。"
+    },
+    {
+      "rule": "R18",
+      "parents": {
+        "E04.05": 2,
+        "E04.05.01": 2
+      },
+      "proposal": "农业环境与资源过程按土壤/营养/水分直接观测与农业生态系统功能区分；农业管理与优化的方案比较为另一节点；仅描述经营监测不是优化，非农业生态过程归E02；跨域联合资产须有可定位联结。"
+    }
+  ],
+  "exclusion_groups": [
+    {
+      "group": 1,
+      "parents": [
+        "A00.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "证据不足、同一领域的多物种或多模态项目、已有明确中心主题的知识库。",
+      "proposal": "综合辅助类应排除未知及可拆分资产；保留共同限制，补图谱/语料/结构化知识近邻规则。"
+    },
+    {
+      "group": 2,
+      "parents": [
+        "A01.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "单个位点型差异归变异；专门解释育种性状或人类疾病的资产按专项领域。",
+      "proposal": "参考组装与变异、专项应用的边界可继承；补参考/泛基因组/细胞器基因组之间的对象和资产边界。"
+    },
+    {
+      "group": 3,
+      "parents": [
+        "A01.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "群体变异频率被用于研究选择或历史时优先演化；性状效应归遗传机制。",
+      "proposal": "演化与性状终点的排除合理；位点规模、相位、独立单倍型边界另补。"
+    },
+    {
+      "group": 4,
+      "parents": [
+        "A01.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "以谱系或演化动力为主的群体研究、专项临床和育种资料。",
+      "proposal": "演化和专项应用可排除；分离传递、数量关联、基因功能分别限定。"
+    },
+    {
+      "group": 5,
+      "parents": [
+        "A01.04"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "仅报告已形成转录产物、多组学测量方法或专病机制。",
+      "proposal": "“仅报告已形成转录产物”应限无调控问题的表达资料；不能排除调控研究的表达读出。"
+    },
+    {
+      "group": 6,
+      "parents": [
+        "A02.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "结构方法验证、基因调控机制、按细胞图谱或疾病组织的表达资产。",
+      "proposal": "排除结构方法验证合理，但独立三维RNA构象与核酸功能未完全区分；补结构归属与细胞图谱边界。"
+    },
+    {
+      "group": 7,
+      "parents": [
+        "A02.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "三维结构或构象为唯一终点的资料、人工构件性能和方法成绩。",
+      "proposal": "结构主结果、人工构件与方法评分可排除；序列功能、丰度、翻译后修饰各有观测单位。"
+    },
+    {
+      "group": 8,
+      "parents": [
+        "A02.03"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "工程化性能验收、结构预测方法测试、无结构对象的组学。",
+      "proposal": "排除方法测试与无结构组学；单体/复合物/时间轨迹补各自直接结果。"
+    },
+    {
+      "group": 9,
+      "parents": [
+        "A02.04"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "整个生物体生理衔接、生产代谢工程和小分子探针方法。",
+      "proposal": "整体生理、生产代谢工程与探针专项排除合理；反应、代谢物、通量、能量机制另分。"
+    },
+    {
+      "group": 10,
+      "parents": [
+        "A02.05"
+      ],
+      "marked_children": 2,
+      "group_proposal": "C",
+      "original_exclusion": "代谢通路和明确药品的治疗效应，或通用测量技术性能。",
+      "proposal": "明确治疗效应可排除，但普通化学性质可支持药理研究；不能把所有有关代谢的探针排除。"
+    },
+    {
+      "group": 11,
+      "parents": [
+        "A03.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "组织空间依赖、特定细胞过程调控或以疾病直接结局为核心。",
+      "proposal": "组织空间及专门过程作为主交付时转出；身份、形态与亚细胞组成各设专属规则。"
+    },
+    {
+      "group": 12,
+      "parents": [
+        "A03.03"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "成熟组织维持、整体生命历程、妇产临床结果。",
+      "proposal": "成熟组织与临床结果不属自然发育；补细胞命运、全胚、生殖、器官范围。"
+    },
+    {
+      "group": 13,
+      "parents": [
+        "A03.04"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "以配准算法验证为主的发布或具有明确病例疾病终点的专病资产。",
+      "proposal": "排除方法及专病合理；须将单细胞系统动态与多细胞组织层结果分开。"
+    },
+    {
+      "group": 14,
+      "parents": [
+        "A04.01"
+      ],
+      "marked_children": 4,
+      "group_proposal": "C",
+      "original_exclusion": "病理心肺结局或模型本身性能；细胞代谢机制归分子或细胞主题。",
+      "proposal": "“病理心肺结局”只覆盖心肺，须改为所有器官专病结局；细胞机制与器官生理依主终点区分。"
+    },
+    {
+      "group": 15,
+      "parents": [
+        "A04.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "以行为表现为解释终点者、神经精神疾病和算法工具评估。",
+      "proposal": "行为主结果、临床病理、算法评分可排除；神经细胞、环路、认知各分。"
+    },
+    {
+      "group": 16,
+      "parents": [
+        "A04.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "神经解释机制、临床认知障碍与环境中种群尺度过程。",
+      "proposal": "神经机制、临床认知及种群过程与行为主结果区分；行为类别补直接事件规则。"
+    },
+    {
+      "group": 17,
+      "parents": [
+        "A04.04"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "细胞衰老及临床老年综合征。",
+      "proposal": "细胞衰老与老年临床综合征排除合理；整体衰老与节律应激需按科学问题。"
+    },
+    {
+      "group": 18,
+      "parents": [
+        "A05.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "通用细胞过程、栽培性状、植物保护和生态群落。",
+      "proposal": "通用细胞过程、栽培生产、植物保护与自然生态群落边界可保留；自然防御和农业保护区别明确。"
+    },
+    {
+      "group": 19,
+      "parents": [
+        "A05.02"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "以通用神经、生理机制或跨物种形态比较为主及养殖兽医。",
+      "proposal": "通用机制、显式比较、养殖兽医按主问题转出；动物类群互斥规则保留。"
+    },
+    {
+      "group": 20,
+      "parents": [
+        "A05.03"
+      ],
+      "marked_children": 2,
+      "group_proposal": "C",
+      "original_exclusion": "只有单个类群研究、以系统发育为唯一结局或跨类群的无比较汇编。",
+      "proposal": "“只有单个类群研究”不能排除同一类群内的真实跨物种比较；改为无比较问题的单对象研究。"
+    },
+    {
+      "group": 21,
+      "parents": [
+        "A06.01"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "以分布过程、环境驱动、自然选择或生产性能为主要结果。",
+      "proposal": "分布过程、自然选择和生产不是分类清查本身；分类与系统发育的不同结果需明确。"
+    },
+    {
+      "group": 22,
+      "parents": [
+        "A06.02"
+      ],
+      "marked_children": 4,
+      "group_proposal": "C",
+      "original_exclusion": "单属性遗传效应、系统树的纯识别或专项育种生产。",
+      "proposal": "系统树不必是“纯识别”；按构树/系统分类与演化机制检验区分，保留演化证据中的树。"
+    },
+    {
+      "group": 23,
+      "parents": [
+        "A06.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "以专门数据任务评分、经营性资源评估或生态物质通量为主体。",
+      "proposal": "方法竞赛、经营性资源、生态物质通量按主结果排除；种群、群落、空间分布另分。"
+    },
+    {
+      "group": 24,
+      "parents": [
+        "A06.04"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "纯地球物理、人体药物毒理和以生产为主的农艺管理。",
+      "proposal": "纯地球物理、人体药物毒理、生产管理可排除；环境过程与生物响应必须可关联。"
+    },
+    {
+      "group": 25,
+      "parents": [
+        "A06.05"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。",
+      "proposal": "工程制造与生产指标转出；保护/恢复/入侵风险按直接对象及行动结果。"
+    },
+    {
+      "group": 26,
+      "parents": [
+        "A07.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "一般生命机制和病种专用且识别明确的临床研究。",
+      "proposal": "“病种专用且识别明确的临床研究”不能一概排除医学遗传和罕见病；仅已有明确专科中心且非通用医学遗传主问题时转出。"
+    },
+    {
+      "group": 27,
+      "parents": [
+        "A07.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "仅使用肿瘤细胞系的一般扰动图谱或通用检测方法。",
+      "proposal": "仅使用肿瘤细胞系的通用研究和检测技术评测不入肿瘤专题；肿瘤机制/微环境/诊疗分开。"
+    },
+    {
+      "group": 28,
+      "parents": [
+        "A07.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "一般宿主互作、动物疫病、分子药理和人群监测专门主题。",
+      "proposal": "普通宿主互作、动物疫病、分子药理与人群监测另编；感染机制/诊断/干预明确主语。"
+    },
+    {
+      "group": 29,
+      "parents": [
+        "A07.04"
+      ],
+      "marked_children": 7,
+      "group_proposal": "R",
+      "original_exclusion": "正常生理、跨专科病例汇编、相同器官的工程装置评测。",
+      "proposal": "正常器官、综合病例和独立工程评测排除合理；器官与病种另作判定。"
+    },
+    {
+      "group": 30,
+      "parents": [
+        "A07.05"
+      ],
+      "marked_children": 1,
+      "group_proposal": "R",
+      "original_exclusion": "正常神经机制、行为心理的一般实验、认知算法性能。",
+      "proposal": "健康神经、行为及认知算法另编；临床神经与精神疾病明确主诊断与病因。"
+    },
+    {
+      "group": 31,
+      "parents": [
+        "A07.06"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "仅由年龄或性别筛选的通用心肾等专病资产。",
+      "proposal": "人口学筛选不是生命周期医学的充分条件；生殖医学的非阶段性范围应单独保证。"
+    },
+    {
+      "group": 32,
+      "parents": [
+        "A07.07"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "作为跨科全量汇编的病历、以工具或装置性能为主要观测的工程研究。",
+      "proposal": "跨科全量和设备评价转出；手术、重症和围术期各定义主结果。"
+    },
+    {
+      "group": 33,
+      "parents": [
+        "A07.08"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "疾病特异的单专科数据；工具与诊断算法自身性能的独立评测。",
+      "proposal": "疾病专项、纯方法评测排除；跨疾病诊断、综合临床时序各设边界。"
+    },
+    {
+      "group": 34,
+      "parents": [
+        "A07.09"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "个体临床、非人动物疫病、环境本身的自然研究。",
+      "proposal": "个体临床、动物疫病和纯环境过程另编；人群疾病发生、传播、暴露、预防各区分。"
+    },
+    {
+      "group": 35,
+      "parents": [
+        "A07.10"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "自然生理、药物机制和行政管理本身。",
+      "proposal": "正常生理、药物机制和行政管理本身另编；护理/康复/服务健康终点具体化。"
+    },
+    {
+      "group": 36,
+      "parents": [
+        "A07.11"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "比较解剖、正常功能和跨专科诊断技术。",
+      "proposal": "比较解剖、正常功能、纯跨专科技术另编；专科疾病主语优先。"
+    },
+    {
+      "group": 37,
+      "parents": [
+        "A07.12"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "非临床药材成分、加工实验和工艺开发。",
+      "proposal": "非临床药材与工艺转药学；传统医学与整合医学临床资产按诊疗研究问题。"
+    },
+    {
+      "group": 38,
+      "parents": [
+        "A08.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "一般植物发育、自然选择和独立参考组装。",
+      "proposal": "一般植物发育、自然选择、独立参考组装另编；育种、性状与G×E×P配对按主交付。"
+    },
+    {
+      "group": 39,
+      "parents": [
+        "A08.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "自然植物生理、食品加工，适用作物且无园艺专门设计。",
+      "proposal": "“适用作物且无园艺专门设计”不应排除园艺生产系统的通用试验；以实际科学场景而非作物适用性区分。"
+    },
+    {
+      "group": 40,
+      "parents": [
+        "A08.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "自然生物互作、生产无关的农药性质和人类健康。",
+      "proposal": "无生产问题的自然互作、普通化学性质和人类健康另编；防治与病原/害虫研究区分。"
+    },
+    {
+      "group": 41,
+      "parents": [
+        "A08.04"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "无生产目标的野外生态、通用生物工程和纯遥感方法。",
+      "proposal": "非生产野外生态、通用工程和纯遥感方法另编；农业资源与生产优化不同。"
+    },
+    {
+      "group": 42,
+      "parents": [
+        "A08.05"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "兽医诊疗、野生动物行为及总体人类食品结局。",
+      "proposal": "兽医诊疗、野生行为和人类营养另编；育种、动物营养与生产福利分开。"
+    },
+    {
+      "group": 43,
+      "parents": [
+        "A08.06"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "人群感染结局及一般生理、动物生产效率和食品链溯源。",
+      "proposal": "人群感染、一般生理、生产效率和食品链另编；动物诊疗与病理各定义。"
+    },
+    {
+      "group": 44,
+      "parents": [
+        "A08.07"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "野外物种保育主问题、通用遗传机制、水产品加工。",
+      "proposal": "自然保护、通用遗传、水产品加工另编；育种、养殖、资源利用区分。"
+    },
+    {
+      "group": 45,
+      "parents": [
+        "A08.08"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "保护区群落和碳过程等纯生态目标、一般植物生理。",
+      "proposal": "保护区自然生态和一般生理另编；林草改良、林木生产与草地经营分开。"
+    },
+    {
+      "group": 46,
+      "parents": [
+        "A09.01"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "自然调控、直接治疗或育种结局、设计软件本身性能。",
+      "proposal": "自然调控、专项治疗育种及工具性能排除；遗传元件、线路、组装系统分别界定。"
+    },
+    {
+      "group": 47,
+      "parents": [
+        "A09.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "天然序列和结构研究、直接治疗特异终点及生成方法评分。",
+      "proposal": "天然结构与序列、治疗专项、生成方法评分另编；工程分子设计、性能优化和实测验证界定。"
+    },
+    {
+      "group": 48,
+      "parents": [
+        "A09.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "天然代谢、工厂控制作为主结局及以药物质量为主的问题。",
+      "proposal": "“工厂控制作为主结局”只在通用过程控制时转出，若直接评价工程菌株性能仍可纳入；药品质量专项另编。"
+    },
+    {
+      "group": 49,
+      "parents": [
+        "A09.04"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "自然组织形成、疾病病理、临床患者疗效。",
+      "proposal": "自然发育、疾病病理及临床疗效排除；独立细胞、组织、材料直接对象分别限定。"
+    },
+    {
+      "group": 50,
+      "parents": [
+        "A09.05"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "一般培养资料、食品或药品专项质量和环境修复。",
+      "proposal": "普通培养、食品药品专项、环境修复另编；发酵、反应器、产品质量按直接终点。"
+    },
+    {
+      "group": 51,
+      "parents": [
+        "A09.06"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "自然环境生态监测及通用生产制造。",
+      "proposal": "自然环境与通用生产另编；环境修复及资源转化的工程目标需要明示。"
+    },
+    {
+      "group": 52,
+      "parents": [
+        "A10.01"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "普通组织、细胞、分子数据即使由相同技术生成。",
+      "proposal": "用技术产生的普通事实排除合理；测序、成像、传感和计量以被测方法区分。"
+    },
+    {
+      "group": 53,
+      "parents": [
+        "A10.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "生物现象本身为结果的分析；智能 Agent 的真实任务验证。",
+      "proposal": "科学现象本身与Agent任务验证转出；序列分析、统计推断、多模态整合按方法主结果。"
+    },
+    {
+      "group": 54,
+      "parents": [
+        "A10.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "模拟预测结果本身用于解释对象，以及数学模型为辅助字段。",
+      "proposal": "“数学模型为辅助字段”本身不是排除完整方法资产的充分依据；按直接仿真方法与科学模拟结果区分。"
+    },
+    {
+      "group": 55,
+      "parents": [
+        "A10.04"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "Agent 工作任务及完整科研流程的能力评价、普通训练语料。",
+      "proposal": "Agent工作任务及普通训练语料另编；训练方法、能力评测、可靠性研究按被测对象。"
+    },
+    {
+      "group": 56,
+      "parents": [
+        "A10.05"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "从工具生成的普通生物事实、无执行情境的模型特征评测。",
+      "proposal": "普通生物事实及非Agent模型评测另编；工作流与主动学习方法分开。"
+    },
+    {
+      "group": 57,
+      "parents": [
+        "A10.06"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "具体学科知识图谱、文献集合和常规数据获取。",
+      "proposal": "专题图谱可作为本体评价输入，不应排除其独立方法评测；区分原始事实与派生评测发布。"
+    },
+    {
+      "group": 58,
+      "parents": [
+        "A11.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "明确病种临床结局、适应性记忆及工程化免疫构件。",
+      "proposal": "专病、适应性及工程免疫另编；固有识别、效应与炎症区分。"
+    },
+    {
+      "group": 59,
+      "parents": [
+        "A11.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "专病干预结局、主要描述组织稳态或先天炎症。",
+      "proposal": "专病、系统稳态与先天炎症另编；B/T谱系和受体谱需专属排除。"
+    },
+    {
+      "group": 60,
+      "parents": [
+        "A11.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "以单细胞谱系机制或临床病种结局为中心的资产。",
+      "proposal": "单细胞谱系是观测单位，不等于单一谱系主机制；若直接研究系统免疫或组织调控仍可收录。"
+    },
+    {
+      "group": 61,
+      "parents": [
+        "A12.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "微生物群落环境关联、临床感染、方法平台能力或人工菌株性能。",
+      "proposal": "群落、临床、平台及工程菌株另编；细菌古菌的结构、生长代谢与适应区分。"
+    },
+    {
+      "group": 62,
+      "parents": [
+        "A12.02"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "大型藻类、群落生态、临床感染与农业病害。",
+      "proposal": "大型藻类、群落、疾病与农害另编；真菌与其他微型真核明确类群。"
+    },
+    {
+      "group": 63,
+      "parents": [
+        "A12.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "人类或动物临床疾病结局、疫病群体监测及工程。",
+      "proposal": "临床、人群监测和工程另编；病毒结构、复制与宿主机制区分。"
+    },
+    {
+      "group": 64,
+      "parents": [
+        "A12.04"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "仅有单个菌株功能、专门临床治疗或直接生产效果。",
+      "proposal": "“专门临床治疗”过窄；以具体疾病或人群健康为主要科学终点均需专项裁决。"
+    },
+    {
+      "group": 65,
+      "parents": [
+        "A13.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "通用构件工程或药物效应明确后的系统药理。",
+      "proposal": "通用工程和明确药理作用研究另编；治疗靶点、筛选、设计按发布结果。"
+    },
+    {
+      "group": 66,
+      "parents": [
+        "A13.02"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "通用化学探针、细胞状态图谱和群体临床疗效。",
+      "proposal": "化学探针、通用细胞图谱、综合临床疗效另编；药效、靶点及药物响应区分。"
+    },
+    {
+      "group": 67,
+      "parents": [
+        "A13.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "食品安全风险、环境毒理、自然生化过程及无药物目标的分子数据。",
+      "proposal": "非药物风险及自然代谢另编；ADME、安全与个体响应按直接测量。"
+    },
+    {
+      "group": 68,
+      "parents": [
+        "A13.04"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "临床诊疗结果、食品成分、通用工业制造且未标注药物。",
+      "proposal": "临床、食品、无药物质量终点的通用制造另编；制剂、质量、药材分别判定。"
+    },
+    {
+      "group": 69,
+      "parents": [
+        "A14.01"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "人群健康干预、上游品种生产和单纯分析方法性能。",
+      "proposal": "人群干预、上游生产、方法性能另编；营养组成、感官性质、生物活性明确。"
+    },
+    {
+      "group": 70,
+      "parents": [
+        "A14.02"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "一般微生物机制、人类临床感染、过程工厂管理或独立测序工具。",
+      "proposal": "一般微生物、临床感染、工厂管理及独立测序工具另编；食品风险及真实性区分。"
+    },
+    {
+      "group": 71,
+      "parents": [
+        "A14.03"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "通用生产宿主和生物过程方法，食品成分的静态参考条目。",
+      "proposal": "通用生产、方法与静态成分另编；加工、发酵、保藏依据直接过程。"
+    },
+    {
+      "group": 72,
+      "parents": [
+        "E00.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "C",
+      "original_exclusion": "可主题拆分、有明确主问题、待核验或仅多模态的资源。",
+      "proposal": "“仅多模态”应表述为同一知识域内多模态不充分；真正跨域的多模态图谱仍可入00。"
+    },
+    {
+      "group": 73,
+      "parents": [
+        "E01.01",
+        "E01.01.01",
+        "E01.01.02",
+        "E01.01.03"
+      ],
+      "marked_children": 12,
+      "group_proposal": "C",
+      "original_exclusion": "疾病、专项育种和跨代演化为唯一科学问题。",
+      "proposal": "“唯一科学问题”阈值过严且容易把多目的专项遗漏；改为主要科学交付。"
+    },
+    {
+      "group": 74,
+      "parents": [
+        "E01.02",
+        "E01.02.01",
+        "E01.02.02"
+      ],
+      "marked_children": 10,
+      "group_proposal": "R",
+      "original_exclusion": "以生物分子三维结构或组织细胞空间为主要交付，或一般算法。",
+      "proposal": "独立分子三维结构、组织空间和一般算法另编；基因调控/转录产物各限定。"
+    },
+    {
+      "group": 75,
+      "parents": [
+        "E01.03",
+        "E01.03.01",
+        "E01.03.02"
+      ],
+      "marked_children": 10,
+      "group_proposal": "R",
+      "original_exclusion": "空间结构与分子轨迹、疾病治疗、人工构件工程或纯方法成绩。",
+      "proposal": "结构轨迹、疾病治疗、工程及方法另编；注意天然分子功能与药理、反应和分子属性区分。"
+    },
+    {
+      "group": 76,
+      "parents": [
+        "E01.04",
+        "E01.04.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "空间关系仅为算法基准或人工构件的工程性能结局。",
+      "proposal": "纯结构算法评分、人工构件性能另编；单体/复合体/动态区别。"
+    },
+    {
+      "group": 77,
+      "parents": [
+        "E01.05.01"
+      ],
+      "marked_children": 3,
+      "group_proposal": "R",
+      "original_exclusion": "发育阶段或组织空间组织为主、人类专病、人群健康和平台性能。",
+      "proposal": "发育、组织空间、专病与平台转出；静态细胞身份及形态、亚细胞结构按直接对象。"
+    },
+    {
+      "group": 78,
+      "parents": [
+        "E01.06",
+        "E01.06.01",
+        "E01.06.02"
+      ],
+      "marked_children": 9,
+      "group_proposal": "R",
+      "original_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。",
+      "proposal": "独立细胞扰动、器官临床、技术评分另编；组织级多组学及全胚、器官发育按主单位。"
+    },
+    {
+      "group": 79,
+      "parents": [
+        "E01.07",
+        "E01.07.01",
+        "E01.07.02",
+        "E01.07.03",
+        "E01.07.04",
+        "E01.07.05"
+      ],
+      "marked_children": 17,
+      "group_proposal": "R",
+      "original_exclusion": "疾病专病、神经免疫机制、自然群落、生产端点。",
+      "proposal": "专病、神经免疫、自然群落和生产端点另编；通用器官与类群特有/比较需专属条件。"
+    },
+    {
+      "group": 80,
+      "parents": [
+        "E01.08",
+        "E01.08.01",
+        "E01.08.02"
+      ],
+      "marked_children": 8,
+      "group_proposal": "R",
+      "original_exclusion": "临床神经精神障碍及研究方法本身的性能。",
+      "proposal": "临床精神神经疾病及方法性能另编；神经机制和行为主结果另设区分。"
+    },
+    {
+      "group": 81,
+      "parents": [
+        "E01.09",
+        "E01.09.01",
+        "E01.09.02",
+        "E01.09.03"
+      ],
+      "marked_children": 12,
+      "group_proposal": "R",
+      "original_exclusion": "临床诊疗、非人动物疫病控制、人工工程化免疫设计。",
+      "proposal": "临床、动物疫病控制、工程免疫另编；固有/适应/系统按主要机制。"
+    },
+    {
+      "group": 82,
+      "parents": [
+        "E01.10",
+        "E01.10.01",
+        "E01.10.02",
+        "E01.10.03"
+      ],
+      "marked_children": 11,
+      "group_proposal": "R",
+      "original_exclusion": "群落生态、人或动物感染结局、工程构建和实验平台基准。",
+      "proposal": "群落、感染结局、工程、平台基准另编；独立通用基因组与病毒学专业边界补明。"
+    },
+    {
+      "group": 83,
+      "parents": [
+        "E02.01",
+        "E02.01.01",
+        "E02.01.02"
+      ],
+      "marked_children": 8,
+      "group_proposal": "R",
+      "original_exclusion": "以人工育种或药物研究为主、图像识别方法的独立成绩。",
+      "proposal": "人工育种、药物和识别方法成绩排除；分类清查与演化检验区分。"
+    },
+    {
+      "group": 84,
+      "parents": [
+        "E02.02",
+        "E02.02.01",
+        "E02.02.02"
+      ],
+      "marked_children": 8,
+      "group_proposal": "R",
+      "original_exclusion": "人群临床终点、产业管理结果、只评估方法的比赛。",
+      "proposal": "人群临床、产业管理、方法评分另编；普通群落与微生物组需互斥专属规则。"
+    },
+    {
+      "group": 85,
+      "parents": [
+        "E02.03",
+        "E02.03.01",
+        "E02.03.02"
+      ],
+      "marked_children": 9,
+      "group_proposal": "R",
+      "original_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。",
+      "proposal": "经营优化和工程性能另编；保护恢复干预与自然环境响应需细分。"
+    },
+    {
+      "group": 86,
+      "parents": [
+        "E03.01",
+        "E03.01.01",
+        "E03.01.02",
+        "E03.01.03"
+      ],
+      "marked_children": 12,
+      "group_proposal": "R",
+      "original_exclusion": "无明确疾病中心的一般组成、自然宿主互作、方法成绩。",
+      "proposal": "无疾病主语、自然宿主互作和方法成绩另编；重大疾病专题与一般医学遗传分别界定。"
+    },
+    {
+      "group": 87,
+      "parents": [
+        "E03.02",
+        "E03.02.01",
+        "E03.02.02",
+        "E03.02.03",
+        "E03.02.04"
+      ],
+      "marked_children": 19,
+      "group_proposal": "R",
+      "original_exclusion": "正常器官生理、专门方法评价、跨专科临床汇编。",
+      "proposal": "正常生理、方法及综合病例排除；疾病专科和阶段相关医学需专属排除。"
+    },
+    {
+      "group": 88,
+      "parents": [
+        "E03.03",
+        "E03.03.01",
+        "E03.03.02",
+        "E03.03.03"
+      ],
+      "marked_children": 13,
+      "group_proposal": "C",
+      "original_exclusion": "专病科学机制，工具性能和通用构件工程。",
+      "proposal": "“专病科学机制”不应排除与临床干预共同发布且主要结果是临床流程的资产；依直接交付界定。"
+    },
+    {
+      "group": 89,
+      "parents": [
+        "E03.04",
+        "E03.04.01",
+        "E03.04.02",
+        "E03.04.03",
+        "E03.04.04"
+      ],
+      "marked_children": 16,
+      "group_proposal": "C",
+      "original_exclusion": "非专项的生物分子化学、整个细胞响应图谱及通用生物制造。",
+      "proposal": "“整个细胞响应图谱”不能一律排除；若明确以药物机制及选择性为主要科学结果仍可入药学。"
+    },
+    {
+      "group": 90,
+      "parents": [
+        "E03.05",
+        "E03.05.01",
+        "E03.05.02"
+      ],
+      "marked_children": 6,
+      "group_proposal": "R",
+      "original_exclusion": "自然种群生态、单次临床病例过程或一般动物疫病。",
+      "proposal": "自然生态、个体病例及动物疫病另编；人群观察/监测/暴露/预防区分。"
+    },
+    {
+      "group": 91,
+      "parents": [
+        "E04.01",
+        "E04.01.01",
+        "E04.01.02"
+      ],
+      "marked_children": 7,
+      "group_proposal": "R",
+      "original_exclusion": "通用基因组参考、自然选择与一般遗传规律。",
+      "proposal": "一般参考、自然选择与遗传机制另编；植物和动物育种按利用对象。"
+    },
+    {
+      "group": 92,
+      "parents": [
+        "E04.02",
+        "E04.02.01",
+        "E04.02.02"
+      ],
+      "marked_children": 9,
+      "group_proposal": "C",
+      "original_exclusion": "自然植物生物学、工业品种工程的通用设计验证和食品加工。",
+      "proposal": "“工业品种工程的通用设计验证”需要区分明确农业生产性状的工程育种与通用构件；不应排除前者。"
+    },
+    {
+      "group": 93,
+      "parents": [
+        "E04.03",
+        "E04.03.01",
+        "E04.03.02",
+        "E04.03.03"
+      ],
+      "marked_children": 9,
+      "group_proposal": "R",
+      "original_exclusion": "自然群落保护及兽医直接病理；畜禽育种可另归改良。",
+      "proposal": "自然保护、兽医病理和专项育种另编；动物、水产、林草按生产系统及结果。"
+    },
+    {
+      "group": 94,
+      "parents": [
+        "E04.04",
+        "E04.04.01"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "人类感染结果和一般生产水平，比较医学须以动物健康为主。",
+      "proposal": "人类感染、一般生产另编；动物主健康与人类主健康的比较医学区分。"
+    },
+    {
+      "group": 95,
+      "parents": [
+        "E04.05",
+        "E04.05.01"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "无生产问题的生态环境，纯物理环境与通用监测方法。",
+      "proposal": "无生产问题的生态、纯物理环境与通用监测另编；资源过程和经营优化分别限定。"
+    },
+    {
+      "group": 96,
+      "parents": [
+        "E04.06",
+        "E04.06.01",
+        "E04.06.02",
+        "E04.06.03"
+      ],
+      "marked_children": 10,
+      "group_proposal": "R",
+      "original_exclusion": "直接人群健康干预、非食品专项工业制造与原料生产。",
+      "proposal": "人群干预、通用制造、原料生产另编；食品组成、安全及加工的直接对象区分。"
+    },
+    {
+      "group": 97,
+      "parents": [
+        "E05.01"
+      ],
+      "marked_children": 2,
+      "group_proposal": "R",
+      "original_exclusion": "天然分子机制、已明确的专项疗效和设计算法评估。",
+      "proposal": "天然机制、专项疗效及设计算法另编；遗传元件/工程分子的主评价对象。"
+    },
+    {
+      "group": 98,
+      "parents": [
+        "E05.03"
+      ],
+      "marked_children": 1,
+      "group_proposal": "R",
+      "original_exclusion": "天然组织发育、通用单细胞构件及临床患者疗效。",
+      "proposal": "天然组织、独立单细胞构件及临床疗效另编；组织系统与材料本体区分。"
+    },
+    {
+      "group": 99,
+      "parents": [
+        "E05.04",
+        "E05.04.01"
+      ],
+      "marked_children": 5,
+      "group_proposal": "R",
+      "original_exclusion": "食品、药品直接专项质量或自然生态观测。",
+      "proposal": "食品药品专项、自然生态另编；生物制造过程的直接生产结果。"
+    },
+    {
+      "group": 100,
+      "parents": [
+        "E06.01",
+        "E06.01.01",
+        "E06.01.02"
+      ],
+      "marked_children": 6,
+      "group_proposal": "R",
+      "original_exclusion": "用该技术产生的普通科学事实、临床疾病结果。",
+      "proposal": "测量产生的普通科学事实、临床疾病另编；组学成像与物化传感/计量分开。"
+    },
+    {
+      "group": 101,
+      "parents": [
+        "E06.02",
+        "E06.02.01",
+        "E06.02.02"
+      ],
+      "marked_children": 8,
+      "group_proposal": "R",
+      "original_exclusion": "真实对象的模拟结果及直接应用测量，独立 Agent 评测。",
+      "proposal": "科学模拟结果与Agent评测另编；数据分析方法与仿真方法的被评价对象区分。"
+    },
+    {
+      "group": 102,
+      "parents": [
+        "E06.03",
+        "E06.03.01",
+        "E06.03.02"
+      ],
+      "marked_children": 6,
+      "group_proposal": "R",
+      "original_exclusion": "训练所用普通科学资产、工程构件实测表现。",
+      "proposal": "普通训练资产及工程构件表现另编；基础模型、Agent及自主研究的能力边界明确。"
+    },
+    {
+      "group": 103,
+      "parents": [
+        "E06.04",
+        "E06.04.01"
+      ],
+      "marked_children": 4,
+      "group_proposal": "R",
+      "original_exclusion": "面向具体科学疾病或物种的知识图谱、合规管理流水数据。",
+      "proposal": "专题事实图谱及管理流水另编；方法学本体、元数据溯源与质量治理评价区分。"
+    }
+  ]
+}

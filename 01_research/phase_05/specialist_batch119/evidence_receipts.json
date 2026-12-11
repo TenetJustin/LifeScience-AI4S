@@ -1,0 +1,91 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "sources": [
+    {
+      "source_id": "STATCAN-SYMBOLS",
+      "url": "https://www.statcan.gc.ca/en/concepts/definitions/guide-symbol",
+      "retrieved_at": "2026-12-11T09:36:21+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.statcan.gc.ca/en/concepts/definitions/guide-symbol",
+      "content_type": "text/html",
+      "bytes": 41743,
+      "sha256": "5a4be02732a2538b9513919ac5a3a5418bc7a9f1b2f4ed1a482207fe556a22f5",
+      "publisher": "Statistics Canada",
+      "edition": "Standard table symbols；官方网页修订标识 2025-04-07，独立首次发布日期未核",
+      "publication_date": null,
+      "revision_date": "2025-04-07"
+    },
+    {
+      "source_id": "STATCAN-TABLE-CODES",
+      "url": "https://www.statcan.gc.ca/en/developers/wds/user-guide",
+      "retrieved_at": "2026-12-11T09:36:21+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.statcan.gc.ca/en/developers/wds/user-guide",
+      "content_type": "text/html",
+      "bytes": 396119,
+      "sha256": "88946b6a702d973430c88bcd3225516d59a1ce01996c329ced0304a92cef8b12",
+      "publisher": "Statistics Canada",
+      "edition": "Web Data Service (WDS) User Guide / Appendix A；官方网页修订标识 2025-06-10，独立首次发布日期未核",
+      "publication_date": null,
+      "revision_date": "2025-06-10"
+    },
+    {
+      "source_id": "STATCAN-2025-Q1",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250618/dq250618a-eng.htm",
+      "retrieved_at": "2026-12-11T09:37:04+08:00",
+      "status_code": 200,
+      "effective_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250618/dq250618a-eng.htm",
+      "content_type": "text/html",
+      "bytes": 47642,
+      "sha256": "979a8c9f01ef00801adc79b183e28947e3e79572f982f9b83e324e698e89cd41",
+      "publisher": "Statistics Canada",
+      "edition": "The Daily / Canada’s population estimates, first quarter 2025；正式稿 2025-06-18",
+      "publication_date": "2025-06-18",
+      "revision_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B119-ZERO",
+      "source_id": "STATCAN-SYMBOLS",
+      "locator": "Standard table symbols / zero and rounded zero",
+      "nearby_text": "true zero or a value rounded to zero / value rounded to 0 (zero) where there is a meaningful distinction",
+      "interpretation": "常规零符不一定区分真零和舍入零。需要区分时，另有用于舍入零的特定显示符。"
+    },
+    {
+      "id": "B119-MISSING",
+      "source_id": "STATCAN-SYMBOLS",
+      "locator": "Standard table symbols / reference period absence and confidentiality",
+      "nearby_text": "not available for a specific reference period / suppressed to meet the confidentiality requirements",
+      "interpretation": "时段缺值与保密省略是两种信息角色，不产生可用的数值。"
+    },
+    {
+      "id": "B119-RELIABILITY",
+      "source_id": "STATCAN-SYMBOLS",
+      "locator": "Standard table symbols / unreliable results",
+      "nearby_text": "too unreliable to be published",
+      "interpretation": "可靠性不足与零值各有不同的发布含义。"
+    },
+    {
+      "id": "B119-FIELDS",
+      "source_id": "STATCAN-TABLE-CODES",
+      "locator": "WDS User Guide / data object descriptors and Appendix A",
+      "nearby_text": "symbolCode Integer Symbol codes / statusCode Integer Status codes",
+      "interpretation": "发布字段将展示符号与状态分别存放。"
+    },
+    {
+      "id": "B119-BASE",
+      "source_id": "STATCAN-2025-Q1",
+      "locator": "The Daily / Note to readers / base of population estimates",
+      "nearby_text": "2021 Census counts, adjusted for census net undercoverage",
+      "interpretation": "估计发布与作为基准的实际普查计数有明确派生关系；二者分别标识。"
+    },
+    {
+      "id": "B119-PRELIMINARY",
+      "source_id": "STATCAN-2025-Q1",
+      "locator": "The Daily / Note to readers / estimate status",
+      "nearby_text": "considered preliminary and will be updated",
+      "interpretation": "发布者明确初步结果和尚可修订的状态。"
+    }
+  ]
+}

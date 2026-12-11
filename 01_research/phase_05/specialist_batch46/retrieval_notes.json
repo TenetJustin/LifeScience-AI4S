@@ -1,0 +1,170 @@
+[
+  {
+    "source_id": "WEED-FIELD-YIELD-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=weed+density+cover+crop+yield+winter+wheat+on+farm+field+survey+weed+abundance+field+observational+agricultural+yields+across+fields&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=weed+density+cover+crop+yield+winter+wheat+on+farm+field+survey+weed+abundance+field+observational+agricultural+yields+across+fields&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1412,
+    "diagnostic": "",
+    "result": "限定题录检索返回跨研究和估算分析，未证成同地块自然配对。",
+    "substitute_anchor_ids": [
+      "B46-WEED-FIELD-YIELD"
+    ]
+  },
+  {
+    "source_id": "WEED-YIELD-PAIRS-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=weed+abundance+crop+yields+observational+survey+organic+wheat+fields+observational+measured+yield+weed+species+density+paired+quadrat&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=weed+abundance+crop+yields+observational+survey+organic+wheat+fields+observational+measured+yield+weed+species+density+paired+quadrat&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 1315,
+    "diagnostic": "",
+    "result": "题录多涉及操作性应用和对照，未沿该方向取材。",
+    "substitute_anchor_ids": [
+      "B46-WEED-NATURAL-DENSITY"
+    ]
+  },
+  {
+    "source_id": "SEA-PH-INDICATOR-SEARCH",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=Liu+Byrne+purification+characterization+meta+cresol+purple+spectrophotometric+seawater+pH+2011+properties&rows=5&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=Liu+Byrne+purification+characterization+meta+cresol+purple+spectrophotometric+seawater+pH+2011+properties&rows=5&select=DOI%2Ctitle%2CURL",
+    "http_status": 429,
+    "bytes": 0,
+    "diagnostic": "",
+    "result": "题录请求返回 429，采用独立的精确 DOI 对照。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-PROPERTY"
+    ]
+  },
+  {
+    "source_id": "DEEPWEEDS-OFFICIAL-MANIFEST",
+    "request_url": "https://api.github.com/repos/AlexOlsen/DeepWeeds/contents",
+    "effective_url": "https://api.github.com/repos/AlexOlsen/DeepWeeds/contents",
+    "http_status": 200,
+    "bytes": 5833,
+    "diagnostic": "",
+    "result": "仓库根目录范围过宽，以明确的标签目录和固定提交代替。",
+    "substitute_anchor_ids": [
+      "B46-WEED-LABEL-BLOB"
+    ]
+  },
+  {
+    "source_id": "DEEPWEEDS-ORIGINAL-PAPER",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6377594/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6377594/",
+    "http_status": 200,
+    "bytes": 177266,
+    "diagnostic": "",
+    "result": "猜测的 PMCID 正文主题与目标不符，未使用；精确 DOI 定位正确原文。",
+    "substitute_anchor_ids": [
+      "B46-WEED-PHOTO"
+    ]
+  },
+  {
+    "source_id": "SEA-PH-INDICATOR-PUBCHEM",
+    "request_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/m-cresol%20purple/property/Title/JSON",
+    "effective_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/m-cresol%20purple/property/Title/JSON",
+    "http_status": 200,
+    "bytes": 128,
+    "diagnostic": "",
+    "result": "普通 CID 查询只确认题名，改取同 CID 的 CAS 注册区。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "SEA-PH-INDICATOR-PAPER",
+    "request_url": "https://doi.org/10.1021/es200665d",
+    "effective_url": "https://pubs.acs.org/doi/10.1021/es200665d",
+    "http_status": 403,
+    "bytes": 5831,
+    "diagnostic": "",
+    "result": "出版方 DOI 入口返回 403，从 PMC 正文核对同 DOI。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-PROPERTY"
+    ]
+  },
+  {
+    "source_id": "SEA-PH-INDICATOR-DOI-META",
+    "request_url": "https://api.crossref.org/works/10.1021%2Fes200665d",
+    "effective_url": "https://api.crossref.org/works/10.1021%2Fes200665d",
+    "http_status": 200,
+    "bytes": 7018,
+    "diagnostic": "",
+    "result": "Crossref 只回书目信息，没有采用为物性证据。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-PROPERTY"
+    ]
+  },
+  {
+    "source_id": "NATIVE-WEED-YIELD-PMC-SEARCH",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22weed+species+richness%22%5BText+Word%5D+AND+%22crop+yield%22%5BText+Word%5D+AND+survey%5BText+Word%5D&retmode=json&retmax=5",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22weed+species+richness%22%5BText+Word%5D+AND+%22crop+yield%22%5BText+Word%5D+AND+survey%5BText+Word%5D&retmode=json&retmax=5",
+    "http_status": 200,
+    "bytes": 326,
+    "diagnostic": "",
+    "result": "窄题录查询未提供跨表行关联。",
+    "substitute_anchor_ids": [
+      "B46-WEED-NATURAL-DENSITY"
+    ]
+  },
+  {
+    "source_id": "WEED-NATURE-SPECIFIC",
+    "request_url": "https://doi.org/10.1038/s41467-020-14964-x",
+    "effective_url": "https://doi.org/10.1038/s41467-020-14964-x",
+    "http_status": 404,
+    "bytes": 10616,
+    "diagnostic": "",
+    "result": "尝试的候选 DOI 入口返回 404，未取得原文。",
+    "substitute_anchor_ids": [
+      "B46-WEED-NATURAL-DENSITY"
+    ]
+  },
+  {
+    "source_id": "NATIVE-WEED-YIELD-PMC-SUMMARY",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13741660%2C12238576%2C12159358%2C10997608%2C10070512&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13741660%2C12238576%2C12159358%2C10997608%2C10070512&retmode=json",
+    "http_status": 200,
+    "bytes": 4396,
+    "diagnostic": "",
+    "result": "窄题录定位自然田间观察研究，摘要未证配对，随后核原文。",
+    "substitute_anchor_ids": [
+      "B46-WEED-NATURAL-DENSITY"
+    ]
+  },
+  {
+    "source_id": "DEEPWEEDS-PMC-DOI-LOOKUP",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1038%2Fs41598-018-38343-3%5BDOI%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1038%2Fs41598-018-38343-3%5BDOI%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 264,
+    "diagnostic": "",
+    "result": "精确 DOI 返回正确 PMC 编号，实体内容以实际已读原文为准。",
+    "substitute_anchor_ids": [
+      "B46-WEED-PHOTO"
+    ]
+  },
+  {
+    "source_id": "INDICATOR-NCBI-PMC-DOI",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1021%2Fes200665d%5BDOI%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=10.1021%2Fes200665d%5BDOI%5D&retmode=json",
+    "http_status": 200,
+    "bytes": 255,
+    "diagnostic": "",
+    "result": "精确 DOI 返回正确 PMC 编号，物性类别以实际已读原文为准。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-PROPERTY"
+    ]
+  },
+  {
+    "source_id": "INDICATOR-NCBI-PUBMED-DOI",
+    "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1021%2Fes200665d%5BAID%5D&retmode=json",
+    "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1021%2Fes200665d%5BAID%5D&retmode=json",
+    "http_status": 429,
+    "bytes": 86,
+    "diagnostic": "",
+    "result": "PubMed 备用精确查询返回 429，PMC 原文可访问。",
+    "substitute_anchor_ids": [
+      "B46-INDICATOR-PROPERTY"
+    ]
+  }
+]

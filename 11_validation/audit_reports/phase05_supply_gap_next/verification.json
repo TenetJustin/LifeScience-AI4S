@@ -1,0 +1,81 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "task": "05.17",
+  "recommendation": "partial",
+  "witnesses_replayed": 18,
+  "real_cases": {
+    "bounded_cases": 5,
+    "gap_class_counts": {
+      "project_registration_gap": 1,
+      "publisher_access_restriction": 2,
+      "evidence_granularity_gap": 1,
+      "version_identity_gap": 1
+    },
+    "maturity_findings_from_real_cases": 0,
+    "previous_scope_evidence_by_count": {
+      "required": 449,
+      "reviewed": 249,
+      "pending": 200
+    }
+  },
+  "fixture_checks": {
+    "synthetic_case_count": 12,
+    "cases": [
+      {
+        "id": "SYN-01",
+        "scoped_result": "project_registration_gap"
+      },
+      {
+        "id": "SYN-02",
+        "scoped_result": "pending"
+      },
+      {
+        "id": "SYN-03",
+        "scoped_result": "documented_nonpublic_component"
+      },
+      {
+        "id": "SYN-04",
+        "scoped_result": "anonymous_route_restricted"
+      },
+      {
+        "id": "SYN-05",
+        "scoped_result": "access_location_pending"
+      },
+      {
+        "id": "SYN-06",
+        "scoped_result": "granularity_pending"
+      },
+      {
+        "id": "SYN-07",
+        "scoped_result": "historical_version_pending"
+      },
+      {
+        "id": "SYN-08",
+        "scoped_result": "maturity_evidence_pending"
+      },
+      {
+        "id": "SYN-09",
+        "scoped_result": "maturity_evidence_pending"
+      },
+      {
+        "id": "SYN-10",
+        "scoped_result": "no_mature_release_in_evaluated_scope"
+      },
+      {
+        "id": "SYN-11",
+        "scoped_result": "qualifying_release_in_scope"
+      },
+      {
+        "id": "SYN-12",
+        "scoped_result": "global_inference_not_supported"
+      }
+    ]
+  },
+  "scope_counts": {
+    "real_case_maturity_findings": 0,
+    "global_nonexistence_claims": 0,
+    "new_network_requests": 0,
+    "scientific_payloads_read": 0,
+    "formal_admissions": 0
+  }
+}

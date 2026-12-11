@@ -1,0 +1,156 @@
+{
+  "scope": "synthetic_metadata_only",
+  "defaults": {
+    "same_task_definition": true,
+    "generation_role_known": true,
+    "actual_output_asset": true,
+    "fixed_model_and_input": true,
+    "train_manifest_observed": true,
+    "separate_upstream_stage": true,
+    "scientific_denominator_defined": true,
+    "measurement_distinct": true,
+    "reference_provenance": true,
+    "independently_confirmed": true,
+    "reproduction_recorded": true,
+    "pool_annotation_present": true,
+    "within_scope": true
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "claim": "prediction_asset",
+      "overrides": {},
+      "expected": "prediction_asset_candidate"
+    },
+    {
+      "id": "F02",
+      "claim": "prediction_asset",
+      "overrides": {
+        "actual_output_asset": false
+      },
+      "expected": "pending:actual_output_asset"
+    },
+    {
+      "id": "F03",
+      "claim": "prediction_asset",
+      "overrides": {
+        "generation_role_known": false
+      },
+      "expected": "pending:generation_role_known"
+    },
+    {
+      "id": "F04",
+      "claim": "training_members",
+      "overrides": {
+        "train_manifest_observed": false
+      },
+      "expected": "pending:train_manifest_observed"
+    },
+    {
+      "id": "F05",
+      "claim": "training_members",
+      "overrides": {
+        "separate_upstream_stage": false
+      },
+      "expected": "pending:separate_upstream_stage"
+    },
+    {
+      "id": "F06",
+      "claim": "author_metric",
+      "overrides": {},
+      "expected": "author_reported_metric"
+    },
+    {
+      "id": "F07",
+      "claim": "author_metric",
+      "overrides": {
+        "scientific_denominator_defined": false
+      },
+      "expected": "pending:scientific_denominator_defined"
+    },
+    {
+      "id": "F08",
+      "claim": "author_metric",
+      "overrides": {
+        "same_task_definition": false
+      },
+      "expected": "pending:same_task_definition"
+    },
+    {
+      "id": "F09",
+      "claim": "independent_reference",
+      "overrides": {
+        "measurement_distinct": false
+      },
+      "expected": "pending:measurement_distinct"
+    },
+    {
+      "id": "F10",
+      "claim": "independent_reference",
+      "overrides": {
+        "independently_confirmed": null
+      },
+      "expected": "pending:independently_confirmed"
+    },
+    {
+      "id": "F11",
+      "claim": "independent_evaluation",
+      "overrides": {
+        "reproduction_recorded": false
+      },
+      "expected": "pending:reproduction_recorded"
+    },
+    {
+      "id": "F12",
+      "claim": "independent_evaluation",
+      "overrides": {},
+      "expected": "separate_science_review_candidate"
+    },
+    {
+      "id": "F13",
+      "claim": "pooled_judgment",
+      "overrides": {
+        "pool_annotation_present": false
+      },
+      "expected": "pending:pool_annotation_present"
+    },
+    {
+      "id": "F14",
+      "claim": "pooled_judgment",
+      "overrides": {
+        "within_scope": false
+      },
+      "expected": "pending:within_scope"
+    },
+    {
+      "id": "F15",
+      "claim": "author_metric",
+      "overrides": {
+        "within_scope": false
+      },
+      "expected": "pending:within_scope"
+    },
+    {
+      "id": "F16",
+      "claim": "training_members",
+      "overrides": {},
+      "expected": "training_manifest_candidate"
+    },
+    {
+      "id": "F17",
+      "claim": "independent_evaluation",
+      "overrides": {
+        "fixed_model_and_input": false
+      },
+      "expected": "pending:fixed_model_and_input"
+    },
+    {
+      "id": "F18",
+      "claim": "independent_reference",
+      "overrides": {
+        "reference_provenance": false
+      },
+      "expected": "pending:reference_provenance"
+    }
+  ]
+}

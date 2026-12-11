@@ -1,0 +1,21 @@
+{
+  "repair_id": "P14-R13",
+  "baseline": "21890db6a9d2ee24143896adfbdd0717abe16a60",
+  "implementation": "M1 candidate opt-in quantity semantics",
+  "prior_repair_registration": "11_validation/audit_reports/repair_intake_next/repair_register.json",
+  "independent_replay": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json",
+  "historical_negative_examples": 11,
+  "expected_diagnostics_across_internal_and_release": 22,
+  "passed_black_box_assertions": 80,
+  "candidate_source_sha256": {
+    "01_research/phase_07a/m1/validate.py": "3f36aa2350a1d73b227f3adfc0db229b4d19172bc85b09a323140ec9f7c5683f",
+    "01_research/phase_07a/m1/quantity_semantics.py": "b69ccc00a62c573d43dc06870bc17cbb71a149a61a34bba297db7a09fd0d7503"
+  },
+  "default_native_compatibility": "independently_checked_on_all_profiles",
+  "formal_closure": false,
+  "remaining_acceptance": [
+    "正式专业数量字典及上下文证据",
+    "采用范围和实际资产字段",
+    "生产回归与独立验收"
+  ]
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "source_id": "ERS-CPET",
+    "url": "https://publications.ersnet.org/content/errev/28/154/180101",
+    "retrieved_at": "2026-12-10T16:52:25+00:00",
+    "status_code": 302,
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+    "result": "http_redirect_loop",
+    "substitute_anchor_ids": [
+      "ERS-GAS",
+      "ERS-REPORT"
+    ]
+  },
+  {
+    "source_id": "NIA-BLSA",
+    "url": "https://www.nia.nih.gov/research/labs/leps/baltimore-longitudinal-study-aging",
+    "retrieved_at": "2026-12-10T16:52:25+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_use_alternate_aging_cohort",
+    "substitute_anchor_ids": [
+      "HRS-PANEL",
+      "HRS-WAVES"
+    ]
+  },
+  {
+    "source_id": "RECIST-FAQ",
+    "url": "https://recist.eortc.org/recist-1-1-2/",
+    "retrieved_at": "2026-12-10T16:52:25+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_clinical_response_only_not_resistance",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR",
+      "E9-ATTR"
+    ]
+  },
+  {
+    "source_id": "RECIST-PMED",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19097774/",
+    "retrieved_at": "2026-12-10T16:53:14+00:00",
+    "status_code": 203,
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/19097774/",
+    "content_type": "text/html",
+    "bytes": 5590,
+    "sha256": "11ce71de0a99299fa77b2195fa879db7aa47f7be659a7d1222b132f57bc15542",
+    "extension": "html",
+    "actual_page_title": "pubmed.ncbi.nlm.nih.gov",
+    "result": "http_203_challenge_clinical_response_only",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR",
+      "E9-ATTR"
+    ]
+  },
+  {
+    "source_id": "FDA-RECIST",
+    "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/clinical-trial-endpoints-approval-cancer-drugs-and-biologics",
+    "retrieved_at": "2026-12-10T16:52:46+00:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "http_404_existing_fda_release_used",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR",
+      "E9-ATTR"
+    ]
+  },
+  {
+    "source_id": "NCI-DR",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/drug-resistance",
+    "retrieved_at": "2026-12-10T16:52:46+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/drug-resistance",
+    "content_type": "text/html",
+    "bytes": 28876,
+    "sha256": "5edbe1f43965d920e9b46834894686bbfc7bb0575088e31aa941975928967a7e",
+    "extension": "html",
+    "actual_page_title": "Facebook",
+    "result": "http_ok_non_content_shell",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR"
+    ]
+  },
+  {
+    "source_id": "NCI-REFRACT",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/refractory-cancer",
+    "retrieved_at": "2026-12-10T16:53:14+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/refractory-cancer",
+    "content_type": "text/html",
+    "bytes": 28876,
+    "sha256": "5edbe1f43965d920e9b46834894686bbfc7bb0575088e31aa941975928967a7e",
+    "extension": "html",
+    "actual_page_title": "Facebook",
+    "result": "http_ok_non_content_shell",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR"
+    ]
+  },
+  {
+    "source_id": "NCI-RES-ALT",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/resistant-cancer",
+    "retrieved_at": "2026-12-10T16:53:14+00:00",
+    "status_code": 200,
+    "effective_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/resistant-cancer",
+    "content_type": "text/html",
+    "bytes": 28876,
+    "sha256": "5edbe1f43965d920e9b46834894686bbfc7bb0575088e31aa941975928967a7e",
+    "extension": "html",
+    "actual_page_title": "Facebook",
+    "result": "http_ok_non_content_shell",
+    "substitute_anchor_ids": [
+      "FDA-ONC-ORR"
+    ]
+  }
+]

@@ -1,0 +1,386 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "g2": "open",
+  "dreq": "DREQ-0234",
+  "tree_registry": "02_taxonomy/m1/candidate_nodes.json",
+  "as_found_nodes": {
+    "A06.03.02": {
+      "parent_id": "A06.03",
+      "candidate_definition": "共存物种组成、食物网及群落交互的结构和过程。",
+      "candidate_inclusion": "共存物种组成、食物网及群落交互的结构和过程。",
+      "candidate_exclusion": "以专门数据任务评分、经营性资源评估或生态物质通量为主体。"
+    },
+    "E02.02.01.02": {
+      "parent_id": "E02.02.01",
+      "candidate_definition": "共存物种组成、食物网及群落交互的结构和过程。",
+      "candidate_inclusion": "共存物种组成、食物网及群落交互的结构和过程。",
+      "candidate_exclusion": "人群临床终点、产业管理结果、只评估方法的比赛。"
+    }
+  },
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "as_found_mappings": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "proposed_relation": "conditional_same_scope",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false
+    }
+  },
+  "inherited_evidence": {
+    "docket": {
+      "path": "11_validation/audit_reports/g2_observation_review_docket_next/docket.json",
+      "sha256": "dc1e87b80fe6b3106e671be65db3a6513873250e3f02099d22ddbd0e0461aa61"
+    },
+    "actual_inbo_and_occurrence": {
+      "path": "02_taxonomy/science_review/g2_batch59/review.json",
+      "sha256": "25919321636b696295795e44d38ca621681d99c917ba47174519e1f068309bc6"
+    },
+    "actual_matrix": {
+      "path": "02_taxonomy/science_review/g2_batch60/review.json",
+      "sha256": "1a778b19d053336df2b86a56861f249f404fb38d00a5d2bffe30d3c774d7d847"
+    },
+    "differential_status": {
+      "path": "02_taxonomy/science_review/g2_batch62/review.json",
+      "sha256": "2874944280c12da39d2570952b7ea3dd2ca61e1866502c3697de9583abc3dee0"
+    },
+    "actual_trends": {
+      "path": "02_taxonomy/science_review/g2_batch54/review.json",
+      "sha256": "89e7282f07c589fdfd672fa81e9cbd17757dff9f7f9d158abfc4274b8e77c4cc"
+    },
+    "row90_wording_history": {
+      "path": "02_taxonomy/science_review/g2_batch24/proposed_edits.json",
+      "sha256": "0101222f17abb0213f3a2c1cf4f79d10737bb500cf6dc2c188eac44e42e1ac79"
+    }
+  },
+  "scientific_referral": {
+    "outcome": "support_bounded_direct_event_linked_individual_count",
+    "unit": "fixed_release_completed_event_occurrence_taxon_reported_individual_count",
+    "row90_scope": "shared_community_composition_subset_only_if_main_delivery_and_frame_are_verified",
+    "matrix_admission": false,
+    "broader_dreq_split_or_merge_approved": false,
+    "formal_scientific_acceptance_record_changed": false
+  },
+  "findings": [
+    {
+      "id": "release_event_occurrence_scope",
+      "verdict": "support",
+      "condition": "可定位发行中的明确完成事件与实际发生身份",
+      "rationale": "事件标识可为数据集内局部键，需带发行或命名空间，并核采样事件层级。发生标识和数字记录行身份不同。既有 INBO v1.7 独立元数据支持事件核心及发生扩展，未取得任何行级审计。",
+      "evidence_refs": [
+        "DARWIN_CORE_TERMS",
+        "actual_inbo_and_occurrence",
+        "docket"
+      ]
+    },
+    {
+      "id": "source_declared_individual_count",
+      "verdict": "support",
+      "condition": "同一已完成事件内，可回查分类单元与实际报告个体数",
+      "rationale": "个体数可由明示 individualCount 或数量加声明的 individuals 单位表达。单独的 organismQuantity 不证明单位或直接性。对已发布观察的个体数和发生粒度应同时留存。",
+      "evidence_refs": [
+        "DARWIN_CORE_TERMS",
+        "GBIF_FORMAL_GUIDE",
+        "actual_inbo_and_occurrence"
+      ]
+    },
+    {
+      "id": "independent_scientific_observation_unit",
+      "verdict": "support",
+      "condition": "直接事件计数相对于矩阵是可独立定义的科学观察单元",
+      "rationale": "发生级交付可存在于单次事件且不要求铺全所有分类对象或日期。矩阵涉及一个以上事件、行轴和比较分母，是另一个交付层次；仅支持科学语义可分，不在本批决定拆分 DREQ 或正式类型。",
+      "evidence_refs": [
+        "GBIF_FORMAL_GUIDE",
+        "actual_inbo_and_occurrence",
+        "actual_matrix"
+      ]
+    },
+    {
+      "id": "row90_shared_assemblage_core",
+      "verdict": "support",
+      "condition": "两轨第90条只就明确共同调查框的群落构成得出局部共同范围",
+      "rationale": "两侧定义均纳共存物种组成。若发表的主对象确为多分类单元共同调查框的群落结构，一个事件内的带计数发生记录可组成其局部科学内容。某次仅见一个分类单元仍需有已声明的多分类单元调查范围；计数或共现本身不证明互作。",
+      "evidence_refs": [
+        "row90_wording_history",
+        "DARWIN_CORE_TERMS",
+        "GBIF_FORMAL_GUIDE",
+        "actual_inbo_and_occurrence"
+      ]
+    },
+    {
+      "id": "actual_release_schema_and_completion",
+      "verdict": "hold",
+      "condition": "逐发行精确键、完成状态和异常规则",
+      "rationale": "NEON 历史文件与后续文件对连接键给出不同示例，不能回填固定 RELEASE-2025。未读取实际记录，亦不能假定固定监测版的每个事件都完成或没有重复。",
+      "evidence_refs": [
+        "differential_status",
+        "docket"
+      ]
+    },
+    {
+      "id": "event_taxon_rollup",
+      "verdict": "hold",
+      "condition": "同事件、同分类单元多行能否加总形成唯一总数",
+      "rationale": "正式标准允许对同类个体合一行或按不同属性再分行。没有已证版本、修订、互斥分组及上游汇总规则时，不能相加或按行计数；可以保留带出处的各自计数声明。",
+      "evidence_refs": [
+        "DARWIN_CORE_TERMS",
+        "GBIF_FORMAL_GUIDE"
+      ]
+    },
+    {
+      "id": "negative_scope_denominator",
+      "verdict": "hold",
+      "condition": "来源中无行、未检出、调查分母的语义",
+      "rationale": "完成事件并不证明每种目标均被报告。未记录与未采样、明确未检出及零值分别保留。研究候选的正向计数范围无需假设负例覆盖；实际负例需原证。",
+      "evidence_refs": [
+        "differential_status",
+        "docket"
+      ]
+    },
+    {
+      "id": "matrix_and_temporal_comparability",
+      "verdict": "hold",
+      "condition": "跨事件标准化矩阵或派生群落变化",
+      "rationale": "Dryad 原矩阵组件具有发布身份，但未证工作簿行键、比较分母和缺失规则。事件登记或物种组成角色不能替代跨事件可比性。",
+      "evidence_refs": [
+        "actual_matrix",
+        "docket"
+      ]
+    },
+    {
+      "id": "occurrence_or_subtype_without_assemblage",
+      "verdict": "exclude",
+      "condition": "仅同地点同日期、名录出现或未证共同群落主对象的单物种记录代替第90条",
+      "rationale": "可靠的单物种事件计数仍可作为事件记录存在。若没有总调查框或群落主交付证据，第90条不据此成立。出现分布本身进入相邻候选审查。",
+      "evidence_refs": [
+        "DARWIN_CORE_TERMS",
+        "actual_inbo_and_occurrence"
+      ]
+    },
+    {
+      "id": "non_count_or_separate_trends",
+      "verdict": "exclude",
+      "condition": "密度、盖度、模型丰度、不注明单位的数字、逐物种独立趋势冒充事件个体数",
+      "rationale": "广义量值字段不等同于个体数，逐物种趋势也不是一次共同事件的计数。只能按已核实际发布角色审查。",
+      "evidence_refs": [
+        "DARWIN_CORE_TERMS",
+        "GBIF_FORMAL_GUIDE",
+        "actual_trends"
+      ]
+    },
+    {
+      "id": "automatic_mapping_or_interaction",
+      "verdict": "exclude",
+      "condition": "事件计数或共现直接转成互作证据、跨轨精确等价或自动转换",
+      "rationale": "全部源证针对出版和观测角色，且两轨的上位范围和纳排仍有差异。原第90条条件候选及自动转换禁用保留。",
+      "evidence_refs": [
+        "row90_wording_history",
+        "docket"
+      ]
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "published_group_of_individuals_in_single_row",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "support_row90_common_assembly_scope",
+      "count_scope_expected": "support_occurrence_individual_count"
+    },
+    {
+      "id": "one_taxon_in_documented_multitaxon_frame",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "support_row90_common_assembly_scope",
+      "count_scope_expected": "support_occurrence_individual_count"
+    },
+    {
+      "id": "single_species_scope_only",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": false,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "exclude_row90_assembly_only",
+      "count_scope_expected": "support_occurrence_individual_count"
+    },
+    {
+      "id": "same_site_no_event_key",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": false,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_event_identity",
+      "count_scope_expected": "hold_direct_count"
+    },
+    {
+      "id": "quantity_without_individual_unit",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": false,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_count_unit",
+      "count_scope_expected": "hold_direct_count"
+    },
+    {
+      "id": "density_or_modeled_value",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": false,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "exclude_direct_count_and_row90_basis",
+      "count_scope_expected": "exclude_direct_count"
+    },
+    {
+      "id": "repeated_same_taxon_rows_unknown_disjointness",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": true,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_event_taxon_rollup",
+      "count_scope_expected": "support_occurrence_individual_count"
+    },
+    {
+      "id": "published_disjoint_aggregate_rule",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": true,
+      "rollup_disjoint_or_defined": true,
+      "expected": "support_row90_common_assembly_scope",
+      "count_scope_expected": "support_occurrence_individual_count"
+    },
+    {
+      "id": "supersession_unknown_at_occurrence",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": false,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_record_or_taxon_identity",
+      "count_scope_expected": "hold_direct_count"
+    },
+    {
+      "id": "cancelled_or_unknown_event",
+      "release_known": true,
+      "event_completed": false,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_event_completion",
+      "count_scope_expected": "hold_direct_count"
+    },
+    {
+      "id": "taxon_identity_unresolved",
+      "release_known": true,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": false,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_record_or_taxon_identity",
+      "count_scope_expected": "hold_direct_count"
+    },
+    {
+      "id": "unresolved_release",
+      "release_known": false,
+      "event_completed": true,
+      "event_resolved": true,
+      "occurrence_resolved": true,
+      "taxon_resolved": true,
+      "direct_count_reported": true,
+      "individual_unit_declared": true,
+      "community_primary_and_frame_verified": true,
+      "requires_rollup": false,
+      "rollup_disjoint_or_defined": false,
+      "expected": "hold_release_identity",
+      "count_scope_expected": "hold_direct_count"
+    }
+  ],
+  "candidate_changes": 0,
+  "admission_changes": 0,
+  "mapping_changes": 0,
+  "scientific_payloads_fetched": 0,
+  "gate_signed": false
+}

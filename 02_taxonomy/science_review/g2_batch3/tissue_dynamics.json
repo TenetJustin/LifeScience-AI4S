@@ -1,0 +1,102 @@
+{
+  "baseline": "caaa3510aca294a5894c30458e582e1252cbe34b",
+  "rules": [
+    {
+      "legacy_crosswalk_row": 44,
+      "a": "A03.04.03",
+      "e": "E01.06.02.03",
+      "relationship_state": "held",
+      "proposed_shared_scope": "直接结果说明组织或多细胞系统如何运行或变化，且能以稳定对象、时间或合理轨迹证据连接多个观察尺度或组学层。",
+      "evidence_fields": [
+        "直接研究对象",
+        "发布边界",
+        "联合的一项科学问题",
+        "配对或对齐键",
+        "时间观测或轨迹的证据方式"
+      ],
+      "exclude": [
+        "仅单一细胞群的状态动态",
+        "以全胚或明确器官发育为主要结果",
+        "静态组织空间配对",
+        "仅比较方法或模型表现"
+      ],
+      "evidence_needed": "找到具有独立发布标识、可审计时间或轨迹证据的组织系统正例，对照两轨祖先范围后再认定正式关系。"
+    },
+    {
+      "legacy_crosswalk_row": 227,
+      "a": "A03.02.04",
+      "e": "E01.05.03",
+      "relationship_state": "conditional_same_scope",
+      "proposed_shared_scope": "以细胞状态变化为直接科学结果，且研究结局不以已计划的干预解释。独立环境说明可以保留为上下文。",
+      "evidence_fields": [
+        "直接研究对象",
+        "处理状态",
+        "实际采集的时间设计",
+        "细胞或样本同一性",
+        "时间证据种类或轨迹推断方法"
+      ],
+      "exclude": [
+        "没有动态证据的静态图谱",
+        "以明确干预为解释轴",
+        "主要对象为组织运行或器官发育",
+        "工具评测"
+      ],
+      "evidence_needed": "核实祖先范围和正例。阶段横断面、同一对象重复观测与模型推断轨迹必须分别登记。"
+    }
+  ],
+  "tests": [
+    {
+      "case_id": "DYN-CASE-01",
+      "asset": "E-MTAB-6967",
+      "evidence": [
+        "DYN-MOUSE-ARCHIVE",
+        "P03-SRC-25"
+      ],
+      "observed_scope": "官方题录明确为不同发育阶段采样的整胚单细胞研究。",
+      "decision": "全胚发育为直接对象。使用 A03.03.02 和 E01.06.01.02 的候选路径。不同阶段的胚胎样本不构成同一细胞的纵向追踪。",
+      "test_type": "fixed_release_near_neighbor",
+      "excluded_rows": [
+        44,
+        227
+      ]
+    },
+    {
+      "case_id": "DYN-CASE-02",
+      "asset": "HEST-1k 原论文及空间配对发布",
+      "evidence": [
+        "G2-HEST-PROCEEDINGS",
+        "P02-SRC-12C"
+      ],
+      "observed_scope": "论文和上批审查保留空间转录组及组织图像的配对与基准用途。",
+      "decision": "空间主结果和评测交付分别查明。在被审查的组织空间配对中，时间或状态转移缺证，沿既有空间候选路径保留。",
+      "test_type": "published_asset_near_neighbor",
+      "excluded_rows": [
+        44,
+        227
+      ]
+    },
+    {
+      "case_id": "DYN-CASE-03",
+      "asset": "人类发育心脏时空图谱论文 DOI 10.1016/j.cell.2019.11.025",
+      "evidence": [
+        "DYN-HEART-DOI"
+      ],
+      "observed_scope": "Crossref 题名明确其人类发育心脏主题，本次登记仅确认论文身份和研究指向。",
+      "decision": "检索时优先检查用于器官发育的 A03.03.04 和 E01.06.01.04。数据发布版本、具体组件和编目主路径分别等待直接证据。",
+      "test_type": "title_scope_only",
+      "excluded_rows": []
+    },
+    {
+      "case_id": "DYN-CASE-04",
+      "asset": "单细胞轨迹推断方法比较 DOI 10.1038/s41587-019-0071-9",
+      "evidence": [
+        "DYN-TRAJECTORY-PUBLISHER",
+        "DYN-TRAJECTORY-BENCHMARK"
+      ],
+      "observed_scope": "出版者题名与作者基准仓库均以轨迹推断方法的比较为研究问题。",
+      "decision": "仅评价推断方法的独立交付属于 A10 或 E06 方法学候选。原始科学输入另按各自版本和观察对象审核。",
+      "test_type": "method_object_title_and_repository",
+      "excluded_rows": []
+    }
+  ]
+}

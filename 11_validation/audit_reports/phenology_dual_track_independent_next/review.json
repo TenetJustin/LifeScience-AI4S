@@ -1,0 +1,44 @@
+{
+  "baseline": "99b40298684e2d1bf35ca74f30259591c37f5e72",
+  "dreq": "DREQ-0190",
+  "neighbor_dreq": "DREQ-0389",
+  "row": 52,
+  "a": "A05.01.02",
+  "e": "E01.07.03.02",
+  "local_ref": "E01.06.01.04",
+  "formal_approval": false,
+  "scope_posture": "limited_direct_status_remains_candidate",
+  "mapping_posture": "retain_broader_than_candidate_conditional",
+  "release_roles": [
+    {"key": "wood_individual", "role": "individual_phenology_includes_observations_and_estimated_dates", "direct_state_schema_verified": false},
+    {"key": "leaf_flower_cuttings", "role": "detached_branch_or_cutting_is_the_observed_subject", "direct_state_schema_verified": false},
+    {"key": "herbarium_record", "role": "historical_specimen_based_quantification", "direct_state_schema_verified": false},
+    {"key": "phenocam_imagery", "role": "independent_source_imagery_release", "direct_state_schema_verified": false},
+    {"key": "phenocam_derived", "role": "canopy_greenness_and_derived_transition_dates", "direct_state_schema_verified": false}
+  ],
+  "independent_bounds": [
+    {"scope": "whole_individual", "rule": "在固定发行中明确绑定整株及实际观察日、具名繁殖阶段、已观察的状态，方可作为两轨共同的 DREQ-0190 限定候选。局部可作为已说明的证据线索，实际记录单位仍需是整株。"},
+    {"scope": "defined_plot", "rule": "定义清楚的同一目标植物斑块可保留直接斑块状态的 DREQ-0190 候选。仅当发布能恢复完整个体层级时，整株 E 路径亦有条件成立；实际斑块混合汇总留待比较生态层级。"},
+    {"scope": "localized_organ", "rule": "器官或枝条是实际主体时，不以来源植株的标识提升到整株。A 的植物特有局部发育可按主要结果候选；E01.06.01.04 只在有独立器官形成和发育结果时参见。部件外观或单一阶段快照不能证明器官发生。"},
+    {"scope": "inferred_phase", "rule": "可归属具体完整个体的派生阶段可能服务 A/E 主题，DREQ-0190 的现场显式状态与所派生的起始、峰值或结束分别核证。冠层或影像的汇总推导，不自动成为植株繁殖阶段。"}
+  ],
+  "fixtures": [
+    {"id": "whole_plant_direct_positive", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "yes", "bound": true, "expected": "limited_both_tracks_candidate"},
+    {"id": "whole_plant_direct_negative", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "no", "bound": true, "expected": "limited_both_tracks_candidate"},
+    {"id": "explicit_uncertain_visit", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "uncertain", "bound": true, "expected": "uncertain_status_candidate"},
+    {"id": "missing_or_not_observed", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "not_observed", "bound": true, "expected": "pending_observation_status"},
+    {"id": "single_target_plot_status", "unit": "single_target_plot", "role": "visit", "stage": "reproductive", "status": "yes", "bound": true, "expected": "plot_candidate_whole_plant_unproved"},
+    {"id": "mixed_plot_inferred_stage", "unit": "mixed_plot", "role": "derived", "stage": "vegetative", "bound": true, "expected": "plot_aggregate_derived"},
+    {"id": "local_cue_attached_to_whole_record", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "yes", "bound": true, "local_role": "documented_cue", "expected": "limited_both_tracks_candidate"},
+    {"id": "detached_cutting_with_source_plant", "unit": "part", "role": "visit", "stage": "reproductive", "status": "yes", "bound": true, "local_role": "source_plant_link", "expected": "local_subject_no_whole_track"},
+    {"id": "independent_organ_development", "unit": "part", "role": "organ_development", "stage": "reproductive", "bound": true, "expected": "local_organ_theme_review"},
+    {"id": "single_organ_image_only", "unit": "part", "role": "image", "stage": "unknown", "bound": true, "expected": "imagery_only"},
+    {"id": "historical_specimen_derived", "unit": "part", "role": "historical_specimen", "stage": "reproductive", "bound": true, "expected": "historical_inference_separate"},
+    {"id": "derived_whole_flowering_date", "unit": "whole", "role": "derived", "stage": "reproductive", "bound": true, "expected": "whole_plant_derived_theme_only"},
+    {"id": "canopy_image_source", "unit": "canopy", "role": "image", "stage": "unknown", "bound": true, "expected": "imagery_only"},
+    {"id": "canopy_transition_product", "unit": "canopy", "role": "derived", "stage": "vegetative", "bound": true, "expected": "plot_aggregate_derived"},
+    {"id": "single_leaf_emergence_direct", "unit": "whole", "role": "visit", "stage": "vegetative", "status": "yes", "bound": true, "expected": "outside_reproductive_dreq"},
+    {"id": "production_context_primary", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "yes", "bound": true, "production": true, "expected": "production_phenology_neighbor_review"},
+    {"id": "unresolved_identity_date_binding", "unit": "whole", "role": "visit", "stage": "reproductive", "status": "yes", "bound": false, "expected": "pending_fixed_release_binding"}
+  ]
+}

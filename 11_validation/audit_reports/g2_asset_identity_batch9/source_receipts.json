@@ -1,0 +1,292 @@
+{
+  "GEDI-01": {
+    "method": "GET",
+    "url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2017",
+    "retrieved_at": "2026-12-11T00:56:33+08:00",
+    "status": 200,
+    "resolved_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2017",
+    "bytes": 47983,
+    "sha256": "d513971120a4714ff30b6b4ccc707836a894d73b0204da2c372bdaf03f7ebfb2",
+    "locators_found": {
+      "published_v2": true,
+      "listed_version_v21": true,
+      "v2_data_restricted": true,
+      "cell_estimate": true
+    }
+  },
+  "GEDI-02": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2017",
+    "retrieved_at": "2026-12-11T00:56:33+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2017",
+    "bytes": 11494,
+    "sha256": "05d82a64299c732233c02e86b2c769528102695bbe649c0c2a8da97a66f41c50",
+    "doi": "10.3334/ornldaac/2017",
+    "version": "2",
+    "rightsList": [],
+    "dates": [
+      {
+        "date": "2022-03-29",
+        "dateType": "Created",
+        "dateInformation": "dateCreated"
+      },
+      {
+        "date": "2022-01-01",
+        "dateType": "Issued",
+        "dateInformation": "datePublished"
+      },
+      {
+        "date": "2019-04-18/2021-08-04",
+        "dateType": "Collected",
+        "dateInformation": "temporalCoverage"
+      }
+    ],
+    "titles": [
+      {
+        "title": "GEDI L4B Gridded Aboveground Biomass Density, Version 2"
+      },
+      {
+        "title": "Global Ecosystem Dynamics Investigation (GEDI)"
+      }
+    ]
+  },
+  "GEDI-03": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2299",
+    "retrieved_at": "2026-12-11T00:56:33+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.3334/ORNLDAAC/2299",
+    "bytes": 12038,
+    "sha256": "2135a0d0c08562cc3f379cda1993f4956ddcf6f8be2235e2d90e1a33f3a07d63",
+    "doi": "10.3334/ornldaac/2299",
+    "version": "2.1",
+    "rightsList": [],
+    "dates": [
+      {
+        "date": "2023-01-01",
+        "dateType": "Issued",
+        "dateInformation": "datePublished"
+      },
+      {
+        "date": "2019-04-18/2023-03-16",
+        "dateType": "Collected",
+        "dateInformation": "temporalCoverage"
+      }
+    ],
+    "titles": [
+      {
+        "title": "GEDI L4B Gridded Aboveground Biomass Density, Version 2.1"
+      },
+      {
+        "title": "Global Ecosystem Dynamics Investigation (GEDI)"
+      }
+    ]
+  },
+  "GEDI-04": {
+    "method": "GET",
+    "url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?page_size=2&doi=10.3334%2FORNLDAAC%2F2017",
+    "retrieved_at": "2026-12-11T00:56:33+08:00",
+    "status": 200,
+    "resolved_url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?page_size=2&doi=10.3334%2FORNLDAAC%2F2017",
+    "bytes": 9496,
+    "sha256": "d9d9a86cea0893cffc6290433cb69d348a29c73ff179831c78b0f25cd82ef088",
+    "concept_id": "C3495301474-ORNL_CLOUD",
+    "catalogue_revision": 2,
+    "version": "2",
+    "doi": "10.3334/ORNLDAAC/2017",
+    "summary": "This Global Ecosystem Dynamics Investigation (GEDI) L4B product provides 1 km x 1 km (1 km,  hereafter) estimates of mean aboveground biomass density (AGBD) based on observations from mission week 19 starting on 2019-04-18 to mission week 138 ending on 2021-08-04. The GEDI L4A Footprint Biomass product converts each high-quality waveform to an AGBD prediction, and the L4B product uses the sample present within the borders of each 1 km cell to statistically infer mean AGBD. The gridding procedure is described in the GEDI L4B Algorithm Theoretical Basis Document (ATBD). Patterson et al. (2019) describes the hybrid model-based mode of inference used in the L4B product. Corresponding 1 km estimates of the standard error of the mean are also provided in the L4B product. Uncertainty is due to both GEDI's sampling of the 1 km area (as opposed to making wall-to-wall observations) and the fact that L4A biomass values are modeled in a process subject to error instead of measured in a process that may be assumed to be error-free.",
+    "constraints": {
+      "LicenseURL": {
+        "Linkage": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+        "Name": "Data Use Policy",
+        "Description": "License URL for data use policy",
+        "MimeType": "text/html"
+      }
+    },
+    "storage_indicates_protected_data": false
+  },
+  "GEDI-05": {
+    "method": "GET",
+    "url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?page_size=2&doi=10.3334%2FORNLDAAC%2F2299",
+    "retrieved_at": "2026-12-11T00:56:33+08:00",
+    "status": 200,
+    "resolved_url": "https://cmr.earthdata.nasa.gov/search/collections.umm_json?page_size=2&doi=10.3334%2FORNLDAAC%2F2299",
+    "bytes": 9751,
+    "sha256": "3e1b98ae476c9423fc171598a0727a661331d172fe483eb956d7a3688c0a5a06",
+    "concept_id": "C2792577683-ORNL_CLOUD",
+    "catalogue_revision": 18,
+    "version": "2.1",
+    "doi": "10.3334/ORNLDAAC/2299",
+    "summary": "This Global Ecosystem Dynamics Investigation (GEDI) L4B product provides 1 km x 1 km (1 km,  hereafter) estimates of mean aboveground biomass density (AGBD) based on observations from mission week 19 starting on 2019-04-18 to mission week 223 ending on 2023-03-16. The GEDI L4A Footprint Biomass product converts each high-quality waveform to an AGBD prediction, and the L4B product uses the sample present within the borders of each 1 km cell to statistically infer mean AGBD. The gridding procedure is described in the GEDI L4B Algorithm Theoretical Basis Document (ATBD). Patterson et al. (2019) describes the hybrid model-based mode of inference used in the L4B product. Corresponding 1 km estimates of the standard error of the mean are also provided in the L4B product. Uncertainty is due to both GEDI's sampling of the 1 km area (as opposed to making wall-to-wall observations) and the fact that L4A biomass values are modeled in a process subject to error instead of measured in a process that may be assumed to be error-free.",
+    "constraints": {
+      "LicenseURL": {
+        "Linkage": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+        "Name": "Data Use Policy",
+        "Description": "License URL for data use policy",
+        "MimeType": "text/html"
+      }
+    },
+    "storage_indicates_protected_data": true
+  },
+  "GEDI-06": {
+    "method": "GET",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?collection_concept_id=C2792577683-ORNL_CLOUD&page_size=2",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 200,
+    "resolved_url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?collection_concept_id=C2792577683-ORNL_CLOUD&page_size=2",
+    "bytes": 7052,
+    "sha256": "a71eabac16d530e91fa683f25dd92d4cee669ecacd6494b93949b3b3bd432ccf",
+    "registered_granule_count": 10,
+    "bounded_listing": [
+      {
+        "granule_concept_id": "G2792578595-ORNL_CLOUD",
+        "granule_id": "GEDI_L4B_Gridded_Biomass_V2_1.GEDI04_B_MW019MW223_02_002_02_R01000M_SE.tif",
+        "registered_distribution": [
+          {
+            "Name": "Not provided",
+            "Size": 503.270716,
+            "SizeInBytes": 503270716,
+            "Checksum": {
+              "Value": "1a215c58c2f18d2267a44151e125c26f834a6d6a29ec6aa8d5d5a245d5ecf7a9",
+              "Algorithm": "SHA-256"
+            },
+            "SizeUnit": "MB"
+          }
+        ]
+      },
+      {
+        "granule_concept_id": "G2792578596-ORNL_CLOUD",
+        "granule_id": "GEDI_L4B_Gridded_Biomass_V2_1.GEDI04_B_MW019MW223_02_002_02_R01000M_V2.tif",
+        "registered_distribution": [
+          {
+            "Name": "Not provided",
+            "Size": 535.651396,
+            "SizeInBytes": 535651396,
+            "Checksum": {
+              "Value": "82586ada517370691f342955ca8ab622d95acf94ebc973270ae803f48edaf91f",
+              "Algorithm": "SHA-256"
+            },
+            "SizeUnit": "MB"
+          }
+        ]
+      }
+    ]
+  },
+  "GEDI-07": {
+    "method": "GET",
+    "url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2299",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GEDI-08": {
+    "method": "GET",
+    "url": "https://www.earthdata.nasa.gov/data/catalog/ornl-cloud-gedi-l4b-gridded-biomass-v2-1-2299-2.1",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "GEDI-09": {
+    "method": "GET",
+    "url": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "GEDI-10": {
+    "method": "GET",
+    "url": "https://daac.ornl.gov/about",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "SPRINT-01": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/studies/sprint/",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 200,
+    "resolved_url": "https://biolincc.nhlbi.nih.gov/studies/sprint/",
+    "bytes": 99224,
+    "sha256": "c86007cc0fa3682eb812b31db2d68ee92f00062ec7e5a895cd5d2eaaa10bf287",
+    "locators_found": {
+      "accession": true,
+      "data_page_update": true,
+      "includes_primary_paper_subset": true,
+      "includes_mri_and_mind": true,
+      "login_for_request": true,
+      "no_commercial_flag": true
+    }
+  },
+  "SPRINT-02": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/catalog/sprint/",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 200,
+    "resolved_url": "https://biolincc.nhlbi.nih.gov/catalog/sprint/",
+    "bytes": 168297,
+    "sha256": "a12fe17972438bca70dc85936fd744a6fc9efd8cdcaffa8275b0d224cd46a3ee",
+    "locators_found": {
+      "catalogue_accession": true,
+      "catalogue_update": true
+    }
+  },
+  "SPRINT-03": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/media/studies/sprint/SPRINT_Guide_to_Use_of_Data_Sets.pdf",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 200,
+    "resolved_url": "https://biolincc.nhlbi.nih.gov/media/studies/sprint/SPRINT_Guide_to_Use_of_Data_Sets.pdf",
+    "bytes": 177457,
+    "sha256": "aa2fc67966b8eeae20e50342c91dad2a58823454ac88739ec53a03e741efe7f3",
+    "locators_found": {
+      "historical_release": true,
+      "guide_update": true,
+      "primary_events": true,
+      "primary_recurrent_events": true,
+      "ancillary_mri_entities": true,
+      "example_ancillary_object": true
+    }
+  },
+  "SPRINT-04": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/faq/",
+    "retrieved_at": "2026-12-11T00:56:34+08:00",
+    "status": 200,
+    "resolved_url": "https://biolincc.nhlbi.nih.gov/faq/",
+    "bytes": 47183,
+    "sha256": "8ba9a06b9bea118d15940b92571c9d382c65c2cd1a86202fdf5f2318697ec4b9",
+    "locators_found": {
+      "registered_account": true,
+      "application_scope": true,
+      "needs_institutional_approval_documentation": true,
+      "agreement_before_release": true
+    }
+  },
+  "SPRINT-05": {
+    "method": "GET",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01206062",
+    "retrieved_at": "2026-12-11T00:56:35+08:00",
+    "status": 200,
+    "resolved_url": "https://clinicaltrials.gov/api/v2/studies/NCT01206062",
+    "bytes": 110683,
+    "sha256": "4d854e1911e12c560872766a175a448ae5204268df6f9b6154c6d71bd9c5d47e",
+    "nct_id": "NCT01206062",
+    "min_age": "50 Years",
+    "primary_outcome": "Number of Participants With First Occurrence of a Myocardial Infarction (MI), Acute Coronary Syndrome (ACS), Stroke, Heart Failure (HF), or CVD Death"
+  },
+  "SPRINT-06": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/studies/sprint_pop/",
+    "retrieved_at": "2026-12-11T00:56:35+08:00",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "SPRINT-07": {
+    "method": "GET",
+    "url": "https://biolincc.nhlbi.nih.gov/studies/sprint_mind/",
+    "retrieved_at": "2026-12-11T00:56:35+08:00",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found"
+  }
+}

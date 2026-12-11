@@ -1,0 +1,301 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "open_second_level": [
+    "A03.03",
+    "E01.06"
+  ],
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "level_two_review": "11_validation/audit_reports/phase03_level_two_acceptance_next/verification.json",
+  "node_snapshots": {
+    "A03.03": {
+      "parent_id": "A03",
+      "candidate_definition": "细胞命运、生殖受精、胚胎形态和器官发生。",
+      "candidate_inclusion": "细胞命运、生殖受精、胚胎形态和器官发生。",
+      "candidate_exclusion": "成熟组织维持、整体生命历程、妇产临床结果。"
+    },
+    "E01.06": {
+      "parent_id": "E01",
+      "candidate_definition": "发育、生殖、组织结构及多细胞系统形成和维持。",
+      "candidate_inclusion": "发育、生殖、组织结构及多细胞系统形成和维持。",
+      "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+    },
+    "A03.03.04": {
+      "parent_id": "A03.03",
+      "candidate_definition": "特定器官逐步建立其结构和功能的发育程序。",
+      "candidate_inclusion": "特定器官逐步建立其结构和功能的发育程序。",
+      "candidate_exclusion": "成熟组织维持、整体生命历程、妇产临床结果。"
+    },
+    "E01.06.01": {
+      "parent_id": "E01.06",
+      "candidate_definition": "按「生命发育与生殖」的主题组织干细胞与细胞命运、胚胎发育与形态发生、生殖细胞与受精、器官发生与发育调控。",
+      "candidate_inclusion": "按「生命发育与生殖」的主题组织干细胞与细胞命运、胚胎发育与形态发生、生殖细胞与受精、器官发生与发育调控。",
+      "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+    },
+    "E01.06.01.04": {
+      "parent_id": "E01.06.01",
+      "candidate_definition": "特定器官逐步建立其结构和功能的发育程序。",
+      "candidate_inclusion": "特定器官逐步建立其结构和功能的发育程序。",
+      "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+    },
+    "E01.06.02": {
+      "parent_id": "E01.06",
+      "candidate_definition": "按「组织形成与多细胞系统」的主题组织组织空间组织与微环境、多细胞协作与组织稳态、多组学整合与细胞系统动态。",
+      "candidate_inclusion": "按「组织形成与多细胞系统」的主题组织组织空间组织与微环境、多细胞协作与组织稳态、多组学整合与细胞系统动态。",
+      "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+    },
+    "A05.01.02": {
+      "parent_id": "A05.01",
+      "candidate_definition": "植物或大型藻类特有的个体发育、繁殖和生活史。",
+      "candidate_inclusion": "植物或大型藻类特有的个体发育、繁殖和生活史。",
+      "candidate_exclusion": "通用细胞过程、栽培性状、植物保护和生态群落。"
+    },
+    "E01.07.03.02": {
+      "parent_id": "E01.07.03",
+      "candidate_definition": "在全株或完整生物体单元层级测量或推断植物特有发育与繁殖功能。",
+      "candidate_inclusion": "整株发育阶段、繁殖生理及生活史结果。",
+      "candidate_exclusion": "独立细胞分化、组织与器官形成参见 E01.06，生产性状按生产问题编目。"
+    }
+  },
+  "mapping_snapshots": {
+    "39": {
+      "row": 39,
+      "a": "A03.03.02",
+      "e": "E01.06.01.02",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "全胚或胚体发育；不同个体发育截面不等同纵向跟踪。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "全胚或胚体结构在发育阶段中的形态和过程。",
+          "candidate_inclusion": "全胚或胚体结构在发育阶段中的形态和过程。",
+          "candidate_exclusion": "成熟组织维持、整体生命历程、妇产临床结果。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A03.03",
+          "A03",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "全胚或胚体结构在发育阶段中的形态和过程。",
+          "candidate_inclusion": "全胚或胚体结构在发育阶段中的形态和过程。",
+          "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E01.06.01",
+          "E01.06",
+          "E01",
+          "E-ROOT"
+        ]
+      }
+    },
+    "41": {
+      "row": 41,
+      "a": "A03.03.04",
+      "e": "E01.06.01.04",
+      "base_relation": "equivalent",
+      "candidate_kind": "CE",
+      "scope_condition": "器官形成专题；全胚图谱中标注器官不自动变独立器官资产。",
+      "source_comment": 7588313421,
+      "proposed_relation": "conditional_same_scope",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "特定器官逐步建立其结构和功能的发育程序。",
+          "candidate_inclusion": "特定器官逐步建立其结构和功能的发育程序。",
+          "candidate_exclusion": "成熟组织维持、整体生命历程、妇产临床结果。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A03.03",
+          "A03",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "特定器官逐步建立其结构和功能的发育程序。",
+          "candidate_inclusion": "特定器官逐步建立其结构和功能的发育程序。",
+          "candidate_exclusion": "单细胞独立扰动、器官临床结局和只比较技术性能的资产。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E01.06.01",
+          "E01.06",
+          "E01",
+          "E-ROOT"
+        ]
+      }
+    },
+    "52": {
+      "row": 52,
+      "a": "A05.01.02",
+      "e": "E01.07.03.02",
+      "base_relation": "broader_than",
+      "candidate_kind": "AB",
+      "scope_condition": "A若保留植物特有局部发育，E全株/整体子集；其他局部发育至E01.06候选。",
+      "source_comment": 7588313421,
+      "supplemental_comment": 7588419648,
+      "proposed_relation": "broader_than_candidate",
+      "status": "under_scientific_review",
+      "usable_for_automatic_conversion": false,
+      "exact_match_authorized": false,
+      "a_scope": {
+        "baseline": {
+          "candidate_definition": "植物或大型藻类特有的个体发育、繁殖和生活史。",
+          "candidate_inclusion": "植物或大型藻类特有的个体发育、繁殖和生活史。",
+          "candidate_exclusion": "通用细胞过程、栽培性状、植物保护和生态群落。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "A05.01",
+          "A05",
+          "A-ROOT"
+        ]
+      },
+      "e_scope": {
+        "baseline": {
+          "candidate_definition": "在全株或完整生物体单元层级测量或推断植物特有发育与繁殖功能。",
+          "candidate_inclusion": "整株发育阶段、繁殖生理及生活史结果。",
+          "candidate_exclusion": "独立细胞分化、组织与器官形成参见 E01.06，生产性状按生产问题编目。"
+        },
+        "proposal": null,
+        "ancestors": [
+          "E01.07.03",
+          "E01.07",
+          "E01",
+          "E-ROOT"
+        ]
+      }
+    }
+  },
+  "new_cases": [
+    {
+      "id": "NATURAL_WOODY_LEAF_SHAPE_2024",
+      "doi": "10.1093/jpe/rtae091",
+      "online": "2024-09-22",
+      "edition": "Journal of Plant Ecology 17(6)",
+      "source_ids": [
+        "WOODY_LEAF_SHAPE_2024_REGISTRY"
+      ],
+      "observed_unit": "leaf_morphology_of_specimen",
+      "primary_result": "comparative_leaf_shape_and_variation",
+      "possible_scientific_routes": [],
+      "verified_same_entity_trajectory": false,
+      "limit": "静态标本叶形可支持局部器官形态和种内、个体内外差异比较，个体内有多个叶片不能证明同一叶片在不同发育阶段的连续观测。现有摘要未分开可独立发行的形态与气候关系组件，暂不指定具体末端。",
+      "file_version_verified": false
+    },
+    {
+      "id": "FIELD_AND_HERBARIUM_FLOWERING_2015",
+      "doi": "10.3732/ajb.1500237",
+      "online": "2015-10-08",
+      "edition": "American Journal of Botany 102(10)",
+      "source_ids": [
+        "HERBARIUM_FIELD_FLOWERING_2015_REGISTRY"
+      ],
+      "observed_unit": "flowering_evidence_from_field_observation_or_herbarium_entry",
+      "primary_result": "flowering_timing_comparison",
+      "possible_scientific_routes": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ],
+      "verified_same_entity_trajectory": false,
+      "limit": "作者比较现场记录和标本推定的开花时间。发表结论可作整株季节物候候选的科学证据。标本最终是物候代理的来源之一，不单靠局部结构标签或比较一致性推出某植株的连续观测。方法可靠性问题保留参见，数据层或独立组件未知。",
+      "file_version_verified": false
+    }
+  ],
+  "previous_cases": [
+    {
+      "id": "S14-HF003-WOODY-PHENOLOGY-37",
+      "batch": 14,
+      "paths": [
+        "A05.01.02",
+        "E01.07.03.02"
+      ],
+      "role": "whole_plant_direct_phenology"
+    },
+    {
+      "id": "S14-SMYTH-FLOWER-DEVELOPMENT",
+      "batch": 14,
+      "paths": [
+        "A05.01.02",
+        "E01.06.01.04"
+      ],
+      "role": "historical_organ_morphogenesis"
+    },
+    {
+      "id": "S10-3D-ATLAS-ORGAN-LABELS",
+      "batch": 13,
+      "paths": [],
+      "role": "internal_label_not_independent_asset"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "STATIC_ORGAN_DIMENSIONS",
+      "role": "static_organ",
+      "fixed": true,
+      "expected": "hold_developmental_claim"
+    },
+    {
+      "id": "SEVERAL_LEAVES_FROM_SAME_PLANT",
+      "role": "within_plant_different_organs",
+      "fixed": true,
+      "expected": "retain_variable_units_no_same_leaf_followup"
+    },
+    {
+      "id": "REPEATED_IDENTIFIED_ORGAN_WITH_STAGE_RESULT",
+      "role": "identified_organ_development",
+      "fixed": true,
+      "expected": "review_row41_local_organ_development"
+    },
+    {
+      "id": "FLOWER_ON_VOUCHER_USED_FOR_SEASONAL_INDEX",
+      "role": "specimen_phenology_proxy",
+      "fixed": true,
+      "expected": "review_phenology_preserve_inference"
+    },
+    {
+      "id": "FIELD_SERIES_AND_VOUCHER_AGREE_AGGREGATELY",
+      "role": "proxy_comparison",
+      "fixed": true,
+      "expected": "do_not_infer_paired_individuals"
+    },
+    {
+      "id": "SEPARATE_FIELD_PLANT_STATUS",
+      "role": "whole_plant_observation",
+      "fixed": true,
+      "expected": "review_whole_plant_branch"
+    },
+    {
+      "id": "NESTED_LABEL_WITHOUT_COMPONENT_RELEASE",
+      "role": "nested_label",
+      "fixed": true,
+      "expected": "hold_independent_component"
+    },
+    {
+      "id": "STATIC_ARCHIVE_WITHOUT_FIXED_SOURCE",
+      "role": "static_organ",
+      "fixed": false,
+      "expected": "hold_release"
+    }
+  ],
+  "unresolved": [
+    "未获可按独立科学版本验证的自然单器官纵向实测。按阶段截面和同一器官真实追踪继续保留各自证据要求。",
+    "未检查图像具体标本、地点、个体身份及独立植物结构和气候关联组件。A05植物专题及E自然观察候选与发育标签不自动互转。",
+    "标本与现场观察可组成可比较的研究设计。正式题录支持估计问题，未核任何样本层的一致性或精确版次。"
+  ]
+}

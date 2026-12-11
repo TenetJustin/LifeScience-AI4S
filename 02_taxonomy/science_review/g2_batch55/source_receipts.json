@@ -1,0 +1,88 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "production_fields_used": [
+    "publisher bibliographic metadata and abstract conclusions",
+    "ANZSRC code and source label"
+  ],
+  "official_sources": [
+    {
+      "id": "ABS_FOR_WORKBOOK",
+      "url": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_for.xlsx",
+      "role": "official_classification_workbook",
+      "doi": null,
+      "date": "2025-10-24",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:31:49+00:00",
+      "response_bytes": 504228,
+      "sha256": "92b94664eb1e43db1cbcaeb54e60575e3f8573cd10e5e4bb3a9c806cbe462e35",
+      "response_in_repository": false
+    },
+    {
+      "id": "HESS_RIVER_OBS",
+      "url": "https://hess.copernicus.org/articles/21/1149/2017/hess-21-1149-2017.html",
+      "role": "publisher_abstract_of_observational_study",
+      "doi": "10.5194/hess-21-1149-2017",
+      "date": "2017-02-23",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:31:50+00:00",
+      "response_bytes": 147270,
+      "sha256": "bbbe2c7e3fb3d6d018f3dc9c313200bfc100662acf15a69e8a647f0e26e4cb03",
+      "response_in_repository": false
+    },
+    {
+      "id": "WATER_LAND_COVER_OBS",
+      "url": "https://www.mdpi.com/2073-4441/8/10/436",
+      "role": "publisher_abstract_of_observational_study",
+      "doi": "10.3390/w8100436",
+      "date": "2016-10-04",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:33:23+00:00",
+      "response_bytes": 618805,
+      "sha256": "caece6d1e9b828f2f6540ebfc9bf173d3ef2e812d06528a9f039bedd86de0cae",
+      "response_in_repository": false
+    },
+    {
+      "id": "WATER_LAND_COVER_CROSSREF",
+      "url": "https://api.crossref.org/works/10.3390/w8100436",
+      "role": "publisher_deposited_bibliographic_confirmation",
+      "doi": "10.3390/w8100436",
+      "date": "2016-10-04",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:32:33+00:00",
+      "response_bytes": 24573,
+      "sha256": "61399aa0a1b996a3db11bab9135098c79e4ef9b0160c76339861510a50493126",
+      "response_in_repository": false
+    }
+  ],
+  "anzsrc_cells": {
+    "Contents!A2": "1297.0 ANZSRC - Australian and New Zealand Standard Research Classification, 2020",
+    "Contents!A4": "Released at 11.30am (Canberra time) 24 October 2025",
+    "Table 3!B36": 3003,
+    "Table 3!C36": "Animal production",
+    "Table 3!C43": 300307,
+    "Table 3!D43": "Environmental studies in animal production "
+  },
+  "exploratory_probes": [
+    {
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00288330.2006.9517407",
+      "status": "HTTP 403",
+      "use": "discarded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1080/00288330.2006.9517407",
+      "status": "HTTP 429",
+      "use": "discarded"
+    },
+    {
+      "url": "https://ageconsearch.umn.edu/record/48067",
+      "status": "HTTP 202; empty body",
+      "use": "not used for evidence"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.22004/ag.econ.48067",
+      "status": "HTTP 200; registry metadata",
+      "use": "not adjudicated"
+    }
+  ],
+  "scientific_payloads_fetched": 0
+}

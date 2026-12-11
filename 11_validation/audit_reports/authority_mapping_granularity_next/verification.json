@@ -1,0 +1,45 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "status": "bounded_scope_replay_passed",
+  "source_receipts_sha256": "7b41bcb55ba7436db1747c808c1ebf78e9b673fcaff0188eac7be74ddb161e70",
+  "source_access": {
+    "crosswalk": 200,
+    "current_for": 200,
+    "oecd_pdf": 200,
+    "oecd_publication": 200
+  },
+  "group_findings": {
+    "4102->1.5": "table_direction_source_group_narrower_than_target_bucket",
+    "4104->1.5": "partial_source_membership_with_explicit_field_exclusion",
+    "4104->1.6": "partial_source_membership_with_explicit_field_inclusion"
+  },
+  "unmaterialized_explicit_field_constraints": {
+    "410401->1.5": {
+      "role": "explicit_exclusion",
+      "cells": [
+        "B53",
+        "F54"
+      ]
+    },
+    "410401->1.6": {
+      "role": "explicit_inclusion",
+      "cells": [
+        "B71",
+        "E71"
+      ]
+    }
+  },
+  "fixture_decisions": {
+    "group_narrower_target_bucket": "one_way_group_placement",
+    "both_target_buckets_partial": "partial_group_only",
+    "second_target_also_partial": "partial_group_only",
+    "explicit_field_exclusion": "explicit_exclusion",
+    "explicit_field_inclusion": "explicit_inclusion",
+    "same_row_group_is_not_field_parent": "unproved",
+    "unlisted_other_leaf_under_partial_group": "unproved",
+    "group_to_project_category": "unproved",
+    "reverse_target_is_not_equal": "unproved"
+  },
+  "recommendation_01_11": "partial_scientific_scope_with_field_constraints",
+  "formal_approval": false
+}

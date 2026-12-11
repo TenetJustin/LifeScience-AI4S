@@ -1,0 +1,48 @@
+{
+  "task": "M1-SCI-03",
+  "case": "HRS-HCAP historical analysis input versus later treated releases",
+  "baseline": "9de23389bf0c53b48435ee871ceb0f36d71a2920",
+  "scope": "public_publisher_documentation_and_code_repository_refs_only",
+  "paper": {
+    "doi": "10.1001/jamaneurol.2022.3543",
+    "publication_year": 2022,
+    "public_archive": "PMC9593315",
+    "published_research_scope": "加权人群痴呆与轻度认知障碍患病率估计。",
+    "original_reference_role": "原论文参考文献第 26 条链接波次协议摘要入口。该历史链接当前迁移至后发产品目录，不能作为原分析输入的精确编号。"
+  },
+  "historical_analysis_input": {
+    "provider_confirmed_wave": 2016,
+    "provider_confirmed_stage": "early version",
+    "exact_release_id": null,
+    "historical_file_locator": null,
+    "scientific_file_checksum": null,
+    "reuse_permission": null
+  },
+  "later_2024_published_release": {
+    "identical_to_historical_input": false,
+    "provided_correction_description": ["编码", "填补", "抽样权重", "部分诊断分类"],
+    "respondent_final_v2_change": "数据说明记载替换旧诊断变量、更新受访者文件；知情人资料保持不变。",
+    "authors_state_weighted_key_findings_unchanged": true,
+    "independently_recomputed": false
+  },
+  "public_code_repository_refs": [
+    {
+      "id": "rnj0nes/HCAP22",
+      "head_observed_sha": "2c1ee1d74517e87c590ddbd4887040915aeed97c",
+      "listed_license": "MIT",
+      "role": "机构文档所引原发表研究分析代码入口。"
+    },
+    {
+      "id": "rnj0nes/HCAP23",
+      "head_observed_sha": "16dea795a735ebaf9b5b0492b5ce1a06ba69b09c",
+      "listed_license": "MIT",
+      "role": "机构文档所引更正数据分析代码入口。"
+    }
+  ],
+  "analysis_code_historical_execution_sha_confirmed": false,
+  "archive_headers_are_for_public_documentation_only": true,
+  "scientific_payload_requested": false,
+  "account_or_analysis_workflow_performed": false,
+  "formal_admission": false,
+  "g2_approved": false
+}

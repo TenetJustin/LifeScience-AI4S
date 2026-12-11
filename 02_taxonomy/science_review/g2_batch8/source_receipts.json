@@ -1,0 +1,219 @@
+{
+  "sources": [
+    {
+      "id": "SPRINT_CT_GOV",
+      "requested_url": "https://clinicaltrials.gov/api/v2/studies/NCT01206062",
+      "retrieved_utc": "2026-12-10T16:42:44.669934+00:00",
+      "http_status": 200,
+      "effective_url": "https://clinicaltrials.gov/api/v2/studies/NCT01206062",
+      "sha256": "4d854e1911e12c560872766a175a448ae5204268df6f9b6154c6d71bd9c5d47e",
+      "bytes": 110683,
+      "content_type": "application/json",
+      "publisher": "ClinicalTrials.gov",
+      "version_or_snapshot": "NCT01206062 公开登记快照",
+      "locator": "protocolSection.eligibilityModule.minimumAge；outcomesModule.primaryOutcomes[0].measure",
+      "scope": "直接区分最低年龄与主要心血管复合结局。",
+      "used_for_adjudication": true,
+      "observed": {
+        "nct_id": "NCT01206062",
+        "minimum_age": "50 Years",
+        "primary_measure": "Number of Participants With First Occurrence of a Myocardial Infarction (MI), Acute Coronary Syndrome (ACS), Stroke, Heart Failure (HF), or CVD Death"
+      }
+    },
+    {
+      "id": "SPRINT_BIOLINCC",
+      "requested_url": "https://biolincc.nhlbi.nih.gov/studies/sprint/",
+      "retrieved_utc": "2026-12-10T16:42:44.670755+00:00",
+      "http_status": 200,
+      "effective_url": "https://biolincc.nhlbi.nih.gov/studies/sprint/",
+      "sha256": "dc158475c6880a662fee7f65c328d1ea1c083161e38670f78a8cca67b147abb3",
+      "bytes": 99224,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "NHLBI BioLINCC",
+      "version_or_snapshot": "HLB02021925a 资产公开元数据；数据集更新栏 2025-12-18",
+      "locator": "Accession Number、Dataset(s) Last Updated、Available data、Request Study Data",
+      "scope": "BioLINCC 发布范围含主分析、MRI、MIND 和附属范围，不能以主试验登记覆盖各对象。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "SPRINT_75PLUS_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27195814&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:42:44.671255+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27195814&retmode=xml",
+      "sha256": "2f4c85107fd9be14b7578965e7118fd331df2e38e21a37f38016a4a61fe46ea5",
+      "bytes": 37283,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed / JAMA 作者摘要",
+      "version_or_snapshot": "PMID 27195814 / DOI 10.1001/jama.2016.7050",
+      "locator": "题名、Abstract Objective、Main Outcomes and Measures；SPRINT 标识",
+      "scope": "独立出版明确老年适用目的，但主要结果仍是通用心血管复合终点。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "27195814",
+        "title": "Intensive vs Standard Blood Pressure Control and Cardiovascular Disease Outcomes in Adults Aged ≥75 Years: A Randomized Clinical Trial.",
+        "doi": "10.1001/jama.2016.7050"
+      }
+    },
+    {
+      "id": "HAPO_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18463375&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:42:44.671912+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18463375&retmode=xml",
+      "sha256": "df9ac5395730e8be76f56156340144b92a85d82ac39a1cd6d4c2f0679a85455c",
+      "bytes": 28098,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed / NEJM 作者摘要",
+      "version_or_snapshot": "PMID 18463375 / DOI 10.1056/NEJMoa0707943",
+      "locator": "题名、摘要 Background、Methods、Conclusions",
+      "scope": "原文科学问题和妊娠阶段主要结果。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "18463375",
+        "title": "Hyperglycemia and adverse pregnancy outcomes.",
+        "doi": "10.1056/nejmoa0707943"
+      }
+    },
+    {
+      "id": "HAPO_DBGAP",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000096.v4.p1",
+      "retrieved_utc": "2026-12-10T16:42:44.673034+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000096.v4.p1",
+      "sha256": "2957b905ae3e6a53ce9945af9a348cb88b96f1c87230176db817d1bd2fce1311",
+      "bytes": 32427,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "NCBI dbGaP",
+      "version_or_snapshot": "phs000096.v4.p1",
+      "locator": "dbGaP Study Accession、Study Description、Authorized Access、表型与分子入口",
+      "scope": "是命名范围更专的遗传环境交互研究的登记，保留授权访问和具体数据未取得。",
+      "used_for_adjudication": true,
+      "observed": {
+        "accession": "phs000096.v4.p1",
+        "data_access": "authorized_access"
+      }
+    },
+    {
+      "id": "NIH_AGE_POLICY",
+      "requested_url": "https://grants.nih.gov/policy-and-compliance/policy-topics/inclusion/lifespan",
+      "retrieved_utc": "2026-12-10T16:42:44.673614+00:00",
+      "http_status": 200,
+      "effective_url": "https://grants.nih.gov/policy-and-compliance/policy-topics/inclusion/lifespan",
+      "sha256": "d02c4879eef3e4777b54562aaaae242262e592e1c13be395bd0cb35796e4c6d5",
+      "bytes": 194934,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "NIH",
+      "version_or_snapshot": "Inclusion Across the Lifespan 政策访问快照",
+      "locator": "Purpose and Scope",
+      "scope": "入组与科学问题的关系是设计考虑，年龄资格不能自动确定论文主归。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "CMS_ICD10CM",
+      "requested_url": "https://www.cms.gov/files/document/fy-2026-icd-10-cm-coding-guidelines.pdf",
+      "retrieved_utc": "2026-12-10T16:42:44.674283+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.cms.gov/files/document/fy-2026-icd-10-cm-coding-guidelines.pdf",
+      "sha256": "2e87b3b088d6032edf6cda8c946cf342619df0c07237055a0e3be68410a0c267",
+      "bytes": 838642,
+      "content_type": "application/pdf",
+      "publisher": "CMS 与 NCHS",
+      "version_or_snapshot": "ICD-10-CM Official Guidelines FY 2026",
+      "locator": "I.C.15.a.1（文内 p. 63）、I.C.15.i（文内 p. 67）",
+      "scope": "区分妊娠偶合记录和妊娠本身相关的临床编码，提供概念边界而非科研数据映射规则。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "SPRINTT_BMJ",
+      "requested_url": "https://www.bmj.com/content/377/bmj-2021-068788",
+      "retrieved_utc": "2026-12-10T16:43:35.152644+00:00",
+      "http_status": 500,
+      "error": "HTTP Error 500: Internal Server Error",
+      "publisher": "BMJ",
+      "version_or_snapshot": null,
+      "locator": "出版社正式文章页",
+      "scope": "HTTP 500。通过 DOI 在 NLM 核对正式题名和作者摘要。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "NEONATE_CAP_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16707748&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:43:35.153432+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16707748&retmode=xml",
+      "sha256": "257ddaadc90261743da0e865cb298a75f876be42ffac58f97a7ae522901b30f7",
+      "bytes": 9434,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed / NEJM 作者摘要",
+      "version_or_snapshot": "PMID 16707748 / DOI 10.1056/NEJMoa054065",
+      "locator": "题名、Abstract Background 与 Results",
+      "scope": "实际研究围绕早产儿特异性定义及新生儿结果。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "16707748",
+        "title": "Caffeine therapy for apnea of prematurity.",
+        "doi": "10.1056/nejmoa054065"
+      }
+    },
+    {
+      "id": "HAPO_DOI",
+      "requested_url": "https://doi.org/10.1056/NEJMoa0707943",
+      "retrieved_utc": "2026-12-10T16:43:35.153992+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "NEJM DOI 路由",
+      "version_or_snapshot": null,
+      "locator": "正式发表 DOI 路由",
+      "scope": "HTTP 403，已用 NLM 作者摘要核验。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "SPRINT_75PLUS_PUBLISHER",
+      "requested_url": "https://jamanetwork.com/journals/jama/fullarticle/2524195",
+      "retrieved_utc": "2026-12-10T16:43:35.155399+00:00",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "publisher": "JAMA Network",
+      "version_or_snapshot": null,
+      "locator": "出版原网页",
+      "scope": "HTTP 403，已用 NLM 作者摘要核验。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "SPRINTT_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35545269&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:44:11.781400+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35545269&retmode=xml",
+      "sha256": "815706fde521e7d56ce8ae639e3b3c3229050f54a1ea5c3364497a8e45230252",
+      "bytes": 13468,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": null,
+      "locator": "曾尝试 PMID 35545269",
+      "scope": "HTTP 200 但 XML 确认题名及 DOI 均不对应 SPRINTT，拒作证据。通过 DOI 查询改用 PMID 35545258。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "SPRINTT_EXACT_NLM",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35545258&retmode=xml",
+      "retrieved_utc": "2026-12-10T16:44:35.640491+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35545258&retmode=xml",
+      "sha256": "10b9c14d97f2f924f9bc7d8f4f021402d115179bd198895ff4761245805902a0",
+      "bytes": 71302,
+      "content_type": "text/xml; charset=UTF-8",
+      "publisher": "NLM PubMed / BMJ 作者摘要",
+      "version_or_snapshot": "PMID 35545258 / DOI 10.1136/bmj-2021-068788",
+      "locator": "题名、Abstract Objective、Participants、Main Outcome Measures",
+      "scope": "独立老年研究旨在降低衰弱和肌少症老年人的运动活动障碍。与 SPRINT 不同。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "35545258",
+        "title": "Multicomponent intervention to prevent mobility disability in frail older adults: randomised controlled trial (SPRINTT project).",
+        "doi": "10.1136/bmj-2021-068788"
+      }
+    }
+  ]
+}

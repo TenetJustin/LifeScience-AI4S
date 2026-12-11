@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "EPMC-EXACT-DISCOVERY",
+    "status_code": 200,
+    "provider": "Europe PMC",
+    "query": "title/abstract patristic distance, fossil or palaeontology, open collection",
+    "published_hits": 0,
+    "result": "未定位符合查询的文献；作为检索回执保留。"
+  },
+  {
+    "source_id": "EPMC-FOCUSED-DISCOVERY",
+    "status_code": 200,
+    "provider": "Europe PMC",
+    "query": "patristic AND fossil AND morphology",
+    "published_hits": 79,
+    "display_limit": 8,
+    "result": "仅核首轮结果标题，选定一件公开可回查论文。检索结果不作为科学证据。"
+  },
+  {
+    "source_id": "EPMC-ARTICLE-XML",
+    "status_code": null,
+    "provider": "Europe PMC",
+    "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13369837/fullTextXML",
+    "observed_error": "curl 28 timeout, 0 bytes",
+    "substitute_anchor_ids": ["B56-SYN-ID", "B56-SYN-CONSENSUS"],
+    "result": "改用原出版方文章页，浏览器 Cookie 参数跳转后的响应保留正文。"
+  }
+]

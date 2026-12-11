@@ -1,0 +1,182 @@
+[
+  {
+    "source_id": "USGS-LIDAR-QUALITY",
+    "request_url": "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-data-processing-and-handling-requirements",
+    "effective_url": "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-data-processing-and-handling-requirements",
+    "http_status": 403,
+    "bytes": 919,
+    "diagnostic": "",
+    "result": "USGS 网页路径 HTTP 403，改引可读的 FGDC 公开 PDF。",
+    "substitute_anchor_ids": [
+      "POSITION-INDEPENDENT-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "ASPRS-POSITION",
+    "request_url": "https://www.asprs.org/divisions-standards/standards/standards/asprs-positional-accuracy-standards-for-digital-geospatial-data",
+    "effective_url": "https://www.asprs.org/divisions-standards/standards/standards/asprs-positional-accuracy-standards-for-digital-geospatial-data",
+    "http_status": 404,
+    "bytes": 65623,
+    "diagnostic": "",
+    "result": "请求的 ASPRS 目录路径返回 404，改引有明确发布日期与条款的 FGDC 历史标准。",
+    "substitute_anchor_ids": [
+      "POSITION-ACCURACY-METRIC"
+    ]
+  },
+  {
+    "source_id": "ACRIN-DOI",
+    "request_url": "https://doi.org/10.1001/jama.2012.388",
+    "effective_url": "http://jama.jamanetwork.com/article.aspx?doi=10.1001/jama.2012.388",
+    "http_status": 403,
+    "bytes": 93,
+    "diagnostic": "",
+    "result": "出版商 DOI 路径 HTTP 403，使用 PMC 可公开读取的同研究论文。",
+    "substitute_anchor_ids": [
+      "ACRIN-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "ACRIN-PUBMED",
+    "request_url": "https://pubmed.ncbi.nlm.nih.gov/22552224/",
+    "effective_url": "https://pubmed.ncbi.nlm.nih.gov/22552224/",
+    "http_status": 203,
+    "bytes": 5590,
+    "diagnostic": "",
+    "result": "PubMed 请求返回 203 的访问审查页，采用确实读取到的 PMC 原论文。",
+    "substitute_anchor_ids": [
+      "ACRIN-IMAGING-COMPARE"
+    ]
+  },
+  {
+    "source_id": "NIST-FIT-VALIDATION",
+    "request_url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+    "effective_url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+    "http_status": 200,
+    "bytes": 12874,
+    "diagnostic": "",
+    "result": "拟合验证章可读；改引明确区分交叉验证被模型选择接触与泛化评估的文档。",
+    "substitute_anchor_ids": [
+      "SKLEARN-GENERALIZATION"
+    ]
+  },
+  {
+    "source_id": "CF-CELL",
+    "request_url": "https://cfconventions.org/cf-conventions/cf-conventions.html#cell-methods",
+    "effective_url": "https://cfconventions.org/cf-conventions/cf-conventions.html#cell-methods",
+    "http_status": 200,
+    "bytes": 1030477,
+    "diagnostic": "",
+    "result": "最新版本入口已获得，参照内容固定到可按版本定位的 CF 1.12 完整正文。",
+    "substitute_anchor_ids": [
+      "CF-CELL-BOUNDARIES"
+    ]
+  },
+  {
+    "source_id": "BIPM-GUIDES",
+    "request_url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+    "effective_url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+    "http_status": 200,
+    "bytes": 174090,
+    "diagnostic": "",
+    "result": "委员会发布总入口可读，实际引用指定版完整 GUM PDF。",
+    "substitute_anchor_ids": [
+      "GUM-INPUT-CORRELATION"
+    ]
+  },
+  {
+    "source_id": "NIST-XAI-LANDING",
+    "request_url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
+    "effective_url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
+    "http_status": 200,
+    "bytes": 80083,
+    "diagnostic": "",
+    "result": "NIST 发布题录可读，引用 NISTIR 8312 PDF 原文。",
+    "substitute_anchor_ids": [
+      "NIST-XAI-ACCURACY"
+    ]
+  },
+  {
+    "source_id": "XAI-EVALUATION",
+    "request_url": "https://arxiv.org/abs/1702.08608",
+    "effective_url": "https://arxiv.org/abs/1702.08608",
+    "http_status": 200,
+    "bytes": 39305,
+    "diagnostic": "",
+    "result": "论文题录可读，引用 arXiv 正文。",
+    "substitute_anchor_ids": [
+      "XAI-APPLICATION-EVALUATION"
+    ]
+  },
+  {
+    "source_id": "FGDC-NSSDA-ARCHIVE",
+    "request_url": "https://www.fgdc.gov/standards/projects/FGDC-standards-projects/accuracy/part3/chapter3",
+    "effective_url": "https://www.fgdc.gov/standards/projects/FGDC-standards-projects/accuracy/part3/chapter3",
+    "http_status": 200,
+    "bytes": 84183,
+    "diagnostic": "",
+    "result": "与选定 FGDC 路径获得同一历史版正文，重复响应不另计为来源。",
+    "substitute_anchor_ids": [
+      "POSITION-ACCURACY-METRIC"
+    ]
+  },
+  {
+    "source_id": "FGDC-NSSDA-PDF",
+    "request_url": "https://www.fgdc.gov/standards/projects/accuracy/part3/chapter3.pdf",
+    "effective_url": "https://www.fgdc.gov/standards/projects/accuracy/part3/chapter3.pdf",
+    "http_status": 404,
+    "bytes": 19270,
+    "diagnostic": "",
+    "result": "追加扩展名的路径返回 404，官方无扩展名路径直接提供 PDF。",
+    "substitute_anchor_ids": [
+      "POSITION-INDEPENDENT-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "ESRI-RASTER",
+    "request_url": "https://pro.arcgis.com/en/pro-app/latest/help/data/imagery/cell-size-of-raster-data.htm",
+    "effective_url": "https://doc.esri.com/en/arcgis-pro/latest/help/data/imagery/cell-size-of-raster-data.html",
+    "http_status": 404,
+    "bytes": 1327,
+    "diagnostic": "",
+    "result": "目标页面重定向后返回 404，保留 VIM 定义和 FGDC 空间位置检核要求。",
+    "substitute_anchor_ids": [
+      "VIM-RESOLUTION-DEFINITION"
+    ]
+  },
+  {
+    "source_id": "USGS-SPEC-STATIC",
+    "request_url": "https://pubs.usgs.gov/tm/11b4/pdf/tm11-B4.pdf",
+    "effective_url": "https://pubs.usgs.gov/tm/11b4/pdf/tm11-B4.pdf",
+    "http_status": 403,
+    "bytes": 25,
+    "diagnostic": "",
+    "result": "USGS PDF 请求 HTTP 403，未获取正文。",
+    "substitute_anchor_ids": [
+      "POSITION-INDEPENDENT-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "NASA-LANDSAT",
+    "request_url": "https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-bands/",
+    "effective_url": "https://science.nasa.gov/mission/landsat/spectral-bands-and-applications/",
+    "http_status": 200,
+    "bytes": 335562,
+    "diagnostic": "",
+    "result": "官方文本可读，说明标称空间分辨率，不采为独立位置误差验证证据。",
+    "substitute_anchor_ids": [
+      "POSITION-ACCURACY-METRIC"
+    ]
+  },
+  {
+    "source_id": "USGS-MAP-ACCURACY",
+    "request_url": "https://pubs.usgs.gov/fs/1999/0171/report.pdf",
+    "effective_url": "https://pubs.usgs.gov/fs/1999/0171/report.pdf",
+    "http_status": 403,
+    "bytes": 25,
+    "diagnostic": "",
+    "result": "USGS 历史报告 PDF 路径返回 HTTP 403。",
+    "substitute_anchor_ids": [
+      "POSITION-ACCURACY-METRIC"
+    ]
+  }
+]

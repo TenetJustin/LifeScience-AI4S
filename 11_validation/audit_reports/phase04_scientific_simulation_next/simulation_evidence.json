@@ -1,0 +1,258 @@
+{
+  "baseline": "631d8306ee64780125f63ae0546843b194df472c",
+  "master_task": "04.08",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "research_scope": "基于公开环境过程研究，核对过程模拟、同化状态、数据驱动预测、混合方法与条件情景。",
+  "sources": {
+    "ERA5-PRODUCT": {
+      "title": "Copernicus CDS ERA5 hourly data on single levels",
+      "version": "live catalogue snapshot",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:14+08:00",
+      "source_bytes": 433522,
+      "source_sha256": "087b853ccb1d948e8f21b9636dae0de8f88a8e4a1d8ec783f07791a11e5b772f",
+      "locators": {
+        "assimilation": {
+          "pdf_page": null,
+          "locator": "called data assimilation"
+        },
+        "preliminary": {
+          "pdf_page": null,
+          "locator": "called ERA5T"
+        },
+        "uncertainty": {
+          "pdf_page": null,
+          "locator": "10-member ensemble"
+        }
+      }
+    },
+    "ERA5-DOI": {
+      "title": "Copernicus CDS DOI record",
+      "version": "10.24381/cds.adbb2d47",
+      "url": "https://api.datacite.org/dois/10.24381/cds.adbb2d47",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:14+08:00",
+      "source_bytes": 109935,
+      "source_sha256": "7c6cfc7929a9d384427a37de8bd18d32c1b3401138ab5870017f99bbe21980e5",
+      "locators": {
+        "identity": {
+          "pdf_page": null,
+          "locator": "data.attributes.doi"
+        },
+        "version": {
+          "pdf_page": null,
+          "locator": "data.attributes.version"
+        }
+      }
+    },
+    "GRAPHCAST": {
+      "title": "GraphCast author paper",
+      "version": "arXiv:2212.12794v2",
+      "url": "https://arxiv.org/html/2212.12794v2",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:39+08:00",
+      "source_bytes": 717625,
+      "source_sha256": "4734a9028c27b0f620702369f58eae4bb23373fcc5a74272130024d4accc628d",
+      "locators": {
+        "method": {
+          "pdf_page": null,
+          "locator": "id=\"Sx2\""
+        },
+        "verify": {
+          "pdf_page": null,
+          "locator": "id=\"Sx3\""
+        },
+        "source_ground_truth": {
+          "pdf_page": null,
+          "locator": "We use ERA5 as the ground truth for evaluating GraphCast"
+        }
+      }
+    },
+    "NEURALGCM": {
+      "title": "Neural General Circulation Models for Weather and Climate author paper",
+      "version": "arXiv:2311.07222v3",
+      "url": "https://arxiv.org/html/2311.07222v3",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:39+08:00",
+      "source_bytes": 598653,
+      "source_sha256": "9cee7e4e46a769318d64f9018c85e0d8285fcfa6f4d34bd2ac9e8ca320628436",
+      "locators": {
+        "mechanism": {
+          "pdf_page": null,
+          "locator": "id=\"Sx1.SSx1\""
+        },
+        "forecast": {
+          "pdf_page": null,
+          "locator": "id=\"Sx2.SSx1\""
+        },
+        "climate": {
+          "pdf_page": null,
+          "locator": "id=\"Sx2.SSx2\""
+        },
+        "stability": {
+          "pdf_page": null,
+          "locator": "22 simulations were stable for the entire 40-year period"
+        },
+        "drift": {
+          "pdf_page": null,
+          "locator": "exhibit climate drift"
+        }
+      }
+    },
+    "SCENARIOMIP": {
+      "title": "The Scenario Model Intercomparison Project for CMIP6",
+      "version": "10.5194/gmd-9-3461-2016; GMD 9",
+      "url": "https://gmd.copernicus.org/articles/9/3461/2016/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:14+08:00",
+      "source_bytes": 172534,
+      "source_sha256": "6a1dbd6423a47d9910d95d6f6379cc43396ece1a4511a11e359e131fd994d963",
+      "locators": {
+        "design": {
+          "pdf_page": null,
+          "locator": "alternative scenarios of future emissions and land use changes"
+        },
+        "paper_doi": {
+          "pdf_page": null,
+          "locator": "10.5194/gmd-9-3461-2016"
+        }
+      }
+    },
+    "IPCC-AR6-WGI": {
+      "title": "IPCC AR6 WGI Annex VII Glossary",
+      "version": "AR6 WGI Annex VII",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_AnnexVII.pdf",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T00:52:39+08:00",
+      "source_bytes": 588085,
+      "source_sha256": "792ad3375c7211bb1b75b47803c2f4d14385b556b5555a9505c5bf7f6842ecf5",
+      "locators": {
+        "projection": {
+          "pdf_page": 9,
+          "locator": "Climate projection Simulated response"
+        },
+        "prediction": {
+          "pdf_page": 9,
+          "locator": "Climate prediction A climate prediction"
+        },
+        "model": {
+          "pdf_page": 9,
+          "locator": "Climate model A qualitative or quantitative"
+        },
+        "reanalysis": {
+          "pdf_page": 31,
+          "locator": "Reanalysis"
+        }
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "P04-SIM-01",
+      "source": "ERA5 reanalysis",
+      "content_scope": "融合观测和物理模型的历史状态估计，观测是输入且受模型与误差机制约束。",
+      "publication_identity": {
+        "doi": "10.24381/cds.adbb2d47",
+        "title": "ERA5 hourly data on single levels from 1940 to present",
+        "issuing_year": 2018,
+        "version": null
+      },
+      "catalogue_rule": "分别保存产品 DOI、覆盖时段、变量、实际批次和是否为 ERA5T。DOI 对应服务数据产品，具体分片及是否最终化要进一步定位。",
+      "exclusion": "同化格点作为比较参考时，应登记为再分析参考，不能改成独立的单站直接实测值。",
+      "evidence": [
+        "ERA5-PRODUCT:assimilation",
+        "ERA5-PRODUCT:preliminary",
+        "ERA5-PRODUCT:uncertainty",
+        "ERA5-DOI:identity",
+        "ERA5-DOI:version",
+        "IPCC-AR6-WGI:reanalysis"
+      ],
+      "classification_value": "observation_assimilated_state",
+      "classification_dimension": "data_origin"
+    },
+    {
+      "id": "P04-SIM-02",
+      "source": "GraphCast",
+      "content_scope": "以再分析历史数据学习并发布有提前期的预测。作者以 ERA5 为自身预测参考，同时处理比较对象参考域差异。",
+      "catalogue_rule": "保存初始化来源、初始化时刻、目标时刻、预测提前期、评估参考与各变量有效范围。",
+      "exclusion": "和同类再分析字段接近只可支持规定评测中的预测技能。它不验证机械过程服从约束，亦不建立干预推断。",
+      "evidence": [
+        "GRAPHCAST:method",
+        "GRAPHCAST:verify",
+        "GRAPHCAST:source_ground_truth"
+      ],
+      "classification_value": "data_driven_predictive_output",
+      "classification_dimension": "data_origin"
+    },
+    {
+      "id": "P04-SIM-03",
+      "source": "IPCC 术语和传统 GCM 模型类",
+      "content_scope": "用系统状态、动力方程及参数化表达时空过程。具体实验的输出可用于预测、历史复演、敏感性分析或情景投影。",
+      "catalogue_rule": "物理模拟作为生成机制记录。另登记运行目的、模型及版本、初始条件、边界强迫、集合成员和独立观测检查。",
+      "exclusion": "数值模拟输出须保留模拟身份。历史拟合不直接证明外推和独立性。",
+      "evidence": [
+        "IPCC-AR6-WGI:model",
+        "IPCC-AR6-WGI:prediction",
+        "IPCC-AR6-WGI:projection",
+        "NEURALGCM:mechanism"
+      ],
+      "classification_value": "physical_process_simulation",
+      "classification_dimension": "data_origin"
+    },
+    {
+      "id": "P04-SIM-04",
+      "source": "NeuralGCM",
+      "content_scope": "结合可微动力求解器和学习组件。作者单独评价短程天气预测及规定海面边界条件下的气候模拟。",
+      "author_stability_case": {
+        "experiment": "AMIP-like historical 40-year experiment",
+        "stable_throughout": 22,
+        "total_runs": 37,
+        "scope": "所述 v3 特定试验，较暖试验还报告漂移"
+      },
+      "catalogue_rule": "保存具体运行模式与初始化、强迫、适用时窗、独立校验和所有稳定/失败重复。分开比较技能与稳定性。",
+      "exclusion": "低误差、部分可复演、带物理结构与任意环境下的稳定因果世界模型分别需要证据。",
+      "evidence": [
+        "NEURALGCM:mechanism",
+        "NEURALGCM:forecast",
+        "NEURALGCM:climate",
+        "NEURALGCM:stability",
+        "NEURALGCM:drift"
+      ],
+      "classification_value": "hybrid_physics_and_learning_simulation",
+      "classification_dimension": "data_origin"
+    },
+    {
+      "id": "P04-SIM-05",
+      "source": "CMIP6 ScenarioMIP 科学设计",
+      "content_scope": "对替代排放与土地利用等条件的模拟响应。可实施情景对照，条件由实验设计决定。",
+      "catalogue_rule": "标记情景名、基准版、外部条件、变化变量、比较范围和每一运行的模型、成员与固定输出。模型架构决定的生成机制在独立属性登记。",
+      "exclusion": "情景轨迹或情景差异不能在缺少其它证据时视为实测因果效应、未来发生概率或无条件预报。科学设计论文没有替代分片身份。",
+      "evidence": [
+        "SCENARIOMIP:design",
+        "SCENARIOMIP:paper_doi",
+        "IPCC-AR6-WGI:projection",
+        "IPCC-AR6-WGI:prediction"
+      ],
+      "classification_value": "conditional_scenario_projection",
+      "classification_dimension": "run_role"
+    }
+  ],
+  "world_model_evidence_policy": {
+    "reason": "项目的能力描述需要明确目标科学状态、外部驱动、不确定性和测试条件。",
+    "checks": [
+      "分别申明被表示的状态、驱动与作用条件，以及支持的时空和作用范围。",
+      "区分单步或短窗预测, 多步状态演化, 稳定性及跨场景外推。",
+      "涉及对替代控制条件的效果时，说明可操控量、基准、固定条件和可重复验证，保留相反证据。",
+      "留存训练与评估来源的重叠关系、独立观测校验、数值失败频率和差分分母。"
+    ],
+    "status": "candidate_evidence_requirements_not_project_registry_change"
+  },
+  "verification": {
+    "source_http_200": 6,
+    "verified_locators": 19,
+    "genesis_and_role_findings": 5,
+    "asset_payloads_acquired": 0,
+    "simulation_runs": 0
+  }
+}

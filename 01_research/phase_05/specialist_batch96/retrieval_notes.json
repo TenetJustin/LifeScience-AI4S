@@ -1,0 +1,62 @@
+[
+  {
+    "source_id": "NATURAL-SPELEOTHEM-AUTHOR-PUBLICATION",
+    "request_url": "https://doi.org/10.1016/j.chemgeo.2026.123517",
+    "effective_url": "https://linkinghub.elsevier.com/retrieve/pii/S000925412600286X",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "代理连接失败并返回403。现读注册为题录，未确认与编号档案存在同检体联配。",
+    "substitute_anchor_ids": [
+      "B96-DISSOLVED-FIELD",
+      "B96-CARBONATE-INFERENCE"
+    ]
+  },
+  {
+    "source_id": "BOTANY-FERNS-GBIF-CATALOG-DOI",
+    "request_url": "https://doi.org/10.15468/nhsnn2",
+    "effective_url": "https://www.gbif.org/dataset/6b9f8685-e080-4330-a211-e61ad6bdbe64",
+    "http_status": 403,
+    "bytes": 5832,
+    "diagnostic": "",
+    "result": "浏览入口返回403。改取官方数据集目录元数据及 DOI 注册，不访问发生记录。",
+    "substitute_anchor_ids": [
+      "B96-FERN-PAPER-DATASET-LINK"
+    ]
+  },
+  {
+    "source_id": "NATURAL-CAVE-SHIHUA-PUBLISHER",
+    "request_url": "https://doi.org/10.1111/j.1502-3885.2010.00201.x",
+    "effective_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1502-3885.2010.00201.x",
+    "http_status": 403,
+    "bytes": 5925,
+    "diagnostic": "",
+    "result": "未取得当前任务可用的正式来源。",
+    "substitute_anchor_ids": [
+      "B96-DISSOLVED-FIELD",
+      "B96-CARBONATE-INFERENCE"
+    ]
+  },
+  {
+    "source_id": "NATURAL-PHENOLOGY-DISCOVERY-PAGE",
+    "request_url": "https://data.neonscience.org/data-products/DP1.10055.001",
+    "effective_url": "https://data.neonscience.org/data-products/DP1.10055.001",
+    "http_status": 200,
+    "bytes": 40598,
+    "diagnostic": "",
+    "result": "同一产品入口，采用官方机器可读产品元数据，不请求观察表。",
+    "substitute_anchor_ids": [
+      "B96-WHOLE-ORGANISM-STATUS"
+    ]
+  },
+  {
+    "source_id": "B96-0130-FIELD-COMPARATOR-CAP",
+    "url": null,
+    "http_status": null,
+    "diagnostic": "候选检索范围与 R01 原单位不合。",
+    "result": "本批只用官方整株物候字段作为近邻反例。",
+    "substitute_anchor_ids": [
+      "B96-WHOLE-ORGANISM-STATUS"
+    ]
+  }
+]

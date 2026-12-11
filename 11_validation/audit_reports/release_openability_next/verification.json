@@ -1,0 +1,561 @@
+{
+  "task": "16.12",
+  "fixed_git_commit": "bc4bde66bb0a7e31bd2a61b4e271cd2554e2b649",
+  "scope": "Existing internal working outputs, checked locally. The release landing page is a separately fingerprinted working-tree addition.",
+  "recommendation": "partial",
+  "g5": "open",
+  "artifact_count": 28,
+  "artifact_formats": {
+    "csv": 2,
+    "json": 11,
+    "jsonl": 1,
+    "jsonl.gz": 2,
+    "markdown": 8,
+    "python": 2,
+    "tsv": 2
+  },
+  "artifact_results": [
+    {
+      "format": "markdown",
+      "path": "13_deliverables/report/REPORT_OUTLINE.md",
+      "role": "working_report_outline",
+      "size_bytes": 4704,
+      "sha256": "1e8c00b5bad7a2a56636142a60bb8b343aa9bdbee5bcc782bef4c1e352792275",
+      "links": {
+        "counts": {
+          "fixed_git_target": 14
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "13_deliverables/report/requirements_traceability/README.md",
+      "role": "working_traceability_matrix",
+      "size_bytes": 2120,
+      "sha256": "10bc8ac3af9911f2b0f04685e58d500f0f70fa8bfe197a85a8415c1737a4e118",
+      "links": {
+        "counts": {
+          "fixed_git_target": 12
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "13_deliverables/report/design_decisions/README.md",
+      "role": "working_design_register",
+      "size_bytes": 7316,
+      "sha256": "4c01b8082444784d5453d1cea2618fb830ec9d97dbb689c86e0b9261a7c6234d",
+      "links": {
+        "counts": {
+          "fixed_git_target": 35
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "10_prototype/dataset_catalog/README.md",
+      "role": "prototype_instructions",
+      "size_bytes": 2143,
+      "sha256": "663289ee95ba5530344fb2d7c6c5deea910d8f43ebd299cd8e2ec02e4b8dea5d",
+      "links": {
+        "counts": {
+          "fixed_git_target": 4
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "01_research/phase_07a/m1/README.md",
+      "role": "candidate_schema_instructions",
+      "size_bytes": 2190,
+      "sha256": "4e7cd01dd17cd6fb9d72a59a72a8e7742d199232b5926ee9bc0f0310a81c3bc4",
+      "links": {
+        "counts": {
+          "fixed_git_target": 4
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "07_evidence/README.md",
+      "role": "evidence_index_instructions",
+      "size_bytes": 23100,
+      "sha256": "c65acddcc0116e9f3d6b10c842cbbc24bdae7f07216acd934840a090c2ca999d",
+      "links": {
+        "counts": {
+          "fixed_git_target": 187
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "12_logs/process_review/quality_and_corrections/15.07_programmatic_verification.md",
+      "role": "working_verification_retrospective",
+      "size_bytes": 3795,
+      "sha256": "65048faeb713c234f70d7418d7ccc3d66cfd52e0517ae95c7583fea08729b4c6",
+      "links": {
+        "counts": {
+          "fixed_git_target": 13
+        },
+        "fragments_not_checked": 1,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "markdown",
+      "path": "12_logs/process_review/quality_and_corrections/15.08_corrections.md",
+      "role": "working_correction_retrospective",
+      "size_bytes": 5177,
+      "sha256": "5b2a07044e0068d57acbc71972a52fd43aab243c38c16bcb36b0a3f69e12a90d",
+      "links": {
+        "counts": {
+          "external_pointer": 2,
+          "fixed_git_target": 17
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "13_deliverables/report/design_decisions/index.json",
+      "role": "decision_index",
+      "count": [
+        "records"
+      ],
+      "size_bytes": 11850,
+      "sha256": "e238248c8d6c14df95988f0329ea9c309b9e346afe35314905ffade2fb212d58",
+      "entries": 12,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "13_deliverables/report/requirements_traceability/verification.json",
+      "role": "requirements_replay_receipt",
+      "count": [
+        "requirement_ids"
+      ],
+      "size_bytes": 2409,
+      "sha256": "c836600b69b17ffd654c728c79c4539c7b05b8aa601d6567d152027220f69dfb",
+      "entries": 3,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "02_taxonomy/m1/candidate_nodes.json",
+      "role": "working_a_e_candidate_tree",
+      "count": [
+        "nodes"
+      ],
+      "size_bytes": 1197423,
+      "sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+      "entries": 646,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "02_taxonomy/m1/node_history.json",
+      "role": "working_taxonomy_migration",
+      "count": [
+        "historical_paths"
+      ],
+      "size_bytes": 222267,
+      "sha256": "3f7c0710c68c8c478e36b4cad5aff38610818df1584b7d299907fa9334aa4cfe",
+      "entries": 642,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "04_standards/m1/formal_classification_registry.json",
+      "role": "formal_classification_registration_status",
+      "count": [
+        "publications"
+      ],
+      "size_bytes": 52,
+      "sha256": "8a40d227d31cbb63241cfe7d8230677a5ac889f05c178ebe2ddcdd8176756ca0",
+      "entries": 0,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "01_research/phase_07a/m1/dataset.schema.json",
+      "role": "candidate_machine_schema",
+      "size_bytes": 32118,
+      "sha256": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "01_research/phase_07a/phase07a_v0.1.0/common_metadata_dictionary.json",
+      "role": "original_research_dictionary",
+      "count": [
+        "fields"
+      ],
+      "size_bytes": 157676,
+      "sha256": "c07bb00182b967c9b671a5279609b325fd763c0d976a60a13630f5ae5a260ba5",
+      "entries": 392,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "07_evidence/evidence_registry.json",
+      "role": "evidence_catalogue",
+      "count": [
+        "evidence"
+      ],
+      "size_bytes": 242618,
+      "sha256": "67ed2e6f7da63055b4f7e104d35207d5ada51f2bab03ddb4bb0c77414ce8736d",
+      "entries": 238,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "07_evidence/storage_manifest.json",
+      "role": "external_storage_pointer_manifest",
+      "count": [
+        "external_evidence"
+      ],
+      "size_bytes": 291518,
+      "sha256": "9eca99b3c52a8bac3641e7b36433af408c532f26aab6cc98a501c089d8a7512a",
+      "entries": 220,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "11_validation/audit_reports/dreq_definition_completeness_next/verification.json",
+      "role": "candidate_type_definition_audit",
+      "size_bytes": 12892,
+      "sha256": "776826ab0293d018fa4147bdcec5449ea58af07567649b0f8eb71afed236c5e9",
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "json",
+      "path": "10_prototype/dataset_catalog/catalog.fixture.json",
+      "role": "synthetic_catalogue_fixture",
+      "count": [
+        "records"
+      ],
+      "size_bytes": 7552,
+      "sha256": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c",
+      "entries": 7,
+      "synthetic": true,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "tsv",
+      "path": "02_taxonomy/m1/conflict_decisions.tsv",
+      "role": "candidate_conflict_decisions",
+      "size_bytes": 5351,
+      "sha256": "1072bed83eea157fba24abec6589ab1e6f8388aef208402e5f266b85cfe2a95b",
+      "columns": 5,
+      "rows": 18,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "tsv",
+      "path": "02_taxonomy/m1/mapping_decisions.tsv",
+      "role": "candidate_mapping_decisions",
+      "size_bytes": 3795,
+      "sha256": "58b941c30721620ae972e39f471b1c7cbd3dd184f3eda651932a31f6ac7f708f",
+      "columns": 5,
+      "rows": 23,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "csv",
+      "path": "02_taxonomy/m1/a_to_e.csv",
+      "role": "candidate_a_to_e_crosswalk",
+      "size_bytes": 90105,
+      "sha256": "1285da98fc39df38642abf48f27aa072c7472ff8184bcbb99590568b8ea617bb",
+      "columns": 5,
+      "rows": 227,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "csv",
+      "path": "02_taxonomy/m1/e_to_a.csv",
+      "role": "candidate_e_to_a_crosswalk",
+      "size_bytes": 90104,
+      "sha256": "4b7f032865c0117d3de1354d14e66d85a99b1ad416e8342d641aa0579a6a9fa5",
+      "columns": 5,
+      "rows": 227,
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "jsonl",
+      "path": "01_research/phase_05/specialist/registry.jsonl",
+      "role": "candidate_type_registry",
+      "size_bytes": 1101529,
+      "sha256": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+      "rows": 698,
+      "uncompressed_size_bytes": 1101529,
+      "uncompressed_sha256": "49a590a1ca9508cc6d09eed7a3d31dda3ea3237f43824d194ed5e7ae548d021a",
+      "open_status": "opened_and_parsed"
+    },
+    {
+      "format": "jsonl.gz",
+      "path": "01_research/classification_standards/normalized/nodes.jsonl.gz",
+      "role": "derived_authority_node_table",
+      "size_bytes": 11475058,
+      "sha256": "383e01a159c91c02343c7b8370f94b8a1ef5c91546f42a6c3ae82e35c66fb6d6",
+      "rows": 254400,
+      "uncompressed_size_bytes": 84290588,
+      "uncompressed_sha256": "c70fb756fe5478c79ff7b8d68bb4530ada5adb718569e9bc951b278b4ccaa187",
+      "uncompressed_manifest_match": true,
+      "open_status": "opened_gzip_all_lines_checked"
+    },
+    {
+      "format": "jsonl.gz",
+      "path": "01_research/classification_standards/normalized/edges.jsonl.gz",
+      "role": "derived_authority_edge_table",
+      "size_bytes": 3275307,
+      "sha256": "de0222751122e403b431f3ddf953825c41d55d5401e9b9a33bdd544b7c4ab62a",
+      "rows": 331220,
+      "uncompressed_size_bytes": 60086810,
+      "uncompressed_sha256": "4c28f7362714cc41a2a47d010493e291159b12c63d4b2731c98fedfd78b7868d",
+      "uncompressed_manifest_match": true,
+      "open_status": "opened_gzip_all_lines_checked"
+    },
+    {
+      "format": "python",
+      "path": "13_deliverables/report/design_decisions/verify.py",
+      "role": "decision_index_replay_source",
+      "size_bytes": 10931,
+      "sha256": "30f69c30939c1761ecb319c466edae3e88a50161bb003c7155bc883c54d79b4b",
+      "open_status": "parsed_as_python_source"
+    },
+    {
+      "format": "python",
+      "path": "13_deliverables/report/requirements_traceability/verify.py",
+      "role": "requirements_matrix_replay_source",
+      "size_bytes": 2918,
+      "sha256": "fbdf0b50639b8234be00db171eafaf438127cf4fbec74bec30e64d8f33a7f294",
+      "open_status": "parsed_as_python_source"
+    }
+  ],
+  "link_counts_including_entry": {
+    "external_pointer": 2,
+    "fixed_git_target": 291,
+    "working_tree_target": 1
+  },
+  "working_report_replays": [
+    {
+      "command_path": "13_deliverables/report/design_decisions/verify.py",
+      "reference_receipt": "13_deliverables/report/design_decisions/verification.json",
+      "matches_fixed_receipt": true,
+      "sha256": "012a22a3cae421026fddcb028b462a26ffab30317edfa8932194968a22f05db4"
+    },
+    {
+      "command_path": "13_deliverables/report/requirements_traceability/verify.py",
+      "reference_receipt": "13_deliverables/report/requirements_traceability/verification.json",
+      "matches_fixed_receipt": true,
+      "sha256": "c836600b69b17ffd654c728c79c4539c7b05b8aa601d6567d152027220f69dfb"
+    }
+  ],
+  "synthetic_missing_link_self_check": "missing_repository_target",
+  "external_storage": {
+    "pointer_records": 220,
+    "original_files_opened": 0,
+    "remote_urls_visited": 0,
+    "reuse_rights_verified_in_this_audit": false
+  },
+  "formal_deliverables": [
+    {
+      "format": ".pdf",
+      "task": "16.05",
+      "scope": "formal research PDF",
+      "tracker_status": "planned",
+      "deliverable_paths_at_baseline": []
+    },
+    {
+      "format": ".xlsx",
+      "task": "16.06",
+      "scope": "complete formal data resource workbook",
+      "tracker_status": "planned",
+      "deliverable_paths_at_baseline": []
+    }
+  ],
+  "browser": {
+    "engine": "Chromium",
+    "version": "156.0.8078.79",
+    "scope": "loopback only, local entry navigation, headings and control visibility/enabled state",
+    "entry": {
+      "path": "13_deliverables/interactive/index.html",
+      "title": "交互研究成果 · LifeScience-AI4S",
+      "heading": "交互研究成果",
+      "anchored_links": {
+        "counts": {
+          "fixed_git_target": 5,
+          "working_tree_target": 1
+        },
+        "fragments_not_checked": 0,
+        "missing": []
+      },
+      "source": "separately_fingerprinted_working_tree_addition"
+    },
+    "runs": {
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "content_width": 1280,
+        "navigation": {
+          "taxonomy": {
+            "entry_link": "打开双轨分类树",
+            "target": "10_prototype/taxonomy_explorer/index.html",
+            "title": "LifeScience-AI4S · 双轨分类树",
+            "heading": "生命科学双轨分类树",
+            "controls": [
+              {
+                "role": "button",
+                "name": "A · 传统学科"
+              },
+              {
+                "role": "button",
+                "name": "E · 分层领域"
+              },
+              {
+                "role": "searchbox",
+                "name": "检索节点"
+              },
+              {
+                "role": "button",
+                "name": "展开全部"
+              }
+            ]
+          },
+          "catalogue": {
+            "entry_link": "打开科学数据目录",
+            "target": "10_prototype/dataset_catalog/index.html",
+            "title": "科学数据目录 · LifeScience-AI4S",
+            "heading": "科学数据目录",
+            "controls": [
+              {
+                "role": "radio",
+                "name": "A 轨"
+              },
+              {
+                "role": "radio",
+                "name": "E 轨"
+              },
+              {
+                "role": "radio",
+                "name": "全部题录"
+              },
+              {
+                "role": "searchbox",
+                "name": "关键词或索书号"
+              },
+              {
+                "role": "button",
+                "name": "导入目录"
+              },
+              {
+                "role": "button",
+                "name": "导出目录"
+              }
+            ]
+          }
+        },
+        "external_requests": 0
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "content_width": 390,
+        "navigation": {
+          "taxonomy": {
+            "entry_link": "打开双轨分类树",
+            "target": "10_prototype/taxonomy_explorer/index.html",
+            "title": "LifeScience-AI4S · 双轨分类树",
+            "heading": "生命科学双轨分类树",
+            "controls": [
+              {
+                "role": "button",
+                "name": "A · 传统学科"
+              },
+              {
+                "role": "button",
+                "name": "E · 分层领域"
+              },
+              {
+                "role": "searchbox",
+                "name": "检索节点"
+              },
+              {
+                "role": "button",
+                "name": "展开全部"
+              }
+            ]
+          },
+          "catalogue": {
+            "entry_link": "打开科学数据目录",
+            "target": "10_prototype/dataset_catalog/index.html",
+            "title": "科学数据目录 · LifeScience-AI4S",
+            "heading": "科学数据目录",
+            "controls": [
+              {
+                "role": "radio",
+                "name": "A 轨"
+              },
+              {
+                "role": "radio",
+                "name": "E 轨"
+              },
+              {
+                "role": "radio",
+                "name": "全部题录"
+              },
+              {
+                "role": "searchbox",
+                "name": "关键词或索书号"
+              },
+              {
+                "role": "button",
+                "name": "导入目录"
+              },
+              {
+                "role": "button",
+                "name": "导出目录"
+              }
+            ]
+          }
+        },
+        "external_requests": 0
+      }
+    },
+    "served_sha256": {
+      "10_prototype/dataset_catalog/catalog-core.mjs": "62a231229a136f6903ac3d29dfb827533efe02daa608c1e2b1ce263a912bd4d1",
+      "10_prototype/dataset_catalog/catalog.css": "6113bb03d30b7b05b2601ae50853645df76b7b5e1c5ab499ad76e04583c76858",
+      "10_prototype/dataset_catalog/catalog.fixture.json": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c",
+      "10_prototype/dataset_catalog/catalog.mjs": "43dc9bc19e64ae713f32ca075f471b94e670a1a84bda7693ab39ce73ad4ae981",
+      "10_prototype/dataset_catalog/index.html": "dda44336fa5b77d503d45f2db1715b4c29fc5ff50124108c7d26e8b60e219a3e",
+      "10_prototype/taxonomy_explorer/index.html": "fe7b7af11f5314e5d1686b504c30812be902c5f15065bba44bca2029d410f201",
+      "13_deliverables/interactive/index.html": "8cf6e9eb6578455f304208d3394e635f7a5e04e90b30a797b1faf90437823ac7"
+    },
+    "prototypes_and_loaded_dependencies_match_fixed_git": true
+  }
+}

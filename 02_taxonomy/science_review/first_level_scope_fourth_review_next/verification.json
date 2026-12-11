@@ -1,0 +1,162 @@
+{
+  "baseline": "a7c91780fdef17815ab50d9ad371e945faea3957",
+  "previous_projection": "02_taxonomy/science_review/first_level_scope_third_review_next/verification.json",
+  "previous_projection_sha256": "c5f74e923bc632b3f6f62b7de028d58e767efb2ce8b5a70dea4caf969ecb9acc",
+  "canonical_top_level_nodes": 22,
+  "inherited_candidates": [
+    "A00",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A10",
+    "A13",
+    "A14",
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E06"
+  ],
+  "new_candidates": [
+    "A01",
+    "A09",
+    "A11",
+    "A12",
+    "E05"
+  ],
+  "reviewed_candidate_node_count": 22,
+  "new_candidate_field_count": 8,
+  "cumulative_candidate_field_count": 50,
+  "other_top_level_nodes_waiting": [],
+  "full_scope_acceptance": {
+    "completed_by_this_projection": 0,
+    "nodes_pending_full_acceptance_in_projection": [
+      "A00",
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "E00",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ]
+  },
+  "source_manifests": {
+    "immunity_and_microecology": {
+      "source": "02_taxonomy/science_review/immunity_and_microecology_boundaries_next/preview.json",
+      "source_sha256": "516b9d8f130bd01f6eb989ac055a61fdee689189bfafcda5c33ccce1bce643dc",
+      "receipt": "02_taxonomy/science_review/immunity_and_microecology_boundaries_next/verification.json",
+      "receipt_sha256": "4b60d9d523b0250033a46eb1afb72e3a86574b370c42ec4ebf85b0ae83a64f98"
+    },
+    "engineering_boundary_only": {
+      "source": "02_taxonomy/science_review/g2_batch43/proposed_edits.json",
+      "source_sha256": "7e28403130e441ec1828efc63b77c4a0cd5d159f1a061a525cd966593afcfe99",
+      "receipt": "02_taxonomy/science_review/g2_batch43/verification.json",
+      "receipt_sha256": "f4680e33411180810878a11d6ede69777440b858369e30de327d7b7cfe0afeae"
+    },
+    "heredity": {
+      "source": "11_validation/audit_reports/heredity_top_level_boundaries_next/scope_candidates.json",
+      "source_sha256": "12da6ad6a14a731e1acae4978f8ec442dd05c8348bf88bd751c04dc70d554220",
+      "receipt": "11_validation/audit_reports/heredity_top_level_boundaries_next/verification.json",
+      "receipt_sha256": "f4941390f06f150685a159a6624ebf8cef17c51811cce919977619385e472b80"
+    }
+  },
+  "new_candidate_fields": {
+    "A01": {
+      "candidate_exclusion": {
+        "review_group": "heredity",
+        "canonical_before": "研究遗传信息的组成、组织、传递、变异及功能调控。排除以物种演化、临床疾病或农业育种为中心的专项数据资产。",
+        "earlier_unadopted": "演化、疾病或育种专项终点",
+        "candidate_value": "只交付群体或住户构成统计、社会群组关联、分类层级或其他非关系主要科学结果时，按实际交付复核。引文、历史母本与镜像仅承担已证来源角色。不能从汇总、近名或引文推定个体关系或新增独立证据。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      },
+      "candidate_inclusion": {
+        "review_group": "heredity",
+        "canonical_before": "遗传学与基因组学相关科学研究数据资产",
+        "earlier_unadopted": "遗传信息、基因组结构、变异、传递及调控",
+        "candidate_value": "以自然发生的动物代际关系为主要科学对象，且有可定位公开档案与界定到关系记录或明确对应范围的资料，可作为非操作性编目的局部检索入口。记录实际交付、身份和证据层级。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      }
+    },
+    "A09": {
+      "candidate_exclusion": {
+        "review_group": "engineering_boundary_only",
+        "canonical_before": "研究人工生物系统的设计、构建、性能验证、工程优化及规模化生物制造。",
+        "earlier_unadopted": "自然机制、专项临床结果、纯方法评分",
+        "candidate_value": "以通用科研工具、独立方法或基准评测为主要交付时，按该工具或方法的实际用途另审。以自然生理或生态过程为结果的观测，以及以普通非生物流体物性为结果的参考资料，保留其直接科学对象。测量工具、场景名称、应用示例和物性输入不足以认定生命工程性能。混合交付需先定位对象和直接结果。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      }
+    },
+    "A11": {
+      "candidate_exclusion": {
+        "review_group": "immunity_and_microecology",
+        "canonical_before": "研究免疫系统的组成、识别、应答、记忆及调控机制。",
+        "earlier_unadopted": "专病临床结局、治疗性抗体专项研发",
+        "candidate_value": "以患者结局、人群健康指标或治疗产品为主要研究对象的记录，分别按临床、人群或药学范围复核。普通协变量和文献主题词不足以判定免疫数据主归属。原有其他免疫子域范围另待复核。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      },
+      "candidate_inclusion": {
+        "review_group": "immunity_and_microecology",
+        "canonical_before": "免疫学相关科学研究数据资产",
+        "earlier_unadopted": "一般免疫识别、应答、记忆、调控",
+        "candidate_value": "纳入以自然状态下免疫系统的组成或可观察指标及其时间变化为主要研究结果的资料。健康人群自然随访可按实际测量类别及时间窗口复核，物种、分母与访问范围随原证记录。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      }
+    },
+    "A12": {
+      "candidate_exclusion": {
+        "review_group": "immunity_and_microecology",
+        "canonical_before": "研究微生物及病毒特有的生命活动、群体组成、宿主互作及功能过程。",
+        "earlier_unadopted": "通用参考基因组、明确专项疾病或生产结果、工程制造",
+        "candidate_value": "生态系统通量、物理环境、专项疾病或生产结果为主要事实时，按对应范围复核，群落记录作为协变量或参见。通用参考目录按独立的编目角色处理，其余子域范围另待复核。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      },
+      "candidate_inclusion": {
+        "review_group": "immunity_and_microecology",
+        "canonical_before": "微生物学与病毒学相关科学研究数据资产",
+        "earlier_unadopted": "微生物特有机制、病毒、微生物组及群落",
+        "candidate_value": "就非致病自然微观群落的观察资料，纳入以直接观测的群落组成、丰度、大小或生物量及其窗口分布为主要事实的记录。分组精度以档案明确的观测粒度为准。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      }
+    },
+    "E05": {
+      "candidate_exclusion": {
+        "review_group": "engineering_boundary_only",
+        "canonical_before": "研究人工生物系统的功能设计、工程构建、性能测试、优化及规模化利用。",
+        "earlier_unadopted": "自然机制、医学农业专项交付",
+        "candidate_value": "科研工具本身与独立基准评测按实际方法学范围审核。自然状态观测与普通非生物流体的物性参考分别按科学对象处理。仅因同发资料包含上述输入、物性指标或应用场景，不能判定其为生命工程性能交付。没有可定位的主要科学结果时保留待证。",
+        "apply_policy": "additive_scope_fragment_no_full_field_replacement"
+      }
+    }
+  },
+  "rejected_synthetic_controls": [
+    "reject_overlapping_update",
+    "reject_authority_scope_spill",
+    "reject_stale_candidate"
+  ],
+  "limits": {
+    "g2": "open",
+    "official_changes": 0,
+    "automatic_conversion": false,
+    "exact_cross_track_equivalences": 0
+  }
+}

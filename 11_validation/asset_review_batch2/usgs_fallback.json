@@ -1,0 +1,76 @@
+{
+  "baseline": "322940ac0cf79883fbb192f3b9412b1d09f98801",
+  "case_id": "P08A-08",
+  "outcome": "release_and_public_rights_metadata_verified_distribution_blocked",
+  "doi": "10.5066/P9MB2QB8",
+  "issued": "2021-04-28",
+  "source_declared_rights": "CC0 1.0 Universal",
+  "verified_numbered_version": null,
+  "described_components": [
+    "自然植被过程模型的再生潜力",
+    "火后恢复播种的统计回归模型结果"
+  ],
+  "recorded_grains": [
+    "10 km 资料格网",
+    "近期与两段未来情景"
+  ],
+  "g3_prepared_checks": [
+    "保留模型与情景标识",
+    "区分历史模拟和观测",
+    "独立核对 NetCDF 变量单位和参照范围"
+  ],
+  "priority": "保持备选，资料库清单未核时先推进已经核到具体对象的 WorldCover。",
+  "files_verified": false,
+  "payload_fetched": false,
+  "g3_accepted": false,
+  "sources": [
+    {
+      "id": "US-01",
+      "method": "GET",
+      "requested_url": "https://www.usgs.gov/data/simulated-rangewide-big-sagebrush-regeneration-estimates-and-relationships-abiotic-variables",
+      "retrieved_at": "2026-12-10T23:18:15+08:00",
+      "status": 200,
+      "resolved_url": "https://www.usgs.gov/data/simulated-rangewide-big-sagebrush-regeneration-estimates-and-relationships-abiotic-variables",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 112128,
+      "sha256": "5954415c3ae2ba5265ed11fdc47df84f5362160b62ed2c0fc12c173196937c81",
+      "locator": "April 28, 2021; Summary; Rights",
+      "observation": "发布者页面注明 2021-04-28 和 CC0 1.0 Universal，并分别说明过程模型和统计回归模型、历史与未来情景。"
+    },
+    {
+      "id": "US-02",
+      "method": "GET",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P9MB2QB8",
+      "retrieved_at": "2026-12-10T23:18:15+08:00",
+      "status": 200,
+      "resolved_url": "https://api.datacite.org/dois/10.5066/P9MB2QB8",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 9430,
+      "sha256": "179a888fdf1ee96e4bfd950c55d2c43e0471f4456043b4bb6480ccd71685b642",
+      "locator": "data.attributes.doi; url; version; descriptions; rightsList",
+      "observation": "DOI 确认可定位至 ScienceBase 条目 606f522ed34ef99870188d78；version 为 null，rightsList 为空，权益声明来自 USGS 发布者页面。"
+    },
+    {
+      "id": "US-03",
+      "method": "GET",
+      "requested_url": "https://doi.org/10.5066/P9MB2QB8",
+      "retrieved_at": "2026-12-10T23:18:15+08:00",
+      "status": 403,
+      "resolved_url": "https://www.sciencebase.gov/catalog/item/606f522ed34ef99870188d78",
+      "error": "HTTP Error 403: Forbidden",
+      "locator": "DOI resolution and HTTP response",
+      "observation": "DOI 解析到资料库条目，落地请求返回 403。"
+    },
+    {
+      "id": "US-04",
+      "method": "GET",
+      "requested_url": "https://www.sciencebase.gov/catalog/item/606f522ed34ef99870188d78?format=json",
+      "retrieved_at": "2026-12-10T23:18:46+08:00",
+      "status": 403,
+      "resolved_url": "https://www.sciencebase.gov/catalog/item/606f522ed34ef99870188d78?format=json",
+      "error": "HTTP Error 403: Forbidden",
+      "locator": "Official ScienceBase item JSON HTTP response",
+      "observation": "资料库同一条目 JSON 格式也返回 403，文件清单、文件访问和数据变量不确认。"
+    }
+  ]
+}

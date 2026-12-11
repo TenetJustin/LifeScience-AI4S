@@ -1,0 +1,176 @@
+{
+  "baseline": "7a1759e7131953540e0ce4be7e1f23078ebbac43",
+  "mapping_row": 101,
+  "g2": "open",
+  "formal_acceptance": false,
+  "automatic_conversion": false,
+  "asset_payloads_fetched": 0,
+  "patch": "proposed_edits.json",
+  "baseline_mapping": {
+    "row": 101,
+    "a": "A06.05.03",
+    "e": "E02.03.02.03",
+    "base_relation": "equivalent",
+    "candidate_kind": "CE",
+    "scope_condition": "外来种建立及生态影响/风险；农业害虫防治主目标另编。",
+    "source_comment": 7588313421,
+    "proposed_relation": "conditional_same_scope",
+    "status": "under_scientific_review",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false,
+    "a_scope": {
+      "baseline": {
+        "candidate_definition": "外来生物传播、建立及造成的生态影响与风险。",
+        "candidate_inclusion": "外来生物传播、建立及造成的生态影响与风险。",
+        "candidate_exclusion": "生物材料的制造风险、纯渔业生产指标、一般自然结构图谱。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "A06.05",
+        "A06",
+        "A-ROOT"
+      ]
+    },
+    "e_scope": {
+      "baseline": {
+        "candidate_definition": "外来生物传播、建立及造成的生态影响与风险。",
+        "candidate_inclusion": "外来生物传播、建立及造成的生态影响与风险。",
+        "candidate_exclusion": "按农林水产经营优化的结果、工程构件的性能评价。"
+      },
+      "proposal": null,
+      "ancestors": [
+        "E02.03.02",
+        "E02.03",
+        "E02",
+        "E-ROOT"
+      ]
+    }
+  },
+  "metadata_cases": [
+    {
+      "id": "GLONAF_PRODUCT_202_V3",
+      "role": "source_reported_alien_status_inventory",
+      "doi": "10.5281/zenodo.17105725",
+      "repository_revision": "v3",
+      "product_version": "2.02",
+      "source_ids": [
+        "GLONAF_SPECIFIC_DOF",
+        "GLONAF_SPECIFIC_ZEN"
+      ],
+      "paths": [
+        "A06.05.03",
+        "E02.03.02.03"
+      ],
+      "verified_impact_or_attribution": false,
+      "limit": "旗标来自已有地区清单。可支持局部状态登记类别，不能据数据产品自身给每个记录出田间确证或影响裁定。"
+    },
+    {
+      "id": "LONGTERM_OBSERVED_FOREST_COVER_V1",
+      "role": "passive_longitudinal_vegetation_observation",
+      "doi": "10.3886/e249190v1",
+      "version": "v1",
+      "source_ids": [
+        "LONGTERM_ESTABLISHMENT_ARCHIVE",
+        "LONGTERM_ESTABLISHMENT_NATIVE"
+      ],
+      "paths": [
+        "A06.05.03",
+        "E02.03.02.03"
+      ],
+      "verified_impact_or_attribution": false,
+      "limit": "观察原生与非本地群落变量的长期档案，过去环境分组保留为背景。未依该类别断言任何记录建立成功、有何影响或采取过何种措施。"
+    },
+    {
+      "id": "COVER_NATIVE_RICHNESS_ASSOCIATION_V1",
+      "role": "native_richness_association_dataset",
+      "doi": "10.6084/m9.figshare.29980012.v1",
+      "version": 1,
+      "paper_doi": "10.1016/j.pld.2026.10.021",
+      "source_ids": [
+        "PLANT_COVER_ARCHIVE_DOI",
+        "PLANT_COVER_ARCHIVE_FIGSHARE",
+        "PLANT_COVER_ARTICLE_EXACT"
+      ],
+      "paths": [
+        "A06.05.03",
+        "E02.03.02.03"
+      ],
+      "verified_impact_or_attribution": false,
+      "limit": "固定发行用于研究外来植被覆盖与本地丰富度的关联。测量值、统计结论和个体建立状态均未重验，关联不能上推为生态影响归因。"
+    },
+    {
+      "id": "IUCN_EICAT_FIRST_EDITION",
+      "role": "published_impact_assessment_standard",
+      "doi": "10.2305/iucn.ch.2020.05.en",
+      "version": "first edition",
+      "source_ids": [
+        "IUCN_EICAT_STANDARD_NATIVE",
+        "IUCN_EICAT_CROSSREF"
+      ],
+      "paths": [],
+      "verified_impact_or_attribution": false,
+      "limit": "规范可用于定义影响证据层级。本案例没有获得对上述任何植物出现记录的独立影响评估。"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "GEOGRAPHIC_APPEARANCE_ONLY",
+      "role": "occurrence",
+      "fixed": true,
+      "expected": "independent_row91_distribution"
+    },
+    {
+      "id": "SOURCED_NATURALIZED_STATUS",
+      "role": "documented_naturalized_status",
+      "fixed": true,
+      "expected": "row101_status_candidate_only"
+    },
+    {
+      "id": "BROAD_HISTORY_LABEL_WITH_MONITORING",
+      "role": "passive_status_monitoring",
+      "fixed": true,
+      "expected": "row101_monitoring_without_impact"
+    },
+    {
+      "id": "OBSERVATIONAL_ASSOCIATION",
+      "role": "biotic_association",
+      "fixed": true,
+      "expected": "row101_association_without_attribution"
+    },
+    {
+      "id": "INDEPENDENTLY_DOCUMENTED_ECOLOGICAL_EFFECT",
+      "role": "documented_impact_evidence",
+      "fixed": true,
+      "expected": "row101_impact_evidence_only_at_recorded_scope"
+    },
+    {
+      "id": "SEPARATE_PROTECTION_OBJECTIVE",
+      "role": "direct_conservation_outcome",
+      "fixed": true,
+      "expected": "row99_separate_conservation_scope"
+    },
+    {
+      "id": "PROTECTED_AREA_MAP_LABEL",
+      "role": "administrative_protection_context",
+      "fixed": true,
+      "expected": "context_without_impact"
+    },
+    {
+      "id": "STANDARD_NOT_AN_APPLIED_ASSESSMENT",
+      "role": "standard_only",
+      "fixed": true,
+      "expected": "assessment_framework_only"
+    },
+    {
+      "id": "STATUS_WITHOUT_FIXED_RELEASE",
+      "role": "documented_naturalized_status",
+      "fixed": false,
+      "expected": "hold_release_identity"
+    }
+  ],
+  "open": [
+    "没有逐条核地区状态来源或实际出现、持续、原生响应和因果。独立生态影响暨外部复核留待证实。",
+    "DataLumos 转载版已核，原机构档案访问阻塞。Figshare 和 DOI 记录显示两个日期，保留各自含义。",
+    "本批不评估任何具体的生态管理措施，也未收集敏感地点或任何科学载荷。"
+  ]
+}

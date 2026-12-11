@@ -1,0 +1,20 @@
+[
+  {"id": "group_partial_preserved", "source": "4101", "target": "1.5", "relation": "official_partial_correspondence", "locator": "B53,D63", "expected": "supported_partial_group_only"},
+  {"id": "group_partial_promoted_to_full", "source": "4101", "target": "1.5", "relation": "official_correspondence", "locator": "B53,D63", "expected": "blocked_partial_group_promotion"},
+  {"id": "group_partial_promoted_to_equivalence", "source": "4509", "target": "4.1", "relation": "equivalent", "locator": "B168,D175", "expected": "blocked_partial_group_promotion"},
+  {"id": "climate_adaptation_exclusion", "source": "410103", "target": "1.5", "relation": "official_field_exclusion", "locator": "B53,F53", "expected": "supported_field_exclusion"},
+  {"id": "climate_adaptation_wrong_inherited_inclusion", "source": "410103", "target": "1.5", "relation": "official_field_inclusion", "locator": "B53,D63", "expected": "blocked_explicit_exclusion"},
+  {"id": "climate_adaptation_inclusion", "source": "410103", "target": "5.7", "relation": "official_field_inclusion", "locator": "B255,E255", "expected": "supported_field_inclusion"},
+  {"id": "wrong_parent_locator_for_field", "source": "410103", "target": "5.7", "relation": "official_field_inclusion", "locator": "B255,D256", "expected": "blocked_field_evidence_locator"},
+  {"id": "forest_agriculture_exclusion", "source": "450901", "target": "1.5", "relation": "official_field_exclusion", "locator": "B53,F56", "expected": "supported_field_exclusion"},
+  {"id": "forest_agriculture_inclusion", "source": "450901", "target": "4.1", "relation": "official_field_inclusion", "locator": "B168,E169", "expected": "supported_field_inclusion"},
+  {"id": "forest_agriculture_not_group_equivalent", "source": "450901", "target": "4.1", "relation": "equivalent", "locator": "B168,E169", "expected": "blocked_field_scope_promotion"},
+  {"id": "known_prior_conservation_exclusion", "source": "410401", "target": "1.5", "relation": "official_field_exclusion", "locator": "B53,F54", "expected": "supported_field_exclusion"},
+  {"id": "known_prior_conservation_inclusion", "source": "410401", "target": "1.6", "relation": "official_field_inclusion", "locator": "B71,E71", "expected": "supported_field_inclusion"},
+  {"id": "same_row_wrong_group_3101", "source": "3101", "target": "1.6", "relation": "official_field_inclusion", "locator": "B71,E71", "expected": "pending_no_scoped_evidence"},
+  {"id": "unreviewed_other_field_under_parent", "source": "410104", "target": "1.5", "relation": "official_field_inclusion", "locator": "B53,D63", "expected": "pending_no_scoped_evidence"},
+  {"id": "different_ford_release", "source": "410401", "target": "1.6", "relation": "official_field_inclusion", "locator": "B71,E71", "target_version": "Frascati Manual 2002", "expected": "blocked_version_evidence"},
+  {"id": "confusing_workbook_and_current_version", "source": "410103", "target": "5.7", "relation": "official_field_inclusion", "locator": "B255,E255", "authority_release": "2025-10-24", "expected": "blocked_version_evidence"},
+  {"id": "reverse_lookup", "source": "1.5", "target": "410103", "relation": "equivalent", "locator": "B53,F53", "expected": "pending_no_scoped_evidence"},
+  {"id": "project_node_has_no_automatic_derivation", "source": "410103", "target": "A06.04.02", "relation": "equivalent", "locator": "B53,F53", "expected": "pending_no_scoped_evidence"}
+]

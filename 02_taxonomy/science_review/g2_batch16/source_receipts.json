@@ -1,0 +1,248 @@
+{
+  "sources": [
+    {
+      "id": "DIMRI_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1073/pnas.92.20.9363",
+      "retrieved_utc": "2026-12-10T18:03:03.447602+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1073/pnas.92.20.9363",
+      "sha256": "3331f9836347a84dd8f4f37cf88e27763cf6189d61ef9bc0a4bb9dd67a18a77e",
+      "bytes": 6150,
+      "content_type": "application/json",
+      "publisher": "Crossref / Proceedings of the National Academy of Sciences 期刊登记",
+      "version_or_snapshot": "10.1073/pnas.92.20.9363",
+      "locator": "message.DOI、message.title、message.type",
+      "scope": "校验公开原论文身份。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1073/pnas.92.20.9363",
+        "title": "A biomarker that identifies senescent human cells in culture and in aging skin in vivo.",
+        "type": "journal-article"
+      }
+    },
+    {
+      "id": "DIMRI_NLM_LOOKUP",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1073%2Fpnas.92.20.9363%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T18:03:03.448480+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1073%2Fpnas.92.20.9363%5Baid%5D&retmode=json",
+      "sha256": "f42d374bddf6774db976e2cc93a29ec94cdb3d9c12a1fe7f365d05088fac6ff0",
+      "bytes": 208,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1073/pnas.92.20.9363 精确 DOI",
+      "locator": "ESearch idlist",
+      "scope": "确认原论文的 PMID。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "7568133"
+        ]
+      }
+    },
+    {
+      "id": "BLSA_NIA",
+      "requested_url": "https://www.nia.nih.gov/research/labs/lci/baltimore-longitudinal-study-aging",
+      "retrieved_utc": "2026-12-10T18:03:03.450211+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "NIH / NIA",
+      "version_or_snapshot": null,
+      "locator": "旧数据项目页",
+      "scope": "HTTP 404，改用项目实际 About 页。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "DIMRI_NLM",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/7568133/ascii",
+      "retrieved_utc": "2026-12-10T18:03:57.971148+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/7568133/ascii",
+      "sha256": "f9563cadc0ba7d83f0d994877542f35c2baa5946dc0f70a447eb13954648965e",
+      "bytes": 2115,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / PNAS 作者摘要",
+      "version_or_snapshot": "PMID 7568133",
+      "locator": "Title 与 Abstract 的 in vivo 供者皮肤范围",
+      "scope": "只用于核可定位细胞级代理和供者年龄范围。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "7568133",
+        "title": "A biomarker that identifies senescent human cells in culture and in aging skin in vivo."
+      }
+    },
+    {
+      "id": "SKIN_THICKNESS_NLM_LOOKUP",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1111%2Fj.1365-2133.1994.tb04975.x%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T18:03:57.971797+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1111%2Fj.1365-2133.1994.tb04975.x%5Baid%5D&retmode=json",
+      "sha256": "4fcfbdcbb88196c9df3ce9fb1f9d0d4717868c6714b97e143e2360828a3bbe7c",
+      "bytes": 219,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1111/j.1365-2133.1994.tb04975.x 精确 DOI",
+      "locator": "ESearch idlist",
+      "scope": "定位局部组织厚度与弹性原论文。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "7999594"
+        ]
+      }
+    },
+    {
+      "id": "BLSA_OFFICIAL_SCOPE",
+      "requested_url": "https://www.nia.nih.gov/research/labs/lci/baltimore-longitudinal-study-aging-blsa",
+      "retrieved_utc": "2026-12-10T18:03:57.973258+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "NIH / NIA",
+      "version_or_snapshot": null,
+      "locator": "候选项目词组路径",
+      "scope": "HTTP 404，未作范围证据。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "SENNET_EVIDENCE_LIMIT",
+      "requested_url": "https://www.nature.com/articles/s41580-024-00738-8",
+      "retrieved_utc": "2026-12-10T18:03:57.973738+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41580-024-00738-8?error=cookies_not_supported&code=2c7babd4-9784-475c-9908-4f3919bf433d",
+      "sha256": "ec67741d3353312b4ced019346444325b15d0a0b8daf096d1fc0f6a9b9e30eb2",
+      "bytes": 1086223,
+      "content_type": "text/html; charset=utf-8",
+      "publisher": "SenNet Biomarkers Working Group / Nature Reviews Molecular Cell Biology",
+      "version_or_snapshot": "10.1038/s41580-024-00738-8",
+      "locator": "Abstract / observations in human and mouse tissues；期刊发布信息",
+      "scope": "组织情境中细胞状态难以表征，采用经审查的证据与指标。用于说明代理与状态确证的边界。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1038/s41580-024-00738-8",
+        "primary_scope": "tissue-specific recommendations and evidence limitations"
+      }
+    },
+    {
+      "id": "AEROBIC_NLM_LOOKUP",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1161%2FCIRCULATIONAHA.105.545459%5Baid%5D&retmode=json",
+      "retrieved_utc": "2026-12-10T18:04:38.870292+00:00",
+      "http_status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1161%2FCIRCULATIONAHA.105.545459%5Baid%5D&retmode=json",
+      "sha256": "9d45c416114bb3bb2dc1da1867d6701ad0e8ea6764c882a185aac8da2b6eea74",
+      "bytes": 219,
+      "content_type": "application/json; charset=UTF-8",
+      "publisher": "NLM PubMed",
+      "version_or_snapshot": "10.1161/circulationaha.105.545459 精确 DOI",
+      "locator": "ESearch idlist",
+      "scope": "核对个体整合机能长期观测的 PMID。",
+      "used_for_adjudication": true,
+      "observed": {
+        "matched_pmids": [
+          "16043637"
+        ]
+      }
+    },
+    {
+      "id": "AEROBIC_CROSSREF",
+      "requested_url": "https://api.crossref.org/works/10.1161/CIRCULATIONAHA.105.545459",
+      "retrieved_utc": "2026-12-10T18:04:38.871784+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1161/CIRCULATIONAHA.105.545459",
+      "sha256": "6601b55f32a199b1394a4e07e3a5bf2a998a17d99a2f2e361ec3add8aa50f9ca",
+      "bytes": 15223,
+      "content_type": "application/json",
+      "publisher": "Crossref / Circulation 期刊登记",
+      "version_or_snapshot": "10.1161/circulationaha.105.545459",
+      "locator": "message.DOI、type、title",
+      "scope": "区分作者期刊结果 DOI 与队列数据发行。",
+      "used_for_adjudication": true,
+      "observed": {
+        "doi": "10.1161/circulationaha.105.545459",
+        "title": "Accelerated Longitudinal Decline of Aerobic Capacity in Healthy Older Adults",
+        "type": "journal-article"
+      }
+    },
+    {
+      "id": "SKIN_THICKNESS_NLM",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/7999594/ascii",
+      "retrieved_utc": "2026-12-10T18:04:38.872208+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/7999594/ascii",
+      "sha256": "01cde419c6457ec7536eaa567e56d96debcef9100c07c6a91ef36f11160281a3",
+      "bytes": 1895,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / British Journal of Dermatology 作者摘要",
+      "version_or_snapshot": "PMID 7999594",
+      "locator": "Title 与 Abstract 的局部组织量、年龄与部位差异",
+      "scope": "结果在皮肤组织属性层次，不能推出细胞状态或整体个体衰老。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "7999594",
+        "title": "Age-related changes in the elastic properties and thickness of human facial skin."
+      }
+    },
+    {
+      "id": "BLSA_DATA_REQUEST",
+      "requested_url": "https://www.blsa.nih.gov/how-request-data",
+      "retrieved_utc": "2026-12-10T18:04:38.872753+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "publisher": "BLSA",
+      "version_or_snapshot": null,
+      "locator": "候选历史申请路径",
+      "scope": "HTTP 404，改用项目 Data Use 导航。",
+      "used_for_adjudication": false
+    },
+    {
+      "id": "AEROBIC_NLM",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16043637/ascii",
+      "retrieved_utc": "2026-12-10T18:05:20.931388+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16043637/ascii",
+      "sha256": "17a4be32d17e138882797b2378d31a5b7cb0944ef174052841b7bab47fc90520",
+      "bytes": 3027,
+      "content_type": "application/json",
+      "publisher": "NLM PubMed / Circulation 作者摘要",
+      "version_or_snapshot": "PMID 16043637",
+      "locator": "Title 与摘要 METHODS AND RESULTS 的 serial measurements、follow-up 及 change rate",
+      "scope": "明确同一个体重复观测、原文纵向主要问题和衍生估计变化率。",
+      "used_for_adjudication": true,
+      "observed": {
+        "pmid": "16043637",
+        "title": "Accelerated longitudinal decline of aerobic capacity in healthy older adults.",
+        "serial_individual_observation": true,
+        "derived_change_rate": true
+      }
+    },
+    {
+      "id": "BLSA_ABOUT",
+      "requested_url": "https://www.blsa.nih.gov/about",
+      "retrieved_utc": "2026-12-10T18:05:35.021417+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.blsa.nih.gov/about",
+      "sha256": "a6cdd882a3fd01e0fcbb7f70f35b4ebf495b0caf685b43f78e22568b95263de1",
+      "bytes": 25622,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "NIH / National Institute on Aging",
+      "version_or_snapshot": "BLSA About 访问快照",
+      "locator": "About BLSA / longitudinal study of human aging",
+      "scope": "官方长期队列身份和一般研究范围。",
+      "used_for_adjudication": true
+    },
+    {
+      "id": "BLSA_DATA_USE_OFFICIAL",
+      "requested_url": "https://www.blsa.nih.gov/blsa-data-use",
+      "retrieved_utc": "2026-12-10T18:05:35.022109+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.blsa.nih.gov/blsa-data-use",
+      "sha256": "e97364bfd12ace83982250431932a5a3f3b22c1daec9d30e82a3a78829df3eee",
+      "bytes": 30189,
+      "content_type": "text/html; charset=UTF-8",
+      "publisher": "NIH / National Institute on Aging",
+      "version_or_snapshot": "BLSA Data Use 访问快照",
+      "locator": "BLSA Data Use / project approval 与 variables 段",
+      "scope": "研究访问需项目范围和批准，未确立本批具体底层数据发行。",
+      "used_for_adjudication": true
+    }
+  ]
+}

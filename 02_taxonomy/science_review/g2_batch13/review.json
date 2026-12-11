@@ -1,0 +1,102 @@
+{
+  "baseline": "763ad1a7f47398a0f6e035f47cd6ad86e6fc9dd7",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "issue": "S10",
+  "recommended_resolution": "resolve_whole_embryo_and_independent_organ_scope_in_candidate_when_applied",
+  "patch": "proposed_edits.json",
+  "prior_work": "此前记录的单细胞发育和组织动态案例继续保留，本批只采用人胚解剖图谱和胎脑观察影像范围的新原证。",
+  "scope_rules": [
+    "先定位完整交付的主要生物观测单位和直接结果。整胚阶段参照与多器官空间组织即使可按器官浏览也仍属全胚范围。",
+    "独立器官观察、科学结果、可定位组件和独立数据集身份分别核实。单张视图、器官名称或局部切片只支持组内参见，不能取代发布身份。",
+    "阶段序列、同对象随访和由多观察对象得到的群体估计分开。Carnegie 形态阶段也不能单独替代实际发育年龄或跟踪证据。",
+    "影像模板交付的科学主语仍可为器官发育。以技术表现或临床终点为主的结果应单独依实际交付核验。"
+  ],
+  "candidate_mappings": [
+    {"row": 39, "pair": ["A03.03.02", "E01.06.01.02"], "status": "conditional_same_scope"},
+    {"row": 41, "pair": ["A03.03.04", "E01.06.01.04"], "status": "conditional_same_scope"}
+  ],
+  "cases": [
+    {
+      "id": "S10-3D-HUMAN-EMBRYO-ATLAS",
+      "kind": "author_project_and_primary_article_record",
+      "source_ids": ["EMBRYO_PROJECT", "EMBRYO_CONTENTS", "EMBRYO_CROSSREF", "EMBRYO_STAGE_NAMES"],
+      "output": "whole_embryo_reference",
+      "temporal_basis": "morphological_stage_across_specimens",
+      "identity": null,
+      "version_field": null,
+      "primary_paths": ["A03.03.02", "E01.06.01.02"],
+      "disposition": "whole_embryo_candidate",
+      "finding": "Carnegie 阶段 7–23 的多胚体解剖资料作为整胚三维参考，解释多个结构相对关系。不同胚体之间的阶段比较不能推出单胚随访。10.1126/science.aag0053 是论文 DOI；作者资源网页可定位，固定三维文件发行与内容哈希待核。"
+    },
+    {
+      "id": "S10-3D-ATLAS-ORGAN-LABELS",
+      "kind": "observed_component_metadata",
+      "source_ids": ["EMBRYO_PROJECT", "EMBRYO_CONTENTS"],
+      "output": "parent_organ_labels",
+      "temporal_basis": "parent_stage_label_context",
+      "identity": null,
+      "version_field": null,
+      "primary_paths": [],
+      "disposition": "hold_component_identity",
+      "parent_scope": "S10-3D-HUMAN-EMBRYO-ATLAS",
+      "finding": "项目说明三维模型显示各器官间空间关系，内容页将标注按整胚阶段组织。其位置和分类名只确立范围内的标注功能，未核独立器官发布，母版的主路径维持全胚。"
+    },
+    {
+      "id": "S10-CRL-HUMAN-FETAL-BRAIN-REFERENCE",
+      "kind": "published_scientific_component",
+      "source_ids": ["FETAL_BRAIN_NATURE"],
+      "output": "independent_organ_development_result",
+      "temporal_basis": "age_indexed_population_template",
+      "identity": null,
+      "version_field": null,
+      "primary_paths": ["A03.03.04", "E01.06.01.04"],
+      "disposition": "organ_scientific_scope_candidate",
+      "finding": "Scientific Reports 讨论胎脑解剖参照及组织分割，论文 Figure 4 的直接科学内容是分年龄胎脑的平均形态。不是全胎体，也不是个人同体重复观测证据。作者原数据入口返回 503，未查获固定的独立文件发布。"
+    },
+    {
+      "id": "S10-ONPRC-FETAL-BRAIN-ATLAS-2",
+      "kind": "registered_dataset",
+      "source_ids": ["MACAQUE_BRAIN_DATACITE", "MACAQUE_BRAIN_NITRC_META", "MACAQUE_BRAIN_PROJECT", "MACAQUE_BRAIN_PAPER"],
+      "output": "independent_organ_development_result",
+      "temporal_basis": "age_indexed_template_from_mixed_sampling",
+      "identity": "10.25790/bml0cm.177",
+      "version_field": null,
+      "primary_paths": ["A03.03.04", "E01.06.01.04"],
+      "disposition": "organ_scientific_scope_candidate",
+      "finding": "DataCite 和 NITRC 登记同一胎恒河猴脑部图谱 Dataset。标题含 2.0，结构化版本留空。项目说明采样混合纵向与横截面，交付的是按年龄组织的群体图谱，不把模板等同同体轨迹，也未获取个体记录。"
+    },
+    {
+      "id": "S10-ATLAS-ORGAN-CROP-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "output": "parent_organ_labels",
+      "temporal_basis": "single_visual_selection",
+      "identity": null,
+      "version_field": null,
+      "primary_paths": [],
+      "disposition": "hold_component_identity",
+      "finding": "从全胚图谱提取一个心脏视图，没有独立发布、研究对象判据及新结果，作为组件参见而不改变主归。"
+    },
+    {
+      "id": "S10-IMAGE-METHOD-SCORES-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "output": "method_score_only",
+      "temporal_basis": "not_a_developmental_series",
+      "identity": null,
+      "version_field": null,
+      "primary_paths": [],
+      "disposition": "hold_method_asset_scope",
+      "finding": "只有胎脑图像识别方法的评分，无独立器官形态发育交付，分类暂不使用器官候选。"
+    }
+  ],
+  "unresolved": [
+    "整胚图谱网页内容有单独条款，具体原件版本和授权用途仍待核，不能用论文 DOI 替代。",
+    "胎脑 CRL 网页返回 503。ONPRC 仅核数据登记与公开描述，未取得文件和可复验的文件级版本。",
+    "第 39、41 条仍为条件同范围候选。本批不确证 G2 或自动转换。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "NIST-GLUCOSE",
+    "request_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C50997&Mask=2",
+    "effective_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C50997&Mask=2",
+    "http_status": 200,
+    "bytes": 17554,
+    "diagnostic": "",
+    "result": "该站点条目可读，所请求路径未提供需要的固态定压热容量表。采用确有数据与参考的蔗糖条目。",
+    "substitute_anchor_ids": [
+      "NIST-HEAT-CAPACITY"
+    ]
+  },
+  {
+    "source_id": "NIST-GLYCINE",
+    "request_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C56406&Mask=2",
+    "effective_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C56406&Mask=2",
+    "http_status": 200,
+    "bytes": 33568,
+    "diagnostic": "",
+    "result": "官方物性备选记录可读，本批固定同一普通蔗糖实体，未混入其他物质。",
+    "substitute_anchor_ids": [
+      "NIST-SUCROSE-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "CHEBI-SUCROSE",
+    "request_url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17992",
+    "effective_url": "https://www.ebi.ac.uk/chebi/CHEBI:17992",
+    "http_status": 200,
+    "bytes": 870369,
+    "diagnostic": "",
+    "result": "官方显示页可读，采用可回查发行版的 OLS 术语 JSON，未复制结构描述。",
+    "substitute_anchor_ids": [
+      "CHEBI-SUCROSE-LABEL"
+    ]
+  },
+  {
+    "source_id": "PUBCHEM-SUCROSE-IDENTITY",
+    "request_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5988/property/Title/JSON",
+    "effective_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5988/property/Title/JSON",
+    "http_status": 200,
+    "bytes": 119,
+    "diagnostic": "",
+    "result": "名称端点可读，采用同一 CID 直接返回含 CAS 交叉参照的 PUG View。",
+    "substitute_anchor_ids": [
+      "PC-SUCROSE-CID"
+    ]
+  },
+  {
+    "source_id": "FOODKG-OFFICIAL",
+    "request_url": "https://foodkg.github.io/",
+    "effective_url": "https://foodkg.github.io/",
+    "http_status": 200,
+    "bytes": 6106,
+    "diagnostic": "",
+    "result": "项目公共入口可读，改用研究原发表和具体整合角色文档。",
+    "substitute_anchor_ids": [
+      "FOODKG-SCIENTIFIC-PURPOSE"
+    ]
+  },
+  {
+    "source_id": "FOODKG-METADATA",
+    "request_url": "https://api.crossref.org/works?query.title=FoodKG+A+Semantics-Driven+Knowledge+Graph+for+Food+Recommendation&rows=3&select=DOI%2Ctitle%2CURL",
+    "effective_url": "https://api.crossref.org/works?query.title=FoodKG+A+Semantics-Driven+Knowledge+Graph+for+Food+Recommendation&rows=3&select=DOI%2Ctitle%2CURL",
+    "http_status": 200,
+    "bytes": 782,
+    "diagnostic": "",
+    "result": "书目检索定位出版物，未视为一份图谱或独立发布。",
+    "substitute_anchor_ids": [
+      "FOODKG-SCIENTIFIC-PURPOSE"
+    ]
+  },
+  {
+    "source_id": "NIST-UCUM",
+    "request_url": "https://ucum.org/ucum",
+    "effective_url": "https://ucum.org/ucum",
+    "http_status": 200,
+    "bytes": 522540,
+    "diagnostic": "",
+    "result": "单位标准文本可读，本批直接以实际物性表显示的单位为准。",
+    "substitute_anchor_ids": [
+      "NIST-THERMO-UNIT"
+    ]
+  },
+  {
+    "source_id": "FOODKG-QA",
+    "request_url": "https://foodkg.github.io/kbqa.html",
+    "effective_url": "https://foodkg.github.io/kbqa.html",
+    "http_status": 200,
+    "bytes": 9432,
+    "diagnostic": "",
+    "result": "项目问答说明可读，仅为用途补充，未执行查询和未验证拆分后损失。",
+    "substitute_anchor_ids": [
+      "FOODKG-EXTERNAL-LINKS"
+    ]
+  },
+  {
+    "source_id": "NIST-THERMOLOGY-SOURCE",
+    "request_url": "https://webbook.nist.gov/chemistry/",
+    "effective_url": "https://webbook.nist.gov/chemistry/",
+    "http_status": 200,
+    "bytes": 42003,
+    "diagnostic": "",
+    "result": "WebBook 总说明可读，引用实际可回查蔗糖物性子表。",
+    "substitute_anchor_ids": [
+      "NIST-HEAT-CAPACITY"
+    ]
+  },
+  {
+    "source_id": "SUCROSE-CALORIMETRY-PUBLISHER",
+    "request_url": "https://doi.org/10.1021/ja01164a503",
+    "effective_url": "https://pubs.acs.org/doi/abs/10.1021/ja01164a503",
+    "http_status": 403,
+    "bytes": 5854,
+    "diagnostic": "",
+    "result": "历史论文的出版者路径返回 HTTP 403，保留官方物性表和书目 DOI，不称已读历史全文。",
+    "substitute_anchor_ids": [
+      "CALORIMETRY-DOI"
+    ]
+  }
+]

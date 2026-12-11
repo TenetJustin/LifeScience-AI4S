@@ -1,0 +1,106 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "capture_scope": "Public natural-hatching written histories giving externally visible whole-organism observation windows only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch117.jsonl",
+    "sha256": "25a34f056b654fa9e9f76523df659f38897dca06457b24de701896d80c6c72cd",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "OBS-CORNELL-BARRED-OWL-TEXTUAL-TIMELINE",
+      "url": "https://www.allaboutbirds.org/cams/barred-owl-cam-timeline/",
+      "effective_url": "https://www.allaboutbirds.org/cams/barred-owl-cam-timeline/",
+      "retrieved_at": "2026-12-11T01:36:22+00:00",
+      "status_code": 200,
+      "bytes": 220761,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "75af8fcf7b801937cca853d75b2e34402bdec452f381d6437f275dd575f767e3",
+      "edition": "Cornell Lab official observation timeline, historical entries of 2017 and 2024",
+      "extension": "html",
+      "page_modified_at_as_displayed": "2026-05-19T19:18:37+00:00",
+      "access_scope": "public_observer_written_timeline_only"
+    },
+    {
+      "source_id": "OBS-CORNELL-GREAT-HORNED-OWL-TEXTUAL-TIMELINE",
+      "url": "https://www.allaboutbirds.org/cams/great-horned-owl-cam-timeline/",
+      "effective_url": "https://www.allaboutbirds.org/cams/great-horned-owl-cam-timeline/",
+      "retrieved_at": "2026-12-11T01:36:22+00:00",
+      "status_code": 200,
+      "bytes": 107249,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "78b0119f40299ffe20318512d4d2c0d6565989200860298a55879e92dd5006f3",
+      "edition": "Cornell Lab official observation timeline, historical entry of February 2022",
+      "extension": "html",
+      "page_modified_at_as_displayed": "2022-07-05T13:20:22+00:00",
+      "access_scope": "public_observer_written_timeline_only"
+    },
+    {
+      "source_id": "OBS-CORNELL-REDTAILED-HAWK-TEXTUAL-TIMELINE",
+      "url": "https://www.allaboutbirds.org/cams/red-tailed-hawk-cam-timeline/",
+      "effective_url": "https://www.allaboutbirds.org/cams/red-tailed-hawk-cam-timeline/",
+      "retrieved_at": "2026-12-11T01:36:22+00:00",
+      "status_code": 200,
+      "bytes": 257661,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "655a1d9089faf2713c37e23013e7c4ea8b862406d4e815a6fad18fba58936364",
+      "edition": "Cornell Lab official observation timeline, historical entry of April 2024",
+      "extension": "html",
+      "page_modified_at_as_displayed": "2026-07-08T17:06:10+00:00",
+      "access_scope": "public_observer_written_timeline_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B118-NUMBERED-OBJECT-FIRST-VISIBLE-STAGE",
+      "source_id": "OBS-CORNELL-BARRED-OWL-TEXTUAL-TIMELINE",
+      "locator": "2017 entry “Egg #2 Pips and Hatches Overnight”, clause on first visible broken shell",
+      "nearby_text": "正式记录以一个明确区分的卵序号指向晚间直接观察到的外部破壳，并记录日历日。"
+    },
+    {
+      "id": "B118-NUMBERED-OBJECT-SECOND-VISIBLE-STAGE",
+      "source_id": "OBS-CORNELL-BARRED-OWL-TEXTUAL-TIMELINE",
+      "locator": "same 2017 entry, separate clause on the second chick fully emerging",
+      "nearby_text": "同一条对象链以相同序号对应已经完全出壳的整体状态，记录次日早晨。窗口与早一阶段独立。"
+    },
+    {
+      "id": "B118-SECOND-YEAR-SAME-EVENT-CHECK",
+      "source_id": "OBS-CORNELL-BARRED-OWL-TEXTUAL-TIMELINE",
+      "locator": "2024 entry “Third Owlet Pipping and hatches”, early and later observation clauses",
+      "nearby_text": "另一个年份的单对象记录明确早段看到外部破壳、晚些时候直接记完成，两状态不使用跨对象归并。"
+    },
+    {
+      "id": "B118-DISTINCT-PROGRAM-DATES",
+      "source_id": "OBS-CORNELL-GREAT-HORNED-OWL-TEXTUAL-TIMELINE",
+      "locator": "2022 entry “Great Horned Owl Chick Finishes Hatching”, dated event statements",
+      "nearby_text": "另一条公开观察时间线分别定位看到外壳开裂和同次事件完成的日期及可用精度。"
+    },
+    {
+      "id": "B118-FIRST-SEEN-ROLE",
+      "source_id": "OBS-CORNELL-REDTAILED-HAWK-TEXTUAL-TIMELINE",
+      "locator": "2024 entry near “the first hatchling ... season”, statement on later full revelation",
+      "nearby_text": "记录用不同日期表示较早阶段和后来第一次完整可见。第一次看见的日期仅支持观察时点，不能替代精确生物发生时刻。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0130",
+      "institutional_observer": "Cornell Lab of Ornithology",
+      "decisive_source_id": "OBS-CORNELL-BARRED-OWL-TEXTUAL-TIMELINE",
+      "decisive_entry_year": 2017,
+      "distinctive_object_ordinal_links_both_external_stages": true,
+      "both_external_observation_windows_independently_located_in_same_record": true,
+      "external_stage_roles": [
+        "first visible egg opening",
+        "fully externally emerged"
+      ],
+      "supported_clock_precision": "calendar day and textual part-of-day observation windows",
+      "exact_event_transition_instant_verified": false,
+      "complete_continuous_individual_record_verified": false,
+      "individual_raw_observations_or_media_retrieved": false,
+      "internal_embryo_or_lineage_evidence_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

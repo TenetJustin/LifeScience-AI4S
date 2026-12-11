@@ -1,0 +1,104 @@
+{
+  "baseline": "5c1025d6987cca7ecfe257d4dd4e000fdf4f357b",
+  "snapshots": {
+    "phase03_A": {
+      "nodes": {
+        "A": 310
+      },
+      "leaves": {
+        "A": 222
+      },
+      "maximum_depth": {
+        "A": 3
+      },
+      "levels": {
+        "0": 1,
+        "1": 15,
+        "2": 72,
+        "3": 222
+      },
+      "edges": 309,
+      "cycles_or_unreachable": 0,
+      "unexpected_roots": 0,
+      "invalid_paths": 0
+    },
+    "phase03_E": {
+      "nodes": {
+        "E": 332
+      },
+      "leaves": {
+        "E": 221
+      },
+      "maximum_depth": {
+        "E": 4
+      },
+      "levels": {
+        "0": 1,
+        "1": 7,
+        "2": 33,
+        "3": 83,
+        "4": 208
+      },
+      "edges": 331,
+      "cycles_or_unreachable": 0,
+      "unexpected_roots": 0,
+      "invalid_paths": 0
+    },
+    "m1_candidate": {
+      "nodes": {
+        "A": 312,
+        "E": 334
+      },
+      "leaves": {
+        "A": 224,
+        "E": 223
+      },
+      "maximum_depth": {
+        "A": 3,
+        "E": 4
+      },
+      "levels": {
+        "0": 2,
+        "1": 22,
+        "2": 107,
+        "3": 308,
+        "4": 207
+      },
+      "edges": 644,
+      "cycles_or_unreachable": 0,
+      "unexpected_roots": 0,
+      "invalid_paths": 0
+    }
+  },
+  "history_linkage": {
+    "historical_paths": 642,
+    "added_candidates": 4,
+    "actions": {
+      "ancestor_path_changed": 5,
+      "manual_asset_reassessment": 8,
+      "reparented": 1,
+      "revision_same_id": 10,
+      "unchanged": 618
+    },
+    "formal_migration_accepted": false
+  },
+  "input_hashes": {
+    "02_taxonomy/phase_03/baseline/taxonomy_a.json": "440782f06780b27f57f41c54a3859639cc7903a1b90cb97de20980f68dcfde68",
+    "02_taxonomy/phase_03/baseline/taxonomy_e.json": "d46c769946f814fc5027a9304b9fab386d590218235eb8307ec99d89c9d2f028",
+    "02_taxonomy/m1/candidate_nodes.json": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+    "02_taxonomy/m1/node_history.json": "3f7c0710c68c8c478e36b4cad5aff38610818df1584b7d299907fa9334aa4cfe"
+  },
+  "synthetic_rejections": {
+    "detached_cycle": "cycle_or_unreachable_component",
+    "orphan": "missing_parent",
+    "cross_track_parent": "cross_track_parent",
+    "duplicate": "duplicate_node_identity",
+    "unregistered_root": "unexpected_root",
+    "label_path_disagrees": "candidate_path_disagrees",
+    "child_index_disagrees": "candidate_child_links_disagree",
+    "peer_index_disagrees": "candidate_peer_links_disagree",
+    "inherited_index_invalid": "invalid_inherited_index"
+  },
+  "formal_codes_verified": 0,
+  "scientific_containment_verdicts": 0
+}

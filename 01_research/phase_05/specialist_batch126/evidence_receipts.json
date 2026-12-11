@@ -1,0 +1,145 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch125.jsonl",
+    "sha256": "4c59dc33a9a6427a8bda766b71c68ff6a5230cfa2914ed279e531d5780361b49",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "STATE-PACKAGE",
+      "url": "https://data.ca.gov/api/3/action/package_show?id=calenviroscreen-4-0",
+      "edition": "California Open Data package 11eb2b90-f3c1-46b4-bdf2-ba1dab939dac for CalEnviroScreen 4.0",
+      "extension": "json",
+      "capture_scope": "publication or service schema metadata only",
+      "cache_key": "statewide-api",
+      "effective_url": "https://data.ca.gov/api/3/action/package_show?id=calenviroscreen-4-0",
+      "status_code": 200,
+      "content_type": "application/json;charset=utf-8",
+      "retrieved_at": "2026-12-11T02:08:48+00:00",
+      "bytes": 6962,
+      "sha256": "541b5d497d0cf922cf2c722df104686826f0982847ff1d48fdd91aee001751e8"
+    },
+    {
+      "source_id": "OFFICIAL-ITEM",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/b6e0a01c423b489f8d98af641445da28?f=json",
+      "edition": "OEHHA ArcGIS item b6e0a01c423b489f8d98af641445da28, October 2021 edition",
+      "extension": "json",
+      "capture_scope": "publication or service schema metadata only",
+      "cache_key": "gis-item",
+      "effective_url": "https://www.arcgis.com/sharing/rest/content/items/b6e0a01c423b489f8d98af641445da28?f=json",
+      "status_code": 200,
+      "content_type": "application/json;charset=utf-8",
+      "retrieved_at": "2026-12-11T02:09:27+00:00",
+      "bytes": 2923,
+      "sha256": "8018fd7d04792ecf31628484f218a1db78df7a2b42651849c024ab2398f76d73"
+    },
+    {
+      "source_id": "OFFICIAL-SCHEMA",
+      "url": "https://services1.arcgis.com/PCHfdHz4GlDNAhBb/arcgis/rest/services/CalEnviroScreen_4_0_Results_/FeatureServer/0?f=pjson",
+      "edition": "OEHHA CalEnviroScreen 4.0 Results feature layer 0 schema only",
+      "extension": "json",
+      "capture_scope": "publication or service schema metadata only",
+      "cache_key": "gis-schema",
+      "effective_url": "https://services1.arcgis.com/PCHfdHz4GlDNAhBb/arcgis/rest/services/CalEnviroScreen_4_0_Results_/FeatureServer/0?f=pjson",
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "retrieved_at": "2026-12-11T02:09:34+00:00",
+      "bytes": 36321,
+      "sha256": "493a63536976082b73686d828a865aec5adfb025ff78da5cd807035f4d83fd22"
+    },
+    {
+      "source_id": "ORIGINAL-REUSE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13238009/",
+      "edition": "Published 2026 Environmental Health article via PMC13238009; DOI 10.1186/s12940-026-01298-4",
+      "extension": "html",
+      "capture_scope": "publication or service schema metadata only",
+      "cache_key": "la-pmc",
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13238009/",
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-11T02:10:14+00:00",
+      "bytes": 210877,
+      "sha256": "f08e4052b61897e58927d486e41774fef2afa8c97d6e9fcf20d305cc65790034"
+    },
+    {
+      "source_id": "ORIGINAL-MEDLINE",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42021302&retmode=xml",
+      "edition": "NCBI original author abstract and article identity, PMID 42021302",
+      "extension": "xml",
+      "capture_scope": "publication or service schema metadata only",
+      "cache_key": "la-abstract",
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42021302&retmode=xml",
+      "status_code": 200,
+      "content_type": "text/xml; charset=UTF-8",
+      "retrieved_at": "2026-12-11T02:10:02+00:00",
+      "bytes": 31011,
+      "sha256": "c5b26bffdd52ca4c6acbf522abd058a5b6d1eee215fdc1a4ad0bfb5757e492fa"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B126-CATALOG-RELEASE",
+      "source_id": "STATE-PACKAGE",
+      "locator": "result.id / notes / resources[].name",
+      "nearby_text": "政府目录确认使用环境、健康与社会经济信息，按普查区发布综合评分。结果字典与地理分发是同版不同载体。"
+    },
+    {
+      "id": "B126-OCTOBER-EDITION",
+      "source_id": "OFFICIAL-ITEM",
+      "locator": "item.id, snippet (October 2021), description",
+      "nearby_text": "OEHHA 官方发布标示十月版并区分结果地图和独立指标地图。"
+    },
+    {
+      "id": "B126-JOIN-KEY",
+      "source_id": "OFFICIAL-SCHEMA",
+      "locator": "layer.name and fields: tract, TractTXT, CIscore, CIscoreP",
+      "nearby_text": "普查区标识同时提供数值及文本类型，综合评分与分位字段分别发布。只核结构，键唯一性未测。"
+    },
+    {
+      "id": "B126-SEPARATE-INDICATOR-FIELDS",
+      "source_id": "OFFICIAL-SCHEMA",
+      "locator": "fields: asthma, asthmaP, pm, pmP",
+      "nearby_text": "公布单个健康汇总与环境指标字段，以及各自分位字段。字段名本身不证明原样本共现。"
+    },
+    {
+      "id": "B126-INDEPENDENT-USE",
+      "source_id": "ORIGINAL-REUSE",
+      "locator": "Methods, Health outcomes data (Par11 and Par12); Abstract",
+      "nearby_text": "研究明确采用 CalEnviroScreen 4.0 的环境及社会经济指标分别建立关联，并用同版普查区级哮喘急诊率作为研究结果。说明分指标可服务一项实际分析。"
+    },
+    {
+      "id": "B126-RATE-VS-DERIVED-COUNT",
+      "source_id": "ORIGINAL-REUSE",
+      "locator": "Methods, Health outcomes data, Par12 (published EDV rate and reconstructed count)",
+      "nearby_text": "原始输入是人群分母下的分区急诊率；作者推回的聚合例数是派生量，不当作逐次确证急诊记录。"
+    },
+    {
+      "id": "B126-AUTHOR-RECORD",
+      "source_id": "ORIGINAL-MEDLINE",
+      "locator": "PMID, ArticleTitle and AbstractText; ArticleId DOI",
+      "nearby_text": "固定期刊研究版本、作者摘要和对应 DOI。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0690",
+      "edition": "CalEnviroScreen 4.0 (October 2021)",
+      "official_package": "11eb2b90-f3c1-46b4-bdf2-ba1dab939dac",
+      "official_gis_item": "b6e0a01c423b489f8d98af641445da28",
+      "official_schema_layer": 0,
+      "source_join_field_names": [
+        "tract",
+        "TractTXT"
+      ],
+      "environmental_and_population_health_and_composite_outputs_separately_locatable": true,
+      "observational_payload_retrieved": false,
+      "later_published_use_for_separate_indicators_verified": true,
+      "original_reuse_pmid": "42021302",
+      "required_r01_scientific_two_axis_coverage_verified": false,
+      "same_purpose_split_with_keys_effect_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

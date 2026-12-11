@@ -1,0 +1,20 @@
+{
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "target": "A07.06",
+  "issue": "S06",
+  "companion": "E03.02.03",
+  "parent_field": "candidate_exclusion",
+  "before": "仅由年龄或性别筛选的通用心肾等专病资产。",
+  "refinement": "研究的疾病定义、主要结局或照护需求应能证明生命阶段是科学问题的组成部分。年龄、性别或状态只界定入组或分层且结局仍由通用专病定义时，保留专病范围。主要交付为公共人群率或健康行为分布的发布，按公共卫生结果审查，确有阶段专科意义时可参见。",
+  "prior_refinement": "02_taxonomy/science_review/g2_batch8/proposed_edits.json",
+  "cases": [
+    {"id":"nhats_function","sources":["nhats","nhats-methods"],"reason":"重复功能与照护观察的解释对象为老龄化，公开索引存在研究轮次文档。功能用途可作阶段相关候选，按确认组件再判断临床或人群范围。","delivery":"stage_specific_scope","stage_specific":true,"organ_defined":false,"population_output":false,"eligible":true},
+    {"id":"child_population_summary","sources":["child-2024-brief","census-nsch-2024-actual"],"reason":"2024 儿童调查与 2025 结果简报是两个资产角色，主内容为学龄儿童健康行为人群估计，公布人群范围不足以认定临床专题。","delivery":"population_summary_stage_reference","stage_specific":true,"organ_defined":false,"population_output":true,"eligible":true},
+    {"id":"pregnancy_population_summary","sources":["cdc-prams-2022"],"reason":"妊娠期暴露与妊娠及婴儿结果定义问题，而这份发表交付为调查人群的发生与关联估计。保留公共卫生主体及阶段内容参见。","delivery":"population_summary_stage_reference","stage_specific":true,"organ_defined":false,"population_output":true,"eligible":true},
+    {"id":"renal_clinical_registration","sources":["cric-nct"],"reason":"登记显示为观察性队列，年龄为资格，研究主要预测肾病进展并分析心血管结局。注册页面没有证明独立数据发行。","delivery":"organ_disease_with_demographic_context","stage_specific":false,"organ_defined":true,"population_output":false,"eligible":true},
+    {"id":"kidney_age_stratified_prevalence","sources":["ckd-national"],"reason":"65 岁以上一栏是以肾病通用定义得到的人群患病率，还列其他年龄层。年龄层结果可检索，保持疾病分布为主要交付。","delivery":"population_summary","stage_specific":false,"organ_defined":true,"population_output":true,"eligible":true}
+  ],
+  "protected_mapping_rows": [121, 122, 123, 151],
+  "authority_relation": "related",
+  "limits": {"formal_acceptance": false,"g2":"open","apply_to_tree":false,"assets_admitted":0,"scope":"原件有助区分阶段问题、样本筛选和公布结果的尺度。儿童及新生儿临床端点与覆盖完整性仍待直接资料。"}
+}

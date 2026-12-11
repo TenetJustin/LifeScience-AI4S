@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "NIST-SRM-1547",
+    "request_url": "https://tsapps.nist.gov/srmext/certificates/1547.pdf",
+    "effective_url": "https://tsapps.nist.gov/srmext/certificates/1547.pdf",
+    "http_status": 200,
+    "bytes": 1731,
+    "diagnostic": "",
+    "result": "HTTP 200 实际为 HTML 未提供当前证书。",
+    "substitute_anchor_ids": [
+      "SRM-CERTIFIED"
+    ]
+  },
+  {
+    "source_id": "NIST-SRM-1547-ARCHIVE",
+    "request_url": "https://tsapps.nist.gov/srmext/certificates/archives/1547.pdf",
+    "effective_url": "https://tsapps.nist.gov/srmext/certificates/archives/1547.pdf",
+    "http_status": 200,
+    "bytes": 284807,
+    "diagnostic": "",
+    "result": "读到独立材料的归档证书，本批采用 SRM 1515 当前证书。",
+    "substitute_anchor_ids": [
+      "SRM-CERTIFIED"
+    ]
+  },
+  {
+    "source_id": "NIST-SRM-1515-ARCHIVE",
+    "request_url": "https://tsapps.nist.gov/srmext/certificates/archives/1515.pdf",
+    "effective_url": "https://tsapps.nist.gov/srmext/certificates/archives/1515.pdf",
+    "http_status": 200,
+    "bytes": 1731,
+    "diagnostic": "",
+    "result": "HTTP 200 实际为 HTML 未提供归档证书。",
+    "substitute_anchor_ids": [
+      "SRM-CERTIFIED"
+    ]
+  },
+  {
+    "source_id": "NIST-SRM-DEFS",
+    "request_url": "https://www.nist.gov/srm/srm-definitions",
+    "effective_url": "https://www.nist.gov/srm/srm-definitions",
+    "http_status": 200,
+    "bytes": 87812,
+    "diagnostic": "",
+    "result": "NIST 定义页已读，本批以实际证书声明为锚。",
+    "substitute_anchor_ids": [
+      "SRM-CERTIFIED"
+    ]
+  },
+  {
+    "source_id": "BIPM-KCDB",
+    "request_url": "https://www.bipm.org/kcdb/",
+    "effective_url": "https://www.bipm.org/kcdb/",
+    "http_status": 200,
+    "bytes": 66688,
+    "diagnostic": "",
+    "result": "数据库入口可读，本批引用独立指南明确比较对象。",
+    "substitute_anchor_ids": [
+      "BIPM-KCRV"
+    ]
+  },
+  {
+    "source_id": "BIPM-MRA-DOC",
+    "request_url": "https://www.bipm.org/en/cipm-mra/cipm-mra-related-documents",
+    "effective_url": "https://www.bipm.org/en/cipm-mra/cipm-mra-related-documents",
+    "http_status": 404,
+    "bytes": 873,
+    "diagnostic": "",
+    "result": "请求路径 HTTP 404，替换为 BIPM 官方 G-11 正文。",
+    "substitute_anchor_ids": [
+      "BIPM-KCRV"
+    ]
+  },
+  {
+    "source_id": "ILAC-PT-PDF",
+    "request_url": "https://ilac.org/?ddownload=3259",
+    "effective_url": "https://ilac.org/?ddownload=3259",
+    "http_status": null,
+    "bytes": 0,
+    "diagnostic": "curl: (28) Operation timed out after 14002 milliseconds with 0 bytes received",
+    "result": "直链超时无响应字节，仅引用可读取的 ILAC P9 发布列表支持政策用途。",
+    "substitute_anchor_ids": [
+      "ILAC-PT-ROLE"
+    ]
+  },
+  {
+    "source_id": "OAEI-2024",
+    "request_url": "https://oaei.ontologymatching.org/2024/",
+    "effective_url": "https://oaei.ontologymatching.org/2024/",
+    "http_status": 200,
+    "bytes": 18868,
+    "diagnostic": "",
+    "result": "活动总览可读，本批改引有参考对齐说明的会议分轨。",
+    "substitute_anchor_ids": [
+      "OAEI-CONF-REFERENCE"
+    ]
+  },
+  {
+    "source_id": "DATACITE-46",
+    "request_url": "https://schema.datacite.org/meta/kernel-4.6/",
+    "effective_url": "https://schema.datacite.org/meta/kernel-4.6/",
+    "http_status": 200,
+    "bytes": 6895,
+    "diagnostic": "",
+    "result": "版本入口可读，本批直接引用属性文档和 XSD。",
+    "substitute_anchor_ids": [
+      "DATACITE-SCHEMA"
+    ]
+  },
+  {
+    "source_id": "FAIR-ORIGINAL",
+    "request_url": "https://www.nature.com/articles/sdata201618",
+    "effective_url": "https://www.nature.com/articles/sdata201618?error=cookies_not_supported&code=11966d64-2b2a-4dcf-a3ec-95294d83181c",
+    "http_status": 200,
+    "bytes": 452174,
+    "diagnostic": "",
+    "result": "原则论文可读，本批引用具体评估指标与可自动审查的实现。",
+    "substitute_anchor_ids": [
+      "RDA-MATURITY"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "source_id": "FUNGAL-LUMINOUS-NATURAL-EPMC",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28bioluminescent+OR+bioluminescence%29+AND+TITLE_ABS%3A%28Mycena+OR+Roridomyces%29+AND+%28forests+OR+%22in+situ%22%29&format=json&pageSize=7",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28bioluminescent+OR+bioluminescence%29+AND+TITLE_ABS%3A%28Mycena+OR+Roridomyces%29+AND+%28forests+OR+%22in+situ%22%29&format=json&pageSize=7",
+    "http_status": 200,
+    "bytes": 4645,
+    "diagnostic": "",
+    "result": "限定题录定位原著，题名不能替代部位实际观察或正式样本。",
+    "substitute_anchor_ids": [
+      "B62-SWISS-VISIBLE"
+    ]
+  },
+  {
+    "source_id": "FUNGAL-NATURAL-LUMINOUS-CROSSREF",
+    "request_url": "https://api.crossref.org/works?query.title=Bioluminescent+Roridomyces+phyllostachydis+first+report+Meghalaya+India+natural+fruiting+body&rows=5&select=DOI%2Ctitle",
+    "effective_url": "https://api.crossref.org/works?query.title=Bioluminescent+Roridomyces+phyllostachydis+first+report+Meghalaya+India+natural+fruiting+body&rows=5&select=DOI%2Ctitle",
+    "http_status": 200,
+    "bytes": 1028,
+    "diagnostic": "",
+    "result": "备选文献索引不提供实际发光部位和观察层，未用作科学验收。",
+    "substitute_anchor_ids": [
+      "B62-MEXICAN-HYMENOPHORE"
+    ]
+  },
+  {
+    "source_id": "FUNGAL-QUANTITATIVE-OBS-SEARCH",
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abioluminescence+AND+TITLE_ABS%3A%28mushrooms+OR+basidiomata%29+AND+%28%22light+emission%22+OR+radiance%29+AND+%28%22in+situ%22+OR+%22field+measurements%22%29&format=json&pageSize=6",
+    "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abioluminescence+AND+TITLE_ABS%3A%28mushrooms+OR+basidiomata%29+AND+%28%22light+emission%22+OR+radiance%29+AND+%28%22in+situ%22+OR+%22field+measurements%22%29&format=json&pageSize=6",
+    "http_status": 200,
+    "bytes": 309,
+    "diagnostic": "",
+    "result": "限定检索未独立识别自然原位读数。选定原著须明确为野外来源采后读数。",
+    "substitute_anchor_ids": [
+      "B62-SWISS-RLU"
+    ]
+  },
+  {
+    "source_id": "FUNGAL-RAINFOREST-ORIGINAL",
+    "request_url": "https://doi.org/10.15517/rbt.v61i2.11145",
+    "effective_url": "http://revistas.ucr.ac.cr/index.php/rbt/article/view/11145",
+    "http_status": 503,
+    "bytes": 95,
+    "diagnostic": "",
+    "result": "出版社 DOI 请求返回 HTTP 503，未读取该候选全文。",
+    "substitute_anchor_ids": [
+      "B62-SWISS-FIELD"
+    ]
+  },
+  {
+    "source_id": "MARINE-NATURAL-CHALLENGE-ORIGINAL",
+    "request_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028119/",
+    "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028119/",
+    "http_status": 200,
+    "bytes": 309952,
+    "diagnostic": "",
+    "result": "独立自然形态梯度比较原著未证个体适应机制，也与真菌实测单位不同，未另建裁决。",
+    "substitute_anchor_ids": [
+      "B62-SWISS-ROLE"
+    ]
+  }
+]

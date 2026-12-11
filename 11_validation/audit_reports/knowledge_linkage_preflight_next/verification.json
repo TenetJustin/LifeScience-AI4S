@@ -1,0 +1,456 @@
+{
+  "task": "14.19",
+  "fixed_commit": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "recommendation": "partial",
+  "g3": "open",
+  "g4": "open",
+  "pinned_input_sha256": {
+    "11_validation/audit_reports/g2_asset_identity_batch26/review.json": "998935ad99bd1b76e5503f8b1f16c294d2d4499b18c1700c2dba880f85068011",
+    "11_validation/audit_reports/g2_asset_identity_batch22/review.json": "b70f87175e3ef7f17197854ac2bff0c234c6115ef9996d86285cb09d6ce77d60",
+    "11_validation/audit_reports/g2_asset_identity_batch23/review.json": "335d670a79b9207ea2abeffd293616018204613a3d9259ac038558d194707325",
+    "11_validation/audit_reports/fact_inference_review_next/fact_audit.json": "85c9c0c70d1dd1a864cebe55f1646b9ba9bfc9ac4d947ee52c4ffd9405ba66a2",
+    "11_validation/asset_pilot_precheck_next/reference_review.json": "79536e28e3542f19416cae251e597481d77a7859516e0e95d239d27d59c831d2",
+    "10_prototype/dataset_catalog/catalog-core.mjs": "62a231229a136f6903ac3d29dfb827533efe02daa608c1e2b1ce263a912bd4d1",
+    "10_prototype/dataset_catalog/catalog.fixture.json": "0890b1b213e03decb1fd48df4e5bf2412d59fa5e476763bfd93a5465ade2f75c"
+  },
+  "public_registry_edges": [
+    {
+      "id": "KGR-01",
+      "subject": "10.1594/pangaea.898389",
+      "subject_type": "dataset_release",
+      "predicate": "IsPartOf",
+      "object": "10.1594/pangaea.898616",
+      "object_type": "collection",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+        "receipt_id": "COUNTS_DOI",
+        "pointer": "/sources/10/observed/doi_relationships/0",
+        "url": "https://api.datacite.org/dois/10.1594/pangaea.898389",
+        "metadata_sha256": "712f0e2b6a2ddf8be746859df6bbf79038b858856feb5f31d139ecbc71afc372"
+      }
+    },
+    {
+      "id": "KGR-02",
+      "subject": "10.1594/pangaea.909360",
+      "subject_type": "dating_dataset_release",
+      "predicate": "IsPartOf",
+      "object": "10.1594/pangaea.898616",
+      "object_type": "collection",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+        "receipt_id": "DATING_DOI",
+        "pointer": "/sources/16/observed/doi_relationships/0",
+        "url": "https://api.datacite.org/dois/10.1594/pangaea.909360",
+        "metadata_sha256": "cb0d6f422268f70266a2776d6d7cf578e7335959b2f77acb25f9603231590359"
+      }
+    },
+    {
+      "id": "KGR-03",
+      "subject": "10.1594/pangaea.898616",
+      "subject_type": "collection",
+      "predicate": "IsSupplementTo",
+      "object": "10.5194/essd-12-119-2020",
+      "object_type": "article",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch26/source_receipts.json",
+        "receipt_id": "PANGAEA_COLLECTION",
+        "pointer": "/sources/5/observed/doi_relationships/0",
+        "url": "https://api.datacite.org/dois/10.1594/pangaea.898616",
+        "metadata_sha256": "42bb8c705d069732fcb0fe18a4cac1e10ee6eaf157c0e90e8070274035983632"
+      }
+    },
+    {
+      "id": "KGR-04",
+      "subject": "10.5281/zenodo.15224385",
+      "subject_type": "historical_dataset_release",
+      "predicate": "IsMetadataFor",
+      "object": "10.1002/ecy.3801",
+      "object_type": "article",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+        "receipt_id": "DOPI1_DOI",
+        "pointer": "/sources/19/observed/relatedIdentifiers/0",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+        "metadata_sha256": "17ab2cb29ac5ed1daf274ee660994bd853c5942261d5bc335b2f9155ced621a1"
+      }
+    },
+    {
+      "id": "KGR-05",
+      "subject": "10.5281/zenodo.22876365",
+      "subject_type": "later_dataset_release",
+      "predicate": "IsMetadataFor",
+      "object": "10.1002/ecy.3801",
+      "object_type": "article",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+        "receipt_id": "DOPI2_DOI",
+        "pointer": "/sources/22/observed/relatedIdentifiers/0",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.22876365",
+        "metadata_sha256": "2023bac97d019d7a417f8bb59802074d7ae015812e633394f63a916a90c74332"
+      }
+    },
+    {
+      "id": "KGR-06",
+      "subject": "10.5281/zenodo.14537845",
+      "subject_type": "dataset_release",
+      "predicate": "IsDerivedFrom",
+      "object": "https://fortress.wa.gov/dnr/adminsa/gisdata/datadownload/kelp_canopy_aquatic_reserves.zip",
+      "object_type": "source_distribution_locator",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json",
+        "receipt_id": "SAL_DATACITE",
+        "pointer": "/sources/3/observed/relatedIdentifiers/0",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+        "metadata_sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677"
+      }
+    },
+    {
+      "id": "KGR-07",
+      "subject": "10.5281/zenodo.14537845",
+      "subject_type": "dataset_release",
+      "predicate": "IsDerivedFrom",
+      "object": "https://fortress.wa.gov/dnr/adminsa/gisdata/datadownload/kelp_canopy_strait_coast.zip",
+      "object_type": "source_distribution_locator",
+      "scope": "declaration_in_release_metadata",
+      "evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json",
+        "receipt_id": "SAL_DATACITE",
+        "pointer": "/sources/3/observed/relatedIdentifiers/1",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+        "metadata_sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677"
+      }
+    }
+  ],
+  "documentary_claims": [
+    {
+      "id": "KGC-01",
+      "assertion_type": "article_reported_data_availability",
+      "subject": "10.1371/journal.pone.0336574",
+      "predicate": "declares_data_available_at",
+      "object": "10.5281/zenodo.14537845",
+      "limit": "作者数据可用性声明与固定发行绑定，派生输入的许可和样本级因果关系仍待证。",
+      "prior_metadata_evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch23/source_receipts.json",
+        "receipt_id": "SAL_AUTHOR_ARTICLE",
+        "pointer": "/sources/5",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0336574",
+        "metadata_sha256": "ada880d254855f2d4e5b1f65a8777f5f3d7be586315d71934d3aa6917b934991"
+      },
+      "claim_fields_within_receipt": {
+        "/observed/anchors/0": "Data and metadata are available on Zenodo",
+        "/observed/anchors/1": "10.5281/zenodo.14537845"
+      }
+    },
+    {
+      "id": "KGC-02",
+      "assertion_type": "publisher_reported_record_granularity",
+      "subject": "10.5281/zenodo.15222193",
+      "predicate": "describes_record_granularity",
+      "object": "群落采样事件内分物种的丰度估计",
+      "limit": "出版者描述观测组织和估计单位。没有访问具体样方记录或根据共现建立互作或因果边。",
+      "prior_metadata_evidence": {
+        "receipt_path": "11_validation/audit_reports/g2_asset_identity_batch22/source_receipts.json",
+        "receipt_id": "BIOTIME_ARCHIVE",
+        "pointer": "/sources/14",
+        "url": "https://zenodo.org/api/records/15222193",
+        "metadata_sha256": "024af8c26c8042e1ab994c244a1da44245718039b2c41b4ed1a668bddf00576b"
+      },
+      "claim_fields_within_receipt": {
+        "/observed/doi": "10.5281/zenodo.15222193",
+        "/observed/description_anchors/0": "abundance estimates for species in sample events of ecological assemblages through time"
+      }
+    }
+  ],
+  "unknown_or_rejected_questions": [
+    {
+      "id": "KGN-01",
+      "state": "unknown_no_relationship_support",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch26/review.json",
+          "pointer": "/pangaea/membership_proves_matching_sample_records",
+          "value": false
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch26/review.json",
+          "pointer": "/pangaea/numeric_age_support_is_second_fossil_occurrence_data",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    },
+    {
+      "id": "KGN-02",
+      "state": "reject_version_substitution",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/dopi/historical_release_doi",
+          "value": "10.5281/zenodo.15224385"
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/dopi/later_release/doi",
+          "value": "10.5281/zenodo.22876365"
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch22/review.json",
+          "pointer": "/dopi/historical_case_rebound_to_later_release",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    },
+    {
+      "id": "KGN-03",
+      "state": "unknown_no_relationship_support",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/temperature_input",
+          "value": "NOAA CoralTemp v3.1"
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/oisst_used_by_study_verified",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    },
+    {
+      "id": "KGN-04",
+      "state": "hold_action_rights_unverified",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/code_locator_history/github_repository_numeric_id",
+          "value": 906377117
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/code_locator_history/code_license_from_repository_metadata",
+          "value": null
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/code_locator_history/exact_code_commit_run_by_article_verified",
+          "value": false
+        },
+        {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch23/review.json",
+          "pointer": "/salish/code_locator_history/inherits_archive_license_automatically",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    },
+    {
+      "id": "KGN-05",
+      "state": "reject_role_substitution",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+          "pointer": "/claims/2/id",
+          "value": "F03"
+        },
+        {
+          "path": "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+          "pointer": "/claims/2/classification",
+          "value": "model_estimate"
+        },
+        {
+          "path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+          "pointer": "/candidate/label_provenance/map_labels_used_as_reference",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    },
+    {
+      "id": "KGN-06",
+      "state": "hold_action_rights_unverified",
+      "checks": [
+        {
+          "path": "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+          "pointer": "/claims/3/id",
+          "value": "F04"
+        },
+        {
+          "path": "11_validation/audit_reports/fact_inference_review_next/fact_audit.json",
+          "pointer": "/claims/3/classification",
+          "value": "unknown"
+        },
+        {
+          "path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+          "pointer": "/candidate/reference_release_id",
+          "value": null
+        },
+        {
+          "path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+          "pointer": "/candidate/distribution/access",
+          "value": "not_public_per_publisher"
+        },
+        {
+          "path": "11_validation/asset_pilot_precheck_next/reference_review.json",
+          "pointer": "/candidate/distribution/rights_verified",
+          "value": false
+        }
+      ],
+      "inferred_missing_edges": 0,
+      "permission_granted": false
+    }
+  ],
+  "unknown_question_counts": {
+    "hold_action_rights_unverified": 2,
+    "reject_role_substitution": 1,
+    "reject_version_substitution": 1,
+    "unknown_no_relationship_support": 2
+  },
+  "read_only_exact_edge_lookup_checks": {
+    "explicit_membership": {
+      "edge_id": "KGR-01",
+      "state": "documented"
+    },
+    "same_predicate_reversed": {
+      "edge_id": null,
+      "state": "not_supported_by_this_index"
+    },
+    "do_not_promote_counts_to_dating": {
+      "edge_id": null,
+      "state": "not_supported_by_this_index"
+    },
+    "do_not_infer_direct_supplement_by_chaining": {
+      "edge_id": null,
+      "state": "not_supported_by_this_index"
+    },
+    "historical_release_specific": {
+      "edge_id": "KGR-04",
+      "state": "documented"
+    },
+    "later_release_distinct": {
+      "edge_id": "KGR-05",
+      "state": "documented"
+    },
+    "temperature_similarity_not_provenance": {
+      "edge_id": null,
+      "state": "not_supported_by_this_index"
+    }
+  },
+  "local_catalogue_synthetic_checks": {
+    "synthetic_snapshot": true,
+    "fixture_rows": 7,
+    "switches_preserve_release_target": {
+      "A": {
+        "subject": "DEMO-WETLAND-2024",
+        "subject_release": "2024-demo.2",
+        "predicate": "supersedes",
+        "object": "DEMO-WETLAND-2023",
+        "object_release": "2023-demo.1",
+        "target_present": true
+      },
+      "E": {
+        "subject": "DEMO-WETLAND-2024",
+        "subject_release": "2024-demo.2",
+        "predicate": "supersedes",
+        "object": "DEMO-WETLAND-2023",
+        "object_release": "2023-demo.1",
+        "target_present": true
+      },
+      "metadata": {
+        "subject": "DEMO-WETLAND-2024",
+        "subject_release": "2024-demo.2",
+        "predicate": "supersedes",
+        "object": "DEMO-WETLAND-2023",
+        "object_release": "2023-demo.1",
+        "target_present": true
+      }
+    },
+    "reverse_edge_not_inferred": true,
+    "derivation": {
+      "subject": "DEMO-WETLAND-2024",
+      "subject_release": "2024-demo.2",
+      "predicate": "derived_from",
+      "object": "DEMO-TIDAL-COVER",
+      "object_release": "2024-demo.1",
+      "target_present": true
+    },
+    "bibliographic": {
+      "subject": "DEMO-ECO-BIBLIO",
+      "subject_release": "2025-demo.1",
+      "predicate": "describes",
+      "object": "DEMO-PHENOLOGY",
+      "object_release": "2025-demo.1",
+      "target_present": true
+    },
+    "exact_prior_edition_pointer": "/records/1/release",
+    "exact_prior_edition_value": "2023-demo.1",
+    "unresolved_target": {
+      "subject": "DEMO-WETLAND-2024",
+      "subject_release": "2024-demo.2",
+      "predicate": "derived_from",
+      "object": "DEMO-MISSING-OBJECT",
+      "object_release": null,
+      "target_present": false
+    },
+    "unresolved_evidence_pointer": "/records/99/release",
+    "unresolved_evidence_value": null,
+    "real_unindexed_doi_hits": 0,
+    "external_requests": 0
+  },
+  "inherited_offline_replays": [
+    {
+      "script": "11_validation/audit_reports/g2_asset_identity_batch22/verify.py",
+      "matched_receipt": "11_validation/audit_reports/g2_asset_identity_batch22/verification.json",
+      "sha256": "03b1fbd3f96129cd104d5fc81235abc6c9ab8a7c682ae612a2204c6d2f5e730d"
+    },
+    {
+      "script": "11_validation/audit_reports/g2_asset_identity_batch23/verify.py",
+      "matched_receipt": "11_validation/audit_reports/g2_asset_identity_batch23/verification.json",
+      "sha256": "b3d135fc3875278f579b5ec3cd53fb55b0f72f694c55d4ee7980849cc34d45e9"
+    },
+    {
+      "script": "11_validation/audit_reports/g2_asset_identity_batch26/verify.py",
+      "matched_receipt": "11_validation/audit_reports/g2_asset_identity_batch26/verification.json",
+      "sha256": "71c5942e937f8afcb3bbe3f76efb39c0b22a851c187e13573992eb3b83a88e5d"
+    },
+    {
+      "script": "11_validation/audit_reports/fact_inference_review_next/verify.py",
+      "matched_receipt": "11_validation/audit_reports/fact_inference_review_next/verification.json",
+      "sha256": "087f1079492d2f8ecd998808d19c2cf1739a5b1f9c5450e4f6441c72146ef554"
+    },
+    {
+      "script": "11_validation/audit_reports/scientific_entity_relationship_next/verify.py",
+      "matched_receipt": "11_validation/audit_reports/scientific_entity_relationship_next/verification.json",
+      "sha256": "d8fb068c1c41769e4b8124d8a13e2d756303ec24003428f8e04709b0313b4613"
+    },
+    {
+      "script": "11_validation/audit_reports/metadata_entity_relations_next/verify_revision.py",
+      "matched_receipt": "11_validation/audit_reports/metadata_entity_relations_next/verification_revision.json",
+      "sha256": "74aded65e673f4bbe59a62bbf5e56489accc44b5583a52117b50e91b0563779e"
+    },
+    {
+      "script": "11_validation/audit_reports/run_bindings_integration_next/verify.py",
+      "matched_receipt": "11_validation/audit_reports/run_bindings_integration_next/verification.json",
+      "sha256": "69b39d47cb77ae464c00397cd893129209d483216a3aa472fed283d5a7c57f2d"
+    }
+  ],
+  "formal_assertions_published": 0,
+  "real_user_sessions": 0,
+  "research_payload_fetches": 0,
+  "real_authorizations_changed": 0,
+  "formal_task_completion_rate": null,
+  "formal_evidence_support_rate": null,
+  "formal_kg_verdict": "not_run_no_frozen_authorized_real_kg_benchmark"
+}

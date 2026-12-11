@@ -1,0 +1,32 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "status": "proposed_not_applied",
+  "changes": [
+    {
+      "registry": "mapping_proposals",
+      "row": 136,
+      "field": "scope_condition",
+      "before": "服务使用、可及性和健康结局；无科学健康问题行政数据另编。",
+      "after": "按实际发布和可解释单位核医疗服务利用、医疗可及性或与服务相关的健康结局。行政采集可支持服务利用成果；须区分住院事件、护理事件、去重患者、家庭回答和以住民为分母的人群率。费用导致延迟及未获得所需服务须分别记录。无可定位服务暴露与结局连接时，不能把一般死亡率、可避免死亡或预算总量表述为已验证医疗成效。以人口发生或死因分布为直接交付时另审第151条。现有条件只支持局部共同候选，不作自动转换。"
+    }
+  ],
+  "baseline_leaf_values": {
+    "A07.10.03": {
+      "candidate_definition": "医疗服务可及性、质量、使用和健康结局。",
+      "candidate_inclusion": "医疗服务可及性、质量、使用和健康结局。",
+      "candidate_exclusion": "自然生理、药物机制和行政管理本身。"
+    },
+    "E03.03.03.03": {
+      "candidate_definition": "医疗服务可及性、质量、使用和健康结局。",
+      "candidate_inclusion": "医疗服务可及性、质量、使用和健康结局。",
+      "candidate_exclusion": "专病科学机制，工具性能和通用构件工程。"
+    }
+  },
+  "untouched_rows": [
+    129,
+    133,
+    134,
+    135,
+    151
+  ]
+}

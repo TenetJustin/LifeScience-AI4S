@@ -1,0 +1,248 @@
+{
+  "baseline": "325ca9ccb5e7c6c93492fbd4016a48539ad08b6b",
+  "master_task": "12.07",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "sources": {
+    "ANNOTATION": {
+      "version": "W3C Web Annotation Data Model Recommendation 2017-02-23",
+      "official_url": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"text-quote-selector\""
+        },
+        {
+          "needle": "id=\"text-position-selector\""
+        },
+        {
+          "needle": "id=\"time-state\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 284185,
+      "sha256": "a7513e022f56c0a6f4e99ac11aec03f3451d1ff1ce14054780b3ccfb38fa7980"
+    },
+    "PROV-O": {
+      "version": "W3C PROV-O Recommendation 2013-04-30",
+      "official_url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "id=\"wasDerivedFrom\""
+        },
+        {
+          "needle": "id=\"hadPrimarySource\""
+        },
+        {
+          "needle": "id=\"alternateOf\""
+        },
+        {
+          "needle": "id=\"specializationOf\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 464179,
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555"
+    },
+    "DATACITE": {
+      "version": "DataCite 4.7 RelationType XSD",
+      "official_url": "https://schema.datacite.org/meta/kernel-4.7/include/datacite-relationType-v4.xsd",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "value=\"Cites\""
+        },
+        {
+          "needle": "value=\"IsPreviousVersionOf\""
+        },
+        {
+          "needle": "value=\"IsNewVersionOf\""
+        },
+        {
+          "needle": "value=\"IsDerivedFrom\""
+        },
+        {
+          "needle": "value=\"IsObsoletedBy\""
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 3021,
+      "sha256": "248255d472bdb792065520d79f966c6d55d0997cf709877b3b8ebbf634e0d3d9"
+    },
+    "CROSSREF-RETRACTION": {
+      "version": "Crossref Retraction Watch documentation snapshot",
+      "official_url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "The DOI of retracted content is included"
+        },
+        {
+          "needle": "update-to"
+        },
+        {
+          "needle": "Many of these have not been reported by our members"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 67975,
+      "sha256": "43175e0b7252e27c9c8a56b6b134edbeeef4ec3a7a99789a7f3ea914d79be980"
+    },
+    "CROSSREF-CROSSMARK": {
+      "version": "Crossref Crossmark documentation snapshot",
+      "official_url": "https://www.crossref.org/services/crossmark/",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "including any corrections, retractions, or updates"
+        },
+        {
+          "needle": "the presence of Crossmark itself is not a guarantee"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 38240,
+      "sha256": "aeb3073932baa4ff19d157e56ae6a13fc2fe8e306116b5500542db5b50d4ff22"
+    },
+    "NIST-AI": {
+      "version": "NIST AI 600-1 GenAI Profile (2024)",
+      "official_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "http_status": 200,
+      "locators": [
+        {
+          "pdf_page": 10,
+          "needle": "2.2. Confabulation"
+        },
+        {
+          "pdf_page": 35,
+          "needle": "Review and verify sources and citations"
+        },
+        {
+          "pdf_page": 35,
+          "needle": "MS-2.5-003"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:01:54+08:00",
+      "bytes": 1174643,
+      "sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a"
+    },
+    "NIST-TREC": {
+      "version": "TREC 2024 RAG Track official index",
+      "official_url": "https://trec.nist.gov/data/rag2024.html",
+      "http_status": 200,
+      "locators": [
+        {
+          "needle": "Relevance judgments for document retrieval"
+        },
+        {
+          "needle": "UMBRELA passage relevance judgments"
+        },
+        {
+          "needle": "Final nugget assessments"
+        }
+      ],
+      "retrieved_at": "2026-12-11T02:02:23+08:00",
+      "bytes": 3675,
+      "sha256": "b8817be03c3840a2f18678852f3e5e663383688022e214e2c5ee90db395b2206"
+    }
+  },
+  "layers": [
+    {
+      "id": "RAG-BIB",
+      "role": "来源书目与版次节点",
+      "source_ids": [
+        "DATACITE",
+        "CROSSREF-RETRACTION",
+        "CROSSREF-CROSSMARK"
+      ],
+      "fields": [
+        "work_pid",
+        "versioned_source_id",
+        "release_date",
+        "related_identifier_and_direction",
+        "rights_evidence",
+        "source_status_type",
+        "observation_of_status_time"
+      ],
+      "review": "区分改版、纠正、关注声明、撤回与状态未核。Crossref 通知的 update-to 指向受影响题录；服务缺记录不足以证明无变更。PID关系不转移文本或证据。"
+    },
+    {
+      "id": "RAG-PASSAGE",
+      "role": "文本片段和原文证据",
+      "source_ids": [
+        "ANNOTATION",
+        "PROV-O"
+      ],
+      "fields": [
+        "versioned_source_id",
+        "source_snapshot_digest",
+        "passage_locator",
+        "context_and_whitespace_rules",
+        "canonical_origin",
+        "extraction_activity_and_tool_version",
+        "retrieval_rights",
+        "quotation_rights"
+      ],
+      "review": "短语或字符位置与固定来源和版本绑定，保存必要上下文和转换方式。同源镜像可保留多个取得路径，但只计一个独立贡献。逐用途核权，权利不明只留适当题录。"
+    },
+    {
+      "id": "RAG-CLAIM",
+      "role": "科学陈述和证据边",
+      "source_ids": [
+        "ANNOTATION",
+        "PROV-O",
+        "DATACITE",
+        "NIST-AI"
+      ],
+      "fields": [
+        "claim_id",
+        "typed_entities_and_predicate",
+        "scientific_scope",
+        "author_or_model_statement",
+        "passage_id",
+        "evidence_direction",
+        "curation_state"
+      ],
+      "review": "文献引用、作者陈述、派生、支持、反驳和模型推断分别登记。不同地区、时段、对象或分母须限定语境。同条件冲突并列，证据不足不补造确定性。"
+    },
+    {
+      "id": "RAG-ANSWER",
+      "role": "受证回答与评估记录",
+      "source_ids": [
+        "NIST-AI",
+        "NIST-TREC",
+        "ANNOTATION"
+      ],
+      "fields": [
+        "query_and_as_of",
+        "authorized_source_snapshot",
+        "eligible_origins",
+        "per_claim_citation",
+        "answer_status",
+        "same_scope_conflict",
+        "abstention_reason",
+        "evaluation_counts"
+      ],
+      "review": "限定版本、时间、发布状态和用途。从授权片段构造可追溯的自然语言引证。分别评价检索、证据支持、覆盖率、冲突和拒答，保留未达有效条件分母。"
+    }
+  ],
+  "reuse": [
+    "../phase04_knowledge_methods_next/README.md",
+    "../phase04_mapping_next/mapping_matrix.json",
+    "../training_rights_research_next/README.md",
+    "../../../01_research/gpt_independent_08a_11_12_14/phase-12.md"
+  ],
+  "limits": [
+    "仅开放题录、适当证据片段的元数据和合成生态/公共统计场景。",
+    "本次仅取公开规范和评测目录，未取测试资料、实际文本语料或模型。",
+    "实证检索覆盖、真实引证正确率、权利审核、撤回监测和科学分歧独立审查仍需部署前核验。"
+  ],
+  "verification": {
+    "official_sources_http_200": 7,
+    "verified_anchors": 23,
+    "real_retrieval_queries": 0,
+    "corpus_downloads": 0,
+    "training_runs": 0,
+    "deployments": 0
+  }
+}

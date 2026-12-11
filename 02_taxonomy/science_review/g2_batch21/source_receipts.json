@@ -1,0 +1,263 @@
+{
+  "baseline": "800850c73f32204cad938a9bfcb590c94337f0f1",
+  "record_type": "public_metadata_only",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "FLII_PAPER",
+      "requested_url": "https://api.crossref.org/works/10.1038/s41467-020-19493-3",
+      "retrieved_utc": "2026-12-10T18:56:10.102086+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.1038/s41467-020-19493-3",
+      "bytes": 35637,
+      "sha256": "e46cd9440a1adb4b304a33497a61bb23d2401e4540e708f55a9fe3d361f063b3",
+      "content_type": "application/json",
+      "locator": "期刊 DOI 的 Crossref 索引及作者摘要",
+      "observed": {
+        "doi": "10.1038/s41467-020-19493-3",
+        "type": "journal-article",
+        "published": "2020-12-08",
+        "scope": "作者描述结合观测及推断压力与连通性损失，形成森林完整性的地理指标。论文不是栅格版次。"
+      }
+    },
+    {
+      "id": "LANDSAT_OWNER",
+      "requested_url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products",
+      "retrieved_utc": "2026-12-10T18:56:10.103706+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products",
+      "bytes": 117759,
+      "sha256": "e67669f63c977e1fbfd6b129a48133d6bd8f3b889598e7e0e6b5f46121c9044b",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "USGS Collection 2 Level-2 Science Products 说明及 Product Identifiers",
+      "anchors": [
+        "surface reflectance and surface temperature science products",
+        "10.5066/P9OGBGM6"
+      ],
+      "observed": {
+        "scope": "经处理获得的地表反射率及温度等遥感科学产品，可作为景观研究输入；交付本身无森林破碎化或连通性结果。"
+      }
+    },
+    {
+      "id": "FLII_NATIVE_PAPER",
+      "requested_url": "https://www.nature.com/articles/s41467-020-19493-3",
+      "retrieved_utc": "2026-12-10T18:56:35.379994+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41467-020-19493-3?error=cookies_not_supported&code=73b9966e-6d03-4e52-bd24-e0219da59778",
+      "bytes": 581653,
+      "sha256": "d177db72569a17ff6b2f973c770a2497422f0fb0561f56d29f2f3465a7109ad5",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "Nature Communications 原文章的 Data availability",
+      "anchors": [
+        "all data supporting the findings of this study are available at"
+      ],
+      "observed": {
+        "scope": "论文明确引向作者 www.forestlandscapeintegrity.com 发布地址。"
+      }
+    },
+    {
+      "id": "USGS_GAP_HABITAT",
+      "requested_url": "https://www.usgs.gov/data/us-geological-survey-gap-analysis-project-species-habitat-maps-conus2001",
+      "retrieved_utc": "2026-12-10T18:56:35.380656+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.usgs.gov/data/us-geological-survey-gap-analysis-project-species-habitat-maps-conus2001",
+      "bytes": 165950,
+      "sha256": "49044b68dc03c5f1e8da020b79132a681e9b53615e876d30aa7e74ab99490b3b",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "USGS 产品题名与产品说明",
+      "anchors": [
+        "predictions of the spatial distribution of suitable environmental and land cover",
+        "CONUS_2001"
+      ],
+      "observed": {
+        "scope": "产品直接交付物种适生环境空间预测；不等于实测在场、实际迁移或群落连通性。"
+      }
+    },
+    {
+      "id": "USGS_GAP_RANGE",
+      "requested_url": "https://www.usgs.gov/data/us-geological-survey-gap-analysis-project-species-range-maps-conus2001",
+      "retrieved_utc": "2026-12-10T18:56:35.381037+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.usgs.gov/data/us-geological-survey-gap-analysis-project-species-range-maps-conus2001",
+      "bytes": 113883,
+      "sha256": "5824ee12b8b946fbe2e07a924e3fbebfcfdcc19deaab73b676865bdaa108f1d8",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "USGS 物种范围地图的产品说明",
+      "anchors": [
+        "coarse representations of the total areal extent a species occupies",
+        "CONUS_2001"
+      ],
+      "observed": {
+        "scope": "产品概括物种可能出现的地理范围，范围内适宜生境离散，粗范围不证明逐点真实在场。"
+      }
+    },
+    {
+      "id": "LANDSAT_COLLECTION_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/P9OGBGM6",
+      "retrieved_utc": "2026-12-10T18:56:35.381461+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/P9OGBGM6",
+      "bytes": 12294,
+      "sha256": "4642b96a0c704b3191787a7262c0f80ea3c907671ab91786822cdadfde8a255a",
+      "content_type": "application/json; charset=utf-8",
+      "locator": "DataCite 数据系列的题名、DOI 和日期字段",
+      "observed": {
+        "doi": "10.5066/p9ogbgm6",
+        "title": "Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2",
+        "version": null,
+        "publication_year": 2020,
+        "issued_as_recorded": "2013",
+        "scope": "题名定位 Collection 2 Level-2 数据系列。登记年份和 Issued 字段不同，本轮不推断单景日期。"
+      }
+    },
+    {
+      "id": "USGS_GAP_HABITAT_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/F7V122T2",
+      "retrieved_utc": "2026-12-10T18:56:55.603060+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/F7V122T2",
+      "bytes": 26807,
+      "sha256": "fb5bbb67a1b5fce09eb6eb58f406ffca16439b41c8f9c7edd610d2246a58438d",
+      "content_type": "application/json; charset=utf-8",
+      "locator": "DataCite DOI 的题名、发行年及版本字段",
+      "observed": {
+        "doi": "10.5066/f7v122t2",
+        "title": "U.S. Geological Survey - Gap Analysis Project Species Habitat Maps CONUS_2001",
+        "version": null,
+        "publication_year": 2018,
+        "scope": "识别 CONUS_2001 的适生环境地图为独立 2018 年数据发布。"
+      }
+    },
+    {
+      "id": "USGS_GAP_RANGE_DOI",
+      "requested_url": "https://api.datacite.org/dois/10.5066/F7Q81B3R",
+      "retrieved_utc": "2026-12-10T18:56:55.603728+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.5066/F7Q81B3R",
+      "bytes": 8653,
+      "sha256": "725cb2804975a188f448d0b99b8dc66a39284085791eda4c9ae9f6a485f9dd59",
+      "content_type": "application/json; charset=utf-8",
+      "locator": "DataCite DOI 的题名、发行年及版本字段",
+      "observed": {
+        "doi": "10.5066/f7q81b3r",
+        "title": "U.S. Geological Survey - Gap Analysis Project Species Range Maps CONUS_2001",
+        "version": null,
+        "publication_year": 2018,
+        "scope": "识别范围地图的独立数据 DOI，与适生环境数据 DOI 不同。"
+      }
+    },
+    {
+      "id": "FLII_AUTHOR_RELEASE",
+      "requested_url": "https://www.forestlandscapeintegrity.com/download-data",
+      "retrieved_utc": "2026-12-10T18:57:16.244509+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.forestlandscapeintegrity.com/download-data",
+      "bytes": 118791,
+      "sha256": "8534be79f017b66265cd9531b8c0bdd28b1a43deb48595e75c7b565fe892c02c",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "作者站 Download data 的公开导览及获取链接",
+      "anchors": [
+        "Please click here to access the data download"
+      ],
+      "observed": {
+        "scope": "作者站链接到数据申请表，站页没有列出能独立核的原始栅格版次。"
+      }
+    },
+    {
+      "id": "FLII_CORRECTION_NATIVE",
+      "requested_url": "https://www.nature.com/articles/s41467-021-20999-7",
+      "retrieved_utc": "2026-12-10T18:57:16.245213+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.nature.com/articles/s41467-021-20999-7?error=cookies_not_supported&code=7a1dd192-1832-42f1-80a2-a82a674c9993",
+      "bytes": 328248,
+      "sha256": "a8e0c2628a513765179005faacd5e85a358112490b7a61f84eeaa543fca54aee",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "Nature Communications 作者更正的短说明",
+      "anchors": [
+        "The original version of this Article contained an error in Table 2"
+      ],
+      "observed": {
+        "doi": "10.1038/s41467-021-20999-7",
+        "scope": "论文表 2 的更正。没有证据说明产生了新版栅格。"
+      }
+    },
+    {
+      "id": "FLII_AUTHOR_FORM",
+      "requested_url": "https://docs.google.com/forms/d/e/1FAIpQLSd4wCjtMBTXGHbStrlyO2Fy5sMlCSFiJbgGem8bWgxm3P8YvA/viewform?usp=sf_link",
+      "retrieved_utc": "2026-12-10T18:57:34.825080+00:00",
+      "http_status": 200,
+      "effective_url": "https://docs.google.com/forms/d/e/1FAIpQLSd4wCjtMBTXGHbStrlyO2Fy5sMlCSFiJbgGem8bWgxm3P8YvA/viewform?usp=sf_link",
+      "bytes": 89558,
+      "sha256": "32131ac44abcd032b48fa356522bcb8f0ae39d682c48d3b2a33d8257255f4962",
+      "content_type": "text/html; charset=utf-8",
+      "locator": "作者下载页指向的 Data Request Form",
+      "anchors": [
+        "Please fill to reveal global dataset download link"
+      ],
+      "observed": {
+        "scope": "表单要求填写后才显示下载链接。本轮只查公开元数据，未提交表单，未核具体栅格版本。"
+      }
+    },
+    {
+      "id": "FLII_REWILD_SERVICE",
+      "requested_url": "https://www.arcgis.com/sharing/rest/content/items/e2731a0273024529be24e68c9a1ba6da?f=json",
+      "retrieved_utc": "2026-12-10T18:57:50.275020+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.arcgis.com/sharing/rest/content/items/e2731a0273024529be24e68c9a1ba6da?f=json",
+      "bytes": 5827,
+      "sha256": "a0533c71392b3015dde88283f1b75f48ce27fe8ba318a084ffe0846c1a3b02e0",
+      "content_type": "application/json;charset=utf-8",
+      "locator": "ArcGIS 独立托管地图项目的 id、title 和 type",
+      "observed": {
+        "item_id": "e2731a0273024529be24e68c9a1ba6da",
+        "title": "Forest Landscape Integrity Index",
+        "type": "Map Service",
+        "scope": "独立发布的地图服务识别可证。地图服务 ID 与论文 DOI 均未代替作者栅格的具体版本。"
+      }
+    },
+    {
+      "id": "GLOBAL_FRAG_FIGSHARE_V1",
+      "requested_url": "https://api.figshare.com/v2/articles/22951232/versions/1",
+      "retrieved_utc": "2026-12-10T18:58:20.800185+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.figshare.com/v2/articles/22951232/versions/1",
+      "bytes": 3451,
+      "sha256": "153846e6631fd042ef8b9d3a1ce31ed386344b6745c57de93b00619ccf69b9ef",
+      "content_type": "application/json",
+      "locator": "Figshare v2 指定版本的 description 和 files.name",
+      "observed": {
+        "doi": "10.6084/m9.figshare.22951232.v1",
+        "version": 1,
+        "published": "2023-06-12T01:57:51Z",
+        "metadata_only_record": false,
+        "raster_labels": [
+          "FFI2000.tif",
+          "FFI2020.tif"
+        ],
+        "scope": "作者描述 2000 和 2020 年的森林破碎化指标。元数据列两个年代的指标栅格。"
+      }
+    },
+    {
+      "id": "GLOBAL_FRAG_DATACITE_V1",
+      "requested_url": "https://api.datacite.org/dois/10.6084/m9.figshare.22951232.v1",
+      "retrieved_utc": "2026-12-10T18:58:20.800760+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.6084/m9.figshare.22951232.v1",
+      "bytes": 10276,
+      "sha256": "6c3eb1d8643aeae82ae7c64c692fcdb35f09fddaf2259cd53d99e722a077ff81",
+      "content_type": "application/json; charset=utf-8",
+      "locator": "DataCite 指定 DOI 的 version 和 resourceType",
+      "observed": {
+        "doi": "10.6084/m9.figshare.22951232.v1",
+        "version": null,
+        "type": "Dataset",
+        "scope": "登记为数据集；版本化 DOI 相同，结构化版本字段未填写。Figshare 发布者页提供版本 1。"
+      }
+    }
+  ],
+  "limitations": [
+    "FLII 原作者获取表单未提交，未查栅格版次或对照地图服务字节。",
+    "DataCite 按精确标题搜索 FLII 无返回记录，记录缺号不等于证明不存在。",
+    "全球破碎化栅格只读官方目录。未作空间覆盖、像元值或代码结果验证。"
+  ]
+}

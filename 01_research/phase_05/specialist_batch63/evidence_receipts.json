@@ -1,0 +1,140 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "sources": [
+    {
+      "source_id": "MILK-SERIAL-QUANT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22milk%22%20AND%20TITLE_ABS%3A%22immunoglobulin%20concentrations%22%20AND%20TITLE_ABS%3A%22longitudinal%22",
+      "retrieved_at": "2026-12-10T21:28:59+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=TITLE_ABS%3A%22milk%22%20AND%20TITLE_ABS%3A%22immunoglobulin%20concentrations%22%20AND%20TITLE_ABS%3A%22longitudinal%22",
+      "content_type": "application/json",
+      "bytes": 6146,
+      "sha256": "c9f99bbdd85e3991719a3b6de35400b45ff78aadd56ddd21659f21d9a8824126",
+      "extension": "html",
+      "publisher": "Wiley",
+      "edition": "American Journal of Reproductive Immunology 40(1):57–62, 1998-07, doi:10.1111/j.1600-0897.1998.tb00389.x",
+      "access_scope": "Europe PMC 实际取得正式发表摘要。只核公开同对象时间设计和体液读出语义。"
+    },
+    {
+      "source_id": "MILK-SERIAL-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8258836/",
+      "retrieved_at": "2026-12-10T21:27:08+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8258836/",
+      "content_type": "text/html",
+      "bytes": 188755,
+      "sha256": "bdc08cd2ecb5e60d6f37b78b474f0eae9ce86b66bfc31bfcb68b70eef1153570",
+      "extension": "html",
+      "publisher": "Sciendo",
+      "edition": "Journal of Mother and Child 24(3), online 2021-01-29, doi:10.34763/jmotherandchild.20202403.2032.d-20-00001",
+      "access_scope": "通过 PMC 获取实际正式原文页面，仅核公开汇总与分母。"
+    },
+    {
+      "source_id": "WBC-PRECONCEPTION-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10768452/",
+      "retrieved_at": "2026-12-10T21:25:38+00:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10768452/",
+      "content_type": "text/html",
+      "bytes": 173163,
+      "sha256": "c4082edfbf2cd4f33f382db042c89b674d820346eed1236ae0547399d7d39489",
+      "extension": "html",
+      "publisher": "Springer Nature",
+      "edition": "BMC Pregnancy and Childbirth 24:35, 2024-01-05, doi:10.1186/s12884-023-06227-8",
+      "access_scope": "通过 PMC 获取实际正式原文页面，仅核公开样本时间范围与人群统计角色。"
+    },
+    {
+      "source_id": "IMMUNE-CERVICAL-EXACT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1515/jpm.2001.005",
+      "retrieved_at": "2026-12-10T21:27:08+00:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&resultType=core&query=DOI%3A10.1515/jpm.2001.005",
+      "content_type": "application/json",
+      "bytes": 6348,
+      "sha256": "b1cd46335eb45e1bd33c777b0e14d0340a4977040c5764eae3dfe9b8040017f6",
+      "extension": "html",
+      "publisher": "De Gruyter",
+      "edition": "Journal of Perinatal Medicine 29(1):36–41, 2001, doi:10.1515/jpm.2001.005",
+      "access_scope": "Europe PMC 实际取得正式发表摘要。只核同一研究的两类体液来源及单时点观察。"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "SERUM-LONG-HEALTHY",
+      "source_id": "MILK-SERIAL-QUANT",
+      "locator": "Publisher abstract / Method of study, three postpartum observations",
+      "nearby_text": "in a longitudinal study of seven healthy, lactating women",
+      "interpretation": "这是同一健康产妇观察组的真实产后复访。并非以独立横断组补齐时点，未包括孕前实测恢复。"
+    },
+    {
+      "id": "SERUM-LONG-READOUT",
+      "source_id": "MILK-SERIAL-QUANT",
+      "locator": "Publisher abstract / Method of study, direct fluid measurements",
+      "nearby_text": "serum concentrations of immunoglobulin",
+      "interpretation": "重复读数来自实际血清测量。原文同时有其他血样观察角色，不能因此扩作第二种组织的时序。"
+    },
+    {
+      "id": "MILK-SERIAL-DESIGN",
+      "source_id": "MILK-SERIAL-PMC",
+      "locator": "Abstract / Methods, stated sequential measures",
+      "nearby_text": "Sequential samples of colostrum, transitional and mature milk were collected",
+      "interpretation": "摘要说明三类有明确产后时窗的乳样为连续收集，表中的汇总不能用于重建个人变化。"
+    },
+    {
+      "id": "MILK-CONCENTRATION",
+      "source_id": "MILK-SERIAL-PMC",
+      "locator": "Results / Table 2, unit and group analysis",
+      "nearby_text": "concentration (g/L) in colostrum, transitional and mature milk",
+      "interpretation": "证实体液浓度和三阶段测量单位。只采集公开的物理计量口径。"
+    },
+    {
+      "id": "MILK-DESIGN-LABEL",
+      "source_id": "MILK-SERIAL-PMC",
+      "locator": "Methods, named design prior to Sample collection",
+      "nearby_text": "This cross-sectional study was conducted",
+      "interpretation": "方法称横断面，摘要描述连续样本。两种表述并列保留，独立血清纵向原文才是同人重复的主要原证。"
+    },
+    {
+      "id": "WBC-REAL-WINDOWS",
+      "source_id": "WBC-PRECONCEPTION-PMC",
+      "locator": "Abstract / Methods, source specimen window",
+      "nearby_text": "weekly WBC count measurements from pre-pregnancy to postpartum",
+      "interpretation": "该原文增加原研究队列实际采样跨度。孕前和产后是观测来源范围，不能由此推出每个人参加了所有阶段。"
+    },
+    {
+      "id": "WBC-AT-LEAST-ONE",
+      "source_id": "WBC-PRECONCEPTION-PMC",
+      "locator": "Methods / Study population and design, included patients",
+      "nearby_text": "had at least one blood routine test",
+      "interpretation": "实际临床准入允许只有一次检查，无法自动认定同人有完整基线和较晚的恢复访问。"
+    },
+    {
+      "id": "WBC-WEEKLY-MEDIAN",
+      "source_id": "WBC-PRECONCEPTION-PMC",
+      "locator": "Results / Figure 2 caption, distribution and scale",
+      "nearby_text": "Displays the median and 95% confidence interval",
+      "interpretation": "时间轨迹以各时窗的中位数及区间呈现，不能作为逐人恢复的直接记录。"
+    },
+    {
+      "id": "CERVICAL-SINGLE",
+      "source_id": "IMMUNE-CERVICAL-EXACT",
+      "locator": "Publisher abstract / sample window for local secretion",
+      "nearby_text": "cervical mucus samples were taken at a random time in pregnancy",
+      "interpretation": "此处同一研究内有单次而非连续配对。样品介质保留为分泌物。"
+    },
+    {
+      "id": "CERVICAL-SERUM",
+      "source_id": "IMMUNE-CERVICAL-EXACT",
+      "locator": "Publisher abstract / separate systemic comparison",
+      "nearby_text": "Concentration of immunoglobulins in maternal serum was estimated",
+      "interpretation": "另记录母体血清临床读数，样本质地不同不能当组织实测证明。"
+    },
+    {
+      "id": "CERVICAL-RELATION",
+      "source_id": "IMMUNE-CERVICAL-EXACT",
+      "locator": "Publisher abstract / limitations of cross-fluid associations",
+      "nearby_text": "do not correlate to cervical immunoglobulin A levels nor to gestational age",
+      "interpretation": "两类体液在论文中作比较。没有同人两组织的时间序列，不能视为跨组织动态。"
+    }
+  ]
+}

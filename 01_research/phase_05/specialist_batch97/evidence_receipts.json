@@ -1,0 +1,81 @@
+{
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "sources": [
+    {
+      "source_id": "BLADDER-DIAGNOSTIC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13659081/",
+      "retrieved_at": "2026-12-11T08:05:05+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13659081/",
+      "content_type": "text/html",
+      "bytes": 196760,
+      "sha256": "ff838f7ddc2004b1a32ce8c423d1814f7c44212fc7fc0bc23522fc07900d54be",
+      "publisher": "British Journal of General Practice，经 NCBI PMC",
+      "edition": "期刊原始正式版 10.3399/BJGP.2025.0513 / PMC13659081",
+      "publication_date": "2026-09-08"
+    },
+    {
+      "source_id": "DIARY-VOLUME-RESULT",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=DOI%3A10.3109/21681805.2014.932842&resultType=core",
+      "retrieved_at": "2026-12-11T08:05:34+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=DOI%3A10.3109/21681805.2014.932842&resultType=core",
+      "content_type": "application/json",
+      "bytes": 5994,
+      "sha256": "61e173ad8a65e41884324ca02d1414979ae80591beb59db225c7977d00056e68",
+      "publisher": "Scandinavian Journal of Urology，经 EMBL-EBI Europe PMC 提供原作者摘要",
+      "edition": "期刊摘要记录 10.3109/21681805.2014.932842，PMID 25029069",
+      "publication_date": "2014-07-16"
+    },
+    {
+      "source_id": "RCV-PRIMARY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7755783/",
+      "retrieved_at": "2026-12-11T08:06:59+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7755783/",
+      "content_type": "text/html",
+      "bytes": 176238,
+      "sha256": "c6fffcfd53f53707b15f38f32f615afa54025afbb1b94305f8eb24e4db72b166",
+      "publisher": "Journal of Clinical Laboratory Analysis，经 NCBI PMC",
+      "edition": "期刊原始正式版 10.1002/jcla.23550 / PMC7755783",
+      "publication_date": "2020-08-30"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B97-VOID-DIARY",
+      "source_id": "DIARY-VOLUME-RESULT",
+      "locator": "原始摘要 / Material and methods / 观察及量表",
+      "nearby_text": "bladder diary and the Urgency Perception Scale (UPS)",
+      "interpretation": "同一研究内记录常规日记及排出前主观迫切量表。"
+    },
+    {
+      "id": "B97-VOID-RELATION",
+      "source_id": "DIARY-VOLUME-RESULT",
+      "locator": "原始摘要 / Conclusion / 实际排出量对照",
+      "nearby_text": "there is only a weak correlation between VV and the urge to void",
+      "interpretation": "排出量和主观感觉在实际观察中不能相互替代。"
+    },
+    {
+      "id": "B97-VOID-DIRECT",
+      "source_id": "BLADDER-DIAGNOSTIC",
+      "locator": "全文 / 参与者特征及常规观察结果表 / 居家排出量及下一行缺失统计",
+      "nearby_text": "Median voided volume, mL (home uroflowmetry)",
+      "interpretation": "居家直接排出体积有 mL 单位和缺失统计。与排出前器官实际负荷、感觉和其他来源的人群记录保持区分。"
+    },
+    {
+      "id": "B97-RCV-SCOPE",
+      "source_id": "RCV-PRIMARY",
+      "locator": "全文 / Abstract / Background",
+      "nearby_text": "comparing current and previous test results of patient",
+      "interpretation": "资料核对比较对象是同一人的连续结果。"
+    },
+    {
+      "id": "B97-RCV-BOUNDARY",
+      "source_id": "RCV-PRIMARY",
+      "locator": "全文 / Abstract / Background / 定义用例",
+      "nearby_text": "for detecting errors by comparing",
+      "interpretation": "本研究的变化比较用于资料质量控制，不能给出事件后恢复标签。"
+    }
+  ]
+}

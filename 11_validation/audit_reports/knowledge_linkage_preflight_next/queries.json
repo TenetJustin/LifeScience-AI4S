@@ -1,0 +1,252 @@
+{
+  "fixed_commit": "96996f798fe87b2084173d50d47d2631647c6aa2",
+  "scope": "少量既有公开科学发布题录的带方向关系及证据边界。",
+  "relations": [
+    {
+      "id": "KGR-01",
+      "subject": "10.1594/pangaea.898389",
+      "subject_type": "dataset_release",
+      "predicate": "IsPartOf",
+      "object": "10.1594/pangaea.898616",
+      "object_type": "collection",
+      "batch": 26,
+      "receipt": "COUNTS_DOI",
+      "observed_field": "doi_relationships"
+    },
+    {
+      "id": "KGR-02",
+      "subject": "10.1594/pangaea.909360",
+      "subject_type": "dating_dataset_release",
+      "predicate": "IsPartOf",
+      "object": "10.1594/pangaea.898616",
+      "object_type": "collection",
+      "batch": 26,
+      "receipt": "DATING_DOI",
+      "observed_field": "doi_relationships"
+    },
+    {
+      "id": "KGR-03",
+      "subject": "10.1594/pangaea.898616",
+      "subject_type": "collection",
+      "predicate": "IsSupplementTo",
+      "object": "10.5194/essd-12-119-2020",
+      "object_type": "article",
+      "batch": 26,
+      "receipt": "PANGAEA_COLLECTION",
+      "observed_field": "doi_relationships"
+    },
+    {
+      "id": "KGR-04",
+      "subject": "10.5281/zenodo.15224385",
+      "subject_type": "historical_dataset_release",
+      "predicate": "IsMetadataFor",
+      "object": "10.1002/ecy.3801",
+      "object_type": "article",
+      "batch": 22,
+      "receipt": "DOPI1_DOI",
+      "observed_field": "relatedIdentifiers"
+    },
+    {
+      "id": "KGR-05",
+      "subject": "10.5281/zenodo.22876365",
+      "subject_type": "later_dataset_release",
+      "predicate": "IsMetadataFor",
+      "object": "10.1002/ecy.3801",
+      "object_type": "article",
+      "batch": 22,
+      "receipt": "DOPI2_DOI",
+      "observed_field": "relatedIdentifiers"
+    },
+    {
+      "id": "KGR-06",
+      "subject": "10.5281/zenodo.14537845",
+      "subject_type": "dataset_release",
+      "predicate": "IsDerivedFrom",
+      "object": "https://fortress.wa.gov/dnr/adminsa/gisdata/datadownload/kelp_canopy_aquatic_reserves.zip",
+      "object_type": "source_distribution_locator",
+      "batch": 23,
+      "receipt": "SAL_DATACITE",
+      "observed_field": "relatedIdentifiers"
+    },
+    {
+      "id": "KGR-07",
+      "subject": "10.5281/zenodo.14537845",
+      "subject_type": "dataset_release",
+      "predicate": "IsDerivedFrom",
+      "object": "https://fortress.wa.gov/dnr/adminsa/gisdata/datadownload/kelp_canopy_strait_coast.zip",
+      "object_type": "source_distribution_locator",
+      "batch": 23,
+      "receipt": "SAL_DATACITE",
+      "observed_field": "relatedIdentifiers"
+    }
+  ],
+  "negative_or_unknown_questions": [
+    {
+      "id": "KGN-01",
+      "question": "计数与定年同属合集，能否认定记录已经配对？",
+      "expected": "unknown_no_relationship_support",
+      "checks": [
+        {
+          "file": "pangaea",
+          "pointer": "/pangaea/membership_proves_matching_sample_records",
+          "value": false
+        },
+        {
+          "file": "pangaea",
+          "pointer": "/pangaea/numeric_age_support_is_second_fossil_occurrence_data",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "KGN-02",
+      "question": "两版 DoPI 都指向同一论文，能否把新版替作历史观察？",
+      "expected": "reject_version_substitution",
+      "checks": [
+        {
+          "file": "dopi",
+          "pointer": "/dopi/historical_release_doi",
+          "value": "10.5281/zenodo.15224385"
+        },
+        {
+          "file": "dopi",
+          "pointer": "/dopi/later_release/doi",
+          "value": "10.5281/zenodo.22876365"
+        },
+        {
+          "file": "dopi",
+          "pointer": "/dopi/historical_case_rebound_to_later_release",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "KGN-03",
+      "question": "Salish 归档与 OISST 都涉及温度，能否建立 OISST 对该论文的输入边？",
+      "expected": "unknown_no_relationship_support",
+      "checks": [
+        {
+          "file": "salish",
+          "pointer": "/salish/temperature_input",
+          "value": "NOAA CoralTemp v3.1"
+        },
+        {
+          "file": "salish",
+          "pointer": "/salish/oisst_used_by_study_verified",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "KGN-04",
+      "question": "Salish 旧名和新名指向同一代码仓库，能否把数据发布许可授予代码或确认实际运行提交？",
+      "expected": "hold_action_rights_unverified",
+      "checks": [
+        {
+          "file": "salish",
+          "pointer": "/salish/code_locator_history/github_repository_numeric_id",
+          "value": 906377117
+        },
+        {
+          "file": "salish",
+          "pointer": "/salish/code_locator_history/code_license_from_repository_metadata",
+          "value": null
+        },
+        {
+          "file": "salish",
+          "pointer": "/salish/code_locator_history/exact_code_commit_run_by_article_verified",
+          "value": false
+        },
+        {
+          "file": "salish",
+          "pointer": "/salish/code_locator_history/inherits_archive_license_automatically",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "KGN-05",
+      "question": "WorldCover 固定分片的模型图层可以登记为独立现场观测吗？",
+      "expected": "reject_role_substitution",
+      "checks": [
+        {
+          "file": "facts",
+          "pointer": "/claims/2/id",
+          "value": "F03"
+        },
+        {
+          "file": "facts",
+          "pointer": "/claims/2/classification",
+          "value": "model_estimate"
+        },
+        {
+          "file": "reference",
+          "pointer": "/candidate/label_provenance/map_labels_used_as_reference",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "KGN-06",
+      "question": "有公开验证报告，是否可访问并使用同瓦片的独立验证参照？",
+      "expected": "hold_action_rights_unverified",
+      "checks": [
+        {
+          "file": "facts",
+          "pointer": "/claims/3/id",
+          "value": "F04"
+        },
+        {
+          "file": "facts",
+          "pointer": "/claims/3/classification",
+          "value": "unknown"
+        },
+        {
+          "file": "reference",
+          "pointer": "/candidate/reference_release_id",
+          "value": null
+        },
+        {
+          "file": "reference",
+          "pointer": "/candidate/distribution/access",
+          "value": "not_public_per_publisher"
+        },
+        {
+          "file": "reference",
+          "pointer": "/candidate/distribution/rights_verified",
+          "value": false
+        }
+      ]
+    }
+  ],
+  "documentary_claims": [
+    {
+      "id": "KGC-01",
+      "assertion_type": "article_reported_data_availability",
+      "subject": "10.1371/journal.pone.0336574",
+      "predicate": "declares_data_available_at",
+      "object": "10.5281/zenodo.14537845",
+      "batch": 23,
+      "receipt": "SAL_AUTHOR_ARTICLE",
+      "checks": {
+        "/observed/anchors/0": "Data and metadata are available on Zenodo",
+        "/observed/anchors/1": "10.5281/zenodo.14537845"
+      },
+      "limit": "作者数据可用性声明与固定发行绑定，派生输入的许可和样本级因果关系仍待证。"
+    },
+    {
+      "id": "KGC-02",
+      "assertion_type": "publisher_reported_record_granularity",
+      "subject": "10.5281/zenodo.15222193",
+      "predicate": "describes_record_granularity",
+      "object": "群落采样事件内分物种的丰度估计",
+      "batch": 22,
+      "receipt": "BIOTIME_ARCHIVE",
+      "checks": {
+        "/observed/doi": "10.5281/zenodo.15222193",
+        "/observed/description_anchors/0": "abundance estimates for species in sample events of ecological assemblages through time"
+      },
+      "limit": "出版者描述观测组织和估计单位。没有访问具体样方记录或根据共现建立互作或因果边。"
+    }
+  ]
+}

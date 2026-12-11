@@ -1,0 +1,54 @@
+{
+  "baseline": "db01baf63706ad4f15d064243b1edd306586d7ed",
+  "mapping_row": 162,
+  "current_pair": ["A08.02.02", "E04.02.01.03"],
+  "scope_condition_before": "两轨均限定园艺生产问题；无生产目的自然生理另编。",
+  "scope_condition_after": "两轨的候选共同范围限以园艺生产为明确目的，直接观测果蔬或园艺植物器官、生长或成熟与品质的科学记录。把实际观察单位、直接测量及所涉生产结果分别登记。一般开花物候、发布用商品等级、仅生产汇总和以采后过程为主要交付的记录按各自对象复核。同名或相近形容词不足以支持等价。",
+  "observed": [
+    {
+      "id": "ORCHARD_FRUIT_MEASUREMENT",
+      "role": "horticultural_production_with_direct_physiology",
+      "outcome": "candidate_common_horticultural_scope",
+      "sources": ["CANOPY-PUBLICATION", "CANOPY-CROSSREF", "CANOPY-EUROPEPMC"],
+      "reason": "原作者明确讨论生产期果园，报告对同一树体的果实质量与成熟指标测量。保留实际观察单位、部分测量的差异及未观察到变化的其他结果。"
+    },
+    {
+      "id": "WVU_REPORT_IDENTITY",
+      "role": "orchard_report_identity_without_verified_observation",
+      "outcome": "context_only",
+      "sources": ["WVU-AGNIC-702", "WVU-AGNIC-596", "WVU-CROSSREF-702", "WVU-CROSSREF-596"],
+      "reason": "两 DOI 解析到同一个正式公告页，该页优先引用末尾702。两条 DOI 登记支持一个可定位公告，仍缺装载测量及可独立的数据发行。"
+    },
+    {
+      "id": "NPS_PEAK_BLOOM",
+      "role": "natural_flowering_observation",
+      "outcome": "natural_plant_phenology_reference",
+      "sources": ["NPS-CHERRY", "NPN-OBSERVATION-PAGE"],
+      "reason": "开花进度主要产出是生物事件而非品质或生产表现。现有公页对具体发行及逐对象尺度只有有限证据。"
+    },
+    {
+      "id": "USDA_APPLE_GRADING",
+      "role": "market_specification",
+      "outcome": "technical_standard_reference",
+      "sources": ["USDA-FRESH-APPLE-GRADE"],
+      "reason": "商品等级原表对成熟状态规定分级要求。使用同一术语并不足以证明具体果园样件、采收观察和测量。"
+    }
+  ],
+  "hypothetical": [
+    {"role": "horticultural_production_with_direct_physiology", "outcome": "candidate_common_horticultural_scope"},
+    {"role": "harvest_stage_without_plant_observation", "outcome": "hold_scale_or_adjacent_production_scope"},
+    {"role": "postharvest_primary_delivery", "outcome": "refer_to_postharvest_scope"},
+    {"role": "natural_flowering_observation", "outcome": "natural_plant_phenology_reference"}
+  ],
+  "authority_context": {
+    "ANZSRC-FOR:3008": "Horticultural production",
+    "ANZSRC-FOR:300802": "Horticultural crop growth and development",
+    "ANZSRC-FOR:300806": "Post harvest horticultural technologies (incl. transportation and storage)"
+  },
+  "limits": {
+    "g2": "open",
+    "formal_acceptance": false,
+    "automatic_conversion": false,
+    "formal_classification_assignments": 0
+  }
+}

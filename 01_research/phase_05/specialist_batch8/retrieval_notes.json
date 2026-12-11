@@ -1,0 +1,230 @@
+[
+  {
+    "source_id": "SOIL-USDA",
+    "request_url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-survey-laboratory-methods-manual",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-survey-laboratory-methods-manual",
+    "bytes": 225612,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "SOIL-HORIZON"
+    ]
+  },
+  {
+    "source_id": "SOIL-FIELD-USDA",
+    "request_url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/field-book-for-describing-and-sampling-soils",
+    "http_status": 200,
+    "effective_url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/field-book-for-describing-and-sampling-soils",
+    "bytes": 243062,
+    "diagnostic": "",
+    "result": "HTTP 200。返回文档链接或检索入口，逐项证据采用列出的直接原文。",
+    "substitute_anchor_ids": [
+      "SOIL-HORIZON"
+    ]
+  },
+  {
+    "source_id": "SOIL-DATABASE-USDA",
+    "request_url": "https://ncsslabdatamart.sc.egov.usda.gov/",
+    "http_status": 503,
+    "effective_url": "https://ncsslabdatamart.sc.egov.usda.gov/",
+    "bytes": 162,
+    "diagnostic": "",
+    "result": "HTTP 503，服务本轮未提供数据入口。",
+    "substitute_anchor_ids": [
+      "SOIL-HORIZON"
+    ]
+  },
+  {
+    "source_id": "SOIL-LAB-INFO",
+    "request_url": "https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-laboratory-information-manual",
+    "http_status": 404,
+    "effective_url": "https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-laboratory-information-manual",
+    "bytes": 225612,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "SOIL-HORIZON"
+    ]
+  },
+  {
+    "source_id": "WATER-IRRIGATION-USGS",
+    "request_url": "https://www.usgs.gov/mission-areas/water-resources/science/irrigation-water-use",
+    "http_status": 403,
+    "effective_url": "https://www.usgs.gov/mission-areas/water-resources/science/irrigation-water-use",
+    "bytes": 919,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "WATER-BALANCE"
+    ]
+  },
+  {
+    "source_id": "WATER-SURVEY-NASS",
+    "request_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Farm_and_Ranch_Irrigation_Survey/",
+    "http_status": 404,
+    "effective_url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Farm_and_Ranch_Irrigation_Survey/",
+    "bytes": 34862,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "WATER-BALANCE"
+    ]
+  },
+  {
+    "source_id": "WATER-NEON",
+    "request_url": "https://www.neonscience.org/data-collection/soil-water-content",
+    "http_status": 404,
+    "effective_url": "https://www.neonscience.org/data-collection/soil-water-content",
+    "bytes": 48478,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "WATER-SENSOR"
+    ]
+  },
+  {
+    "source_id": "WATER-USDA-2023",
+    "request_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Irrigation_and_Water_Management/",
+    "http_status": 404,
+    "effective_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Irrigation_and_Water_Management/",
+    "bytes": 35091,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "WATER-BALANCE"
+    ]
+  },
+  {
+    "source_id": "GBIF-SURVEYS",
+    "request_url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+    "http_status": 403,
+    "effective_url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+    "bytes": 5814,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "DWC-EVENT"
+    ]
+  },
+  {
+    "source_id": "DWC-SURVEY",
+    "request_url": "https://www.gbif.org/news/5h84PsDoUUkEsiEcEWs6iQ/sharing-your-sampling-event-data",
+    "http_status": 403,
+    "effective_url": "https://www.gbif.org/news/5h84PsDoUUkEsiEcEWs6iQ/sharing-your-sampling-event-data",
+    "bytes": 5899,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "DWC-EVENT"
+    ]
+  },
+  {
+    "source_id": "FISH-ICES-DATRAS",
+    "request_url": "https://www.ices.dk/data/data-portals/Pages/DATRAS.aspx",
+    "http_status": 403,
+    "effective_url": "https://www.ices.dk/data/data-portals/Pages/DATRAS.aspx",
+    "bytes": 4542,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "FISH-DATRAS-HAUL"
+    ]
+  },
+  {
+    "source_id": "FISH-NOAA-ASSESS",
+    "request_url": "https://www.fisheries.noaa.gov/national/population-assessments/fish-stock-assessment-101",
+    "http_status": 404,
+    "effective_url": "https://www.fisheries.noaa.gov/national/population-assessments/fish-stock-assessment-101",
+    "bytes": 128591,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "FISH-NOAA-REFPOINT"
+    ]
+  },
+  {
+    "source_id": "FISH-NOAA-MODEL",
+    "request_url": "https://www.fisheries.noaa.gov/national/population-assessments/stock-assessment-models",
+    "http_status": 404,
+    "effective_url": "https://www.fisheries.noaa.gov/national/population-assessments/stock-assessment-models",
+    "bytes": 128591,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "FISH-NOAA-REFPOINT"
+    ]
+  },
+  {
+    "source_id": "FISH-NOAA-LIST",
+    "request_url": "https://www.fisheries.noaa.gov/national/population-assessments/fishery-stock-assessments",
+    "http_status": 404,
+    "effective_url": "https://www.fisheries.noaa.gov/national/population-assessments/fishery-stock-assessments",
+    "bytes": 128591,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "FISH-NOAA-REFPOINT"
+    ]
+  },
+  {
+    "source_id": "FISH-FIRMS",
+    "request_url": "https://firms.fao.org/firms/en",
+    "http_status": 200,
+    "effective_url": "https://firms.fao.org/firms/en",
+    "bytes": 65144,
+    "diagnostic": "",
+    "result": "HTTP 200。返回文档链接或检索入口，逐项证据采用列出的直接原文。",
+    "substitute_anchor_ids": [
+      "FISH-ICES-ASSESSMENT"
+    ]
+  },
+  {
+    "source_id": "FISH-ICES-STOCK-API",
+    "request_url": "https://stockassessmentgraphs.ices.dk/",
+    "http_status": null,
+    "effective_url": "https://stockassessmentgraphs.ices.dk/",
+    "bytes": 0,
+    "diagnostic": "curl: (56) CONNECT tunnel failed, response 403",
+    "result": "无法取得源站 HTTP 响应，代理连接被拒。",
+    "substitute_anchor_ids": [
+      "FISH-ICES-ASSESSMENT"
+    ]
+  },
+  {
+    "source_id": "FISH-FAO-STATUS",
+    "request_url": "https://www.fao.org/interactive/state-of-fisheries-aquaculture/2024/en/",
+    "http_status": 404,
+    "effective_url": "https://www.fao.org/interactive/state-of-fisheries-aquaculture/2024/en/",
+    "bytes": 416,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "FISH-NOAA-REFPOINT"
+    ]
+  },
+  {
+    "source_id": "FISH-FAO-CATCH",
+    "request_url": "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/concepts-and-definitions/en/",
+    "http_status": 404,
+    "effective_url": "https://www.fao.org/cwp-on-fishery-statistics/handbook/capture-fisheries-statistics/concepts-and-definitions/en/",
+    "bytes": 13437,
+    "diagnostic": "",
+    "result": "HTTP 404，所请求路径未提供文档。",
+    "substitute_anchor_ids": [
+      "FISH-FAO-LANDINGS"
+    ]
+  },
+  {
+    "source_id": "FOREST-FIA",
+    "request_url": "https://research.fs.usda.gov/programs/fia",
+    "http_status": 403,
+    "effective_url": "https://research.fs.usda.gov/programs/fia",
+    "bytes": 1484,
+    "diagnostic": "",
+    "result": "HTTP 403，正文未用作范围证据。",
+    "substitute_anchor_ids": [
+      "FOREST-NEON-UNIT"
+    ]
+  }
+]

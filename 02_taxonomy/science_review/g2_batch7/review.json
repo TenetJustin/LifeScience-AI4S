@@ -1,0 +1,135 @@
+{
+  "baseline": "a43124bd50640c6975553c278853c1aa532300f5",
+  "candidate_version": "m1-draft.1",
+  "g2": "open",
+  "reviewed_conflict": "S17",
+  "candidate_mappings": [
+    {
+      "row": 95,
+      "pair": ["A06.04.01", "E02.03.01.01"],
+      "status": "conditional_same_scope",
+      "include": "直接交付森林或草地的生态系统尺度通量、交换或物质循环过程，可区分实测、质量处理和模型估计来源。",
+      "exclude": "单位面积生物量存量或密度、森林经营产量、加工和贸易量的记录不能凭该指标纳入通量。存量图另审数据所描述的生态过程、空间格局和用途。",
+      "sources": ["AMERIFLUX_HA1_DATACITE", "AMERIFLUX_HA1_FLUXNET", "AMERIFLUX_HA1_OTHER", "GEDI_L4B_DATACITE", "FAO_FRA_TERMS"]
+    },
+    {
+      "row": 171,
+      "pair": ["A08.08.02", "E04.03.03.01"],
+      "status": "conditional_same_scope",
+      "include": "主要交付量明确为林木原料生产、指定生产用途的森林经营或具有直接经营目的的林木生长与营养。",
+      "exclude": "只报告原料交易、下游纸品和加工产品贸易、森林碳交换或自然群落组成。经营地或作业地作为地点信息本身不确定主归。",
+      "sources": ["FAO_FORESTRY_DATA_DOC", "FAO_FRA_TERMS", "FAO_FRA_DIGITAL", "AMERIFLUX_HA1_DATACITE"]
+    }
+  ],
+  "cross_reference_rule": "可独立解释且有稳定定位的来源、情景、监测或经营记录可在另一领域参见。参见角色为已有资料联系、用途背景或邻近主题，不能替换或叠加另一主路径。未取得的上下文保持为空。",
+  "cases": [
+    {
+      "id": "S17-FAO-ROUNDWOOD-PRODUCTION",
+      "kind": "official_statistical_component",
+      "source_ids": ["FAO_FORESTRY_DATA_DOC", "FAO_FORESTRY_CLASS"],
+      "primary_output": "forest_production",
+      "direct_result": "FAO 发布页全局生产和贸易表中的 Roundwood — Production 栏，年度木材产出体积。",
+      "asset_boundary": "官方统计页的独立可定位指标口径。整张表还含贸易和加工品；指定栏位不是本轮已固定版本的独立数据发行物。",
+      "provenance_type": "reported_annual_aggregate",
+      "primary_paths": ["A08.08.02", "E04.03.03.01"],
+      "cross_references": [],
+      "disposition": "forest_production_candidate"
+    },
+    {
+      "id": "S17-FAO-PROCESSED-TRADE",
+      "kind": "official_statistical_component",
+      "source_ids": ["FAO_FORESTRY_DATA_DOC"],
+      "primary_output": "downstream_trade",
+      "direct_result": "同一发布表中的 Paper and paperboard 等制成品出口。",
+      "asset_boundary": "公布的同表指标范围，原林木生产指标和造纸加工品贸易均另有表项。",
+      "provenance_type": "reported_annual_aggregate",
+      "primary_paths": [],
+      "cross_references": [],
+      "disposition": "excluded_from_two_reviewed_leaves"
+    },
+    {
+      "id": "S17-FAO-FRA-2025-MIXED",
+      "kind": "official_assessment_report",
+      "source_ids": ["FAO_FRA_2025_PAGE", "FAO_FRA_DIGITAL", "FAO_FRA_TERMS"],
+      "primary_output": "mixed_scope",
+      "direct_result": "FRA 2025 评估范围包含森林现状、经营和利用。技术定义将蓄积量、生物量、碳储量及经营目标分栏。",
+      "asset_boundary": "所判对象为固定发布季次的综合森林评估及技术定义。无依据将综合报告转作单个数据集，单项表需用具体定位分别审查。",
+      "provenance_type": "mixed_assessment",
+      "primary_paths": [],
+      "cross_references": [],
+      "disposition": "hold_composite_scope"
+    },
+    {
+      "id": "S17-FAO-FRA-2025-DESIGNATED-PRODUCTION",
+      "kind": "official_statistical_component",
+      "source_ids": ["FAO_FRA_DIGITAL", "FAO_FRA_TERMS"],
+      "primary_output": "forest_production",
+      "direct_result": "FRA 2025 表 56 按地区和次地区报告以生产为首要指定目标的森林面积，表 57 按该面积占比给出各国前十位。",
+      "asset_boundary": "单项是已定位的经营目标指标。面积比例不能当作实际原木供给体积或生态过程观测。",
+      "provenance_type": "reported_area_under_designated_management_objective",
+      "primary_paths": ["A08.08.02", "E04.03.03.01"],
+      "cross_references": [],
+      "disposition": "forest_production_candidate"
+    },
+    {
+      "id": "S17-AMERIFLUX-US-HA1",
+      "kind": "dataset_registration_metadata",
+      "source_ids": ["AMERIFLUX_HA1_DATACITE", "AMERIFLUX_HA1_OSTI", "AMERIFLUX_HA1_FLUXNET", "AMERIFLUX_HA1_OTHER"],
+      "primary_output": "ecosystem_flux",
+      "direct_result": "美国 Harvard Forest EMS Tower US-Ha1 站点注册的森林碳通量资料。",
+      "asset_boundary": "主案例绑定 DOI 10.17190/AMF/1246059。FLUXNET2015 与 AmeriFlux FLUXNET-1F 另有登记。各记录的 version 字段均空，站点编号和引用不能作为同版、同一文件或处理继承的证据。",
+      "provenance_type": "site_flux_data_registration",
+      "primary_paths": ["A06.04.01", "E02.03.01.01"],
+      "cross_references": [],
+      "disposition": "ecosystem_flux_candidate"
+    },
+    {
+      "id": "S17-GEDI-L4B-BIOMASS",
+      "kind": "dataset_registration_metadata",
+      "source_ids": ["GEDI_L4B_DATACITE", "GEDI_ORNL_DOC"],
+      "primary_output": "biomass_stock_density",
+      "direct_result": "GEDI L4B Version 2 的网格平均地上生物量密度估计。",
+      "asset_boundary": "已核数据 DOI 10.3334/ORNLDAAC/2017 及版本 2。产品是生物量密度，不能从密度、跨时段输入或模型推断方法直接推导碳储量指标、森林生长或生态通量。",
+      "provenance_type": "gridded_statistical_inference",
+      "primary_paths": [],
+      "cross_references": [
+        {"pair": ["A06.04.04", "E02.03.01.04"], "relation": "related_candidate_theme", "basis": "可用作生态空间格局研究输入，原产品主归待审。"}
+      ],
+      "disposition": "hold_stock_and_spatial_scope"
+    },
+    {
+      "id": "S17-MANAGED-SITE-FLUX-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "primary_output": "ecosystem_flux",
+      "direct_result": "经营林样地发表独立森林碳交换及其时间序列。",
+      "asset_boundary": "站点经营背景和管理资料独立定位，不能把观测站碳通量自动转换为木材产能。",
+      "provenance_type": "synthetic_site_flux",
+      "primary_paths": ["A06.04.01", "E02.03.01.01"],
+      "cross_references": [
+        {"pair": ["A08.08.02", "E04.03.03.01"], "relation": "management_context_only", "basis": "另有定位的经营资料供参见。"}
+      ],
+      "disposition": "ecosystem_flux_candidate"
+    },
+    {
+      "id": "S17-FOREST-GROWING-STOCK-FIXTURE",
+      "kind": "synthetic_boundary_fixture",
+      "source_ids": [],
+      "primary_output": "biomass_stock_density",
+      "direct_result": "单次存量估计只有林分蓄积量或生物量，以及经营区地点，无经营目标或生态交换结果。",
+      "asset_boundary": "位置或期末蓄积字段不能推出直接经营目标，跨期端点和处理仍未独立交付。",
+      "provenance_type": "synthetic_stock",
+      "primary_paths": [],
+      "cross_references": [],
+      "disposition": "hold_stock_and_spatial_scope"
+    }
+  ],
+  "unresolved": [
+    "FAO 统计栏位与具体独立数据版及数据许可仍须分开核验。尚未核实 FAOSTAT FO 下载发行物，不把全门户当作资产。",
+    "AmeriFlux US-Ha1 站点页访问 403，三条 DOI 记录未给出版本字段和数据许可清单。具体文件、变量、协议、时间覆盖及许可待固定原件核实。",
+    "FRA 的综合报告和 GEDI 密度集合都不是本批两个主题的直接同义范围。其他林草候选及切分粒度尚待独立复判。"
+  ],
+  "asset_payloads_fetched": 0,
+  "automatic_conversion": false,
+  "formal_acceptance": false
+}

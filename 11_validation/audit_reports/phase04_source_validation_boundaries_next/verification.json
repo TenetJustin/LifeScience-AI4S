@@ -1,0 +1,24 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "task": "04.15",
+  "fixtures": {
+    "t_s_profiles_as_input": "confirmed_scope",
+    "drift_same_as_profile": "role_mismatch",
+    "analysis_using_sla": "confirmed_scope",
+    "drifter_at_15": "confirmed_scope",
+    "drifter_at_900": "scope_mismatch",
+    "drifter_has_global_rmse": "scope_mismatch",
+    "argo_velocity_derivation": "confirmed_scope",
+    "sensor_identity_as_holdout": "unverified",
+    "sla_5_5_in_scope": "confirmed_scope",
+    "sla_5_5_for_current": "scope_mismatch",
+    "same_frozen_revision": "unverified",
+    "service_version_vs_report": "confirmed_scope",
+    "wrong_doc_revision": "scope_mismatch",
+    "operation_forecast_evaluation": "unverified",
+    "reference_reuse_as_external": "unverified"
+  },
+  "receipts": 5,
+  "source_replay": null,
+  "scientific_rerun_performed": false
+}

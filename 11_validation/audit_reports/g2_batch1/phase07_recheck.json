@@ -1,0 +1,165 @@
+{
+  "original_cases": {
+    "cases": 35,
+    "passed": 35,
+    "positive": 7,
+    "negative": 28
+  },
+  "migrated_cases": {
+    "cases": 35,
+    "passed": 35,
+    "positive": 7,
+    "negative": 28
+  },
+  "classification_cases": [
+    {
+      "case_id": "one-primary-per-track",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "one-track-only",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "no-primary-research-stage",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "split-research-history-and-references",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "legacy-array-repeats-track-with-different-codes",
+      "expected": [
+        "schema"
+      ],
+      "actual": [
+        "schema"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "two-primary-values-in-same-track",
+      "expected": [
+        "schema"
+      ],
+      "actual": [
+        "schema"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "unregistered-code",
+      "expected": [
+        "classification_code"
+      ],
+      "actual": [
+        "classification_code"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "wrong-version",
+      "expected": [
+        "classification_version"
+      ],
+      "actual": [
+        "classification_version"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "wrong-track",
+      "expected": [
+        "classification_version"
+      ],
+      "actual": [
+        "classification_version"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "retired-primary",
+      "expected": [
+        "classification_inactive"
+      ],
+      "actual": [
+        "classification_inactive"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "unpublished-production-registry",
+      "expected": [
+        "classification_registry"
+      ],
+      "actual": [
+        "classification_registry"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "dreq-is-not-a-formal-code",
+      "expected": [
+        "schema"
+      ],
+      "actual": [
+        "schema"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "candidate-cannot-be-used-as-formal-shape",
+      "expected": [
+        "schema"
+      ],
+      "actual": [
+        "schema"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "moved-id-absent-in-new-version",
+      "expected": [
+        "classification_research_path"
+      ],
+      "actual": [
+        "classification_research_path"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "new-id-absent-in-prior-version",
+      "expected": [
+        "classification_research_path"
+      ],
+      "actual": [
+        "classification_research_path"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "unsupported-classification-reference-type",
+      "expected": [
+        "schema"
+      ],
+      "actual": [
+        "schema"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "duplicate-json-key-refused",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

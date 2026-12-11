@@ -1,0 +1,141 @@
+{
+  "S2-01": {
+    "method": "GET",
+    "url": "https://raw.githubusercontent.com/allenai/s2orc/0eed5ed9764463edc2112c9ea84fbac293d9527f/README.md",
+    "retrieved_at": "2026-12-11T02:36:07+08:00",
+    "status": 200,
+    "resolved_url": "https://raw.githubusercontent.com/allenai/s2orc/0eed5ed9764463edc2112c9ea84fbac293d9527f/README.md",
+    "bytes": 21636,
+    "sha256": "a059fe28d0b35e8b6614f5608923f853d595ef85d0f6d5fb77b30c86e6174c37",
+    "locators_found": {
+      "legacy_release": true,
+      "legacy_id": true,
+      "legacy_coverage": true,
+      "legacy_licence": true,
+      "legacy_noncommercial": true,
+      "legacy_request_workflow": true,
+      "different_file_families": true
+    }
+  },
+  "S2-02": {
+    "method": "GET",
+    "url": "https://raw.githubusercontent.com/allenai/s2orc/master/README.md",
+    "retrieved_at": "2026-12-11T02:36:07+08:00",
+    "status": 200,
+    "resolved_url": "https://raw.githubusercontent.com/allenai/s2orc/master/README.md",
+    "bytes": 9059,
+    "sha256": "780f35bbc3de278eae853cc0da2957e17bf6968383694f5c7e6a3bf862b89ffb",
+    "locators_found": {
+      "legacy_support_ceased": true,
+      "historical_download_retired": true,
+      "modern_reimplementation": true,
+      "modern_licence_origin": true
+    }
+  },
+  "S2-03": {
+    "method": "GET",
+    "url": "https://aclanthology.org/2020.acl-main.447/",
+    "retrieved_at": "2026-12-11T02:36:07+08:00",
+    "status": 200,
+    "resolved_url": "https://aclanthology.org/2020.acl-main.447/",
+    "bytes": 41195,
+    "sha256": "4fb73883809c3acfa981d9297386bea9183a8ec12ff1a81ce5c6bc597a322a68",
+    "locators_found": {
+      "proceedings_doi": true
+    }
+  },
+  "S2-04": {
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/datasets/v1/release/latest",
+    "retrieved_at": "2026-12-11T02:36:07+08:00",
+    "status": 200,
+    "resolved_url": "https://api.semanticscholar.org/datasets/v1/release/latest",
+    "bytes": 23474,
+    "sha256": "b87313e8d1fe00895d11e5d5587a49ff42cb9bc907925fd4543c94dbb174e7cd",
+    "release_id": "2026-12-01",
+    "asset_name": "s2orc",
+    "indicates_parsed_full_text": true,
+    "indicates_odc_by": true,
+    "records_source_licence": true,
+    "has_file_manifest": false
+  },
+  "S2-05": {
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/datasets/v1/release/2026-12-01",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 200,
+    "resolved_url": "https://api.semanticscholar.org/datasets/v1/release/2026-12-01",
+    "bytes": 23474,
+    "sha256": "b87313e8d1fe00895d11e5d5587a49ff42cb9bc907925fd4543c94dbb174e7cd",
+    "release_id": "2026-12-01",
+    "asset_name": "s2orc",
+    "indicates_parsed_full_text": true,
+    "indicates_odc_by": true,
+    "records_source_licence": true,
+    "has_file_manifest": false
+  },
+  "S2-06": {
+    "method": "HEAD",
+    "url": "https://api.semanticscholar.org/datasets/v1/release/2020-07-05/dataset/s2orc/",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 401,
+    "error": "Unauthorized"
+  },
+  "S2-07": {
+    "method": "HEAD",
+    "url": "https://api.semanticscholar.org/datasets/v1/release/2026-12-01/dataset/s2orc/",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 401,
+    "error": "Unauthorized"
+  },
+  "BQ-01": {
+    "method": "GET",
+    "url": "https://participants-area.bioasq.org/datasets/",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 200,
+    "resolved_url": "https://participants-area.bioasq.org/datasets/",
+    "bytes": 38232,
+    "sha256": "3f11b5a3750867f6dcbaeb9169ef4b493bf89dbf4c73f0544328283513277705",
+    "official_edition_row": "BioASQ13 2025 Training 13b 5389 13b golden enriched",
+    "catalogue_anchors": {
+      "train_path": true,
+      "gold_path": true,
+      "question_count_header": true,
+      "cc_by_2_5": true,
+      "known_nlm_source_terms": true,
+      "auth_requirement": true
+    }
+  },
+  "BQ-02": {
+    "method": "HEAD",
+    "url": "https://participants-area.bioasq.org/Tasks/13b/trainingDataset/",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 302,
+    "error": "Found",
+    "auth_path": "/accounts/login/",
+    "after_auth_destination": "/Tasks/13b/trainingDataset/"
+  },
+  "BQ-03": {
+    "method": "HEAD",
+    "url": "https://participants-area.bioasq.org/Tasks/13b/goldenDataset/",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 302,
+    "error": "Found",
+    "auth_path": "/accounts/login/",
+    "after_auth_destination": "/Tasks/13b/goldenDataset/"
+  },
+  "BQ-04": {
+    "method": "GET",
+    "url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+    "retrieved_at": "2026-12-11T02:36:08+08:00",
+    "status": 200,
+    "resolved_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+    "bytes": 18099,
+    "sha256": "f1fb494447a54d2190e496410163c8e1fc138a601d83d8c124f267f7103026b3",
+    "locators_found": {
+      "citation_requirement": true,
+      "redistribution_currency": true,
+      "copyright_boundary": true
+    }
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "task": "14.05",
+  "baseline": "6e311a712dc98ae163c56b5e1f15ceda26a44e16",
+  "version": "m1-draft.1",
+  "status": "partial_bounded_candidate",
+  "g2": "open",
+  "candidate_tree_sha256": "3ad185a5f1a414efea039cbdff546c9d19b5ae23b41080bb124ac92a568351db",
+  "auto_apply": false,
+  "review_axis": {
+    "name": "主要交付的科学结果类型",
+    "unit_role": "观测单位用于核对结果及数据范围，单位或量纲不独立决定一级或同级归属。",
+    "group_scope": "先审同一树内的直接兄弟，另轨独立核对。相同标题和记录类型不推出正式跨轨等价。",
+    "role_checks": {
+      "food_composition": {
+        "units": [
+          "food_item_nutrient",
+          "food_sample_component"
+        ],
+        "disposition": "composition_candidate"
+      },
+      "food_physical_property": {
+        "units": [
+          "food_sample_property"
+        ],
+        "disposition": "quality_candidate"
+      },
+      "food_sensory_profile": {
+        "units": [
+          "panel_attribute",
+          "food_lot_profile"
+        ],
+        "disposition": "quality_candidate"
+      },
+      "grade_reference": {
+        "units": [
+          "product_class"
+        ],
+        "disposition": "reference_only"
+      },
+      "label_declaration": {
+        "units": [
+          "serving_or_label"
+        ],
+        "disposition": "reference_only"
+      },
+      "claim_guidance": {
+        "units": [
+          "claim_type"
+        ],
+        "disposition": "reference_only"
+      },
+      "dietary_intake": {
+        "units": [
+          "respondent_day",
+          "survey_population_estimate"
+        ],
+        "disposition": "outside_sibling_group"
+      },
+      "health_outcome": {
+        "units": [
+          "clinical_population"
+        ],
+        "disposition": "outside_sibling_group"
+      }
+    },
+    "pending_role": "nutrition_attribute_ambiguous",
+    "requirements": [
+      "成分定量须能定位食品对象、具体成分与基准。",
+      "品质观察须能定位食品对象或面板评价所针对的食物，和可审查的物理或感官结果。",
+      "参考规范、产品声明及汇总摄入不能替代实测品质或成分；服从实际受访者或统计基准。",
+      "多个方向同时为主要交付，未证独立组件时保持竞争。明确是依赖、参考或标签的材料不单独触发竞争。"
+    ]
+  },
+  "groups": [
+    {
+      "node_id": "A14.01",
+      "parent": {
+        "path": "02_taxonomy/m1/candidate_nodes.json",
+        "pointer": "/nodes/300"
+      },
+      "siblings": {
+        "A14.01.01": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/301"
+        },
+        "A14.01.02": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/302"
+        },
+        "A14.01.03": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/303"
+        }
+      },
+      "shared_structure_label": "具体研究主题",
+      "bounded_child_roles": {
+        "food_composition": "A14.01.01",
+        "food_physical_property": "A14.01.02",
+        "food_sensory_profile": "A14.01.02"
+      },
+      "pending_scope": "A14.01.03"
+    },
+    {
+      "node_id": "E04.06.01",
+      "parent": {
+        "path": "02_taxonomy/m1/candidate_nodes.json",
+        "pointer": "/nodes/580"
+      },
+      "siblings": {
+        "E04.06.01.01": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/581"
+        },
+        "E04.06.01.02": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/582"
+        },
+        "E04.06.01.03": {
+          "path": "02_taxonomy/m1/candidate_nodes.json",
+          "pointer": "/nodes/583"
+        }
+      },
+      "shared_structure_label": "共享科学主题；E 独立归属路径",
+      "bounded_child_roles": {
+        "food_composition": "E04.06.01.01",
+        "food_physical_property": "E04.06.01.02",
+        "food_sensory_profile": "E04.06.01.02"
+      },
+      "pending_scope": "E04.06.01.03"
+    }
+  ],
+  "boundary_findings": [
+    {
+      "id": "AX-01",
+      "status": "scope_word_overlap_with_direct_case",
+      "scope": ".01 与 .03：营养属性文字可覆盖 .01 已证的成分含量。以成分含量举例复跑，.03 的一般营养属性字段需明示收录的独立结果和单位。"
+    },
+    {
+      "id": "AX-02",
+      "status": "candidate_partition_requires_explicit_exclusion",
+      "scope": ".01 与 .02：理化性质文字可读到化学组成。已定位含量按食品成分判断，直接尺寸、质构、感官特征仍待真实品质发行分别支持。"
+    },
+    {
+      "id": "AX-03",
+      "status": "unit_disambiguates_same_term",
+      "scope": "营养含量、每份标签声明与调查估计不可仅凭营养术语或量纲合并。单位及观察或估计对象支持复审，但不自动认定任一主号。"
+    }
+  ],
+  "official_unavailable": {
+    "receipt": "ISO-SENSORY-LANDING",
+    "status": 403,
+    "handled_as": "未核标称标准范围或版本，既有 USDA 质级只支持参考角色。"
+  },
+  "public_cases": [
+    {
+      "id": "SR_LEGACY_2018_04",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        }
+      ],
+      "expected": "composition_candidate",
+      "source": {
+        "prior_case": {
+          "path": "11_validation/audit_reports/g2_asset_identity_batch11/review.json",
+          "pointer": "/cases/P03-23"
+        },
+        "prior_receipts": [
+          {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/SR-01"
+          },
+          {
+            "path": "11_validation/audit_reports/g2_asset_identity_batch11/source_receipts.json",
+            "pointer": "/SR-04"
+          }
+        ]
+      },
+      "anchors": {
+        "/edition_month": "2018-04",
+        "/candidate_a": "A14.01.01",
+        "/candidate_e": "E04.06.01.01",
+        "/content_hash_verified": false,
+        "/actual_file_rows_verified": false
+      },
+      "scope": "正式食品成分汇总在食品条目与营养素层次，以可食部质量为含量基准。分析、计算、插补均可能存在，未据公开题录判定任何单值。"
+    },
+    {
+      "id": "APPLE_GRADES_REFERENCE",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "grade_reference",
+          "unit": "product_class"
+        }
+      ],
+      "expected": "reference_only",
+      "source": {
+        "prior_case": {
+          "path": "11_validation/audit_reports/food_top_level_boundaries_next/official_source_receipts.json",
+          "pointer": "/AMS-APPLE"
+        }
+      },
+      "anchors": {
+        "/status": "metadata_verified",
+        "/markers/grade_listing": true,
+        "/markers/class_label": true
+      },
+      "scope": "官方质级是对产品类别的规范，未见真实批次的直接物理或感官观察，不能当作 .02 的实测例。"
+    },
+    {
+      "id": "FDA_LABEL_SCOPE",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "label_declaration",
+          "unit": "serving_or_label"
+        }
+      ],
+      "expected": "reference_only",
+      "source": {
+        "prior_case": {
+          "path": "11_validation/audit_reports/food_top_level_boundaries_next/official_source_receipts.json",
+          "pointer": "/FDA-LABEL"
+        }
+      },
+      "anchors": {
+        "/status": "metadata_verified",
+        "/markers/serving_basis": true,
+        "/markers/declared_daily_value": true
+      },
+      "scope": "声明的份量或日参考值不自动得到成分或真实品质实测。即便标签可按产品定位，也需保留声明层次。"
+    },
+    {
+      "id": "FDA_CLAIM_ROLE_GUIDANCE",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "claim_guidance",
+          "unit": "claim_type"
+        }
+      ],
+      "expected": "reference_only",
+      "source": {
+        "current_receipt": "FDA-FOOD-CLAIMS"
+      },
+      "anchors": {
+        "/anchors/claim_about_quantity": true,
+        "/anchors/claim_about_role": true,
+        "/anchors/claim_unit_basis": true
+      },
+      "scope": "官方规则区分成分水平描述和功能措辞。措辞只证声明类型，本案例不能支持项目的 .03 实证准入或效果结论。"
+    },
+    {
+      "id": "CDC_NHANES_P_DR1TOT",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "dietary_intake",
+          "unit": "respondent_day"
+        }
+      ],
+      "expected": "outside_sibling_group",
+      "source": {
+        "current_receipt": "CDC-DR1TOT"
+      },
+      "anchors": {
+        "/anchors/document": true,
+        "/anchors/observation_unit": true,
+        "/anchors/reference_period": true
+      },
+      "scope": "CDC 文件文档定位第一天总营养摄入的参与者日粒度。文件文档可查，不取数据文件。"
+    },
+    {
+      "id": "USDA_NUTRIENT_INTAKE_TABLES",
+      "scope_located": true,
+      "primary_outputs": [
+        {
+          "role": "dietary_intake",
+          "unit": "survey_population_estimate"
+        }
+      ],
+      "expected": "outside_sibling_group",
+      "source": {
+        "current_receipt": "USDA-WWEIA-TABLES"
+      },
+      "anchors": {
+        "/anchors/archive_page": true,
+        "/anchors/table_group": true,
+        "/anchors/cycle": true
+      },
+      "scope": "USDA 官方目录定位人群摄入汇总专题及调查时期。目录没有用于核任何统计取值，资料角色是调查汇总而非食品组成条目。"
+    }
+  ],
+  "shadow_cases": [
+    {
+      "id": "S01",
+      "scope_located": true,
+      "expected": "composition_candidate",
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        }
+      ],
+      "description": "固定食品条目的含量输出。"
+    },
+    {
+      "id": "S02",
+      "scope_located": true,
+      "expected": "quality_candidate",
+      "primary_outputs": [
+        {
+          "role": "food_physical_property",
+          "unit": "food_sample_property"
+        }
+      ],
+      "description": "食品样品直接给出可追溯的外观尺寸或质构性质。"
+    },
+    {
+      "id": "S03",
+      "scope_located": true,
+      "expected": "quality_candidate",
+      "primary_outputs": [
+        {
+          "role": "food_sensory_profile",
+          "unit": "panel_attribute"
+        }
+      ],
+      "description": "直接交付食品感官特征的可定位评价范围，输出是品质。"
+    },
+    {
+      "id": "S04",
+      "scope_located": true,
+      "expected": "unit_role_conflict",
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "respondent_day"
+        }
+      ],
+      "description": "列名营养成分，同一单位实际是参与者日摄入。"
+    },
+    {
+      "id": "S05",
+      "scope_located": true,
+      "expected": "outside_sibling_group",
+      "primary_outputs": [
+        {
+          "role": "dietary_intake",
+          "unit": "respondent_day"
+        }
+      ],
+      "description": "将上一反例按已核主要输出改为参与者日摄入。"
+    },
+    {
+      "id": "S06",
+      "scope_located": true,
+      "expected": "reference_only",
+      "primary_outputs": [
+        {
+          "role": "label_declaration",
+          "unit": "serving_or_label"
+        }
+      ],
+      "description": "产品按份量的成分声明，未提供测定来源。"
+    },
+    {
+      "id": "S07",
+      "scope_located": true,
+      "expected": "sibling_boundary_pending",
+      "primary_outputs": [
+        {
+          "role": "nutrition_attribute_ambiguous",
+          "unit": "food_item_nutrient"
+        }
+      ],
+      "description": "“营养属性”未说是含量或其他结果，不自动归 .03。"
+    },
+    {
+      "id": "S08",
+      "scope_located": true,
+      "expected": "composition_candidate",
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        },
+        {
+          "role": "label_declaration",
+          "unit": "serving_or_label"
+        }
+      ],
+      "description": "成分测值为主，附有标签声明及出处。"
+    },
+    {
+      "id": "S09",
+      "scope_located": true,
+      "expected": "competition_pending",
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        },
+        {
+          "role": "food_sensory_profile",
+          "unit": "panel_attribute"
+        }
+      ],
+      "description": "同一发行并列食品含量与感官主要成果，独立组件未证。"
+    },
+    {
+      "id": "S10",
+      "scope_located": false,
+      "expected": "identity_pending",
+      "primary_outputs": [
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        }
+      ],
+      "description": "供应商综合页不足以定位实际发行。"
+    },
+    {
+      "id": "S11",
+      "scope_located": true,
+      "expected": "unit_pending",
+      "primary_outputs": [
+        {
+          "role": "food_sensory_profile",
+          "unit": "unknown"
+        }
+      ],
+      "description": "只知可能是感官范围，样品或评价单位不可回查。"
+    },
+    {
+      "id": "S12",
+      "scope_located": true,
+      "expected": "competition_pending",
+      "primary_outputs": [
+        {
+          "role": "food_physical_property",
+          "unit": "food_sample_property"
+        },
+        {
+          "role": "dietary_intake",
+          "unit": "respondent_day"
+        }
+      ],
+      "description": "同一发行并列食品观察及人群调查主结果。"
+    },
+    {
+      "id": "S13",
+      "scope_located": true,
+      "expected": "quality_candidate",
+      "primary_outputs": [
+        {
+          "role": "food_physical_property",
+          "unit": "food_sample_property"
+        },
+        {
+          "role": "food_sensory_profile",
+          "unit": "panel_attribute"
+        }
+      ],
+      "description": "同一食品品质主题可分别有样品性质和感官目标，不因单位不同而分两类。"
+    },
+    {
+      "id": "S14",
+      "scope_located": true,
+      "expected": "purpose_pending",
+      "primary_outputs": [],
+      "description": "文件名只出现营养词，没有主要交付证据。"
+    },
+    {
+      "id": "S15",
+      "scope_located": true,
+      "expected": "outside_sibling_group",
+      "primary_outputs": [
+        {
+          "role": "health_outcome",
+          "unit": "clinical_population"
+        }
+      ],
+      "description": "主要交付人群结局，附录中的食物名只提供语境。"
+    },
+    {
+      "id": "S16",
+      "scope_located": true,
+      "expected": "unit_role_conflict",
+      "primary_outputs": [
+        {
+          "role": "grade_reference",
+          "unit": "food_sample_property"
+        }
+      ],
+      "description": "标成等级规范却宣称每个样品已确证质量实测，角色证据需厘清。"
+    },
+    {
+      "id": "S17",
+      "scope_located": true,
+      "expected": "sibling_boundary_pending",
+      "primary_outputs": [
+        {
+          "role": "nutrition_attribute_ambiguous",
+          "unit": "panel_attribute"
+        },
+        {
+          "role": "food_composition",
+          "unit": "food_item_nutrient"
+        }
+      ],
+      "description": "明确 .01 的输出，可疑共同输出仍需区分，不能覆盖成单一结果。"
+    }
+  ],
+  "remaining_gap": [
+    "两轨 .03 尚缺固定独立发行直接证另种结果、科学单位与排除标准。保持未判。",
+    "两轨 .02 的物理或感官主要交付目前只在影子正例上跑通。公开规范受阻和商品质级不等于真实观测。",
+    "样本之外的同级节点科学口径、完整批量覆盖和正式签核继续待。"
+  ]
+}

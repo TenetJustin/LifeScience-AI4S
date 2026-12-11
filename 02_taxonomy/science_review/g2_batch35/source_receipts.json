@@ -1,0 +1,238 @@
+{
+  "baseline": "cfc24599b84f6bec5853e3972e0f240607a267dd",
+  "asset_payloads_fetched": 0,
+  "sources": [
+    {
+      "id": "NHS_APC_ACT_2023_24",
+      "requested_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2023-24",
+      "retrieved_utc": "2026-12-10T21:23:56.184165+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2023-24",
+      "bytes": 123261,
+      "sha256": "4d4ebfb5fe008fc58ecaba5a3bb2ca51a458068942fcf8e384a1cfec4dc0d1ba",
+      "content_type": "text/html;charset=UTF-8",
+      "used": true,
+      "locator": "NHS England 原发布的 Summary、Publication Date 和量测单元",
+      "observed": {
+        "edition": "2023–24",
+        "issued": "2024-09-26",
+        "units": [
+          "finished_consultant_episode",
+          "finished_admission_episode"
+        ],
+        "scope": "按医院医疗服务活动汇总。原发布明确解释护理事件数与患者人数不同。发行汇总具有服务利用问题，不能直接生成患者风险或发病率。"
+      }
+    },
+    {
+      "id": "ONS_DEATHS_2023",
+      "requested_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2023",
+      "retrieved_utc": "2026-12-10T21:23:56.184740+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2023",
+      "bytes": 89874,
+      "sha256": "3e0e2f4d081c93891dfa9aa8a0c623b48bdb2a0970231078dc4e5fa7843abb42",
+      "content_type": "text/html;charset=utf-8",
+      "used": true,
+      "locator": "ONS 2023 年度统计公报的释放日、主体和年龄标准率说明",
+      "observed": {
+        "edition": "2023",
+        "bulletin_issued": "2024-10-10",
+        "role": "population_death_registration_and_rates",
+        "scope": "直接交付全人群死亡登记及对应人群率，登记日期和死亡发生日期分别记录。若为专病死亡率，可沿该终点恢复人群分类范围；不从公报的死亡数推算住院活动或就医质量。"
+      }
+    },
+    {
+      "id": "NCHS_HUS_ACCESS_TOPIC",
+      "requested_url": "https://www.cdc.gov/nchs/hus/topics/health-care-access-and-use.htm",
+      "retrieved_utc": "2026-12-10T21:23:56.185698+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际阻塞及改查来源",
+      "observed": {
+        "scope": "候选专题概览返回 404，使用 CDC 固定公开的家庭调查出版摘要。"
+      }
+    },
+    {
+      "id": "NHS_APC_METHOD",
+      "requested_url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics",
+      "retrieved_utc": "2026-12-10T21:23:56.186192+00:00",
+      "http_status": 200,
+      "effective_url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics",
+      "bytes": 73473,
+      "sha256": "24f08c015e014b3bd1f1ec727a62f98fb0b7f9a323bac448fabba59d1ea6937c",
+      "content_type": "text/html;charset=UTF-8",
+      "used": true,
+      "locator": "NHS England HES 方法说明中的事件与数据来源",
+      "observed": {
+        "role": "official_reporting_system_documentation",
+        "scope": "事件与住院过程属于行政记录的再使用类型。该系统说明独立于具有时间边界的统计发布。"
+      }
+    },
+    {
+      "id": "NCHS_DELAYED_CARE_DOI",
+      "requested_url": "https://api.crossref.org/works/10.15620/nchs/2025ccc36604",
+      "retrieved_utc": "2026-12-10T21:24:26.122228+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.15620/nchs/2025ccc36604",
+      "bytes": 2885,
+      "sha256": "b61b7afadad5d54c88d616f2743d3c40075c541d8f4dac437aeec2575f7d1026",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "NCHS DQS Crossref DOI 及官方路由",
+      "observed": {
+        "doi": "10.15620/nchs/2025ccc36604",
+        "type": "dataset",
+        "role": "cost_related_delayed_care_among_adults",
+        "scope": "已识别指标主题为成年人因费用延迟照护，官方指向页面本轮未通过。注册不等于固定数据快照。"
+      }
+    },
+    {
+      "id": "NCHS_UNMET_CARE_DOI",
+      "requested_url": "https://api.crossref.org/works/10.15620/nchs/2025a8df4bef",
+      "retrieved_utc": "2026-12-10T21:24:26.122942+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.15620/nchs/2025a8df4bef",
+      "bytes": 2840,
+      "sha256": "15ab307f1dace0a8d23106a51c72cc0b1c1f95cfd3745176469920a5c81bad71",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "NCHS DQS Crossref DOI 及官方路由",
+      "observed": {
+        "doi": "10.15620/nchs/2025a8df4bef",
+        "type": "dataset",
+        "role": "cost_related_nonreceipt_of_needed_care",
+        "scope": "已识别指标主题为因费用未获得所需照护，与延迟指标不是同一端点。不从不可达的页面补写人群分母或调查时序。"
+      }
+    },
+    {
+      "id": "ONS_AVOIDABLE_MORTALITY_2023",
+      "requested_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/bulletins/avoidablemortalityinenglandandwales/2023",
+      "retrieved_utc": "2026-12-10T21:24:26.123430+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/bulletins/avoidablemortalityinenglandandwales/2023",
+      "bytes": 85972,
+      "sha256": "117def8a03717d3b3529f348a3126dd4a29f598bda0d2fe673933198033b46df",
+      "content_type": "text/html;charset=utf-8",
+      "used": true,
+      "locator": "ONS 规范定义及 2023 年度公报",
+      "observed": {
+        "edition": "2023",
+        "bulletin_issued": "2025-04-28",
+        "role": "population_indicator_by_avoidable_cause_definition",
+        "scope": "依据规范对死因划分可预防或可治疗类别，并报告人群率。政策用途可以关联医疗绩效，但报告的统计计数不能证明已与实际服务暴露配对或估计服务效果。"
+      }
+    },
+    {
+      "id": "ONS_MORTALITY_2023_CATALOGUE",
+      "requested_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregistrationsummarytablesenglandandwalesreferencetables",
+      "retrieved_utc": "2026-12-10T21:24:26.123953+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际阻塞及改查来源",
+      "observed": {
+        "scope": "候选目录路径返回 404。通过原 2023 公报正文重新定位到实际 edition。"
+      }
+    },
+    {
+      "id": "NCHS_DELAYED_CARE_DOI_OWNER",
+      "requested_url": "https://nchsdata.cdc.gov/dqs/dashboard?topic=delayed-getting-medical-care-due-to-cost-among-adults&topic_id=110210&subtopic=&group=&subgroup=&range=&estimate=&subtopic_id=610010",
+      "retrieved_utc": "2026-12-10T21:25:07.096312+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际阻塞及改查来源",
+      "observed": {
+        "scope": "DQS 期刊登记所指向的当前公开终端返回 404；仍可从注册题录区分指标身份，未核导出。"
+      }
+    },
+    {
+      "id": "NCHS_UNMET_CARE_DOI_OWNER",
+      "requested_url": "https://nchsdata.cdc.gov/dqs/dashboard?topic=did-not-get-needed-medical-care-due-to-cost&topic_id=110240&subtopic=&group=&subgroup=&range=&estimate=&subtopic_id=610010",
+      "retrieved_utc": "2026-12-10T21:25:07.097033+00:00",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "used": false,
+      "locator": "实际阻塞及改查来源",
+      "observed": {
+        "scope": "DQS 注册所指向的公开终端返回 404；仍可从 DOI 题录区别未获照护端点，未核导出。"
+      }
+    },
+    {
+      "id": "NCHS_FAMILY_ACCESS_2013_2018_PUBLISHER",
+      "requested_url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6923a4.htm",
+      "retrieved_utc": "2026-12-10T21:25:45.392262+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6923a4.htm",
+      "bytes": 85404,
+      "sha256": "9e2f167685349a53f17ce906768b42551ad90f41efaa175ca3bd20dfd63e61ed",
+      "content_type": "text/html",
+      "used": true,
+      "locator": "CDC 固定 QuickStats 出版版及 NHIS 家庭组件脚注",
+      "observed": {
+        "doi": "10.15585/mmwr.mm6923a4",
+        "issued": "2020-06-12",
+        "observed_survey_years": [
+          2013,
+          2018
+        ],
+        "unit": "family_respondent_report_about_any_family_member",
+        "scope": "固定调查汇总。分母为家庭层面，调查询问家庭是否有人因无法负担费用而未获得所需医疗；不从家庭比例推个人结果、服务事件数或医院结局。"
+      }
+    },
+    {
+      "id": "NCHS_FAMILY_ACCESS_2013_2018_DOI",
+      "requested_url": "https://api.crossref.org/works/10.15585/mmwr.mm6923a4",
+      "retrieved_utc": "2026-12-10T21:25:45.392861+00:00",
+      "http_status": 200,
+      "effective_url": "https://api.crossref.org/works/10.15585/mmwr.mm6923a4",
+      "bytes": 1672,
+      "sha256": "6aa19b9f362b764bff3f9fe21cf92567121d7d2cd56f0b93016a719feb5fbe0e",
+      "content_type": "application/json",
+      "used": true,
+      "locator": "Crossref 期刊正式 DOI 年份与标题",
+      "observed": {
+        "doi": "10.15585/mmwr.mm6923a4",
+        "type": "journal-article",
+        "scope": "此 DOI 绑定公开家庭调查摘要，区别各人调查记录和后续数据库主题。"
+      }
+    },
+    {
+      "id": "ONS_2023_DEATHS_EDITION",
+      "requested_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023",
+      "retrieved_utc": "2026-12-10T21:25:45.393374+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsregisteredinenglandandwalesseriesdrreferencetables/2023",
+      "bytes": 33205,
+      "sha256": "6615efe428246d8386d40e53d58675ec66ffbef4d9596c548631b76aeb21d3aa",
+      "content_type": "text/html;charset=utf-8",
+      "used": true,
+      "locator": "ONS 2023 Edition 发布题录与页面显示的 Release date",
+      "observed": {
+        "edition": "2023",
+        "edition_page_displayed_release_date": "2026-09-25",
+        "file_downloaded": false,
+        "scope": "指定版次的目录可访问。页面日期与 2024 年公报首发分开，未验证文件修订时间或摘要更新。"
+      }
+    },
+    {
+      "id": "ONS_2023_AVOIDABLE_EDITION",
+      "requested_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityinenglandandwalessupplementarydatatables/2023",
+      "retrieved_utc": "2026-12-10T21:25:45.393930+00:00",
+      "http_status": 200,
+      "effective_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityinenglandandwalessupplementarydatatables/2023",
+      "bytes": 33072,
+      "sha256": "fadee8c79661ff56760d8158ccf8816d770b94646a879cab78f36ffcf7e9c0a2",
+      "content_type": "text/html;charset=utf-8",
+      "used": true,
+      "locator": "ONS 官方补充数据 2023 Edition 目录",
+      "observed": {
+        "edition": "2023",
+        "edition_page_displayed_release_date": "2025-04-28",
+        "file_downloaded": false,
+        "scope": "可定位当期补充表的独立目录；明确列年龄标准化可避免及子类指标，未读取任何明细。"
+      }
+    }
+  ]
+}

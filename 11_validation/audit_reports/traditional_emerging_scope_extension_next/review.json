@@ -1,0 +1,79 @@
+{
+  "baseline": "9d5ff69bb835a343acfa7d506a5ed16bd2fafc14",
+  "taxonomy_version": "m1-draft.1",
+  "task": "14.02",
+  "status": "partial_scoped_coverage_extension",
+  "g2": "open",
+  "official_version": "ANZSRC 2020 / 2025-10-24",
+  "authority_receipt": "authority_receipt.json",
+  "authority_registry_pointer": "/evidence/1",
+  "source_column_policy": "Table 3 supplies field titles and codes. Table 4 supplies group descriptions and exclusions. An absent independent field definition stays unknown.",
+  "scope_rule": "先核正式科目代码和父组限制，再区分节点可容纳、缺专项检索入口、缺准确权威引用和树的科学覆盖缺口。只有已定位研究主要交付才能支持后续科学判断。",
+  "entries": [
+    {
+      "id": "BEVERAGE-SENSORY-CHEMISTRY",
+      "code": "300601",
+      "label": "Beverage chemistry and beverage sensory science",
+      "group": "3006",
+      "source_cells": {"code":"Table 3!C69","label":"Table 3!D69","group_definition":"Table 4!D16","group_exclusions":"Table 4!E16"},
+      "companion_cells": ["Table 3!C70", "Table 3!D70"],
+      "phase01_node_line": 59,
+      "phase01_edge_line": 58,
+      "specialty_name_fragments": ["饮料", "beverage"],
+      "a_scoped_neighbors": ["A14.01.01","A14.01.02"],
+      "e_scoped_neighbors": ["E04.06.01.01","E04.06.01.02"],
+      "coverage_finding": "covered_by_broad_topics_without_dedicated_discovery_entry",
+      "phase01_added_value": "原表把饮料与食品化学及感官分别列入相邻科目；现行 A/E 各有按交付区分的成分和感官入口，节点名称或别名无饮料专项。发现两处可导航的局部入口及缺精确引用，未证明应新增分类节点。",
+      "constraints": "按化学组成与食品感官实际交付分别发现；医学或人群营养归其原范围。已定位的 300601 科目名不能将饮料这一对象整体交叉映射到两个项目节点。",
+      "candidate_followup": "先验证定点研究案例再考虑限定用途的相关参见或检索词。"
+    },
+    {
+      "id": "FOOD-SUSTAINABILITY",
+      "code": "300606",
+      "label": "Food sustainability",
+      "group": "3006",
+      "source_cells": {"code":"Table 3!C74","label":"Table 3!D74","group_definition":"Table 4!D16","group_exclusions":"Table 4!E16"},
+      "phase01_node_line": 64,
+      "phase01_edge_line": 63,
+      "specialty_name_fragments": ["食品可持续", "食物可持续", "可持续食品", "food sustainability", "sustainable food"],
+      "a_scoped_neighbors": ["A14.03.03","A08.04.03"],
+      "e_scoped_neighbors": ["E04.06.03.03","E04.05.02"],
+      "coverage_finding": "dedicated_entry_missing_scope_unresolved",
+      "phase01_added_value": "300606 位于食品科学，不在农业管理组。A/E 名称或别名未见对应专项入口。食品包装、储藏与农业系统节点只能解释各自已证的局部结果，无法给出全链条食品主题覆盖。",
+      "constraints": "只有包装或生产系统题录分别按实际交付复核。需确证食品对象、覆盖阶段和主要科学交付后才能审确定事项。标准父组排除一般人群营养。",
+      "candidate_followup": "建立跨领域缺口并复核真实固定研究发行。保持现有两轨节点，无自动新增或放置。"
+    },
+    {
+      "id": "AGRICULTURAL-SYSTEMS-MODELLING",
+      "code": "300207",
+      "label": "Agricultural systems analysis and modelling",
+      "group": "3002",
+      "source_cells": {"code":"Table 3!C31","label":"Table 3!D31","group_definition":"Table 4!D12","group_exclusions":"Table 4!E12"},
+      "phase01_node_line": 21,
+      "phase01_edge_line": 20,
+      "a_scoped_neighbors": ["A08.04.03","A10.03"],
+      "e_scoped_neighbors": ["E04.05.02","E06.02.02"],
+      "existing_neighbor_authorities": [{"node_id":"A08.04.03","endpoint":"ANZSRC-FOR:3004"},{"node_id":"E04.05.02","endpoint":"ANZSRC-FOR:3004"}],
+      "coverage_finding": "agricultural_topic_covered_method_boundary_pending",
+      "phase01_added_value": "最接近的 A08.04.03 与 E04.05.02 已有生产系统科学入口，其节点现存 ANZSRC 家族引用是 3004。原表把农业系统分析和建模放在 3002，不足以将两个候选节点收束为通用建模或为两侧认定相同覆盖。",
+      "constraints": "农业管理或生产的科学结果与通用模型性能按主要交付区分。3002 排除自然环境公园管理、土壤科学和农业用水管理的专门分类；这些相邻主题不可因农业系统字样直接判入 300207。",
+      "candidate_followup": "先比较可定位农业结果与方法评估，确认 A/E 的收录差异后再判断相关引用。"
+    }
+  ],
+  "role_examples": [
+    {"id":"P01","entry":"300601","primary_output":"beverage_composition","expected":"bounded_broad_topic"},
+    {"id":"P02","entry":"300601","primary_output":"beverage_sensory","expected":"bounded_broad_topic"},
+    {"id":"P03","entry":"300601","primary_output":"population_nutrition","expected":"neighbor"},
+    {"id":"P04","entry":"300606","primary_output":"food_chain_scope_unspecified","expected":"scope_pending"},
+    {"id":"P05","entry":"300606","primary_output":"packaging_only","expected":"neighbor"},
+    {"id":"P06","entry":"300606","primary_output":"primary_production_only","expected":"neighbor"},
+    {"id":"P07","entry":"300207","primary_output":"farm_system_outcome","expected":"bounded_broad_topic"},
+    {"id":"P08","entry":"300207","primary_output":"generic_model_performance","expected":"neighbor"},
+    {"id":"P09","entry":"300207","primary_output":"agricultural_water_management","expected":"excluded_at_source_group"}
+  ],
+  "limitations": [
+    "本轮只核定点的专业分类与项目入口，未获取真实科学资产、个人数据、实验材料或受限资料。",
+    "Phase 01 已保存这些标准代码，本轮新成果是对照现行 A/E 得出的覆盖级别、引用缺口和分界条件。",
+    "正式节点、真实发行核验、A/E 映射、14.02 全面验收及 G2 均保留待办或开放。"
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "task": "07.03",
+  "fixed_commit": "ba6d353547d67dd23fc73e53667c8ff580265b0b",
+  "recommendation": "partial",
+  "g2": "open",
+  "field_mapping_counts": {
+    "context": 2,
+    "exact": 2,
+    "partial": 9
+  },
+  "standard_and_field_evidence": [
+    {
+      "id": "DWC-01",
+      "standard": "darwin-core",
+      "match": "partial",
+      "external_field": "eventID / samplingEffort / samplingProtocol",
+      "external_obligation": "由交换剖面决定",
+      "local_targets": [
+        {
+          "record": "scientific_entity",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/scientific_entity.schema.json",
+          "pointer": "/properties/identifiers/items",
+          "$ref": "dataset.schema.json#/$defs/identifier"
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/sampling_frame",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/protocols",
+          "type": "array",
+          "minItems": 1,
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/19/field_definitions/0",
+          "evidence_id": "dwcl",
+          "official_url": "https://dwc.tdwg.org/list/",
+          "locator": "dwc:eventID, dwc:samplingEffort, dwc:samplingProtocol",
+          "archived_response_sha256": "e9a88fa529742125a96ca3959158a0c296a25182225d5cf3821e9249d282668b"
+        }
+      ]
+    },
+    {
+      "id": "DWC-02",
+      "standard": "darwin-core",
+      "match": "partial",
+      "external_field": "occurrenceID / occurrenceStatus",
+      "external_obligation": "词条推荐 detected/notDetected",
+      "local_targets": [
+        {
+          "record": "relationship",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/relationship.schema.json",
+          "pointer": "/properties/context/properties/occurrence_status",
+          "type": "string",
+          "enum": [
+            "detected",
+            "not_detected"
+          ],
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "relationship",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/relationship.schema.json",
+          "pointer": "/properties/context/properties/sampling_event_id",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/19/field_definitions/1",
+          "evidence_id": "dwcl",
+          "official_url": "https://dwc.tdwg.org/list/",
+          "locator": "dwc:occurrenceStatus term definition and notes",
+          "archived_response_sha256": "e9a88fa529742125a96ca3959158a0c296a25182225d5cf3821e9249d282668b"
+        },
+        {
+          "receipt_path": "01_research/phase_07a/evidence/source_index.json",
+          "source_id": "dwcstatus",
+          "official_url": "https://dwc.tdwg.org/terms/#dwc:occurrenceStatus",
+          "archived_response_sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6"
+        }
+      ]
+    },
+    {
+      "id": "DWC-03",
+      "standard": "darwin-core",
+      "match": "partial",
+      "external_field": "taxonID / scientificName",
+      "external_obligation": "由交换剖面决定",
+      "local_targets": [
+        {
+          "record": "scientific_entity",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/scientific_entity.schema.json",
+          "pointer": "/properties/identifiers/items",
+          "$ref": "dataset.schema.json#/$defs/identifier"
+        },
+        {
+          "record": "scientific_entity",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/scientific_entity.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/scientific_entity.schema.json",
+          "pointer": "/properties/label",
+          "type": "string",
+          "declared_required_in_immediate_object": true
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/19/field_definitions/2",
+          "evidence_id": "dwcl",
+          "official_url": "https://dwc.tdwg.org/list/",
+          "locator": "dwc:taxonID, dwc:scientificName",
+          "archived_response_sha256": "e9a88fa529742125a96ca3959158a0c296a25182225d5cf3821e9249d282668b"
+        }
+      ]
+    },
+    {
+      "id": "EML-01",
+      "standard": "eml",
+      "match": "partial",
+      "external_field": "eml/@packageId and @system",
+      "external_obligation": "XSD required",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/source/properties/record_key",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/20/field_definitions/0",
+          "evidence_id": "emlrootpin",
+          "official_url": "https://raw.githubusercontent.com/NCEAS/eml/RELEASE_EML_2_2_0/xsd/eml.xsd",
+          "locator": "eml global element attributes",
+          "archived_response_sha256": "031c5652982cca98b203eae3311739dd531c636cb3fa8eb6e17cb85176d1f004"
+        }
+      ]
+    },
+    {
+      "id": "EML-02",
+      "standard": "eml",
+      "match": "partial",
+      "external_field": "dataset/title / creator",
+      "external_obligation": "按 resource 基类 XSD",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/title",
+          "type": "string",
+          "declared_required_in_immediate_object": true
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/agents/items/properties/role",
+          "type": "string",
+          "enum": [
+            "creator",
+            "contributor",
+            "publisher",
+            "custodian",
+            "funder"
+          ],
+          "declared_required_in_immediate_object": true
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/20/field_definitions/1",
+          "evidence_id": "emlds",
+          "official_url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+          "locator": "Dataset inherits ResourceBase group",
+          "archived_response_sha256": "1185d00a58be190326e1cbb6d3df65538b757564d1fcfe3c899c287ab4bfc7b4"
+        }
+      ]
+    },
+    {
+      "id": "EML-03",
+      "standard": "eml",
+      "match": "partial",
+      "external_field": "coverage / methods",
+      "external_obligation": "XSD 按模块",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/spatial_scope",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/temporal_scope",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "provenance",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/provenance.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/provenance.schema.json",
+          "pointer": "/properties/method",
+          "type": "string",
+          "declared_required_in_immediate_object": true
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/20/field_definitions/2",
+          "evidence_id": "emlds",
+          "official_url": "https://eml.ecoinformatics.org/schema/eml-dataset_xsd.html",
+          "locator": "Dataset model methods and coverage",
+          "archived_response_sha256": "1185d00a58be190326e1cbb6d3df65538b757564d1fcfe3c899c287ab4bfc7b4"
+        }
+      ]
+    },
+    {
+      "id": "FHIR-01",
+      "standard": "hl7-fhir-r4",
+      "match": "context",
+      "external_field": "Observation.value[x] / Observation.dataAbsentReason",
+      "external_obligation": "字段定义已定位，基数或条件未在留存摘录单独核到",
+      "local_targets": [
+        {
+          "record": "relationship",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/relationship.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/relationship.schema.json",
+          "pointer": "/properties/context/properties/measurement",
+          "$ref": "dataset.schema.json#/$defs/quantity",
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/observation_unit",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_05/specialist_batch2/evidence_receipts.json",
+          "anchor_pointer": "/anchors/2",
+          "official_url": "https://hl7.org/fhir/R4/observation-definitions.html",
+          "locator": "#Observation.value_x_",
+          "archived_response_sha256": "ce8a3dfc1f0c821a688ffc762abeaa7276af3a5442a115fd0bcf9ba12b41f796"
+        },
+        {
+          "receipt_path": "01_research/phase_05/specialist_batch2/evidence_receipts.json",
+          "anchor_pointer": "/anchors/4",
+          "official_url": "https://hl7.org/fhir/R4/observation-definitions.html",
+          "locator": "#Observation.dataAbsentReason",
+          "archived_response_sha256": "ce8a3dfc1f0c821a688ffc762abeaa7276af3a5442a115fd0bcf9ba12b41f796"
+        }
+      ]
+    },
+    {
+      "id": "FHIR-02",
+      "standard": "hl7-fhir-r4",
+      "match": "context",
+      "external_field": "DiagnosticReport.result / Encounter.period",
+      "external_obligation": "字段定义已定位，基数或条件未在留存摘录单独核到",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/research_context/properties/temporal_scope",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/version/properties/release_date",
+          "type": "string",
+          "format": "date",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_05/specialist_batch2/evidence_receipts.json",
+          "anchor_pointer": "/anchors/13",
+          "official_url": "https://hl7.org/fhir/R4/diagnosticreport-definitions.html",
+          "locator": "#DiagnosticReport.result",
+          "archived_response_sha256": "93b3cd5019602a07f30b62ed81bccdffeffdba63ba90444021cab49cbb7dbea8"
+        },
+        {
+          "receipt_path": "01_research/phase_05/specialist_batch2/evidence_receipts.json",
+          "anchor_pointer": "/anchors/21",
+          "official_url": "https://hl7.org/fhir/R4/encounter-definitions.html",
+          "locator": "#Encounter.period",
+          "archived_response_sha256": "26d9039e3dd523c47679e3d87b67ae20f41d675528b592cc5b91c23193523c34"
+        }
+      ]
+    },
+    {
+      "id": "DC-01",
+      "standard": "datacite",
+      "match": "partial",
+      "external_field": "Identifier",
+      "external_obligation": "1 Mandatory",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/identifiers/items",
+          "$ref": "#/$defs/identifier"
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/1/field_definitions/0",
+          "evidence_id": "dcx",
+          "official_url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+          "locator": "resource/identifier",
+          "archived_response_sha256": "be878f9afddeb677ec4cd274233de0c328246748305d9f58ee78352714412522"
+        }
+      ]
+    },
+    {
+      "id": "DC-02",
+      "standard": "datacite",
+      "match": "exact",
+      "external_field": "PublicationYear",
+      "external_obligation": "1 Mandatory",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/version/properties/publication_year",
+          "type": "integer",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/1/field_definitions/4",
+          "evidence_id": "dcx",
+          "official_url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+          "locator": "resource/publicationYear",
+          "archived_response_sha256": "be878f9afddeb677ec4cd274233de0c328246748305d9f58ee78352714412522"
+        }
+      ]
+    },
+    {
+      "id": "DC-03",
+      "standard": "datacite",
+      "match": "exact",
+      "external_field": "Version",
+      "external_obligation": "0..1 Optional",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/version/properties/label",
+          "type": "string",
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/1/field_definitions/6",
+          "evidence_id": "dcx",
+          "official_url": "https://schema.datacite.org/meta/kernel-4.7/metadata.xsd",
+          "locator": "resource/version",
+          "archived_response_sha256": "be878f9afddeb677ec4cd274233de0c328246748305d9f58ee78352714412522"
+        }
+      ]
+    },
+    {
+      "id": "DCAT-01",
+      "standard": "dcat",
+      "match": "partial",
+      "external_field": "dcat:distribution / dcat:accessURL",
+      "external_obligation": "应用剖面决定",
+      "local_targets": [
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/distributions/items/properties/url",
+          "type": "string",
+          "format": "uri",
+          "declared_required_in_immediate_object": true
+        },
+        {
+          "record": "dataset",
+          "schema_path": "01_research/phase_07a/m1/dataset.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.2.0-m1/dataset.schema.json",
+          "pointer": "/properties/distributions/items/properties/kind",
+          "type": "string",
+          "enum": [
+            "landing_page",
+            "download",
+            "api",
+            "stream",
+            "controlled_request",
+            "archive_bundle"
+          ],
+          "declared_required_in_immediate_object": true
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/2/field_definitions/1",
+          "evidence_id": "dcat",
+          "official_url": "https://www.w3.org/TR/vocab-dcat-3/",
+          "locator": "§6 Distribution: access URL",
+          "archived_response_sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb"
+        }
+      ]
+    },
+    {
+      "id": "DCAT-02",
+      "standard": "dcat",
+      "match": "partial",
+      "external_field": "dct:license / dct:accessRights",
+      "external_obligation": "应用剖面决定",
+      "local_targets": [
+        {
+          "record": "access_policy",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/access_policy.schema.json",
+          "pointer": "/properties/licenses/items",
+          "type": "object"
+        },
+        {
+          "record": "access_policy",
+          "schema_path": "01_research/phase_07a/phase07a_v0.1.0/access_policy.schema.json",
+          "schema_id": "https://lifescience-ai4s.invalid/schemas/phase07a/0.1.0/access_policy.schema.json",
+          "pointer": "/properties/access_mode",
+          "type": "string",
+          "enum": [
+            "public",
+            "registered",
+            "controlled",
+            "embargoed",
+            "unavailable"
+          ],
+          "declared_required_in_immediate_object": false
+        }
+      ],
+      "references": [
+        {
+          "receipt_path": "01_research/phase_07a/phase07a_v0.1.0/metadata_standards_registry.json",
+          "field_definition_pointer": "/standards/2/field_definitions/3",
+          "evidence_id": "dcat",
+          "official_url": "https://www.w3.org/TR/vocab-dcat-3/",
+          "locator": "§6 Resource/Distribution rights",
+          "archived_response_sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb"
+        }
+      ]
+    }
+  ],
+  "synthetic_guard_tests": {
+    "same_resource_doi_and_publication_year_pass_only_tested_export_fields": true,
+    "eml_package_key_is_not_a_doi": true,
+    "concept_doi_not_used_as_fixed_release_doi": true,
+    "schema_accepts_missing_year_but_datacite_export_subset_does_not": true,
+    "local_observation_unit_description_does_not_supply_denominator": true,
+    "valid_catalogue_landing_url_not_download_or_permission": true,
+    "normalized_dwc_value_with_survey_passes_structure_only": true,
+    "missing_survey_rejects_non_detection": true,
+    "darwin_camelcase_does_not_bypass_local_enum_mapping": true
+  },
+  "public_statistics_observation_units_seen_in_registered_sources": {
+    "NHS_HES_INPATIENT_ACTIVITY_2023_24": "episodes_not_unique_patients",
+    "NHIS_FAMILY_UNMET_COST_2013_2018": "family_survey_response",
+    "ONS_AVOIDABLE_MORTALITY_2023": "classified_causes_and_population_rates"
+  },
+  "prior_offline_replays": [
+    {
+      "path": "11_validation/audit_reports/machine_dictionary_release_next/verify.py",
+      "reference": "11_validation/audit_reports/machine_dictionary_release_next/verification.json",
+      "stdout_sha256": "64ce288e3e2de46dac205b9a2efb5a476823f4dd23324b2eb489ee15713403d5",
+      "matched": true
+    },
+    {
+      "path": "02_taxonomy/science_review/g2_batch35/verify.py",
+      "reference": "02_taxonomy/science_review/g2_batch35/verification.json",
+      "stdout_sha256": "0b216e3569e42d90d10500d0829c1e1c52ec8dc5ca781c6aa49503f295100466",
+      "matched": true
+    }
+  ],
+  "local_candidate_input_sha256": {
+    "dataset": "7c9716d816c2f9b636513576a6690e065b96811b0bec6f646c7587d3a4bc7b85",
+    "access_policy": "ed69129c9aa46e6174fa8b791f6f5e3171368007f37d1205f0c79eaa00874766",
+    "relationship": "ba622873a9aa15246bf21b29375f5bc182d07f4280633a6a04263b868f386c13",
+    "scientific_entity": "351708b8d70592a911e2bb7f3f335bde4c6052562597ec1c8720de9906ef16d1",
+    "provenance": "dccf55f7a75bcbc9a5724d328d1a72f0f55e4340cb9a7d847686bcb6c87f7e7d"
+  },
+  "full_professional_exports_validated": 0,
+  "source_files_refetched": 0,
+  "data_payloads_read": 0
+}

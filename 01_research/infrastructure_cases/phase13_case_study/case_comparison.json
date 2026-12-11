@@ -1,0 +1,486 @@
+{
+  "task": "13.01",
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "scope": "Comparative case study based on selected official institutional documents.",
+  "no_runtime_claim": true,
+  "no_repository_selection": true,
+  "gates": {
+    "G2": "open",
+    "G3": "open"
+  },
+  "dimensions": {
+    "identity": "持久标识及粒度",
+    "version": "正式版本及变更追踪",
+    "redistribution_rights": "再分发权及对象许可",
+    "discovery": "发现与检索",
+    "access": "访问状态和审批",
+    "preservation": "保存、撤回和恢复",
+    "interoperability": "互操作和元数据",
+    "operating_boundary": "治理责任和运行核验边界"
+  },
+  "cases": {
+    "CN-SCIDB": {
+      "region": "China",
+      "name": "科学数据银行 ScienceDB",
+      "model": "通用科学仓储与出版",
+      "independent_assessments": [],
+      "dimensions": {
+        "identity": {
+          "evidence_state": "documented",
+          "observation_zh": "建设方介绍出版资源唯一标识。组件说明明确识别 DOI 与 CSTR 两种标识。",
+          "evidence_refs": [
+            "SCIDB-INTRO#identity",
+            "SCIDB-WIDGETS#identifier_types"
+          ],
+          "unverified_zh": "未核对具体对象的解析链、互相对应关系与全量覆盖。",
+          "operation_tested": false
+        },
+        "version": {
+          "evidence_state": "partially_documented",
+          "observation_zh": "平台列出数据更新可追溯。",
+          "evidence_refs": [
+            "SCIDB-INTRO#versions"
+          ],
+          "unverified_zh": "公开取得的出版流程页只有导航壳；变化级别、旧发行可获取性与新标识触发条件未核验。",
+          "operation_tested": false
+        },
+        "redistribution_rights": {
+          "evidence_state": "documented",
+          "observation_zh": "再使用与再分发按对应数据许可判断。",
+          "evidence_refs": [
+            "SCIDB-TERMS#reuse"
+          ],
+          "unverified_zh": "个别数据权利及自动加工用途未核验。",
+          "operation_tested": false
+        },
+        "discovery": {
+          "evidence_state": "documented",
+          "observation_zh": "公布出版数据可发现，并提供免注册浏览说明。",
+          "evidence_refs": [
+            "SCIDB-INTRO#discovery",
+            "SCIDB-TERMS#registration"
+          ],
+          "unverified_zh": "未测实际查询、覆盖率和结果质量。",
+          "operation_tested": false
+        },
+        "access": {
+          "evidence_state": "documented",
+          "observation_zh": "公开浏览可免注册，部分服务需要注册。",
+          "evidence_refs": [
+            "SCIDB-TERMS#registration"
+          ],
+          "unverified_zh": "没有登录或测试个人权限、特定数据的下载条件和服务可用率。",
+          "operation_tested": false
+        },
+        "preservation": {
+          "evidence_state": "partially_documented",
+          "observation_zh": "声明提供长期保存服务。",
+          "evidence_refs": [
+            "SCIDB-INTRO#preservation"
+          ],
+          "unverified_zh": "未取得用于本次判断的保留期、恢复演练及独立审计证据。",
+          "operation_tested": false
+        },
+        "interoperability": {
+          "evidence_state": "documented",
+          "observation_zh": "服务条款说明 OAI-PMH 元数据服务。",
+          "evidence_refs": [
+            "SCIDB-TERMS#harvest"
+          ],
+          "unverified_zh": "未请求收割接口、测试格式或取得机器可收割对象。",
+          "operation_tested": false
+        },
+        "operating_boundary": {
+          "evidence_state": "documented",
+          "observation_zh": "由中国科学院计算机网络信息中心建设维护，条款说明平台修改规则和服务限制。",
+          "evidence_refs": [
+            "SCIDB-INTRO#operator",
+            "SCIDB-TERMS#limits"
+          ],
+          "unverified_zh": "无实际服务可用率、恢复时间或对个别数据持续服务的观测。",
+          "operation_tested": false
+        }
+      }
+    },
+    "CN-GEODATA": {
+      "region": "China",
+      "name": "国家地球系统科学数据中心",
+      "model": "专题领域汇交和分平台发现",
+      "independent_assessments": [],
+      "dimensions": {
+        "identity": {
+          "evidence_state": "unverified",
+          "observation_zh": null,
+          "evidence_refs": [],
+          "unverified_zh": "核对的公开文档没有足够信息确认全中心持久标识命名空间、解析规则或对象粒度。",
+          "operation_tested": false
+        },
+        "version": {
+          "evidence_state": "partially_documented",
+          "observation_zh": "检索帮助有最新更新时间排序。",
+          "evidence_refs": [
+            "GEODATA-HELP#updated"
+          ],
+          "unverified_zh": "该证据止于更新排序。独立发行、不可变快照和旧发行访问能力待核。",
+          "operation_tested": false
+        },
+        "redistribution_rights": {
+          "evidence_state": "unverified",
+          "observation_zh": null,
+          "evidence_refs": [],
+          "unverified_zh": "核对的访问帮助只描述分发路径。对象级许可、再分发及衍生使用条款待核。",
+          "operation_tested": false
+        },
+        "discovery": {
+          "evidence_state": "documented",
+          "observation_zh": "检索支持关键词、时间范围及按数据管理方展开。中心自述按圈层、学科和区域组织。",
+          "evidence_refs": [
+            "GEODATA-HELP#facets",
+            "GEODATA-HELP#federation",
+            "GEODATA-ABOUT#zones"
+          ],
+          "unverified_zh": "未执行检索或检查数据记录，未观测范围、质量和命中。",
+          "operation_tested": false
+        },
+        "access": {
+          "evidence_state": "documented",
+          "observation_zh": "帮助区分在线下载和离线申请。",
+          "evidence_refs": [
+            "GEODATA-HELP#delivery"
+          ],
+          "unverified_zh": "未申请、下载或核实任何资格与审批条件。",
+          "operation_tested": false
+        },
+        "preservation": {
+          "evidence_state": "partially_documented",
+          "observation_zh": "中心说明领域数据汇交、收集、保藏及共享职责。",
+          "evidence_refs": [
+            "GEODATA-ABOUT#custody"
+          ],
+          "unverified_zh": "具体保留期、完整性策略、异地副本范围及恢复能力未获证。",
+          "operation_tested": false
+        },
+        "interoperability": {
+          "evidence_state": "partially_documented",
+          "observation_zh": "帮助说明按数据管理方的分平台发现。",
+          "evidence_refs": [
+            "GEODATA-HELP#federation"
+          ],
+          "unverified_zh": "公开文档不足以确认机器交换协议、元数据字段映射及协议覆盖。",
+          "operation_tested": false
+        },
+        "operating_boundary": {
+          "evidence_state": "documented",
+          "observation_zh": "中心自述依托中国科学院地理科学与资源研究所，承担领域数据汇交与保藏职责。",
+          "evidence_refs": [
+            "GEODATA-ABOUT#operator",
+            "GEODATA-ABOUT#custody"
+          ],
+          "unverified_zh": "未核对实时运行、存储规模或针对本项目的服务承诺。",
+          "operation_tested": false
+        }
+      }
+    },
+    "INT-ZENODO": {
+      "region": "outside China",
+      "name": "Zenodo",
+      "model": "跨学科仓储与版本化发布",
+      "independent_assessments": [],
+      "dimensions": {
+        "identity": {
+          "evidence_state": "documented",
+          "observation_zh": "说明预留 DOI 和沿用已经发布的 DOI 两类情境。",
+          "evidence_refs": [
+            "ZENODO-DOI#reserve",
+            "ZENODO-DOI#existing"
+          ],
+          "unverified_zh": "未核验解析或 DOI 签发，个别入库记录的身份未检查。",
+          "operation_tested": false
+        },
+        "version": {
+          "evidence_state": "documented",
+          "observation_zh": "新版本是分别记录元数据、文件和持久标识的相连记录。旧版元数据仍可修改。",
+          "evidence_refs": [
+            "ZENODO-VERSION#new",
+            "ZENODO-VERSION#edit"
+          ],
+          "unverified_zh": "未观测对外暴露全部历史元数据修订，不能据文档认定任意时间的元数据可恢复。",
+          "operation_tested": false
+        },
+        "redistribution_rights": {
+          "evidence_state": "documented",
+          "observation_zh": "数据使用和复用随存入许可。平台元数据采用 CC0，电子邮件地址例外。",
+          "evidence_refs": [
+            "ZENODO-POLICY#reuse",
+            "ZENODO-POLICY#metadata"
+          ],
+          "unverified_zh": "未确定个别文件或实际再分发条件。",
+          "operation_tested": false
+        },
+        "discovery": {
+          "evidence_state": "documented",
+          "observation_zh": "说明 OAI-PMH 元数据收割和多种标准格式。",
+          "evidence_refs": [
+            "ZENODO-POLICY#harvest",
+            "ZENODO-POLICY#formats"
+          ],
+          "unverified_zh": "未测实际搜索、收割和覆盖率。",
+          "operation_tested": false
+        },
+        "access": {
+          "evidence_state": "documented",
+          "observation_zh": "文件存在公开、关闭或禁运等访问状态。",
+          "evidence_refs": [
+            "ZENODO-POLICY#access"
+          ],
+          "unverified_zh": "未验证权限请求、审批及特定文件的可访问性。",
+          "operation_tested": false
+        },
+        "preservation": {
+          "evidence_state": "documented",
+          "observation_zh": "政策描述校验、数据撤下后的墓碑，以及可理解性或可运行性不承诺的范围。",
+          "evidence_refs": [
+            "ZENODO-POLICY#fixity",
+            "ZENODO-POLICY#tombstone",
+            "ZENODO-POLICY#limitations"
+          ],
+          "unverified_zh": "未实测校验、备份恢复和备份副本。",
+          "operation_tested": false
+        },
+        "interoperability": {
+          "evidence_state": "documented",
+          "observation_zh": "采用 OAI-PMH 并导出 MARCXML、Dublin Core 与 DataCite 元数据。",
+          "evidence_refs": [
+            "ZENODO-POLICY#formats",
+            "ZENODO-POLICY#harvest"
+          ],
+          "unverified_zh": "未验证具体发行、输出完整性或索引同步。",
+          "operation_tested": false
+        },
+        "operating_boundary": {
+          "evidence_state": "documented",
+          "observation_zh": "由 CERN 托管。基础设施说明内部元数据修订及备份策略，政策明确功能性保存边界。",
+          "evidence_refs": [
+            "ZENODO-INFRA#operator",
+            "ZENODO-INFRA#metadata_internal",
+            "ZENODO-INFRA#continuity",
+            "ZENODO-POLICY#limitations"
+          ],
+          "unverified_zh": "内部修订策略和外部可访问历史分别待运行验证。未实测恢复时间和可用率。",
+          "operation_tested": false
+        }
+      }
+    },
+    "INT-PANGAEA": {
+      "region": "outside China",
+      "name": "PANGAEA",
+      "model": "地球与环境领域策展、出版与归档",
+      "independent_assessments": [
+        "PANGAEA-CERTIFICATION#assessment_identity",
+        "PANGAEA-CERTIFICATION-PDF#period",
+        "PANGAEA-CERTIFICATION-PDF#requirements"
+      ],
+      "dimensions": {
+        "identity": {
+          "evidence_state": "documented",
+          "observation_zh": "按保存计划发布数据集通过 DataCite 分配 DOI。",
+          "evidence_refs": [
+            "PANGAEA-PRESERVATION#doi"
+          ],
+          "unverified_zh": "未实际解析或签发任何单条数据 DOI。",
+          "operation_tested": false
+        },
+        "version": {
+          "evidence_state": "documented",
+          "observation_zh": "会影响复现或科学解释的实质修订触发新 DOI；轻微编辑更正沿用原标识并记更改历史。",
+          "evidence_refs": [
+            "PANGAEA-PRESERVATION#version",
+            "PANGAEA-PRESERVATION#minor"
+          ],
+          "unverified_zh": "未实测历史发行与更改记录是否完整。",
+          "operation_tested": false
+        },
+        "redistribution_rights": {
+          "evidence_state": "documented",
+          "observation_zh": "条款说明通常以 CC0 发放元数据、以 CC BY 发放数据，个别例外另协议。",
+          "evidence_refs": [
+            "PANGAEA-TERMS#rights",
+            "PANGAEA-TERMS#exception"
+          ],
+          "unverified_zh": "未核对特定对象实际许可、例外及目的。",
+          "operation_tested": false
+        },
+        "discovery": {
+          "evidence_state": "documented",
+          "observation_zh": "条款描述开放发现门户，按元数据全文与分面检索。",
+          "evidence_refs": [
+            "PANGAEA-TERMS#discovery"
+          ],
+          "unverified_zh": "未实测查全、查准及查询可用性。",
+          "operation_tested": false
+        },
+        "access": {
+          "evidence_state": "documented",
+          "observation_zh": "条款允许数据设禁运等访问限制，元数据可查询。",
+          "evidence_refs": [
+            "PANGAEA-TERMS#access",
+            "PANGAEA-TERMS#discovery"
+          ],
+          "unverified_zh": "未核对被限制对象、状态变化和下载。",
+          "operation_tested": false
+        },
+        "preservation": {
+          "evidence_state": "documented",
+          "observation_zh": "机构保存计划声明停运后至少十年；异地副本覆盖元数据与表状出版物，扩展覆盖二进制文件仍在开发。",
+          "evidence_refs": [
+            "PANGAEA-PRESERVATION#custody",
+            "PANGAEA-PRESERVATION#replica",
+            "PANGAEA-PRESERVATION#binary_scope"
+          ],
+          "unverified_zh": "未实测当前异地副本完整性、恢复时间或逐数据字节。",
+          "operation_tested": false
+        },
+        "interoperability": {
+          "evidence_state": "documented",
+          "observation_zh": "服务文档说明 OAI-PMH 和 Schema.org/Dataset 元数据。",
+          "evidence_refs": [
+            "PANGAEA-SERVICES#harvest",
+            "PANGAEA-SERVICES#schema"
+          ],
+          "unverified_zh": "未执行收割、服务兼容和字段覆盖验收。",
+          "operation_tested": false
+        },
+        "operating_boundary": {
+          "evidence_state": "documented",
+          "observation_zh": "以带地理坐标的地球与环境数据为归档及发布对象，有独立机构保存库评估文件。",
+          "evidence_refs": [
+            "PANGAEA-ABOUT#purpose",
+            "PANGAEA-CERTIFICATION-PDF#review"
+          ],
+          "unverified_zh": "评估文件证明评估及其有效期。服务可用率、个别设施和逐资产治理仍未独立实测。",
+          "operation_tested": false
+        }
+      }
+    }
+  },
+  "architecture_inputs": {
+    "ARCH-01": {
+      "target_tasks": [
+        "13.04",
+        "13.05",
+        "13.14"
+      ],
+      "scope": "身份和版本",
+      "input_zh": "内部稳定资产 ID、发行 ID、组件 ID 分设；保留来源命名空间与外部标识指向层级。显示新发行、同标识更正和观测到的元数据快照。",
+      "cases": [
+        "CN-SCIDB",
+        "INT-ZENODO",
+        "INT-PANGAEA"
+      ],
+      "evidence_refs": [
+        "SCIDB-WIDGETS#identifier_types",
+        "ZENODO-VERSION#new",
+        "PANGAEA-PRESERVATION#minor",
+        "DATACITE-VERSION#family"
+      ],
+      "synthetic_rule": "identity_requires_exact_edition",
+      "open_zh": "来源版本或权威关联不足时标记待证，保留原始标识。"
+    },
+    "ARCH-02": {
+      "target_tasks": [
+        "13.04",
+        "13.05",
+        "13.08",
+        "13.12"
+      ],
+      "scope": "发现、访问和权利",
+      "input_zh": "分别保留元数据可见、组件访问、再分发和用途授权。访问路径按发行、组件、期限及对象记录。",
+      "cases": [
+        "CN-GEODATA",
+        "CN-SCIDB",
+        "INT-ZENODO",
+        "INT-PANGAEA"
+      ],
+      "evidence_refs": [
+        "GEODATA-HELP#delivery",
+        "SCIDB-TERMS#reuse",
+        "ZENODO-POLICY#access",
+        "PANGAEA-TERMS#exception",
+        "CN-STATE-RULE#access",
+        "DCAT3#access"
+      ],
+      "synthetic_rule": "discovery_never_implies_redistribution",
+      "open_zh": "具体权利与跨场景适用条件须单独审查。"
+    },
+    "ARCH-03": {
+      "target_tasks": [
+        "13.04",
+        "13.09",
+        "13.10",
+        "13.11",
+        "13.12"
+      ],
+      "scope": "A/E 双轨发现",
+      "input_zh": "共享内部资产索引和证据；查询分面使用分类体系、版本和节点状态。A/E 路径分别储存，来源主题以具名词表和关系类型相连。",
+      "cases": [
+        "CN-GEODATA",
+        "CN-SCIDB",
+        "INT-PANGAEA"
+      ],
+      "evidence_refs": [
+        "GEODATA-ABOUT#zones",
+        "SCIDB-INTRO#discovery",
+        "PANGAEA-TERMS#discovery"
+      ],
+      "synthetic_rule": "independent_ae_paths",
+      "open_zh": "叶节点语义映射与正式注册表按 G2 的独立证据确认。"
+    },
+    "ARCH-04": {
+      "target_tasks": [
+        "13.05",
+        "13.13",
+        "13.14"
+      ],
+      "scope": "保存、撤回和连续性",
+      "input_zh": "按组件记录字节固定性、保存位置、保留范围、墓碑和恢复核验，区分元数据、表和其他物件。长期保存责任与实际复验记录分列。",
+      "cases": [
+        "CN-GEODATA",
+        "INT-ZENODO",
+        "INT-PANGAEA"
+      ],
+      "evidence_refs": [
+        "GEODATA-ABOUT#custody",
+        "ZENODO-POLICY#tombstone",
+        "PANGAEA-PRESERVATION#replica",
+        "PANGAEA-PRESERVATION#binary_scope",
+        "CN-STATE-RULE#continuity"
+      ],
+      "synthetic_rule": "component_preservation_scope",
+      "open_zh": "按实际合法保管副本和具体恢复证据判断生产承诺。"
+    },
+    "ARCH-05": {
+      "target_tasks": [
+        "13.04",
+        "13.06",
+        "13.09",
+        "13.14"
+      ],
+      "scope": "互操作与运行边界",
+      "input_zh": "建立只读元数据映射适配，保留来源格式和变换版本。分别登记 Dataset、Distribution、DataService 及来源声明、外部评估和项目实测。",
+      "cases": [
+        "CN-SCIDB",
+        "INT-ZENODO",
+        "INT-PANGAEA"
+      ],
+      "evidence_refs": [
+        "SCIDB-TERMS#harvest",
+        "ZENODO-POLICY#formats",
+        "PANGAEA-SERVICES#schema",
+        "PANGAEA-CERTIFICATION-PDF#review",
+        "DCAT3#distribution"
+      ],
+      "synthetic_rule": "documentary_evidence_never_implies_runtime",
+      "open_zh": "收割范围、速率、稳定性和跨规范转换需另行试点授权与实测。"
+    }
+  }
+}

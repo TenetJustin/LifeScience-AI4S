@@ -1,0 +1,525 @@
+{
+  "CARD-13-01": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/?query=relatedIdentifiers.relatedIdentifier%3A10.5281%2Fzenodo.3890034&page%5Bsize%5D=12",
+    "retrieved_at": "2026-12-11T01:36:19+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/?query=relatedIdentifiers.relatedIdentifier%3A10.5281%2Fzenodo.3890034&page%5Bsize%5D=12",
+    "bytes": 43738,
+    "sha256": "8f756fa1950ce890805121483cd314db3077af572189fb388d874af2f3414e8d",
+    "matches_reported": 8,
+    "retained_exact_software_results": [
+      {
+        "doi": "10.5281/zenodo.20871241",
+        "related": [
+          {
+            "relationType": "IsDerivedFrom",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.5281/zenodo.3890034",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifier": "https://github.com/msucompbiolab/heArt",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.20871242",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.24987600",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24987600",
+        "related": [
+          {
+            "relationType": "IsDerivedFrom",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.5281/zenodo.3890034",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifier": "https://github.com/msucompbiolab/heArt",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.20871241",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20871242",
+        "related": [
+          {
+            "relationType": "IsDerivedFrom",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.5281/zenodo.3890034",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.20871241",
+            "relatedIdentifierType": "DOI"
+          }
+        ]
+      }
+    ]
+  },
+  "CARD-13-02": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/3890034",
+    "retrieved_at": "2026-12-11T01:36:19+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/3890034",
+    "bytes": 15609,
+    "sha256": "8a93b530024db9fee5d54e88170feab61c52894159dedf31b1b526420739f397",
+    "doi": "10.5281/zenodo.3890034",
+    "concept_doi": "10.5281/zenodo.3890033",
+    "record_revision": 2,
+    "repository_record_created": "2020-06-11T16:58:01.554424+00:00",
+    "declared_version": null,
+    "declared_publication_date": "2020-06-11",
+    "resource_type": "Dataset",
+    "maintainers": [
+      "Strocchi, Marina",
+      "Augustin, Christoph M.",
+      "Gsell, Matthias A. F.",
+      "Karabelas, Elias",
+      "Neic, Aurel",
+      "Gillette, Karli",
+      "Razeghi, Orod",
+      "Prassl, Anton J.",
+      "Vigmond, Edward J.",
+      "Behar, Jonathan M.",
+      "Gould, Justin S.",
+      "Sidhu, Baldeep",
+      "Rinaldi, Christopher A.",
+      "Bishop, Martin J.",
+      "Plank, Gernot",
+      "Niederer, Steven A."
+    ],
+    "license_id": "cc-by-4.0",
+    "registered_file_count": 24,
+    "selected_archives": [
+      {
+        "name": "01.tar.gz",
+        "bytes": 821333892,
+        "registered_checksum": "md5:3ff7eda87820b1af8b288af787b30a0c",
+        "content_locator": "https://zenodo.org/api/records/3890034/files/01.tar.gz/content"
+      }
+    ],
+    "states_source_geometry_separate": false,
+    "states_1_1_0_software_relationship": false
+  },
+  "CARD-13-03": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.3890034",
+    "retrieved_at": "2026-12-11T01:36:19+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.5281/zenodo.3890034",
+    "bytes": 25993,
+    "sha256": "5fd711cef7e9d670d2cbdaa3d076c87777efbaf9408c7d4c6d535c66228484b7",
+    "doi": "10.5281/zenodo.3890034",
+    "titles": [
+      {
+        "title": "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations"
+      }
+    ],
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "http://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      {
+        "rights": "Open Access",
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.3890033",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2020-06-11",
+        "dateType": "Issued"
+      }
+    ]
+  },
+  "CARD-13-04": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.3890033",
+    "retrieved_at": "2026-12-11T01:36:19+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.5281/zenodo.3890033",
+    "bytes": 25782,
+    "sha256": "579e18193f844525b98a86fdda4a257c0f36c678d6d2640433d9b5e471ccdf8f",
+    "doi": "10.5281/zenodo.3890033",
+    "titles": [
+      {
+        "title": "A Publicly Available Virtual Cohort of Four-chamber Heart Meshes for Cardiac Electro-mechanics Simulations"
+      }
+    ],
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "http://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      {
+        "rights": "Open Access",
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.3890034",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2020-06-11",
+        "dateType": "Issued"
+      }
+    ]
+  },
+  "CARD-13-05": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/3890034/versions",
+    "retrieved_at": "2026-12-11T01:36:19+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/3890034/versions",
+    "bytes": 15743,
+    "sha256": "5b17ee4198d210f68ce500d77d506d8be4c09964c82b3ed3442ebfe8813152b9",
+    "versions": [
+      {
+        "doi": "10.5281/zenodo.3890034",
+        "version": null
+      }
+    ]
+  },
+  "CARD-13-06": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/20871242",
+    "retrieved_at": "2026-12-11T01:36:20+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/20871242",
+    "bytes": 5148,
+    "sha256": "d8c988d57135a98f7c519fced38352fcb9f040ce674242fcadcb9655c2d94aba",
+    "doi": "10.5281/zenodo.20871242",
+    "concept_doi": "10.5281/zenodo.20871241",
+    "record_revision": 3,
+    "repository_record_created": "2026-09-17T20:08:56.691679+00:00",
+    "declared_version": "1.0.0",
+    "declared_publication_date": "2026-06-25",
+    "resource_type": "Software",
+    "maintainers": [
+      "Ziaei-Rad, Vahid"
+    ],
+    "license_id": "cc-by-4.0",
+    "registered_file_count": 1,
+    "selected_archives": [
+      {
+        "name": "fch-remesh.tar.gz",
+        "bytes": 68675,
+        "registered_checksum": "md5:e28b661c5c95f5adcfc88a86089d7a80",
+        "content_locator": "https://zenodo.org/api/records/20871242/files/fch-remesh.tar.gz/content"
+      }
+    ],
+    "states_source_geometry_separate": true,
+    "states_1_1_0_software_relationship": false
+  },
+  "CARD-13-07": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/24987600",
+    "retrieved_at": "2026-12-11T01:36:20+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/24987600",
+    "bytes": 6173,
+    "sha256": "b2ae515a3e85bf105871e685a7d8f52f81a85868fcf1e02c2c6d1348145cc0f0",
+    "doi": "10.5281/zenodo.24987600",
+    "concept_doi": "10.5281/zenodo.20871241",
+    "record_revision": 3,
+    "repository_record_created": "2026-12-08T23:40:22.303668+00:00",
+    "declared_version": "1.1.0",
+    "declared_publication_date": "2026-12-08",
+    "resource_type": "Software",
+    "maintainers": [
+      "Ziaei-Rad, Vahid"
+    ],
+    "license_id": "cc-by-4.0",
+    "registered_file_count": 1,
+    "selected_archives": [
+      {
+        "name": "fch-remesh.tar.gz",
+        "bytes": 73072,
+        "registered_checksum": "md5:a074183b6b552c5db146237feabb8f03",
+        "content_locator": "https://zenodo.org/api/records/24987600/files/fch-remesh.tar.gz/content"
+      }
+    ],
+    "states_source_geometry_separate": true,
+    "states_1_1_0_software_relationship": true
+  },
+  "CARD-13-08": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.20871242",
+    "retrieved_at": "2026-12-11T01:36:20+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.5281/zenodo.20871242",
+    "bytes": 8452,
+    "sha256": "a9b326ed8e3ef64501cd10fc8d0caef53f4d48af5dd2832866ff14cc692dd3ce",
+    "doi": "10.5281/zenodo.20871242",
+    "titles": [
+      {
+        "title": "Four-chamber heart mesh post-processing and rule-based fiber-generation pipeline"
+      }
+    ],
+    "types": {
+      "ris": "COMP",
+      "bibtex": "misc",
+      "citeproc": "article",
+      "schemaOrg": "SoftwareSourceCode",
+      "resourceType": "",
+      "resourceTypeGeneral": "Software"
+    },
+    "version": "1.0.0",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsDerivedFrom",
+        "relatedIdentifier": "10.5281/zenodo.3890034",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.20871241",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-06-25",
+        "dateType": "Issued"
+      }
+    ]
+  },
+  "CARD-13-09": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.24987600",
+    "retrieved_at": "2026-12-11T01:36:20+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.5281/zenodo.24987600",
+    "bytes": 10656,
+    "sha256": "bfe0c87983654fda12b7d9aaed0df61b0dd7b18e307fe5b79c1d14bd82d1ba21",
+    "doi": "10.5281/zenodo.24987600",
+    "titles": [
+      {
+        "title": "Four-chamber heart mesh post-processing and rule-based fiber-generation pipeline"
+      }
+    ],
+    "types": {
+      "ris": "COMP",
+      "bibtex": "misc",
+      "citeproc": "article",
+      "schemaOrg": "SoftwareSourceCode",
+      "resourceType": "",
+      "resourceTypeGeneral": "Software"
+    },
+    "version": "1.1.0",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsDerivedFrom",
+        "relatedIdentifier": "10.5281/zenodo.3890034",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "https://github.com/msucompbiolab/heArt",
+        "resourceTypeGeneral": "Software",
+        "relatedIdentifierType": "URL"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.20871241",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-12-08",
+        "dateType": "Issued"
+      }
+    ]
+  },
+  "CARD-13-10": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.20871241",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://api.datacite.org/dois/10.5281/zenodo.20871241",
+    "bytes": 10620,
+    "sha256": "fe77ca9aaea1803405ed4d62e38d61fcba0a2084c39a1708015fc6d3de3d69f7",
+    "doi": "10.5281/zenodo.20871241",
+    "titles": [
+      {
+        "title": "Four-chamber heart mesh post-processing and rule-based fiber-generation pipeline"
+      }
+    ],
+    "types": {
+      "ris": "COMP",
+      "bibtex": "misc",
+      "citeproc": "article",
+      "schemaOrg": "SoftwareSourceCode",
+      "resourceType": "",
+      "resourceTypeGeneral": "Software"
+    },
+    "version": "1.1.0",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsDerivedFrom",
+        "relatedIdentifier": "10.5281/zenodo.3890034",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "https://github.com/msucompbiolab/heArt",
+        "resourceTypeGeneral": "Software",
+        "relatedIdentifierType": "URL"
+      },
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.20871242",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.24987600",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-12-08",
+        "dateType": "Issued"
+      }
+    ]
+  },
+  "CARD-13-11": {
+    "method": "GET",
+    "url": "https://zenodo.org/api/records/24987600/versions",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/24987600/versions",
+    "bytes": 11460,
+    "sha256": "3abacc0b7cc3a8c93ce7ac674092472966aced7fa98496231703b8e526d3833b",
+    "versions": [
+      {
+        "doi": "10.5281/zenodo.24987600",
+        "version": "1.1.0"
+      },
+      {
+        "doi": "10.5281/zenodo.20871242",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "CARD-13-12": {
+    "method": "GET",
+    "url": "https://api.github.com/repos/msucompbiolab/heArt",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://api.github.com/repos/msucompbiolab/heArt",
+    "bytes": 5315,
+    "sha256": "ea7e3de753f4250c396a4df07b466bfdcf0ad0f707bf9258d722264821eb7b1a",
+    "repository": "https://github.com/msucompbiolab/heArt",
+    "license": "MIT",
+    "description": "Cardiac Simulator"
+  },
+  "CARD-13-13": {
+    "method": "HEAD",
+    "url": "https://zenodo.org/api/records/3890034/files/01.tar.gz/content",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/3890034/files/01.tar.gz/content",
+    "content_length": "821333892",
+    "content_type": "application/octet-stream"
+  },
+  "CARD-13-14": {
+    "method": "HEAD",
+    "url": "https://zenodo.org/api/records/20871242/files/fch-remesh.tar.gz/content",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/20871242/files/fch-remesh.tar.gz/content",
+    "content_length": "68675",
+    "content_type": "application/octet-stream"
+  },
+  "CARD-13-15": {
+    "method": "HEAD",
+    "url": "https://zenodo.org/api/records/24987600/files/fch-remesh.tar.gz/content",
+    "retrieved_at": "2026-12-11T01:36:21+08:00",
+    "status": 200,
+    "resolved_url": "https://zenodo.org/api/records/24987600/files/fch-remesh.tar.gz/content",
+    "content_length": "73072",
+    "content_type": "application/octet-stream"
+  }
+}

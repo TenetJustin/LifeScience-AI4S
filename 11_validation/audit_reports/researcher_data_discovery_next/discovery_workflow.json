@@ -1,0 +1,199 @@
+{
+  "baseline": "c54f261f260ddde1aff59cca0d66c5067929f810",
+  "master_task": "13.02",
+  "review_recommendation": "completed_for_standalone_research_task",
+  "sources": {
+    "STUDY": {
+      "version": "Gregory et al. 2020, HDSR 2(2), public release 6 / DOI 10.1162/99608f92.e38165eb",
+      "official_url": "https://hdsr.mitpress.mit.edu/pub/gw3r97ht/release/6",
+      "format": "text",
+      "status": 200,
+      "locators": [
+        "id=\"survey-design\"",
+        "id=\"limitations\"",
+        "n = 1677",
+        "How Are People Discovering Data?",
+        "How Are People Evaluating and Making Sense of Data for (Re)use?",
+        "id=\"social-connections\""
+      ],
+      "retrieved_at": "2026-12-11T02:34:28+08:00",
+      "bytes": 812019,
+      "sha256": "7d2793ad5736959a6e0a177add9662f48729d8f71990b31513296fdbe6384fd8"
+    },
+    "PRISMA-S": {
+      "version": "PRISMA-S 2021 version of record / DOI 10.1186/s13643-020-01542-z",
+      "official_url": "https://link.springer.com/article/10.1186/s13643-020-01542-z",
+      "format": "text",
+      "status": 200,
+      "locators": [
+        "Item 8. Full search strategies",
+        "Recording the flow of citations through the systematic review process",
+        "Item 16."
+      ],
+      "retrieved_at": "2026-12-11T02:34:01+08:00",
+      "bytes": 722093,
+      "sha256": "788f361dd603223e4a872206604cb48f52eecc16fdea5f50979dea208d91356b"
+    },
+    "FAIR": {
+      "version": "Wilkinson et al. 2016 / DOI 10.1038/sdata201618",
+      "official_url": "https://www.nature.com/articles/sdata201618",
+      "format": "text",
+      "status": 200,
+      "locators": [
+        "F4. (meta)data are registered or indexed",
+        "A1.2 the protocol allows for an authentication and authorization",
+        "A2. metadata are accessible, even when the data are no longer available",
+        "R1.1. (meta)data are released with a clear"
+      ],
+      "retrieved_at": "2026-12-11T02:34:01+08:00",
+      "bytes": 452142,
+      "sha256": "0ef44d1f2d31c7ca881928adab2219469b9e2180f4a646b37ba125ce48132f15"
+    },
+    "DCAT": {
+      "version": "W3C DCAT 3 Recommendation 2024-08-22",
+      "official_url": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+      "format": "text",
+      "status": 200,
+      "locators": [
+        "id=\"Class:Dataset\"",
+        "id=\"Class:Dataset_Series\"",
+        "id=\"Class:Data_Service\"",
+        "id=\"Class:Distribution\"",
+        "id=\"Property:resource_version\"",
+        "id=\"Property:distribution_access_url\"",
+        "id=\"Property:distribution_download_url\"",
+        "id=\"Property:distribution_access_rights\""
+      ],
+      "retrieved_at": "2026-12-11T02:34:01+08:00",
+      "bytes": 664822,
+      "sha256": "068b43f7814525ea784b7d565ada8de2b4538f5377517c4f0ec9b162a34dedfb"
+    },
+    "DWC": {
+      "version": "TDWG public Darwin Core term-list snapshot",
+      "official_url": "https://dwc.tdwg.org/terms/",
+      "format": "text",
+      "status": 200,
+      "locators": [
+        "id=\"dwc:eventID\"",
+        "id=\"dwc:parentEventID\"",
+        "id=\"dwc:occurrenceID\"",
+        "id=\"dwc:samplingEffort\""
+      ],
+      "retrieved_at": "2026-12-11T02:35:03+08:00",
+      "bytes": 624320,
+      "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6"
+    },
+    "FORMICA-GBIF": {
+      "version": "GBIF FORMICA_VEG registration; registered version 1.6",
+      "official_url": "https://api.gbif.org/v1/dataset/93fb6063-1eb7-463b-abbb-95d828147d19",
+      "format": "json",
+      "status": 200,
+      "locators": [
+        "doi",
+        "version",
+        "license",
+        "type",
+        "citation.text",
+        "endpoints"
+      ],
+      "retrieved_at": "2026-12-11T02:35:03+08:00",
+      "bytes": 15183,
+      "sha256": "2a21adf292a29c9fd5983d61f7634cc8b7bbbd741b7a6735e27e43a0a3495e5b"
+    },
+    "FORMICA-DOI": {
+      "version": "DataCite FORMICA_VEG DOI 10.15468/be9pwc",
+      "official_url": "https://api.datacite.org/dois/10.15468/be9pwc",
+      "format": "json",
+      "status": 200,
+      "locators": [
+        "data.attributes.doi",
+        "data.attributes.version",
+        "data.attributes.rightsList"
+      ],
+      "retrieved_at": "2026-12-11T02:35:03+08:00",
+      "bytes": 14615,
+      "sha256": "92cc31f4e4316fe070b1885435b75bf7f59b6dac373456309bff3d76376b3531"
+    }
+  },
+  "study_scope": {
+    "evidence": "STUDY",
+    "sample_in_author_table3": 1677,
+    "type": "跨学科自报问卷研究，样本和设计限制见 §3.5。不是本工作流用户操作轨迹或真实用户验收。"
+  },
+  "journey": [
+    {
+      "step": "形成问题和可评的查询",
+      "observed_behavior": "HDSR 自报调查记录不同领域、用途和复杂度，也记录在论文和社交渠道等开始寻找。",
+      "recommended_action": "定义目的、结果层级、对象、时空或条件，以及需要的数据粒度。保留查询词、过滤器、资料库和检索时点。文献循证保留术语变化。",
+      "audit_evidence": [
+        "STUDY",
+        "PRISMA-S"
+      ]
+    },
+    {
+      "step": "在目录中找题录并导航",
+      "observed_behavior": "HDSR 记录从通用搜索、学术文献、专题存储库和社会关系查找资料。",
+      "recommended_action": "同时保留入口、候选作品或研究、数据版本、分发和服务。题录命中、真实对象定位与能否下载分别验收。",
+      "audit_evidence": [
+        "STUDY",
+        "DCAT",
+        "FAIR"
+      ]
+    },
+    {
+      "step": "理解观察单元和适用性",
+      "observed_behavior": "HDSR 记录复用前检查收集方法、数据质量、描述和是否符合需要，不能推广为单一标准步骤。",
+      "recommended_action": "对原文与数据分别检查观察单元、时空、纳排、测量方法、样本及采样力度。FORMICA 的发生记录需回到事件及父事件，未出现或缺测不推定为零。",
+      "audit_evidence": [
+        "STUDY",
+        "DWC",
+        "FORMICA-GBIF"
+      ]
+    },
+    {
+      "step": "核实真实获取与用途",
+      "observed_behavior": "HDSR 自报获取通道包括公开站点、向人联系和使用流程申请。",
+      "recommended_action": "区分注册表许可、适用的文件版本、实际下载状态和用途决定。角色或许可未知时保留题录并登记实际阻塞。",
+      "audit_evidence": [
+        "FAIR",
+        "DCAT",
+        "FORMICA-GBIF",
+        "FORMICA-DOI"
+      ]
+    },
+    {
+      "step": "复用、复现与证据回查",
+      "observed_behavior": "HDSR 发现复用需要为具体应用理解数据方法和意义，且可在发现和评价阶段之间往返。",
+      "recommended_action": "保存论文或发布版次、精确证据定位、提取时间、数据或查询的实际版本、内容摘要、挑选和清洗日志、权利范围及引用。公开引文指回真实来源。",
+      "audit_evidence": [
+        "STUDY",
+        "PRISMA-S",
+        "DWC",
+        "FORMICA-DOI"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "request": "循证文献中能否定位与问题同范围的研究和可追溯原文？",
+      "result_level": "研究/文章及具体证据跨度分开，题录只作为候选。",
+      "reuse": "固定搜索策略、范围、取证时点和去重，从确切发布记录回溯源内对应证据。未执行真实文献语料搜索。"
+    },
+    {
+      "request": "按样带重复采样研究林缘到林内的植被出现变化，需要事件和出现记录吗？",
+      "result_level": "年度或事件层数据、占据空间范围、发生记录与采样力度各有单位。",
+      "reuse": "FORMICA_VEG DOI 有许可和同源注册记录；GBIF 标记 v1.6，而 DataCite 版本字段未填。未取发布文件，不承诺可用的事件—记录关联、实际完整度或用途许可。"
+    }
+  ],
+  "access_blocker": {
+    "url": "https://www.gbif.org/citation-guidelines",
+    "http_status": 403,
+    "observed_at": "2026-12-11T02:34:01+08:00",
+    "handling": "只用已取的 GBIF 注册 API、DataCite 和 TDWG 原规范，不把受阻页面的内容视为已核。"
+  },
+  "actual_uses": 0,
+  "data_payload_downloads": 0,
+  "production_searches": 0,
+  "pilot_approved": false,
+  "limitation": "此为对调查证据、规范与真实登记题录的分析和合成回放。查询胜任度、用户无障碍、真实语义召回、复用成功率及真实载荷状态按后续获准试点测量。"
+}
