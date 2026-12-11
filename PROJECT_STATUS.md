@@ -495,3 +495,13 @@ Phase 05 第 104、105 批新增 1 项限定补证，另 3 项保留待证。DRE
 Phase 05 第 106、107 批新增 2 项限定补证，涉及版本化参考条目和知识关系元数据。另 2 项保留待证。累计 313/449，余 136，其中 27 项已复核仍待证，109 项待重点审核。正式类型准入为零。 [第 106 批](01_research/phase_05/specialist_batch106/README.md) · [第 107 批](01_research/phase_05/specialist_batch107/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch107.jsonl)
 
 核实 FLUXCOM 各项代理及比较参照，并保留跨团队复测缺口。USGS 鸟类趋势分析产品取得固定发行日期和输入登记，实际文件仍待核。 [FLUXCOM](11_validation/audit_reports/phase04_release_independent_next/README.md) · [鸟类发行](11_validation/audit_reports/g2_asset_identity_batch53/README.md) · [证据索引](07_evidence/governance/autonomous_batch52.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH52.md)
+
+## 宏观类型独立准入预核、森林结构与粮食宏观统计
+
+重审三项已有范围证据的 DREQ。DREQ-0234 的单次调查事件物种记录与计数可递交独立科学审查，跨事件矩阵仍须另核。繁殖物候固定发行及群落组成与功能配对继续待证。A/E 候选及第 90 条条件关系保留，正式类型准入为零。 [类型预核](11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md)
+
+森林研究实证区分结构及生态响应、管理历史分组和生产绩效。粮食宏观统计复核区分国家生产与供给比、住户购买与食品成分，所查范围仍缺明确入口。G2–G5 开放。 [森林范围](02_taxonomy/science_review/g2_batch58/README.md) · [宏观统计](11_validation/audit_reports/discipline_production_flow_next/README.md)
+
+Phase 05 第 108、109 批新增 0 项限定补证，另 4 项保留待证。累计 313/449，余 136，其中 30 项已复核仍待证，106 项待重点审核。 [第 108 批](01_research/phase_05/specialist_batch108/README.md) · [第 109 批](01_research/phase_05/specialist_batch109/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch109.jsonl)
+
+GLORYS12 的同化参照与未同化漂流器比对已分开。Dryad 鸟类群落档案查到正式文件登记，原件哈希与组件 DOI 绑定仍待证。 [再分析评测](11_validation/audit_reports/phase04_source_validation_boundaries_next/README.md) · [鸟类群落发行](11_validation/audit_reports/g2_asset_identity_batch54/README.md) · [证据索引](07_evidence/governance/autonomous_batch53.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH53.md)

@@ -366,3 +366,9 @@
 [本轮索引](governance/autonomous_batch52.json) · [签核回归](../11_validation/audit_reports/governance/gate_approval_validation_next/verification.json) · [受体水正面原证](../02_taxonomy/science_review/g2_batch57/source_receipts.json) · [森林范围](../11_validation/audit_reports/discipline_forest_environment_next/verification.json) · [鸟类发行](../11_validation/audit_reports/g2_asset_identity_batch53/source_receipts.json) · [FLUXCOM](../11_validation/audit_reports/phase04_release_independent_next/verification.json)
 
 [第 106 批](../01_research/phase_05/specialist_batch106/evidence_receipts.json) · [第 107 批](../01_research/phase_05/specialist_batch107/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch107.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch107.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch107.jsonl)
+
+## 事件级观测、森林结构及再分析验证
+
+[本轮索引](governance/autonomous_batch53.json) · [类型预核原证](../11_validation/audit_reports/g2_macro_type_admission_screen_next/source_receipts.json) · [森林结构原证](../02_taxonomy/science_review/g2_batch58/source_receipts.json) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/verification.json) · [Dryad 发行](../11_validation/audit_reports/g2_asset_identity_batch54/source_receipts.json) · [GLORYS12](../11_validation/audit_reports/phase04_source_validation_boundaries_next/verification.json)
+
+[第 108 批](../01_research/phase_05/specialist_batch108/evidence_receipts.json) · [第 109 批](../01_research/phase_05/specialist_batch109/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch109.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch109.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch109.jsonl)

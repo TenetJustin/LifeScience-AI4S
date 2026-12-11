@@ -66,7 +66,9 @@
 
 前一轮将畜牧水环境范围纳入双轨联合预演，独立反例保持待证的因果与生产范围。继续补两轨正面边界及同版真实交付，现行主树待整体科学审查。 [联合预演](../02_taxonomy/science_review/livestock_environment_overlay_next/README.md) · [水环境反例](../02_taxonomy/science_review/g2_batch56/README.md)
 
-本轮增加受体水环境的实际正面候选，并复验实际签核结构和承接顺序。继续推进剩余科学证据及独立资产身份，现行关卡依原标准。 [正面范围](../02_taxonomy/science_review/g2_batch57/README.md) · [签核回归](../11_validation/audit_reports/governance/gate_approval_validation_next/README.md)
+上一轮增加受体水环境的实际正面候选，并复验实际签核结构和承接顺序。继续推进剩余科学证据及独立资产身份，现行关卡依原标准。 [正面范围](../02_taxonomy/science_review/g2_batch57/README.md) · [签核回归](../11_validation/audit_reports/governance/gate_approval_validation_next/README.md)
+
+本轮明确一项可递交独立科学审查的事件级丰度候选。下一步核对调查框与可比性、跨事件矩阵和联合功能序列的独立交付。 [候选类型](../11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

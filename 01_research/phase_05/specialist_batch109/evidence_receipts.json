@@ -1,0 +1,127 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "sources": [
+    {
+      "source_id": "RNA-2021-PRIMARY-B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7779037/",
+      "retrieved_at": "2026-12-11T08:55:28+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7779037/",
+      "content_type": "text/html",
+      "bytes": 195882,
+      "sha256": "b95401485b9bfcdb06ef0487031873025fc7028b772eab0b5c2d734ed0393eda",
+      "publisher": "Nucleic Acids Research，经 NCBI PMC 提供原文",
+      "edition": "2021 刊期 / 10.1093/nar/gkaa921 / PMC7779037，在线出版日期按正式文献元数据",
+      "publication_date": "2020-10-27"
+    },
+    {
+      "source_id": "RNA2026-ARCHIVE-META",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807676/",
+      "retrieved_at": "2026-12-11T08:54:58+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807676/",
+      "content_type": "text/html",
+      "bytes": 194135,
+      "sha256": "f31ff1cda78ddaeb7debbc340f10a25c64936fbee2c36a65905accd32fb0d842",
+      "publisher": "Nucleic Acids Research，经 NCBI PMC 提供原文",
+      "edition": "2026 刊期 / 10.1093/nar/gkaf1329 / PMC12807676，在线出版日期按正式文献元数据",
+      "publication_date": "2025-12-17"
+    },
+    {
+      "source_id": "HL7-R5-OBSERVATION",
+      "url": "https://hl7.org/fhir/R5/observation-definitions.html",
+      "retrieved_at": "2026-12-11T08:54:19+08:00",
+      "status_code": 200,
+      "effective_url": "https://hl7.org/fhir/R5/observation-definitions.html",
+      "content_type": "text/html",
+      "bytes": 78933,
+      "sha256": "0a5c29e7e7ad91f136492282b1c16c764663720bb44510da3394a36c3fec40cc",
+      "publisher": "HL7 International",
+      "edition": "FHIR R5 5.0.0 / Observation definitions，页面生成日 2023-03-26",
+      "publication_date": null
+    },
+    {
+      "source_id": "HL7-R5-OBS-STATUS",
+      "url": "https://hl7.org/fhir/R5/codesystem-observation-status.html",
+      "retrieved_at": "2026-12-11T08:54:19+08:00",
+      "status_code": 200,
+      "effective_url": "https://hl7.org/fhir/R5/codesystem-observation-status.html",
+      "content_type": "text/html",
+      "bytes": 25785,
+      "sha256": "a2dcb62b575ba3412cf25bdd9ff0b3e6cddbfbd52beaa783bcf0aa8a8cd4b550",
+      "publisher": "HL7 International",
+      "edition": "FHIR R5 5.0.0 / ObservationStatus，网页生成日 2023-03-26",
+      "publication_date": null
+    },
+    {
+      "source_id": "HL7-ABSENT-REASON",
+      "url": "https://terminology.hl7.org/5.5.0/CodeSystem-data-absent-reason.html",
+      "retrieved_at": "2026-12-11T08:54:19+08:00",
+      "status_code": 200,
+      "effective_url": "https://terminology.hl7.org/5.5.0/CodeSystem-data-absent-reason.html",
+      "content_type": "text/html",
+      "bytes": 17086,
+      "sha256": "2686bd84352c03683164f94d60f68e6af212bddf4574f465a448619129ecc492",
+      "publisher": "HL7 International",
+      "edition": "HL7 Terminology 5.5.0 / DataAbsentReason，页面生成日 2024-03-09",
+      "publication_date": null
+    },
+    {
+      "source_id": "HL7-INTERPRETATION",
+      "url": "https://terminology.hl7.org/5.5.0/CodeSystem-v3-ObservationInterpretation.html",
+      "retrieved_at": "2026-12-11T08:54:19+08:00",
+      "status_code": 200,
+      "effective_url": "https://terminology.hl7.org/5.5.0/CodeSystem-v3-ObservationInterpretation.html",
+      "content_type": "text/html",
+      "bytes": 55035,
+      "sha256": "a0704698ab309e191c1bfa5f34fc7cebb1ffd72d44fcc92c5e7a24e04b5fbc1e",
+      "publisher": "HL7 International",
+      "edition": "HL7 Terminology 5.5.0 / ObservationInterpretation，页面生成日 2024-03-09",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B109-RNA-ARCHIVE",
+      "source_id": "RNA-2021-PRIMARY-B",
+      "locator": "Abstract / 结构信息产品",
+      "nearby_text": "secondary (2D) structure information",
+      "interpretation": "原作者说明公开发行含结构信息产品，不能将其发表身份自动解读为实测。"
+    },
+    {
+      "id": "B109-RNA-PREDICTION",
+      "source_id": "RNA2026-ARCHIVE-META",
+      "locator": "正文 / 现有资源功能的背景概述",
+      "nearby_text": "include secondary structure prediction",
+      "interpretation": "产品报告明示存在预测功能及其出处层，不外推到任何具体配对状态。"
+    },
+    {
+      "id": "B109-HL7-INTERPRET",
+      "source_id": "HL7-INTERPRETATION",
+      "locator": "CodeSystem hierarchy / NEG",
+      "nearby_text": "NEG Negative An absence finding",
+      "interpretation": "阴性是独立结果解释，和未作观察角色有别。"
+    },
+    {
+      "id": "B109-HL7-ABSENT",
+      "source_id": "HL7-ABSENT-REASON",
+      "locator": "Complete code table / 未执行和错误",
+      "nearby_text": "not-performed Not Performed / error Error Some system or workflow process error",
+      "interpretation": "无值可有不同原因。未执行或错误在无值原因中有独立分类。"
+    },
+    {
+      "id": "B109-HL7-CONSTRAINT",
+      "source_id": "HL7-R5-OBSERVATION",
+      "locator": "Observation Detailed Descriptions / obs-6 约束与 interpretation",
+      "nearby_text": "dataAbsentReason SHALL only be present if Observation.value[x] is not present / Element Id Observation.interpretation",
+      "interpretation": "字段约束分开可报告值、有缺失原因时的记录和解释状态。"
+    },
+    {
+      "id": "B109-HL7-STATUS",
+      "source_id": "HL7-R5-OBS-STATUS",
+      "locator": "Complete code table / entered-in-error",
+      "nearby_text": "entered-in-error Entered in Error The observation has been withdrawn",
+      "interpretation": "撤回记录的生命周期关系需要单独登记。"
+    }
+  ]
+}

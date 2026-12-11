@@ -1,0 +1,98 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "official_responses": [
+    {
+      "id": "BEECH_LONG_CROSSREF",
+      "url": "https://api.crossref.org/works/10.5424/fs/2011201-10243",
+      "role": "publisher_deposited_abstract",
+      "doi": "10.5424/fs/2011201-10243",
+      "safe_locators": [
+        "structure and spatial patterns of adjacent beech",
+        "spontaneous forest development"
+      ],
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:53:32+00:00",
+      "response_sha256": "a09897d00e7fb106df5a8ae57b172783253aac4b78f7291a646993093b595778",
+      "response_bytes": 10756,
+      "full_text_loaded": false,
+      "response_committed": false,
+      "publisher": "Editorial CSIC",
+      "registered_online_date": [
+        2011,
+        4,
+        13
+      ],
+      "registered_print_date": null,
+      "volume": "20",
+      "issue": "1",
+      "article_number": null
+    },
+    {
+      "id": "WILEY_TEMPERATE_CROSSREF",
+      "url": "https://api.crossref.org/works/10.1002/eap.2531",
+      "role": "publisher_deposited_abstract",
+      "doi": "10.1002/eap.2531",
+      "safe_locators": [
+        "correlative framework",
+        "abundance, species richness, and diversity",
+        "changes in vertical stand structure"
+      ],
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:53:32+00:00",
+      "response_sha256": "8d27de87490581172f3f76b1aae4aff3f78e8d5b075949a230ba30bc8d3565b7",
+      "response_bytes": 18755,
+      "full_text_loaded": false,
+      "response_committed": false,
+      "publisher": "Wiley",
+      "registered_online_date": [
+        2022,
+        3,
+        15
+      ],
+      "registered_print_date": [
+        2022,
+        4
+      ],
+      "volume": "32",
+      "issue": "3",
+      "article_number": "e2531"
+    },
+    {
+      "id": "HAL_NOSTRUCT_SCOPE",
+      "url": "https://api.archives-ouvertes.fr/search/?q=doiId_s%3A%2210.1002%2Feap.2531%22&fl=title_s%2Cdocid%2Curi_s%2CdoiId_s&rows=3",
+      "role": "institutional_identity_only",
+      "doi": "10.1002/eap.2531",
+      "safe_locators": [
+        "hal-03630654v1"
+      ],
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:54:01+00:00",
+      "response_sha256": "117fa63489e687d27387356ccb391898e5c8822ee0264750c3881f7053031ac0",
+      "response_bytes": 361,
+      "full_text_loaded": false,
+      "response_committed": false,
+      "institutional_record_uri": "https://hal.inrae.fr/hal-03630654v1",
+      "institutional_record_version": "v1",
+      "published_article_verified_by_deposit": false
+    }
+  ],
+  "source_access_checks": [
+    {
+      "url": "https://fs.revistas.csic.es/index.php/fs/article/view/1876",
+      "status": "HTTP 503",
+      "fallback": "BEECH_LONG_CROSSREF"
+    },
+    {
+      "url": "https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1002/eap.2531",
+      "status": "HTTP 403",
+      "fallback": "WILEY_TEMPERATE_CROSSREF"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378112717305248",
+      "status": "tunnel HTTP 403",
+      "fallback": null,
+      "excluded_candidate": true
+    }
+  ],
+  "scientific_payloads_fetched": 0
+}

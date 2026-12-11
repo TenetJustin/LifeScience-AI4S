@@ -1,0 +1,35 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "g2": "open",
+  "records": [
+    {
+      "demand_id": "DREQ-0190",
+      "disposition": "pending_fixed_positive_scope",
+      "sources": ["npn-observation", "npn-doi", "npn-doc-crossref", "hf003"],
+      "scope": "候选限于植物个体或已定义的样地物候调查单位。时间标记和明确的事件状态要随记录保留，未调查项保持未知。",
+      "verified": "定制观察门户和它的登记 DOI 明确是动态查询入口。固定木本物候档给出天然植株层时间角色对照，但目前的题录不足以覆盖原需求中的开花与结实阶段、开始/峰值/结束关系及未观测处理。",
+      "remaining": "独立固定的植物繁殖物候发行、直接阶段与派生统计区分、明确调查时间和缺测语义。"
+    },
+    {
+      "demand_id": "DREQ-0234",
+      "disposition": "narrow_scope_ready_for_independent_review",
+      "sources": ["neon-doi", "neon-api", "dwc-event"],
+      "scope": "可递交的候选限定到一次可区分调查事件内的物种记录和实测或计数结果。跨事件矩阵属于由这些记录生成的结构，保留实际调查范围及适用分母。",
+      "verified": "固定 NEON RELEASE-2025 发行及官方产品代码正面支持事件内观察的物种身份和计数。Darwin Core 明确给出事件标识、个体数与发生状态的不同字段角色。",
+      "remaining": "独立科学审查、调查框与计数去重、努力量可比性、由行记录生成矩阵的规则及独立发布证据。无记录不能推成零值。A/E 路径仅作候选。"
+    },
+    {
+      "demand_id": "DREQ-0236",
+      "disposition": "pending_paired_scientific_scope",
+      "sources": ["cover-doi", "flux-doi"],
+      "scope": "植物组成和生态功能是两个可分述的观察结果，应先独立确认各自的时间与空间观察单元。",
+      "verified": "NEON 同名 RELEASE-2025 下有两个不同 DOI。植被覆盖度位于样方观察系列，通量为地表与大气交换的观测和束装交付，两者登记的采集时间范围也不同。",
+      "remaining": "可追溯的共同时间段、可比观察范围、实际配对依据及相符的功能指标。相同发行标签和丰富度不足以证明联合群落功能序列。"
+    }
+  ],
+  "conditional_paths": ["A06.03.02", "E02.02.01.02"],
+  "candidate_mapping_row": 90,
+  "candidate_types_admitted": 0,
+  "official_tree_changes": 0,
+  "fixed_resources_screened_only": true
+}

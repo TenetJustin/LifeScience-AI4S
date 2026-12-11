@@ -163,3 +163,6 @@
 | D-127 | 正式关卡签核结构复跑 · 2026-12-11 | 核验前序关卡、版本、决策状态和分类证据文件。正式资源研究及对外提交的阶段约定继续执行。 | [关卡测试](11_validation/audit_reports/governance/gate_approval_validation_next/README.md) |
 | D-128 | 畜牧受体水质的局部正面范围 · 2026-12-11 | 生产问题与实际共同分析须均有出处。已有论文支持关联范围，独立归因、完整类目和数据发行仍待证。 | [范围对照](02_taxonomy/science_review/g2_batch57/README.md) |
 | D-129 | 森林管理指标与结构观测 · 2026-12-11 | 长期计划覆盖、认证及实际结构测量各自登记，管理成效和天然林适用边界待查。 | [原证](11_validation/audit_reports/discipline_forest_environment_next/README.md) |
+| D-130 | 事件级物种计数的准入预核 · 2026-12-11 | 单事件物种身份与计数支持递交独立审查。矩阵、跨域可比性、联合功能和正式准入仍按既定标准验证。 | [预核](11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) |
+| D-131 | 林分结构与宏观粮食统计的结果角色 · 2026-12-11 | 分别保留实际观察或汇总的对象，权威来源、研究背景和数据交付按各自证据核对。 | [森林](02_taxonomy/science_review/g2_batch58/README.md) · [粮食统计](11_validation/audit_reports/discipline_production_flow_next/README.md) |
+| D-132 | GLORYS12 的观测参照 · 2026-12-11 | 按同化观测、未同化对照及历史发行分别登记。单项精度限于原评估口径。 | [评测证据](11_validation/audit_reports/phase04_source_validation_boundaries_next/README.md) |

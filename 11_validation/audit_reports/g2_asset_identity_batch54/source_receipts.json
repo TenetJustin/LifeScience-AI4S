@@ -1,0 +1,323 @@
+{
+  "D54-REGISTRY-DATA": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5061/dryad.53p48",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 16857,
+    "metadata_sha256": "9bcb179202b34563422e77bb42ab9d0b02f2bbb6239e3d17ae7db897dbe5b06f",
+    "observed": {
+      "doi": "10.5061/dryad.53p48",
+      "titles": [
+        {
+          "title": "Data from: How do different aspects of biodiversity change through time? A case study on an Australian bird community"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "publisher": "Dryad",
+      "version": "1",
+      "publicationYear": 2016,
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.53p48",
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsCitedBy",
+          "relatedIdentifier": "10.1111/ecog.02306",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2016-04-26T01:52:37Z",
+          "dateType": "Submitted"
+        },
+        {
+          "date": "2016-04-26T15:04:42Z",
+          "dateType": "Issued"
+        },
+        {
+          "date": "2016-04-26T15:04:42Z",
+          "dateType": "Available"
+        }
+      ],
+      "sizes": [
+        "43905 bytes"
+      ]
+    }
+  },
+  "D54-REGISTRY-COMPONENT": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5061/dryad.53p48/1",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 6808,
+    "metadata_sha256": "83339cf93918bfd1260d61e30c398eef0e6e1ac644c16c4c589d0e3eaef10da5",
+    "observed": {
+      "doi": "10.5061/dryad.53p48/1",
+      "titles": [
+        {
+          "title": "Bird community data through time in an Australian forest"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "DataDownload",
+        "resourceType": "DataFile",
+        "resourceTypeGeneral": "Other"
+      },
+      "publisher": "Dryad Digital Repository",
+      "version": null,
+      "publicationYear": 2016,
+      "url": "http://datadryad.org/resource/doi:10.5061/dryad.53p48/1",
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5061/dryad.53p48",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2016-04-26",
+          "dateType": "Accepted"
+        },
+        {
+          "date": "2016",
+          "dateType": "Issued"
+        }
+      ],
+      "sizes": [
+        "22856 bytes"
+      ]
+    }
+  },
+  "D54-DRYAD-DATA": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 4990,
+    "metadata_sha256": "4e70af7135060d9c10871c51177af74a19b042ef2af10a8044ecab95e8efe90e",
+    "observed": {
+      "identifier": "doi:10.5061/dryad.53p48",
+      "versionNumber": 1,
+      "publicationDate": "2016-04-26",
+      "lastModificationDate": "2020-06-30",
+      "versionStatus": "submitted",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "storageSize": 22856,
+      "relatedWorks": [
+        {
+          "relationship": "primary_article",
+          "identifierType": "DOI",
+          "identifier": "https://doi.org/10.1111/ecog.02306"
+        }
+      ],
+      "record_links": {
+        "self": "/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+        "stash:version": "/api/v2/versions/16285"
+      }
+    }
+  },
+  "D54-DRYAD-VERSION": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/versions/16285",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 4979,
+    "metadata_sha256": "4786fe1eb773643cf503a4d15791def674939a9b909fcf300083a97db501b54f",
+    "observed": {
+      "identifier": null,
+      "versionNumber": 1,
+      "publicationDate": "2016-04-26",
+      "lastModificationDate": "2020-06-30",
+      "versionStatus": "submitted",
+      "license": null,
+      "storageSize": null,
+      "relatedWorks": [
+        {
+          "relationship": "primary_article",
+          "identifierType": "DOI",
+          "identifier": "https://doi.org/10.1111/ecog.02306"
+        }
+      ],
+      "record_links": {
+        "self": "/api/v2/versions/16285",
+        "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+        "stash:files": "/api/v2/versions/16285/files"
+      }
+    }
+  },
+  "D54-DRYAD-LIST": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/versions/16285/files",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 1156,
+    "metadata_sha256": "cf64a73f63f8c9dd9a24d585075f0a2b556188e26ebb4829deedc4801734c486",
+    "observed": {
+      "total": 1,
+      "records": [
+        {
+          "path": "data-files.zip",
+          "size": 22856,
+          "digest": "30381e499334d34799ff208d425a136f",
+          "digestType": "md5",
+          "mimeType": "application/zip",
+          "status": "created",
+          "record_links": {
+            "self": "/api/v2/files/56821",
+            "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+            "stash:version": "/api/v2/versions/16285"
+          }
+        }
+      ]
+    }
+  },
+  "D54-DRYAD-FILE": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/files/56821",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 944,
+    "metadata_sha256": "05a8a586c0af00db4d978ba603188584a9fa26de266765d6351cf438497183dc",
+    "observed": {
+      "path": "data-files.zip",
+      "size": 22856,
+      "digest": "30381e499334d34799ff208d425a136f",
+      "digestType": "md5",
+      "mimeType": "application/zip",
+      "status": "created",
+      "record_links": {
+        "self": "/api/v2/files/56821",
+        "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+        "stash:version": "/api/v2/versions/16285"
+      }
+    }
+  },
+  "D54-ARTICLE": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.1111/ecog.02306",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 9355,
+    "metadata_sha256": "0f1ac3b2ba8a559f66bdd0b522c05c653cbd65df635cbc8cf3706a126fde8aa6",
+    "observed": {
+      "DOI": "10.1111/ecog.02306",
+      "title": [
+        "How do different aspects of biodiversity change through time? A case study on an Australian bird community"
+      ],
+      "type": "journal-article",
+      "published-online": {
+        "date-parts": [
+          [
+            2016,
+            6,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            5
+          ]
+        ]
+      },
+      "volume": "40",
+      "issue": "5",
+      "page": "642-650",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                6,
+                3
+              ]
+            ],
+            "date-time": "2016-06-03T00:00:00Z",
+            "timestamp": 1464912000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "resource": {
+        "primary": {
+          "URL": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02306"
+        }
+      }
+    }
+  },
+  "D54-COMPONENT-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.5061/dryad.53p48/1",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 302,
+    "location": "http://datadryad.org/resource/doi:10.5061/dryad.53p48/1",
+    "server": "envoy"
+  },
+  "D54-COMPONENT-HTTPS": {
+    "method": "HEAD",
+    "url": "https://datadryad.org/resource/doi:10.5061/dryad.53p48/1",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 301,
+    "location": "https://datadryad.org/dataset/doi:10.5061/dryad.53p48",
+    "server": "envoy"
+  },
+  "D54-WILEY": {
+    "method": "HEAD",
+    "url": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02306",
+    "retrieved_at": "2026-12-11T08:54:36+08:00",
+    "redirect_followed": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  }
+}

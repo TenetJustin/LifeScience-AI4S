@@ -1,0 +1,168 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "capture_scope": "Public reference archive classifications and passive Earth observation revision notices.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch107.jsonl",
+    "sha256": "c6f7e8105dbd11e159722b9230fe489819b96dd1c9573cc44dea47f98dfa0ffc",
+    "candidate_status_by_id": {
+      "DREQ-0008": "reviewed_pending",
+      "DREQ-0484": "awaits_focused_review"
+    }
+  },
+  "sources": [
+    {
+      "source_id": "ENA-ARCHIVE-GENOME-ASSEMBLY-TERMS",
+      "url": "https://ena-docs.readthedocs.io/en/latest/submit/assembly/genome.html",
+      "effective_url": "https://ena-docs.readthedocs.io/en/latest/submit/assembly/genome.html",
+      "retrieved_at": "2026-12-11T00:53:30+00:00",
+      "status_code": 200,
+      "bytes": 148851,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fea668b62bacfa33145cab0fb7643256826cd32b6cdd9b73570848b87616f785",
+      "edition": "EMBL-EBI ENA Documentation 1, live release label latest, assembly class definitions",
+      "extension": "html",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "ENA-SEQUENCE-REFERENCE-RETURN-FIELD-INDEX",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=sequence",
+      "effective_url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=sequence",
+      "retrieved_at": "2026-12-11T00:54:54+00:00",
+      "status_code": 200,
+      "bytes": 4389,
+      "content_type": "text/plain",
+      "sha256": "bf81dbd65478df1ca9a39dbf032216e8a633215a1dfcac5420e5c8d6d9f02646",
+      "edition": "EMBL-EBI ENA public archive reference-record field descriptors",
+      "extension": "txt",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "ENA-ASSEMBLY-REFERENCE-RETURN-FIELD-INDEX",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=assembly",
+      "effective_url": "https://www.ebi.ac.uk/ena/portal/api/returnFields?result=assembly",
+      "retrieved_at": "2026-12-11T00:54:54+00:00",
+      "status_code": 200,
+      "bytes": 8619,
+      "content_type": "text/plain",
+      "sha256": "7f3fdb104bf44457787e49b86c81e8dcae4f1479cef583a2bc42fb39dd62e40a",
+      "edition": "EMBL-EBI ENA public archive assembly-level field descriptors",
+      "extension": "txt",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "DDBJ-ARCHIVE-RECORD-FIELDS",
+      "url": "https://www.ddbj.nig.ac.jp/ddbj/flat-file-e.html",
+      "effective_url": "https://www.ddbj.nig.ac.jp/ddbj/flat-file-e.html",
+      "retrieved_at": "2026-12-11T00:54:54+00:00",
+      "status_code": 200,
+      "bytes": 58098,
+      "content_type": "text/html",
+      "sha256": "aef2fbabfcce39a947e8e0667529a3e381213308cca11b388a80c33ba1f48e28",
+      "edition": "DDBJ official flat-file metadata field descriptions; SOURCE only",
+      "extension": "html",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "USGS-LANDSAT-C2-ARCHIVE-REPROCESSING",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-reprocessing-events",
+      "effective_url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-reprocessing-events",
+      "retrieved_at": "2026-12-11T00:53:30+00:00",
+      "status_code": 200,
+      "bytes": 111264,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d9ba8640bc61e493f0854a09d5cf5682016b7d27b6a5387c3079bba3c6ddbd2f",
+      "edition": "USGS Landsat Collection 2 event catalogue",
+      "extension": "html",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "USGS-L9-JULY-2023-ARCHIVE-FEEDBACK",
+      "url": "https://www.usgs.gov/landsat-missions/news/landsat-9-reprocessing-changes-thermal-data",
+      "effective_url": "https://www.usgs.gov/landsat-missions/news/landsat-9-reprocessing-changes-thermal-data",
+      "retrieved_at": "2026-12-11T00:54:29+00:00",
+      "status_code": 200,
+      "bytes": 89623,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "42bb38f040da86d6985c944da500a243231bb27eb4dab08ebf38e1aaa3ca4114",
+      "edition": "USGS author notice dated 2023-07-12 for Earth observation archive corrections",
+      "extension": "html",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    },
+    {
+      "source_id": "USGS-ARCHIVE-CSV-HELP-DESCRIBED",
+      "url": "https://www.usgs.gov/tools/landsat-reprocessing-events-search-application",
+      "effective_url": "https://www.usgs.gov/tools/landsat-reprocessing-events-search-application",
+      "retrieved_at": "2026-12-11T00:54:29+00:00",
+      "status_code": 200,
+      "bytes": 92061,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "72001c784676727ed285f950d7e29c1e65a2573f9f6191fc6f4e3a2a2ed53f08",
+      "edition": "USGS official catalogue description for reprocessing event status",
+      "extension": "html",
+      "access_scope": "public_documentation_or_archive_metadata_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B108-ENA-UNIT-CLASS",
+      "source_id": "ENA-ARCHIVE-GENOME-ASSEMBLY-TERMS",
+      "locator": "Chromosome Assembly and term scope definitions",
+      "nearby_text": "归档用词明确包括线粒体和叶绿体的单单元类别。“完全组装的单元”是该类别可涵盖的类型，不是每个目录记录的完整度判定。"
+    },
+    {
+      "id": "B108-ENA-REFERENCE-UNIT-INDEX",
+      "source_id": "ENA-SEQUENCE-REFERENCE-RETURN-FIELD-INDEX",
+      "locator": "organelle, sequence_version, assembly_accession and topology",
+      "nearby_text": "字段字典可分别定位记录本身的归档标识版本、上下级引用和来源类别。无个体数据请求。"
+    },
+    {
+      "id": "B108-ENA-COMPLETENESS-SCOPE",
+      "source_id": "ENA-ASSEMBLY-REFERENCE-RETURN-FIELD-INDEX",
+      "locator": "assembly_level, genome_representation, completeness_score",
+      "nearby_text": "整体归档声明包含层级、覆盖状态和完整度评分。字段声明不把整体测量继承给每个组成记录。"
+    },
+    {
+      "id": "B108-DDBJ-REFERENCE-UNIT",
+      "source_id": "DDBJ-ARCHIVE-RECORD-FIELDS",
+      "locator": "SOURCE field definition only",
+      "nearby_text": "DDBJ 的 SOURCE 说明把上游名称和非核来源类别明确分列。没有使用任何例子。"
+    },
+    {
+      "id": "B108-USGS-COLLECTION-HISTORY",
+      "source_id": "USGS-LANDSAT-C2-ARCHIVE-REPROCESSING",
+      "locator": "July 12, 2023 listed entry",
+      "nearby_text": "固定档案系列列出可定位的一次已发布更正，能追踪全系列与个别批次之间的关系。"
+    },
+    {
+      "id": "B108-USGS-VERIFIED-CORRECTION",
+      "source_id": "USGS-L9-JULY-2023-ARCHIVE-FEEDBACK",
+      "locator": "author date, evaluation context and final paragraph on identifier update",
+      "nearby_text": "发布者明确记录已做质量评价、评价发现触发已执行的档案修订及发布标识如何反映版本日期。保留出版与记录语义。"
+    },
+    {
+      "id": "B108-USGS-ARCHIVE-UPDATE-ROLE",
+      "source_id": "USGS-ARCHIVE-CSV-HELP-DESCRIBED",
+      "locator": "official event application descriptive paragraph",
+      "nearby_text": "事件目录支持追踪受影响资产与档案替换状态。没有打开查询服务或数据文件。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0008",
+      "defined_archive_unit_role": "independently archivable replicon category",
+      "archive_class_explicitly_supports_fully_assembled_organelle_replicon": true,
+      "separate_assembly_vs_component_metadata_verified": true,
+      "individual_component_completeness_verified": false
+    },
+    {
+      "demand_id": "DREQ-0484",
+      "programme": "USGS Landsat Collection 2",
+      "completed_revision_notice_date": "2023-07-12",
+      "documented_assessment_to_revision_trace_verified": true,
+      "historical_archive_product_identity_update_rule_verified": true,
+      "original_production_domain_records_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

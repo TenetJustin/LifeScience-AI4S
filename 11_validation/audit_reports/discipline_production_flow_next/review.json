@@ -1,0 +1,73 @@
+{
+  "baseline": "db7de5532c463cc47d5a8c5e5722845a694636cd",
+  "candidate_version": "m1-draft.1",
+  "task": "14.01",
+  "related_task": "14.05",
+  "status": "partial_public_statistical_scope",
+  "g2": "open",
+  "apply_to_project": false,
+  "boundary": "国家食品供应核算与住户购买统计中的主要统计对象、单位和覆盖范围",
+  "primary_releases": [
+    {
+      "id":"NATIONAL_FOOD_SUPPLY_RATIO",
+      "source":"DEFRA-UKFSR-2024-THEME-2",
+      "publication":"United Kingdom Food Security Report 2024, Theme 2: UK Food Supply Sources",
+      "first_publication_date":"2024-12-11",
+      "locator":"2.1.1 Overall sources of UK food; Figure 2.1.1a: UK food production to supply ratio, 2003 to 2023",
+      "role":"national_supply_value_ratio",
+      "located":true,
+      "expected":"national_accounting_scope",
+      "unit":"以原食品的农场交货价值与供人消费的原食品价值作比。",
+      "anchors":["title","scope_locator","ratio_locator","valuation_basis","cited_household_reference"],
+      "limit":"核统计定义和固定章节，未提取统计值。国家食品供应核算虽然含生产因素，不能代替具体农业生产观察、家庭采购或实际摄入。章节另引用 Family Food，不改变指标口径。"
+    },
+    {
+      "id":"HOUSEHOLD_PURCHASES_TABLE_2_1",
+      "source":"DEFRA-FAMILY-FOOD-FYE-2023",
+      "publication":"Family Food FYE 2023",
+      "first_publication_date":"2024-10-17",
+      "locator":"2.2 Household purchases; Table 2.1: Quantities of household purchases of food and drink in the UK",
+      "role":"household_purchase_quantities",
+      "located":true,
+      "expected":"purchase_statistic_scope",
+      "unit":"按人每周标准化的住户采购数量，不同类商品采用质量、体积或件数计量。FYE 2023 指 2022 年 4 月至 2023 年 3 月。",
+      "anchors":["title","reference_period","purchases_table","purchase_units"],
+      "limit":"已定位报告中的购买表。该统计的住户对象与购买用途不能推出个人实际摄入、到达住户之前的供给量或单件食品实测成分。"
+    }
+  ],
+  "fixed_candidate_neighbors": [
+    {"node":"A08.04.03","index":186,"parent":"A08.04","basis":"agricultural_production_neighborhood"},
+    {"node":"E04.05.02","index":578,"parent":"E04.05","basis":"agricultural_production_neighborhood"},
+    {"node":"A14.01.01","index":301,"parent":"A14.01","basis":"food_composition_neighborhood"},
+    {"node":"E04.06.01.01","index":581,"parent":"E04.06.01","basis":"food_composition_neighborhood"}
+  ],
+  "role_conclusions": {
+    "axis":"实际主要交付和统计对象。领域相同、指标用词相似或条目互相引用，只能提供查找线索。",
+    "supply":"全国供给价值核算可以引用国内生产，但没有生产过程、地块或产出样本的直接证明。",
+    "purchases":"住户采购是对象明确的聚合统计，非对食品样品的营养定量，且无需把人均标准化解释为个人观测。",
+    "scope_gap":"固定候选节点题名与别名未检出独立供应核算、住户购买入口。邻接节点不能承载已证的两个统计对象全范围。保留食品系统统计的覆盖候选，待查实际发行及项目采用范围。",
+    "primary_vs_reference":"报告中的其他表、用途声明及对另一统计出版物的引用，均不改变已定位表或指标的独立作用。"
+  },
+  "exact_name_search_fragments":[
+    "食品供应","食物供应","食品供给","食物供给","住户购买","家庭采购",
+    "food supply","food availability","household food purchase","food purchases"
+  ],
+  "shadow_cases":[
+    {"id":"F01","role":"national_supply_value_ratio","located":true,"expected":"national_accounting_scope"},
+    {"id":"F02","role":"household_purchase_quantities","located":true,"expected":"purchase_statistic_scope"},
+    {"id":"F03","role":"household_purchase_expenditure","located":true,"expected":"purchase_statistic_scope"},
+    {"id":"F04","role":"actual_agricultural_production","located":true,"expected":"agricultural_result_neighbor"},
+    {"id":"F05","role":"sample_food_composition","located":true,"expected":"food_composition_neighbor"},
+    {"id":"F06","role":"reference_to_household_survey","located":true,"expected":"context_only"},
+    {"id":"F07","role":"estimated_per_capita_availability","located":true,"expected":"national_accounting_scope"},
+    {"id":"F08","role":"per_capita_label_only","located":true,"expected":"purpose_pending"},
+    {"id":"F09","role":"combined_primary_outputs_without_stable_parts","located":true,"expected":"competition_pending"},
+    {"id":"F10","role":"household_purchase_quantities","located":false,"expected":"identity_pending"},
+    {"id":"F11","role":"assumed_consumption_from_purchases","located":true,"expected":"unsupported_consumption_inference"}
+  ],
+  "pending":[
+    "只核两个正式统计子范围，未查取数版本、底层抽样、统计值、独立授权或适用不同国家口径。",
+    "邻接路径不等于已有独立食品供给或住户购买入口，名称检索也不能证明项目全域缺失。",
+    "不更改 A/E 路径、既有映射、14.01 全域状态或 G2。"
+  ]
+}

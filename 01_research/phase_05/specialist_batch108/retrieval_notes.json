@@ -1,0 +1,26 @@
+[
+  {
+    "source_id": "NCBI-GENBANK-ORG-RECORD-GUIDE",
+    "url": "https://www.ncbi.nlm.nih.gov/genbank/organelle/",
+    "retrieved_at": "2026-12-11T00:53:30+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "预期 GenBank 专题路径返回 404，改用 ENA 和 DDBJ 的现行官方元数据规范。未据此证明单条归档组成记录的完整度。",
+    "substitute_anchor_ids": [
+      "B108-ENA-UNIT-CLASS",
+      "B108-DDBJ-REFERENCE-UNIT"
+    ]
+  },
+  {
+    "source_id": "USGS-L9-UNAVAILABLE-HISTORIC-URL",
+    "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-reprocessing",
+    "retrieved_at": "2026-12-11T00:54:54+00:00",
+    "http_status": 404,
+    "diagnostic": "Not Found",
+    "result": "预期缩写的 USGS 目录路径返回 404，改由官方 Collection 2 的正式重处理目录定位单次更正通告。",
+    "substitute_anchor_ids": [
+      "B108-USGS-COLLECTION-HISTORY",
+      "B108-USGS-VERIFIED-CORRECTION"
+    ]
+  }
+]
