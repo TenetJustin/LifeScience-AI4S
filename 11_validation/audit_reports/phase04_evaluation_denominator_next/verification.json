@@ -1,0 +1,25 @@
+{
+  "baseline": "0bc80a715e31709b5e26daa6e50b83fb62ab3d00",
+  "task": "04.14",
+  "fixtures": {
+    "seasonal_commission_scope": "confirmed_scope",
+    "seasonal_omission_scope": "confirmed_scope",
+    "both_panel_denominators_identical": "scope_mismatch",
+    "permanent_as_seasonal": "scope_mismatch",
+    "overall_score_as_subgroup": "scope_mismatch",
+    "global_omission_bound_in_subgroup": "unsupported_scope",
+    "original_to_later_release": "unverified",
+    "all_scenes_replace_valid": "not_ratio_denominator",
+    "valid_obs_estimation_role": "valid_ratio_denominator",
+    "negative_with_good_reference": "observed_not_detected",
+    "no_valid_obs_equals_dry": "no_valid_observation",
+    "missing_mask_equals_dry": "coverage_unknown",
+    "unbalanced_months": "0.700000",
+    "pooled_not_monthly": "0.833333",
+    "source_images_as_control_count": "different_denominator",
+    "control_points_prove_ground_return": "unverified"
+  },
+  "table_rows_arithmetically_replayed": 6,
+  "source_replay": null,
+  "original_validation_dataset_recomputed": false
+}

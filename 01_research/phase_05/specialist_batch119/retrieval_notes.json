@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "STATCAN-ESTIMATES-ANNUAL",
+    "url": "https://www150.statcan.gc.ca/n1/pub/91-215-x/91-215-x2025001-eng.htm",
+    "retrieved_at": "2026-12-11T09:37:04+08:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "备用定位不能使用为人口估计出处；采用正式 2025 年一季度发布的公开说明。",
+    "substitute_anchor_ids": [
+      "B119-BASE",
+      "B119-PRELIMINARY"
+    ]
+  },
+  {
+    "source_id": "STATCAN-CENSUS-REFERENCE",
+    "url": "https://www12.statcan.gc.ca/census-recensement/2021/ref/98-500/001/98-500-x2021001-eng.cfm",
+    "retrieved_at": "2026-12-11T09:37:04+08:00",
+    "status_code": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "result": "备用定位不能使用为人口估计出处；采用正式 2025 年一季度发布的公开说明。",
+    "substitute_anchor_ids": [
+      "B119-BASE",
+      "B119-PRELIMINARY"
+    ]
+  },
+  {
+    "source_id": "STATCAN-2025-Q3",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/251217/dq251217a-eng.htm",
+    "retrieved_at": "2026-12-11T09:37:04+08:00",
+    "status_code": 200,
+    "effective_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/251217/dq251217a-eng.htm",
+    "content_type": "text/html",
+    "bytes": 30100,
+    "sha256": "afd292f15c6d695319b2071a46369d4732b7283816161ce105404ddc40001ff7",
+    "result": "HTTP 200 实际题名为证券交易发行，与本批人口估计不同；已排除。",
+    "substitute_anchor_ids": [
+      "B119-BASE",
+      "B119-PRELIMINARY"
+    ],
+    "actual_page_title": "The Daily — Canada’s international transactions in securities, October 2025"
+  }
+]

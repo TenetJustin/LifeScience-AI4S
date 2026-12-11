@@ -1,0 +1,153 @@
+[
+  {
+    "id": "seasonal_commission_scope",
+    "claim": "panel",
+    "value": [
+      "commission",
+      "seasonal",
+      681,
+      "98.53"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "seasonal_omission_scope",
+    "claim": "panel",
+    "value": [
+      "omission",
+      "seasonal",
+      1487,
+      "77.40"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "both_panel_denominators_identical",
+    "claim": "panel",
+    "value": [
+      "omission",
+      "seasonal",
+      681,
+      "77.40"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "permanent_as_seasonal",
+    "claim": "panel",
+    "value": [
+      "omission",
+      "seasonal",
+      9836,
+      "99.10"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "overall_score_as_subgroup",
+    "claim": "panel",
+    "value": [
+      "omission",
+      "seasonal",
+      11323,
+      "96.25"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "global_omission_bound_in_subgroup",
+    "claim": "faq_bound_is_subgroup",
+    "value": 5,
+    "expected": "unsupported_scope"
+  },
+  {
+    "id": "original_to_later_release",
+    "claim": "historical_score_covers_expansion",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "all_scenes_replace_valid",
+    "claim": "count_role",
+    "value": "total_obs",
+    "expected": "not_ratio_denominator"
+  },
+  {
+    "id": "valid_obs_estimation_role",
+    "claim": "count_role",
+    "value": "valid_obs",
+    "expected": "valid_ratio_denominator"
+  },
+  {
+    "id": "negative_with_good_reference",
+    "claim": "state",
+    "value": {
+      "detected": 0,
+      "valid": 3,
+      "masked": false
+    },
+    "expected": "observed_not_detected"
+  },
+  {
+    "id": "no_valid_obs_equals_dry",
+    "claim": "state",
+    "value": {
+      "detected": 0,
+      "valid": 0,
+      "masked": false
+    },
+    "expected": "no_valid_observation"
+  },
+  {
+    "id": "missing_mask_equals_dry",
+    "claim": "state",
+    "value": {
+      "detected": 0,
+      "valid": 3,
+      "masked": true
+    },
+    "expected": "coverage_unknown"
+  },
+  {
+    "id": "unbalanced_months",
+    "claim": "month_weights",
+    "value": [
+      [
+        9,
+        10
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": "0.700000"
+  },
+  {
+    "id": "pooled_not_monthly",
+    "claim": "pooled_ratio",
+    "value": [
+      [
+        9,
+        10
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": "0.833333"
+  },
+  {
+    "id": "source_images_as_control_count",
+    "claim": "reference_count",
+    "value": 3066102,
+    "expected": "different_denominator"
+  },
+  {
+    "id": "control_points_prove_ground_return",
+    "claim": "in_situ_classifier_truth",
+    "value": true,
+    "expected": "unverified"
+  }
+]

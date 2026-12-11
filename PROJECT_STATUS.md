@@ -545,3 +545,13 @@ NEON 发行前后指南的事件连接表述和未调查规则分列，GBIF 对�
 ABS FoR–FORD 原表继续定位六位显式例外及上下级继承限制。Daymet 站点日的交叉验证回执和格点版本分开定位。WorldCover v200 有准确的质量报告关联，报告和独立参照的复用权仍待证。G2–G5 开放。 [权威对应](11_validation/audit_reports/authority_mapping_constraints_next/README.md) · [评测](11_validation/audit_reports/phase04_validation_unit_next/README.md) · [报告身份与许可](11_validation/audit_reports/g2_asset_identity_batch58/README.md)
 
 Phase 05 第 116、117 批新增 0 项限定补证，另 2 项保留待证。累计 314/449，余 135，其中 34 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 116 批](01_research/phase_05/specialist_batch116/README.md) · [第 117 批](01_research/phase_05/specialist_batch117/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch117.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH57.md)
+
+## 权威字段导入、物候状态与地表水评价
+
+ABS 全表的 167 条六位约束已进入独立账本，含 139 条明示纳入与 28 条明示排除。148 条在两个规范化端点的名称均一致。余下 19 条保存标签差异或端点缺失。新旧导入模式均通过复跑，既有 283 条组级记录和 8 条研究候选维持其原用途。 [导入复跑](11_validation/audit_reports/authority_field_import_next/README.md) · [独立规格复核](11_validation/audit_reports/authority_import_independent_next/README.md)
+
+已有正式发行及发布说明可支撑 DREQ-0190 的「个体—日期—物候状态」限定审查。观察日状态与推导起止、峰值及完整缺测过程分别保存。当前字典和缺失处理仍待同版复核。 [物候](02_taxonomy/science_review/g2_batch63/README.md)
+
+JRC 地表水论文的子组控制点分母按验证目标另存，实际像元有效观察数不作同一口径解释。WorldCover 独立验证角色和地图引用条款各有新原证，报告及底层参照权利仍待确认。G2–G5 开放。 [地表水评测](11_validation/audit_reports/phase04_evaluation_denominator_next/README.md) · [WorldCover 角色](11_validation/audit_reports/g2_asset_identity_batch59/README.md)
+
+Phase 05 第 118、119 批新增 1 项限定补证，另 1 项保留待证。累计 315/449，余 134，其中 33 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 118 批](01_research/phase_05/specialist_batch118/README.md) · [第 119 批](01_research/phase_05/specialist_batch119/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch119.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH58.md)

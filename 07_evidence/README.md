@@ -396,3 +396,9 @@
 [本轮索引](governance/autonomous_batch57.json) · [食品发行和指南](../11_validation/audit_reports/g2_food_composition_release_next/source_receipts.json) · [鸟类调查指南](../02_taxonomy/science_review/g2_batch62/source_receipts.json) · [六位分类](../11_validation/audit_reports/authority_mapping_constraints_next/verification.json) · [模型评测单位](../11_validation/audit_reports/phase04_validation_unit_next/verification.json) · [WorldCover 报告身份](../11_validation/audit_reports/g2_asset_identity_batch58/source_receipts.json)
 
 [第 116 批](../01_research/phase_05/specialist_batch116/evidence_receipts.json) · [第 117 批](../01_research/phase_05/specialist_batch117/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch117.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch117.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch117.jsonl)
+
+## 六位权威字段、物候状态与评价分母
+
+[本轮索引](governance/autonomous_batch58.json) · [字段导入原表](../11_validation/audit_reports/authority_field_import_next/source_receipts.json) · [权威规格独立复核](../11_validation/audit_reports/authority_import_independent_next/verification.json) · [物候原证](../02_taxonomy/science_review/g2_batch63/source_receipts.json) · [地表水评测](../11_validation/audit_reports/phase04_evaluation_denominator_next/verification.json) · [WorldCover 引用与角色](../11_validation/audit_reports/g2_asset_identity_batch59/source_receipts.json)
+
+[第 118 批](../01_research/phase_05/specialist_batch118/evidence_receipts.json) · [第 119 批](../01_research/phase_05/specialist_batch119/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch119.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch119.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch119.jsonl)

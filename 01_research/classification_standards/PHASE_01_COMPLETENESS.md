@@ -38,6 +38,7 @@
 
 - 双遍 OCR 检查覆盖国标全部 105 个预览页及基金委 27 张原图。国标表 1 的 84 页产生 4,072 个候选行，其中 1,843 行在同页同位置的两遍识别中得到一致代码。基金委产生 1,426 个候选行，其中 1,279 行代码双遍一致。候选独立保存并标为需目视复核，计数包含 OCR 疑似误读或重复。 [图像核验统计](image_review/audit.json)
 - ABS 对照表已转为 173 条官方对应、110 条官方部分对应。两个 2020 旧 FoR 标签与 2025 工作簿不同，一条为 N/A。均逐行留存差异。另保留 8 条 GPT 跨体系研究候选等待科学复审。 [映射表](../../02_taxonomy/classification_mapping.csv) · [ABS 差异审计](../../11_validation/audit_reports/phase_01_abs_crosswalk.json)
+- 六位 FoR 字段的 E、F 原列已另外导入 139 条明示纳入和 28 条明示排除。逐条登记 2020 对照书定位，并保留与规范化端点名称不同或缺失的记录。输入哈希、组级历史结果和两个导入模式已复跑。 [字段账本](normalized/anzsrc_ford_field_constraints.json) · [复跑报告](../../11_validation/audit_reports/authority_field_import_next/README.md)
 - 数据结构、证据哈希、边引用、命名空间、代码与修订单，以及可复跑输出由程序检查。 [本轮程序化验收](../../11_validation/audit_reports/phase_01_followup_integrity.json) · [分项问题](../../11_validation/issue_registry.json)
 
 国标已取得官方预览原件，独立 PDF 下载仍需验证码。基础版深层学科及基金委剩余子代码保留待目视核验状态，双遍 OCR 一致性只支持安排复核优先级。

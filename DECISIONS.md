@@ -178,3 +178,6 @@
 | D-142 | 食品组成定量与参考表 · 2026-12-11 | 以实际样本、分析物、单位和基准区分直接观测、组合样本、参考汇编和估计。保留食品 CSV 更正标签及逐行证据缺口。 | [类型边界](11_validation/audit_reports/g2_food_composition_release_next/README.md) |
 | D-143 | 调查键和未检出 · 2026-12-11 | 分别登记不同版指南的连接与未调查约定。仅在已确认的报告范围内使用可核的未检出语义。 | [产品指南](02_taxonomy/science_review/g2_batch62/README.md) |
 | D-144 | 验证报告与数据许可 · 2026-12-11 | WorldCover 产品发行、验证报告及底层独立样本分别登记。以实际对象的权利证据复核使用资格。 | [发行复核](11_validation/audit_reports/g2_asset_identity_batch58/README.md) |
+| D-145 | FoR–FORD 独立字段约束导入 · 2026-12-11 | 167 条原表纳入或排除按 FORD 区块和 E、F 列登记。端点名称差异和缺失保留，另行科学复核跨版本适用性。 | [导入记录](11_validation/audit_reports/authority_field_import_next/README.md) |
+| D-146 | 自然物候的实际观察状态 · 2026-12-11 | 以个体、日期、直接物候阶段和收录覆盖限定可审范围。转变时点、可靠缺失规则及正式路径仍独立审查。 | [物候证据](02_taxonomy/science_review/g2_batch63/README.md) |
+| D-147 | 地表水评测与控制点分母 · 2026-12-11 | 分别登记校验控制点、像元月份和实际有效观察数。依据具体产品和验证总体保留适用边界。 | [评价原证](11_validation/audit_reports/phase04_evaluation_denominator_next/README.md) |
