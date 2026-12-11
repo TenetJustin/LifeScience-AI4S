@@ -172,3 +172,6 @@
 | D-136 | 丰度矩阵组件与事件边界 · 2026-12-11 | 记录父发行与可定位的矩阵组件，保留调查行键、分母与缺报待证。事件级候选、两轨映射及准入状态保持原裁决。 | [固定组件](02_taxonomy/science_review/g2_batch60/README.md) |
 | D-137 | 发行授权与实际副本 · 2026-12-11 | 复用按固定发行、许可渠道、合法取得和实际用途核实。INBO 1.7 同版冲突须发布者澄清，各用途未获实际批准。 | [逐用途回放](11_validation/audit_reports/release_license_scope_next/README.md) |
 | D-138 | 湿地状态与规模统计 · 2026-12-11 | 按实际估计对象区分湿地分布、总面积变化与实测生物状况。后续以具体资产内容继续核定归属。 | [分类复核](11_validation/audit_reports/discipline_extent_condition_next/README.md) |
+| D-139 | 论文分析粒度与发行行键 · 2026-12-11 | 论文的样方汇总及轮次模型进入证据链。工作簿行键、事件分母与零值继续待证。 | [矩阵范围](02_taxonomy/science_review/g2_batch61/README.md) |
+| D-140 | FoR–FORD 组级关系及六位例外 · 2026-12-11 | 保留 4104 的部分对应，同时单列 410401 在 1.5 的排除及在 1.6 的纳入。禁止从组级关系自动转写至项目路径。 | [代码原证](11_validation/audit_reports/authority_mapping_granularity_next/README.md) |
+| D-141 | 分类树历史名称查询 · 2026-12-11 | 用 Phase 03 原节点、固定词条与 M1 候选去向分别标示两个版本。多候选保留并列，正式同义词和迁移须另审。 | [工程回放](11_validation/audit_reports/explorer_history_preview_next/README.md) |

@@ -1,0 +1,49 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "task": "04.14",
+  "fixtures": {
+    "historical_v05_direct_monthly": "no_declared_direct_calibration",
+    "v07_late_direct_monthly": "no_declared_direct_calibration",
+    "v07_final_direct_monthly": "confirmed",
+    "v07_late_inherits_final": "confirmed",
+    "station_channel_shared": "confirmed",
+    "agency_contributes_monthly": "confirmed",
+    "full_historical_temporal_branch": "GPCC Full V2022",
+    "use_monitoring_backwards": "GPCC Full V2022",
+    "monitoring_boundary_year_ambiguous": "table_and_prose_conflict",
+    "first_unambiguous_later": "GPCC Monitoring V2022",
+    "direct_product_reuse": "unverified",
+    "row_reuse": "unverified",
+    "dedup_admission": "unverified",
+    "same_grid_permits_identity": "unsupported",
+    "providers_same_implies_disjoint": "unverified"
+  },
+  "source_replay": {
+    "source_hashes": 7,
+    "checks": [
+      "atbd_date",
+      "atbd_full_record_period",
+      "atbd_monitor_record_period",
+      "atbd_prose_inconsistent_year",
+      "atbd_cpc_monthly_synop",
+      "atbd_gpcc_shared_gts",
+      "atbd_gpcc_full_extra_sources",
+      "atbd_station_choice",
+      "atbd_late_to_final_link",
+      "atbd_final_monthly",
+      "atbd_run_table_roles",
+      "release_late_climatology",
+      "release_v06_not_applied",
+      "cpc_institution_route",
+      "cpc_daily_resolution",
+      "cpc_readme_retro_rt",
+      "cpc_readme_grid_station_counts",
+      "dwd_full_doi_and_version",
+      "dwd_full_source_route",
+      "dwd_monitor_doi_and_version",
+      "dwd_monitor_source_route",
+      "v05_missing_direct_document"
+    ]
+  },
+  "actual_station_rows_accessed": false
+}

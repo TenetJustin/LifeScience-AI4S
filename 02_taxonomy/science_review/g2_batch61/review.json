@@ -1,0 +1,113 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "g2": "open",
+  "dreq_id": "DREQ-0234",
+  "fixed_inputs": {
+    "02_taxonomy/science_review/g2_batch60/review.json": "1a778b19d053336df2b86a56861f249f404fb38d00a5d2bffe30d3c774d7d847",
+    "02_taxonomy/science_review/g2_batch60/verification.json": "ef1e64265906005e74cead222526f48efe880e9c6d726f4791961ab8ac2a52ab"
+  },
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "protected_mappings": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "proposed_relation": "conditional_same_scope",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "proposed_relation": "conditional_same_scope",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "proposed_relation": "conditional_same_scope",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    }
+  },
+  "asset": {
+    "dataset_doi": "10.5061/dryad.nc95n",
+    "component_doi": "10.5061/dryad.nc95n/1",
+    "fixed_dataset_version": 1,
+    "dryad_version_uri": "https://datadryad.org/api/v2/versions/13369",
+    "article_doi": "10.1111/btp.12421",
+    "prior_component_visibility": "published_workbook_component",
+    "actual_workbook_read": false
+  },
+  "article_statistical_scope": {
+    "document_version": "Accepted Version",
+    "spatial_aggregation": "论文说样线观测按样方汇总。",
+    "temporal_model_role": "论文说调查轮次作为随机截距，用于考虑重复样方的时间变化。",
+    "single_transect_as_analysis_unit_supported": false,
+    "article_aggregation_supported": true,
+    "analysis_does_not_identify_file_rows": true
+  },
+  "published_matrix_scope": {
+    "described_deliverable": "species abundance matrix and associated environmental variables",
+    "positional_key_named_in_usage_notes": false,
+    "matrix_rows_linked_to_article_analysis_unit": false,
+    "possible_row_shapes_not_verified": [
+      "样方",
+      "样方和轮次",
+      "其他可汇总单位"
+    ],
+    "matrix_comparison_denominator_verified": false,
+    "matrix_null_and_zero_semantics_verified": false,
+    "matrix_row_duplication_checked": false,
+    "conclusion": "已核论文统计汇总范围。尚无公开文字把工作簿行键与论文统计单位一一对应，不能确定矩阵按单次调查还是跨次汇总发布。"
+  },
+  "validation_examples": [
+    {
+      "id": "study_pooling_without_workbook_link",
+      "study_pooling": true,
+      "file_row_binding": false,
+      "denominator": false,
+      "missing_semantics": false,
+      "expected": "study_granularity_verified_matrix_rows_pending"
+    },
+    {
+      "id": "published_component_without_any_unit",
+      "study_pooling": false,
+      "file_row_binding": false,
+      "denominator": false,
+      "missing_semantics": false,
+      "expected": "published_output_only"
+    },
+    {
+      "id": "published_row_key_no_comparison_frame",
+      "study_pooling": true,
+      "file_row_binding": true,
+      "denominator": false,
+      "missing_semantics": false,
+      "expected": "matrix_units_verified_comparability_pending"
+    },
+    {
+      "id": "row_key_and_denominator_no_zero_meaning",
+      "study_pooling": true,
+      "file_row_binding": true,
+      "denominator": true,
+      "missing_semantics": false,
+      "expected": "matrix_units_verified_comparability_pending"
+    },
+    {
+      "id": "declared_row_key_denominator_and_missing",
+      "study_pooling": true,
+      "file_row_binding": true,
+      "denominator": true,
+      "missing_semantics": true,
+      "expected": "ready_for_independent_comparability_review"
+    }
+  ],
+  "formal_scientific_signoff": false,
+  "formal_type_admissions": 0,
+  "mapping_edits": 0,
+  "scientific_payloads_fetched": 0
+}

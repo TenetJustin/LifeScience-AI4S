@@ -384,3 +384,9 @@
 [本轮索引](governance/autonomous_batch55.json) · [蝶类矩阵原证](../02_taxonomy/science_review/g2_batch60/source_receipts.json) · [湿地范围](../11_validation/audit_reports/discipline_extent_condition_next/verification.json) · [降水评测](../11_validation/audit_reports/phase04_evaluation_scope_next/verification.json) · [INBO 许可](../11_validation/audit_reports/g2_asset_identity_batch56/source_receipts.json) · [复用证据回放](../11_validation/audit_reports/release_license_scope_next/verification.json)
 
 [第 112 批](../01_research/phase_05/specialist_batch112/evidence_receipts.json) · [第 113 批](../01_research/phase_05/specialist_batch113/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch113.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch113.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch113.jsonl)
+
+## 丰度矩阵分析单位、权威细粒度对应与历史检索
+
+[本轮索引](governance/autonomous_batch56.json) · [蝶类矩阵与作者稿原证](../02_taxonomy/science_review/g2_batch61/source_receipts.json) · [FoR–FORD](../11_validation/audit_reports/authority_mapping_granularity_next/verification.json) · [历史浏览器回放](../11_validation/audit_reports/explorer_history_preview_next/verification.json) · [评测参照](../11_validation/audit_reports/phase04_reference_overlap_next/verification.json) · [四腔心脏发行](../11_validation/audit_reports/g2_asset_identity_batch57/source_receipts.json)
+
+[第 114 批](../01_research/phase_05/specialist_batch114/evidence_receipts.json) · [第 115 批](../01_research/phase_05/specialist_batch115/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch115.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch115.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch115.jsonl)

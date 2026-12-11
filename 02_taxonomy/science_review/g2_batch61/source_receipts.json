@@ -1,0 +1,109 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "sources": [
+    {
+      "id": "DRYAD_PINNED_META",
+      "url": "https://datadryad.org/api/v2/versions/13369",
+      "role": "original_dryad_version_usage_notes",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:07+00:00",
+      "response_bytes": 5668,
+      "response_sha256": "46d5438205a2ec5af5b6d014c4e4edea4ecc5b79d1f4926b251d545ba1a2311c",
+      "response_committed": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "DRYAD_ARTICLE_HTML",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.nc95n",
+      "role": "publisher_public_dataset_page",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:07+00:00",
+      "response_bytes": 36951,
+      "response_sha256": "7ee61f3fe31c906851a082033b3b16cae39c660fc2ffcc10ba13b110811f5d83",
+      "response_committed": false,
+      "scientific_data_payload": false,
+      "retrieval_url": "https://datadryad.org/stash/dataset/doi%253A10.5061%252Fdryad.nc95n"
+    },
+    {
+      "id": "WHITEROSE_RECORD",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/129734/",
+      "role": "official_institutional_version_record",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:46+00:00",
+      "response_bytes": 41765,
+      "response_sha256": "81ffbb72a722a4343b3e154117dfa14caf9dbfb72e3ecdfa25f2cc8b1d158671",
+      "response_committed": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "WHITEROSE_AUTHOR_TEXT",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/129734/1/Norfolk_2017_biotropica_preformatting.pdf",
+      "role": "institutional_accepted_manuscript_statistical_text",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:47+00:00",
+      "response_bytes": 929897,
+      "response_sha256": "31dfd79b98f09c7784c6319034bf25e558989eabc588a05fe3c14252f06a2385",
+      "response_committed": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "OPENALEX_DOI",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1111/btp.12421?select=doi,locations,open_access,primary_location,authorships",
+      "role": "discovery_only",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:07+00:00",
+      "response_bytes": 11594,
+      "response_sha256": "800ea5a8cfe6e7cfd475c85376cc10a23d22dcd3e8d1519c08e4332e83f68b19",
+      "response_committed": false,
+      "scientific_data_payload": false
+    },
+    {
+      "id": "EUROPE_PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111%2Fbtp.12421&format=json&pageSize=3",
+      "role": "discovery_only",
+      "status": 200,
+      "fetched_utc": "2026-12-11T01:17:11+00:00",
+      "response_bytes": 914,
+      "response_sha256": "0a4c3a26c16b70b654e7839a64f75b2491efef352aa69ea51da62c86f9a3c30d",
+      "response_committed": false,
+      "scientific_data_payload": false
+    }
+  ],
+  "obstacles": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/btp.12421",
+      "status": "HTTP 403",
+      "fallback": "WHITEROSE_AUTHOR_TEXT",
+      "recoverable_scope": "accepted manuscript, no claim of version of record"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/btp.12421",
+      "status": "HTTP 403",
+      "fallback": "WHITEROSE_AUTHOR_TEXT",
+      "recoverable_scope": "statistical statements only"
+    }
+  ],
+  "version_attribution": {
+    "doi": "10.1111/btp.12421",
+    "institutional_record": "129734",
+    "institutional_label": "Accepted Version",
+    "discovery_service_label": "submittedVersion",
+    "used_label_from": "hosting institution"
+  },
+  "dryad_note_locator": "version 13369, usageNotes field",
+  "text_anchors": [
+    {
+      "source": "WHITEROSE_AUTHOR_TEXT",
+      "pdf_page": 7,
+      "manuscript_line": 6,
+      "safe_phrase": "transects were pooled per plot"
+    },
+    {
+      "source": "WHITEROSE_AUTHOR_TEXT",
+      "pdf_page": 8,
+      "manuscript_line": 24,
+      "safe_phrase": "included survey round as a random intercept"
+    }
+  ],
+  "scientific_payloads_fetched": 0
+}

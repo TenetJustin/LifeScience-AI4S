@@ -1,0 +1,72 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "task": "01.11",
+  "acceptance": "partial_scientific_scope_with_field_constraints",
+  "formal_approval": false,
+  "versions": {
+    "mapping_table_publication": "2020-06-30",
+    "current_for_anchor": "ANZSRC 2020 / 2025-10-24",
+    "ford_anchor": "Frascati Manual 2015"
+  },
+  "group_scope": [
+    {
+      "source_id": "ANZSRC-FOR:4102",
+      "target_id": "OECD-FORD:1.5",
+      "raw_cells": ["B53", "D64"],
+      "baseline_relation": "official_correspondence",
+      "scoped_interpretation": "table_direction_source_group_narrower_than_target_bucket",
+      "target_scope_counterexample": {"source_id": "ANZSRC-FOR:3705", "cell": "D57"},
+      "prohibited_promotion": ["bidirectional_equivalence", "formal_project_classification"]
+    },
+    {
+      "source_id": "ANZSRC-FOR:4104",
+      "target_id": "OECD-FORD:1.5",
+      "raw_cells": ["B53", "D65"],
+      "baseline_relation": "official_partial_correspondence",
+      "scoped_interpretation": "partial_source_membership_with_explicit_field_exclusion",
+      "target_scope_counterexample": {"source_id": "ANZSRC-FOR:3705", "cell": "D57"},
+      "prohibited_promotion": ["full_source_group_membership", "propagate_to_every_child", "bidirectional_equivalence"]
+    },
+    {
+      "source_id": "ANZSRC-FOR:4104",
+      "target_id": "OECD-FORD:1.6",
+      "raw_cells": ["B71", "D79"],
+      "baseline_relation": "official_partial_correspondence",
+      "scoped_interpretation": "partial_source_membership_with_explicit_field_inclusion",
+      "target_scope_counterexample": {"source_id": "ANZSRC-FOR:3103", "cell": "D72"},
+      "prohibited_promotion": ["full_source_group_membership", "inherit_other_field_membership", "bidirectional_equivalence"]
+    }
+  ],
+  "explicit_field_constraints": [
+    {
+      "source_id": "ANZSRC-FOR:410401",
+      "parent_id": "ANZSRC-FOR:4104",
+      "target_id": "OECD-FORD:1.5",
+      "source_column": "Excluded FoR 2020 Fields (6-digit level)",
+      "raw_cells": ["B53", "F54"],
+      "relation": "officially_excluded_field_in_target_bucket",
+      "status": "independent_source_verified"
+    },
+    {
+      "source_id": "ANZSRC-FOR:410401",
+      "parent_id": "ANZSRC-FOR:4104",
+      "target_id": "OECD-FORD:1.6",
+      "source_column": "Included FoR 2020 Fields (6-digit level)",
+      "raw_cells": ["B71", "E71"],
+      "relation": "officially_included_field_in_target_bucket",
+      "status": "independent_source_verified"
+    }
+  ],
+  "project_boundary": "410206 和 410401 的当前父节点可核。六位科目表与跨标准组级关系均不能直接赋予 A/E 分类或形成跨版本等价。",
+  "fixtures": [
+    {"id": "group_narrower_target_bucket", "source": "4102", "target": "1.5", "level": "group", "expected": "one_way_group_placement"},
+    {"id": "both_target_buckets_partial", "source": "4104", "target": "1.5", "level": "group", "expected": "partial_group_only"},
+    {"id": "second_target_also_partial", "source": "4104", "target": "1.6", "level": "group", "expected": "partial_group_only"},
+    {"id": "explicit_field_exclusion", "source": "410401", "target": "1.5", "level": "field", "expected": "explicit_exclusion"},
+    {"id": "explicit_field_inclusion", "source": "410401", "target": "1.6", "level": "field", "expected": "explicit_inclusion"},
+    {"id": "same_row_group_is_not_field_parent", "source": "410401", "target": "3101", "level": "field", "expected": "unproved"},
+    {"id": "unlisted_other_leaf_under_partial_group", "source": "410402", "target": "1.6", "level": "field", "expected": "unproved"},
+    {"id": "group_to_project_category", "source": "4102", "target": "A06", "level": "group", "expected": "unproved"},
+    {"id": "reverse_target_is_not_equal", "source": "1.5", "target": "4102", "level": "group", "expected": "unproved"}
+  ]
+}

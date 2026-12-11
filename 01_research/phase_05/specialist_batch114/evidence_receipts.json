@@ -1,0 +1,94 @@
+{
+  "baseline": "8dc4b1e912f1f9304b4b19dfe83c52b6430af6e4",
+  "capture_scope": "Public author abstract, aggregate organ-observation record definitions and publication metadata only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch113.jsonl",
+    "sha256": "693874e580707d49f31fcc538c6397dd76bc9c9a96da35498556c026c809a190",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "BLADDER-PAIRED-2020-NCBI-FIXED-ABSTRACT",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30325783&retmode=xml",
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30325783&retmode=xml",
+      "retrieved_at": "2026-12-11T01:18:44+00:00",
+      "status_code": 200,
+      "bytes": 10189,
+      "content_type": "text/xml; charset=UTF-8",
+      "sha256": "f0ca1f107cb7ec1148cd92036bf7f1ccb35aea3d7fc0d66cddb5fe963d63ff7e",
+      "edition": "NCBI-reproduced original author abstract for PMID 30325783, 2020 issue",
+      "extension": "xml",
+      "access_scope": "public_aggregate_observation_and_publication_metadata_only"
+    },
+    {
+      "source_id": "BLADDER-PAIRED-2020-CROSSREF-ID",
+      "url": "https://api.crossref.org/works/10.1097/SPV.0000000000000645",
+      "effective_url": "https://api.crossref.org/works/10.1097/SPV.0000000000000645",
+      "retrieved_at": "2026-12-11T01:18:44+00:00",
+      "status_code": 200,
+      "bytes": 9562,
+      "content_type": "application/json",
+      "sha256": "658c3d23c3f36680d5629728b636b1cafe28c540c398af7cbb1ebd1b0b93c6fa",
+      "edition": "Publisher registration DOI 10.1097/SPV.0000000000000645, 2020-10 issue and 2018-10-16 online publication",
+      "extension": "json",
+      "access_scope": "public_aggregate_observation_and_publication_metadata_only"
+    },
+    {
+      "source_id": "BLADDER-2022-OFFICIAL-AUTHOR-PUBLICATION",
+      "url": "https://doi.org/10.4081/aiua.2022.1.51",
+      "effective_url": "https://www.pagepressjournals.org/index.php/aiua/article/view/aiua.2022.1.51",
+      "retrieved_at": "2026-12-11T01:18:15+00:00",
+      "status_code": 200,
+      "bytes": 54877,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9dc444556e1253dffecf2769ace0e1b9a9c1664694ab4af7e467eae5ea7a3696",
+      "edition": "Author’s comparable 2022 peer-reviewed article, DOI 10.4081/aiua.2022.1.51, outcome semantics only",
+      "extension": "html",
+      "access_scope": "public_aggregate_observation_and_publication_metadata_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B114-CLINICALLY-OBSERVED-BEFORE-AFTER",
+      "source_id": "BLADDER-PAIRED-2020-NCBI-FIXED-ABSTRACT",
+      "locator": "Methods abstract, two adjacent source sentences on prevoid measurement and subsequent voided volume",
+      "nearby_text": "作者明确同一次评价先有独立容量观察，随后取得实际排出体积。仅记录先后与配对语义。"
+    },
+    {
+      "id": "B114-CLINICALLY-OBSERVED-DISTINCT-ENDPOINTS",
+      "source_id": "BLADDER-PAIRED-2020-NCBI-FIXED-ABSTRACT",
+      "locator": "Methods abstract on distinct residual endpoints; Results abstract for mL",
+      "nearby_text": "排出后容量为另一个观察量。作者结果统计使用体积单位 mL。未记录专业处置、个体或阈值。"
+    },
+    {
+      "id": "B114-ORIGINAL-DOI-AND-EDITION",
+      "source_id": "BLADDER-PAIRED-2020-CROSSREF-ID",
+      "locator": "message.DOI, published-online, published-print, volume, issue",
+      "nearby_text": "DOI 记录分别列出线上发布日期与正式刊期。"
+    },
+    {
+      "id": "B114-OBSERVATION-AND-DERIVATION-DISTINCT",
+      "source_id": "BLADDER-2022-OFFICIAL-AUTHOR-PUBLICATION",
+      "locator": "Abstract passage defining the computed outcome",
+      "nearby_text": "另一公开研究说明观察量如何分别成为指标语境，最终评价为一个派生百分比。其来源不用于替换前一研究的直接观察。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0160",
+      "original_article_doi": "10.1097/SPV.0000000000000645",
+      "original_pmid": "30325783",
+      "print_issue_as_published": "2020-10",
+      "online_date_as_published": "2018-10-16",
+      "same_event_prevoid_objective_volume_and_voided_volume_documented": true,
+      "residual_volume_distinct_from_prevoid_and_voided_volume": true,
+      "published_volume_unit": "mL",
+      "secondary_article_doi": "10.4081/aiua.2022.1.51",
+      "derived_and_direct_record_roles_distinguished": true,
+      "individual_synchronized_records_verified": false,
+      "cross_organ_generalization_or_overarching_type_boundary_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "BLADDER-PAIRED-2020-AUTHOR-PUBLISHER",
+    "url": "https://doi.org/10.1097/SPV.0000000000000645",
+    "retrieved_at": "2026-12-11T01:18:44+00:00",
+    "http_status": 402,
+    "diagnostic": "Payment Required",
+    "result": "正式出版入口 HTTP 402。来源限定为合法的 PubMed 作者摘要及正式登记；未取得或请求受限全文。",
+    "substitute_anchor_ids": [
+      "B114-CLINICALLY-OBSERVED-BEFORE-AFTER",
+      "B114-ORIGINAL-DOI-AND-EDITION"
+    ]
+  },
+  {
+    "source_id": "BLADDER-NONINVASIVE-URGE-EPMC-QUERY",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22prevoid%20bladder%20volume%22%20OR%20%22pre-void%20bladder%20volume%22%29%20AND%20%22voided%20volume%22&resultType=core&pageSize=12&format=json",
+    "retrieved_at": "2026-12-11T01:17:18+00:00",
+    "http_status": null,
+    "diagnostic": "The read operation timed out",
+    "result": "组合题录检索读响应超时，通过 PMID 的单一原摘要合法定位。",
+    "substitute_anchor_ids": [
+      "B114-CLINICALLY-OBSERVED-BEFORE-AFTER"
+    ]
+  },
+  {
+    "source_id": "BLADDER-DIRECT-CROSSREF-QUERY",
+    "url": "https://api.crossref.org/works?query.bibliographic=healthy%20adults%20ultrasound%20direct%20pre-void%20bladder%20volume%20immediately%20before%20spontaneous%20voiding%20voided%20volume&rows=8",
+    "retrieved_at": "2026-12-11T01:17:18+00:00",
+    "http_status": 429,
+    "diagnostic": "Too Many Requests",
+    "result": "组合同窗检索 HTTP 429，后续通过原 DOI 单独固定书目。",
+    "substitute_anchor_ids": [
+      "B114-ORIGINAL-DOI-AND-EDITION"
+    ]
+  }
+]

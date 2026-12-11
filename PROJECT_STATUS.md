@@ -525,3 +525,13 @@ NEON 两版源证保留政策变更前真实副本与现行渠道的区别。INB
 湿地面积清查和生物状况评测分别按估计对象复核。历史 IMERG Late V05 的日尺度论文结果保留适用范围，V07 及地面参照重用另审。 [湿地边界](11_validation/audit_reports/discipline_extent_condition_next/README.md) · [降水评测](11_validation/audit_reports/phase04_evaluation_scope_next/README.md)
 
 Phase 05 第 112、113 批新增 0 项限定补证，另 3 项保留待证。累计 313/449，余 136，其中 34 项已复核仍待证，102 项待重点审核。正式类型准入为零。 [第 112 批](01_research/phase_05/specialist_batch112/README.md) · [第 113 批](01_research/phase_05/specialist_batch113/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch113.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH55.md)
+
+## 矩阵行键、权威对应及交互查询
+
+蝶类论文作者接受稿明确记录样方内样线汇总，模型单列调查轮次。固定 Dryad 矩阵的公开说明仍缺工作簿行键。论文分析单位和发布文件单位分别登记，事件分母与零值待证。 [作者稿及矩阵边界](02_taxonomy/science_review/g2_batch61/README.md)
+
+ABS 的 FoR–FORD 原表在独立六位列给出 410401 对 1.5 的排除与对 1.6 的纳入。父级 4104 的部分映射和既有组级表单独保留。交互树已加入 37 条可核查历史词形，八条历史路径的多候选去向并列展示。生效的分类和迁移记录继续单列。 [官方对应](11_validation/audit_reports/authority_mapping_granularity_next/README.md) · [交互树回放](11_validation/audit_reports/explorer_history_preview_next/README.md)
+
+IMERG 参照的供应方和网络有交点，站点及日期实际复用仍待证。四腔心脏案例保留论文、附属与独立数据发行角色，v2 继续无法绑定。G2–G5 开放。 [参照证据](11_validation/audit_reports/phase04_reference_overlap_next/README.md) · [发行核验](11_validation/audit_reports/g2_asset_identity_batch57/README.md)
+
+Phase 05 第 114、115 批新增 1 项限定补证，另 1 项保留待证。累计 314/449，余 135，其中 33 项已复核仍待证，102 项待重点审核。正式类型准入为零。 [第 114 批](01_research/phase_05/specialist_batch114/README.md) · [第 115 批](01_research/phase_05/specialist_batch115/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch115.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH56.md)

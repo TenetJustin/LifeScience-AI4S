@@ -1,0 +1,92 @@
+[
+  {
+    "id": "historical_v05_direct_monthly",
+    "claim": "direct_monthly",
+    "value": "v05_late_precipitationUncal",
+    "expected": "no_declared_direct_calibration"
+  },
+  {
+    "id": "v07_late_direct_monthly",
+    "claim": "direct_monthly",
+    "value": "v07_late",
+    "expected": "no_declared_direct_calibration"
+  },
+  {
+    "id": "v07_final_direct_monthly",
+    "claim": "direct_monthly",
+    "value": "v07_final_calibrated",
+    "expected": "confirmed"
+  },
+  {
+    "id": "v07_late_inherits_final",
+    "claim": "late_climatology",
+    "value": true,
+    "expected": "confirmed"
+  },
+  {
+    "id": "station_channel_shared",
+    "claim": "shared_source_channel",
+    "value": true,
+    "expected": "confirmed"
+  },
+  {
+    "id": "agency_contributes_monthly",
+    "claim": "cpc_monthly_reports",
+    "value": true,
+    "expected": "confirmed"
+  },
+  {
+    "id": "full_historical_temporal_branch",
+    "claim": "era_source",
+    "value": "2015-06",
+    "expected": "GPCC Full V2022"
+  },
+  {
+    "id": "use_monitoring_backwards",
+    "claim": "era_source",
+    "value": "2018-08",
+    "expected": "GPCC Full V2022"
+  },
+  {
+    "id": "monitoring_boundary_year_ambiguous",
+    "claim": "era_source",
+    "value": "2020-12",
+    "expected": "table_and_prose_conflict"
+  },
+  {
+    "id": "first_unambiguous_later",
+    "claim": "era_source",
+    "value": "2021-01",
+    "expected": "GPCC Monitoring V2022"
+  },
+  {
+    "id": "direct_product_reuse",
+    "claim": "direct_cpc_grid_reuse",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "row_reuse",
+    "claim": "member_overlap",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "dedup_admission",
+    "claim": "post_qc_member_overlap",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "same_grid_permits_identity",
+    "claim": "grid_proves_identity",
+    "value": true,
+    "expected": "unsupported"
+  },
+  {
+    "id": "providers_same_implies_disjoint",
+    "claim": "independence_proven",
+    "value": true,
+    "expected": "unverified"
+  }
+]
