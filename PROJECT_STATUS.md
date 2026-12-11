@@ -441,3 +441,11 @@ Phase 05 第 92、93 批新增 4 项限定范围补证，另有 2 项保留证�
 04.14 核实 KappaMask L2A 在原研究与 CloudSEN12 外部评测中的不同指标和适用范围。固定模型卡与实际权重仍待证。LoveDA 作者对精确 DOI 的非商用与 NC-SA 声明可回溯至存档创建日，DataCite 仍标 CC BY 4.0，具体资产适用条款待审。 [评测复核](11_validation/audit_reports/phase04_candidate_method_coverage_next/README.md) · [发行与权利复核](11_validation/audit_reports/g2_asset_identity_batch47/README.md)
 
 Phase 05 第 94、95 批新增 1 项限定范围补证，另 3 项保存新证据与余缺。累计 307/449，余 142，正式准入为零。G2 仍欠分类边界科学验收与类型准入依据，G2–G5 均开放。 [第 94 批](01_research/phase_05/specialist_batch94/README.md) · [第 95 批](01_research/phase_05/specialist_batch95/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch95.json) · [证据索引](07_evidence/governance/autonomous_batch46.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH46.md)
+
+## 最后四个开放二级节点、土壤预测与报告发行
+
+全部 20 个开放二级节点已关联有限复核，累计 18 个有直接角色或排除对照。本轮为 A07.06 区分阶段问题、专病和人群估计，为 A12.04 增两项真实排除证据。E05.02、E05.03 仅通过历史路径迁移及自然单位判别，正面科学范围仍待验。20 个节点均开放，03.02 继续部分完成。 [二级追踪](02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) · [生命阶段](02_taxonomy/science_review/life_stage_outcome_scope_next/README.md) · [排除对照](11_validation/audit_reports/level_two_a12_04_next/README.md) · [历史迁移](02_taxonomy/science_review/g2_batch52/README.md)
+
+04.13 核实 SoilGrids 的来源角色及同剖面分组十折验证。原论文对一个覆盖率方向的解释前后不一，已保留两处原文，独立外域验证与完整训练成员待证。NCHS 第 202 号已核对固定报告和两个调查周期，具体合并文件及权利待查。 [模型证据](11_validation/audit_reports/phase04_scope_records_next/README.md) · [报告发行](11_validation/audit_reports/g2_asset_identity_batch48/README.md)
+
+Phase 05 第 96、97 批为 DREQ-0212 新增 1 项限定范围补证，核实植物凭证与专家鉴定的正式发行关系。另 4 项保存新证据与余缺。累计 308/449，余 141，正式准入为零。G2–G5 均开放。 [第 96 批](01_research/phase_05/specialist_batch96/README.md) · [第 97 批](01_research/phase_05/specialist_batch97/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch97.json) · [证据索引](07_evidence/governance/autonomous_batch47.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH47.md)

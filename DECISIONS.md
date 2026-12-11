@@ -145,3 +145,6 @@
 | D-109 | 新增四个开放二级节点的局部证据 · 2026-12-11 | 比较设计、植物器官与农业系统按真实观测边界分别复核。累计十六个局部定位，二十个节点仍开放。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_third_pass_next/README.md) |
 | D-110 | 外部评测结果按原发表口径登记 · 2026-12-11 | KappaMask 两份研究的指标口径和来源分别登记，固定权重、模型卡和使用权保留待证。 | [评测复核](11_validation/audit_reports/phase04_candidate_method_coverage_next/README.md) |
 | D-111 | LoveDA 同发行权利冲突保留 · 2026-12-11 | 同日独立存档和固定作者记录指向同一精确 DOI。保留 CC BY 4.0 与 NC-SA、禁商用的冲突及待查上游权利。 | [权利复核](11_validation/audit_reports/g2_asset_identity_batch47/README.md) |
+| D-112 | 二级开放范围分项登记 · 2026-12-11 | 保留二十个开放节点，将真实角色与排除对照、结构迁移与单位证据分别入账。两轨继续保留。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) |
+| D-113 | 土壤预测验证口径 · 2026-12-11 | 保留分组十折的验证内涵，分别登记观测来源、覆盖率原值和冲突解释，外域证据待核。 | [评测](11_validation/audit_reports/phase04_scope_records_next/README.md) |
+| D-114 | NCHS 报告和 NSFG 合并范围 · 2026-12-11 | 固定报告的独立身份与人群统计主交付可复核，具体输入发行及对应数据权利保留待证。 | [发行](11_validation/audit_reports/g2_asset_identity_batch48/README.md) |

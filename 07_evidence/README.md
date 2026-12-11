@@ -330,3 +330,9 @@
 [本轮证据索引](governance/autonomous_batch46.json) · [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_third_pass_next/verification.json) · [动物比较](../02_taxonomy/science_review/animal_comparative_scope_next/source_receipts.json) · [植物器官](../02_taxonomy/science_review/g2_batch51/source_receipts.json) · [农业系统](../11_validation/audit_reports/level_two_agricultural_systems_next/source_receipts.json) · [外部评测](../11_validation/audit_reports/phase04_candidate_method_coverage_next/verification.json) · [LoveDA 权利](../11_validation/audit_reports/g2_asset_identity_batch47/source_receipts.json)
 
 [第 94 批原证](../01_research/phase_05/specialist_batch94/evidence_receipts.json) · [第 95 批原证](../01_research/phase_05/specialist_batch95/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch95.json)
+
+## 生命阶段、二级路径迁移与土壤模型评测
+
+[本轮证据索引](governance/autonomous_batch47.json) · [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/verification.json) · [生命阶段](../02_taxonomy/science_review/life_stage_outcome_scope_next/source_receipts.json) · [排除对照](../11_validation/audit_reports/level_two_a12_04_next/source_receipts.json) · [历史迁移](../02_taxonomy/science_review/g2_batch52/source_receipts.json) · [土壤预测](../11_validation/audit_reports/phase04_scope_records_next/verification.json) · [固定人口报告](../11_validation/audit_reports/g2_asset_identity_batch48/source_receipts.json)
+
+[第 96 批原证](../01_research/phase_05/specialist_batch96/evidence_receipts.json) · [第 97 批原证](../01_research/phase_05/specialist_batch97/evidence_receipts.json) · [复算](../11_validation/audit_reports/g2_scope_coverage_batch97.json)

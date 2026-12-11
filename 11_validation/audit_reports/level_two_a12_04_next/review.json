@@ -1,0 +1,75 @@
+{
+  "baseline": "ba93acc0241adab029fa39d63a191a3f1f374402",
+  "candidate_version": "m1-draft.1",
+  "target": "A12.04",
+  "target_pointer": "/nodes/278",
+  "status": "partial_safe_negative_scope_review",
+  "g2": "open",
+  "apply_to_tree": false,
+  "target_definition_policy": "Keep the actual fixed node definition and exclusion fields intact. Conclusions below concern only safe resource identity and observation scope.",
+  "prior_records": {
+    "node_audit_pointer": "/nodes/278",
+    "conflict_id": "S12",
+    "conflict_pointer": "/items/11",
+    "conflict_state": "proposed_pending_science_review",
+    "trace_pointer": "/conflicts/11",
+    "trace_state": "m1_only_in_this_trace",
+    "authorities": [
+      {"index":1509,"endpoint":"ANZSRC-FOR:3107","relation":"related"},
+      {"index":1510,"endpoint":"NSFC:C01","relation":"related"},
+      {"index":1511,"endpoint":"OECD-FORD:1.6","relation":"related"}
+    ],
+    "historical_pairs": [
+      {"number":92,"i":91,"a":"A12.04.01","e":"E02.02.02.01","state":"phase03_conditional_carried"},
+      {"number":93,"i":92,"a":"A12.04.02","e":"E02.02.02.02","state":"phase03_conditional_carried"},
+      {"number":94,"i":93,"a":"A12.04.03","e":"E02.02.02.03","state":"retain_change"}
+    ]
+  },
+  "adjudication_axis": {
+    "safe_correction": "同一主题词不能替代独立资源身份、直接观察对象或实际主要交付。区分宏观动物的观察记录、农业生产汇总和其他仅供引用的上下文。",
+    "inspected_limit": "本次仅测试 A12.04 外域误入及跨轨范围误继承，不补专业正面纳排条件。",
+    "proof_gap": "范围中的自然现象、群组、环境或生产背景不足以从非目标对象转推目标专业科学内容。"
+  },
+  "public_cases": [
+    {
+      "id": "NEON_RELEASE_2025",
+      "identity": "Breeding landbird point counts, RELEASE-2025 / DOI 10.48443/3nka-yg96",
+      "identity_proof": "NEON-RELEASE-2025",
+      "prior_scope": "02_taxonomy/science_review/g2_batch23/review.json#/metadata_cases/0",
+      "role": "macroscopic_survey_observation",
+      "located": true,
+      "expected": "outside_macro_scope",
+      "direct_output": "固定发行中的野外陆鸟出现与点计数观察。",
+      "limit": "不从点计数题录推定未检事件、种间关系、其他生物分类内容或完整样点数据。生态观察的相邻 E 轨路径不能授权其他专业主题的主分类。"
+    },
+    {
+      "id": "USDA_CROP_PRODUCTION_2024",
+      "identity": "USDA NASS Crop Production Annual Summary 2024 / 2025-01-10 issue",
+      "identity_proof": "USDA-2024-ISSUE",
+      "scope_proof": "USDA-CROP-SERIES",
+      "prior_scope": "02_taxonomy/science_review/g2_batch15/review.json#/cases/1",
+      "role": "listed_crop_production",
+      "located": true,
+      "expected": "outside_production_scope",
+      "direct_output": "农业种植与收获面积、单产或产量的汇总统计。",
+      "limit": "仅核发布期次和既有的官方报告口径。年度生产结果及同地域背景均不能替代另一科学观察对象。"
+    }
+  ],
+  "shadow_cases": [
+    {"id":"A01","role":"macroscopic_survey_observation","located":true,"expected":"outside_macro_scope"},
+    {"id":"A02","role":"listed_crop_production","located":true,"expected":"outside_production_scope"},
+    {"id":"A03","role":"environment_context","located":true,"expected":"context_only"},
+    {"id":"A04","role":"bibliographic_scope_only","located":true,"expected":"context_only"},
+    {"id":"A05","role":"macroscopic_survey_observation","located":false,"expected":"identity_pending"},
+    {"id":"A06","role":"listed_crop_production","located":false,"expected":"identity_pending"},
+    {"id":"A07","role":"claimed_relationship_unverified","located":true,"expected":"role_pending"},
+    {"id":"A08","role":"mixed_major_outputs","located":true,"expected":"competition_pending"},
+    {"id":"A09","role":"unreviewed_target_scope","located":true,"expected":"target_positive_not_adjudicated"},
+    {"id":"A10","role":"no_actual_output_proof","located":true,"expected":"role_pending"}
+  ],
+  "remaining": [
+    "S12 仍是候选边界规则。本轮反例不关闭任何积极科学范围、不证明历史 A/E 跨轨等价或不等价。",
+    "未取得也未检查 A12.04 的正面科学发行、记录、权利和专门应用结果。按现行科学审查要求保留开放。",
+    "三个旧主题锚点各自保持 related，不以主题锚点或观察字段齐全表示专业得证。"
+  ]
+}
