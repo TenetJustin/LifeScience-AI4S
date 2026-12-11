@@ -575,3 +575,13 @@ Phase 05 第 120、121 批新增 0 项限定补证，另 2 项保留待证。累
 ABS 的 167 条字段约束已进入仓库常规复验，九项改写、漏项和升级误判的负例均被拒绝。eBird 预测性能与独立 BBS 宏观趋势对照采用各自分母，BBS 历史发行仍有范围缺口。G2–G5 开放。 [权威回归](11_validation/audit_reports/authority_field_repository_gate_next/README.md) · [独立参照](11_validation/audit_reports/phase04_independent_observation_next/README.md)
 
 Phase 05 第 122、123 批新增 1 项限定补证，另 1 项保留待证。累计 316/449，余 133，其中 32 项已复核仍待证，101 项待重点审核。正式类型准入为零。 [第 122 批](01_research/phase_05/specialist_batch122/README.md) · [第 123 批](01_research/phase_05/specialist_batch123/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch123.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH60.md)
+
+## 两项观测的未决证据与限定补证
+
+逐条对账八项科学证据条件。其中三项关系到窄义直接观测，两项关系到两轨归属，三项涉及加总、未检出及跨事件矩阵等扩展范围。以发行绑定、实际字段和原证定位逐项复核。 [未决证据清单](11_validation/audit_reports/g2_observation_open_evidence_next/README.md)
+
+INBO 1.7 固定 EML 的整版覆盖和发生级状态已核，逐事件共同调查框、完成或取消的状态以及缺报解释仍无确切同版说明。Harvard 官方页面分列观察日期、阶段比例、缺失值及日期型汇总，可作为明确的出版对照。NEON 的发行级取值和明确未观测仍待绑定。 [INBO 证据](02_taxonomy/science_review/g2_batch66/README.md) · [物候字段](11_validation/audit_reports/phenology_observation_value_scope_next/README.md)
+
+Harvard 项目目录与登记中的范围不同，EDI 精确发行访问和实际分发授权分开逐项登记。USGS 历史计数发行与论文所引分析结果分别定位，Fink 的 BBS 使用版次仍待证。G2–G5 开放。 [EDI 发行与权利](11_validation/audit_reports/g2_asset_identity_batch62/README.md) · [BBS 历史版](11_validation/audit_reports/phase04_historical_binding_next/README.md)
+
+Phase 05 第 124、125 批新增 0 项限定补证，另 2 项保留待证。累计 316/449，余 133，其中 33 项已复核仍待证，100 项待重点审核。正式类型准入为零。 [第 124 批](01_research/phase_05/specialist_batch124/README.md) · [第 125 批](01_research/phase_05/specialist_batch125/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch125.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH61.md)

@@ -1,0 +1,96 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "gate": "G2",
+  "gate_status": "open",
+  "formal_type_admissions": 0,
+  "requirements": [
+    {
+      "id": "0190-observation-day",
+      "demand_id": "DREQ-0190",
+      "applies_to": "direct_observation_type",
+      "release": "10.48443/p75s-7p48",
+      "required_evidence": "同版实义明确的字段或发布说明，能把观察日期、已定义主体和具名繁殖阶段组成同一实际观察键。必须区分记录日与估计的发生日。",
+      "current_evidence_limit": "现有固定发行与通用指南可以限定自然状态的范围，尚无发行专用字段字典。",
+      "required_scope": "actual_date_unit_and_stage",
+      "fixed_locator": "/neon_case/guides/exact_release_guide_binding_verified",
+      "state": "open"
+    },
+    {
+      "id": "0190-observed-absence-and-unknown",
+      "demand_id": "DREQ-0190",
+      "applies_to": "direct_observation_type",
+      "release": "10.48443/p75s-7p48",
+      "required_evidence": "发行所用状态字段的确切词义和适用对象，分开已观察阴性、报告不确定、未观察和空项。",
+      "current_evidence_limit": "已有出版指南列出一般状态，实际发行的实施和覆盖尚待证。",
+      "required_scope": "explicit_negative_uncertainty_and_unknown",
+      "fixed_locator": "/decision/release_specific_missing_value_encoding_verified",
+      "state": "open"
+    },
+    {
+      "id": "0190-whole-and-plot",
+      "demand_id": "DREQ-0190",
+      "applies_to": "ae_path",
+      "release": "10.48443/p75s-7p48",
+      "required_evidence": "以实际科学对象和发表单位判断整株及斑块。材料必须说明斑块输出是否可回溯独立的完整个体。",
+      "current_evidence_limit": "独立审查已证斑块和个体属于不同可表达粒度，未获同版的斑块向整株单位的绑定。第 52 条只允许候选范围检验。",
+      "required_scope": "whole_individual_or_defined_plot_assignment",
+      "fixed_locator": "defined_plot",
+      "state": "open"
+    },
+    {
+      "id": "0234-complete-event-and-unit",
+      "demand_id": "DREQ-0234",
+      "applies_to": "direct_observation_type",
+      "release": "10.48443/3nka-yg96",
+      "required_evidence": "取得与发行绑定的已调查状态、实际事件键、发生记录键及报告个体数的字段语义。",
+      "current_evidence_limit": "前后版本指南的连接键不同，元数据证明该产品研究计数，无法直接给 2025 版回填结构。",
+      "required_scope": "completion_event_occurrence_and_count_fields",
+      "fixed_locator": "actual_release_schema_and_completion",
+      "state": "open"
+    },
+    {
+      "id": "0234-dedup-and-aggregated-count",
+      "demand_id": "DREQ-0234",
+      "applies_to": "extended_scope",
+      "release": "10.48443/3nka-yg96",
+      "required_evidence": "明确同事件同分类单元发生记录可否去重加总，要求来源规定重复、修订和可加性的处理。",
+      "current_evidence_limit": "范围定义支持来源已声明的发生级个体数。多行的记录数量不等于个体数，汇总属于单独的扩展候选。",
+      "required_scope": "duplicates_revisions_and_count_additivity",
+      "fixed_locator": "event_taxon_rollup",
+      "state": "open"
+    },
+    {
+      "id": "0234-nondetection-denominator",
+      "demand_id": "DREQ-0234",
+      "applies_to": "extended_scope",
+      "release": "10.48443/3nka-yg96",
+      "required_evidence": "发行确认明示未检出，或确认事件完成、全范围及隐式缺行报告策略。实际使用的分母要可回查。",
+      "current_evidence_limit": "一般词汇支持表示未检出。原版字段、全范围、报告策略及分母尚待查，单次实际计数可以另行复核。",
+      "required_scope": "taxon_coverage_detection_and_denominator",
+      "fixed_locator": "negative_scope_denominator",
+      "state": "open"
+    },
+    {
+      "id": "0234-matrix-row-and-comparability",
+      "demand_id": "DREQ-0234",
+      "applies_to": "extended_scope",
+      "release": "10.5061/dryad.nc95n/1",
+      "required_evidence": "出版矩阵有可回查的行键和调查聚合定义、比较分母、零值与缺失语义。",
+      "current_evidence_limit": "已定位带 DOI 的矩阵组件。论文的样方汇总和轮次模型不证明工作簿行单位。",
+      "required_scope": "matrix_row_denominator_comparability",
+      "fixed_locator": "matrix_and_temporal_comparability",
+      "state": "open"
+    },
+    {
+      "id": "0234-community-purpose-and-frame",
+      "demand_id": "DREQ-0234",
+      "applies_to": "ae_path",
+      "release": "10.15468/wwrgcd",
+      "required_evidence": "以已绑定发行的主要科学用途及事件内共同多分类单元调查框，验证第 90 条的群落组成局部范围。",
+      "current_evidence_limit": "元数据证明候选发生记录和调查关联的结构，全期监测主题不能直接证明每个事件的共同调查框。",
+      "required_scope": "common_taxonomic_frame_and_community_output",
+      "fixed_locator": "row90_shared_assemblage_core",
+      "state": "open"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "g2": "open",
+  "dreq": "DREQ-0234",
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "row90_as_found": {
+    "a": "A06.03.02",
+    "e": "E02.02.01.02",
+    "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+    "proposed_relation": "conditional_same_scope",
+    "usable_for_automatic_conversion": false,
+    "exact_match_authorized": false
+  },
+  "pinned_prior": {
+    "02_taxonomy/science_review/g2_batch59/source_receipts.json": "050524142c41e4316c2c899707581ef328c0cd0edda860324031e14564af0a65",
+    "11_validation/audit_reports/g2_observation_review_docket_next/docket.json": "dc1e87b80fe6b3106e671be65db3a6513873250e3f02099d22ddbd0e0461aa61",
+    "02_taxonomy/science_review/g2_batch65/review.json": "348785955ee248ca8d273282c568df2c041aebdadf03bdd1403d720fc1503314"
+  },
+  "subject": {
+    "doi": "10.15468/wwrgcd",
+    "fixed_publisher_version": "1.7",
+    "date": "2025-10-08",
+    "frozen_eml_package_id": "81b909c7-5612-4148-8e70-99fea2cdb572/v1.7",
+    "schema": "SAMPLING_EVENT"
+  },
+  "publisher_claims": {
+    "event_definition_reference": "eventID is declared in the event core",
+    "occurrence_amount_definition": "number of recorded individuals and present/absent reported for an occurrence",
+    "dataset_taxonomic_description": "release metadata describes 51 species across the dataset",
+    "dataset_taxonomic_structured_finest_rank": "order",
+    "survey_effort_heterogeneity_disclosed": true,
+    "why_not_combined": "全发行的涵盖物种数、计划说明和已报发生不能证明某一次调查事件内全部目标范围、已完成或无记录状态。"
+  },
+  "direct_dictionary_assessment": {
+    "publisher_frozen_eml_has_attribute_dictionary": false,
+    "registry_metadata_list_types": [
+      "EML"
+    ],
+    "registry_document_has_attribute_dictionary": false,
+    "registry_document_package_id": "81b909c7-5612-4148-8e70-99fea2cdb572",
+    "registry_document_diverges_from_versioned_package_id": true,
+    "github_public_tags_returned": [],
+    "source_scope": "已核的公开入口只提供版本题录与 EML 描述；未找到独立且明确绑定 v1.7 的字段词典。无从断定其他材料不存在，未寻址、未读取数据档案。"
+  },
+  "review_conditions": [
+    {
+      "id": "PUBLISHER_VERSION_BOUND",
+      "verdict": "support",
+      "comment": "出版者固定 EML 和目录确立 v1.7 及其发布日期。"
+    },
+    {
+      "id": "OCCURRENCE_COUNT_REPORTING",
+      "verdict": "support",
+      "comment": "发生扩展描述有已记录个体数、物种名与显式 present/absent。其层级是发生，不是整个事件或群落合计。"
+    },
+    {
+      "id": "EVENT_EXECUTED_COMPLETED_AT_THIS_VERSION",
+      "verdict": "hold",
+      "comment": "有可定位事件标识，但已查文证未分列已实施、取消和未观察等执行状态及其触发规则。"
+    },
+    {
+      "id": "SHARED_MULTI_TAXON_FRAME_PER_EVENT",
+      "verdict": "hold",
+      "comment": "全发行涵盖分类单元，不能推出事件范围。仍缺已完成事件或型别的目标范围、适用性和计数覆盖说明。"
+    },
+    {
+      "id": "MISSING_ROW_POLICY_IN_THIS_VERSION",
+      "verdict": "hold",
+      "comment": "显式发生状态的描述不能解释无发生行、缺计数或缺事件。需要本版词典或发布方说明。"
+    },
+    {
+      "id": "WHOLE_RELEASE_POOLING_OR_DEFAULT_NEGATIVE",
+      "verdict": "exclude",
+      "comment": "不把全期覆盖、一般 GBIF 规则、事件 ID、计数属性或计划调查作为完整群落框、行缺失或隐式未检出证据。"
+    }
+  ],
+  "scientific_decision": {
+    "positive_event_linked_count_scope_remains_supported": true,
+    "actual_release_has_concurrent_three_criteria_evidence": false,
+    "conditional_row90_eligible_on_scope_only": true,
+    "all_event_count_scope_as_verified_data_type": false,
+    "release_specific_absence_inferred": false,
+    "remaining_required_direct_record": "明确指向 v1.7 的字段词典或可核出版说明，并列出已实施/取消状态、逐事件调查框、计数单位和缺报策略。"
+  },
+  "fixtures": [
+    {
+      "id": "explicit_count_in_versioned_metadata_only",
+      "pinned": true,
+      "executed": false,
+      "per_event_frame": false,
+      "count_description": true,
+      "missing_policy": false,
+      "expected": "hold_execution_and_frame"
+    },
+    {
+      "id": "known_event_no_common_frame",
+      "pinned": true,
+      "executed": true,
+      "per_event_frame": false,
+      "count_description": true,
+      "missing_policy": false,
+      "expected": "hold_common_frame"
+    },
+    {
+      "id": "dataset_level_taxa_and_scheduled_event",
+      "pinned": true,
+      "executed": false,
+      "per_event_frame": false,
+      "count_description": true,
+      "missing_policy": true,
+      "expected": "hold_execution_and_frame"
+    },
+    {
+      "id": "event_and_frame_count_not_defined",
+      "pinned": true,
+      "executed": true,
+      "per_event_frame": true,
+      "count_description": false,
+      "missing_policy": false,
+      "expected": "hold_count_or_status"
+    },
+    {
+      "id": "event_frame_and_positive_count_missing_policy_unknown",
+      "pinned": true,
+      "executed": true,
+      "per_event_frame": true,
+      "count_description": true,
+      "missing_policy": false,
+      "expected": "positive_count_scope_only"
+    },
+    {
+      "id": "bound_event_frame_count_and_missingness",
+      "pinned": true,
+      "executed": true,
+      "per_event_frame": true,
+      "count_description": true,
+      "missing_policy": true,
+      "expected": "direct_count_and_missing_policy_ready_for_review"
+    },
+    {
+      "id": "registry_projection_has_no_version_suffix",
+      "pinned": false,
+      "executed": true,
+      "per_event_frame": true,
+      "count_description": true,
+      "missing_policy": true,
+      "expected": "hold_release_binding"
+    },
+    {
+      "id": "common_frame_present_but_execution_unknown",
+      "pinned": true,
+      "executed": false,
+      "per_event_frame": true,
+      "count_description": true,
+      "missing_policy": true,
+      "expected": "hold_event_execution"
+    }
+  ],
+  "formal_type_admissions": 0,
+  "candidate_field_edits": 0,
+  "mapping_edits": 0,
+  "scientific_payloads_fetched": 0,
+  "gate_signed": false
+}

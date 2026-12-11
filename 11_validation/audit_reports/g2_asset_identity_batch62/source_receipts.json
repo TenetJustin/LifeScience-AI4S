@@ -1,0 +1,153 @@
+{
+  "H62-HARVARD": {
+    "method": "GET",
+    "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 200,
+    "content_type": "text/html;charset=utf-8",
+    "metadata_bytes": 43376,
+    "metadata_sha256": "597d1d2138923fa1f006e3674ff364752a13eee5987d592ebd14f86f8ac804fd",
+    "observed": {
+      "citation_matches_fixed_release": true,
+      "shows_license_cc0": true,
+      "links_cc0_spdx": true,
+      "author_notification_requested": true,
+      "consultation_strongly_encouraged": true,
+      "calls_for_proper_acknowledgement": true,
+      "links_exact_package_metadata": true,
+      "links_unversioned_author_csv": true
+    }
+  },
+  "H62-DATACITE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 11302,
+    "metadata_sha256": "255c16c44080fa57e30d973e89ef3a12cb2b91e3dc77f0137b277d3c0fc17666",
+    "observed": {
+      "doi": "10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "dataPackage",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "publicationYear": 2024,
+      "version": null,
+      "dates": [
+        {
+          "date": "2024",
+          "dateType": "Issued"
+        }
+      ],
+      "registered": "2024-02-16T14:27:33.000Z",
+      "rightsList": [],
+      "identifiers": [
+        {
+          "identifier": "https://pasta.lternet.edu/package/eml/knb-lter-hfr/3/37",
+          "identifierType": "URL"
+        }
+      ],
+      "url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-hfr.3.37"
+    }
+  },
+  "H62-EDI-POLICY": {
+    "method": "GET",
+    "url": "https://edirepository.org/about/edi-policy#data-policy",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 56733,
+    "metadata_sha256": "055240964e215b9fb0ce0242c63e9b0adba4e74495f78d163809125804ff81b1",
+    "observed": {
+      "policy_display_updated": "2026-04-01",
+      "supports_package_data_access_controls": true,
+      "access_control_must_be_stated_in_package_metadata": true,
+      "restricted_data_not_shared_to_dataone": true,
+      "follows_depositor_rights_from_metadata": true,
+      "describes_default_cc0_and_etiquette": true
+    }
+  },
+  "H62-EDI-PORTAL": {
+    "method": "GET",
+    "url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-hfr.3.37",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 200,
+    "content_type": "text/html;charset=ISO-8859-1",
+    "metadata_bytes": 16589,
+    "metadata_sha256": "649fc9b26a7455d4a6cb54b108a80427c3d08fae8e918591cb62377d497adea2",
+    "observed": {
+      "body_contains_package_id": false,
+      "body_contains_hf003_title_phrase": false,
+      "links_edi_data_policy": true
+    }
+  },
+  "H62-EDI-EML": {
+    "method": "GET",
+    "url": "https://pasta.lternet.edu/package/metadata/eml/knb-lter-hfr/3/37",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  },
+  "H62-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 302,
+    "location": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-hfr.3.37",
+    "server": "envoy"
+  },
+  "H62-DATAONE-RESOLVE": {
+    "method": "GET",
+    "url": "https://cn.dataone.org/cn/v2/resolve/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fknb-lter-hfr%2F3%2F37",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 503,
+    "location": null,
+    "server": "envoy"
+  },
+  "H62-DATAONE-META": {
+    "method": "GET",
+    "url": "https://cn.dataone.org/cn/v2/meta/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fknb-lter-hfr%2F3%2F37",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 503,
+    "location": null,
+    "server": "envoy"
+  },
+  "H62-HARVARD-FILE-LINK": {
+    "method": "HEAD",
+    "url": "https://harvardforest.fas.harvard.edu/data/p00/hf003/hf003-02-daily.csv",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 302,
+    "location": "https://harvardforest1.fas.harvard.edu/data/p00/hf003/hf003-02-daily.csv",
+    "server": "envoy"
+  },
+  "H62-HARVARD-FILE-TARGET": {
+    "method": "HEAD",
+    "url": "https://harvardforest1.fas.harvard.edu/data/p00/hf003/hf003-02-daily.csv",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:04:14+08:00",
+    "status": 200,
+    "content_type": "application/octet-stream",
+    "headers": {
+      "Content-Length": "13969",
+      "Last-Modified": "Sat, 10 Feb 2024 22:42:41 GMT",
+      "ETag": "\"4113d674725cda1:0\"",
+      "Content-Disposition": null,
+      "Link": null
+    }
+  }
+}

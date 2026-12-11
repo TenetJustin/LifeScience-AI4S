@@ -1,0 +1,149 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "capture_scope": "Public release, cross-reference and aggregate outcome roles, with no values or procedures.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch123.jsonl",
+    "sha256": "612cc0d52bbb0f7d02fc6caafefa178412f112ec23449763b9bebf9ff6f4b354",
+    "candidate_status": "awaits_focused_review"
+  },
+  "sources": [
+    {
+      "source_id": "PRIOR-DECISION",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030016",
+      "effective_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030016",
+      "retrieved_at": "2026-12-11T02:01:48+00:00",
+      "status_code": 200,
+      "bytes": 46570,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "7f1298bc330f0e77ada695a8719e7451a3c8106b90e2be6ff42e97eccf278bd6",
+      "edition": "FDA PMA P030016; decision 2005-12-22",
+      "extension": "html",
+      "cache_key": "priorpma",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    },
+    {
+      "source_id": "PRIOR-SUMMARY",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030016B.pdf",
+      "effective_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030016B.pdf",
+      "retrieved_at": "2026-12-11T02:01:49+00:00",
+      "status_code": 200,
+      "bytes": 1093008,
+      "content_type": "application/pdf",
+      "sha256": "c2ed0002e346df2a1149579747b7afc1c2e96bdccf8a92067d77652079bd7e61",
+      "edition": "FDA PMA P030016 SSED referenced by P030016/S035; decision identity from PMA register",
+      "extension": "pdf",
+      "cache_key": "prior_s",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    },
+    {
+      "source_id": "SUPPLEMENT-DECISION",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030016S035",
+      "effective_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030016S035",
+      "retrieved_at": "2026-12-11T02:01:10+00:00",
+      "status_code": 200,
+      "bytes": 41277,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "6545a2081778c08456231b9a293c5128b0985169b844021e69aaff0bb9d7ac52",
+      "edition": "FDA PMA supplement P030016/S035; decision 2022-03-25",
+      "extension": "html",
+      "cache_key": "decision",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    },
+    {
+      "source_id": "SUPPLEMENT-SUMMARY",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030016S035B.pdf",
+      "effective_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030016S035B.pdf",
+      "retrieved_at": "2026-12-11T02:01:10+00:00",
+      "status_code": 200,
+      "bytes": 967868,
+      "content_type": "application/pdf",
+      "sha256": "469cc66ab2407c8d9c34ae9dcec0f2a0c5cec7ed129d909677c880250f59790e",
+      "edition": "FDA PMA P030016/S035 SSED; decision 2022-03-25",
+      "extension": "pdf",
+      "cache_key": "summary",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    },
+    {
+      "source_id": "FDA-CONCEPT",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and",
+      "effective_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and",
+      "retrieved_at": "2026-12-11T02:01:10+00:00",
+      "status_code": 200,
+      "bytes": 37828,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "0cec14c0135a99cce37b492e3170d2ad1ae5840f4866db1d035169fc26044c4f",
+      "edition": "FDA guidance edition dated September 2023; prospective scope comparator only",
+      "extension": "html",
+      "cache_key": "fda_bio",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    },
+    {
+      "source_id": "FEDERAL-RULE",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-814/subpart-C/section-814.44",
+      "effective_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-814/subpart-C/section-814.44",
+      "retrieved_at": "2026-12-11T02:01:10+00:00",
+      "status_code": 200,
+      "bytes": 92654,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "6e401fd6e9e4d6b1d4b3dd8334ea8f838d383382700cedd2afad7ee73bfa1cdb",
+      "edition": "eCFR Title 21 §814.44(d)(1), current as captured; administrative role only",
+      "extension": "html",
+      "cache_key": "rule",
+      "access_scope": "public regulatory document identity and reporting roles only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B124-PRIOR-REGISTER",
+      "source_id": "PRIOR-DECISION",
+      "locator": "PMA Number and Decision Date; Summary download reference",
+      "nearby_text": "P030016 注册决定日为 2005-12-22，链接指向同号安全有效性摘要。"
+    },
+    {
+      "id": "B124-ACTUAL-RESULT-SUMMARY",
+      "source_id": "PRIOR-SUMMARY",
+      "locator": "PDF physical page 6, Biocompatibility / Table S-3 (result column)",
+      "nearby_text": "2005 号件原始公开摘要有按评价项目列出的结果汇总，可定位到条目类别和对应结果。该汇总未提供将结果回接到材料批号、试件或单次观测的关联字段。小节另有更早 PMA P990013 的材料历史说明，本批未核该早期件。"
+    },
+    {
+      "id": "B124-SUPPLEMENT-REGISTER",
+      "source_id": "SUPPLEMENT-DECISION",
+      "locator": "PMA Number, Supplement Number, Decision Date, Summary link",
+      "nearby_text": "2022-03-25 的 P030016/S035 是监管补件，决定日、批准令及 SSED 链接是不同字段。"
+    },
+    {
+      "id": "B124-HISTORICAL-CROSS-REFERENCE",
+      "source_id": "SUPPLEMENT-SUMMARY",
+      "locator": "PDF physical page 8, B. Animal Studies, opening two lines",
+      "nearby_text": "补件相容性小节明确引用 P030016 的 SSED；该段是旧件成果引用。"
+    },
+    {
+      "id": "B124-GUIDANCE-SCOPE",
+      "source_id": "FDA-CONCEPT",
+      "locator": "September 2023; guidance overview on evaluating medical device biocompatibility",
+      "nearby_text": "2023 官方法规指导解释相容性评价概念，仅用于术语比对。"
+    },
+    {
+      "id": "B124-PUBLICATION-ROLE",
+      "source_id": "FEDERAL-RULE",
+      "locator": "§814.44(d)(1), approval order and published summary",
+      "nearby_text": "条文明定批准令、公众通知和作为决定依据的信息摘要的不同角色。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0493",
+      "original_pma": "P030016",
+      "original_pma_decision_date": "2005-12-22",
+      "supplement_pma": "P030016/S035",
+      "supplement_pma_decision_date": "2022-03-25",
+      "prior_evaluation_result_summary_verified": true,
+      "supplement_explicitly_cites_prior_evaluation_summary": true,
+      "approval_and_observation_equivalence_verified": false,
+      "original_lot_observation_or_specimen_linkage_verified": false,
+      "clinical_outcome_as_material_function_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

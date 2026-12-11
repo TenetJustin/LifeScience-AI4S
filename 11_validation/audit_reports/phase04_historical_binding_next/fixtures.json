@@ -1,0 +1,104 @@
+[
+  {
+    "id": "candidate_count_2016_exists",
+    "claim": "raw_2016_exists",
+    "value": true,
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "raw_point_count_binding",
+    "claim": "fink_used_raw_2016",
+    "value": "10.5066/f7w0944j",
+    "expected": "unverified"
+  },
+  {
+    "id": "2015_analysis_version",
+    "claim": "registered_version",
+    "value": [
+      "analysis_2015",
+      "12.23.2015"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "bibliography_version_read_as_doi_title",
+    "claim": "registered_version",
+    "value": [
+      "analysis_2015",
+      "2.07. 2017"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "2016_in_old_analysis",
+    "claim": "analysis_end_year",
+    "value": [
+      "analysis_2015",
+      2016
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "2017_analysis_window",
+    "claim": "analysis_end_year",
+    "value": [
+      "analysis_2017",
+      2017
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "latest_release_as_historical_link",
+    "claim": "new_archive_binds_paper",
+    "value": "10.5066/p1osnsfc",
+    "expected": "unverified"
+  },
+  {
+    "id": "explicit_2017_relationship",
+    "claim": "input_link",
+    "value": "10.5066/f76972v8",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "2016_link_not_registered",
+    "claim": "input_link",
+    "value": "10.5066/f7w0944j",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "acknowledged_contribution",
+    "claim": "author_contribution",
+    "value": true,
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "exact_contribution_bytes",
+    "claim": "supplied_table_identity",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "2017_capture_located",
+    "claim": "archive_available_listing",
+    "value": "20170711125803",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "2017_capture_content",
+    "claim": "archive_body_readable",
+    "value": true,
+    "expected": "blocked"
+  },
+  {
+    "id": "similar_national_metadata",
+    "claim": "country_cutoff_solution",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "zero_query_as_absence",
+    "claim": "absence_of_2016_edition",
+    "value": true,
+    "expected": "unsupported_scope"
+  }
+]

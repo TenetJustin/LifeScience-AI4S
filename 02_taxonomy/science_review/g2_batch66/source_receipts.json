@@ -1,0 +1,110 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "source_records": [
+    {
+      "id": "INBO_RELEASE_EML",
+      "url": "https://ipt.inbo.be/eml.do?r=bms-occurrences&v=1.7",
+      "role": "publisher_versioned_eml",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:00:34+00:00",
+      "response_bytes": 19195,
+      "response_sha256": "df8203a83d8c69f98e7ee8249b06809625496988f327a387be9239c819817307",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "INBO_RELEASE_WEB",
+      "url": "https://ipt.inbo.be/resource?r=bms-occurrences&v=1.7",
+      "role": "publisher_versioned_metadata_landing",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:00:35+00:00",
+      "response_bytes": 74811,
+      "response_sha256": "b768deed8541c2a24b7f7ec74b2d4135a41172876c5c37b20d9a60b070ee9c17",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "GBIF_DATASET_REGISTRY",
+      "url": "https://api.gbif.org/v1/dataset/81b909c7-5612-4148-8e70-99fea2cdb572",
+      "role": "registry_release_context",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:01:29+00:00",
+      "response_bytes": 17750,
+      "response_sha256": "a689d4bb74777ca18cdd04279976c725298515cbc5afa3f642ca9b2e8c354e0b",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "GBIF_DATASET_METADATA_LIST",
+      "url": "https://api.gbif.org/v1/dataset/81b909c7-5612-4148-8e70-99fea2cdb572/metadata",
+      "role": "public_publisher_metadata_listing",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:01:29+00:00",
+      "response_bytes": 254,
+      "response_sha256": "e4b83379dc49c77eae848e5fffc7f11add09f29313fe92a3b487a1932f98378d",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "GBIF_DATASET_DOCUMENT",
+      "url": "https://api.gbif.org/v1/dataset/81b909c7-5612-4148-8e70-99fea2cdb572/document",
+      "role": "registry_eml_projection",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:01:30+00:00",
+      "response_bytes": 19635,
+      "response_sha256": "6a35b4c535977a6a5e4da423a8611faf21e3145b124737b20bf5663be3d6e68a",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "INBO_GITHUB_TAGS",
+      "url": "https://api.github.com/repos/inbo/meetnetten-occurrences/tags?per_page=12",
+      "role": "publisher_document_version_discovery_only",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:01:29+00:00",
+      "response_bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    },
+    {
+      "id": "INBO_REPORT_CROSSREF",
+      "url": "https://api.crossref.org/works/10.21436/inbor.1834447",
+      "role": "earlier_monitoring_report_identity_only",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T02:01:29+00:00",
+      "response_bytes": 1228,
+      "response_sha256": "c54824251c412a80a6f59516f8bfeee1ec5639d857b4c104c5d1192621c89bc5",
+      "response_committed": false,
+      "scientific_data_loaded": false
+    }
+  ],
+  "scientific_payloads_fetched": 0,
+  "versioned_inbo_eml_sha256_matches_prior": "df8203a83d8c69f98e7ee8249b06809625496988f327a387be9239c819817307",
+  "blocked_requests": [
+    {
+      "url": "https://api.github.com/repos/inbo/meetnetten-occurrences/releases/tags/v1.7",
+      "http_status": 404,
+      "alternative": "INBO_RELEASE_EML",
+      "impact": "does not expose separately versioned dictionary"
+    },
+    {
+      "url": "https://www.gbif.org/dataset/81b909c7-5612-4148-8e70-99fea2cdb572",
+      "http_status": 403,
+      "alternative": "GBIF_DATASET_REGISTRY",
+      "impact": "use official registry API, not rendered page"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.21436/inbor.1834447",
+      "http_status": 404,
+      "alternative": "INBO_REPORT_CROSSREF",
+      "impact": "historical report citation only, no connection to a 1.7 field definition"
+    }
+  ],
+  "dataset_identity": {
+    "doi": "10.15468/wwrgcd",
+    "version": "1.7",
+    "date": "2025-10-08",
+    "repository_uuid": "81b909c7-5612-4148-8e70-99fea2cdb572"
+  }
+}

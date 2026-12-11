@@ -1,0 +1,89 @@
+{
+  "harvard_dictionary": {
+    "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+    "effective_url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+    "http_status": 200,
+    "retrieved_at": "2026-12-11T10:03:27+08:00",
+    "bytes": 43376,
+    "sha256": "597d1d2138923fa1f006e3674ff364752a13eee5987d592ebd14f86f8ac804fd",
+    "anchors": {
+      "matched_detailed_metadata_links": [
+        "https://search.dataone.org/#view/https://pasta.lternet.edu/package/metadata/eml/knb-lter-hfr/3/37"
+      ],
+      "visible_title_present": true,
+      "dictionary_tables": {
+        "hf003-02": {
+          "scope": "daily conditions",
+          "fields": {
+            "date": "date"
+          }
+        },
+        "hf003-03": {
+          "scope": "spring phenology",
+          "fields": {
+            "date": "date",
+            "doy": "day of year (unit: nominalDay )",
+            "tree_id": "individual identifier field present",
+            "fbud": "similar to bud condition, except it's for flower buds",
+            "fopn": "percentage of flower buds open on a tree (unit: number / missing value: NA)",
+            "fpst": "percentage of flowers past bloom, either shrivelled, pollen gone, or petals fallen (unit: number / missing value: NA)",
+            "tip": "leaf tip growth"
+          }
+        },
+        "hf003-04": {
+          "scope": "fall phenology",
+          "fields": {
+            "date": "date",
+            "doy": "day of year (unit: nominalDay )",
+            "tree_id": "individual identifier field present",
+            "fopn": "percentage of flower buds open on the tree (unit: number / missing value: NA)",
+            "fpst": "percentage of flowers past bloom, either shrivelled, pollen gone, or petals fallen (unit: number / missing value: NA)"
+          }
+        },
+        "hf003-05": {
+          "scope": "mean spring dates (individual)",
+          "fields": {
+            "fbb_doy": "day of year on which flower buds first broke with petals visible (unit: nominalDay / missing value: NA)",
+            "fopn_doy": "day of year on which 50% of the flower buds were open (unit: nominalDay / missing value: NA)"
+          }
+        },
+        "hf003-06": {
+          "scope": "mean spring dates (species)",
+          "fields": {
+            "fbb_doy": "mean day of year on which individuals of this species had their flower buds first open with visible petals (unit: nominalDay / missing value: NA)",
+            "fopn_doy": "mean day of year on which individuals of this species had 50% of their flower buds open (unit: nominalDay / missing value: NA)"
+          }
+        }
+      },
+      "phase_timing_context": {
+        "leaf_estimation_clause": true,
+        "reproductive_conditional_clause": true,
+        "tip_zero_local_clause": true
+      }
+    }
+  },
+  "edi_eml": {
+    "url": "https://pasta.lternet.edu/package/metadata/eml/knb-lter-hfr/3/37",
+    "http_status": 403,
+    "retrieved_at": "2026-12-11T10:03:27+08:00",
+    "access_reason": "Forbidden"
+  },
+  "edi_registered_package": {
+    "url": "https://pasta.lternet.edu/package/eml/knb-lter-hfr/3/37",
+    "http_status": 403,
+    "retrieved_at": "2026-12-11T10:03:27+08:00",
+    "access_reason": "Forbidden"
+  },
+  "dataone_exact_object": {
+    "url": "https://cn.dataone.org/cn/v2/object/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fknb-lter-hfr%2F3%2F37",
+    "http_status": 503,
+    "retrieved_at": "2026-12-11T10:03:27+08:00",
+    "access_reason": "Service Unavailable"
+  },
+  "dataone_exact_index": {
+    "url": "https://cn.dataone.org/cn/v2/query/solr/?q=id%3A%22https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fknb-lter-hfr%2F3%2F37%22&fl=id%2CformatId&rows=1&wt=json",
+    "http_status": 503,
+    "retrieved_at": "2026-12-11T10:03:27+08:00",
+    "access_reason": "Service Unavailable"
+  }
+}

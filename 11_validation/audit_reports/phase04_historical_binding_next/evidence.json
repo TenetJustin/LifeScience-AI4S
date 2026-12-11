@@ -1,0 +1,242 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "fink_primary",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187145/",
+      "status": 200,
+      "bytes": 246129,
+      "sha256": "61df1724d81471d9f7012da6ad026e49409790de0bf446ad604588b464969926",
+      "cache_name": "phase04_independent_bird_pmc.html",
+      "observed_at": "2026-12-11T09:51:57+08:00"
+    },
+    {
+      "id": "observations_2015",
+      "url": "https://api.datacite.org/dois/10.5066/F7C53HZN",
+      "status": 200,
+      "bytes": 11061,
+      "sha256": "71eb6a620bab1fe6473c9475ad7b557a1d163089b3bbe7a0e52402df6a5e8d5c",
+      "cache_name": "phase04_hist_bbs_2015_count.json",
+      "observed_at": "2026-12-11T10:00:20+08:00"
+    },
+    {
+      "id": "observations_2016",
+      "url": "https://api.datacite.org/dois/10.5066/F7W0944J",
+      "status": 200,
+      "bytes": 10882,
+      "sha256": "e58c7c4a073ed4cd0ec03e8aac60f00d8ff16138491e689439c749978bf4a095",
+      "cache_name": "phase04_hist_bbs_2016_count.json",
+      "observed_at": "2026-12-11T10:00:19+08:00"
+    },
+    {
+      "id": "observations_2017",
+      "url": "https://api.datacite.org/dois/10.5066/F76972V8",
+      "status": 200,
+      "bytes": 13454,
+      "sha256": "00feb67f15ea46f9431256efcd74228b66a5d880a012ebd67a7abcbc16312b5b",
+      "cache_name": "phase04_hist_bbs_2017_count.json",
+      "observed_at": "2026-12-11T10:01:01+08:00"
+    },
+    {
+      "id": "analysis_2015",
+      "url": "https://api.datacite.org/dois/10.5066/F7C24TNP",
+      "status": 200,
+      "bytes": 7017,
+      "sha256": "f74a730cb8eba5faacd3360ebce644eea72137bf68cbe6f22e86be2b5bb014e7",
+      "cache_name": "phase04_hist_bbs_2015_analysis.json",
+      "observed_at": "2026-12-11T10:00:19+08:00"
+    },
+    {
+      "id": "analysis_2017",
+      "url": "https://api.datacite.org/dois/10.5066/P9A4OAEH",
+      "status": 200,
+      "bytes": 7038,
+      "sha256": "e628786b70a2438942c3cb5299728e81b130e0ff00f2f279fbac7c9126b80833",
+      "cache_name": "phase04_hist_bbs_2017_analysis.json",
+      "observed_at": "2026-12-11T10:00:20+08:00"
+    },
+    {
+      "id": "additional_2015_registry",
+      "url": "https://api.datacite.org/dois/10.48689/acb6983f-1ba5-455b-a55b-ab439ce77bf7",
+      "status": 200,
+      "bytes": 11614,
+      "sha256": "3427351898047910252af8321461a962782798a376195815491a4849014a306d",
+      "cache_name": "phase04_hist_bbs_eccc_2015.json",
+      "observed_at": "2026-12-11T10:01:01+08:00"
+    },
+    {
+      "id": "analysis_2025",
+      "url": "https://api.datacite.org/dois/10.5066/P1OSNSFC",
+      "status": 200,
+      "bytes": 10660,
+      "sha256": "c378a32a884b1234281837601d284bd417b0f0530a86c2f379a7fa59c97be03a",
+      "cache_name": "phase04_hist_bbs_current_2025.json",
+      "observed_at": "2026-12-11T10:02:11+08:00"
+    },
+    {
+      "id": "analytic_title_search",
+      "url": "https://api.datacite.org/dois?query=titles.title%3ANorth%5C+American%5C+Breeding%5C+Bird%5C+Survey%5C+Analysis%5C+Results&page%5Bsize%5D=12",
+      "status": 200,
+      "bytes": 33498,
+      "sha256": "45bbb91af71929fafea59446e38303895ab471454f9f88562d9fced94e5b915a",
+      "cache_name": "phase04_hist_bbs_analysis_broad.json",
+      "observed_at": "2026-12-11T10:01:34+08:00"
+    },
+    {
+      "id": "availability_2017",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.mbr-pwrc.usgs.gov%2Fbbs%2Fbbs.html&timestamp=20170831",
+      "status": 200,
+      "bytes": 277,
+      "sha256": "f2514092a812bc05f04e3bded38f34e6a279b4c1aab13fb8277a07b9ef040c66",
+      "cache_name": "phase04_hist_bbs_availability.json",
+      "observed_at": "2026-12-11T10:01:34+08:00"
+    },
+    {
+      "id": "availability_2018",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.mbr-pwrc.usgs.gov%2Fbbs%2Fbbs.html&timestamp=20180930",
+      "status": 200,
+      "bytes": 277,
+      "sha256": "f0b17a59c31caa84d1cf93e3cc55595b1a9e525854c9c1a49c57e48d78c7bb5d",
+      "cache_name": "phase04_hist_bbs_availability_2018.json",
+      "observed_at": "2026-12-11T10:01:47+08:00"
+    },
+    {
+      "id": "archive_2017_body",
+      "url": "https://web.archive.org/web/20170711125803id_/https://www.mbr-pwrc.usgs.gov/bbs/bbs.html",
+      "status": 503,
+      "bytes": 91,
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "cache_name": "phase04_hist_bbs_webarchive.html",
+      "observed_at": "2026-12-11T10:01:52+08:00"
+    },
+    {
+      "id": "archive_2018_body",
+      "url": "https://web.archive.org/web/20181212041956id_/https://www.mbr-pwrc.usgs.gov/bbs/bbs.html",
+      "status": 503,
+      "bytes": 91,
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "cache_name": "phase04_hist_bbs_webarchive_2018.html",
+      "observed_at": "2026-12-11T10:02:24+08:00"
+    },
+    {
+      "id": "legacy_body",
+      "url": "https://www.mbr-pwrc.usgs.gov/bbs/bbs.html",
+      "status": 403,
+      "bytes": 25,
+      "sha256": "870d84f11d07934098167265fdbe64f27821a0e5d7843d66b6a27efe8a02461b",
+      "cache_name": "phase04_hist_bbs_legacy_bbs.html",
+      "observed_at": "2026-12-11T10:01:01+08:00"
+    },
+    {
+      "id": "sciencebase_2016_metadata",
+      "url": "https://www.sciencebase.gov/catalog/item/5cf7d4d5e4b07f02a7046479?format=json",
+      "status": 403,
+      "bytes": 25,
+      "sha256": "870d84f11d07934098167265fdbe64f27821a0e5d7843d66b6a27efe8a02461b",
+      "cache_name": "phase04_hist_bbs_2016_release_meta.json",
+      "observed_at": "2026-12-11T10:01:01+08:00"
+    }
+  ],
+  "prior_review": "11_validation/audit_reports/phase04_independent_observation_next/evidence.json",
+  "article_context": {
+    "doi": "10.1002/eap.2056",
+    "pmcid": "PMC7187145",
+    "reported_period": [
+      2007,
+      2016
+    ],
+    "bibliography_coverage": [
+      1966,
+      2015
+    ],
+    "bibliography_version": "2.07. 2017",
+    "acknowledged_sauer_provided_bbs_results": true,
+    "exact_provided_result_archive_or_table": null
+  },
+  "separate_releases": {
+    "observations_2015": {
+      "doi": "10.5066/f7c53hzn",
+      "role": "raw point-count archive",
+      "period": [
+        1966,
+        2015
+      ],
+      "title_version": "2015.1"
+    },
+    "observations_2016": {
+      "doi": "10.5066/f7w0944j",
+      "role": "raw point-count archive",
+      "period": [
+        1966,
+        2016
+      ],
+      "title_version": "2016.0"
+    },
+    "observations_2017": {
+      "doi": "10.5066/f76972v8",
+      "role": "raw point-count archive",
+      "period": [
+        1966,
+        2017
+      ],
+      "title_version": "2017.0"
+    },
+    "analysis_2015": {
+      "doi": "10.5066/f7c24tnp",
+      "role": "derived annual indices and trend estimates",
+      "period": [
+        1966,
+        2015
+      ],
+      "title_version": "12.23.2015"
+    },
+    "analysis_2017": {
+      "doi": "10.5066/p9a4oaeh",
+      "role": "derived annual indices and trend estimates",
+      "period": [
+        1966,
+        2017
+      ],
+      "references_observations": "10.5066/f76972v8"
+    },
+    "additional_2015_registry": {
+      "doi": "10.48689/acb6983f-1ba5-455b-a55b-ab439ce77bf7",
+      "role": "raw point-count archive registration",
+      "period": [
+        1966,
+        2015
+      ],
+      "publisher": "USGS Patuxent Wildlife Research Center",
+      "described_broad_scope": [
+        "United States",
+        "Canada"
+      ],
+      "equivalent_archive_members_verified": false
+    },
+    "analysis_2025": {
+      "doi": "10.5066/p1osnsfc",
+      "role": "derived annual indices and trend estimates",
+      "period": [
+        1966,
+        2025
+      ],
+      "registry_year": 2026
+    }
+  },
+  "online_archive": {
+    "viewer_2017_capture": "20170711125803",
+    "viewer_2018_capture": "20181212041956",
+    "archive_body_available_to_this_audit": false,
+    "original_viewer_available_to_this_audit": false
+  },
+  "binding": {
+    "historical_2016_raw_release_exists": true,
+    "publication_binding_to_2016_raw_verified": false,
+    "publication_binding_to_2017_analysis_verified": false,
+    "analysis_2016_distinct_metadata_in_bounded_catalog_search": false,
+    "search_is_exhaustive": false,
+    "country_subseries_explains_cutoff_verified": false,
+    "publication_binding_to_2025_analysis_verified": false
+  }
+}

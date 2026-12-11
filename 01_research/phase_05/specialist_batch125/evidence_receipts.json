@@ -1,0 +1,61 @@
+{
+  "baseline": "259425eca2ebca0a92549eccad01e071161d861f",
+  "sources": [
+    {
+      "source_id": "NCD-STUDY-PRIMARY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446938/",
+      "retrieved_at": "2026-12-11T10:00:13+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446938/",
+      "content_type": "text/html",
+      "bytes": 410507,
+      "sha256": "a7c855d2ac547fbce5560b2aac51bd15afedbcea4a03c7110955c7c14ad98a6f",
+      "publisher": "The Lancet，NCD Risk Factor Collaboration，由 NCBI PMC 收录原文",
+      "edition": "正式刊期 398(10304)；DOI 10.1016/S0140-6736(21)01330-1 / PMC8446938",
+      "publication_date": "2021-09-11"
+    },
+    {
+      "source_id": "WHO-HYPERTENSION-ISSUE",
+      "url": "https://www.who.int/publications/i/item/9789240081062",
+      "retrieved_at": "2026-12-11T10:00:13+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.who.int/publications/i/item/9789240081062",
+      "content_type": "text/html",
+      "bytes": 191540,
+      "sha256": "dd14b9156a9b779aabfec2beb801859e6b3c56de71b4726cb3ec1c000beb9f6f",
+      "publisher": "World Health Organization",
+      "edition": "Global report on hypertension / ISBN 978-92-4-008106-2，正式 2023 宏观报告入口",
+      "publication_date": "2023-09-19"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B125-NCD-OBSERVED",
+      "source_id": "NCD-STUDY-PRIMARY",
+      "locator": "Summary / 纳入来源及观察类型",
+      "nearby_text": "population-representative studies with measurement of blood pressure",
+      "interpretation": "投入分析的资料明确来自有实际测量的代表性人群调查；这不是从已报告的个人状态回填数值。"
+    },
+    {
+      "id": "B125-NCD-POPULATION",
+      "source_id": "NCD-STUDY-PRIMARY",
+      "locator": "Data analysis / 发布输出的分组轴（仅核统计单位）",
+      "nearby_text": "by country, year, and age",
+      "interpretation": "报告的估计按国家、年份及年龄分层，观察单位与输入实测读数不同。"
+    },
+    {
+      "id": "B125-NCD-STATISTIC",
+      "source_id": "NCD-STUDY-PRIMARY",
+      "locator": "Summary / 结果表述的标准化估计与不确定用语",
+      "nearby_text": "age-standardised prevalence / credible intervals",
+      "interpretation": "年龄标准化及不确定区间属于人群估计结果角色，不是单次测量数据。"
+    },
+    {
+      "id": "B125-WHO-ISSUE",
+      "source_id": "WHO-HYPERTENSION-ISSUE",
+      "locator": "WHO official publication metadata / 标题及发布日期",
+      "nearby_text": "Global report on hypertension / 19 September 2023",
+      "interpretation": "确认宏观健康报告作为独立出版物的归档身份。未据此声称可核到与另一个研究相同的记录。"
+    }
+  ]
+}
