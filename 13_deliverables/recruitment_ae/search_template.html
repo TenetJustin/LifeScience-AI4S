@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A/E 双轨检索</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,"Noto Sans CJK SC",sans-serif;color:#18343b;background:#f4f7f6}header,main{padding:20px max(16px,calc((100vw - 1060px)/2))}header{background:#113d46;color:white}header p{margin:4px 0;color:#d9ecea}h1{margin:4px 0;font-size:25px}h2{font-size:18px}label{display:block;font-weight:600}select,input{font:inherit;padding:8px 10px;border:1px solid #789b9a;border-radius:5px;color:#193940;background:white}input{width:100%}.controls{display:grid;grid-template-columns:130px 1fr;gap:12px}.table-wrap{overflow:auto;background:white;border:1px solid #c8dddb;border-radius:6px;margin:8px 0 20px}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid #dce7e5}tr:last-child td{border-bottom:0}th{background:#ebf4f2}code{font-size:.9em;overflow-wrap:anywhere}small{display:block;color:#45636a;font-size:.85em}.tree-number{border:0;background:#edf4f1;border-radius:4px;color:#094654;cursor:pointer;padding:4px;text-align:left}a{color:#00566c}.empty{padding:10px}
+@media(max-width:520px){header,main{padding:12px}.controls{grid-template-columns:1fr}th,td{padding:6px}}
+</style>
+</head>
+<body>
+<header><h1>A/E 双轨检索</h1><p>输入检索号前缀或中文、英文关键词。点击节点号码，查找该节点及后代。</p></header>
+<main>
+<div class="controls">
+<div><label for="track">分类轨道</label><select id="track"><option value="A">A · 学科</option><option value="E">E · 综合</option></select></div>
+<div><label for="query">检索号或关键词</label><input id="query" type="search" spellcheck="false" placeholder="如 A.GEN.GENOME、CARDIO、心电"></div>
+</div>
+<h2 id="asset-count" aria-live="polite"></h2>
+<div class="table-wrap"><table><thead><tr><th>样例及发布</th><th>数据类型与试行检索号</th><th>观测单位</th></tr></thead><tbody id="assets"></tbody></table></div>
+<h2 id="node-count"></h2>
+<div class="table-wrap"><table><thead><tr><th>节点检索号</th><th>完整路径</th><th>原树编号</th></tr></thead><tbody id="nodes"></tbody></table></div>
+</main>
+<script id="index-data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const index = JSON.parse(document.getElementById('index-data').textContent);
+const track = document.getElementById('track');
+const query = document.getElementById('query');
+function matches(number, terms, value) {
+    const q = value.trim().toUpperCase();
+    if (!q) return true;
+    if (/^[AE](?:\.[A-Z][A-Z0-9-]*\.?)+$/.test(q) || q === 'A' || q === 'E') {
+        const prefix = q.replace(/\.$/, '');
+        return number === prefix || number.startsWith(prefix + '.');
+    }
+    return (number + ' ' + terms).toUpperCase().includes(q);
+}
+function cell(row, value) {
+    const element = document.createElement('td');
+    if (typeof value === 'string') element.textContent = value;
+    else element.append(value);
+    row.append(element);
+}
+function appendRow(table, values) {
+    const row = document.createElement('tr');
+    for (const value of values) cell(row, value);
+    table.append(row);
+}
+function render() {
+    const name = track.value;
+    const value = query.value;
+    const assets = document.getElementById('assets');
+    const nodes = document.getElementById('nodes');
+    assets.replaceChildren();
+    nodes.replaceChildren();
+    const selectedAssets = index.assets.filter(asset => {
+        const label = asset[name];
+        return matches(label.number, [asset.title,asset.kind,asset.identity,asset.unit,asset.type_name,label.path,label.facet].join(' '), value);
+    });
+    const selectedNodes = index.nodes[name].filter(node =>
+        matches(node.number, [node.id,node.path,node.en].join(' '), value)
+    );
+    for (const asset of selectedAssets) {
+        const url = document.createElement('a');
+        url.href = asset.download;
+        url.textContent = asset.title;
+        const secondary = document.createElement('small');
+        secondary.textContent = asset.type_name + ' · ' + asset.release;
+        const title = document.createElement('div');
+        title.append(url, secondary);
+        appendRow(assets, [title, asset[name].number, asset.unit]);
+    }
+    for (const node of selectedNodes) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'tree-number';
+        btn.textContent = node.number;
+        btn.addEventListener('click', () => {
+            query.value = node.number;
+            render();
+            query.focus();
+        });
+        appendRow(nodes, [btn, node.path, node.id]);
+    }
+    document.getElementById('asset-count').textContent = selectedAssets.length + ' 条数据集样例';
+    document.getElementById('node-count').textContent = selectedNodes.length + ' 个分类节点';
+}
+query.addEventListener('input', render);
+track.addEventListener('change', () => {
+    if (/^[AE](?:\.|$)/i.test(query.value.trim())) query.value = '';
+    render();
+});
+render();
+</script>
+</body>
+</html>

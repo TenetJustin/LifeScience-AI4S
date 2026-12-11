@@ -16,6 +16,8 @@
 
 **整体进度口径**　按主计划任务的完成登记计算。当前为 43.4%（111/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
+**招聘答题交付 AE-DEMO-0.1**　完成前两题的限量示范，核验 6 类、12 个真实发行及 24 条双轨标签，输出两套完整助记检索字典、PDF、Excel 和离线检索。主计划统计沿用既定验收条件。 [提交稿、字典与样例](13_deliverables/recruitment_ae/README.md) · [验证结果](13_deliverables/recruitment_ae/verification.json) · [证据索引](13_deliverables/recruitment_ae/evidence_index.json)
+
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
 | 文件 | 用途 |
