@@ -4,6 +4,6 @@
 
 现有阶段约定继续适用。G2 之后进入正式编码和 Schema，真实资产试点依赖 Phase 06 和 07。G3 之后才能开展大规模资源研究。交付定稿依赖 G4，G5 后由负责人最终接收并对外提交。许可及试点方法可按既有规则预检。本轮完整检查结构、阶段依赖与任务归属，保留全部既有验收和关卡状态。 [阶段约定](../../../../08_governance/DELIVERY_ROADMAP.md) · [关卡权限](../../../../08_governance/GATE_AUTHORITY.md)
 
-仓库入口当前把 G3 开放作为分支研究保护。正式推进 G3 时，需要在实际签核证据到位后更新对应验证路径。回执中按阶段统计的任务数量供追踪，批准仍按既有科学、工程和风险证据执行。
+第 50 轮使用的仓库入口把 G3 开放作为分支研究保护。第 52 轮已加入核验正式签核材料的路径。回执中按阶段统计的任务数量供追踪，批准仍按既有科学、工程和风险证据执行。 [正式批准验证](../gate_approval_validation_next/README.md)
 
-从仓库根目录复跑 `python -B 11_validation/audit_reports/governance/delivery_dependency_audit_next/verify.py`。十个合成对照调用固定旧版与当前仓库校验的任务检查函数，隔离工件可读性检查。完整仓库检查继续使用 `python -B 09_scripts/validators/verify.py --repository`。
+从仓库根目录运行 `python -B 11_validation/audit_reports/governance/delivery_dependency_audit_next/verify.py --checker-ref e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef` 可重放历史回执。省略 `--checker-ref` 则检查当前程序。十个合成对照隔离其他工件检查。完整仓库检查继续使用 `python -B 09_scripts/validators/verify.py --repository`。

@@ -1,0 +1,168 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "through": 107,
+  "legacy_99_summary_reproduced": true,
+  "baseline_script_sha256": "408bb93a2154355f10b99d7b6e7d658a1698f74adae0fab8409d59ebeb5f0f96",
+  "candidate_script_sha256": "8061fe9475c1fbe58a0929338478b3b4ac47f516c6c4bf5330637ec6f7947b15",
+  "baseline_demands": 698,
+  "adjudication_rows_checked": 415,
+  "scope_counts": {
+    "baseline_focused": 249,
+    "supplemental_focused": 313,
+    "awaits_focused_review": 109,
+    "reviewed_pending": 27
+  },
+  "remaining_by_domain": {
+    "A00": 1,
+    "A01": 22,
+    "A02": 21,
+    "A03": 17,
+    "A04": 1,
+    "A05": 1,
+    "A06": 5,
+    "A07": 1,
+    "A08": 6,
+    "A09": 28,
+    "A11": 13,
+    "A12": 10,
+    "A13": 7,
+    "A14": 3
+  },
+  "fixtures_passed": 12,
+  "fixtures": [
+    {
+      "case": "valid",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 0,
+        "counted": 1
+      }
+    },
+    {
+      "case": "no_anchor_claim",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Focused scope lacks a source anchor"
+      }
+    },
+    {
+      "case": "dangling_anchor",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Unresolved source anchor or locator"
+      }
+    },
+    {
+      "case": "dangling_source",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Unresolved source anchor or locator"
+      }
+    },
+    {
+      "case": "blank_locator",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Unresolved source anchor or locator"
+      }
+    },
+    {
+      "case": "failed_response",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Focused scope lacks a usable original receipt"
+      }
+    },
+    {
+      "case": "empty_response",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Focused scope lacks a usable original receipt"
+      }
+    },
+    {
+      "case": "invalid_digest",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Focused scope lacks a usable original receipt"
+      }
+    },
+    {
+      "case": "invalid_url",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Focused scope lacks a usable original receipt"
+      }
+    },
+    {
+      "case": "duplicate_anchor",
+      "before": {
+        "exit": 0,
+        "counted": 1
+      },
+      "after": {
+        "exit": 1,
+        "diagnostic": "Duplicate source receipt or anchor"
+      }
+    },
+    {
+      "case": "pending_without_source",
+      "before": {
+        "exit": 0,
+        "counted": 0
+      },
+      "after": {
+        "exit": 0,
+        "counted": 0
+      }
+    },
+    {
+      "case": "pending_with_failed_response",
+      "before": {
+        "exit": 0,
+        "counted": 0
+      },
+      "after": {
+        "exit": 0,
+        "counted": 0
+      }
+    }
+  ],
+  "formal_type_admissions_counted": false,
+  "g2": "open"
+}

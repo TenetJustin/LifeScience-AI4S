@@ -1,5 +1,6 @@
 """Reproduce the dependency graph checks and read the current delivery prerequisites."""
 
+import argparse
 from collections import Counter
 from copy import deepcopy
 from hashlib import sha256
@@ -37,8 +38,7 @@ def validate(checker, model, plan, local):
     return {"passed": True, "task_count": count}
 
 
-def fixtures(tracker, plan, old_script):
-    latest = runpy.run_path(str(ROOT / CHECKER))
+def fixtures(tracker, plan, old_script, new_script):
     rows = []
     with TemporaryDirectory(prefix="ai4s-delivery-deps-") as relative:
         local = Path(relative)
@@ -46,6 +46,10 @@ def fixtures(tracker, plan, old_script):
         archive.parent.mkdir(parents=True)
         archive.write_bytes(old_script)
         baseline = runpy.run_path(str(archive))
+        candidate = local / "candidate" / CHECKER
+        candidate.parent.mkdir(parents=True)
+        candidate.write_bytes(new_script)
+        latest = runpy.run_path(str(candidate))
         scenarios = (
             ("repository_baseline", (), True, None),
             ("two_task_cycle", (("tasks", "03.01", "depends_on", ["03.02"]), ("tasks", "03.02", "depends_on", ["03.01"])), True, "Circular task dependency"),
@@ -93,14 +97,19 @@ def plan_dependencies(tracker, roadmap):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--checker-ref", help="Replay the candidate checker from this Git revision")
+    options = parser.parse_args()
     raw_tracker = pinned(TRACKER)
     raw_roadmap = pinned(ROADMAP)
     tracker = json.loads(raw_tracker)
-    old, new = pinned(CHECKER), (ROOT / CHECKER).read_bytes()
+    old = pinned(CHECKER)
+    new = (subprocess.check_output(["git", "show", f"{options.checker_ref}:{CHECKER}"], cwd=ROOT)
+           if options.checker_ref else (ROOT / CHECKER).read_bytes())
     check = runpy.run_path(str(ROOT / CHECKER))["check_dependency_graph"]
     task_order = check(tracker["tasks"], "depends_on", "task")
     phase_order = check(tracker["phases"], "depends_on_phases", "phase")
-    simulations = fixtures(tracker, pinned(PLAN), old)
+    simulations = fixtures(tracker, pinned(PLAN), old, new)
     assert len(task_order) == 256 and len(phase_order) == 17
     prep = "现在可做对象、许可及方法预检。"
     roadmap = raw_roadmap.decode()

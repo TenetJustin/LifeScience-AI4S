@@ -160,3 +160,6 @@
 | D-124 | 动物生产环境的双轨联合候选 · 2026-12-11 | 十二项字段合并预演。实际区域受体观测与生产问题及共同分析分别查证，原关系与正式节点保持原案。 | [候选预览](02_taxonomy/science_review/livestock_environment_overlay_next/README.md) |
 | D-125 | 果树种植用地与森林用地 · 2026-12-11 | 官方统计和术语原文区分农业用途果树与森林。按主要交付和用地审查，树冠本身不足以判断分类。 | [同级范围](11_validation/audit_reports/discipline_sibling_scope_next/README.md) |
 | D-126 | 监测参照与模型输入来源 · 2026-12-11 | 分开记录实测参考、输入和派生输出。跨域外推及部分折内输入构造保持待证。 | [评测证据](11_validation/audit_reports/phase04_measured_reference_next/README.md) |
+| D-127 | 正式关卡签核结构复跑 · 2026-12-11 | 核验前序关卡、版本、决策状态和分类证据文件。正式资源研究及对外提交的阶段约定继续执行。 | [关卡测试](11_validation/audit_reports/governance/gate_approval_validation_next/README.md) |
+| D-128 | 畜牧受体水质的局部正面范围 · 2026-12-11 | 生产问题与实际共同分析须均有出处。已有论文支持关联范围，独立归因、完整类目和数据发行仍待证。 | [范围对照](02_taxonomy/science_review/g2_batch57/README.md) |
+| D-129 | 森林管理指标与结构观测 · 2026-12-11 | 长期计划覆盖、认证及实际结构测量各自登记，管理成效和天然林适用边界待查。 | [原证](11_validation/audit_reports/discipline_forest_environment_next/README.md) |

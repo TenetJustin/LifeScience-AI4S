@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "NCBI-REPORT-RECORDS",
+    "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/file-formats/sequence-report/",
+    "retrieved_at": "2026-12-11T08:45:23+08:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "尝试的备用入口返回 HTTP 404，采用 NCBI Datasets v2 原始报告规范。",
+    "substitute_anchor_ids": [
+      "B107-NCBI-COMPONENT",
+      "B107-NCBI-REF"
+    ]
+  },
+  {
+    "source_id": "NCBI-ORGANELLE-ARCHIVE-DOC",
+    "url": "https://www.ncbi.nlm.nih.gov/refseq/about/organelle/",
+    "retrieved_at": "2026-12-11T08:46:35+08:00",
+    "status_code": 404,
+    "error": "HTTP Error 404: Not Found",
+    "result": "尝试的备用入口返回 HTTP 404，采用 NCBI Datasets v2 原始报告规范。",
+    "substitute_anchor_ids": [
+      "B107-NCBI-COMPONENT",
+      "B107-NCBI-REF"
+    ]
+  },
+  {
+    "source_id": "ENSEMBL-RELEASE-HOMOLOGY",
+    "url": "https://dec2025.archive.ensembl.org/info/genome/compara/homology_types.html",
+    "retrieved_at": "2026-12-11T08:45:23+08:00",
+    "status_code": 200,
+    "effective_url": "https://www.ensembl.org/help/articles/archives",
+    "content_type": "text/html",
+    "bytes": 13292,
+    "sha256": "65520a84b71a09ddda6486d6e5f606731f55ae6544c00a4908675858add93297",
+    "actual_page_title": "Ensembl archives — Help and documentation — Ensembl",
+    "result": "HTTP 200 实际为归档通用帮助页，未给目标关系定义。采用页脚标有 release 116 的正式关系文档和 Schema。",
+    "substitute_anchor_ids": [
+      "B107-ENS-CATEGORIES",
+      "B107-ENS-PAIR"
+    ]
+  }
+]

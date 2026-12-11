@@ -360,3 +360,9 @@
 [本轮索引](governance/autonomous_batch51.json) · [候选预演](../02_taxonomy/science_review/livestock_environment_overlay_next/verification.json) · [水环境反例](../02_taxonomy/science_review/g2_batch56/source_receipts.json) · [同级范围](../11_validation/audit_reports/discipline_sibling_scope_next/verification.json) · [福利档案](../11_validation/audit_reports/g2_asset_identity_batch52/source_receipts.json) · [实测参照](../11_validation/audit_reports/phase04_measured_reference_next/verification.json)
 
 [第 104 批](../01_research/phase_05/specialist_batch104/evidence_receipts.json) · [第 105 批](../01_research/phase_05/specialist_batch105/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch105.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch105.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch105.jsonl)
+
+## 签核回归、畜牧受体水与森林指标
+
+[本轮索引](governance/autonomous_batch52.json) · [签核回归](../11_validation/audit_reports/governance/gate_approval_validation_next/verification.json) · [受体水正面原证](../02_taxonomy/science_review/g2_batch57/source_receipts.json) · [森林范围](../11_validation/audit_reports/discipline_forest_environment_next/verification.json) · [鸟类发行](../11_validation/audit_reports/g2_asset_identity_batch53/source_receipts.json) · [FLUXCOM](../11_validation/audit_reports/phase04_release_independent_next/verification.json)
+
+[第 106 批](../01_research/phase_05/specialist_batch106/evidence_receipts.json) · [第 107 批](../01_research/phase_05/specialist_batch107/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch107.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch107.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch107.jsonl)

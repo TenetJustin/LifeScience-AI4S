@@ -288,6 +288,66 @@ def check_dependency_graph(records, reference_key, label):
         raise ValueError(f"Circular {label} dependency: {' -> '.join(error.args[1])}") from error
 
 
+def check_gate_states(tracker, evidence):
+    states = tracker["gates"]
+    require(set(states) == {f"G{number}" for number in range(1, 6)}, "Invalid gate identifiers")
+    require(states["G1"] in {"open", "passed_dual_track"}, "Invalid G1 state")
+    if states["G1"] == "passed_dual_track":
+        require("P03-G1-CONFIRMATION" in evidence and tracker.get("active_research_tracks") == ["A", "E"],
+                "Dual-track G1 has no decision evidence")
+
+    accepted = []
+    predecessor_passed = states["G1"] == "passed_dual_track"
+    for gate in ("G2", "G3", "G4", "G5"):
+        status = states[gate]
+        require(status in {"open", "passed"}, f"Invalid {gate} state")
+        if status == "passed":
+            require(predecessor_passed, f"{gate} approval requires its predecessor")
+            accepted.append(gate)
+        predecessor_passed = status == "passed"
+
+    if states["G3"] == "open":
+        require(not any(task["phase"] in {"09", "10"} and task["status"] == "completed" for task in tracker["tasks"]),
+                "Formal Phase 09/10 completion requires G3 approval")
+    if states["G5"] == "open":
+        require(not any(task["id"] == "16.20" and task["status"] == "completed" for task in tracker["tasks"]),
+                "Final external submission requires G5 approval")
+    if not accepted:
+        return
+
+    checkpoint_path = tracker.get("governance_checkpoint")
+    require(isinstance(checkpoint_path, str) and bool(checkpoint_path), "Missing gate checkpoint reference")
+    checkpoint = read_json(inside(checkpoint_path))
+    rows = {row["id"]: row for row in checkpoint["gates"]}
+    require(len(rows) == len(checkpoint["gates"]) and set(rows) == {"G2", "G3", "G4", "G5"},
+            "Invalid gate checkpoint identifiers")
+    matches = re.findall(r"^\|\s*(D-\d+)\s*\|([^\n]+)\|\s*$", (ROOT / "DECISIONS.md").read_text(), re.M)
+    decision_rows = dict(matches)
+    require(len(decision_rows) == len(matches), "Duplicate approval decision identifier")
+    for gate in rows:
+        require(rows[gate].get("status") == states[gate], f"{gate} checkpoint differs from tracker")
+    for gate in accepted:
+        check_gate_approval(gate, rows[gate], decision_rows)
+
+
+def check_gate_approval(gate, row, decisions):
+    signoff = row.get("signoff", {})
+    require(row.get("unmet") == [], f"{gate} has unresolved acceptance conditions")
+    fields = (signoff.get("reviewer"), signoff.get("reviewed_version"), signoff.get("reviewed_commit"))
+    require(all(isinstance(value, str) and bool(value.strip()) for value in fields)
+            and re.fullmatch(r"[0-9a-f]{40}", fields[2]) is not None,
+            f"{gate} lacks a versioned approval record")
+    decision = decisions.get(signoff.get("decision_id"), "").split("|", 1)[0].strip()
+    require(re.fullmatch(rf"{gate}\s*(?:正式)?(?:通过|批准)", decision) is not None,
+            f"{gate} approval has no matching DECISIONS.md status")
+    for category in ("engineering", "science", "provenance_and_risk"):
+        paths = signoff.get("evidence", {}).get(category)
+        require(isinstance(paths, list) and bool(paths), f"{gate} approval lacks {category} evidence")
+        for path in paths:
+            require(isinstance(path, str) and bool(path.strip()), f"Invalid {gate} {category} evidence path")
+            require(inside(path).is_file(), f"{gate} {category} evidence must identify a file")
+
+
 def check_project(evidence, external_paths):
     tracker = read_json(ROOT / "TASK_TRACKER.json")
     tasks = tracker["tasks"]
@@ -309,11 +369,7 @@ def check_project(evidence, external_paths):
             require(set(item["evidence_ids"]) <= set(evidence), f"Unknown task evidence: {item['id']}")
     require(all(task["status"] == "completed" for task in tasks if task["id"].startswith("00.")),
             "Phase 00 task missing completion evidence")
-    require(tracker["gates"]["G1"] in {"open", "passed_dual_track"} and tracker["gates"]["G3"] == "open",
-            "Invalid research or data-resource gate state")
-    if tracker["gates"]["G1"] == "passed_dual_track":
-        require("P03-G1-CONFIRMATION" in evidence and tracker.get("active_research_tracks") == ["A", "E"],
-                "Dual-track G1 has no decision evidence")
+    check_gate_states(tracker, evidence)
     return len(tasks)
 
 

@@ -1,0 +1,134 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "sources": [
+    {
+      "source_id": "NCBI-ASSEMBLY-REPORT",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+      "retrieved_at": "2026-12-11T08:45:23+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-assembly/",
+      "content_type": "text/html",
+      "bytes": 181874,
+      "sha256": "45c85a48d4bf73605d53d7fac0c7551ea6ed12a566e945a04859bc56af95174f",
+      "publisher": "NCBI",
+      "edition": "NCBI Datasets v2 / Genome assembly report；未核独立发布日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "NCBI-SEQUENCE-REPORT",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-sequence/",
+      "retrieved_at": "2026-12-11T08:45:23+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/genome-sequence/",
+      "content_type": "text/html",
+      "bytes": 115935,
+      "sha256": "b40d1a9922be12c8b6b51c6c3dc5683812495fcc7687fa20ed4339ccd04264cb",
+      "publisher": "NCBI",
+      "edition": "NCBI Datasets v2 / Genome sequence report；未核独立发布日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "NCBI-ASSEMBLY-MODEL",
+      "url": "https://www.ncbi.nlm.nih.gov/assembly/help/",
+      "retrieved_at": "2026-12-11T08:46:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/glossary/",
+      "content_type": "text/html",
+      "bytes": 123420,
+      "sha256": "5b8f48ef477697eff756e48c5b69cdf0c8a43b0b2266fb201d6c227f4e9c23de",
+      "publisher": "NCBI",
+      "edition": "Assembly glossary；公开术语规范，未核独立版本或日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "INSDC-FEATURE-TABLE",
+      "url": "https://www.insdc.org/submitting-standards/feature-table/",
+      "retrieved_at": "2026-12-11T08:47:00+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.insdc.org/submitting-standards/feature-table/",
+      "content_type": "text/html",
+      "bytes": 225947,
+      "sha256": "eefd37b3ce9ba2f65925e0b4b8dca407e3a9439e7160fbfaeaa5369b3181c972",
+      "publisher": "INSDC",
+      "edition": "Feature Table Definition 11.4，2026-04，未核日号",
+      "publication_date": null
+    },
+    {
+      "source_id": "ENSEMBL-HOMOLOGY",
+      "url": "https://www.ensembl.org/info/genome/compara/homology_types.html",
+      "retrieved_at": "2026-12-11T08:45:23+08:00",
+      "status_code": 200,
+      "effective_url": "https://jun2026.archive.ensembl.org/info/genome/compara/homology_types.html",
+      "content_type": "text/html",
+      "bytes": 36196,
+      "sha256": "a3f68a73edf3018cab4fab1e77735b4854f5d215152cc93b200fef8f85b4fed9",
+      "publisher": "Ensembl / EMBL-EBI",
+      "edition": "Ensembl release 116 - June 2026，发布日期未核日号",
+      "publication_date": null
+    },
+    {
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "url": "https://www.ensembl.org/info/docs/api/compara/compara_schema.html",
+      "retrieved_at": "2026-12-11T08:46:35+08:00",
+      "status_code": 200,
+      "effective_url": "https://jun2026.archive.ensembl.org/info/docs/api/compara/compara_schema.html",
+      "content_type": "text/html",
+      "bytes": 324735,
+      "sha256": "c4595e1612f28c882f1edbaeaaa3864195b7485ddea2b322879c886564887b43",
+      "publisher": "Ensembl / EMBL-EBI",
+      "edition": "Ensembl Compara Schema Documentation，页脚 Ensembl release 116 - June 2026，发布日期未核日号",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B107-NCBI-COMPONENT",
+      "source_id": "NCBI-ASSEMBLY-REPORT",
+      "locator": "Genome assembly report / OrganelleInfo Structure field table",
+      "nearby_text": "Metadata for all associated organelle genomes / Long description of the organelle genome",
+      "interpretation": "组装报告设有细胞器组件说明。未证该说明可直接代替单组件完成度记录。"
+    },
+    {
+      "id": "B107-NCBI-REF",
+      "source_id": "NCBI-SEQUENCE-REPORT",
+      "locator": "Genome sequence report / 参考类型、归档标识和组装单位字段",
+      "nearby_text": "Molecule type / The RefSeq accession of the sequence / Name of the assembly unit",
+      "interpretation": "归档标识、分子类别、所属组装单位各有字段。未保存任何对象取值。"
+    },
+    {
+      "id": "B107-NCBI-LEVEL",
+      "source_id": "NCBI-ASSEMBLY-MODEL",
+      "locator": "Glossary / Assembly level and assembly unit",
+      "nearby_text": "Complete genome All chromosomes are gapless / non-nuclear assembly unit",
+      "interpretation": "完整度术语条款定义组装尺度，非核组装单元另有身份语义。"
+    },
+    {
+      "id": "B107-INSDC-CLASS",
+      "source_id": "INSDC-FEATURE-TABLE",
+      "locator": "Feature Table Definition 11.4 / qualifier organelle / controlled values",
+      "nearby_text": "mitochondrion / plastid:chloroplast",
+      "interpretation": "官方来源材料类别的受控词表分别登记这两类术语。"
+    },
+    {
+      "id": "B107-ENS-CATEGORIES",
+      "source_id": "ENSEMBL-HOMOLOGY",
+      "locator": "Homology types / Orthologues and Paralogues",
+      "nearby_text": "ortholog_one2one / within_species_paralog",
+      "interpretation": "正式文档区分正交、旁系和其子类；未收集实例和运算资料。"
+    },
+    {
+      "id": "B107-ENS-PAIR",
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "locator": "Schema Documentation / homology and homology_member descriptions",
+      "nearby_text": "two homology_member entries for each homology entry / short description of the homology relationship",
+      "interpretation": "按发布者 Schema，关系、两个成员引用和关系描述分别编码。"
+    },
+    {
+      "id": "B107-ENS-CONFIDENCE",
+      "source_id": "ENSEMBL-COMPARA-SCHEMA",
+      "locator": "Schema Documentation / homology / is_high_confidence",
+      "nearby_text": "is_high_confidence tinyint(1) NULL",
+      "interpretation": "置信是有缺失语义的字段；类别不能自动决定置信。"
+    }
+  ]
+}

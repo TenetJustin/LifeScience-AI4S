@@ -1,0 +1,51 @@
+{
+  "baseline": "6860dccbf508e705a2187e552bc996d23d164296",
+  "case_id": "USGS_SPECIES_RESULT_SCOPE",
+  "prior_review": "02_taxonomy/science_review/g2_batch54/review.json",
+  "prior_input_receipt": "02_taxonomy/science_review/g2_batch23/source_receipts.json",
+  "release": {
+    "asset": "The North American Breeding Bird Survey, Analysis Results 1966 - 2024",
+    "doi": "10.5066/p13nu2pr",
+    "publisher": "U.S. Geological Survey",
+    "coverage_years": [1966, 2024],
+    "publisher_release_date": "2025-12-08",
+    "registry_publication_year": 2025,
+    "registry_registered_utc": "2026-02-03T15:00:11.000Z",
+    "registry_exact_publication_date": null,
+    "numeric_release_version": null,
+    "registry_rights": "CC0-1.0",
+    "rights_scope": "registered_analysis_product",
+    "registry_reported_formats": ["xml", "csv"],
+    "verified_file_inventory": null,
+    "file_digest_verified": false,
+    "distribution_head_status": 403,
+    "distribution_metadata_status": 403
+  },
+  "input_lineage": {
+    "observational_input_doi": "10.5066/p14snuv4",
+    "input_role": "survey_observation_input",
+    "publisher_explicitly_names_source_observations": true,
+    "registrar_literal_relation_from_analysis": "IsCitedBy",
+    "registrar_relation_inferred_as_equivalence": false,
+    "analysis_rights_applied_to_source": false
+  },
+  "classification": {
+    "a": "A06.03.01",
+    "e": "E02.02.01.01",
+    "scientific_role": "species_specific_population_trend_estimates",
+    "treat_as_raw_observations": false,
+    "infers_community_cooccurrence_or_distribution": false,
+    "historical_mapping_changed": false
+  },
+  "remaining": [
+    "官方发布没有给出可核实的独立修订号。需获得确切文件级目录、版本、完整性与适用条款。",
+    "若研究目标涉及样点、个体观测、群落共存或空间分布，分别审查相应的固定交付和科学证据。"
+  ],
+  "limits": {
+    "downloaded_scientific_payload": false,
+    "saved_site_observations_or_method_details": false,
+    "formal_admission": false,
+    "g2": "open",
+    "g3": "open"
+  }
+}

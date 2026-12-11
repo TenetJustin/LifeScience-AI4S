@@ -485,3 +485,13 @@ Dynamic World 官方资料区分单景估计和时间汇总，固定训练及评
 Phase 05 第 104、105 批新增 1 项限定补证，另 3 项保留待证。DREQ-0002 的参考注释元数据已由固定标准和发布说明支持。累计 311/449，余 138，其中 25 项已复核仍待证，113 项待重点审核，正式准入为零。 [第 104 批](01_research/phase_05/specialist_batch104/README.md) · [第 105 批](01_research/phase_05/specialist_batch105/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch105.jsonl)
 
 细颗粒物公开研究的监测参照、模型输入和监测站分组验证已分别登记。群体福利论文的发行许可可定位，相关独立观测数据的版本与权利未获核。 [评测范围](11_validation/audit_reports/phase04_measured_reference_next/README.md) · [论文发行](11_validation/audit_reports/g2_asset_identity_batch52/README.md) · [证据索引](07_evidence/governance/autonomous_batch51.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH51.md)
+
+## 正式签核验证、受体水正面范围与森林指标
+
+已修复仓库验证对未来 G3 正式批准的硬编码，并拦截 G3 前的 Phase 09/10 正式完成登记及 G5 前的对外提交完成登记。16 个合成对照通过，程序分别核对关卡顺序、复评、决策、版本及证据文件。实际关卡 G2–G5 继续开放。 [关卡回归](11_validation/audit_reports/governance/gate_approval_validation_next/README.md) · [实际签核规范](08_governance/GATE_AUTHORITY.md)
+
+正式期刊摘要中，一项研究将畜牧生产变量与河流水质观测趋势共同分析，满足两轨限定的水环境候选规则。另一项虽报告生产问题及水质结果，摘要可查的共同分析仍不足。森林管理计划覆盖与植被结构观察各自登记。 [受体水正面证据](02_taxonomy/science_review/g2_batch57/README.md) · [森林范围](11_validation/audit_reports/discipline_forest_environment_next/README.md)
+
+Phase 05 第 106、107 批新增 2 项限定补证，涉及版本化参考条目和知识关系元数据。另 2 项保留待证。累计 313/449，余 136，其中 27 项已复核仍待证，109 项待重点审核。正式类型准入为零。 [第 106 批](01_research/phase_05/specialist_batch106/README.md) · [第 107 批](01_research/phase_05/specialist_batch107/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch107.jsonl)
+
+核实 FLUXCOM 各项代理及比较参照，并保留跨团队复测缺口。USGS 鸟类趋势分析产品取得固定发行日期和输入登记，实际文件仍待核。 [FLUXCOM](11_validation/audit_reports/phase04_release_independent_next/README.md) · [鸟类发行](11_validation/audit_reports/g2_asset_identity_batch53/README.md) · [证据索引](07_evidence/governance/autonomous_batch52.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH52.md)
