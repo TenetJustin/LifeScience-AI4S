@@ -1,0 +1,82 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "sources": [
+    {
+      "source_id": "NASS-CROP-SURVEY",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Crop_Progress_and_Condition/",
+      "retrieved_at": "2026-12-11T10:08:21+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.nass.usda.gov/surveys/guide-to-nass-surveys/crop-progress-and-condition",
+      "content_type": "text/html",
+      "bytes": 43677,
+      "sha256": "f6110d199dbf051ac0696f3f1e13764bc3735bf3438a0b31bed3faacd61415c1",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "edition": "Crop Progress and Conditions 正式调查说明；页脚最后修订 2025-11-19，独立首发日未核",
+      "publication_date": null,
+      "revision_date": "2025-11-19"
+    },
+    {
+      "source_id": "NASS-CROP-METADATA",
+      "url": "https://www.nass.usda.gov/Charts_and_Maps/Crop_Progress_&_Condition/",
+      "retrieved_at": "2026-12-11T10:08:21+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.nass.usda.gov/charts-and-maps/crop-progress-and-condition",
+      "content_type": "text/html",
+      "bytes": 40771,
+      "sha256": "fd20fb3735ebba012973d257e424686de53620753abddb5cc16c2c081187499c",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "edition": "Crop Progress and Condition 发布主题说明，未核独立版本或发行日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "FAO-ASIS-CATALOG",
+      "url": "https://www.fao.org/giews/earthobservation/asis/index_1.jsp?lang=en",
+      "retrieved_at": "2026-12-11T10:08:21+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.fao.org/giews/earthobservation/asis/index_1.jsp?lang=en",
+      "content_type": "text/html",
+      "bytes": 1925315,
+      "sha256": "f53183300cf5a13040aae6633c0c55a9891dad4fc5bd08fc4fe8b70198cd5080",
+      "publisher": "FAO Global Information and Early Warning System",
+      "edition": "Agricultural Stress Index System / Earth Observation 正式产品说明，独立发布日期与版本号未核",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B127-NASS-OBSERVE",
+      "source_id": "NASS-CROP-SURVEY",
+      "locator": "Survey overview / 调查报告对象及作物阶段",
+      "nearby_text": "a list of reporters / crop condition ratings throughout the growing season",
+      "interpretation": "季内作物状态来自可说明的报告单位。核实到报告结构而非具体植株观察或记录。"
+    },
+    {
+      "id": "B127-NASS-AGGREGATE",
+      "source_id": "NASS-CROP-SURVEY",
+      "locator": "Uses / 正式汇总产品范围",
+      "nearby_text": "State and U.S. level progress and condition estimates",
+      "interpretation": "州及全国估计与个别报告的粒度不同。"
+    },
+    {
+      "id": "B127-NASS-PRODUCT",
+      "source_id": "NASS-CROP-METADATA",
+      "locator": "Crop Progress and Condition / 发布说明",
+      "nearby_text": "state-level reports",
+      "interpretation": "来源是报告的发布及说明页面。没有读取图像或报告结果文件。"
+    },
+    {
+      "id": "B127-FAO-DERIVED",
+      "source_id": "FAO-ASIS-CATALOG",
+      "locator": "ASIS / 产品说明与来源类型",
+      "nearby_text": "based on remote sensing data / quick-look indicator",
+      "interpretation": "遥感派生的宏观胁迫指示有不同证据角色，不能视作器官观察。"
+    },
+    {
+      "id": "B127-FAO-REGION",
+      "source_id": "FAO-ASIS-CATALOG",
+      "locator": "Agricultural Stress Index / 地理单位定义",
+      "nearby_text": "Each administrative area is classified",
+      "interpretation": "指示产品的公开空间解释是在行政区层级。"
+    }
+  ]
+}

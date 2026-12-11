@@ -84,7 +84,9 @@
 
 上一轮独立复判两个窄义候选的观测、派生和双轨边界。正式判断优先核发行实际键与值、覆盖性和许可。 [物候](../11_validation/audit_reports/phenology_dual_track_independent_next/README.md) · [事件计数](../02_taxonomy/science_review/g2_batch65/README.md)
 
-本轮锁定八项未决证据，按具体发行、字段、覆盖与用途继续复核。INBO 和 Harvard 的实体观察边界及版次证据分别保存。 [未决证据](../11_validation/audit_reports/g2_observation_open_evidence_next/README.md) · [INBO](../02_taxonomy/science_review/g2_batch66/README.md) · [Harvard](../11_validation/audit_reports/phenology_observation_value_scope_next/README.md)
+上一轮锁定八项未决证据，按具体发行、字段、覆盖与用途继续复核。INBO 和 Harvard 的实体观察边界及版次证据分别保存。 [未决证据](../11_validation/audit_reports/g2_observation_open_evidence_next/README.md) · [INBO](../02_taxonomy/science_review/g2_batch66/README.md) · [Harvard](../11_validation/audit_reports/phenology_observation_value_scope_next/README.md)
+
+本轮按主计划验收 06.01 的比较研究。后续正式编码、分类注册和路径仍依赖 G2。观察候选继续按逐发行字段、覆盖和权限核证。 [编码逻辑研究](../11_validation/audit_reports/classification_notation_research_acceptance_next/README.md) · [独立计数发行](../02_taxonomy/science_review/g2_batch67/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

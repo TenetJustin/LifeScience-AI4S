@@ -1,0 +1,83 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "metadata_responses": [
+    {
+      "id": "NORWEGIAN_BIRD_DOI",
+      "url": "https://api.datacite.org/dois/10.15468/3kfsmg",
+      "role": "registered_dataset_identity",
+      "status": 200,
+      "bytes": 13872,
+      "sha256": "38a1f97e331ef8017b591f15e1b2f2173cdbc4dc53e3cfdbd846f78ccd7c4250",
+      "fetched_utc": "2026-12-11T02:08:28+00:00",
+      "original_response_in_git": false,
+      "science_records_or_files_loaded": false
+    },
+    {
+      "id": "NORWEGIAN_BIRD_GBIF",
+      "url": "https://api.gbif.org/v1/dataset/a7ade074-3fae-48c8-921f-befbd5b7fd00",
+      "role": "catalogued_release_and_resource_type",
+      "status": 200,
+      "bytes": 16742,
+      "sha256": "3cf4727c7bac64067a40046cc4713adbd3d5f3ca7151b47e6f3d953299e3a620",
+      "fetched_utc": "2026-12-11T02:08:39+00:00",
+      "original_response_in_git": false,
+      "science_records_or_files_loaded": false
+    },
+    {
+      "id": "NORWEGIAN_BIRD_EML",
+      "url": "https://ipt.nina.no/eml.do?r=wetlands_2026&v=1.2",
+      "role": "original_publisher_frozen_release_metadata",
+      "status": 200,
+      "bytes": 19694,
+      "sha256": "6660291e715bc069293bbe54e7e96e6b673385280a0b663063d8a239cc603acc",
+      "fetched_utc": "2026-12-11T02:09:01+00:00",
+      "original_response_in_git": false,
+      "science_records_or_files_loaded": false
+    },
+    {
+      "id": "NORWEGIAN_BIRD_PUBLISHER",
+      "url": "https://ipt.nina.no/resource?r=wetlands_2026&v=1.2",
+      "role": "publisher_versioned_package_description",
+      "status": 200,
+      "bytes": 79572,
+      "sha256": "781f7b82eb1e15b5d1437d102d2c8024689847a68e163ef5fbe398398cb67453",
+      "fetched_utc": "2026-12-11T02:09:01+00:00",
+      "original_response_in_git": false,
+      "science_records_or_files_loaded": false
+    },
+    {
+      "id": "NORWEGIAN_GBIF_METADATA_LIST",
+      "url": "https://api.gbif.org/v1/dataset/a7ade074-3fae-48c8-921f-befbd5b7fd00/metadata",
+      "role": "public_directory_of_metadata_only",
+      "status": 200,
+      "bytes": 254,
+      "sha256": "aaf6dc408974507960a032d57d0942ffffa767b453472b4c3a95c3b6de2a0b71",
+      "fetched_utc": "2026-12-11T02:09:00+00:00",
+      "original_response_in_git": false,
+      "science_records_or_files_loaded": false
+    }
+  ],
+  "measurement_payloads_fetched": 0,
+  "source_boundary": {
+    "public_gbif_metadata_list_types": [
+      "EML"
+    ],
+    "frozen_ipt_eml_has_separate_attribute_list": false,
+    "data_package_catalogued_but_not_fetched": true,
+    "dictionary_gap": "A separate v1.2 field dictionary was not established from the consulted public metadata endpoints."
+  },
+  "safe_eml_anchors": {
+    "abstract": [
+      "aggregated at the survey-route event level",
+      "aggregated counts for a taxon"
+    ],
+    "purpose": [
+      "aggregated at the route-event level",
+      "organismQuantity represents the aggregated number recorded for a taxon and demographic category",
+      "or as estimates of total population size"
+    ],
+    "generalTaxonomicCoverage": [
+      "The target groups include"
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "D63-PARENT-REGISTRY": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5061/dryad.nc95n",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:52+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 19015,
+    "metadata_sha256": "e591d4a4d219d37a1e134c35c0f9fe932c4722a55a24ca52dce854411ca61c18",
+    "observed": {
+      "doi": "10.5061/dryad.nc95n",
+      "version": "1",
+      "dates": [
+        {
+          "date": "2016-09-26T17:19:22Z",
+          "dateType": "Submitted"
+        },
+        {
+          "date": "2016-09-27T17:08:48Z",
+          "dateType": "Issued"
+        },
+        {
+          "date": "2016-09-27T17:08:48Z",
+          "dateType": "Available"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsCitedBy",
+          "relatedIdentifier": "10.1111/btp.12421",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "sizes": [
+        "78829 bytes"
+      ],
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.nc95n"
+    }
+  },
+  "D63-COMPONENT-REGISTRY": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5061/dryad.nc95n/1",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:52+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 7544,
+    "metadata_sha256": "5b239b581695c813ca23a54db2a6a8d3eb1ec7733e9b7061a17b6907eaa4da5c",
+    "observed": {
+      "doi": "10.5061/dryad.nc95n/1",
+      "version": null,
+      "dates": [
+        {
+          "date": "2016-09-27",
+          "dateType": "Accepted"
+        },
+        {
+          "date": "2016",
+          "dateType": "Issued"
+        }
+      ],
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "DataDownload",
+        "resourceType": "DataFile",
+        "resourceTypeGeneral": "Other"
+      },
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5061/dryad.nc95n",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "sizes": [
+        "56584 bytes"
+      ],
+      "url": "http://datadryad.org/resource/doi:10.5061/dryad.nc95n/1"
+    }
+  },
+  "D63-PARENT-DDS": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:52+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 5529,
+    "metadata_sha256": "382d655e18f1ee9c39deb02fdc3c61266d17aafed080994e04022ff4371b2354",
+    "observed": {
+      "identifier": "doi:10.5061/dryad.nc95n",
+      "versionNumber": 1,
+      "publicationDate": "2016-09-27",
+      "lastModificationDate": "2020-06-24",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "storageSize": 56584,
+      "relatedWorks": [
+        {
+          "relationship": "primary_article",
+          "identifierType": "DOI",
+          "identifier": "https://doi.org/10.1111/btp.12421"
+        }
+      ],
+      "record_links": {
+        "self": "/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+        "stash:version": "/api/v2/versions/13369"
+      }
+    }
+  },
+  "D63-FROZEN-VERSION": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/versions/13369",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:52+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 5668,
+    "metadata_sha256": "46d5438205a2ec5af5b6d014c4e4edea4ecc5b79d1f4926b251d545ba1a2311c",
+    "observed": {
+      "identifier": null,
+      "versionNumber": 1,
+      "publicationDate": "2016-09-27",
+      "lastModificationDate": "2020-06-24",
+      "license": null,
+      "storageSize": null,
+      "relatedWorks": [
+        {
+          "relationship": "primary_article",
+          "identifierType": "DOI",
+          "identifier": "https://doi.org/10.1111/btp.12421"
+        }
+      ],
+      "record_links": {
+        "self": "/api/v2/versions/13369",
+        "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+        "stash:files": "/api/v2/versions/13369/files"
+      }
+    }
+  },
+  "D63-VERSION-FILE-INDEX": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/versions/13369/files",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:52+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 933,
+    "metadata_sha256": "6a56af21565126402c5af286b0a4724b9e2baa99c2188f3b564835a1c088e78f",
+    "observed": {
+      "total": 1,
+      "records": [
+        {
+          "size": 56584,
+          "digest": "4e81e0d7e26a53c3ce34726e9814ae41",
+          "digestType": "md5",
+          "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "status": "created",
+          "record_links": {
+            "self": "/api/v2/files/51074",
+            "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+            "stash:version": "/api/v2/versions/13369"
+          }
+        }
+      ]
+    }
+  },
+  "D63-FILE-META": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/files/51074",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 721,
+    "metadata_sha256": "e72fd97d1c102faa955fc59dcfe096e21c3a71017cc5ed8a6a96e0d897df2e97",
+    "observed": {
+      "size": 56584,
+      "digest": "4e81e0d7e26a53c3ce34726e9814ae41",
+      "digestType": "md5",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "status": "created",
+      "record_links": {
+        "self": "/api/v2/files/51074",
+        "stash:dataset": "/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+        "stash:version": "/api/v2/versions/13369"
+      }
+    }
+  },
+  "D63-COMPONENT-AS-DATASET": {
+    "method": "GET",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n%2F1",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 404,
+    "location": null,
+    "server": "envoy"
+  },
+  "D63-PARENT-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.5061/dryad.nc95n",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 302,
+    "location": "https://datadryad.org/dataset/doi:10.5061/dryad.nc95n",
+    "server": "envoy"
+  },
+  "D63-COMPONENT-DOI": {
+    "method": "HEAD",
+    "url": "https://doi.org/10.5061/dryad.nc95n/1",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 302,
+    "location": "http://datadryad.org/resource/doi:10.5061/dryad.nc95n/1",
+    "server": "envoy"
+  },
+  "D63-LEGACY-HTTPS": {
+    "method": "HEAD",
+    "url": "https://datadryad.org/resource/doi:10.5061/dryad.nc95n/1",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 301,
+    "location": "https://datadryad.org/dataset/doi:10.5061/dryad.nc95n",
+    "server": "envoy"
+  },
+  "D63-ARTICLE-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.1111/btp.12421",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 13099,
+    "metadata_sha256": "4cabd04e682569e4bc6ba2ab70f5fe4cc6325fe71bc46ad9125bcadaf7bd336e",
+    "observed": {
+      "DOI": "10.1111/btp.12421",
+      "type": "journal-article",
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            23
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            5
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                2,
+                23
+              ]
+            ],
+            "date-time": "2017-02-23T00:00:00Z",
+            "timestamp": 1487808000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "resource": {
+        "primary": {
+          "URL": "https://onlinelibrary.wiley.com/doi/10.1111/btp.12421"
+        }
+      }
+    }
+  },
+  "D63-WILEY": {
+    "method": "HEAD",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/btp.12421",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 403,
+    "location": null,
+    "server": "envoy"
+  },
+  "D63-CC0-DEED": {
+    "method": "GET",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "redirect_followed": false,
+    "retrieved_at": "2026-12-11T10:09:53+08:00",
+    "status": 200,
+    "content_type": "text/html",
+    "metadata_bytes": 31006,
+    "metadata_sha256": "377a0571c14fea4b79e2f483897f7ebc7811c8274f0ac5c5687fb4aae3dba291",
+    "observed": {
+      "copy_distribute_without_asking": true,
+      "commercial_purposes_covered": true
+    }
+  }
+}

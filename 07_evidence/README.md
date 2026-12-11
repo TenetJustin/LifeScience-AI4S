@@ -420,3 +420,9 @@
 [本轮索引](governance/autonomous_batch61.json) · [未决证据表](../11_validation/audit_reports/g2_observation_open_evidence_next/requirements.json) · [INBO 同版原证](../02_taxonomy/science_review/g2_batch66/source_receipts.json) · [物候字段复跑](../11_validation/audit_reports/phenology_observation_value_scope_next/verification.json) · [BBS 历史发行](../11_validation/audit_reports/phase04_historical_binding_next/verification.json) · [EDI 档案](../11_validation/audit_reports/g2_asset_identity_batch62/source_receipts.json)
 
 [第 124 批](../01_research/phase_05/specialist_batch124/evidence_receipts.json) · [第 125 批](../01_research/phase_05/specialist_batch125/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch125.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch125.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch125.jsonl)
+
+## 编码逻辑验收、路线事件和固定发布
+
+[本轮索引](governance/autonomous_batch62.json) · [06.01 文证](../11_validation/audit_reports/classification_notation_research_acceptance_next/source_receipts.json) · [路线计数证据](../02_taxonomy/science_review/g2_batch67/source_receipts.json) · [物候字典复跑](../11_validation/audit_reports/phenology_release_semantics_next/verification.json) · [SMAP 评价](../11_validation/audit_reports/phase04_validation_claims_next/verification.json) · [Dryad 组件](../11_validation/audit_reports/g2_asset_identity_batch63/source_receipts.json)
+
+[第 126 批](../01_research/phase_05/specialist_batch126/evidence_receipts.json) · [第 127 批](../01_research/phase_05/specialist_batch127/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch127.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch127.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch127.jsonl)

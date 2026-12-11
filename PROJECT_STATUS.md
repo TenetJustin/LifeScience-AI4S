@@ -14,7 +14,7 @@
 | M1 元数据 | 修订版 0.2.0-m1 已实施并通过正负例和回归检查。 [Schema 及验证](01_research/phase_07a/m1/) |
 | M1 专业需求 | 698 个 DREQ 保留原编号。已提出 31 项逐条审查草案和 13 项语义处置，继续补充逐行专业证据和独立核验。 [候选需求](01_research/phase_05/m1/) |
 
-**整体进度口径**　按主计划任务的完成登记计算。当前为 43.0%（110/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
+**整体进度口径**　按主计划任务的完成登记计算。当前为 43.4%（111/256），自动执行启动时为 12.1%（31/256）。有候选成果或通过部分验收的任务继续在阶段状态记录。逐次答复报告百分比、分子和分母。 [任务追踪](TASK_TRACKER.json)
 
 **关卡**　G1 已批准 A/E 双轨。G2 尚未通过，G3–G5 仍开放。新交接入库、工程核验和关卡批准各自记录。
 
@@ -585,3 +585,13 @@ INBO 1.7 固定 EML 的整版覆盖和发生级状态已核，逐事件共同调
 Harvard 项目目录与登记中的范围不同，EDI 精确发行访问和实际分发授权分开逐项登记。USGS 历史计数发行与论文所引分析结果分别定位，Fink 的 BBS 使用版次仍待证。G2–G5 开放。 [EDI 发行与权利](11_validation/audit_reports/g2_asset_identity_batch62/README.md) · [BBS 历史版](11_validation/audit_reports/phase04_historical_binding_next/README.md)
 
 Phase 05 第 124、125 批新增 0 项限定补证，另 2 项保留待证。累计 316/449，余 133，其中 33 项已复核仍待证，100 项待重点审核。正式类型准入为零。 [第 124 批](01_research/phase_05/specialist_batch124/README.md) · [第 125 批](01_research/phase_05/specialist_batch125/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch125.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH61.md)
+
+## 编码逻辑研究验收与独立观测发行
+
+06.01 的比较研究已验收。补核 MARC 的方案／版次、分类号层次、号码变化与 NCBI 分类标识的父级、合并和删除表达。四份原证、24 处定位及六个结构示例通过复跑。适用范围只到 06.01，实际项目编码与发布依 G2。 [研究验收](11_validation/audit_reports/classification_notation_research_acceptance_next/README.md) · [独立判读](11_validation/audit_reports/phenology_release_semantics_next/notation_research_independent.md)
+
+挪威湿地鸟类监测独立发行支持同一调查路线事件内的报告计数。逐事件的完成状态、目标覆盖及缺报仍待证，INBO v1.7 不继承该发布的规则。物候方面分别保存站点无关的 NEON 发行登记、不同发布的字典及观察日期条件。 [调查计数](02_taxonomy/science_review/g2_batch67/README.md) · [物候版次](11_validation/audit_reports/phenology_release_semantics_next/README.md)
+
+Dryad 工作簿组件的 DOI 解析、父发行与论文许可分别核验。SMAP L4 的独立参照及统计分母已复核并保留历史和当前版本边界。G2–G5 开放。 [Dryad 发行](11_validation/audit_reports/g2_asset_identity_batch63/README.md) · [独立评测](11_validation/audit_reports/phase04_validation_claims_next/README.md)
+
+Phase 05 第 126、127 批新增 0 项限定补证，另 2 项保留待证。累计 316/449，余 133，其中 34 项已复核仍待证，99 项待重点审核。正式类型准入为零。 [第 126 批](01_research/phase_05/specialist_batch126/README.md) · [第 127 批](01_research/phase_05/specialist_batch127/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch127.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH62.md)

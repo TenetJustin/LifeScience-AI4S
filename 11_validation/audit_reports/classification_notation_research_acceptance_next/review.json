@@ -1,0 +1,17 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "task": "06.01",
+  "review_scope": "research_comparison_of_library_notation_and_biological_classification_identifiers",
+  "research_acceptance": "pass",
+  "gates": {"G2": "open", "G3": "open", "G4": "open", "G5": "open"},
+  "formal_code_allocations": 0,
+  "axes": [
+    {"axis": "classification_context", "records": ["MARC-084", "MARC-153", "NCBI-DUMP"], "finding": "MARC 明示分类体系和版次，并区分写入类表的单号、号段及表号。NCBI 节点号的分类意义依数据库与固定快照解析。"},
+    {"axis": "hierarchy", "records": ["MARC-153", "NCBI-DUMP"], "finding": "图书分类可以显式记录号码与类目层级。NCBI 的分类层级由独立父 ID 与阶元表达，末尾或前缀字面变化无需对应父子关系。"},
+    {"axis": "item_and_concept", "records": ["MARC-084", "MARC-153", "NCBI-DUMP"], "finding": "MARC 分类号、既存 050 文献定位部分与生物分类节点标识分别服务主题位置、文献实例及数据库概念。设计对照需要分别保存这三类角色。"},
+    {"axis": "changes", "records": ["MARC-685", "NCBI-DUMP"], "finding": "MARC 的沿革字段区分迁移、废弃、扩展与号码重用，并登记生效和版次。NCBI 单列合并前后标识和删除节点。历史关系类型与时间共同决定是否允许重定向。"}
+  ],
+  "evidence_inherited": "11_validation/audit_reports/classification_notation_research_next/verification.json",
+  "later_phase_work": ["正式命名空间和编码规则", "当前分类发布及正式注册表", "实际迁移、校验和前缀检索"],
+  "remaining_phase_scope_requires_g2": true
+}

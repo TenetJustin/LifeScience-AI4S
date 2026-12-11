@@ -1,0 +1,162 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "g2": "open",
+  "dreq_id": "DREQ-0234",
+  "mapping_registry": "02_taxonomy/science_review/mapping_proposals.jsonl",
+  "pinned_older_evidence": {
+    "02_taxonomy/science_review/g2_batch66/review.json": "ec5248f907ff1745685eeea61bc9c4a1558ecc36fc36ea04128ed659daf7277f",
+    "02_taxonomy/science_review/g2_batch65/review.json": "348785955ee248ca8d273282c568df2c041aebdadf03bdd1403d720fc1503314",
+    "11_validation/audit_reports/g2_observation_review_docket_next/docket.json": "dc1e87b80fe6b3106e671be65db3a6513873250e3f02099d22ddbd0e0461aa61"
+  },
+  "protected_mappings": {
+    "89": {
+      "a": "A06.03.01",
+      "e": "E02.02.01.01",
+      "scope_condition": "种群丰度、结构及人口过程；养殖或经营性资源管理另编。",
+      "proposed_relation": "conditional_same_scope",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    },
+    "90": {
+      "a": "A06.03.02",
+      "e": "E02.02.01.02",
+      "scope_condition": "群落互作及食物网；双方明确主要微生物组走独立节点。",
+      "proposed_relation": "conditional_same_scope",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    },
+    "91": {
+      "a": "A06.03.03",
+      "e": "E02.02.01.03",
+      "scope_condition": "空间出现及分布格局；调查未检测、缺调查与比赛评测需分别处理。",
+      "proposed_relation": "conditional_same_scope",
+      "exact_match_authorized": false,
+      "usable_for_automatic_conversion": false
+    }
+  },
+  "independent_case": {
+    "publisher": "Norwegian Institute for Nature Research (NINA)",
+    "doi": "10.15468/3kfsmg",
+    "gbif_uuid": "a7ade074-3fae-48c8-921f-befbd5b7fd00",
+    "version": "1.2",
+    "publisher_date": "2026-08-18",
+    "study_period": "2024–2025",
+    "publication_type": "SAMPLING_EVENT",
+    "registry_general_type": "Dataset",
+    "versioned_eml_package": "a7ade074-3fae-48c8-921f-befbd5b7fd00/v1.2",
+    "archive_structure": "已定位到出版说明中的采样事件核心与发生扩展。没有下载归档。",
+    "observed_unit": "调查路线事件；一个分类单元以及有资料时的人口学类别的实报汇总数。",
+    "quantity_field": "organismQuantity",
+    "programme_target_scope": "出版说明明确列多个湿地相关鸟类目标组，层级属监测项目或发布。",
+    "not_a_population_estimate": true,
+    "exact_event_execution_field_bound": false,
+    "exact_per_event_taxonomic_range_bound": false,
+    "acceptable_missingness_or_zero_policy_bound": false,
+    "exact_quantity_type_enumeration_bound": false
+  },
+  "condition_verdicts": [
+    {
+      "condition": "fixed_release_and_independent_publisher",
+      "result": "support",
+      "reason": "NINA 原版 EML 的资源标识与 GBIF 目录相符，后者的 DOI 与 DataCite 一致；INBO 为另一固定发行。v1.2包标识与出版日期可独立复核。"
+    },
+    {
+      "condition": "route_event_aggregation_and_count_meaning",
+      "result": "support",
+      "reason": "同版正式说明明确路线事件而非单站单点，organismQuantity 为该事件内实际报告的分类单元/人口学组汇总数量。"
+    },
+    {
+      "condition": "multitaxon_programme_only",
+      "result": "support",
+      "reason": "元数据的项目范围确系多个目标组，可作群落记录科学角色的局部支持。"
+    },
+    {
+      "condition": "event_completion_and_per_event_frame",
+      "result": "hold",
+      "reason": "没有可核该发行的执行/取消字段值域、或每个事件实际采用的完整分类框。全项目目标不能代替单事件框。"
+    },
+    {
+      "condition": "release_specific_zero_missingness_and_quantity_type",
+      "result": "hold",
+      "reason": "其文本定义数量为已记录数。当前可回查文证未给出可核 organismQuantityType 值列、零值策略与未报告/未见区别。"
+    },
+    {
+      "condition": "inherit_semantics_across_publishers",
+      "result": "exclude",
+      "reason": "新原证不能反向补齐 INBO v1.7，不能认为其他项目的事件定义相同，也不放宽第90条或自动转换。"
+    }
+  ],
+  "relation_to_inbo": {
+    "prior_case": "10.15468/wwrgcd v1.7",
+    "observation_level_not_assumed_equivalent": true,
+    "nuance": "INBO 已证事件与发生数量的角色。NINA 明示路线事件及类别聚合规则，解决新案例的发布粒度疑问，但不能证明旧案例的执行状态、分类框或空缺策略。",
+    "conclusion": "第90条仍只支持共同调查框明确时的群落组成局部关系，相关正式字段保持原样。"
+  },
+  "synthetic_fixtures": [
+    {
+      "id": "fixed_public_route_aggregate",
+      "release": true,
+      "event_unit": true,
+      "recorded_quantity": true,
+      "completed": false,
+      "event_frame": false,
+      "explicit_missing_policy": false,
+      "expected": "support_route_unit_hold_review_frame"
+    },
+    {
+      "id": "exact_unit_no_quantity_definition",
+      "release": true,
+      "event_unit": true,
+      "recorded_quantity": false,
+      "completed": true,
+      "event_frame": true,
+      "explicit_missing_policy": false,
+      "expected": "hold_count_semantics"
+    },
+    {
+      "id": "generic_project_name_as_event",
+      "release": true,
+      "event_unit": false,
+      "recorded_quantity": true,
+      "completed": false,
+      "event_frame": false,
+      "explicit_missing_policy": false,
+      "expected": "hold_event_unit"
+    },
+    {
+      "id": "unbound_publisher_snapshot",
+      "release": false,
+      "event_unit": true,
+      "recorded_quantity": true,
+      "completed": true,
+      "event_frame": true,
+      "explicit_missing_policy": true,
+      "expected": "hold_release_binding"
+    },
+    {
+      "id": "direct_scope_but_no_absence_policy",
+      "release": true,
+      "event_unit": true,
+      "recorded_quantity": true,
+      "completed": true,
+      "event_frame": true,
+      "explicit_missing_policy": false,
+      "expected": "support_direct_count_only"
+    },
+    {
+      "id": "direct_scope_and_declared_missingness",
+      "release": true,
+      "event_unit": true,
+      "recorded_quantity": true,
+      "completed": true,
+      "event_frame": true,
+      "explicit_missing_policy": true,
+      "expected": "independent_review_bounded_count_and_status"
+    }
+  ],
+  "formal_type_admissions": 0,
+  "mapping_changes": 0,
+  "candidate_field_changes": 0,
+  "measurement_payloads_fetched": 0,
+  "formal_gate_signed": false
+}

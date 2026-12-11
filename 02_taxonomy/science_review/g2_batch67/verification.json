@@ -1,0 +1,27 @@
+{
+  "result": "passed_independent_fixed_route_event_aggregated_count_evidence_replay",
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "dreq": "DREQ-0234",
+  "mapping_row": 90,
+  "independent_release": "10.15468/3kfsmg",
+  "release_version": "1.2",
+  "metadata_receipts": 5,
+  "fixed_count_and_route_event_description_verified": true,
+  "event_execution_and_event_target_frame_verified": false,
+  "release_specific_missing_policy_verified": false,
+  "condition_counts": {
+    "support": 3,
+    "hold": 2,
+    "exclude": 1
+  },
+  "fixtures": {
+    "fixed_public_route_aggregate": "support_route_unit_hold_review_frame",
+    "exact_unit_no_quantity_definition": "hold_count_semantics",
+    "generic_project_name_as_event": "hold_event_unit",
+    "unbound_publisher_snapshot": "hold_release_binding",
+    "direct_scope_but_no_absence_policy": "support_direct_count_only",
+    "direct_scope_and_declared_missingness": "independent_review_bounded_count_and_status"
+  },
+  "formal_admissions": 0,
+  "g2": "open"
+}

@@ -1,0 +1,197 @@
+{
+  "baseline": "50dc4f49e8ec053f9e45ff0ea03edc714ec0faa7",
+  "task": "04.14",
+  "sources": [
+    {
+      "id": "journal_registration",
+      "url": "https://api.crossref.org/works/10.1175/JHM-D-17-0063.1",
+      "status": 200,
+      "bytes": 31807,
+      "sha256": "0afef0a9c988418020e2de589c2055f28cd8b15d4c0f4ef9cdbe3300884ac58e",
+      "cache_name": "phase04_claims_smap_bib.json",
+      "observed_at": "2026-12-11T10:08:03+08:00"
+    },
+    {
+      "id": "institutional_published_copy",
+      "url": "https://researchmgt.monash.edu/ws/files/256355783/253446627_oa.pdf",
+      "status": 200,
+      "bytes": 2340820,
+      "sha256": "420478269b53725b4f7599f95923a7367f672d26eb842e72b0f22b55e69bde4b",
+      "cache_name": "phase04_claims_smap_approved.pdf",
+      "observed_at": "2026-12-11T10:09:11+08:00"
+    },
+    {
+      "id": "nsidc_version8",
+      "url": "https://nsidc.org/data/spl4smgp/versions/8",
+      "status": 200,
+      "bytes": 137597,
+      "sha256": "d96d7c65d98ea70f88ac3e072cb3bdb484ce6c9094af3bf51403c61a1d8276e4",
+      "cache_name": "phase04_claims_smap_nsidc.html",
+      "observed_at": "2026-12-11T10:08:04+08:00"
+    },
+    {
+      "id": "v2_analysis",
+      "url": "https://api.datacite.org/dois/10.5067/JJY2V0GJNFRZ",
+      "status": 200,
+      "bytes": 4207,
+      "sha256": "4a0beccf2003e1d015c8166c86c15fab64d555dc3fdfb65318eb8cb43de85398",
+      "cache_name": "phase04_claims_smap_v2_analysis.json",
+      "observed_at": "2026-12-11T10:09:51+08:00"
+    },
+    {
+      "id": "v2_geophysical",
+      "url": "https://api.datacite.org/dois/10.5067/YK70EPDHNF0L",
+      "status": 200,
+      "bytes": 4212,
+      "sha256": "a245d6b92150d79e2a6a7c7614d229653a4335b4e39158ade65e1d73c31b6277",
+      "cache_name": "phase04_claims_smap_v2_geophys.json",
+      "observed_at": "2026-12-11T10:09:52+08:00"
+    },
+    {
+      "id": "v8_analysis",
+      "url": "https://api.datacite.org/dois/10.5067/02LGW4DGJYRX",
+      "status": 200,
+      "bytes": 4890,
+      "sha256": "80f88fb44d2db70691f9639a9a15f5fbfbfbb6bddad1c13bf0928e3472eaabb2",
+      "cache_name": "phase04_claims_smap_v8_analysis.json",
+      "observed_at": "2026-12-11T10:10:01+08:00"
+    },
+    {
+      "id": "v8_geophysical",
+      "url": "https://api.datacite.org/dois/10.5067/T5RUATAQREF8",
+      "status": 200,
+      "bytes": 5302,
+      "sha256": "e6651be222196b01d1021b53816a54b4cd6302f652e28bf59889ebefeaf58386",
+      "cache_name": "phase04_claims_smap_doi8.json",
+      "observed_at": "2026-12-11T10:09:09+08:00"
+    },
+    {
+      "id": "publisher_direct_block",
+      "url": "https://journals.ametsoc.org/view/journals/hydr/18/10/jhm-d-17-0063_1.xml",
+      "status": 403,
+      "bytes": 919,
+      "sha256": "1e6a0f168c4a5bd17f95878b4a07cb11a06bfc9678052d26bc8a4cc7678a9fc5",
+      "cache_name": "phase04_claims_smap_ams.html",
+      "observed_at": "2026-12-11T10:08:25+08:00"
+    },
+    {
+      "id": "publisher_alternate_missing",
+      "url": "https://journals.ametsoc.org/jhm/article-pdf/18/10/2621/4127011/jhm-d-17-0063_1.pdf",
+      "status": 404,
+      "bytes": 242,
+      "sha256": "be5bdd90cd451c09853590dcbc038d703796f2dec645264f05c43057f40365d1",
+      "cache_name": "phase04_claims_smap_alternate_ams.pdf",
+      "observed_at": "2026-12-11T10:08:46+08:00"
+    },
+    {
+      "id": "nasa_archive_attempt",
+      "url": "https://ntrs.nasa.gov/api/citations/20170008021",
+      "status": 404,
+      "bytes": 40,
+      "sha256": "1d0da47ae903f9c4f676d80360add81e7399b0ffe0fc5b273bff6b0e4e762a29",
+      "cache_name": "phase04_claims_smap_nasa_record.json",
+      "observed_at": "2026-12-11T10:09:10+08:00"
+    }
+  ],
+  "journal": {
+    "doi": "10.1175/jhm-d-17-0063.1",
+    "published": "2017-09-28",
+    "volume": "18",
+    "pages": "2621-2645"
+  },
+  "evaluated": {
+    "science_version": "Vv2030",
+    "product_version": 2,
+    "component": "analysis update",
+    "support": "three-hour instantaneous",
+    "months": [
+      "2015-04",
+      "2016-11"
+    ],
+    "assimilation_input": "SMAP brightness temperature",
+    "reference": "independent in-situ soil moisture",
+    "component_data_citation": "10.5067/jjy2v0gjnfrz",
+    "reference_independent_ground_unit": "core spatially averaged reference pixels, and distinct point-scale sparse network",
+    "out_of_time_or_place_pooled_holdout_verified": false,
+    "transfer_to_v8_validated_by_this_study": false
+  },
+  "layers": {
+    "surface": {
+      "cm": [
+        0,
+        5
+      ],
+      "reference_pixels": 43,
+      "watersheds": 17,
+      "sparse_point_locations": 406,
+      "ubrmse_9km": "0.038",
+      "ubrmse_36km": "0.035",
+      "model_only_9km": "0.042"
+    },
+    "root_zone": {
+      "cm": [
+        0,
+        100
+      ],
+      "reference_pixels": 17,
+      "watersheds": 7,
+      "sparse_point_locations": 311,
+      "ubrmse_9km": "0.030",
+      "ubrmse_36km": "0.026",
+      "model_only_9km": "0.032"
+    }
+  },
+  "metric": {
+    "label": "ubRMSE",
+    "unit": "m3/m3",
+    "reported_mission_target": "0.04",
+    "mean_bias_not_measured_by_this_statistic": true,
+    "surface_9km_improvement_significant_at_five_percent": true,
+    "root_zone_five_percent_significant_in_same_claim": false
+  },
+  "products": {
+    "v2_analysis": {
+      "doi": "10.5067/jjy2v0gjnfrz",
+      "component": "analysis update",
+      "version": 2
+    },
+    "v2_geophysical": {
+      "doi": "10.5067/yk70epdhnf0l",
+      "component": "geophysical data",
+      "version": 2
+    },
+    "v8_analysis": {
+      "doi": "10.5067/02lgw4dgjyrx",
+      "component": "analysis update",
+      "version": 8
+    },
+    "v8_geophysical": {
+      "doi": "10.5067/t5ruataqref8",
+      "component": "geophysical data",
+      "version": 8
+    }
+  },
+  "table_2_core_counts": {
+    "surface": {
+      "9km": {
+        "sites": 17,
+        "pixels": 26
+      },
+      "36km": {
+        "sites": 17,
+        "pixels": 17
+      }
+    },
+    "root_zone": {
+      "9km": {
+        "sites": 6,
+        "pixels": 9
+      },
+      "36km": {
+        "sites": 7,
+        "pixels": 7
+      }
+    },
+    "root_zone_abstract_vs_table_reconciled": false
+  }
+}

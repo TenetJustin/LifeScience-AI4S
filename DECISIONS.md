@@ -190,3 +190,6 @@
 | D-154 | 直接观测候选未决证据 · 2026-12-11 | 对两项候选分别记录直接观测、双轨归属和扩展范围所缺的版次原证。试算只确认可复核条件，科学批准另行记录。 | [证据清单](11_validation/audit_reports/g2_observation_open_evidence_next/README.md) |
 | D-155 | INBO 事件覆盖与 Harvard 字段 · 2026-12-11 | 区分整版覆盖与逐事件范围。Harvard 官方页面按观察日期、阶段比例、缺失及日期汇总分别取证，适用范围依已核版本。 | [事件](02_taxonomy/science_review/g2_batch66/README.md) · [物候](11_validation/audit_reports/phenology_observation_value_scope_next/README.md) |
 | D-156 | BBS 历史来源与论文使用版次 · 2026-12-11 | 历史原计数与分析发行分别保留。可定位历史资料不能单独确定汇总报告实际使用的具体发行。 | [历史文证](11_validation/audit_reports/phase04_historical_binding_next/README.md) |
+| D-157 | 06.01 研究任务验收 · 2026-12-11 | 已完成分类号及生物类目持久标识的对照研究，按原任务独立验收。正式编码、项目注册和发布仍需 G2。 | [验收回执](11_validation/audit_reports/classification_notation_research_acceptance_next/README.md) |
+| D-158 | 路线事件计数与发行范围 · 2026-12-11 | 保留独立路线级计数原证。每次调查覆盖、完成状态、缺报值域及第 90 条的正式裁决继续按本版证据检查。 | [计数复核](02_taxonomy/science_review/g2_batch67/README.md) |
+| D-159 | Dryad 工作簿组件与历史评测 · 2026-12-11 | 父档、组件、文件目录及关联论文许可分开登记。SMAP 评测只依固定制品和当期参照解释。 | [组件](11_validation/audit_reports/g2_asset_identity_batch63/README.md) · [实测验证](11_validation/audit_reports/phase04_validation_claims_next/README.md) |
