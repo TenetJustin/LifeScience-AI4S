@@ -459,3 +459,11 @@ M1 显式启用的数量验证修复了源 JSON 极小负数和实际计数被�
 已核 TerraMind 固定卡与训练来源公开声明，实际训练成员仍待证。TRY v7 官方公告的项目引用 DOI 属于论文，独立数据导出发行及权利留待核。Phase 15 的日志复算支持同环境工程并行耗时对照，人工与 AI 的研究效率仍缺可比记录。 [固定模型卡](11_validation/audit_reports/phase04_fixed_model_card_next/README.md) · [TRY 版本](11_validation/audit_reports/g2_asset_identity_batch49/README.md) · [效率复算](11_validation/audit_reports/retrospective_efficiency_audit_next/README.md)
 
 Phase 05 第 98、99 批新增 0 项限定范围补证，另 4 项保留待证。累计 308/449，余 141，正式准入为零。 [第 98 批](01_research/phase_05/specialist_batch98/README.md) · [第 99 批](01_research/phase_05/specialist_batch99/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch99.json) · [索引](07_evidence/governance/autonomous_batch48.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH48.md)
+
+## 原始证据引用链、分类覆盖预核与本轮 G2 复评
+
+两份固定鸟类资料分别支持群落结构变化和逐物种趋势的局部正向范围。14.01 完成动物行为、福利及生产环境的局部预核。现有农田环境节点缺少畜牧生产环境过程的直接覆盖，全面学科覆盖仍待复评。现有 A/E 候选及关系保留，G2–G5 开放。 [宏观鸟类范围](02_taxonomy/science_review/g2_batch54/README.md) · [学科覆盖](11_validation/audit_reports/discipline_coverage_boundary_next/README.md) · [G2 复评](11_validation/audit_reports/governance/g2_scientific_readiness_current/README.md)
+
+补证计数已接入来源定位和回执校验。历史第 99 批的计数逐字复现，新增 12 个对照。Phase 05 第 100、101 批新增 0 项限定补证，另 6 项保留待证。累计 308/449，剩余 141 项中 21 项有复核但仍待证、120 项待重点审核。正式准入为零。 [引用链](11_validation/audit_reports/g2_scope_receipt_integrity_next/README.md) · [逐项队列](11_validation/audit_reports/g2_scope_receipt_integrity_next/unresolved_queue.jsonl) · [第 100 批](01_research/phase_05/specialist_batch100/README.md) · [第 101 批](01_research/phase_05/specialist_batch101/README.md)
+
+复核洪水模型的时间和流域留出，论文所列两种训练站数量并列待证。GeoLifeCLEF 竞赛论文与独立观测资料分开登记，版本和数据权限缺口保留。 [模型评测](11_validation/audit_reports/phase04_external_role_next/README.md) · [评测发行](11_validation/audit_reports/g2_asset_identity_batch50/README.md) · [证据索引](07_evidence/governance/autonomous_batch49.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH49.md)

@@ -10,7 +10,7 @@
 | P1 · 下游准备 | 继续 Phase 11 质量与合规、Phase 12 AI-ready 处理、Phase 14 评价设计。 | 早期可以验证协议和合成夹具。真实结果另用固定数据版、授权及可追溯指标核验。 |
 | 后续 | G3 → Phase 09/10 → Phase 13/14 → G4 → Phase 15/16 → G5 → 项目负责人最终验收。 | 规模化资源研究依 G3。以实际研究、质量和交付结果作各关卡判断。 |
 
-第 24 轮复评按实际证据区分工程、科学及审批，G2–G5 开放。 [当前复评回执](../11_validation/audit_reports/governance/g2_readiness_next/README.md)
+第 49 轮 G2 复评已对账四项科学工作，G2–G5 开放。 [本轮回执](../11_validation/audit_reports/governance/g2_scientific_readiness_current/README.md) · [第 24 轮历史回执](../11_validation/audit_reports/governance/g2_readiness_next/README.md)
 
 上一轮合并复核同一发行的交付角色、映射竞争与旁证。 [相邻生态分类复核](../02_taxonomy/science_review/ecology_release_boundaries_next/README.md)
 
@@ -58,7 +58,9 @@
 
 前一轮为余四个节点补复核。二十个开放节点中十八个有直接角色或排除对照，两项有迁移和自然单位证据。优先处理仍缺的正面范围及 03.02 的整体科学验收。 [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) · [模型评测](../11_validation/audit_reports/phase04_scope_records_next/README.md)
 
-本轮达到二级开放节点的直接局部对照全覆盖。下一次按既定标准优先核正面范围、节点和父子包含缺口，以及 DREQ 的正式准入题录。数量精度修复仅形成有回归的候选工程证据。 [二级排除](../02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) · [精度回归](../11_validation/audit_reports/quantity_scale_precision_next/README.md)
+前一轮完成二级开放节点直接局部对照的登记。下一次按既定标准优先核正面范围、节点和父子包含缺口，以及 DREQ 的正式准入题录。数量精度修复仅形成有回归的候选工程证据。 [二级排除](../02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) · [精度回归](../11_validation/audit_reports/quantity_scale_precision_next/README.md)
+
+本轮补宏观群落与逐物种结果的直接范围，并保留其余正面证据缺口。Phase 05 可按已复核待证及尚待重点复核的原始编号分派核验。 [宏观群落](../02_taxonomy/science_review/g2_batch54/README.md) · [DREQ 队列](../11_validation/audit_reports/g2_scope_receipt_integrity_next/unresolved_queue.jsonl)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

@@ -151,3 +151,6 @@
 | D-115 | 二级直接排除证据追加 · 2026-12-11 | 自然单元可见和组织中标注均不足以认定独立工程结果。二级局部对照全覆盖，二十个节点继续开放。 | [二级追踪](02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) |
 | D-116 | 规模字段精确值复核 · 2026-12-11 | M1 显式审查按原 JSON 验证非负和实际计数，九项规模指标与 Schema 对账。默认验证和历史工件保留，未发布正式专业量纲剖面。 | [执行回执](11_validation/audit_reports/quantity_scale_precision_next/verification.json) |
 | D-117 | 并行计时的适用范围 · 2026-12-11 | 只对可复验的同输入工程回放报告同期耗时和输出。人工与 AI 研究效率需要独立对照。 | [效率复算](11_validation/audit_reports/retrospective_efficiency_audit_next/README.md) |
+| D-118 | 补证计数回查原始引用 · 2026-12-11 | 限定补证计数须回查原证定位与响应记录，旧汇总可重复执行。正式类型仍需独立科学验收。 | [引用链复核](11_validation/audit_reports/g2_scope_receipt_integrity_next/README.md) |
+| D-119 | G2 四项科学工作复评 · 2026-12-11 | 采纳宏观生态的局部正向事实及学科覆盖预核。节点、关系、资产发行及正式类型仍需原定证据，G2–G5 保持开放。 | [G2 复评](11_validation/audit_reports/governance/g2_scientific_readiness_current/README.md) |
+| D-120 | 洪水评测数据边界 · 2026-12-11 | 同论文的分组留出、流量观测参照及比较模型分别记录。训练站两个数值均留待核。 | [评测原件](11_validation/audit_reports/phase04_external_role_next/README.md) |

@@ -1,0 +1,104 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "sources": [
+    {
+      "id": "DRYAD_FOREST_RECORD",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.53p48",
+      "source_role": "registered_dataset_identity_and_scope",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:23:40+00:00",
+      "response_bytes": 16857,
+      "response_sha256": "9bcb179202b34563422e77bb42ab9d0b02f2bbb6239e3d17ae7db897dbe5b06f",
+      "title": "Data from: How do different aspects of biodiversity change through time? A case study on an Australian bird community",
+      "registered_doi": "10.5061/dryad.53p48",
+      "explicit_version": "1",
+      "exact_publication_date": null,
+      "publication_year": 2016,
+      "registry_or_publisher_license": "CC0-1.0",
+      "original_response_in_git": false
+    },
+    {
+      "id": "DRYAD_FOREST_V1",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.53p48/1",
+      "source_role": "registered_component_related_to_dataset",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:23:40+00:00",
+      "response_bytes": 6808,
+      "response_sha256": "83339cf93918bfd1260d61e30c398eef0e6e1ac644c16c4c589d0e3eaef10da5",
+      "title": "Bird community data through time in an Australian forest",
+      "registered_doi": "10.5061/dryad.53p48/1",
+      "explicit_version": null,
+      "exact_publication_date": null,
+      "publication_year": 2016,
+      "registry_or_publisher_license": "CC0-1.0",
+      "original_response_in_git": false
+    },
+    {
+      "id": "DRYAD_PUBLISHER_META",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.53p48",
+      "source_role": "original_publisher_dataset",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:23:56+00:00",
+      "response_bytes": 4990,
+      "response_sha256": "4e70af7135060d9c10871c51177af74a19b042ef2af10a8044ecab95e8efe90e",
+      "title": "Data from: How do different aspects of biodiversity change through time? A case study on an Australian bird community",
+      "registered_doi": null,
+      "explicit_version": 1,
+      "exact_publication_date": "2016-04-26",
+      "publication_year": null,
+      "registry_or_publisher_license": "CC0-1.0",
+      "original_response_in_git": false
+    },
+    {
+      "id": "DRYAD_PUBLISHER_V1",
+      "url": "https://datadryad.org/api/v2/versions/16285",
+      "source_role": "original_publisher_pinned_version",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:24:20+00:00",
+      "response_bytes": 4979,
+      "response_sha256": "4786fe1eb773643cf503a4d15791def674939a9b909fcf300083a97db501b54f",
+      "title": "Data from: How do different aspects of biodiversity change through time? A case study on an Australian bird community",
+      "registered_doi": null,
+      "explicit_version": 1,
+      "exact_publication_date": "2016-04-26",
+      "publication_year": null,
+      "registry_or_publisher_license": null,
+      "original_response_in_git": false
+    },
+    {
+      "id": "USGS_RESULTS_2024",
+      "url": "https://api.datacite.org/dois/10.5066/p13nu2pr",
+      "source_role": "registered_usgs_results_identity_and_scope",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:23:56+00:00",
+      "response_bytes": 11275,
+      "response_sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea",
+      "title": "The North American Breeding Bird Survey, Analysis Results 1966 - 2024",
+      "registered_doi": "10.5066/p13nu2pr",
+      "explicit_version": null,
+      "exact_publication_date": null,
+      "publication_year": 2025,
+      "registry_or_publisher_license": "CC0-1.0",
+      "original_response_in_git": false
+    }
+  ],
+  "limited_queries": {
+    "catalog_probes": 5,
+    "results_per_probe_max": 7
+  },
+  "limitations": [
+    {
+      "url": "https://www.sciencebase.gov/catalog/item/692f0fa7d4be026ff273a98e?format=json",
+      "status": "HTTP 403",
+      "fallback": "USGS_RESULTS_2024",
+      "date_or_version_filled": false
+    },
+    {
+      "url": "https://www.usgs.gov/data/north-american-breeding-bird-survey-analysis-results-1966-2024",
+      "status": "read_timeout",
+      "fallback": "USGS_RESULTS_2024",
+      "date_or_version_filled": false
+    }
+  ],
+  "scientific_payloads_fetched": 0
+}

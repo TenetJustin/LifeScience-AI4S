@@ -342,3 +342,9 @@
 [本轮索引](governance/autonomous_batch48.json) · [二级直接排除](../02_taxonomy/science_review/level_two_exclusion_trace_next/verification.json) · [题录原证](../02_taxonomy/science_review/g2_batch53/source_receipts.json) · [规模约束](../11_validation/audit_reports/quantity_scale_precision_next/verification.json) · [效率复算](../11_validation/audit_reports/retrospective_efficiency_audit_next/verification.json) · [固定模型卡](../11_validation/audit_reports/phase04_fixed_model_card_next/verification.json) · [TRY 档案](../11_validation/audit_reports/g2_asset_identity_batch49/source_receipts.json)
 
 [第 98 批原证](../01_research/phase_05/specialist_batch98/evidence_receipts.json) · [第 99 批原证](../01_research/phase_05/specialist_batch99/evidence_receipts.json) · [跨批复算](../11_validation/audit_reports/g2_scope_coverage_batch99.json)
+
+## 专业补证引用链、宏观群落与 G2 复核
+
+[本轮索引](governance/autonomous_batch49.json) · [G2 复评](../11_validation/audit_reports/governance/g2_scientific_readiness_current/verification.json) · [宏观鸟类原证](../02_taxonomy/science_review/g2_batch54/source_receipts.json) · [覆盖预核](../11_validation/audit_reports/discipline_coverage_boundary_next/verification.json) · [引用链](../11_validation/audit_reports/g2_scope_receipt_integrity_next/verification.json) · [洪水评测](../11_validation/audit_reports/phase04_external_role_next/verification.json) · [评测发行原证](../11_validation/audit_reports/g2_asset_identity_batch50/source_receipts.json)
+
+[第 100 批](../01_research/phase_05/specialist_batch100/evidence_receipts.json) · [第 101 批](../01_research/phase_05/specialist_batch101/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch101.json) · [待核队列](../11_validation/audit_reports/g2_scope_receipt_integrity_next/unresolved_queue.jsonl)

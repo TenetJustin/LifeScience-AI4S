@@ -1,0 +1,159 @@
+{
+  "baseline": "26f466fca40191530dc3278aa56ec75e5f17c841",
+  "sources": [
+    {
+      "source_id": "OECD-MODEL-DOC",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/11/q-sar-assessment-framework-guidance-for-the-regulatory-assessment-of-quantitative-structure-activity-relationship-models-and-predictions_9b064821/d96118f6-en.pdf",
+      "retrieved_at": "2026-12-11T08:24:04+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/11/q-sar-assessment-framework-guidance-for-the-regulatory-assessment-of-quantitative-structure-activity-relationship-models-and-predictions_9b064821/d96118f6-en.pdf",
+      "content_type": "application/pdf",
+      "bytes": 2001362,
+      "sha256": "c4b2aa189e7d6d16e85c67bb07f27c313d0cbc0d0a157927fe324f7725bfa7ff",
+      "publisher": "OECD",
+      "edition": "OECD Series on Testing and Assessment 2023 报告，DOI 10.1787/d96118f6-en；落地页显示 2023-11-21，HTML citation 元素为 2023-11-20",
+      "publication_date": null
+    },
+    {
+      "source_id": "EP-SPEC",
+      "url": "https://ref.gs1.org/standards/epcis/2.0.0/",
+      "retrieved_at": "2026-12-11T08:23:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://ref.gs1.org/standards/epcis/2.0.0/",
+      "content_type": "application/pdf",
+      "bytes": 4827202,
+      "sha256": "6c9b2b51b41cd2cf169f6723001cac56a31c574e9c79ec8d4d52d2bf505f8eaa",
+      "publisher": "GS1",
+      "edition": "EPCIS Release 2.0，Ratified；规范官方固定目录 2.0.0，封面 Jun 2022",
+      "publication_date": null
+    },
+    {
+      "source_id": "EP-JSON-SCHEMA",
+      "url": "https://ref.gs1.org/standards/epcis/2.0.0/epcis-json-schema.json",
+      "retrieved_at": "2026-12-11T08:23:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://ref.gs1.org/standards/epcis/2.0.0/epcis-json-schema.json",
+      "content_type": "application/json",
+      "bytes": 55680,
+      "sha256": "cfabd8620cc4dd67a53e6aa397bc26379f8b05bb9147c8a37a60bbec69a62572",
+      "publisher": "GS1",
+      "edition": "EPCIS 2.0.0 官方 JSON Schema；独立发行日未核",
+      "publication_date": null
+    },
+    {
+      "source_id": "GS1-AI-LOT",
+      "url": "https://ref.gs1.org/ai/10",
+      "retrieved_at": "2026-12-11T08:24:30+08:00",
+      "status_code": 200,
+      "effective_url": "https://ref.gs1.org/ai/10",
+      "content_type": "text/html",
+      "bytes": 1783210,
+      "sha256": "02350d07ad0bd5f026ff5c13e14b73404210fa5ff9ce1082c825b03bafb690b1",
+      "publisher": "GS1",
+      "edition": "GS1 Application Identifier 10 公开登记，未独立核验版本与发布日",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B101-OECD-REPORTS",
+      "source_id": "OECD-MODEL-DOC",
+      "locator": "PDF 第 10 页 / 报告格式说明",
+      "nearby_text": "Model Reporting Format / Prediction Reporting Format",
+      "interpretation": "模型报告与预测结果报告各有正式记录角色。"
+    },
+    {
+      "id": "B101-OECD-VERSION",
+      "source_id": "OECD-MODEL-DOC",
+      "locator": "PDF 第 13 页 / 模型版本及适用域",
+      "nearby_text": "model version / applicability domain",
+      "interpretation": "模型版本及适用域是预测档案的必要出处和边界元数据。"
+    },
+    {
+      "id": "B101-GS1-EVENT",
+      "source_id": "EP-SPEC",
+      "locator": "PDF 第 36 页 / 事件时间字段定义",
+      "nearby_text": "eventTime",
+      "interpretation": "通用事件时间可单独登记。"
+    },
+    {
+      "id": "B101-GS1-REPORT",
+      "source_id": "EP-JSON-SCHEMA",
+      "locator": "官方 JSON Schema / definitions/Event/properties/eventTime ，definitions/sensorReport/properties/time ，definitions/sensorReport/properties/value ，definitions/sensorReport/properties/uom ，definitions/sensorReport/properties/exception",
+      "nearby_text": "eventTime / time / value / uom / exception",
+      "interpretation": "事件时刻与观测时刻、值、单位和异常角色有不同 Schema 路径。",
+      "schema_paths": [
+        [
+          "definitions",
+          "Event",
+          "properties",
+          "eventTime"
+        ],
+        [
+          "definitions",
+          "sensorReport",
+          "properties",
+          "time"
+        ],
+        [
+          "definitions",
+          "sensorReport",
+          "properties",
+          "value"
+        ],
+        [
+          "definitions",
+          "sensorReport",
+          "properties",
+          "uom"
+        ],
+        [
+          "definitions",
+          "sensorReport",
+          "properties",
+          "exception"
+        ]
+      ]
+    },
+    {
+      "id": "B101-GS1-INPUT-OUTPUT",
+      "source_id": "EP-JSON-SCHEMA",
+      "locator": "官方 JSON Schema / definitions/TransformationEvent/allOf/1/properties/inputQuantityList ，definitions/TransformationEvent/allOf/1/properties/outputQuantityList ，definitions/TransformationEvent/allOf/1/properties/transformationID",
+      "nearby_text": "inputQuantityList / outputQuantityList / transformationID",
+      "interpretation": "关联的转换标识与输入输出端具有不同字段；空白结构不证明真实科学同批配对。",
+      "schema_paths": [
+        [
+          "definitions",
+          "TransformationEvent",
+          "allOf",
+          "1",
+          "properties",
+          "inputQuantityList"
+        ],
+        [
+          "definitions",
+          "TransformationEvent",
+          "allOf",
+          "1",
+          "properties",
+          "outputQuantityList"
+        ],
+        [
+          "definitions",
+          "TransformationEvent",
+          "allOf",
+          "1",
+          "properties",
+          "transformationID"
+        ]
+      ]
+    },
+    {
+      "id": "B101-GS1-IDENTITY",
+      "source_id": "GS1-AI-LOT",
+      "locator": "应用标识符登记 / AI 10",
+      "nearby_text": "Batch or lot number",
+      "interpretation": "GS1 对批号有独立的身份语义。"
+    }
+  ]
+}
