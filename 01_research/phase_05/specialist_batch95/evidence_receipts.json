@@ -1,0 +1,109 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "sources": [
+    {
+      "source_id": "HEARING-NATURAL-COHORT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8062885/",
+      "retrieved_at": "2026-12-11T07:56:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8062885/",
+      "content_type": "text/html",
+      "bytes": 227067,
+      "sha256": "e0d74d6c07449ee6ec75ebf6b8a6aed359e738e94493e8b8fae26369b9392809",
+      "publisher": "Frontiers in Neuroscience，经 NCBI PMC 提供正式原文",
+      "edition": "正式出版版 10.3389/fnins.2021.659011 / PMC8062885",
+      "publication_date": "2021-04-09"
+    },
+    {
+      "source_id": "CDC-HHI-DOC",
+      "url": "https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/07/HHI-2024-Release-Technical-Documentation-508.pdf",
+      "retrieved_at": "2026-12-11T07:56:10+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/07/HHI-2024-Release-Technical-Documentation-508.pdf",
+      "content_type": "application/pdf",
+      "bytes": 823876,
+      "sha256": "3a0672f7fabbedab254a8c311fab19bafd312baec61a456bc61cec149c8dcbd3",
+      "publisher": "CDC/ATSDR，联合美国 HHS",
+      "edition": "Heat and Health Index 2024 Release Technical Documentation，发行文件路径标识 2024/07，未独立核验日",
+      "publication_date": null
+    },
+    {
+      "source_id": "CDC-HHI-PRODUCT",
+      "url": "https://www.atsdr.cdc.gov/place-health/php/hhi/index.html",
+      "retrieved_at": "2026-12-11T07:55:41+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.atsdr.cdc.gov/place-health/php/hhi/index.html",
+      "content_type": "text/html",
+      "bytes": 48986,
+      "sha256": "1ad592eb62bf71835f48e47ed5ad6d69bda5ec51ac1dc764323ccf490133182c",
+      "publisher": "CDC/ATSDR",
+      "edition": "Heat and Health Index (HHI) 正式产品说明页，未见独立页面版本，2024 技术文件为范围基线",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B95-HEARING-SELF",
+      "source_id": "HEARING-NATURAL-COHORT",
+      "locator": "Materials and Methods / Participants",
+      "nearby_text": "had already decided to participate in the outdoor music festival",
+      "interpretation": "参与由本人预先决定。原研究观察自然发生的活动。"
+    },
+    {
+      "id": "B95-HEARING-DOSE",
+      "source_id": "HEARING-NATURAL-COHORT",
+      "locator": "Materials and Methods / Study design",
+      "nearby_text": "The noise exposure dose during the festival was measured for each subject.",
+      "interpretation": "实际声负荷是个人测量，设计不限于场景组均值。"
+    },
+    {
+      "id": "B95-HEARING-TIME",
+      "source_id": "HEARING-NATURAL-COHORT",
+      "locator": "Materials and Methods / Study design",
+      "nearby_text": "Follow-up auditory function examinations were performed",
+      "interpretation": "对同一对象有活动前基线和随后重复验听观测。"
+    },
+    {
+      "id": "B95-HEARING-OUTCOME",
+      "source_id": "HEARING-NATURAL-COHORT",
+      "locator": "Materials and Methods / Study design / hearing outcome type",
+      "nearby_text": "air-conduction pure-tone audiometry (PTA)",
+      "interpretation": "气导纯音听阈与声负荷计量有不同单位及尺度。"
+    },
+    {
+      "id": "B95-HHI-PRODUCT",
+      "source_id": "CDC-HHI-PRODUCT",
+      "locator": "Heat and Health Index / 产品概述及技术文件链接",
+      "nearby_text": "historical temperature, heat-related illness, and community characteristics data",
+      "interpretation": "发布者在同一国家层级产品明确整合温度、健康与社区指标。"
+    },
+    {
+      "id": "B95-HHI-HEAT",
+      "source_id": "CDC-HHI-DOC",
+      "locator": "PDF 第 13 页 / Daymet / indicator processing",
+      "nearby_text": "extreme heat days per ZCTA",
+      "interpretation": "热指标有明确地理单元和时间汇总窗口。"
+    },
+    {
+      "id": "B95-HHI-EMS",
+      "source_id": "CDC-HHI-DOC",
+      "locator": "PDF 第 13、26 页 / NEMSIS / indicator description and limitations",
+      "nearby_text": "EMS activations are not a comprehensive representation",
+      "interpretation": "输入含真实急救事件的聚合率及百分位。急救事件覆盖范围小于全部热相关发病。"
+    },
+    {
+      "id": "B95-HHI-RELEASE-BOUNDARY",
+      "source_id": "CDC-HHI-DOC",
+      "locator": "PDF 第 13 页 / NEMSIS data and redistribution",
+      "nearby_text": "NEMSIS data cannot be shared.",
+      "interpretation": "技术文件说明源急救数据受共享约束，公开排序与受控来源分开登记。"
+    },
+    {
+      "id": "B95-HHI-RANK",
+      "source_id": "CDC-HHI-DOC",
+      "locator": "PDF 第 21 页 / Overall HHI Ranking",
+      "nearby_text": "All modules were weighted equally in calculating the Overall HHI rank.",
+      "interpretation": "合并指标为区域相对排序。"
+    }
+  ]
+}

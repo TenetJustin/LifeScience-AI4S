@@ -1,0 +1,82 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "candidate_version": "m1-draft.1",
+  "target": "E04.05",
+  "target_pointer": "/nodes/574",
+  "status": "partial_agricultural_resource_boundary",
+  "g2": "open",
+  "apply_to_tree": false,
+  "focused_child": {
+    "node": "E04.05.01.01",
+    "pointer": "/nodes/576",
+    "parent": "E04.05.01",
+    "parent_pointer": "/nodes/575",
+    "scope": "以明确农业活动的用水为对象、可回查估计范围的资源结果可作为局部发现候选。"
+  },
+  "preserved_mapping_rows": [
+    {"number":176,"index":175,"a":"A08.04.01","e":"E04.05.01.01","state":"phase03_conditional_carried"},
+    {"number":177,"index":176,"a":"A08.04.02","e":"E04.05.01.02","state":"phase03_conditional_carried"},
+    {"number":178,"index":177,"a":"A08.04.03","e":"E04.05.02","state":"conditional_proposal"}
+  ],
+  "new_boundary": {
+    "axis": "按主要交付的科学对象及实际结果划分，不以出现农业标签、地点环境、政策或可用输入代替证据。",
+    "scoped_proposal": "定位农业统计量、估计基准及范围之后，允许把直接估计的农业用水作为实际资源结果复核；农业生态效应和可持续性绩效各需单独结果。",
+    "positive_not_generalized": "资源使用量即使可核，也不会证明农业增益、可持续性、政策成效或自然生态响应。未重审两个邻级生产叶或第 178 条农场系统优化。",
+    "other_roles": [
+      "气候温度等物理结果或被纳入分析的背景变量保留输入关系。",
+      "行政政策、资金计划和执行频次可用于治理证明。政策发布、项目列名和自述应用可行性不足以证明农业科学结果。",
+      "主要交付为方法性能时按方法研究复核。只看到农业试用背景而未见验证不能确定农业范围。",
+      "并列多个实际主要结果且不能确认独立组成时保留竞争。"
+    ]
+  },
+  "public_cases": [
+    {
+      "id": "IWMS_2023_TABLE_7",
+      "identity": "USDA NASS 2023 Irrigation and Water Management Survey",
+      "receipt": "NASS-IWMS-2023",
+      "locator": "Data Tables, Table 7, Estimated Quantity of Water Applied By Source: 2023 and 2018",
+      "role": "agricultural_resource_result",
+      "located": true,
+      "agricultural_scope_verified": true,
+      "result_established": true,
+      "expected": "bounded_ag_resource_candidate",
+      "unit_semantics": "按来源估计的农业用水量。目录另列按面积的调查统计，相同调查下的面积结果与用水量仍分开。",
+      "version_note": "2023 是调查参照期及出版项名称，表列 2023 和 2018。网页未用于验证具体正式发布日期或 ZIP 版本。",
+      "limit": "只核目录与具名统计表交付，未读取报告表值、单个调查记录、地理位置、数据来源内部文件或生产应用，保持估计而非直接测量的说明。"
+    },
+    {
+      "id": "NOAA_GLOBAL_CLIMATE_2023",
+      "identity": "NOAA 2023 was the world’s warmest year on record, by far",
+      "receipt": "NOAA-2023-ANNUAL-REVIEW",
+      "locator": "新闻发表日期 2024-01-12；2023 年陆海平均地表温度说明",
+      "role": "physical_climate_context",
+      "located": true,
+      "expected": "environmental_context",
+      "unit_semantics": "陆海地表温度的全球汇总结果，农业用水和生产环境响应均无直接观测。",
+      "version_note": "2023 是报告覆盖年，2024-01-12 是该固定公开文章的发布日期，未将文章当作其底层数据发布。",
+      "limit": "可作为相关农业分析的气候来源，但共同时间段或农业应用标签不足以建立对农业结果的因果判断。未读取温度数值文件或精细区域。"
+    }
+  ],
+  "shadow_cases": [
+    {"id":"A01","role":"agricultural_resource_result","located":true,"agricultural_scope_verified":true,"result_established":true,"expected":"bounded_ag_resource_candidate"},
+    {"id":"A02","role":"agricultural_resource_result","located":true,"agricultural_scope_verified":false,"result_established":true,"expected":"agricultural_scope_pending"},
+    {"id":"A03","role":"physical_climate_context","located":true,"expected":"environmental_context"},
+    {"id":"A04","role":"physical_model_input_only","located":true,"expected":"environmental_context"},
+    {"id":"A05","role":"natural_ecology_only","located":true,"expected":"environmental_context"},
+    {"id":"A06","role":"policy_only","located":true,"expected":"administrative_context"},
+    {"id":"A07","role":"potential_application_claim","located":true,"expected":"validation_pending"},
+    {"id":"A08","role":"method_performance","located":true,"expected":"method_scope"},
+    {"id":"A09","role":"agricultural_ecosystem_result","located":true,"agricultural_scope_verified":true,"result_established":false,"expected":"validation_pending"},
+    {"id":"A10","role":"agricultural_resource_result","located":false,"agricultural_scope_verified":true,"result_established":true,"expected":"identity_pending"},
+    {"id":"A11","role":"multiple_primary_results","located":true,"expected":"competition_pending"},
+    {"id":"A12","role":"implementation_administration","located":true,"expected":"administrative_context"},
+    {"id":"A13","role":"agricultural_ecosystem_result","located":true,"agricultural_scope_verified":true,"result_established":true,"expected":"bounded_ag_resource_candidate"},
+    {"id":"A14","role":"role_unconfirmed","located":true,"expected":"purpose_pending"},
+    {"id":"A15","role":"agricultural_resource_result","located":true,"agricultural_scope_verified":true,"result_established":false,"expected":"validation_pending"}
+  ],
+  "pending": [
+    "农业生态直接响应、农业绩效以及政策或方法的有效性仍需可追溯的实际结果验证。",
+    "NASS 目录的具体统计值和数据发行层权限未查，不能由目录获取推定可用分发或科学充分性。",
+    "E04.05、E04.05.01 与已有映射继续按原两轨科学标准核查。本轮不应用任何分类修订。"
+  ]
+}

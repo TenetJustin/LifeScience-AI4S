@@ -1,0 +1,145 @@
+[
+  {
+    "source_id": "PROTEIN-UNIPROT-VERSION-DOC",
+    "request_url": "https://www.uniprot.org/help/sequence_versions",
+    "effective_url": "https://www.uniprot.org/help/sequence_versions",
+    "http_status": 200,
+    "bytes": 5570,
+    "diagnostic": "",
+    "result": "通用帮助入口仅返回前端壳。未用作特定版本的证据，改用原始 UniSave 表。",
+    "substitute_anchor_ids": [
+      "B94-REFERENCE-RELEASE",
+      "B94-REFERENCE-HISTORY"
+    ]
+  },
+  {
+    "source_id": "PROTEIN-UNISAVE-AUDIT-DOC",
+    "request_url": "https://www.uniprot.org/help/unisave",
+    "effective_url": "https://www.uniprot.org/help/unisave",
+    "http_status": 200,
+    "bytes": 5570,
+    "diagnostic": "",
+    "result": "通用帮助入口仅返回前端壳。精确数据由归档表读取。",
+    "substitute_anchor_ids": [
+      "B94-REFERENCE-RELEASE",
+      "B94-REFERENCE-HISTORY"
+    ]
+  },
+  {
+    "source_id": "PROTEIN-OVAL-AUTHORITY-ENTRY-MINIMAL",
+    "request_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Cprotein_name%2Corganism_name%2Creviewed&format=tsv&size=1",
+    "effective_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Cprotein_name%2Corganism_name%2Creviewed&format=tsv&size=1",
+    "http_status": 200,
+    "bytes": 177,
+    "diagnostic": "",
+    "result": "重复的较少字段元数据，替换为带版本的只读投影。",
+    "substitute_anchor_ids": [
+      "B94-REFERENCE-RELEASE",
+      "B94-REFERENCE-HISTORY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-GRASS-NAME-REGISTER",
+    "request_url": "https://api.gbif.org/v1/species/match?name=Plantago+major",
+    "effective_url": "https://api.gbif.org/v1/species/match?name=Plantago+major",
+    "http_status": 200,
+    "bytes": 444,
+    "diagnostic": "",
+    "result": "题录或对照记录用于发现。未引用为实际版本或精确凭证。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-KB-CATALOG-SEARCH",
+    "request_url": "https://api.datacite.org/dois?query=titles.title%3A%28%22Barcode+of+Life%22+OR+%22botanical+inventory%22%29+AND+descriptions.description%3A%28%22plant+voucher%22+OR+%22plant+vouchers%22+OR+%22herbarium+specimen%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=8",
+    "effective_url": "https://api.datacite.org/dois?query=titles.title%3A%28%22Barcode+of+Life%22+OR+%22botanical+inventory%22%29+AND+descriptions.description%3A%28%22plant+voucher%22+OR+%22plant+vouchers%22+OR+%22herbarium+specimen%22%29+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=8",
+    "http_status": 200,
+    "bytes": 352,
+    "diagnostic": "",
+    "result": "定点资料目录查询未提供进一步可用的凭证依据。未查询具体分子材料。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "PROTEIN-UNIPROT-API-RETURN-FIELDS-DOC",
+    "request_url": "https://www.uniprot.org/help/return_fields",
+    "effective_url": "https://www.uniprot.org/help/return_fields",
+    "http_status": 200,
+    "bytes": 5570,
+    "diagnostic": "",
+    "result": "题录或对照记录用于发现。未引用为实际版本或精确凭证。",
+    "substitute_anchor_ids": [
+      "B94-REFERENCE-RELEASE",
+      "B94-REFERENCE-HISTORY"
+    ]
+  },
+  {
+    "source_id": "PROTEIN-UNIPROT-SWISSPROT-ORG-DOC",
+    "request_url": "https://www.uniprot.org/help/uniprotkb",
+    "effective_url": "https://www.uniprot.org/help/uniprotkb",
+    "http_status": 200,
+    "bytes": 5570,
+    "diagnostic": "",
+    "result": "题录或对照记录用于发现。未引用为实际版本或精确凭证。",
+    "substitute_anchor_ids": [
+      "B94-REFERENCE-RELEASE",
+      "B94-REFERENCE-HISTORY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-LINNEAN-VOUCHER-SEARCH",
+    "request_url": "https://linnean-online.org/cgi/search/simple?q=Plantago+major&_action_search=Search",
+    "effective_url": "https://linnean-online.org/cgi/search/simple?q=Plantago+major&_action_search=Search",
+    "http_status": 503,
+    "bytes": 98,
+    "diagnostic": "",
+    "result": "原馆藏目录搜索返回503。以 IPNI 的类型凭证索引替代，不判断馆藏扫描可得性。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-PLANTAGO-TYPE-PUBLICATION-QUERY",
+    "request_url": "https://api.crossref.org/works?query.bibliographic=lectotype+Plantago+major+Linnaeus+Linnean+herbarium+typification+Plantago+major+voucher+Plantago+major+L.&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "effective_url": "https://api.crossref.org/works?query.bibliographic=lectotype+Plantago+major+Linnaeus+Linnean+herbarium+typification+Plantago+major+voucher+Plantago+major+L.&rows=8&select=DOI%2Ctitle%2Cpublished%2CURL%2Cpublisher",
+    "http_status": 200,
+    "bytes": 3330,
+    "diagnostic": "",
+    "result": "题录或对照记录用于发现。未引用为实际版本或精确凭证。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-GBIF-CATALOG-FACET-NO-ROWS",
+    "request_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189767&basisOfRecord=PRESERVED_SPECIMEN&limit=0&facet=catalogNumber&facetLimit=3",
+    "effective_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189767&basisOfRecord=PRESERVED_SPECIMEN&limit=0&facet=catalogNumber&facetLimit=3",
+    "http_status": 200,
+    "bytes": 207,
+    "diagnostic": "",
+    "result": "目录编号值缺馆藏限定，且同一字符串可有重复计数。保留聚合角色，不做精确凭证链接。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  },
+  {
+    "source_id": "BOTANY-JSTOR-TYPE-CATALOG",
+    "request_url": "https://plants.jstor.org/search?query=Plantago+major+Linnaeus+type",
+    "effective_url": "https://plants.jstor.org/search?query=Plantago+major+Linnaeus+type",
+    "http_status": 200,
+    "bytes": 3038,
+    "diagnostic": "",
+    "result": "返回200但实际为访问挑战 HTML。未读取标本文件，使用 IPNI 正式记录。",
+    "substitute_anchor_ids": [
+      "B94-PLANT-NAME-TYPE",
+      "B94-KEW-TAXON-IDENTITY"
+    ]
+  }
+]

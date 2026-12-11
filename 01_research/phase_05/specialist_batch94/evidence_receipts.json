@@ -1,0 +1,199 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "capture_scope": "Public archive static identity and version indexes and herbarium nomenclatural evidence only.",
+  "sources": [
+    {
+      "source_id": "PROTEIN-OVAL-AUTHORITY-ENTRY-FIELDS",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Cprotein_name%2Corganism_name%2Creviewed%2Cversion&format=tsv&size=1",
+      "effective_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Cprotein_name%2Corganism_name%2Creviewed%2Cversion&format=tsv&size=1",
+      "retrieved_at": "2026-12-10T23:55:46+00:00",
+      "status_code": 200,
+      "bytes": 195,
+      "content_type": "text/plain;format=tsv",
+      "sha256": "35183bae5c975bac24b1daf4426a5dbe942e81b52421ed682fb92dd5a9b2306c",
+      "extension": "tsv",
+      "edition": "UniProtKB search TSV projection for reviewed P01012, entry version 211",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "PROTEIN-OVAL-INDEX-REVIEW-AND-LENGTH",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Corganism_name%2Corganism_id%2Creviewed%2Cversion%2Clength&format=tsv&size=1",
+      "effective_url": "https://rest.uniprot.org/uniprotkb/search?query=accession%3AP01012&fields=accession%2Cid%2Corganism_name%2Corganism_id%2Creviewed%2Cversion%2Clength&format=tsv&size=1",
+      "retrieved_at": "2026-12-10T23:56:38+00:00",
+      "status_code": 200,
+      "bytes": 134,
+      "content_type": "text/plain;format=tsv",
+      "sha256": "b5299721308830963b6b28a45aa9830fe003c3ac42ee966fd3d5ed378a9b6117",
+      "extension": "tsv",
+      "edition": "UniProtKB restricted TSV projection for P01012, release 2026_04 as confirmed by response headers",
+      "access_scope": "public_readable_reference_evidence_only",
+      "verified_public_response_headers": {
+        "x-uniprot-release": "2026_04",
+        "x-uniprot-release-date": "04-November-2026"
+      },
+      "header_probe_response_body_sha256": "b5299721308830963b6b28a45aa9830fe003c3ac42ee966fd3d5ed378a9b6117"
+    },
+    {
+      "source_id": "PROTEIN-OVAL-UNISAVE-METADATA",
+      "url": "https://rest.uniprot.org/unisave/P01012?format=tsv",
+      "effective_url": "https://rest.uniprot.org/unisave/P01012?format=tsv",
+      "retrieved_at": "2026-12-10T23:55:47+00:00",
+      "status_code": 200,
+      "bytes": 11446,
+      "content_type": "text/plain;format=tsv",
+      "sha256": "cd4f63cf0e079ac00f339c15781a632872eb706ee4ffd2da3fb39f0f77f38ece",
+      "extension": "tsv",
+      "edition": "UniSave P01012 metadata-only TSV, reviewed archive and independent revision counters for release 2026_04",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BOTANY-IPNI-ACCEPTED-INDEX",
+      "url": "https://www.ipni.org/n/321286-2",
+      "effective_url": "https://www.ipni.org/n/321286-2",
+      "retrieved_at": "2026-12-10T23:57:23+00:00",
+      "status_code": 200,
+      "bytes": 196777,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "0c0654216d2cf93203dcd752e78e192e75fa4a2b9dcd1c752266d9ccbab790d9",
+      "extension": "html",
+      "edition": "IPNI nomenclatural record 321286-2, typification metadata; source page snapshot at retrieval",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BOTANY-KEW-PLANTAGO-NOMENCLATURE",
+      "url": "https://powo.science.kew.org/api/2/search?q=Plantago+major",
+      "effective_url": "https://powo.science.kew.org/api/2/search?q=Plantago+major",
+      "retrieved_at": "2026-12-10T23:56:38+00:00",
+      "status_code": 200,
+      "bytes": 3479,
+      "content_type": "application/json;charset=UTF-8",
+      "sha256": "0e1e528223f988c09915a8f28fe457fff86374f4ceb28a415ba512e4dc3f8bce",
+      "extension": "json",
+      "edition": "Kew Plants of the World Online search metadata, exact accepted Plantago major name",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BOTANY-KEW-PLANTAGO-SPECIES-PAGE",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321286-2",
+      "effective_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321286-2",
+      "retrieved_at": "2026-12-10T23:57:24+00:00",
+      "status_code": 200,
+      "bytes": 246453,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "d3b1c35af445998b8db02d5fbb8981d92925379f35b3cca3f1fb6d8bb4fa27cb",
+      "extension": "html",
+      "edition": "Kew Plants of the World Online taxon page, cites IPNI and WCVP 2026",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BOTANY-GBIF-SPECIES-ENTRY",
+      "url": "https://api.gbif.org/v1/species/3189767",
+      "effective_url": "https://api.gbif.org/v1/species/3189767",
+      "retrieved_at": "2026-12-10T23:57:23+00:00",
+      "status_code": 200,
+      "bytes": 926,
+      "content_type": "application/json",
+      "sha256": "508bd8bf2fe7d8ce7ffa5d957b462396c8dd1eba724d55a2a089b26187991d63",
+      "extension": "json",
+      "edition": "GBIF species usage record 3189767, GBIF Backbone Taxonomy dataset key d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "access_scope": "public_readable_reference_evidence_only"
+    },
+    {
+      "source_id": "BOTANY-GBIF-VOUCHER-COUNTS-NO-ROWS",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189767&basisOfRecord=PRESERVED_SPECIMEN&limit=0&facet=datasetKey&facetLimit=3",
+      "effective_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189767&basisOfRecord=PRESERVED_SPECIMEN&limit=0&facet=datasetKey&facetLimit=3",
+      "retrieved_at": "2026-12-10T23:57:23+00:00",
+      "status_code": 200,
+      "bytes": 299,
+      "content_type": "application/json",
+      "sha256": "071763a06ba845d831270c42a55784c732330e7c510fe0b29ef96918c9ce7108",
+      "extension": "json",
+      "edition": "GBIF occurrence index aggregate only, limit=0, preserved-specimen basis and no specimen rows",
+      "access_scope": "public_readable_reference_evidence_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B94-REFERENCE-NAME",
+      "source_id": "PROTEIN-OVAL-AUTHORITY-ENTRY-FIELDS",
+      "locator": "restricted search TSV / Entry, Entry Name, Organism, Reviewed and Entry version",
+      "nearby_text": "官方条目将标准名称、物种归属、审阅状态和条目版本与稳定索引相连。保留普通食品蛋白规范名。"
+    },
+    {
+      "id": "B94-REFERENCE-RELEASE",
+      "source_id": "PROTEIN-OVAL-INDEX-REVIEW-AND-LENGTH",
+      "locator": "restricted TSV schema / numeric Length field; response headers x-uniprot-release and x-uniprot-release-date",
+      "nearby_text": "实际 TSV 有长度元数据字段，未请求氨基酸单体或排列。独立回访的同字节正文与官方数据库发行头一致。"
+    },
+    {
+      "id": "B94-REFERENCE-HISTORY",
+      "source_id": "PROTEIN-OVAL-UNISAVE-METADATA",
+      "locator": "UniSave TSV header / Entry version, Sequence version, Database, Number and Date; rows 211 and 210",
+      "nearby_text": "归档记录明确条目层版本与所指序列版号是两个字段。条目更新前后仍指同一历史版号，数据库发行号分别记录。"
+    },
+    {
+      "id": "B94-PLANT-NAME-TYPE",
+      "source_id": "BOTANY-IPNI-ACCEPTED-INDEX",
+      "locator": "Type Information / Type Herbaria; nomenclatural publication",
+      "nearby_text": "原始命名登记记载 Plantago major L. 的选模式凭证 LINN 144.1，命名发表年份与后续类型登记分开。只读公开凭证索引。"
+    },
+    {
+      "id": "B94-KEW-TAXON-IDENTITY",
+      "source_id": "BOTANY-KEW-PLANTAGO-NOMENCLATURE",
+      "locator": "results / exact accepted taxon with fqId",
+      "nearby_text": "Kew 返回同名及 IPNI 归属的精确物种级标识，不视为样本鉴定。"
+    },
+    {
+      "id": "B94-KEW-TAXON-VERSION",
+      "source_id": "BOTANY-KEW-PLANTAGO-SPECIES-PAGE",
+      "locator": "taxon page acceptance and World Checklist of Vascular Plants 2026 citation",
+      "nearby_text": "分类入口表明命名与分类背骨的相应当前年份。该引用不表示在任何检体上作过分子鉴定。"
+    },
+    {
+      "id": "B94-GBIF-SPECIES-IDENTITY",
+      "source_id": "BOTANY-GBIF-SPECIES-ENTRY",
+      "locator": "key, scientificName, datasetKey, nubKey",
+      "nearby_text": "GBIF 物种使用条目与其分类背骨数据集身份可由独立索引定位。"
+    },
+    {
+      "id": "B94-GBIF-PRESERVED-AGGREGATE",
+      "source_id": "BOTANY-GBIF-VOUCHER-COUNTS-NO-ROWS",
+      "locator": "filtered count, empty results, preserved-specimen basis",
+      "nearby_text": "只读样本集合的索引聚合和字段角色，无样本行、位置、鉴定标记或数据来源逐条对应。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0052",
+      "accession": "P01012",
+      "entry_name": "OVAL_CHICK",
+      "protein_common_name": "Ovalbumin",
+      "taxon": "Gallus gallus",
+      "taxon_id": 9031,
+      "reviewed": true,
+      "entry_version": 211,
+      "archival_reference_version_number": 2,
+      "previous_entry_version": 210,
+      "previous_archival_reference_version_number": 2,
+      "database_release": "2026_04",
+      "database_release_date_as_reported": "04-November-2026",
+      "length_metadata_attribute_verified": true,
+      "specific_protein_sequence_or_function_retrieved": false,
+      "per_residue_confirmation_or_formal_type_admission": false
+    },
+    {
+      "demand_id": "DREQ-0212",
+      "taxon": "Plantago major L.",
+      "ipni_number": "321286-2",
+      "type_voucher": "LINN 144.1",
+      "voucher_role": "lectotype (nomenclatural)",
+      "checklist_displayed_year": 2026,
+      "gbif_name_usage": 3189767,
+      "gbif_aggregate_has_no_occurrence_rows": true,
+      "type_marker_or_marker_to_voucher_evidence_verified": false,
+      "specific_marker_sequence_and_coordinates_retrieved": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

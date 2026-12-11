@@ -1,0 +1,260 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "task": "04.14",
+  "recommendation": "partial",
+  "scope": "Sentinel-2 云与阴影的公开遥感质量评价，只取论文与注册元数据。",
+  "snapshots": {
+    "KAPPA-PAPER": {
+      "url": "https://www.mdpi.com/2072-4292/13/20/4100",
+      "status": 200,
+      "format": "html",
+      "cache": "phase04_coverage_kappamask_paper.html",
+      "mtime_beijing": "2026-12-11T07:55:20+08:00",
+      "bytes": 626204,
+      "sha256": "a1200afc6c5803ae0eb409e05ad0667951aa3a7b49b1fb86b926cd84bb851a85",
+      "markers": [
+        "not seen by the model at any stage, was 80% for KappaMask L2A and 76% for KappaMask L1C",
+        "test dataset consists of separate Sentinel-2 products",
+        "https://zenodo.org/record/5095024",
+        "Creative Commons Attribution (CC BY) license"
+      ]
+    },
+    "KAPPA-DOI": {
+      "url": "https://api.crossref.org/works/10.3390/rs13204100",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_coverage_kappamask_doi.json",
+      "mtime_beijing": "2026-12-11T07:55:05+08:00",
+      "bytes": 16344,
+      "sha256": "d835533845977a3d356da170a19cd580332bc3a44b5adcde11c3d7a8a8d1fdc0",
+      "fields": [
+        [
+          [
+            "message",
+            "DOI"
+          ],
+          "10.3390/rs13204100"
+        ],
+        [
+          [
+            "message",
+            "published",
+            "date-parts",
+            0
+          ],
+          [
+            2021,
+            10,
+            13
+          ]
+        ]
+      ]
+    },
+    "KAPPA-DATA": {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5095024",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_coverage_kappa_dataset.json",
+      "mtime_beijing": "2026-12-11T07:55:55+08:00",
+      "bytes": 16152,
+      "sha256": "8b71e3820e8264430ff6a375d403d4f6d00948e207774853132c3e262de5724b",
+      "fields": [
+        [
+          [
+            "data",
+            "attributes",
+            "doi"
+          ],
+          "10.5281/zenodo.5095024"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "version"
+          ],
+          "1"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "rightsList",
+            0,
+            "rightsIdentifier"
+          ],
+          "cc-by-4.0"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "relatedIdentifiers",
+            0,
+            "relatedIdentifier"
+          ],
+          "10.5281/zenodo.5095023"
+        ]
+      ]
+    },
+    "CLOUDSEN-PAPER": {
+      "url": "https://www.nature.com/articles/s41597-022-01878-2",
+      "status": 200,
+      "format": "html",
+      "cache": "phase04_coverage_cloudsen_paper.html",
+      "mtime_beijing": "2026-12-11T07:55:21+08:00",
+      "bytes": 512108,
+      "sha256": "83d1217f69bc384129544d176f70fe015719addfaaf2076a5180e117e9bf457d",
+      "markers": [
+        "It was trained using both Sentinel-2 KappaZeta Cloud and Cloud Shadow Masks and the Sentinel-2 Cloud Mask Catalogue",
+        "high values group ( PA high % and UA high %) which represents the percentage of total IPs higher than 0.9",
+        "In the second experiment, cloud shadows are validated by considering four algorithms",
+        "the KappaMask L2A model significantly lowers its PA high value from 65.25 to 57.66%",
+        "Data Records The dataset is available online via Science Data Bank",
+        "Creative Commons Attribution 4.0 International License",
+        "we only consider the 975 IPs available in the test set",
+        "aggregate thick and thin cloud and clear and cloud shadows classes, respectively",
+        "combined detection of cloud and cloud shadows"
+      ]
+    },
+    "CLOUDSEN-DOI": {
+      "url": "https://api.crossref.org/works/10.1038/s41597-022-01878-2",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_coverage_cloudsen_doi.json",
+      "mtime_beijing": "2026-12-11T07:55:06+08:00",
+      "bytes": 37260,
+      "sha256": "b6238a83c2f4eee2a141565c963c14c1251ea3a4d8bea9207c885a4c813f6362",
+      "fields": [
+        [
+          [
+            "message",
+            "DOI"
+          ],
+          "10.1038/s41597-022-01878-2"
+        ],
+        [
+          [
+            "message",
+            "article-number"
+          ],
+          "782"
+        ],
+        [
+          [
+            "message",
+            "published",
+            "date-parts",
+            0
+          ],
+          [
+            2022,
+            12,
+            24
+          ]
+        ]
+      ]
+    },
+    "CLOUDSEN-DATA": {
+      "url": "https://api.datacite.org/dois/10.57760/sciencedb.06669",
+      "status": 200,
+      "format": "json",
+      "cache": "phase04_coverage_cloudsen_dataset.json",
+      "mtime_beijing": "2026-12-11T07:55:55+08:00",
+      "bytes": 30344,
+      "sha256": "2a1f5e2da5f4e06daf810460aaf95d8d8dfd494ea98802505765b47f9df5a2d9",
+      "fields": [
+        [
+          [
+            "data",
+            "attributes",
+            "doi"
+          ],
+          "10.57760/sciencedb.06669"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "version"
+          ],
+          "V1"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "rightsList",
+            0,
+            "rightsIdentifier"
+          ],
+          "cc-by-nc-4.0"
+        ],
+        [
+          [
+            "data",
+            "attributes",
+            "types",
+            "resourceTypeGeneral"
+          ],
+          "Dataset"
+        ]
+      ]
+    }
+  },
+  "unavailable_route": {
+    "url": "https://kappazeta.ee/cloudcomparison",
+    "status": 404,
+    "client_exit_code": 22,
+    "saved_bytes": 0,
+    "claimed_role": "KappaMask 原论文链接的发布者比较页面，不能据此推断找到了固定模型卡",
+    "alternative": [
+      "KAPPA-PAPER",
+      "KAPPA-DATA"
+    ],
+    "standalone_fixed_model_card_verified": false
+  },
+  "case": {
+    "name": "KappaMask L2A Sentinel-2 云和云影质量标注",
+    "task": "从 Sentinel-2 地表反射率影像识别云、云影或清晰像元，质量掩膜用于限定遥感后续分析的有效观测。",
+    "primary_report": {
+      "doi": "10.3390/rs13204100",
+      "team": "Domnich 等",
+      "nominal_variant": "KappaMask L2A",
+      "companion_mask_dataset": {
+        "doi": "10.5281/zenodo.5095024",
+        "version": "1",
+        "registry_assertion": "CC BY 4.0"
+      },
+      "metric": "作者摘要报告原测试集 total Dice 80%（L2A）；L1C 为 76%。原论文说明测试产品单列。未复查训练成员及作者使用的逐项标注。"
+    },
+    "external_comparison": {
+      "doi": "10.1038/s41597-022-01878-2",
+      "team": "Aybar 等",
+      "nominal_variant": "KappaMask L2A",
+      "reference_dataset": {
+        "doi": "10.57760/sciencedb.06669",
+        "version": "V1",
+        "registry_assertion": "CC BY-NC 4.0"
+      },
+      "authors_documented_input": "评价文献说明 KappaMask 比较所述训练来源含 Sentinel-2 KappaZeta 掩膜及另一 Sentinel-2 云掩膜目录。两者的实际训练成员和当前运行权重未绑定。",
+      "metrics": "按两种类别合并规约比较同名 L2A 算法。作者报告 PA high 从 65.25% 降到 57.66%，为生产者准确度超过 0.9 的图块所占比例。不是原研究的 Dice，也不代表单像元独立准确率。",
+      "scope": "CloudSEN12 V1 和作者比较能定位。参考标注、训练交集以及实际列入两项比较的精确成员未检查。",
+      "test_ips_authors_declared": 975,
+      "category_comparison": "第一项把厚云与薄云合为云、清晰与云影合为非云；第三项按有效／无效重新并入云影。"
+    },
+    "same_checkpoint_as_primary_verified": null,
+    "project_reran_benchmark": false,
+    "licensed_model_use_verified": false,
+    "boundaries": "L2A 是影像处理产品级别及模型名的一部分，不能作为可追溯的模型权重版本。原研究和复评论文的作者表无同名项；外部结果保留部件、标签和指标不同的范围。不同论文、训练掩膜和评测集合的许可分别登记，未获实际用途授权。"
+  },
+  "scope_counts": {
+    "public_documents_acquired": 6,
+    "failed_public_routes": 1,
+    "scientific_or_model_payloads": 0,
+    "code_files_read": 0,
+    "individual_or_location_records": 0,
+    "model_runs": 0,
+    "actual_use_authorizations": 0
+  }
+}

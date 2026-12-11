@@ -1,0 +1,464 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "captured_at": "2026-12-11T07:57:34+08:00",
+  "redirects_followed": false,
+  "archive_data_model_or_imagery_requests": 0,
+  "sources": [
+    {
+      "id": "ZENODO_EXACT",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/5706578",
+      "effective_url": "https://zenodo.org/api/records/5706578",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "6962",
+        "ETag": "\"12\"",
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_sha256": "413550d18adc8a91cd1dfbc4311982127f8e9d5fabdee4867de58a637649779b",
+      "metadata_bytes": 6962,
+      "observed": {
+        "id": 5706578,
+        "doi": "10.5281/zenodo.5706578",
+        "conceptdoi": "10.5281/zenodo.5706577",
+        "created": "2021-11-17T10:04:11.798372+00:00",
+        "updated": "2024-07-17T15:28:16.828129+00:00",
+        "revision": 12,
+        "issued": "2021-10-15",
+        "version": null,
+        "structured_license": "cc-by-4.0",
+        "version_entry": {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "5706577"
+          }
+        },
+        "description_marks_commercial_prohibition": true,
+        "description_marks_nc_sa": true,
+        "description_links_author_project": true,
+        "outer_objects_count": 4,
+        "official_datasheet_entry": [
+          {
+            "name": "Datasheet.pdf",
+            "bytes": 828005,
+            "url": "https://zenodo.org/api/records/5706578/files/Datasheet.pdf/content"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZENODO_HISTORY",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/5706578/versions",
+      "effective_url": "https://zenodo.org/api/records/5706578/versions",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "7096",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_sha256": "b2c06620ecdc15526b16746a4d94bd72a73aaa717eba241e2b098d4713eaf735",
+      "metadata_bytes": 7096,
+      "observed": {
+        "count": 1,
+        "entries": [
+          {
+            "id": 5706578,
+            "doi": "10.5281/zenodo.5706578",
+            "created": "2021-11-17T10:04:11.798372+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DATASHEET_HEAD",
+      "method": "HEAD",
+      "url": "https://zenodo.org/api/records/5706578/files/Datasheet.pdf/content",
+      "effective_url": "https://zenodo.org/api/records/5706578/files/Datasheet.pdf/content",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "828005",
+        "ETag": null,
+        "Last-Modified": "Fri, 12 Jun 2026 20:35:48 GMT",
+        "Location": null
+      }
+    },
+    {
+      "id": "DATACITE_EXACT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5706578",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.5706578",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "ETag": "W/\"499200e983f3a934cc6587ce077be22c\"",
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_sha256": "499200e983f3a934cc6587ce077be22c1f18e4e687d6e8e543c2a5feea59339a",
+      "metadata_bytes": 11776,
+      "observed": {
+        "doi": "10.5281/zenodo.5706578",
+        "version": null,
+        "dates": [
+          {
+            "date": "2021-10-15",
+            "dateType": "Issued"
+          }
+        ],
+        "updated": "2024-12-02T07:18:37.000Z",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.5706577",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://zenodo.org/communities/photogrammetry",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://zenodo.org/communities/remote-sensing",
+            "relatedIdentifierType": "URL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DATACITE_CONCEPT",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5706577",
+      "effective_url": "https://api.datacite.org/dois/10.5281/zenodo.5706577",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": null,
+        "ETag": "W/\"01c466ae4d8650afd97cf2c8f7b14dfe\"",
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_sha256": "01c466ae4d8650afd97cf2c8f7b14dfe5bda932fce4cffc6a3d95bddd569df0d",
+      "metadata_bytes": 11497,
+      "observed": {
+        "doi": "10.5281/zenodo.5706577",
+        "version": null,
+        "dates": [
+          {
+            "date": "2021-10-15",
+            "dateType": "Issued"
+          }
+        ],
+        "updated": "2022-07-09T14:05:10.000Z",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Open Access",
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          }
+        ],
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.5706578",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://zenodo.org/communities/photogrammetry",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://zenodo.org/communities/remote-sensing",
+            "relatedIdentifierType": "URL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GITHUB_REPOSITORY",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "5290",
+        "ETag": "\"3275d0d4ed98dcff7e466fd3e08481e3b0e4db55b461605e32c062eb41b838f5\"",
+        "Last-Modified": "Thu, 10 Dec 2026 15:45:17 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "9ed8e2bbc364dfb31932d9479426328ee0e2f1bfc2fd1ea4bf342d8a5083b983",
+      "metadata_bytes": 5290,
+      "observed": {
+        "full_name": "Junjue-Wang/LoveDA",
+        "html_url": "https://github.com/Junjue-Wang/LoveDA",
+        "license": null,
+        "default_branch": "master"
+      }
+    },
+    {
+      "id": "GITHUB_LICENSE_PROBE",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/license",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/license",
+      "status": 404,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "140",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      }
+    },
+    {
+      "id": "CONFERENCE_RECORD",
+      "method": "GET",
+      "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/4e732ced3463d06de0ca9a15b6153677-Abstract-round2.html",
+      "effective_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/4e732ced3463d06de0ca9a15b6153677-Abstract-round2.html",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "9268",
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": null
+      },
+      "metadata_sha256": "dd8eb54a095a276027c64ca912b2471f0e0820269edd7902ec50e71ea7fe8f6f",
+      "metadata_bytes": 9268,
+      "observed": {
+        "conference_title_linked_to_same_project": true
+      }
+    },
+    {
+      "id": "GOOGLE_CURRENT_GUIDELINES",
+      "method": "GET",
+      "url": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/",
+      "effective_url": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "378720",
+        "ETag": null,
+        "Last-Modified": "Fri, 08 Aug 2025 06:18:00 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "b50a8d60bd041296aa453de6699e3921bae73c8486b7eebb2809ac72299265d3",
+      "metadata_bytes": 378720,
+      "observed": {
+        "google_earth_commercial_promotion_restriction": true,
+        "maps_earth_streetview_source_attribution": true
+      }
+    },
+    {
+      "id": "EXACT_DOI_HEAD",
+      "method": "HEAD",
+      "url": "https://doi.org/10.5281/zenodo.5706578",
+      "effective_url": "https://doi.org/10.5281/zenodo.5706578",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": "https://zenodo.org/record/5706578"
+      }
+    },
+    {
+      "id": "CONCEPT_DOI_HEAD",
+      "method": "HEAD",
+      "url": "https://doi.org/10.5281/zenodo.5706577",
+      "effective_url": "https://doi.org/10.5281/zenodo.5706577",
+      "status": 302,
+      "headers": {
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": null,
+        "ETag": null,
+        "Last-Modified": null,
+        "Location": "https://zenodo.org/record/5706577"
+      }
+    },
+    {
+      "id": "COMMIT_BEFORE_ISSUED",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1&until=2021-10-16T00%3A00%3A00Z",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1&until=2021-10-16T00%3A00%3A00Z",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "3303",
+        "ETag": "\"96b899bfe1faa00462a079395fbc48b62b18e8eef74908893fae985bab3642c1\"",
+        "Last-Modified": "Thu, 14 Oct 2021 03:47:14 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "496374f092a87f5ebd73be1c9419972706ea68bfb1b56b0f47ae9a232cf0bd1d",
+      "metadata_bytes": 3303,
+      "observed": {
+        "pinned_readme_commits": [
+          {
+            "sha": "eb2fa95f828ece4bbe498169beeaf684b215e120",
+            "committer_utc": "2021-10-14T03:47:14Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "README_BEFORE_ISSUED",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=eb2fa95f828ece4bbe498169beeaf684b215e120",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=eb2fa95f828ece4bbe498169beeaf684b215e120",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "3000",
+        "ETag": "\"b83446bff59810cde687497631e2729f233053c9\"",
+        "Last-Modified": "Thu, 14 Oct 2021 03:47:14 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "abd4827fc03efa64e4df25e4d6ebc3e6a0390f4168298f02ea7367f823efa36a",
+      "metadata_bytes": 3000,
+      "observed": {
+        "sha": "b83446bff59810cde687497631e2729f233053c9",
+        "path": "README.md",
+        "html_url": "https://github.com/Junjue-Wang/LoveDA/blob/eb2fa95f828ece4bbe498169beeaf684b215e120/README.md",
+        "selected_notice_anchors": {
+          "commercial_use_prohibited": false,
+          "cc_by_nc_sa_4_0": false,
+          "explicit_exact_doi": false,
+          "google_guidelines_link": false
+        }
+      }
+    },
+    {
+      "id": "COMMIT_DEPOSIT_DAY",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1&until=2021-11-18T00%3A00%3A00Z",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1&until=2021-11-18T00%3A00%3A00Z",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "3326",
+        "ETag": "\"69498ffa519b4d8fe65feb96b2e946bed59686b8c44337731b61eebf516f0cbd\"",
+        "Last-Modified": "Wed, 17 Nov 2021 10:14:40 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "1d2701dbade9e6c32853d63449699c0e18cf091ae04da7dddea1c1fa6fdabd46",
+      "metadata_bytes": 3326,
+      "observed": {
+        "pinned_readme_commits": [
+          {
+            "sha": "122ac7126dba0c91562520bc88be0866f6d1aa38",
+            "committer_utc": "2021-11-17T10:14:40Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "README_DEPOSIT_DAY",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=122ac7126dba0c91562520bc88be0866f6d1aa38",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=122ac7126dba0c91562520bc88be0866f6d1aa38",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "7892",
+        "ETag": "\"eda43df3105e6e36e2e420f7acf21707e95252f0\"",
+        "Last-Modified": "Wed, 17 Nov 2021 10:14:40 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "ba48f1612f0e7bc0f8ee7f814855f90d4ab7b1c2408e9a012c5501205426f229",
+      "metadata_bytes": 7892,
+      "observed": {
+        "sha": "eda43df3105e6e36e2e420f7acf21707e95252f0",
+        "path": "README.md",
+        "html_url": "https://github.com/Junjue-Wang/LoveDA/blob/122ac7126dba0c91562520bc88be0866f6d1aa38/README.md",
+        "selected_notice_anchors": {
+          "commercial_use_prohibited": true,
+          "cc_by_nc_sa_4_0": true,
+          "explicit_exact_doi": true,
+          "google_guidelines_link": true
+        }
+      }
+    },
+    {
+      "id": "COMMIT_RECENT_PIN",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/commits?path=README.md&per_page=1",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "4325",
+        "ETag": "\"7dde7b6b9088022bd33d1f34f4ecc4c64bccf19eb806a40727414a0e9ff4ee0a\"",
+        "Last-Modified": "Sat, 29 Aug 2026 01:32:43 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "3916e5adacf9087d4a0354068d1fc659733f973b8111488b7885155aafcab855",
+      "metadata_bytes": 4325,
+      "observed": {
+        "pinned_readme_commits": [
+          {
+            "sha": "ef294f40c1c29f24fbc010bc794ef148742af4dd",
+            "committer_utc": "2026-08-29T01:32:43Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "README_RECENT_PIN",
+      "method": "GET",
+      "url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=ef294f40c1c29f24fbc010bc794ef148742af4dd",
+      "effective_url": "https://api.github.com/repos/Junjue-Wang/LoveDA/readme?ref=ef294f40c1c29f24fbc010bc794ef148742af4dd",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "11158",
+        "ETag": "\"55a079e149b6e3bdd7a7bfef82688716c3d46e55\"",
+        "Last-Modified": "Sat, 29 Aug 2026 01:32:43 GMT",
+        "Location": null
+      },
+      "metadata_sha256": "6ee0a8b319033b45ebd9ae78f5f4ed89a78375b75de62c375e22b38a69f7600c",
+      "metadata_bytes": 11158,
+      "observed": {
+        "sha": "55a079e149b6e3bdd7a7bfef82688716c3d46e55",
+        "path": "README.md",
+        "html_url": "https://github.com/Junjue-Wang/LoveDA/blob/ef294f40c1c29f24fbc010bc794ef148742af4dd/README.md",
+        "selected_notice_anchors": {
+          "commercial_use_prohibited": true,
+          "cc_by_nc_sa_4_0": true,
+          "explicit_exact_doi": true,
+          "google_guidelines_link": true
+        }
+      }
+    }
+  ]
+}

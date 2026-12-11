@@ -324,3 +324,9 @@
 [本轮证据索引](governance/autonomous_batch45.json) · [二级追踪回执](../02_taxonomy/science_review/level_two_open_boundary_followup_next/verification.json) · [器官结果原证](../02_taxonomy/science_review/organ_endpoint_and_disease_scope_next/source_receipts.json) · [作物观察来源](../02_taxonomy/science_review/g2_batch50/source_receipts.json) · [治理标准与测评](../11_validation/audit_reports/level_two_methods_governance_next/source_receipts.json) · [空间划分](../11_validation/audit_reports/phase04_spatial_split_evidence_next/verification.json) · [NEON 发行](../11_validation/audit_reports/g2_asset_identity_batch46/source_receipts.json)
 
 [第 92 批原证](../01_research/phase_05/specialist_batch92/evidence_receipts.json) · [第 93 批原证](../01_research/phase_05/specialist_batch93/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch93.json)
+
+## 二级科学边界、外部评测及权利冲突
+
+[本轮证据索引](governance/autonomous_batch46.json) · [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_third_pass_next/verification.json) · [动物比较](../02_taxonomy/science_review/animal_comparative_scope_next/source_receipts.json) · [植物器官](../02_taxonomy/science_review/g2_batch51/source_receipts.json) · [农业系统](../11_validation/audit_reports/level_two_agricultural_systems_next/source_receipts.json) · [外部评测](../11_validation/audit_reports/phase04_candidate_method_coverage_next/verification.json) · [LoveDA 权利](../11_validation/audit_reports/g2_asset_identity_batch47/source_receipts.json)
+
+[第 94 批原证](../01_research/phase_05/specialist_batch94/evidence_receipts.json) · [第 95 批原证](../01_research/phase_05/specialist_batch95/evidence_receipts.json) · [范围复算](../11_validation/audit_reports/g2_scope_coverage_batch95.json)

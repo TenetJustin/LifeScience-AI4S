@@ -1,0 +1,51 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "nodes": {
+    "A05.03": {
+      "field": "candidate_exclusion",
+      "fragment": "仅汇集性状、名称和谱系图的交付须按实证角色复核。一个较大动物类群中若有可识别的多物种比较问题、观察单位和直接比较结果，可按实际比较科学目标进入局部候选。形态量推断的能力须与直接行为观察分列。"
+    }
+  },
+  "cases": [
+    {
+      "id": "AVIAN_COMPARATIVE_INFERENCE",
+      "role": "explicit_multispecies_comparison",
+      "assessment": "scoped_comparison_candidate",
+      "sources": ["SHEARD-REGISTRY", "SHEARD-PUBLICATION"],
+      "reason": "原研究以多物种比较检验鸟类形态代理与生态差异。该代理的直接测量对象是形态，不能按实际移动距离或放飞记录登记。"
+    },
+    {
+      "id": "AVIAN_TRAIT_COMPILATION",
+      "role": "trait_catalogue_without_single_comparison",
+      "assessment": "retain_trait_catalogue_scope",
+      "sources": ["AVONET-REGISTRY", "AVONET-INDEX", "AVONET-FIXED-EDITION"],
+      "reason": "原作者区分个体形态计量与物种汇总。可定位的数据集 v4 保留其登记标题，标题 DOI 与正式文章 DOI 字符差异待证。该资料能支持假设研究，但各类使用目的需逐项确认。"
+    },
+    {
+      "id": "AMNIOTE_COLLECTION",
+      "role": "multigroup_inventory",
+      "assessment": "hold_comparative_primary_scope",
+      "sources": ["AMNIOTE-REGISTRY", "AMNIOTE-FIXED-EDITION"],
+      "reason": "鸟类、哺乳类和爬行类的跨组生命史集合登记与论文对应。总库名字不足以确定具体比较假设、统计单位及直接结果。"
+    },
+    {
+      "id": "RESEARCH_DEPOSIT_MEDIA_TYPE",
+      "role": "registered_software_media",
+      "assessment": "hold_underlying_measurement_identity",
+      "sources": ["SHEARD-ARCHIVE"],
+      "reason": "原出版页的数据可用性连接登记题名含 Data deposit，注册资源类型为 Software。保持原文指向、软件媒体类型与实际测量组件身份之间的区别。"
+    }
+  ],
+  "pinned_inherited": [
+    {"path": "02_taxonomy/science_review/g2_batch11/verification.json", "condition": "同一较大类群内的科学比较、跨动物汇编及第56条关系待证。"}
+  ],
+  "synthetic": [
+    {"role": "explicit_multispecies_comparison", "assessment": "scoped_comparison_candidate"},
+    {"role": "trait_catalogue_without_single_comparison", "assessment": "retain_trait_catalogue_scope"},
+    {"role": "multigroup_inventory", "assessment": "hold_comparative_primary_scope"},
+    {"role": "taxonomy_only", "assessment": "taxonomy_reference_only"},
+    {"role": "registered_software_media", "assessment": "hold_underlying_measurement_identity"}
+  ],
+  "limits": {"g2": "open", "formal_assignments": 0, "node_full_acceptance": false,
+             "automatic_conversion": false, "payload_downloads": 0}
+}

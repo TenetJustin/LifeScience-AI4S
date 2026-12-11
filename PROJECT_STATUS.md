@@ -433,3 +433,11 @@ Phase 05 第 90、91 批新增 3 项限定范围补证，另有 1 项保留证�
 04.15 核实 LoveDA 空间分割及已发布评测的局部范围。数据集登记与发行说明的许可差异仍待证。NEON 两年度二氧化碳通量门户借用束装 DOI，登记字段和现行获取条款按各自适用时间记录。 [空间评测](11_validation/audit_reports/phase04_spatial_split_evidence_next/README.md) · [发行身份](11_validation/audit_reports/g2_asset_identity_batch46/README.md)
 
 Phase 05 第 92、93 批新增 4 项限定范围补证，另有 2 项保留证据缺口。累计 306/449，余 143，正式准入为零。G2–G5 开放。 [第 92 批](01_research/phase_05/specialist_batch92/README.md) · [第 93 批](01_research/phase_05/specialist_batch93/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch93.json) · [本轮索引](07_evidence/governance/autonomous_batch45.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH45.md)
+
+## 二级边界、外部模型评测与 LoveDA 权利来源
+
+四个开放二级节点补入局部复核，累计 16/20。A05.03 记录多物种比较与形态代理，A03.03、E01.06 记录静态形态、季节物候及同器官连续观察的区别，E04.05 记录农业用水估计与气候背景的区别。全部 20 个节点保持开放，03.02 继续部分完成。 [二级追踪](02_taxonomy/science_review/level_two_open_boundary_third_pass_next/README.md) · [比较推断](02_taxonomy/science_review/animal_comparative_scope_next/README.md) · [器官时间边界](02_taxonomy/science_review/g2_batch51/README.md) · [农业系统](11_validation/audit_reports/level_two_agricultural_systems_next/README.md)
+
+04.14 核实 KappaMask L2A 在原研究与 CloudSEN12 外部评测中的不同指标和适用范围。固定模型卡与实际权重仍待证。LoveDA 作者对精确 DOI 的非商用与 NC-SA 声明可回溯至存档创建日，DataCite 仍标 CC BY 4.0，具体资产适用条款待审。 [评测复核](11_validation/audit_reports/phase04_candidate_method_coverage_next/README.md) · [发行与权利复核](11_validation/audit_reports/g2_asset_identity_batch47/README.md)
+
+Phase 05 第 94、95 批新增 1 项限定范围补证，另 3 项保存新证据与余缺。累计 307/449，余 142，正式准入为零。G2 仍欠分类边界科学验收与类型准入依据，G2–G5 均开放。 [第 94 批](01_research/phase_05/specialist_batch94/README.md) · [第 95 批](01_research/phase_05/specialist_batch95/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch95.json) · [证据索引](07_evidence/governance/autonomous_batch46.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH46.md)

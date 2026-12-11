@@ -1,0 +1,58 @@
+{
+  "baseline": "a2e57102682b81c0a940c65307bc0b5bb85c890a",
+  "target": "E04.05",
+  "status": "partial_resource_boundary_reproduced",
+  "g2": "open",
+  "preserved_existing_mapping_rows": [
+    176,
+    177,
+    178
+  ],
+  "public_source_statuses": {
+    "NASS-IWMS-2023": {
+      "http_status": 200,
+      "scope_status": "scope_located"
+    },
+    "NOAA-2023-ANNUAL-REVIEW": {
+      "http_status": 200,
+      "scope_status": "scope_located"
+    },
+    "NCEI-ANNUAL-ALTERNATIVE": {
+      "http_status": 200,
+      "scope_status": "scope_unconfirmed"
+    },
+    "NASS-UNCONFIRMED-NEWSROUTE": {
+      "http_status": 404,
+      "scope_status": "unavailable"
+    },
+    "USGS-WATER-ALTERNATIVE": {
+      "http_status": 403,
+      "scope_status": "unavailable"
+    }
+  },
+  "public_cases": {
+    "IWMS_2023_TABLE_7": "bounded_ag_resource_candidate",
+    "NOAA_GLOBAL_CLIMATE_2023": "environmental_context"
+  },
+  "shadow_cases": {
+    "A01": "bounded_ag_resource_candidate",
+    "A02": "agricultural_scope_pending",
+    "A03": "environmental_context",
+    "A04": "environmental_context",
+    "A05": "environmental_context",
+    "A06": "administrative_context",
+    "A07": "validation_pending",
+    "A08": "method_scope",
+    "A09": "validation_pending",
+    "A10": "identity_pending",
+    "A11": "competition_pending",
+    "A12": "administrative_context",
+    "A13": "bounded_ag_resource_candidate",
+    "A14": "purpose_pending",
+    "A15": "validation_pending"
+  },
+  "agroecological_effect_or_policy_efficacy_verified": false,
+  "data_files_opened": 0,
+  "tree_or_mapping_modified": false,
+  "replay_network_calls": 0
+}

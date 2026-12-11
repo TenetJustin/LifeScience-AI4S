@@ -142,3 +142,6 @@
 | D-106 | 追加六个开放二级范围的局部证据 · 2026-12-11 | 医学、作物与治理分别按结果角色复核。二十个节点中已有十二个关联局部证据，正式关闭继续待审。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_followup_next/README.md) |
 | D-107 | 空间评测身份与授权口径 · 2026-12-11 | 发布分割、评测结果、外层组件和许可按可证范围分别记录。独立标签与实际成员待核。 | [评测复核](11_validation/audit_reports/phase04_spatial_split_evidence_next/README.md) |
 | D-108 | NEON 年度束装与单项门户 · 2026-12-11 | 两年门户题名和 DOI 分别核对发行清单。单项状态、是否独立下载和各版使用条款留各自证据。 | [档案复核](11_validation/audit_reports/g2_asset_identity_batch46/README.md) |
+| D-109 | 新增四个开放二级节点的局部证据 · 2026-12-11 | 比较设计、植物器官与农业系统按真实观测边界分别复核。累计十六个局部定位，二十个节点仍开放。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_third_pass_next/README.md) |
+| D-110 | 外部评测结果按原发表口径登记 · 2026-12-11 | KappaMask 两份研究的指标口径和来源分别登记，固定权重、模型卡和使用权保留待证。 | [评测复核](11_validation/audit_reports/phase04_candidate_method_coverage_next/README.md) |
+| D-111 | LoveDA 同发行权利冲突保留 · 2026-12-11 | 同日独立存档和固定作者记录指向同一精确 DOI。保留 CC BY 4.0 与 NC-SA、禁商用的冲突及待查上游权利。 | [权利复核](11_validation/audit_reports/g2_asset_identity_batch47/README.md) |
