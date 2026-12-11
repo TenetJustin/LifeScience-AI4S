@@ -1,0 +1,995 @@
+{
+  "rows": [
+    {
+      "id": "E01.07.01.01",
+      "question": "在可比较人群分层中，静态循环指标与肺功能的变异分别如何呈现？",
+      "unit": "一位受试者在一次检查内的血压或肺功能记录",
+      "data_types": [
+        {
+          "name": "循环检查计量",
+          "minimum": "受试者匿名键、检查次数、收缩压/舒张压、单位、有效性标记",
+          "use": "识别同一受试者内重复波动，构建人群参考范围",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm"
+          ]
+        },
+        {
+          "name": "肺功能测量",
+          "minimum": "匿名主体、检查身份、肺功能参数、单位及质量状态",
+          "use": "识别正常变异与质量异常，评估分层可比性",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPX_G.htm"
+          ]
+        }
+      ],
+      "scope": "整体心肺的当次生理结果。联合心肺响应需要同人、同时间及同上下文的证据。",
+      "source_note": "两项代码簿为不同调查期，可分别支持真实计量角色。同步配对、运动过程和心肺耦合未从本证据确认。 关联候选需求 DREQ-0149、DREQ-0150、DREQ-0151。"
+    },
+    {
+      "id": "E01.07.01.02",
+      "question": "实际报告的营养摄入与独立测量的代谢状态各用什么单位表达，何时可以比较？",
+      "unit": "一位参与者的调查日摄入总结或一次常规生理量测",
+      "data_types": [
+        {
+          "name": "调查日营养摄入汇总",
+          "minimum": "主体、调查日索引、营养项目、摄入量单位、记录有效性",
+          "use": "建立饮食构成表征并检测报告偏差",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm"
+          ]
+        },
+        {
+          "name": "日常代谢状态计量",
+          "minimum": "主体、采集身份、代谢物量值与单位、空腹状态和质控",
+          "use": "估计人群代谢变异；据已核关联检查摄入—代谢研究的输入",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GLU_J.htm"
+          ]
+        }
+      ],
+      "scope": "整体消化营养与代谢状态，生产饲喂效果与治疗结局另审。",
+      "source_note": "NHANES证实摄入回顾与血糖计量分别存在。吸收率、动力、分泌及临界时间配对均未由此确定。 关联候选需求 DREQ-0152、DREQ-0153、DREQ-0154。"
+    },
+    {
+      "id": "E01.07.01.03",
+      "question": "日常生理背景中的内分泌浓度如何分层，哪些信息足以支持稳态解释？",
+      "unit": "同一主体的一次普通检查中的一个激素指标",
+      "data_types": [
+        {
+          "name": "内分泌常规计量",
+          "minimum": "主体、采集时间或检查身份、激素名、量值、单位、测量状态",
+          "use": "对参考分布做校准并检验年龄与观察背景对变异的影响",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/THYROD_G.htm"
+          ]
+        }
+      ],
+      "scope": "整体内分泌计量。稳态反馈需重复可比的系统指标；刺激反应须另证。",
+      "source_note": "正式调查支持横断面甲状腺指标。连续分泌、相位、稳态反馈和因果用途暂无直接证据。 关联候选需求 DREQ-0155、DREQ-0156、DREQ-0157。"
+    },
+    {
+      "id": "E01.07.01.04",
+      "question": "整体运动能力及排泄状态的指标如何保持各自观察尺度和单位？",
+      "unit": "一位受试者的一次功能检查或一次尿液指标记录",
+      "data_types": [
+        {
+          "name": "标准化整体运动功能记录",
+          "minimum": "主体、测量侧或当次检查、结果单位、重复标识、不可执行状态",
+          "use": "评估力量分布和缺测对功能预测的影响",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MGX_H.htm"
+          ]
+        },
+        {
+          "name": "尿液器官功能相关计量",
+          "minimum": "主体、采集身份、被测量、单位、质控；直接量与比值分列",
+          "use": "检查参与者之间的基线差异和比值可比性",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALB_CR_J.htm"
+          ]
+        }
+      ],
+      "scope": "运动和排泄的个体功能。单一替代指标与器官功能机制、临床诊断分别有证据角色。",
+      "source_note": "握力、尿白蛋白与肌酐分别真实发布。其他器官及负荷轨迹仍待同一观测框的资料。 关联候选需求 DREQ-0158、DREQ-0159、DREQ-0160。"
+    },
+    {
+      "id": "E01.07.02.01",
+      "question": "跨访视的整体功能和自理变化能否从年龄、随访缺报与存活退出中区分？",
+      "unit": "参与者 × 调查波次 × 整体功能或生活状态",
+      "data_types": [
+        {
+          "name": "生命周期与自报功能随访",
+          "minimum": "持久受试者键、访视波次、年龄或时间锚点、自报功能状态、退出缺报",
+          "use": "建立老年功能轨迹、评估波次和退出偏差",
+          "sources": [
+            "https://hrsdata.isr.umich.edu/data-products/2020-hrs-core"
+          ]
+        }
+      ],
+      "scope": "整体生命周期与健康功能；按随访窗口区分寿命、失访和功能结局。",
+      "source_note": "2020 HRS Core 目录可定位一个版本及调查背景。完整纵向合并键与可访问记录由发布方渠道另核；单波不证明轨迹。 关联候选需求 DREQ-0180、DREQ-0181、DREQ-0182。"
+    },
+    {
+      "id": "E01.07.02.02",
+      "question": "自然睡眠日程的主观时点与直接记录的睡眠状态时段如何区分？",
+      "unit": "一次报告所对应的受试者时段，或一条受试者过夜观察的明确时间片",
+      "data_types": [
+        {
+          "name": "日常节律时点/报告记录",
+          "minimum": "主体、日程类型、时间标法、工作日/非工作日上下文及报告状态",
+          "use": "建立节律表型并识别日程回顾误差",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.htm"
+          ]
+        },
+        {
+          "name": "过夜生理状态时序",
+          "minimum": "主体/夜次、时钟顺序、测量设备类别、阶段评分、缺段质控",
+          "use": "评估状态分割和夜间变化，检查域外泛化",
+          "sources": [
+            "https://sleepdata.org/datasets/mesa"
+          ]
+        }
+      ],
+      "scope": "自然节律与整体状态。一次过夜记录只支持当夜范围，应激恢复与系统适应需要可定位重复状态。",
+      "source_note": "NHANES 为自报，MESA 为特定人群的过夜研究，文件访问依发布方。两者均不能单独证明内源周期或应激因果。 关联候选需求 DREQ-0183、DREQ-0184、DREQ-0185。"
+    },
+    {
+      "id": "E01.07.03.01",
+      "question": "叶尺度同化和其他植物功能性状的变异，何时能支持完整植株的功能比较？",
+      "unit": "一个明确植物个体之下的一次叶性状测量，或有证据的完整植株聚合",
+      "data_types": [
+        {
+          "name": "自然植物碳同化及伴随生理性状",
+          "minimum": "物种/个体或样本键、观察单位、量及单位、比较条件、叶至植株的支持范围",
+          "use": "跨指标表征学习，评估器官尺度与整株尺度转移边界",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/nature02403"
+          ]
+        }
+      ],
+      "scope": "植物特有生理；完整植株路径需有可核扩展依据，群落或通量场另审。",
+      "source_note": "叶经济谱原论文支持叶尺度性状协调。整株瞬时同化、含水和营养耦合的直接发行仍待证。 关联候选需求 DREQ-0186、DREQ-0187、DREQ-0188。"
+    },
+    {
+      "id": "E01.07.03.02",
+      "question": "整株在可定位观察日的生殖发育阶段如何记录，并与首次检测或派生日分开？",
+      "unit": "个体整株 × 观察日 × 阶段状态；有明确单位的斑块单列",
+      "data_types": [
+        {
+          "name": "直接物候阶段状态",
+          "minimum": "身份、实际观察日期、具名阶段、显式状态；不确定、缺报与未观察分别保留",
+          "use": "学习阶段状态，生成有不确定性的轨迹并验证跨观察日期泛化",
+          "sources": [
+            "https://api.datacite.org/dois/10.48443/p75s-7p48",
+            "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml"
+          ]
+        },
+        {
+          "name": "完整植株阶段强度",
+          "minimum": "个体、观察日、阶段、强度属性和单位；先区分实际测量与估计日",
+          "use": "估计阶段强度变化并对量表差异做校准",
+          "sources": [
+            "https://api.datacite.org/dois/10.48443/p75s-7p48",
+            "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml"
+          ]
+        }
+      ],
+      "scope": "自然整株发育与繁殖。局部器官、斑块混合、农业生产和预报指数分别审其主对象。",
+      "source_note": "NEON 固定发行为状态/强度；Harvard v37 的直接春秋表可定位树木，其他日况或派生日期表分开。精确开始峰终和发行专属缺报策略有缺口。 关联候选需求 DREQ-0189、DREQ-0190、DREQ-0191。"
+    },
+    {
+      "id": "E01.07.03.03",
+      "question": "未经干预的环境变化与整株自然状态之间，哪些响应能在同一对象及时段中被观察？",
+      "unit": "已定义植株 × 一次观察；环境记录以原有时空支持范围保留",
+      "data_types": [
+        {
+          "name": "自然植株状态—环境伴随观测候选",
+          "minimum": "植株身份、时间锚点、状态指标、公开环境背景、可检验配对键",
+          "use": "比较不同环境下的生理状态表征并识别混杂",
+          "sources": [
+            "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml",
+            "https://api.datacite.org/dois/10.48443/pgdv-wd42"
+          ]
+        }
+      ],
+      "scope": "仅保留温湿度或非生物环境相关的被动观察。特殊防御分子或工程、作业路线不进入本轮的范围。",
+      "source_note": "Harvard 发行有独立环境表和整体状态表；NEON 有植株结构档。两者不能作为逐行环境因果配对或专门自然防御机制的直接证据。 关联候选需求 DREQ-0192、DREQ-0193、DREQ-0194。"
+    },
+    {
+      "id": "E01.07.04.01",
+      "question": "脊椎动物个体或物种的形态和生活史，如何在明确龄期及指标口径下比较？",
+      "unit": "一件规范定种的脊椎标本，或有出处的物种级生活史性状",
+      "data_types": [
+        {
+          "name": "脊椎标本整体形态与生活史记录",
+          "minimum": "分类主体、器官或整体标签、龄期、体量/生活史指标及来源",
+          "use": "生成结构表征，分别验证形态与生活史的比较范围",
+          "sources": [
+            "https://api.crossref.org/works/10.1093/biosci/biad120",
+            "https://api.crossref.org/works/10.1890/15-0846R.1"
+          ]
+        }
+      ],
+      "scope": "脊椎动物整体生物学；标本与物种统计分别记录，不把形态推作实际功能。",
+      "source_note": "oVert 支持标本形态，羊膜动物资料支持物种级生活史。原记录未建立共同个体的生理功能配对。 关联候选需求 DREQ-0195、DREQ-0196、DREQ-0197。"
+    },
+    {
+      "id": "E01.07.04.02",
+      "question": "无脊椎动物各阶段和形态性状，能否在物种及参考单位明确时比较？",
+      "unit": "一个无脊椎动物物种的一项声明性状，原测量单位随证据保留",
+      "data_types": [
+        {
+          "name": "无脊椎宏观形态与生活史性状",
+          "minimum": "分类概念、阶段对应、性状、值域、单位、原出处或归纳层级",
+          "use": "可解释性状检索和跨分类单元泛化验证",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/s41597-022-01473-5"
+          ]
+        },
+        {
+          "name": "无脊椎生活史刊载性状",
+          "minimum": "类群、阶段、状态定义、生活史量、性别或时期和出处",
+          "use": "检查阶段标签的可比性和跨类群预测适用范围",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/s41597-022-01473-5"
+          ]
+        }
+      ],
+      "scope": "普通宏观无脊椎的整体生物学。群落丰度与个体功能、具体生活史分别定位。",
+      "source_note": "LepTraits 支持蝶类物种性状记录。个体实际生理量和可比环境时序仍待独立证据。 关联候选需求 DREQ-0198、DREQ-0199、DREQ-0200。"
+    },
+    {
+      "id": "E01.07.04.03",
+      "question": "跨动物类群的不同来源性状如何在词汇与尺度匹配之后进行综合？",
+      "unit": "分类概念 × 明确性状定义 × 一个可回查的来源声明",
+      "data_types": [
+        {
+          "name": "跨动物组性状比较的可追溯对照",
+          "minimum": "分组、单位、性状定义、适用期限、证据角色、跨类群映射条件",
+          "use": "构建可拒答的跨类群知识检索与外部泛化对照",
+          "sources": [
+            "https://api.crossref.org/works/10.3233/sw-150190",
+            "https://api.crossref.org/works/10.1890/15-0846R.1",
+            "https://api.crossref.org/works/10.1038/s41597-022-01473-5"
+          ]
+        }
+      ],
+      "scope": "跨组综合生物学，优先审科学主问题而非分散来源合计。",
+      "source_note": "TraitBank 支持性状语义和多来源表示，羊膜动物与蝶类发行各支持一侧。当前资料无法确认完整同口径跨动物联合数据。 关联候选需求 DREQ-0201、DREQ-0202、DREQ-0203。"
+    },
+    {
+      "id": "E01.07.05.01",
+      "question": "可比标本形态如何据尺度和部件对应关系建模，何时可连到功能？",
+      "unit": "有发布出处的一件标本、体部位或明确的功能成组对应",
+      "data_types": [
+        {
+          "name": "比较解剖形态量及空间结构",
+          "minimum": "标本键、结构标签、坐标单位或比例尺、方向参照、所属分类单元与重建版本",
+          "use": "学习对称和结构形态表征；以明确对应为前提跨类群比对",
+          "sources": [
+            "https://api.crossref.org/works/10.1093/biosci/biad120"
+          ]
+        }
+      ],
+      "scope": "比较结构和功能形态。结构相似与功能关联分别审查证据。",
+      "source_note": "oVert 为直接结构档案的依据。共同机械功能或生物力学测量、同主体功能配对需另证。 关联候选需求 DREQ-0204、DREQ-0205、DREQ-0206。"
+    },
+    {
+      "id": "E01.07.05.02",
+      "question": "生命周期事件或整体功能有哪些可比较定义，如何核性别、阶段和统计口径？",
+      "unit": "分类单元 × 一个有单位和出处的阶段或生活史量",
+      "data_types": [
+        {
+          "name": "生命周期比较性状表",
+          "minimum": "分类主体、阶段定义、性别或年龄分层、观测/统计量单位、来源和缺值",
+          "use": "查找真正可比的阶段与寿命记录，检验跨类群预测误差",
+          "sources": [
+            "https://api.crossref.org/works/10.1890/15-0846R.1",
+            "https://api.crossref.org/works/10.1038/s41597-022-01473-5"
+          ]
+        }
+      ],
+      "scope": "以时间和整体功能解释为主，静态结构属近邻。",
+      "source_note": "两项发表性状库支持相应类群的记录。联合生理量测或相同功能定义需独立证明。 关联候选需求 DREQ-0207、DREQ-0208、DREQ-0209。"
+    },
+    {
+      "id": "E01.08.01.01",
+      "question": "神经细胞形态和连接的可回查测量如何区分直接结构与重建标注？",
+      "unit": "重建版本中的单细胞结构实体或一个有上下游关联的突触标注",
+      "data_types": [
+        {
+          "name": "神经细胞形态与突触结构重建",
+          "minimum": "实体键、模态、坐标参考单位、连接端点与识别置信、原来源记录",
+          "use": "验证形态或连接识别，并区分直接影像与算法重建",
+          "sources": [
+            "https://api.crossref.org/works/10.1126/science.adk4858"
+          ]
+        }
+      ],
+      "scope": "普通人的公开结构神经科学，限形态与重建语义；电生理功能与组织处理不作为本类型证据。",
+      "source_note": "人脑局部体积的科学论文支持纳米级结构重建。不能从连接线推断效力、脑全域拓扑或具体生理参数。 关联候选需求 DREQ-0161、DREQ-0162、DREQ-0163。"
+    },
+    {
+      "id": "E01.08.01.02",
+      "question": "自然叙事状态下的脑活动时序如何保持扫描主体、时间与信号空间身份？",
+      "unit": "一位受试者的一次扫描区段中一个有时间轴的脑活动对象",
+      "data_types": [
+        {
+          "name": "自然脑功能时序与场景分段",
+          "minimum": "参与者匿名键、扫描段、模态、时间轴、空间参照、场景标签与质控",
+          "use": "训练脑活动时序和自然场景对齐，评估跨主体误差",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/s41597-021-01033-3"
+          ]
+        }
+      ],
+      "scope": "普通的自然脑活动和区域功能关系，不涉及危险路径。群块统计与单细胞或解剖连接须分别解释。",
+      "source_note": "Narratives 提供自然叙事 fMRI 数据角色。功能联系不等同解剖环路，信号与刺激的记录来源要单列。 关联候选需求 DREQ-0164、DREQ-0165、DREQ-0166、DREQ-0167。"
+    },
+    {
+      "id": "E01.08.01.03",
+      "question": "同一认知事件中，脑信号、行为与事后推断的计算状态如何区别？",
+      "unit": "受试者 × 任务事件或叙事时间窗 × 已定义对齐信号",
+      "data_types": [
+        {
+          "name": "认知事件—脑活动对齐研究记录",
+          "minimum": "匿名主体、任务/叙事时间锚、实际选择或行为定义、信号窗口、模型版本和输出角色",
+          "use": "比较认知事件表征和模型迁移，用独立验证避免把拟合参数当观察值",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/s41597-021-01033-3",
+            "https://api.crossref.org/works/10.1073/pnas.0805903105"
+          ]
+        }
+      ],
+      "scope": "普通人认知和可解释计算模型。认知结果与定式、神经解释及模型估计分别保留。",
+      "source_note": "叙事 fMRI 支持连续场景与脑态，选择论文支持选择及响应的认知研究；并非同一发行或双方数据的共同时间框。 关联候选需求 DREQ-0168、DREQ-0169、DREQ-0170。"
+    },
+    {
+      "id": "E01.08.02.01",
+      "question": "从动作轨迹识别动作事件时，如何明确群体动作、单体动作和观测帧单位？",
+      "unit": "有身份的群体或个体 × 动作事件时间段，帧为从属单位",
+      "data_types": [
+        {
+          "name": "行为轨迹与动作起始标记",
+          "minimum": "主体或群体键、相对时间、身份持续性、动作定义、可见性、标注证据类型",
+          "use": "学习动作起始和运动时序，测试跨事件泛化",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.17691992"
+          ]
+        }
+      ],
+      "scope": "普通动物自然动作。群体动作起始保留群体单位，不能先验细化为每个体的行为。",
+      "source_note": "固定群飞发行支持群体动作角色。逐个个体的关键点和全事件身份链仍需实际说明。 关联候选需求 DREQ-0171、DREQ-0172、DREQ-0173。"
+    },
+    {
+      "id": "E01.08.02.02",
+      "question": "在重复的认知情境中，选择、反应时间及跨试次变化各支持什么学习解释？",
+      "unit": "匿名受试者 × 一次任务试次及其可追踪的序列上下文",
+      "data_types": [
+        {
+          "name": "学习或决策试次行为记录",
+          "minimum": "主体、试次顺序、条件标签、可用选择、响应时间单位、漏答与完成状态",
+          "use": "建模学习轨迹和决策速度，交叉验证跨主体结果",
+          "sources": [
+            "https://api.datacite.org/dois/10.25493/znkx-p96",
+            "https://api.crossref.org/works/10.1073/pnas.0805903105"
+          ]
+        }
+      ],
+      "scope": "观察普通认知任务的行为结果。单次选择不确定记忆或训练形成；推断需重复任务证据。",
+      "source_note": "Donders v1 给学习行为的多模态记录线索，PNAS 原论文支撑决策状态问题。强度和任何生物干预不在本范围。 关联候选需求 DREQ-0174、DREQ-0175、DREQ-0176。"
+    },
+    {
+      "id": "E01.08.02.03",
+      "question": "多方交流中可观测话轮和同时活动如何区别于推断的社会关系？",
+      "unit": "一段多方交流会话中的匿名参与者 × 有界语音/行为区间",
+      "data_types": [
+        {
+          "name": "多方交流分段与参与角色",
+          "minimum": "会话及角色标识、共同时间轴、话轮区间、重叠/缺录状态、标注者和词表",
+          "use": "建模话轮及群体互动，分开评估在场与实际交流",
+          "sources": [
+            "https://groups.inf.ed.ac.uk/ami/corpus/"
+          ]
+        }
+      ],
+      "scope": "宏观可公开交流结果。角色或同场是上下文，关系网络须有可定位互动证据。",
+      "source_note": "AMI 官方目录支持会话及多模态标注语义。公开许可和脚本/自然场景应从发行说明确认，小组行为不能泛化为未测社会关系。 关联候选需求 DREQ-0177、DREQ-0178、DREQ-0179。"
+    },
+    {
+      "id": "E01.09.01.01",
+      "question": "公开词汇怎样分清免疫识别类别与因果识别结果的证据等级？",
+      "unit": "一个公开术语概念及所引的非操作性定义",
+      "data_types": [
+        {
+          "name": "先天免疫识别术语索引",
+          "minimum": "概念键、定义、出处、覆盖和更新版本",
+          "use": "做文献词汇归一、支持审核员区分背景/结论",
+          "sources": [
+            "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system"
+          ]
+        }
+      ],
+      "scope": "仅普通人体免疫类别的公共定义与审查元数据。",
+      "source_note": "公共临床说明可作为概念依据。没有合适且安全的直接识别机制证据纳入本轮。 关联候选需求 DREQ-0567、DREQ-0568、DREQ-0569。"
+    },
+    {
+      "id": "E01.09.01.02",
+      "question": "普通人群白细胞分型数量如何避免被解读为先天细胞的效应结果？",
+      "unit": "一位匿名参与者的一次血常规分型计量",
+      "data_types": [
+        {
+          "name": "公开人群白细胞分型计量",
+          "minimum": "主体、检查身份、细胞分型、数量/比例、单位、滤查范围",
+          "use": "构建正常人群细胞分型参照并对测量偏差作审查",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/CBC_J.htm"
+          ]
+        }
+      ],
+      "scope": "非感染人群的公开统计或常规记录；功能与数量严格保留不同测量角色。",
+      "source_note": "NHANES 代码簿支持中性粒、单核等差异计量的观测语义。效应机制、细胞激活过程和采样关联未核。 关联候选需求 DREQ-0570、DREQ-0571、DREQ-0572。"
+    },
+    {
+      "id": "E01.09.01.03",
+      "question": "人群常规非特异性炎症指标能支持何种分布或共变量比较？",
+      "unit": "受试者或公开分组 × 一个标准化测量项目",
+      "data_types": [
+        {
+          "name": "非特异炎症指标的公共健康统计候选",
+          "minimum": "主体或统计组、指标名、单位、记录状态、统计分母及时间上下文",
+          "use": "估计指标变异与测量缺失，避免以单指标作机制判别",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HSCRP_J.htm"
+          ]
+        }
+      ],
+      "scope": "非感染特定分层的公共卫生外围。观测指标的统计角色与固有免疫信号因果须单列。",
+      "source_note": "高敏CRP原始代码簿支持真实指标。用普通健康范围须按数据使用许可和实际过滤确认，不能由统计推断具体信号。 关联候选需求 DREQ-0573、DREQ-0574、DREQ-0575。"
+    },
+    {
+      "id": "E01.09.02.01",
+      "question": "公众过敏相关总免疫球蛋白量测可支持何种体液表型，而哪些推论仍需独证？",
+      "unit": "一次匿名公众检查的免疫球蛋白指标，或有分母的公共汇总",
+      "data_types": [
+        {
+          "name": "非感染过敏相关免疫球蛋白量测元数据",
+          "minimum": "主体/组、可回查项目、量值与单位、测量界限、缺测标识",
+          "use": "分析公开人群临床指标分布与测值偏差",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AL_IGE_D.htm"
+          ]
+        }
+      ],
+      "scope": "非感染、非工程的人群统计范围；体液指标和B细胞功能分别记录。",
+      "source_note": "NHANES 过敏研究支持 IgE 量测。分子序列、抗体结合或细胞效应未纳入，也不从人群量测推断免疫机制。 关联候选需求 DREQ-0576、DREQ-0577、DREQ-0578。"
+    },
+    {
+      "id": "E01.09.02.02",
+      "question": "T 细胞的分类概念需要哪些背景定义，以及总淋巴细胞计数能支持什么？",
+      "unit": "一个公开细胞类别术语或一项一般淋巴细胞计数声明",
+      "data_types": [
+        {
+          "name": "细胞免疫概念与公共计量来源索引",
+          "minimum": "术语身份与定义版本、计量范围、总量或专类单列",
+          "use": "免疫语汇验证，审查是否由总数错误推定专类功能",
+          "sources": [
+            "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system",
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/CBC_J.htm"
+          ]
+        }
+      ],
+      "scope": "公共解剖/免疫分类与相关普通血常规元数据。",
+      "source_note": "Merck 公共临床读本为概念参考，CBC 支持总淋巴细胞观测语义。独立 T 细胞功能和专项数量尚无合适安全实证。 关联候选需求 DREQ-0579、DREQ-0580、DREQ-0581。"
+    },
+    {
+      "id": "E01.09.02.03",
+      "question": "公共术语中免疫记忆、识别多样性与具体结果如何分层建档？",
+      "unit": "一种概念或一个公开证据索引条目",
+      "data_types": [
+        {
+          "name": "免疫记忆术语及断言证据索引",
+          "minimum": "概念身份、说明、来源版本、证据角色与审查状态",
+          "use": "词汇对齐、断言一致性与证据分层",
+          "sources": [
+            "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "仅非操作性概念和证据管理。",
+      "source_note": "可支持术语层处理。受体、记忆的实测结果、序列或实验适配均不由这些来源支持。 关联候选需求 DREQ-0582、DREQ-0583、DREQ-0584。"
+    },
+    {
+      "id": "E01.09.03.01",
+      "question": "公众过敏相关状态记录能否作为免疫稳态和耐受研究的问题背景？",
+      "unit": "一项公开参考定义或一个已定义人群的非感染统计条件",
+      "data_types": [
+        {
+          "name": "免疫稳态概念及过敏边界元数据",
+          "minimum": "状态标签、定义和来源、调查框及分母、观测/概念角色标注",
+          "use": "提示免疫状态比较中的误归类，评估统计标签一致性",
+          "sources": [
+            "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system",
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AL_IGE_D.htm"
+          ]
+        }
+      ],
+      "scope": "普通健康相关概念及非感染人群测量边界。",
+      "source_note": "过敏相关 IgE 量测不直接刻画耐受；具体免疫稳态/耐受的非操作性独立测量未证。 关联候选需求 DREQ-0585、DREQ-0586、DREQ-0587。"
+    },
+    {
+      "id": "E01.09.03.02",
+      "question": "器官级免疫相关组织概念和组织内细胞环境的测量应该分别保留什么身份？",
+      "unit": "一个人体组织类别的公开参考条目",
+      "data_types": [
+        {
+          "name": "正常免疫相关组织解剖标签",
+          "minimum": "组织术语、位置的解剖规范类别、定义、参考出处和版本",
+          "use": "做组织概念检索、验证标签层级和器官/微环境边界",
+          "sources": [
+            "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system"
+          ]
+        }
+      ],
+      "scope": "正常组织和公共解剖层级的参考资料。",
+      "source_note": "Merck 公共临床读本支持组织和系统的术语。真实空间定量、细胞相互作用和微环境的独立数据未核。 关联候选需求 DREQ-0588、DREQ-0589、DREQ-0590。"
+    },
+    {
+      "id": "E01.09.03.03",
+      "question": "能否以多次普通健康观测区分个体内时间变化与人群横断面差异？",
+      "unit": "公开人群计量记录，或经来源证明的同一匿名主体多时点记录",
+      "data_types": [
+        {
+          "name": "公开正常范围的血液指标角色记录",
+          "minimum": "主体或组、指标/单位、日期粒度、数据来源和可证配对键",
+          "use": "识别时间关联是否真正基于重复观察，稽核隔离横断估计",
+          "sources": [
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/CBC_J.htm",
+            "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HSCRP_J.htm"
+          ]
+        }
+      ],
+      "scope": "非感染、非干预公众统计。真正动态研究需证明公开重复观察及对应的科学结果。",
+      "source_note": "两个 NHANES 词典用于界定异类指标，不能据其横断目录推出纵向互作或因果过程。 关联候选需求 DREQ-0591、DREQ-0592、DREQ-0593。"
+    },
+    {
+      "id": "E01.10.01.01",
+      "question": "非敏感公共术语怎样区分细菌、古菌与原核组织描述的概念层级？",
+      "unit": "公共概念或教科书层级的术语引用",
+      "data_types": [
+        {
+          "name": "原核生物基础概念索引",
+          "minimum": "术语、概念范围、公开出处和版本",
+          "use": "校验类群标签、概念层级与来源",
+          "sources": [
+            "https://www.britannica.com/science/prokaryote",
+            "https://dwc.tdwg.org/terms/"
+          ]
+        }
+      ],
+      "scope": "普通非致病公共术语和非操作性注释。",
+      "source_note": "规范和参考定义只支持概念。特定组织生理、样本或微生物功能的直接实证没有纳入。 关联候选需求 DREQ-0594、DREQ-0595、DREQ-0596。"
+    },
+    {
+      "id": "E01.10.01.02",
+      "question": "如何用公开元数据区分生长、代谢指标、区域环境代理和未获实证的断言？",
+      "unit": "一条常规公开题录中可安全引用的声明",
+      "data_types": [
+        {
+          "name": "非敏感培养外的标题/证据角色审计标记",
+          "minimum": "出版物身份、声明类别、来源级别和是否有可核定结果",
+          "use": "区分实际科学测量、代理结果或领域标签",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限非致病资料的出版审计，结果层仍为待证。",
+      "source_note": "PROV-O 仅支持溯源结构，没有据此认定生长曲线、代谢结果或特定生物应用。 关联候选需求 DREQ-0597、DREQ-0598、DREQ-0599。"
+    },
+    {
+      "id": "E01.10.01.03",
+      "question": "分类标签或命名版本变化如何与真正适应性变化的结论分开？",
+      "unit": "一个非敏感分类标签及公开概念出处",
+      "data_types": [
+        {
+          "name": "分类标签与科学声明溯源记录",
+          "minimum": "概念标识、版本、来源及说明层级",
+          "use": "防止将数据库命名差异错误用作科学适应表型",
+          "sources": [
+            "https://dwc.tdwg.org/terms/",
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "仅非致病分类及科学声明的审计元数据。",
+      "source_note": "Darwin Core 支持分类概念，PROV-O 支持溯源。遗传变化、可操作性适应和原始谱系数据均未核。 关联候选需求 DREQ-0600、DREQ-0601、DREQ-0602。"
+    },
+    {
+      "id": "E01.10.02.01",
+      "question": "正常自然环境中的宏观真菌出现阶段时间变化如何与个体生活史区分？",
+      "unit": "可公开的宏观真菌出菇观察记录或长期时间汇总中的一条统计结论",
+      "data_types": [
+        {
+          "name": "自然宏观真菌物候观察证据",
+          "minimum": "类群、实际观察的时间粒度、可定位出处、报告范围与组织阶段",
+          "use": "比较出菇观测时序，区分环境相关性与重复记录",
+          "sources": [
+            "https://api.crossref.org/works/10.1126/science.1137489"
+          ]
+        }
+      ],
+      "scope": "普通宏观真菌自然物候，排除病原、生产培养和遗传内容。",
+      "source_note": "实证论文支持自然出菇时序的科研角色，不能解读为个体内完整生活史或未经证实的环境因果。 关联候选需求 DREQ-0603、DREQ-0604、DREQ-0605。"
+    },
+    {
+      "id": "E01.10.02.02",
+      "question": "普通藻类的形态分类依据如何与光学环境代理值分开？",
+      "unit": "无敏感关联的公开非致病微型藻类的形态参考条目",
+      "data_types": [
+        {
+          "name": "普通硅藻属形态与分类参考",
+          "minimum": "概念、形态描述对象、可定位出处与版本",
+          "use": "验证形态术语、分类标签和证据一致性",
+          "sources": [
+            "https://diatoms.org/genera/aulacoseira"
+          ]
+        }
+      ],
+      "scope": "非致病的公共形态概念和安全自然观测边界。",
+      "source_note": "公开属级形态说明可建立参考标签，不据此认定逐行观测、功能测量、序列或环境致害结果。 关联候选需求 DREQ-0606、DREQ-0607、DREQ-0608。"
+    },
+    {
+      "id": "E01.10.03.01",
+      "question": "怎样在目录中说明病毒结构或基因组主题的证据角色及未核范围？",
+      "unit": "一个公开目录主题、出处及安全筛查状态",
+      "data_types": [
+        {
+          "name": "主题级来源与边界审计元数据",
+          "minimum": "题录标识、范围标签、证据状态与复查依据",
+          "use": "辅助科学资料的来源核查和风险标签审查",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "仅公开分类词和安全审计属性。",
+      "source_note": "没有纳入病毒结构、感染数据、序列资产或相关链接，概念标签不构成实证。 关联候选需求 DREQ-0609、DREQ-0610、DREQ-0611。"
+    },
+    {
+      "id": "E01.10.03.02",
+      "question": "如何记录生命周期类别在公开分类中的来源，而不把无证概念当实现结果？",
+      "unit": "一个公开主题概念的版本与审计条目",
+      "data_types": [
+        {
+          "name": "生命周期主题概念审计元数据",
+          "minimum": "主题标识、分类版本、证据层级与审计人类可读说明",
+          "use": "验证研究条目的范围和证据级别",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "限于高层级分类及安全证据审查属性。",
+      "source_note": "不存在本批可接受的具体实证。没有登记复制、生命周期流程、宿主条件或可用数据。 关联候选需求 DREQ-0612、DREQ-0613、DREQ-0614。"
+    },
+    {
+      "id": "E01.10.03.03",
+      "question": "怎样从公共目录中区分背景标签、来源声明与已验证机制证据？",
+      "unit": "一个可公开的公共卫生外围主题索引条目",
+      "data_types": [
+        {
+          "name": "主题出处和证据归类审计",
+          "minimum": "记录身份、公开范围、证据来源和候选状态",
+          "use": "审核误检和跨主题自动传播，并保持人工复查依据",
+          "sources": [
+            "https://www.w3.org/TR/prov-o/"
+          ]
+        }
+      ],
+      "scope": "仅宏观公共卫生外围与主题管理属性。",
+      "source_note": "本批未核自然感染机制、宿主交互实测或任何可用于相关实验的资源。 关联候选需求 DREQ-0615、DREQ-0616、DREQ-0617。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm",
+      "title": "BPX_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 BP examination table and variable descriptions",
+      "sha256": "a7583578150897efec8748a3bc05ecbc6e54d5a0b5a32cdfda87c883aba56a37",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPX_G.htm",
+      "title": "SPX_G",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2011–2012 spirometry examination record metadata",
+      "sha256": "a64b0ee6b92845ffe6fe8f5f5305085eaad2176097ec4d66b8999371c9586d2a",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm",
+      "title": "DR1TOT_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 day-one total nutrient intake codebook",
+      "sha256": "557fdeea3572f115c5114fc6440acb1c7d0dc909e2097b9f06b06e3922350ec2",
+      "retrieved_at": "2026-12-11T05:20:12+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GLU_J.htm",
+      "title": "GLU_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 fasting glucose codebook",
+      "sha256": "cb8808a45e6b05ac9f2d31c799b501affec60ae3f2573d08da8315fe02f04ee2",
+      "retrieved_at": "2026-12-11T05:20:12+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/THYROD_G.htm",
+      "title": "THYROD_G",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2011–2012 thyroid profile and measurement fields",
+      "sha256": "0363649c6ec2dda7a34dc35facfaf2dcbfe8a3499b5143004efe3d7e6c145c3c",
+      "retrieved_at": "2026-12-11T05:20:12+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MGX_H.htm",
+      "title": "MGX_H",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2013–2014 handgrip examination variables",
+      "sha256": "803bbd0bee78110538db1207625512a417828469e7d8294b2aca1237d36c7f3a",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALB_CR_J.htm",
+      "title": "ALB_CR_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 urinary albumin and creatinine variables",
+      "sha256": "f9f82b111c4e33842868043ca5104972605ccb2f888460fd6b307219bda4aa7b",
+      "retrieved_at": "2026-12-11T05:20:12+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.htm",
+      "title": "SLQ_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 sleep questionnaire fields",
+      "sha256": "d151c434f7a24b086cb1858d64708c63e33a8e49e7d2f54c33d881c3ba66b6f4",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://sleepdata.org/datasets/mesa",
+      "title": "Multi-Ethnic Study of Atherosclerosis - Sleep Data - National Sleep Research Resource - NSRR",
+      "publisher": "National Sleep Research Resource",
+      "status": "HTTP 200 metadata verified",
+      "locator": "MESA Sleep cohort metadata",
+      "sha256": "ffe1a5e28b340506e947960ce11f2270c2b452d622bced1c2218eeb688cb52bc",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://hrsdata.isr.umich.edu/data-products/2020-hrs-core",
+      "title": "2020 HRS Core | Health and Retirement Study",
+      "publisher": "University of Michigan Health and Retirement Study",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2020 Core release documents",
+      "sha256": "e0aab2bba2a63b2808c297c4bc8e19993233c9324a18617e451a7508c3dcb858",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/nature02403",
+      "title": "The worldwide leaf economics spectrum",
+      "publisher": "Springer Nature",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Registered article: worldwide leaf economics spectrum",
+      "sha256": "4761fb55d6e5fd12aff27ccf4c3bf6398c9299b1714b500409629141e3fa13ca",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.48443/p75s-7p48",
+      "title": "Plant phenology observations (DP1.10055.001)",
+      "publisher": "NEON / DataCite",
+      "status": "HTTP 200 metadata verified",
+      "locator": "RELEASE-2026 description: observations by day, individual or patch and phenophase",
+      "sha256": "8d616f2e087ffb08c8e82eeaf2498ce8b2c1cf02d49d87bfc9a5b22107c6aa1f",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml",
+      "title": "Phenology of Woody Species at Harvard Forest since 1990",
+      "publisher": "Harvard Forest",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Package v37 and spring/fall table attribute definitions",
+      "sha256": "f30bbf4dcd364b6e746291f85dba15632dcd4d6f812df9d3c6f67cf28196a87f",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.48443/pgdv-wd42",
+      "title": "Non-herbaceous perennial vegetation structure (DP1.10045.001)",
+      "publisher": "NEON / DataCite",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Perennial vegetation structure fixed release",
+      "sha256": "7a08aa51d935b9cad113d53525b41794be857f5e8351bc7752c005d0e859850c",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1890/15-0846R.1",
+      "title": "An amniote life‐history database to perform comparative analyses with birds, mammals, and reptiles",
+      "publisher": "Ecological Society of America / Wiley",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Amniote life-history data paper",
+      "sha256": "7f7c70d37d2d54c3fc64b6cc3667ac4e88125a59c8bd26f9d4e06f0a0204a1ef",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1093/biosci/biad120",
+      "title": "Increasing the impact of vertebrate scientific collections through 3D imaging: The openVertebrate (oVert) Thematic Collections Network",
+      "publisher": "Oxford University Press",
+      "status": "HTTP 200 metadata verified",
+      "locator": "oVert published article identity and structural scope",
+      "sha256": "d1dc91956e765648799f9356638d62d68dd09a262502dff2fcb7570d937fe318",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1126/science.adk4858",
+      "title": "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution",
+      "publisher": "AAAS Science",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Human cerebral cortex reconstruction paper",
+      "sha256": "f8ab744e0d53e9245ad824274ca67d71522cc464113fa1f0a390db962352adf4",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-021-01033-3",
+      "title": "The “Narratives” fMRI dataset for evaluating models of naturalistic language comprehension",
+      "publisher": "Springer Nature",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Narratives naturalistic fMRI data paper",
+      "sha256": "fbf995128fcd05d694ea2d0fac899fad2455d528a613217fde223245b77615a6",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1073/pnas.0805903105",
+      "title": "Striatum and pre-SMA facilitate decision-making under time pressure",
+      "publisher": "PNAS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Human decision and response-time paper",
+      "sha256": "08ce093436067045ad05526ac862b5c1111a93baaa28d2d9355387a6bfc348a5",
+      "retrieved_at": "2026-12-11T05:20:13+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.17691992",
+      "title": "Group flight initiation in Greylag geese (Anser anser)",
+      "publisher": "Zenodo / DataCite",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Fixed macro animal collective movement release metadata",
+      "sha256": "7c3072224a5200720928f671d5f3e1c1025d8b49b9678b8dfa776411756f095b",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/CBC_J.htm",
+      "title": "CBC_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 blood count and differential documentation",
+      "sha256": "e27fe77e503e3576060957233f83252bf34ccd012b9b5b3e753a4aac363b96ad",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HSCRP_J.htm",
+      "title": "HSCRP_J",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2017–2018 high-sensitivity CRP documentation",
+      "sha256": "857154af409d6080fbd84541cd7d217c40ffe1423d7da83d0821759fc3a2b3cd",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AL_IGE_D.htm",
+      "title": "AL_IGE_D",
+      "publisher": "CDC/NCHS",
+      "status": "HTTP 200 metadata verified",
+      "locator": "2005–2006 IgE codebook",
+      "sha256": "deaff83d820db30c093da566557cfc990a1df5bba659c4302057e73152d6b719",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://dwc.tdwg.org/terms/",
+      "title": "Darwin Core Quick Reference Guide - Darwin Core",
+      "publisher": "Biodiversity Information Standards (TDWG)",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Taxon identity and metadata terms only",
+      "sha256": "58978da84901fe092ae73975b1ad8a81cd81bcbd7db82bfd9a2d71a387a224b6",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "title": "PROV-O: The PROV Ontology",
+      "publisher": "World Wide Web Consortium",
+      "status": "HTTP 200 metadata verified",
+      "locator": "General provenance standard; no biological records",
+      "sha256": "6b96671ab84faf12ce3f041aca12c3f93a6df2ed242348810743179a68e69555",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1126/science.1137489",
+      "title": "Rapid and Recent Changes in Fungal Fruiting Patterns",
+      "publisher": "AAAS Science",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Macrofungal fruiting phenology research paper",
+      "sha256": "54d1fbf219eafb22692810cc8c79d4eb2b65b632d0af638664964e2d69a7a8a5",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://diatoms.org/genera/aulacoseira",
+      "title": "Aulacoseira | Genera - Diatoms of North America",
+      "publisher": "Diatoms of North America",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Morphological genus description only",
+      "sha256": "ce79391b07baa9e99d7216bb9f32817e87437f5fabcb4cf682e387d6d84b01c3",
+      "retrieved_at": "2026-12-11T05:20:15+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-022-01473-5",
+      "title": "LepTraits 1.0 A globally comprehensive dataset of butterfly traits",
+      "publisher": "Springer Nature",
+      "status": "HTTP 200 metadata verified",
+      "locator": "LepTraits 1.0 article abstract and version name",
+      "sha256": "1b62732e24b0307eafd8e0ba6e565ed9b130071065856649f410c6b4e7bb1b25",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3233/sw-150190",
+      "title": "TraitBank: Practical semantics for organism attribute data",
+      "publisher": "IOS Press",
+      "status": "HTTP 200 metadata verified",
+      "locator": "TraitBank data model and evidence attributes",
+      "sha256": "bb67cf83588b9aa335e9b627e463b46b1054e89df33bf47e6a3b1aeea49d0b75",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.25493/znkx-p96",
+      "title": "EEG, eye-tracking and behavioural data from visual-search experiments on statistical and reward learning (v1)",
+      "publisher": "Donders Repository / DataCite",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Fixed v1 behavioural, EEG and gaze study metadata",
+      "sha256": "f6093d72bcb9dbe96ce1c4363b2296ab2a552eee7b84b1a002dbbca44b94bf7c",
+      "retrieved_at": "2026-12-11T05:20:14+00:00"
+    },
+    {
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/",
+      "title": "AMI Corpus",
+      "publisher": "AMI Consortium / University of Edinburgh",
+      "status": "HTTP 200 metadata verified",
+      "locator": "AMI Meeting Corpus scope and dialogue modality",
+      "sha256": "315b66247efc5427414e5745c439aaaca9af06428ee39c365c00aa207e321492",
+      "retrieved_at": "2026-12-11T05:20:16+00:00"
+    },
+    {
+      "url": "https://www.merckmanuals.com/home/immune-disorders/biology-of-the-immune-system/overview-of-the-immune-system",
+      "title": "Overview of the Immune System - Allergies and Immune Disorders - Merck Manual Consumer Version",
+      "publisher": "Merck Manual Consumer Version",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Clinical educational context; no dataset claimed",
+      "sha256": "f4f723d46def6f137f5c945aa38b430e5cb4a45a79f3ed6ad0b4ac8aa73b2f12",
+      "retrieved_at": "2026-12-11T05:20:15+00:00"
+    },
+    {
+      "url": "https://www.britannica.com/science/prokaryote",
+      "title": "Prokaryote | Definition, Example, & Facts | Britannica",
+      "publisher": "Encyclopaedia Britannica",
+      "status": "HTTP 200 metadata verified",
+      "locator": "Reference-level generic definition only",
+      "sha256": "46e770c1914a44b0c6d689e713723d4ae079f1cec7141ed95a0bdc5f8c91a42f",
+      "retrieved_at": "2026-12-11T05:20:15+00:00"
+    }
+  ]
+}

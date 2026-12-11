@@ -1,0 +1,1270 @@
+{
+  "rows": [
+    {
+      "id": "E02.01.01.01",
+      "question": "同名、异名和重新鉴定如何改变分类单元身份与不同版本间的匹配？",
+      "unit": "一次分类单元概念记录，或一个凭证对象的一次鉴定事件。",
+      "data_types": [
+        {
+          "name": "版本化分类单元和名称关系",
+          "minimum": "名称与名称作者、接受名称或异名关系、等级、父概念、规范标识、发行版本、来源冲突状态",
+          "use": "跨目录实体对齐和历史名称追溯",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.20782718",
+            "https://zenodo.org/api/records/20782718/files/wfo_plantlist_2026-06.zip/content",
+            "https://api.datacite.org/dois/10.48580/d4fd.v153",
+            "https://api.checklistbank.org/dataset/2011/import/153"
+          ]
+        },
+        {
+          "name": "凭证鉴定与复核记录",
+          "minimum": "凭证 ID、分类概念、鉴定日期、所用鉴定证据类型与出处、复核及置信状态",
+          "use": "辅助鉴定检索与争议样例抽取",
+          "sources": [
+            "https://dwc.tdwg.org/list/"
+          ]
+        }
+      ],
+      "scope": "收录可追溯的命名、分类概念及确认的凭证鉴定。调查出现和分布结果独立归类。",
+      "source_note": "WFO 和 WoRMS 各有独立快照。WFO 固定 ZIP 仅核响应头；WoRMS 导入目录与发布方滚动档案分别记录。Darwin Core 可作字段依据。上游候选编号 DREQ-0210、DREQ-0211、DREQ-0212。"
+    },
+    {
+      "id": "E02.01.01.02",
+      "question": "同一组分类单元的拓扑在不同证据集或解析度下哪些分支稳定？",
+      "unit": "一个可回查树的终端、分叉或候选拓扑与一组输入证据。",
+      "data_types": [
+        {
+          "name": "版本化系统发育拓扑与分支证据",
+          "minimum": "树标识、终端分类概念与版本、树及证据来源、分支支持量或冲突、根与未解析关系",
+          "use": "拓扑检索、冲突比较和演化感知抽样",
+          "sources": [
+            "https://api.crossref.org/works/10.1073/pnas.1423041112",
+            "https://dwc.tdwg.org/list/"
+          ]
+        },
+        {
+          "name": "分支年龄汇总对照",
+          "minimum": "分叉 ID、年龄区间、量纲、参考版本、不确定性和主要取样限制",
+          "use": "比较研究结论与跨树时间对齐",
+          "sources": [
+            "https://api.crossref.org/works/10.1093/molbev/msac174"
+          ]
+        }
+      ],
+      "scope": "收录自然分支关系、特性证据或拓扑比较；独立分化时间与演化速率各有模型依据，来源序列不作为本轮交付。",
+      "source_note": "Open Tree 论文支持综合树的来源范围；TimeTree 支持分化时间结果，不把树拓扑自动读作年龄。上游候选编号 DREQ-0213、DREQ-0214、DREQ-0215。"
+    },
+    {
+      "id": "E02.01.01.03",
+      "question": "在指定调查边界内记录了哪些分类单元，功能特征在清查成员中的分布如何？",
+      "unit": "清查事件或目标区域的一个分类单元与一个特性观察。",
+      "data_types": [
+        {
+          "name": "调查范围与清查成员",
+          "minimum": "调查或范围标识、分类概念版本、调查时窗、成员收录条件、调查覆盖、确认方式或未知标记",
+          "use": "清单覆盖评估与跨期实体统一",
+          "sources": [
+            "https://api.gbif.org/v1/dataset/a7ade074-3fae-48c8-921f-befbd5b7fd00",
+            "https://dwc.tdwg.org/list/"
+          ]
+        },
+        {
+          "name": "分类单元功能性状摘要",
+          "minimum": "性状概念和单位、分类概念版本、统计支持与样本数、观察还是推算、数据源和权利",
+          "use": "性状对比分析与可追溯特征检索",
+          "sources": [
+            "https://www.try-db.org/TryWeb/Home.php",
+            "https://www.try-db.org/TryWeb/Prop0.php"
+          ]
+        }
+      ],
+      "scope": "研究中心为清查结果或可比较性状。独立空间范围模型和种群趋势分别编目，清查缺行保留未知。",
+      "source_note": "NINA 公开记录为路线事件汇总，不能自动建立每次调查的完整成员范围。TRY 为发布和申请入口，具体性状权限依源集。上游候选编号 DREQ-0216、DREQ-0217、DREQ-0218。"
+    },
+    {
+      "id": "E02.01.02.01",
+      "question": "在可追溯的地层年代区间里，哪些化石分类单元或群落组成变化得到支持？",
+      "unit": "一个化石出现事件或沉积单元的一个计数记录，连到独立年代依据。",
+      "data_types": [
+        {
+          "name": "化石出现与地层年代关联",
+          "minimum": "化石标识、分类版本、地层或岩芯逻辑层、年代上下界、年代证据标识及可靠性",
+          "use": "古代多样性检索与年代不确定性分析",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.24168231",
+            "https://api.datacite.org/dois/10.1594/PANGAEA.909360",
+            "https://dwc.tdwg.org/list/"
+          ]
+        },
+        {
+          "name": "古花粉计数与年代对齐",
+          "minimum": "沉积单元、计数分类、计数口径与总数、年代版本、缺失或未计数说明",
+          "use": "古群落序列比较与区间配对",
+          "sources": [
+            "https://api.datacite.org/dois/10.1594/PANGAEA.898389",
+            "https://api.datacite.org/dois/10.1594/PANGAEA.909360"
+          ]
+        }
+      ],
+      "scope": "收录化石、古生物的分类与年代证据。现代采集时间、地层年龄和出版日期各列；生命起源的更广外延尚未核。",
+      "source_note": "PANGAEA 分别发布计数及年代证据，不能凭项目名称将行配对；新近纪发行须核题录成功与权利。上游候选编号 DREQ-0219、DREQ-0220、DREQ-0221。"
+    },
+    {
+      "id": "E02.01.02.02",
+      "question": "不同自然宏观物种或谱系的分化时间和估计区间如何重叠和变化？",
+      "unit": "自然宏观谱系对或同一树分叉的一项已发表聚合估计。",
+      "data_types": [
+        {
+          "name": "跨谱系分化时间与证据摘要",
+          "minimum": "谱系对、树版本、估计区间与量纲、研究来源和适用尺度、原记录与综述关系",
+          "use": "演化时间问答及引用核对",
+          "sources": [
+            "https://api.crossref.org/works/10.1093/molbev/msac174",
+            "https://api.crossref.org/works/10.1073/pnas.1423041112"
+          ]
+        }
+      ],
+      "scope": "限定非操作性的植物及野生宏观动物比较进化摘要和分化结论。序列、工程设计与具体分子功能变更排除。",
+      "source_note": "TimeTree 原论文支持时间汇编；未核具体选定树节点的分子速率或祖先状态独立发行。上游候选编号 DREQ-0222、DREQ-0223、DREQ-0224。"
+    },
+    {
+      "id": "E02.01.02.03",
+      "question": "在野生动物研究的已发表自然种群汇总中，遗传多样性和历史分化估计是否来自可比的种群定义？",
+      "unit": "一个野生宏观动物种群或种群对的一项已发表汇总指标。",
+      "data_types": [
+        {
+          "name": "种群遗传多样性与历史分化摘要",
+          "minimum": "种群粗粒度别名、统计量和单位、研究年份、样本数范围、不确定性、自然群体定义及引用",
+          "use": "研究结论索引和证据适用性判断",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/ng.2494"
+          ]
+        }
+      ],
+      "scope": "限非操作性、无个体或分子标志的宏观种群汇总。模型推断、直接计数和采样误差分别标明。",
+      "source_note": "大熊猫研究题录仅支持已发表的人口历史语境，未取得该研究的独立摘要表或逐组数据许可。上游候选编号 DREQ-0225、DREQ-0226、DREQ-0227。"
+    },
+    {
+      "id": "E02.01.02.04",
+      "question": "同一种群在不同环境类别中呈现的相对性状差异中，哪些具有自然选择的独立证据？",
+      "unit": "自然宏观种群与环境分组的一种性状聚合比较。",
+      "data_types": [
+        {
+          "name": "自然性状与环境关联汇总",
+          "minimum": "参考群体和环境类别、性状单位、支持数据、对照或证据等级、是否验证可遗传性",
+          "use": "相关证据分级与局部适应文献检索",
+          "sources": [
+            "https://www.try-db.org/TryWeb/Home.php",
+            "https://api.crossref.org/works/10.1038/ng.2494"
+          ]
+        }
+      ],
+      "scope": "收录自然选择或适应的非对策性群体级证据。相关性和独立选择证据分开，禁止用共同出现、单时点差异或干预结果代替。",
+      "source_note": "TRY 只支持性状及来源角色；野生动物论文支持“局部适应”研究主题，但两源不能拼成同一成对数据。上游候选编号 DREQ-0228、DREQ-0229、DREQ-0230。"
+    },
+    {
+      "id": "E02.02.01.01",
+      "question": "给定种群定义和调查口径，丰度、繁殖或存活随时间的变化是否可比较？",
+      "unit": "一个明确种群在某时窗的一种人口统计量。",
+      "data_types": [
+        {
+          "name": "分种群丰度、密度或人口统计时序",
+          "minimum": "分类版本、群体范围及时间、指标定义、单位、原观测/派生角色、样本量和不确定性",
+          "use": "趋势建模、变化点检测与跨期比较",
+          "sources": [
+            "https://www.usgs.gov/data/north-american-breeding-bird-survey-analysis-results-1966-2024",
+            "https://api.datacite.org/dois/10.5066/p13nu2pr"
+          ]
+        }
+      ],
+      "scope": "纳入可定位的种群观测或估计。多物种仅作各自动向时不升为群落响应；绝对量、相对指数与趋势分开。",
+      "source_note": "USGS BBS 数据 DOI 交付分物种趋势估计，官方报告可定位；未检查逐年记录或单个个体。上游候选编号 DREQ-0231、DREQ-0232、DREQ-0233。"
+    },
+    {
+      "id": "E02.02.01.02",
+      "question": "同一群落调查中的成员、相对丰度及证据支持的物种互作如何变化？",
+      "unit": "一个群落事件与一分类单元，或一条有证据类型的分类单元关系。",
+      "data_types": [
+        {
+          "name": "群落组成与数量矩阵",
+          "minimum": "矩阵行的事件或群落 ID、列的分类单元、数量单位、可调查范围和分母、明确未检出/缺行或未知、版本",
+          "use": "群落变化检索、矩阵校准与覆盖检查",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+            "https://api.gbif.org/v1/dataset/a7ade074-3fae-48c8-921f-befbd5b7fd00"
+          ]
+        },
+        {
+          "name": "物种互作证据关系",
+          "minimum": "双方概念 ID、关系和方向、直接/代理/模型角色、出处、置信度和适用范围",
+          "use": "有出处的实体关系抽取与图谱质量审查",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+            "https://dwc.tdwg.org/list/"
+          ]
+        }
+      ],
+      "scope": "组成、共现、具体互作和模型网络有不同证据。独立逐物种趋势、缺成员分母或无关联证据的地图不作为互作。",
+      "source_note": "BioTIME 提供群落时序；NINA 路线计数还缺完成状态和缺报分母；DoPI 混合直接观察与代理证据。上游候选编号 DREQ-0234、DREQ-0235、DREQ-0236。"
+    },
+    {
+      "id": "E02.02.01.03",
+      "question": "物种的记录范围或分布预测随空间支持域和观测努力如何改变？",
+      "unit": "一个分类单元在授权粗粒度空间单元和时段的一项记录或估计。",
+      "data_types": [
+        {
+          "name": "发生事件及可比较分布格网",
+          "minimum": "分类概念、时段、公开空间支持域、事件和努力量、发生状态、预测或实测标志及版本",
+          "use": "分布变化检索、缺失显式化及偏差审查",
+          "sources": [
+            "https://api.datacite.org/dois/10.15468/ezfbee",
+            "https://dwc.tdwg.org/list/",
+            "https://www.gbif.org/data-quality-requirements-sampling-events"
+          ]
+        }
+      ],
+      "scope": "纳入发生、明确未检出及分布派生。敏感精确位置留在来源授权层，专题评测与纯分类名录分别归属。",
+      "source_note": "Natuurpunt 是 occurrence 发布，缺行不能作缺失。必要的调查完整性按 GBIF 采样事件要求查。术语可用不代表取得地理记录。上游候选编号 DREQ-0237、DREQ-0238、DREQ-0239。"
+    },
+    {
+      "id": "E02.02.02.01",
+      "question": "自然环境样本的汇总分类组成和多样性在分组尺度上有何可比较变化？",
+      "unit": "一个非临床自然环境样本组在一个发布汇总层级的一项指标。",
+      "data_types": [
+        {
+          "name": "自然环境微生物组成和多样性聚合值",
+          "minimum": "样本组、环境类型、时间窗口、分类等级/指标、分母或归一化声明、缺测和来源版本",
+          "use": "多样性汇总检索、跨研究可比性审查",
+          "sources": [
+            "https://genomicsstandardsconsortium.github.io/mixs/"
+          ]
+        }
+      ],
+      "scope": "本轮仅界定安全的环境级汇总和空值逻辑。排除序列、病原特异数据、菌株、采备操作和工程。",
+      "source_note": "MIxS 只支持通用环境样本上下文字段。本轮未核可合法复用的同版环境微生物汇总矩阵，保持候选。上游候选编号 DREQ-0618、DREQ-0619、DREQ-0620。"
+    },
+    {
+      "id": "E02.02.02.02",
+      "question": "独立汇总报告是否同时说明自然微生物群落的功能结果、时间背景和功能归因证据？",
+      "unit": "一个非临床环境样本组及时间段的一项已发布功能汇总量。",
+      "data_types": [
+        {
+          "name": "环境群落功能时间汇总候选",
+          "minimum": "样本组、时间段、功能指标及单位、总体变化/群落归因级别、原始报告、估计不确定性",
+          "use": "从论文中抽取功能归因等级并筛出不足证据",
+          "sources": [
+            "https://genomicsstandardsconsortium.github.io/mixs/",
+            "https://api.datacite.org/dois/10.5281/zenodo.5482547"
+          ]
+        }
+      ],
+      "scope": "限定安全的环境功能汇总与证据分级。基因、表达、实验干预、代谢设计、病原和操作均不纳入交付。",
+      "source_note": "SeaFlux 是总海气净交换估计，只作功能归因不足的反证。MIxS 只提供环境上下文，缺直接功能汇总的固定发布。上游候选编号 DREQ-0621、DREQ-0622、DREQ-0623。"
+    },
+    {
+      "id": "E02.02.02.03",
+      "question": "自然非宿主环境的条件分组是否可与微生物多样性摘要建立可回溯的同组比较？",
+      "unit": "一个自然环境分组及同一时窗的一对公开汇总指标。",
+      "data_types": [
+        {
+          "name": "环境类型与群落多样性配对摘要候选",
+          "minimum": "公共环境类别、支持时窗、分组 ID、多样性和环境指标、数据出处、关联证据和缺配标记",
+          "use": "发现跨表假连接和受样本尺度影响的关联",
+          "sources": [
+            "https://genomicsstandardsconsortium.github.io/mixs/",
+            "https://www.epa.gov/national-aquatic-resource-surveys/nrsa"
+          ]
+        }
+      ],
+      "scope": "本轮限非宿主、非临床环境关联证据和安全背景。个体病原、精准采点、菌种及序列、干预或操作口径排除。",
+      "source_note": "MIxS 只证明可如何登记环境上下文，EPA 水体目录只可作自然环境背景。未核两组数据来自同一观察单位。上游候选编号 DREQ-0624、DREQ-0625、DREQ-0626。"
+    },
+    {
+      "id": "E02.03.01.01",
+      "question": "不同时间尺度的生态系统物质交换量与库量变化能否通过统一单位和明确边界对照？",
+      "unit": "某生态系统支持域及报告时窗的一项通量、储量或估计量。",
+      "data_types": [
+        {
+          "name": "跨界面生态系统净交换工作序列",
+          "minimum": "生态系统及界面类别、区间、方向、单位、采样或估算产品、质量与不确定性、版本",
+          "use": "通量检索、单位校验与跨源时间聚合",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+            "https://api.datacite.org/dois/10.48443/xymh-2v16"
+          ]
+        },
+        {
+          "name": "生态系统存量配套描述",
+          "minimum": "组件名称、库存定义与时点、覆盖范围、单位及独立库存证据、观测或估计属性",
+          "use": "识别将累计通量误当库存的标注错误",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+            "https://api.datacite.org/dois/10.48443/xymh-2v16"
+          ]
+        }
+      ],
+      "scope": "明确通量方向、积累与存量区分。总通量不强行归因生物组分，产品束装与子量分开。",
+      "source_note": "SeaFlux 提供净交换估计，NEON 给束装 DOI；不能由整体含量计算某单项或推碳库变化。NEON 当前下载条款须按取得条件复核。上游候选编号 DREQ-0240、DREQ-0241、DREQ-0242。"
+    },
+    {
+      "id": "E02.03.01.02",
+      "question": "明确同一生态对象及时窗的环境变化与生物状态变化，哪部分只支持关联？",
+      "unit": "生态主体 × 同步时窗的一组生物状态与环境变量。",
+      "data_types": [
+        {
+          "name": "同步生态观测与环境条件配对",
+          "minimum": "主体、时窗、状态指标和单位、环境变量、配对键、观测支持、关联/反证与版本",
+          "use": "时间对齐、环境响应比较及关系分级",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+            "https://dwc.tdwg.org/list/"
+          ]
+        }
+      ],
+      "scope": "收录自然群体、群落或生境在环境背景中的联合转变；状态、关联、因果分别记录，不迁移聚合未配对资料。",
+      "source_note": "Salish Sea 固定资料同时涉及恢复与温度关联，但需独立复核同单元时空配对和归因。上游候选编号 DREQ-0243、DREQ-0244、DREQ-0245。"
+    },
+    {
+      "id": "E02.03.01.03",
+      "question": "公开监管指标与受体状态在何种比较尺度上共同变化，哪些结论只反映监测状态？",
+      "unit": "某监管周期与受体类别的一条汇总状态或风险沟通记录。",
+      "data_types": [
+        {
+          "name": "受体状态和监管监测聚合结果",
+          "minimum": "周期、受体大类、指标类型、监管状态、总分母、比较基线和权利",
+          "use": "查询有明确来源的合规与生态状态摘要",
+          "sources": [
+            "https://www.epa.gov/national-aquatic-resource-surveys/nrsa",
+            "https://www.epa.gov/national-aquatic-resource-surveys/national-wetland-condition-assessment-2021-results"
+          ]
+        }
+      ],
+      "scope": "只登记官方环境监管统计和条款，保留受体及观测尺度。排除毒物具体参数、实验配制、毒性操作和生物危害细节。",
+      "source_note": "EPA 调查结果支持监管状态与受体背景；没有同版配对证据足以验证析出特定毒性效应。上游候选编号 DREQ-0246、DREQ-0247、DREQ-0248。"
+    },
+    {
+      "id": "E02.03.01.04",
+      "question": "同一图例版本下的土地覆盖斑块与水体格局在相容尺度上如何改变？",
+      "unit": "一个公开网格或景观汇总支持域在特定时间和版本的一层格局。",
+      "data_types": [
+        {
+          "name": "景观覆盖和格局衍生图层",
+          "minimum": "覆盖类、时段、网格/地理支撑尺度、版本、面积权重、分类图/派生指标角色及质量",
+          "use": "地图分类评估、景观变化筛查与跨图例检索",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+            "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory"
+          ]
+        }
+      ],
+      "scope": "收录景观组成与基于明确模型的连通性结果。仅地图标签不证明动物运动或独立真值，敏感地点数据仍留在原授权层。",
+      "source_note": "WorldCover 固定 v200 与 JRC 年度水体各定义不同观测对象；JRC 历史版与当前入口明确区分。尚无共同片区独立标注。上游候选编号 DREQ-0249、DREQ-0250、DREQ-0251。"
+    },
+    {
+      "id": "E02.03.02.01",
+      "question": "保护对象与保护行动的比较中，哪些证据直接支持生物多样性结局而哪些是管理边界或压力指标？",
+      "unit": "保护对象或公开汇总区域在一个评估时窗的一项状态或比较结果。",
+      "data_types": [
+        {
+          "name": "保护状态、边界和评估依据",
+          "minimum": "保护类别或对象标识、状态时点、规则版本、管理或观察角色、公开范围和出处",
+          "use": "区分政策地图与可用于科学评价的观察依据",
+          "sources": [
+            "https://nrl.iucnredlist.org/assessment/process",
+            "https://api.datacite.org/dois/10.5066/P96WBCHS"
+          ]
+        },
+        {
+          "name": "保护区域内外结局对照",
+          "minimum": "对照 ID、主要观测结局、可比尺度与日期、分母、关联范围与不确定性",
+          "use": "保护成效证据排序和条件提取",
+          "sources": [
+            "https://api.datacite.org/dois/10.5519/0095544"
+          ]
+        }
+      ],
+      "scope": "收录受保护对象状态与有比较依据的成效报告。行政保护指定、观察结果和因果推断分别保留；不公开敏感定位。",
+      "source_note": "NHM 发布是固定观测对照而非干预证明，PAD-US 是保护区域清查，IUCN 页面只给评估框架。上游候选编号 DREQ-0252、DREQ-0253、DREQ-0254。"
+    },
+    {
+      "id": "E02.03.02.02",
+      "question": "恢复或退化如何在有明确历史或参考状态的同一生态对象中表述？",
+      "unit": "一个恢复单元或参考单元在一个比较时点的一项生态指标。",
+      "data_types": [
+        {
+          "name": "恢复—基线—参考生态结局",
+          "minimum": "对象、参考类别、时间、观测结局、区间与分母、历史证据、管理记录角色",
+          "use": "状态转移比较、证据强弱检索和趋势估计",
+          "sources": [
+            "https://api.datacite.org/dois/10.5061/dryad.5428h",
+            "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+            "https://www.epa.gov/national-aquatic-resource-surveys/national-wetland-condition-assessment-2021-results"
+          ]
+        }
+      ],
+      "scope": "纳入自然演替、状态监测及有证据的恢复评价。起始状态、参考条件、管理记录与归因分开；无参考不能推回原状态。",
+      "source_note": "Dryad 对比归档支撑恢复比较角色；EPA 2021 湿地报告作状态对照；完整研究级成效及访问权待证。上游候选编号 DREQ-0255、DREQ-0256、DREQ-0257。"
+    },
+    {
+      "id": "E02.03.02.03",
+      "question": "外来分类单元的自然化或已评估生态影响在不同记录中是否有一致证据？",
+      "unit": "一个分类单元 × 粗粒度评估区域 × 时点的一条状态或影响证据。",
+      "data_types": [
+        {
+          "name": "外来类群状态与生态影响证据",
+          "minimum": "名称版本、状态、行政粗尺度与时间、证据定义、评价等级、状态或影响区分、复用条件",
+          "use": "状态与影响去重、标准映射和证据空缺识别",
+          "sources": [
+            "https://api.datacite.org/dois/10.5281/zenodo.17105725",
+            "https://portals.iucn.org/library/node/49101"
+          ]
+        }
+      ],
+      "scope": "收录身份、自然化、出现和经证据评估的影响。排除地点/传播操作、从一次记录断言建立、从统计关联断言影响。",
+      "source_note": "GloNAF 固定产品记录状态与地区口径；EICAT 提供评价标准，未验证具体物种或受体的已评结果。上游候选编号 DREQ-0258、DREQ-0259、DREQ-0260。"
+    },
+    {
+      "id": "E04.04.01.01",
+      "question": "公开动物卫生通报汇总反映哪些报告变化，哪些差异来自规则或报告覆盖？",
+      "unit": "辖区类别 × 公布时段 × 监管分类的一项官方汇总。",
+      "data_types": [
+        {
+          "name": "动物卫生通报汇总与报告质量",
+          "minimum": "公告编号、时间窗、粗粒度行政单位、报告状态、可比口径和分母、缺报标签及依据",
+          "use": "行政通报去重、异常报告审查与质量说明生成",
+          "sources": [
+            "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/world-animal-health-information-system/"
+          ]
+        }
+      ],
+      "scope": "仅监管公开数字或制度条款，排除病原标识细节、诊断技术、实验、传播路线及记录地址。",
+      "source_note": "WOAH 原始系统说明支撑监测及报告角色；没有核定独立数据集、冻结版或全部国家真实报告覆盖。上游候选编号 DREQ-0431、DREQ-0432、DREQ-0433。"
+    },
+    {
+      "id": "E04.04.01.02",
+      "question": "伴侣动物非感染性疾病的已发表机构汇总如何描述年龄段、疾病结局或诊断来源？",
+      "unit": "一个兽医研究队列或报告分层中的一项匿名群体统计。",
+      "data_types": [
+        {
+          "name": "非感染性兽医队列诊断和结局摘要",
+          "minimum": "人群/动物组定义、诊断口径、观察时窗、数目与分母、结局和不确定性、引文",
+          "use": "科研检索、匿名队列比较和发表证据定位",
+          "sources": [
+            "https://api.crossref.org/works/10.1038/s41598-018-23940-z",
+            "https://www.rvc.ac.uk/vetcompass"
+          ]
+        }
+      ],
+      "scope": "收录没有个体身份和位置的非感染性临床结果摘要；影像、现场病史和具体诊断干预步骤不纳入本轮。",
+      "source_note": "VetCompass 是项目目录，已发表犬骨关节研究题录作范围证据；未证明取得完整原始病例或许可。上游候选编号 DREQ-0434、DREQ-0435、DREQ-0436。"
+    },
+    {
+      "id": "E04.04.02",
+      "question": "兽医监管报告如何区分已记录的结局、不良事件信号及比较研究证据？",
+      "unit": "一个监管汇总或公开比较队列的一项结局类别。",
+      "data_types": [
+        {
+          "name": "兽医监管结局与报告信号汇总",
+          "minimum": "记录或公告号、事件类别、观察窗、报告总量、结局分母和比较组是否可核、资源权利",
+          "use": "结局、信号与可靠对照的证据分级",
+          "sources": [
+            "https://open.fda.gov/apis/animalandveterinary/event/",
+            "https://www.rvc.ac.uk/vetcompass"
+          ]
+        }
+      ],
+      "scope": "只研究非操作性的监管汇总、结局摘要与评价证据。排除医嘱、投用程序、剂量、病例明细、试验执行与可个体定位资料。",
+      "source_note": "openFDA 文档说明不良事件数据和报告特性，报告数量不能替代干预疗效或因果证据；可用固定汇总未验证。上游候选编号 DREQ-0437、DREQ-0438、DREQ-0439。"
+    },
+    {
+      "id": "E04.05.01.01",
+      "question": "农业土层水分、养分和物理属性在明确尺度和单位下是否可与用水背景分别比较？",
+      "unit": "一个土层或取样单元的一项属性，或一个农业用水汇总年度。",
+      "data_types": [
+        {
+          "name": "农业土层理化和水分属性",
+          "minimum": "土层范围、变量与单位、指定农业样本或网格、实测/预测、适用时间、误差与来源",
+          "use": "土层属性检索、跨量纲核查与输入特征审计",
+          "sources": [
+            "https://docs.isric.org/globaldata/soilgrids/"
+          ]
+        },
+        {
+          "name": "农业供水或使用量统计",
+          "minimum": "年度、农业用途类别、行政尺度、估算方法角色、用量单位和证据",
+          "use": "水资源需求的统计对照与意外单位检测",
+          "sources": [
+            "https://www.usgs.gov/data/estimated-use-water-united-states-county-level-data-2015"
+          ]
+        }
+      ],
+      "scope": "土壤测量、空间预测和农用水统计各自记录。水资源用量不能当土壤水分或影响因果。",
+      "source_note": "SoilGrids 为网格预测；USGS 固定资料系农业与其他用途用水估计，均不能替代农田点值或配对实现。上游候选编号 DREQ-0413、DREQ-0414、DREQ-0415。"
+    },
+    {
+      "id": "E04.05.01.02",
+      "question": "明确的农业生产背景是否与受体环境变化或农业生态过程在相容尺度上关联合证？",
+      "unit": "生产类型或公开汇总单元与受体观测时窗的一项环境变量。",
+      "data_types": [
+        {
+          "name": "农业生产活动背景和受体环境配对",
+          "minimum": "生产范围或关联指标、受体类型、观测时段、环境结果及单位、匹配说明和归因证据等级",
+          "use": "跨数据关联审查与环境结果证据定位",
+          "sources": [
+            "https://api.crossref.org/works/10.5194/hess-21-1149-2017",
+            "https://api.datacite.org/dois/10.48443/xymh-2v16"
+          ]
+        }
+      ],
+      "scope": "生产背景和环境结果必须有联结证据。投入、行政用途量和单一地表标签不证明农业环境效应。",
+      "source_note": "新西兰地表水论文支持土地生产变量和水质的统计关联。NEON 通量提供类型近邻，非农业影响样本。上游候选编号 DREQ-0416、DREQ-0417、DREQ-0418。"
+    },
+    {
+      "id": "E04.05.02",
+      "question": "在明示投入和目标口径的前提下，怎样比较农业生产系统的实际产出和资源效率？",
+      "unit": "生产系统 × 作物 × 农业年度或决策周期的一项投入或产出指标。",
+      "data_types": [
+        {
+          "name": "可比的作物产出和资源绩效指标",
+          "minimum": "系统或汇总范围、年度、面积/总产量/产量率及单位、投入来源或缺失、人群或地理适用尺度",
+          "use": "基线分析、多指标单位对比和优化输入质检",
+          "sources": [
+            "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10",
+            "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/4j03ft278/cropan25.zip",
+            "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+            "https://www.usgs.gov/data/estimated-use-water-united-states-county-level-data-2015"
+          ]
+        }
+      ],
+      "scope": "收录系统可比效益和候选决策输入。单年度产量、单项价格或空间背景各自保存，缺乏真正投入配对不声称优化效果。",
+      "source_note": "NASS 和 StatCan 为独立官方生产统计，含作物产量；USGS 为用水背景。三者无同一农场的共同键，优化数据仍待证。上游候选编号 DREQ-0419、DREQ-0420、DREQ-0421。"
+    },
+    {
+      "id": "E04.06.01.01",
+      "question": "食品营养成分的参考值如何在食品身份、制备状态、可食基准和数值来源一致时比较？",
+      "unit": "食品代码 × 成分或营养素的一条定量测量或参考值。",
+      "data_types": [
+        {
+          "name": "食品成分定量或营养参考表",
+          "minimum": "食品 ID 与形态或制备状态、成分 ID、值与单位、可食部基准、来源类型、缺失或未测标注、版次",
+          "use": "食品实体对齐、营养成分问答和数据来源审计",
+          "sources": [
+            "https://fdc.nal.usda.gov/download-datasets/",
+            "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+            "https://fdc.nal.usda.gov/api-guide/",
+            "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx"
+          ]
+        }
+      ],
+      "scope": "收录食品化学成分与已公布营养值。不同分析或估算值分层，个体摄入、消化效果及疾病结局分别研究。",
+      "source_note": "USDA SR Legacy 固定 2018-04 CC0；CoFID 固定 2021 的具体工作簿已核 HEAD，GOV.UK 通用 OGL 有例外，文件特别条款待核。上游候选编号 DREQ-0663、DREQ-0664、DREQ-0665。"
+    },
+    {
+      "id": "E04.06.01.02",
+      "question": "物理性质、感官评分和正式市场分级在同一食品或批次上有何关系？",
+      "unit": "一个食品或批次的一项受评属性。",
+      "data_types": [
+        {
+          "name": "食品理化、感官和类别评分",
+          "minimum": "样品或批次 ID、属性名、单位或感官量表、条件可比组、来源和评分状态、标注版本",
+          "use": "可检索量表映射与感官一致性评估",
+          "sources": [
+            "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+            "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+          ]
+        }
+      ],
+      "scope": "收录理化、质构与感官结果；标准阈值与观察样本、分级与成分指标分别处理。",
+      "source_note": "USDA 苹果等级规则提供公开的质量属性和分类口径，缺受试者或仪器的真实配对样本。上游候选编号 DREQ-0666、DREQ-0667、DREQ-0668。"
+    },
+    {
+      "id": "E04.06.01.03",
+      "question": "食品营养属性的声称是否有与指定成分和实验室或公开研究结果一致的证据？",
+      "unit": "一项食品属性或营养证据陈述及其可追溯结果来源。",
+      "data_types": [
+        {
+          "name": "食品属性与声称证据摘要",
+          "minimum": "食品/成分标识、声称或估计量、证据等级、对象范围、批准/未决状态、原文引证",
+          "use": "核对声称支撑范围并拦截以含量代效应的推断",
+          "sources": [
+            "https://www.efsa.europa.eu/en/topics/topic/health-claims",
+            "https://fdc.nal.usda.gov/download-datasets/",
+            "https://api.crossref.org/works/10.2903/j.efsa.2021.6554"
+          ]
+        }
+      ],
+      "scope": "收录非治疗声称与可比食品属性结果；成分含量、可利用性及健康因果分开。不能从监管合规推个体获益。",
+      "source_note": "EFSA 页面提供声称审查背景；USDA 数据仅能支持成分含量。独立可利用性结果与授权文件缺证。已核 EFSA 指南第 3 版的 DOI 题录，仅支持证据提交要求。上游候选编号 DREQ-0669、DREQ-0670、DREQ-0671。"
+    },
+    {
+      "id": "E04.06.02.01",
+      "question": "公开食品监管报告中哪些汇总变化来自真正的食品风险通报，哪些来自报告范围差异？",
+      "unit": "一个监管周期和食品大类的一项汇总通报或合规结果。",
+      "data_types": [
+        {
+          "name": "食品微生物风险监管通报汇总",
+          "minimum": "公告时间、食品粗类、公开通报类别、统计分母是否已证、复查或撤回状态、官方来源",
+          "use": "事件去重、发布口径对比与行政信号检索",
+          "sources": [
+            "https://open.fda.gov/apis/food/enforcement/"
+          ]
+        }
+      ],
+      "scope": "仅做非操作性的监管汇总和条款研究。排除菌株、病原实验、基因数据、处理流程、具体流通地点或易利用细节。",
+      "source_note": "openFDA 食品执法目录支持公告角色，缺发行整表和真实分母；不能用公告频率替代食品风险发生率。上游候选编号 DREQ-0672、DREQ-0673、DREQ-0674。"
+    },
+    {
+      "id": "E04.06.02.02",
+      "question": "食品安全监管分类在批次和时期层级如何比较，哪些统计依赖未公开的适用分母？",
+      "unit": "一个报告期、食品类别及合规结果类型的汇总。",
+      "data_types": [
+        {
+          "name": "化学安全合规与通报汇总",
+          "minimum": "食品粗类、报告期、监管指标类别、汇总合规状态和题录、监测分母或未知",
+          "use": "监测覆盖检索和有因无量的证据分类",
+          "sources": [
+            "https://www.fda.gov/food/science-research-food/total-diet-study",
+            "https://open.fda.gov/apis/food/enforcement/",
+            "https://www.fda.gov/food/reference-databases-and-monitoring-programs-food/fda-total-diet-study-tds"
+          ]
+        }
+      ],
+      "scope": "只包括监管统计、合规状态和风险沟通条款。排除毒性数值、配方、实验或暴露操作、个体或供应链可识别位置。",
+      "source_note": "FDA TDS 是公开监管项目背景，执法数据代表公告而非分析原值。未取得本地独立复用样本。FDA 新项目入口 HTTP 200，仅核公开监管报告范围，未读取报告明细。上游候选编号 DREQ-0675、DREQ-0676、DREQ-0677。"
+    },
+    {
+      "id": "E04.06.02.03",
+      "question": "食品身份和官方登记声明如何关联，哪些证据能区分来源声明和实际样本的真实性？",
+      "unit": "一个商品分类或受保护名称的一条登记声明，或一份有授权的参考样本证据。",
+      "data_types": [
+        {
+          "name": "食品名称、法定来源与真实性证据",
+          "minimum": "登记标识、商品类别、所声明来源层级、版本与日期、认证状态、参考样本证据或缺项",
+          "use": "名称去重、来源对账与事实型真实性问答",
+          "sources": [
+            "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R0583"
+          ]
+        }
+      ],
+      "scope": "纳入来源认证、可查的质控和标注真值；域名或注册身份不等于批次真伪。不提供仿造、规避检测或操作。",
+      "source_note": "欧盟登记仅证明保护名称和认证制度。尚未核到本项目可用的同版真实性测量与来源批次配对。本次尝试的单项法规入口返回 HTTP 202 空正文，登记制度依据仍限可回查制度页。上游候选编号 DREQ-0678、DREQ-0679、DREQ-0680。"
+    },
+    {
+      "id": "E04.06.03.01",
+      "question": "同类食品加工前后的营养组分或可观测品质变化是否有同批配对和测量单位？",
+      "unit": "食品类别或同批样品的一项加工状态和品质比较结果。",
+      "data_types": [
+        {
+          "name": "食品加工状态与品质变化比较",
+          "minimum": "食品标识、粗粒度阶段、结果指标及单位、配对或独立样本、统计方式、来源版次和权利",
+          "use": "加工品质比较、结果归一与不当配对检测",
+          "sources": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf",
+            "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+          ]
+        }
+      ],
+      "scope": "只记录普通食品加工类别及非操作性品质结果，不发布参数、过程程序、异常处置或可复制制造方案。参考因子与实测配对分开。",
+      "source_note": "USDA 营养保留表作为参考资料，仅核官方文件头；CoFID 有组成工作簿，不能证明同批加工前后配对。上游候选编号 DREQ-0681、DREQ-0682、DREQ-0683。"
+    },
+    {
+      "id": "E04.06.03.02",
+      "question": "公开的普通发酵食品分类与标称品质能否用共同的参考证据对照？",
+      "unit": "一个普通食品类别或公开汇总批次的类别—品质指标组合。",
+      "data_types": [
+        {
+          "name": "发酵食品成品类别与品质摘要",
+          "minimum": "食品类别、规范版本、成品指标及单位、是否测量或标准条款、食品身份、出处和权利",
+          "use": "合规问答、成品分类与标签对账",
+          "sources": [
+            "https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/",
+            "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "https://workspace.fao.org/sites/codex/Standards/CXS%20243-2003/CXS_243e.pdf"
+          ]
+        }
+      ],
+      "scope": "限民用食品标签、成品质量和公开监管标准。排除培养条件、菌株、工艺参数、增殖或优化步骤。",
+      "source_note": "Codex CXS 243-2003 提供发酵乳规范的目录位置，CoFID 只提供成品营养。未核同批“过程—结果”的公开发行。规范上位入口和具体文件响应分别为 HTTP 301 与 302，本轮未核正文。上游候选编号 DREQ-0684、DREQ-0685、DREQ-0686。"
+    },
+    {
+      "id": "E04.06.03.03",
+      "question": "公开保藏指导中的期限和适用食品状态，哪些可通过实际货架期观察验证？",
+      "unit": "一个食品和包装/储藏类别的一项公开指导或产品级质量观察。",
+      "data_types": [
+        {
+          "name": "食品储藏类别与品质时序证据",
+          "minimum": "食品类别、包装状态、建议或实测角色、寿命判定口径、时间单位、质量端点、发布版次与研究授权",
+          "use": "消费者指导事实查询和建议/实测判别",
+          "sources": [
+            "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
+            "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+          ]
+        }
+      ],
+      "scope": "允许一般食品储藏类别、包装标签和质量结果，区分建议与实测。排除高风险挑战试验、病原存活动力或可操作性储藏程序。",
+      "source_note": "FoodKeeper 说明与目录只为消费者指导。未核可复用的同批包装—储藏—品质序列，不从建议推实测寿命。上游候选编号 DREQ-0687、DREQ-0688、DREQ-0689。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.20782718",
+      "title": "World Flora Online Plant List June 2026",
+      "publisher": "World Flora Online Consortium / Zenodo",
+      "status": 200,
+      "locator": "固定 DOI 的标题、版次、日期和许可字段。注册记录所列版次 2026-06。。此 DOI 注册记录的授权字段为 cc0-1.0，该字段仅适用于对应记录。",
+      "sha256": "5d1a99f32560c4ce386a41e4a18e105a6b101c0326ac384afe059299c60e3931",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://zenodo.org/api/records/20782718/files/wfo_plantlist_2026-06.zip/content",
+      "title": "2026-06 Plant List 固定 ZIP",
+      "publisher": "World Flora Online Consortium / Zenodo",
+      "status": 200,
+      "locator": "发行文件，仅请求响应头。仅核响应头，未取得文件正文或文件哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.48580/d4fd.v153",
+      "title": "World Register of Marine Species 导入 153",
+      "publisher": "WoRMS / ChecklistBank",
+      "status": 200,
+      "locator": "固定 DOI、快照版本和上版关系。注册记录所列版次 2026-12-01。",
+      "sha256": "1c743a35d163554bea612dce8a06469995a57ca0ada1145ba145f82752c8c68b",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.checklistbank.org/dataset/2011/import/153",
+      "title": "WoRMS 导入记录 153",
+      "publisher": "ChecklistBank",
+      "status": 200,
+      "locator": "导入目录的属名、分类和异名计数；源 ZIP 路由",
+      "sha256": "4c896d57cd4ffff4a4decea041a667cc09a3161bf0499ee5abf8775acea8d010",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://dwc.tdwg.org/list/",
+      "title": "Darwin Core terms",
+      "publisher": "Biodiversity Information Standards (TDWG)",
+      "status": 200,
+      "locator": "Taxon、Occurrence、Event 与 MeasurementOrFact；术语用途。仅访问有界元数据前缀，不能记录全文哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1073/pnas.1423041112",
+      "title": "Synthesis of phylogeny and taxonomy into a comprehensive tree of life",
+      "publisher": "PNAS / Crossref",
+      "status": 200,
+      "locator": "题录类型与已发表综合树科学主题",
+      "sha256": "3fa36973ca834b96784d83757795ab7a7318617c014e832bf6f832a39243ffc3",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1093/molbev/msac174",
+      "title": "TimeTree 5: An Expanded Resource for Species Divergence Times",
+      "publisher": "Oxford University Press / Crossref",
+      "status": 200,
+      "locator": "已发表分化时间汇编的题名和文献标识",
+      "sha256": "b3b50c7ad41c97ead436c3f2cb48b1ebf0b7c8a8dd45499d2378c80ebf5b3bff",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.gbif.org/v1/dataset/a7ade074-3fae-48c8-921f-befbd5b7fd00",
+      "title": "Norwegian breeding bird monitoring wetland pilot",
+      "publisher": "Norwegian Institute for Nature Research / GBIF",
+      "status": 200,
+      "locator": "采样事件先导 v1.2 与权利字段，仅目录",
+      "sha256": "3cf4727c7bac64067a40046cc4713adbd3d5f3ca7151b47e6f3d953299e3a620",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://www.try-db.org/TryWeb/Home.php",
+      "title": "TRY Plant Trait Database",
+      "publisher": "TRY Consortium",
+      "status": 200,
+      "locator": "Version 7 公告、供稿性状和项目入口，仅项目级",
+      "sha256": "6d8a35c05b5d7e53d30fc68b8d438fc04f44c9d3d1e0edd78ebc8420309bf99d",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://www.try-db.org/TryWeb/Prop0.php",
+      "title": "TRY 数据申请说明",
+      "publisher": "TRY Consortium",
+      "status": 200,
+      "locator": "开放与受限性状的申请途径；需要逐次核权限",
+      "sha256": "f847347d3296a46801e2d18124f35ef13c06f55a7080b68522dd998541738cc7",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24168231",
+      "title": "Neogene marine vertebrate fossil occurrences 固定发行",
+      "publisher": "原作者 / Zenodo",
+      "status": 200,
+      "locator": "固定 DOI 的名称和地层时间角色。注册记录所列版次 1.0。。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "f19358e372ac3b82dfcfc47e60d6bde03249e702b9f6bb7d511bdd2646c689e7",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.1594/PANGAEA.909360",
+      "title": "古环境年代支持数据",
+      "publisher": "PANGAEA",
+      "status": 200,
+      "locator": " Time-series 年代数据 DOI；与化石计数分开。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "cb0d6f422268f70266a2776d6d7cf578e7335959b2f77acb25f9603231590359",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.1594/PANGAEA.898389",
+      "title": "古花粉计数资料",
+      "publisher": "PANGAEA",
+      "status": 200,
+      "locator": "固定 DOI 的题录和数据对象。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "712f0e2b6a2ddf8be746859df6bbf79038b858856feb5f31d139ecbc71afc372",
+      "retrieved_at": "2026-12-11T05:19:51+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/ng.2494",
+      "title": "Whole-genome sequencing of giant pandas provides insights into demographic history and local adaptation",
+      "publisher": "Nature Genetics / Crossref",
+      "status": 200,
+      "locator": "仅已发表的大型动物历史种群汇总研究题录；排除序列",
+      "sha256": "8cd0764b1402278369a926b8cad0c22b6fcb4b1a253b862ef48156499e2ef9dc",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://www.usgs.gov/data/north-american-breeding-bird-survey-analysis-results-1966-2024",
+      "title": "North American Breeding Bird Survey, Analysis Results 1966–2024",
+      "publisher": "US Geological Survey",
+      "status": 200,
+      "locator": "官方发行日期，所列丰度与趋势估计，引用独立观测输入",
+      "sha256": "adb1bf44f4a68723c32853860325c0eecb666af571785967bd82cd2fdbcf33c1",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5066/p13nu2pr",
+      "title": "BBS 分物种趋势 DOI 登记",
+      "publisher": "US Geological Survey / DataCite",
+      "status": 200,
+      "locator": "类型、精确发行标识、许可与源数据标识。此 DOI 注册记录的授权字段为 cc0-1.0，该字段仅适用于对应记录。",
+      "sha256": "dedd97d10c5a0499b3fa338f7efea204972df675b09a20424847a1c8c987f4ea",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15222193",
+      "title": "BioTIME 2.0",
+      "publisher": "BioTIME authors / Zenodo",
+      "status": 200,
+      "locator": "2025-04-15 归档快照，群落时序题录及许可。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "32c6fd1fea1e868e6989a19a661be9d28466ef652db786956de5cdd0650715f4",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15224385",
+      "title": "Database of Pollinator Interactions",
+      "publisher": "DoPI authors / Zenodo",
+      "status": 200,
+      "locator": "固定归档，访花等证据类别的题录；推断边有别于直接边。注册记录所列版次 1.0。。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "17ab2cb29ac5ed1daf274ee660994bd853c5942261d5bc335b2f9155ced621a1",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.15468/ezfbee",
+      "title": "Natuurpunt 蝶类发生汇编",
+      "publisher": "Natuurpunt / GBIF・DataCite",
+      "status": 200,
+      "locator": "固定项目的 occurrence 题录、许可，缺行语义另核。此 DOI 注册记录的授权字段为 cc0-1.0，该字段仅适用于对应记录。",
+      "sha256": "0d83cc94ef6848ffdcc19c749dffea0e3471c60c2a57953ba27246479a2079e9",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://www.gbif.org/data-quality-requirements-sampling-events",
+      "title": "GBIF 采样事件数据要求",
+      "publisher": "GBIF",
+      "status": 403,
+      "locator": "事件、努力量、出现与缺失字段角色此请求返回 HTTP 403，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://genomicsstandardsconsortium.github.io/mixs/",
+      "title": "Minimum Information about any (x) Sequence",
+      "publisher": "Genomic Standards Consortium",
+      "status": 200,
+      "locator": "此处仅采用通用环境上下文、单位与样本关联术语元数据 ",
+      "sha256": "51219402af94ec373fa562c7e37112753feb439c822a21c4747c82790818ac73",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.5482547",
+      "title": "SeaFlux 2021.04.03",
+      "publisher": "SeaFlux authors / Zenodo",
+      "status": 200,
+      "locator": "海气净交换估计，固定发行和许可；非微生物归因。注册记录所列版次 2021.04.03。。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "16cb38bea4f0da5bbff62ecbd95d0c002d3d0ba114e51e7f0f94867768525f59",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://www.epa.gov/national-aquatic-resource-surveys/nrsa",
+      "title": "National Rivers and Streams Assessment",
+      "publisher": "US Environmental Protection Agency",
+      "status": 200,
+      "locator": "调查周期、受体环境状态与监管报告入口",
+      "sha256": "13664ab7c448c266157fb9b58262521afa85e8f8b39d4a6974cfe49f1c9a8eae",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.48443/xymh-2v16",
+      "title": "NEON 束装通量 2026 版",
+      "publisher": "National Ecological Observatory Network",
+      "status": 200,
+      "locator": "固定发行 DOI，束装角色与权利登记。注册记录所列版次 RELEASE-2026。。此 DOI 注册记录的授权字段为 cc0 1.0，该字段仅适用于对应记录。",
+      "sha256": "609be01c71f735c86217ad807688b35dd83188d97c3e1b0ac6dc80aa58bc781a",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.14537845",
+      "title": "Salish Sea vegetation recovery archive",
+      "publisher": "原作者 / Zenodo",
+      "status": 200,
+      "locator": "自然恢复与温度关联题录，待核可比较时窗。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "dba34ecd012fe914bbdfc486737774c7b0a02284096b4f9309696830a3c2f677",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://www.epa.gov/national-aquatic-resource-surveys/national-wetland-condition-assessment-2021-results",
+      "title": "National Wetland Condition Assessment 2021 Results",
+      "publisher": "US Environmental Protection Agency",
+      "status": 200,
+      "locator": "官方调查周期与结果入口；状态监测，不证明恢复成效",
+      "sha256": "28215029053af5086341638873147c1060bf7591b45756d08d665e6727c83fde",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7254221",
+      "title": "ESA WorldCover 10 m 2021 v200",
+      "publisher": "ESA WorldCover Consortium / Zenodo",
+      "status": 200,
+      "locator": "独立地图发行、版本和 CC BY 权利；派生覆盖标签。注册记录所列版次 v200。。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "219ed2977f5f8e3007b83e7eeccbabf3e2969614d6d25c0291320336b7cb8276",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_YearlyHistory",
+      "title": "JRC Global Surface Water Mapping Layers v1.4",
+      "publisher": "European Commission Joint Research Centre / Earth Engine",
+      "status": 200,
+      "locator": "年度水面分类目录和使用条款",
+      "sha256": "a4b42cd4906c51b251682046d8e9707dd773f4ff57cd3c146b57deca83a46eb3",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://nrl.iucnredlist.org/assessment/process",
+      "title": "IUCN Red List assessment process",
+      "publisher": "IUCN",
+      "status": 403,
+      "locator": "评估标准、过程与版本；网页为方法范围此请求返回 HTTP 403，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5066/P96WBCHS",
+      "title": "Protected Areas Database of the United States version 4",
+      "publisher": "US Geological Survey / DataCite",
+      "status": 200,
+      "locator": "独立保护范围清查，版本和 DOI",
+      "sha256": "9c35d9e2ff50291bfafa4f5241949c8316dd9cace65053f7dc55d8ce14d7a610",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5519/0095544",
+      "title": "Protected-area observational biodiversity comparison",
+      "publisher": "Natural History Museum / DataCite",
+      "status": 200,
+      "locator": "独立 DOI 的保护区内外对照题录，非因果",
+      "sha256": "ccf2ae6da145b765245f3627fc1581875540fbc0346fbc211a1f934a0b9d24bd",
+      "retrieved_at": "2026-12-11T05:19:52+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5061/dryad.5428h",
+      "title": "Tropical forest restoration comparison",
+      "publisher": "原作者 / Dryad",
+      "status": 200,
+      "locator": "包含参考情景的固定归档 DOI，管理效果从属局部证据。注册记录所列版次 1。。此 DOI 注册记录的授权字段为 cc0-1.0，该字段仅适用于对应记录。",
+      "sha256": "f2ca315fb61bf023098dbce035708efbe762309697c4c3d53d2008d49920cdff",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.17105725",
+      "title": "Global Naturalized Alien Flora 2.02",
+      "publisher": "GloNAF authors / Zenodo",
+      "status": 200,
+      "locator": "自然化状态清单，仓储版本与产品版分离。此 DOI 注册记录的授权字段为 cc-by-4.0，该字段仅适用于对应记录。",
+      "sha256": "974c9c14b71f68893ce32b7f985f57302cda87eb2754ac0f114731d7852a9899",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://portals.iucn.org/library/node/49101",
+      "title": "IUCN EICAT first edition",
+      "publisher": "IUCN Library",
+      "status": 200,
+      "locator": "风险分类标准书目，仅规范或评价条款",
+      "sha256": "8e6d6f54569b9ca694c1e521239f3f90f964e838bc3a153d2578e954fed51450",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/world-animal-health-information-system/",
+      "title": "World Animal Health Information System",
+      "publisher": "World Organisation for Animal Health",
+      "status": 200,
+      "locator": "主管机构汇总通报系统；只支持报告身份和权限研究",
+      "sha256": "0cdb4ae02ea3a3a61b88b12ceb45705b6bdea593440dca9a983026d750404b24",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41598-018-23940-z",
+      "title": "Canine osteoarthritis epidemiology",
+      "publisher": "Scientific Reports / Crossref",
+      "status": 200,
+      "locator": "已发表的兽医非感染门诊汇总证据；不取个体",
+      "sha256": "8d70c2fa257e73edec30af1ee0d681e9bb12bbb1b037e9317718ef3804834815",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://www.rvc.ac.uk/vetcompass",
+      "title": "VetCompass public programme and reports",
+      "publisher": "Royal Veterinary College",
+      "status": 403,
+      "locator": "配套研究目录，可发表匿名聚合；未核原表权限此请求返回 HTTP 403，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://open.fda.gov/apis/animalandveterinary/event/",
+      "title": "openFDA Animal and Veterinary Adverse Events",
+      "publisher": "US Food and Drug Administration",
+      "status": 200,
+      "locator": "仅监测元数据、报告口径与说明",
+      "sha256": "51d1afd289c952ce410bef622855bce4a1dc70aa0eeff56427905d74e5b672d3",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://docs.isric.org/globaldata/soilgrids/",
+      "title": "SoilGrids global gridded soil information",
+      "publisher": "ISRIC World Soil Information",
+      "status": 200,
+      "locator": "土层、变量和预测不确定性说明，网格估计角色",
+      "sha256": "b69f29bbc11691fd3040c9221c6fcd9962094fc2ec3f14660363e7cf6be676ed",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://www.usgs.gov/data/estimated-use-water-united-states-county-level-data-2015",
+      "title": "County-level estimated water use 2015",
+      "publisher": "US Geological Survey",
+      "status": 200,
+      "locator": "官方 v2.0 发行说明，农业资源用量估计而非环境响应",
+      "sha256": "8dfd1fa4c12c058f79839b1a17d388c3cab7b5d524293798f1379663bcfe8c0a",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.5194/hess-21-1149-2017",
+      "title": "River water quality changes in New Zealand over 26 years",
+      "publisher": "Copernicus Publications / Crossref",
+      "status": 200,
+      "locator": "原论文出版身份与公开题录，观察关联而非归因",
+      "sha256": "bcd908c886064ab939ff8f9740ff914da48290f0b0e4776794f37609bb7fc6c2",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10",
+      "title": "USDA Crop Production Annual Summary 2024",
+      "publisher": "USDA NASS / USDA National Agricultural Library",
+      "status": 200,
+      "locator": "2025-01-10 固定期次与官方 ZIP 获取入口",
+      "sha256": "9edd00f9338107b1956837edaac09653e136a44e1d27516944f6b1cad8d3cc74",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/4j03ft278/cropan25.zip",
+      "title": "USDA Annual Summary 2024 ZIP",
+      "publisher": "USDA NASS / USDA National Agricultural Library",
+      "status": 200,
+      "locator": "固定期次附件，HEAD 独立核查。仅核响应头，未取得文件正文或文件哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+      "title": "Principal field crop production Table 32-10-0359-01",
+      "publisher": "Statistics Canada",
+      "status": 200,
+      "locator": "作物面积、产量和配套指标表；具体当前版日期及公开 ZIP",
+      "sha256": "6ef2f2c4fbea0ebf81132de8f325624f13a512afe33f79b96755fd149edd1a07",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://fdc.nal.usda.gov/download-datasets/",
+      "title": "FoodData Central SR Legacy final April 2018",
+      "publisher": "USDA Agricultural Research Service",
+      "status": 200,
+      "locator": "下载目录的 SR Legacy 最终版及实际分片",
+      "sha256": "e503051c61cf2d8d7013db9d71905fe20c43fcc1e0153cf07732d9ab0c720347",
+      "retrieved_at": "2026-12-11T05:19:53+00:00"
+    },
+    {
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "title": "FoodData Central SR Legacy 2018-04 CSV ZIP",
+      "publisher": "USDA Agricultural Research Service",
+      "status": 200,
+      "locator": "最终发行 CSV ZIP，HEAD。仅核响应头，未取得文件正文或文件哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://fdc.nal.usda.gov/api-guide/",
+      "title": "FoodData Central API Guide",
+      "publisher": "USDA Agricultural Research Service",
+      "status": 200,
+      "locator": "数据 CC0 声明和署名请求",
+      "sha256": "5f6af3026d24e49fc977ee7af5bfc2662594f8f6330987537539e7cb5ad5be94",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+      "title": "UK Composition of Foods Integrated Dataset 2021",
+      "publisher": "Public Health England / GOV.UK",
+      "status": 200,
+      "locator": "2021 年固定工作簿目录；网页默认 OGL 有例外",
+      "sha256": "d4e436f15131ea76d8bec9be9e547d5dd97252205a521e25272e80329fd79275",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+      "title": "CoFID 2021 workbook",
+      "publisher": "Public Health England / GOV.UK",
+      "status": 200,
+      "locator": "固定版附属文件 HEAD，无文件内容。仅核响应头，未取得文件正文或文件哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.ams.usda.gov/grades-standards/apple-grades-standards",
+      "title": "United States Standards for Grades of Apples",
+      "publisher": "USDA Agricultural Marketing Service",
+      "status": 200,
+      "locator": "鲜果分级条款，外观、成熟度等规范指标；不包含观察样本",
+      "sha256": "5e76a016946963c1be4caec5f7b8e9da75da4e25d7f812354fa84d83011d62dc",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.efsa.europa.eu/en/topics/topic/health-claims",
+      "title": "EFSA Health Claims guidance",
+      "publisher": "European Food Safety Authority",
+      "status": 200,
+      "locator": "健康声称与证据评价的通用口径；不证明已提供成分效应数据",
+      "sha256": "723d5170a4c3579fc1cbf4e8170d19f30c297bb62a7779cd1d718e763425e85d",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.2903/j.efsa.2021.6554",
+      "title": "Scientific and technical guidance for the preparation and presentation of a health claim application",
+      "publisher": "European Food Safety Authority / Crossref",
+      "status": 200,
+      "locator": "精确科学意见/指南题录，缺具体食品效应数据",
+      "sha256": "18a61cec5fdc46f6d9b7ffd7c82c7c103becaf24a8afe8bd1fb85aeb26624844",
+      "retrieved_at": "2026-12-11T05:23:17+00:00"
+    },
+    {
+      "url": "https://open.fda.gov/apis/food/enforcement/",
+      "title": "openFDA Food Enforcement Reports",
+      "publisher": "US Food and Drug Administration",
+      "status": 200,
+      "locator": "公开执法报告的聚合口径、公告维度和访问条件",
+      "sha256": "14eaabc5b979ace384504dcbd7f957dfd3ad706d03d3d71d0a3a762e68b3b428",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.fda.gov/food/science-research-food/total-diet-study",
+      "title": "Total Diet Study",
+      "publisher": "US Food and Drug Administration",
+      "status": 301,
+      "locator": "国家食品安全研究及报告目录；仅政府报告及统计口径此请求返回 HTTP 301，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.fda.gov/food/reference-databases-and-monitoring-programs-food/fda-total-diet-study-tds",
+      "title": "FDA Total Diet Study",
+      "publisher": "US Food and Drug Administration",
+      "status": 200,
+      "locator": "正式 FDA 新接口的项目和公开报告范围",
+      "sha256": "d562e85e55909b1125469107b3cb0c35446ee0c94351c7c8f4bbac125086d2e0",
+      "retrieved_at": "2026-12-11T05:23:17+00:00"
+    },
+    {
+      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+      "title": "EU geographical indications register",
+      "publisher": "European Commission",
+      "status": 200,
+      "locator": "PGI/PDO 名称与官方登记、证书参考角色",
+      "sha256": "36c7b9cdb108fd1e028079c1732ad0144b5b891ab121c172fd886efd961785fe",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R0583",
+      "title": "Commission Regulation (EC) No 583/2009",
+      "publisher": "European Commission / EUR-Lex",
+      "status": 202,
+      "locator": "以正式保护名称法规示例证登记角色，与批次真伪分开此请求返回 HTTP 202，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:23:17+00:00"
+    },
+    {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf",
+      "title": "USDA Table of Nutrient Retention Factors Release 6",
+      "publisher": "USDA Agricultural Research Service",
+      "status": 200,
+      "locator": "公开参考表定位，限文件响应头；不读原文件。仅核响应头，未取得文件正文或文件哈希。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/",
+      "title": "Codex list of standards: CXS 243-2003",
+      "publisher": "FAO/WHO Codex Alimentarius",
+      "status": 301,
+      "locator": "发酵乳分类和监管标准目录，限产品名称/规范此请求返回 HTTP 301，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://workspace.fao.org/sites/codex/Standards/CXS%20243-2003/CXS_243e.pdf",
+      "title": "CXS 243-2003 Standard for Fermented Milks",
+      "publisher": "FAO/WHO Codex Alimentarius",
+      "status": 302,
+      "locator": "固定文件响应头；规范名称按原条目识别；没有读取内容。仅核响应头，未取得文件正文或文件哈希。此请求返回 HTTP 302，正文未核。",
+      "sha256": null,
+      "retrieved_at": "2026-12-11T05:23:17+00:00"
+    },
+    {
+      "url": "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
+      "title": "FoodKeeper App",
+      "publisher": "USDA FSIS / FoodSafety.gov",
+      "status": 200,
+      "locator": "官方消费者储藏指南的口径；非储藏实际样本",
+      "sha256": "6a7ff6afdf9fc22f7408957f955abd858300145751a6c221d5abcd1d90d83934",
+      "retrieved_at": "2026-12-11T05:19:54+00:00"
+    },
+    {
+      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data",
+      "title": "FoodKeeper data catalogue",
+      "publisher": "USDA Food Safety and Inspection Service / Data.gov",
+      "status": 200,
+      "locator": "官方项目、更新和实际下载定位；不取产品文件",
+      "sha256": "6298daee61b0ce695f4bed4b628ca79e0ec1c2f43364d836099c3487e8add954",
+      "retrieved_at": "2026-12-11T05:19:55+00:00"
+    }
+  ]
+}

@@ -1,0 +1,2162 @@
+{
+  "types": {
+    "ONT": {
+      "name": "生物科学本体与受控术语",
+      "unit": "具有版本的术语节点、定义和关系",
+      "include": "可独立分发的生物学术语体系及语义关系，用以组织和识别科学对象。",
+      "exclude": "仅记录自然对象的观测，或只提供在线搜索接口而无版本化术语内容。",
+      "fields": "本体版本 IRI、类或关系标识、术语语义范围、表示格式、发布权利",
+      "platforms": [
+        [
+          "OBO Foundry",
+          "https://obofoundry.org/"
+        ],
+        [
+          "EMBL-EBI OLS",
+          "https://www.ebi.ac.uk/ols4/"
+        ]
+      ]
+    },
+    "CRP": {
+      "name": "作物生产与产量统计",
+      "unit": "作物 × 统计地理单元 × 农业年度",
+      "include": "汇总面积、单位面积产量、总产量及所处统计范围。",
+      "exclude": "地块级原始观测、品种试验效应或未分层的价格统计。",
+      "fields": "作物种类、地理层级、农业年度、面积类型、产量单位、估计发布日",
+      "platforms": [
+        [
+          "USDA NASS / ESMIS",
+          "https://esmis.nal.usda.gov/publication/crop-production-annual-summary"
+        ],
+        [
+          "Statistics Canada 农业",
+          "https://www.statcan.gc.ca/en/subjects-start/agriculture_and_food"
+        ]
+      ]
+    },
+    "FCP": {
+      "name": "食品成分与营养测量",
+      "unit": "定义食品/样品 × 成分 × 定量基准",
+      "include": "固定食品成分表，含食物身份、营养成分或矿物质数值。",
+      "exclude": "仅有膳食问卷或成分数据库主页。",
+      "fields": "食品编码、营养项、含量和单位、样品或基准质量、版本及估算来源",
+      "platforms": [
+        [
+          "USDA FoodData Central",
+          "https://fdc.nal.usda.gov/download-datasets/"
+        ],
+        [
+          "英国政府 CoFID",
+          "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+        ]
+      ]
+    },
+    "PHE": {
+      "name": "植物物候与发育过程复测",
+      "unit": "观察日 × 植物个体或定义斑块 × 发育阶段",
+      "include": "直接记录花芽、开花及其他发育阶段的状态或比例，保留实际观察时间。",
+      "exclude": "推算的开始日、日间环境条件表或纯模型生长曲线。",
+      "fields": "植物个体/斑块、观察日、阶段、状态值或比例、观察规程、派生标记",
+      "platforms": [
+        [
+          "NEON 数据产品目录",
+          "https://data.neonscience.org/data-products/explore"
+        ],
+        [
+          "Harvard Forest 数据档案",
+          "https://harvardforest.fas.harvard.edu/harvard-forest-data-archive"
+        ]
+      ]
+    },
+    "PRO": {
+      "name": "蛋白丰度定量",
+      "unit": "蛋白或蛋白组 × 样本的信号或绝对量",
+      "include": "带组织背景、分析单位和计量说明的蛋白定量。",
+      "exclude": "纯氨基酸序列、单独修饰位点集合或装置验证。",
+      "fields": "分子标识、样品、测定平台、定量形式、相对/绝对量、定量单位",
+      "platforms": [
+        [
+          "EMBL-EBI PRIDE",
+          "https://www.ebi.ac.uk/pride/"
+        ]
+      ]
+    },
+    "MTB": {
+      "name": "代谢物剖面测量",
+      "unit": "样本 × 经标识的代谢物或代谢特征",
+      "include": "样本、代谢特征及定量方式可以对应的代谢剖面。",
+      "exclude": "只提供代谢通路示意、纯预测结果或个体资料未获许可的其他组件。",
+      "fields": "样本、物种或群体、代谢物 ID、检测方法、相对量或绝对量、测量时间",
+      "platforms": [
+        [
+          "NIH Metabolomics Workbench",
+          "https://www.metabolomicsworkbench.org/"
+        ]
+      ]
+    },
+    "MOR": {
+      "name": "生物体形态与影像表型",
+      "unit": "个体 × 图像或点云 × 日期/器官区域",
+      "include": "可追溯到个体的形态图像、点云或器官区域标注。",
+      "exclude": "图像采集设备说明、独立评测分数及未经测量的面积、产量等结论。",
+      "fields": "物种或对象、图像或点云、个体和时点、空间量纲、器官标注与范围",
+      "platforms": [
+        [
+          "University of Bonn Pheno4D",
+          "https://www.ipb.uni-bonn.de/data/pheno4d/"
+        ],
+        [
+          "IPPN",
+          "https://www.plant-phenotyping.org/datasets-overview"
+        ]
+      ]
+    },
+    "POP": {
+      "name": "人群健康调查与监测",
+      "unit": "抽样参与者 × 测次或问卷条目",
+      "include": "清楚定义抽样范围、测量或自报变量和调查时段的人群调查。",
+      "exclude": "单中心临床病历、无抽样信息的健康指标或反复跟踪的主张无证。",
+      "fields": "抽样框、调查时段、主体级别、加权信息、测量/自报、缺失及排除条件",
+      "platforms": [
+        [
+          "CDC NHANES",
+          "https://wwwn.cdc.gov/nchs/nhanes/"
+        ],
+        [
+          "CDC BRFSS",
+          "https://www.cdc.gov/brfss/"
+        ]
+      ]
+    },
+    "ADR": {
+      "name": "上市后药物不良事件报告",
+      "unit": "一次报告或其公开的版本以及相关事件",
+      "include": "公众和专业报告经监管部门编目后公开的不良事件或安全随访。",
+      "exclude": "临床确证风险、流行率分母、仅有药品类别目录。",
+      "fields": "报告主体、报告日期、报告版本、事件术语、暴露来源、提交方、随访与重复状态",
+      "platforms": [
+        [
+          "FDA openFDA",
+          "https://open.fda.gov/apis/drug/event/"
+        ],
+        [
+          "Canada Vigilance",
+          "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/canada-vigilance-program.html"
+        ]
+      ]
+    },
+    "CTR": {
+      "name": "临床试验聚合结果",
+      "unit": "研究 × 干预组 × 终点 × 观察时点",
+      "include": "注册系统正式发布的干预结果，带比较组、终点和实际参与者数量。",
+      "exclude": "仅有注册方案、招募期条目或无法核实的个体级数据。",
+      "fields": "注册号、设计、比较组、观察终点、时点、分母、统计量及汇总层级",
+      "platforms": [
+        [
+          "ClinicalTrials.gov",
+          "https://clinicaltrials.gov/"
+        ],
+        [
+          "ClinicalTrials.gov API",
+          "https://clinicaltrials.gov/data-api/about-api"
+        ]
+      ]
+    },
+    "BMT": {
+      "name": "齿科生物材料及器件性能",
+      "unit": "指定材料样品或器件组 × 力学性状",
+      "include": "为齿科材料或植入器件进行的力学、配合、强度或硬度测试。",
+      "exclude": "只因材料有植物来源的普通材料，患者治疗结局或未验证的产品宣称。",
+      "fields": "器件或材料、比较组、测试条件标识、性能项、量纲、记录层级",
+      "platforms": [
+        [
+          "SciELO Data / Figshare",
+          "https://scielo.figshare.com/"
+        ],
+        [
+          "Zenodo",
+          "https://zenodo.org/"
+        ]
+      ]
+    },
+    "BCH": {
+      "name": "独立生物医学影像基准",
+      "unit": "基准任务 × 图像样本 × 发布方定义的参考结果和划分",
+      "include": "有独立命名、任务边界和明确参考标签或评估设置的基准发行。",
+      "exclude": "普通观测影像、未保存原始评估边界的训练集合或论文榜单。",
+      "fields": "任务、成像维度、参考结果类型、采样/划分、版本、发布方的评价范围",
+      "platforms": [
+        [
+          "AWS Registry of Open Data",
+          "https://registry.opendata.aws/msd/"
+        ],
+        [
+          "MedMNIST",
+          "https://medmnist.com/"
+        ]
+      ]
+    },
+    "SIM": {
+      "name": "生态过程模型与格网估计",
+      "unit": "具名模型变量 × 网格或时间 × 情景",
+      "include": "用于描述生态过程的明确模型输出、估算网格和经过声明的时间范围。",
+      "exclude": "原始遥感波段、独立实地观测、以比较模型为主的评测发行。",
+      "fields": "模型或产品、变量及单位、格网、时间步、情景、原证关系、计算来源",
+      "platforms": [
+        [
+          "NASA Earthdata",
+          "https://search.earthdata.nasa.gov/"
+        ],
+        [
+          "Dryad",
+          "https://datadryad.org/"
+        ]
+      ]
+    },
+    "TAX": {
+      "name": "分类名录与物种名称骨架",
+      "unit": "学名或分类单元 × 分类地位/接受名及层级关系",
+      "include": "有固定发布、接受名和异名关系的植物或多界分类名录。",
+      "exclude": "仅有出现记录、未固化版本的入口或无术语层级的词表。",
+      "fields": "学名、层级、接受状态、标识、同物异名、版本、引用和纳入范围",
+      "platforms": [
+        [
+          "World Flora Online",
+          "https://wfoplantlist.org/"
+        ],
+        [
+          "GBIF",
+          "https://www.gbif.org/"
+        ]
+      ]
+    }
+  },
+  "assets": [
+    {
+      "id": "ONT-01",
+      "kind": "ONT",
+      "title": "Uberon 跨物种解剖本体",
+      "publisher": "Uberon 项目，OBO Foundry 登记",
+      "identity": "UBERON 2026-11-05",
+      "release": "2026-11-05",
+      "object": "动物跨物种解剖结构",
+      "unit": "类、定义和可追踪的语义关系",
+      "count": "1 个版本化 OWL 发行；术语条数未单独统计",
+      "context": "解剖实体和关系，覆盖结构、功能、发育和分类群间对齐",
+      "formats": "OWL",
+      "rights": "CC BY 3.0",
+      "access": "通过固定版本 PURL 获取",
+      "page": "https://obofoundry.org/ontology/uberon.html",
+      "download": "https://purl.obolibrary.org/obo/uberon/releases/2026-11-05/uberon.owl",
+      "quality": "文件响应已核对；属于知识表示资产",
+      "A": {
+        "node": "A10.06.01",
+        "facet": "知识表示 / 科学本体",
+        "why": "主要交付是术语和语义关系。"
+      },
+      "E": {
+        "node": "E06.04.01.01",
+        "facet": "科学本体 / 术语层级",
+        "why": "资产的组织目标在于一套可重用知识表示。"
+      },
+      "references": [
+        {
+          "source": "uberon-ols",
+          "field": "具体版本与对象",
+          "locator": "config.versionIri、config.description",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon"
+        },
+        {
+          "source": "uberon-obo",
+          "field": "发行者及许可",
+          "locator": "OBO Foundry 名称、许可证、项目仓库",
+          "url": "https://obofoundry.org/ontology/uberon.html"
+        },
+        {
+          "source": "uberon-fixed",
+          "field": "固定获取链接",
+          "locator": "固定版本 OWL 入口和实际响应",
+          "url": "https://purl.obolibrary.org/obo/uberon/releases/2026-11-05/uberon.owl"
+        }
+      ]
+    },
+    {
+      "id": "ONT-02",
+      "kind": "ONT",
+      "title": "Plant Ontology 植物本体",
+      "publisher": "Planteome，OBO Foundry 登记",
+      "identity": "PO 2026-01-09",
+      "release": "2026-01-09",
+      "object": "植物解剖、形态和生长发育阶段",
+      "unit": "类、定义和可追踪的语义关系",
+      "count": "1 个版本化 OWL 发行；术语条数未单独统计",
+      "context": "植物结构与发育阶段的标准术语及关系",
+      "formats": "OWL",
+      "rights": "CC BY 4.0",
+      "access": "通过固定版本 PURL 获取",
+      "page": "https://obofoundry.org/ontology/po.html",
+      "download": "https://purl.obolibrary.org/obo/po/releases/2026-01-09/po.owl",
+      "quality": "文件响应已核对；属于知识表示资产",
+      "A": {
+        "node": "A10.06.01",
+        "facet": "知识表示 / 科学本体",
+        "why": "主要交付是术语和语义关系。"
+      },
+      "E": {
+        "node": "E06.04.01.01",
+        "facet": "科学本体 / 术语层级",
+        "why": "资产的组织目标在于一套可重用知识表示。"
+      },
+      "references": [
+        {
+          "source": "po-ols",
+          "field": "具体版本与对象",
+          "locator": "config.versionIri、config.description",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/po"
+        },
+        {
+          "source": "po-obo",
+          "field": "发行者及许可",
+          "locator": "OBO Foundry 名称、许可证、项目仓库",
+          "url": "https://obofoundry.org/ontology/po.html"
+        },
+        {
+          "source": "po-fixed",
+          "field": "固定获取链接",
+          "locator": "固定版本 OWL 入口和实际响应",
+          "url": "https://purl.obolibrary.org/obo/po/releases/2026-01-09/po.owl"
+        }
+      ]
+    },
+    {
+      "id": "CRP-01",
+      "kind": "CRP",
+      "title": "Crop Production 2024 Summary",
+      "publisher": "USDA National Agricultural Statistics Service (NASS), archived by USDA National Agricultural Library ESMIS",
+      "identity": "Crop Production 2024 Summary · 2025-01-10",
+      "release": "2025-01-10",
+      "object": "作物生产 / 统计区域",
+      "unit": "作物 × 报告统计区 × 农业年度汇总估计",
+      "count": "正式记录条数未复算",
+      "context": "实际生产统计，区分面积、单位面积产量和总产量。NASS 公告举玉米以 bushels per acre 发布产量率。不是地块级田间原始观测。",
+      "formats": "发布文件见获取链接，按发行文档读取",
+      "rights": "美国政府作品一般不受美国著作权保护，依据 17 USC §105。该目录未见针对 ZIP 特定许可。第三方内容或国外权利不作推定。",
+      "access": "2025 年 1 月 10 日期次专项公开 ZIP",
+      "page": "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10",
+      "download": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/4j03ft278/cropan25.zip",
+      "quality": "分母与观测粒度以官方发行说明为准。",
+      "A": {
+        "node": "A08.01.02",
+        "facet": "作物生长与生产性状",
+        "why": "面积、产量和产出率是作物科学中的生产端实测/估计结果，产品按年汇总。"
+      },
+      "E": {
+        "node": "E04.02.01.01",
+        "facet": "作物生长与生产性状",
+        "why": "生产率和产量统计支撑作物生产结果候选。与品种育种试验、农艺因果和实验地点级性状分别记录。"
+      },
+      "references": [
+        {
+          "source": "NASS_ISSUE",
+          "field": "发行、获取或权利条件",
+          "locator": "Crop Production Annual Summary；cropan25.zip",
+          "url": "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10"
+        },
+        {
+          "source": "NASS_AGENCY",
+          "field": "发行、获取或权利条件",
+          "locator": "2024 Crop Production Annual Summary；bushels per acre；area harvested",
+          "url": "https://www.nass.usda.gov/newsroom/archive/2025/01-10-2025"
+        },
+        {
+          "source": "NASS_ZIP",
+          "field": "发行、获取或权利条件",
+          "locator": "官方页或明确文件的响应",
+          "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/4j03ft278/cropan25.zip"
+        },
+        {
+          "source": "NASS_STATUTE",
+          "field": "发行、获取或权利条件",
+          "locator": "Copyright protection under this title is not available for any work of the United States Government",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec105.htm"
+        }
+      ]
+    },
+    {
+      "id": "CRP-02",
+      "kind": "CRP",
+      "title": "Estimated areas, yield, production, average farm price and total farm value of principal field crops, in metric and imperial units",
+      "publisher": "Statistics Canada",
+      "identity": "StatCan 32-10-0359-01",
+      "release": "2026-12-04",
+      "object": "作物生产 / 统计区域",
+      "unit": "作物 × 年 × 地理统计汇总单位 × 指标",
+      "count": "正式记录条数未复算",
+      "context": "播种/收获面积、产量率和产量；生产指标同时有公制与英制列，如 metric tonnes。价格和产值单作经济指标，不与生产测量等同。",
+      "formats": "发布文件见获取链接，按发行文档读取",
+      "rights": "Statistics Canada Open Licence 要求保留其指定的来源致谢。按具体用途审查通用许可和第三方权利限制。",
+      "access": "同一表号的公众完整 CSV ZIP，严格 HEAD 读取头部",
+      "page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+      "download": "https://www150.statcan.gc.ca/n1/tbl/csv/32100359-eng.zip",
+      "quality": "表页和 ZIP 在本次公开检查时点对应同一 2026-12-04 发布显示。该下载路由为持续更新入口，不能作为长期不可变同版快照。",
+      "A": {
+        "node": "A08.01.02",
+        "facet": "作物生长与生产性状",
+        "why": "可审的是面积及产量的作物生产数据；整表含价格和总农场价值，须以指标选择构成科学视图。"
+      },
+      "E": {
+        "node": "E04.02.01.01",
+        "facet": "作物生长与生产性状",
+        "why": "以作物实际产出、面积和产量率说明生产功能。保留统计口径与度量单位，不能将区域汇总认定为田间地块实验。"
+      },
+      "references": [
+        {
+          "source": "CAN_TABLE",
+          "field": "发行、获取或权利条件",
+          "locator": "2026-12-04；Estimated areas, yield, production；Production (metric tonnes)；Average farm price",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901"
+        },
+        {
+          "source": "CAN_ZIP",
+          "field": "发行、获取或权利条件",
+          "locator": "官方页或明确文件的响应",
+          "url": "https://www150.statcan.gc.ca/n1/tbl/csv/32100359-eng.zip"
+        },
+        {
+          "source": "CAN_RIGHTS",
+          "field": "发行、获取或权利条件",
+          "locator": "Statistics Canada Open Licence；Acknowledgment of Source；You shall include and maintain",
+          "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        }
+      ]
+    },
+    {
+      "id": "FCP-01",
+      "kind": "FCP",
+      "title": "FoodData Central Standard Reference Legacy Foods",
+      "publisher": "U.S. Department of Agriculture (USDA), Agricultural Research Service",
+      "identity": "FoodData Central SR Legacy 2018-04",
+      "release": "SR Legacy final 2018-04",
+      "object": "食品样品及成分",
+      "unit": "食品描述标识 × 营养素标识",
+      "count": "正式记录条数未复算",
+      "context": "食物营养成分参考值；组合了分析、计算、插补或出版来源。原 SR Legacy 数据字典的每 100 g 可食部口径在既有固定版审查有记录；需要按食品及营养素单位判断。",
+      "formats": "发布文件见获取链接，按发行文档读取",
+      "rights": "FoodData Central 说明来源署名为请求，CC0 适用于其发布数据。",
+      "access": "固定月份 CSV ZIP，公开响应头",
+      "page": "https://fdc.nal.usda.gov/download-datasets/",
+      "download": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "quality": "分母与观测粒度以官方发行说明为准。",
+      "A": {
+        "node": "A14.01.01",
+        "facet": "食品成分及营养组成",
+        "why": "直接数据内容为食品描述与成分/营养素参考值，区别摄入量或个体健康结局。"
+      },
+      "E": {
+        "node": "E04.06.01.01",
+        "facet": "食品成分及营养组成",
+        "why": "发布目的为定量食品营养属性。测量、计算、缺失与插补应作为数据来源/质量属性，不能从成分推疗效。"
+      },
+      "references": [
+        {
+          "source": "SR_RELEASE",
+          "field": "发行、获取或权利条件",
+          "locator": "FoodData_Central_sr_legacy_food_csv_2018-04.zip；April 2018 (CSV)",
+          "url": "https://fdc.nal.usda.gov/download-datasets/"
+        },
+        {
+          "source": "SR_TYPES",
+          "field": "发行、获取或权利条件",
+          "locator": "Final release April 2018；analyses；calculations",
+          "url": "https://fdc.nal.usda.gov/data-documentation/"
+        },
+        {
+          "source": "SR_TERMS",
+          "field": "发行、获取或权利条件",
+          "locator": "CC0 1.0 Universal；No permission is needed for their use",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        },
+        {
+          "source": "SR_CSV_ZIP",
+          "field": "发行、获取或权利条件",
+          "locator": "官方页或明确文件的响应",
+          "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip"
+        }
+      ]
+    },
+    {
+      "id": "FCP-02",
+      "kind": "FCP",
+      "title": "McCance and Widdowson’s Composition of Foods Integrated Dataset (CoFID) 2021",
+      "publisher": "Public Health England, GOV.UK publication archive",
+      "identity": "UK CoFID 2021",
+      "release": "2021 workbook",
+      "object": "食品样品及成分",
+      "unit": "食品 × 已报告的营养成分；文件内精确计量基准尚未在本轮核实",
+      "count": "正式记录条数未复算",
+      "context": "面向英国食品的国家食物营养组成汇编。2021 年版与另列 old foods 工作簿的范围分别管理。无营养干预、膳食调查或疾病结局。",
+      "formats": "发布文件见获取链接，按发行文档读取",
+      "rights": "官方网页页脚标 OGL v3.0 及明示例外。附件自身的特别标记未查，不能将网页默认许可强行指定为文件许可。",
+      "access": "具政府资产标识的 2021 专用工作簿，匿名 HEAD",
+      "page": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+      "download": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+      "quality": "分母与观测粒度以官方发行说明为准。",
+      "A": {
+        "node": "A14.01.01",
+        "facet": "食品成分及营养组成",
+        "why": "独立英国国家食品组成版本发布常见食品营养构成；不足以用于病理、摄入或干预归属。"
+      },
+      "E": {
+        "node": "E04.06.01.01",
+        "facet": "食品成分及营养组成",
+        "why": "直接交付是食品及营养成分的应用参考资源。食品准备状态、食物代码、测量来源和单位应随实际复用核验。"
+      },
+      "references": [
+        {
+          "source": "COFID_RELEASE",
+          "field": "发行、获取或权利条件",
+          "locator": "Public Health England；19 March 2021；Composition of Foods Integrated Dataset；Composition_of_Foods_Integrated_Dataset_2021..xlsx；Open Government Licence v3.0；except where otherwise stated",
+          "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+        },
+        {
+          "source": "COFID_XLSX",
+          "field": "发行、获取或权利条件",
+          "locator": "官方页或明确文件的响应",
+          "url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx"
+        }
+      ]
+    },
+    {
+      "id": "PHE-01",
+      "kind": "PHE",
+      "title": "Plant phenology observations (DP1.10055.001)",
+      "publisher": "National Ecological Observatory Network (NEON)",
+      "identity": "doi:10.48443/p75s-7p48",
+      "release": "RELEASE-2026",
+      "object": "活体植物的发育和繁殖阶段",
+      "unit": "实际观察日 × 植物个体/明确斑块 × 阶段",
+      "count": "2013-08-01 至 2024-12-31",
+      "context": "原位观察的繁殖物候阶段状态和强度。在实际观察日按物候阶段及已定义个体或斑块交付。 本示例归入具名整株观测。斑块范围按实际指向另验。",
+      "formats": "CSV 及元数据",
+      "rights": "DOI 元数据 CC0 1.0，发行页面 CC BY 4.0。渠道声明不同，取得副本时复核。",
+      "access": "固定数据发行可定位；门户响应 200；未访问数据文件。",
+      "page": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026",
+      "download": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026",
+      "quality": "直接的实际观察日阶段状态；首次观察日与推断起始日分开；发行专属缺报编码未核。",
+      "A": {
+        "node": "A05.01.02",
+        "facet": "植物特有发育与繁殖",
+        "why": "自然植物的物候和繁殖发育状态为主要结果。"
+      },
+      "E": {
+        "node": "E01.07.03.02",
+        "facet": "整体植物发育与繁殖生理",
+        "why": "主记录能定位完整植株时，可审查整体植物发育与繁殖生理。聚合斑块若不能分辨整株，另核实际科学对象。"
+      },
+      "references": [
+        {
+          "source": "NEON_DOI",
+          "field": "版本、获取或观察字段",
+          "locator": "DataCite Abstract: per phenophase per individual or patch, for each day observed; Fixed product code and DOI/release fields; Publisher fixed page JSON-LD license",
+          "url": "https://api.datacite.org/dois/10.48443/p75s-7p48"
+        },
+        {
+          "source": "NEON_FIXED_PAGE",
+          "field": "版本、获取或观察字段",
+          "locator": "DataCite Abstract: per phenophase per individual or patch, for each day observed; Fixed product code and DOI/release fields; Publisher fixed page JSON-LD license",
+          "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026"
+        },
+        {
+          "source": "NEON_FIXED_PRODUCT",
+          "field": "版本、获取或观察字段",
+          "locator": "DataCite Abstract: per phenophase per individual or patch, for each day observed; Fixed product code and DOI/release fields; Publisher fixed page JSON-LD license",
+          "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026/products/DP1.10055.001"
+        }
+      ]
+    },
+    {
+      "id": "PHE-02",
+      "kind": "PHE",
+      "title": "Phenology of Woody Species at Harvard Forest since 1990",
+      "publisher": "Harvard Forest / Environmental Data Initiative",
+      "identity": "doi:10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "release": "v37",
+      "object": "活体植物的发育和繁殖阶段",
+      "unit": "实际观察日 × 植物个体/明确斑块 × 阶段",
+      "count": "固定包中抽核春、秋 2 张直接观测表的字段，未计算记录数",
+      "context": "通过 date/doy 与 tree_id 定位的活体木本植物阶段观察，实际记录如整株花芽开放百分比。 只采用 v37 春秋两张直接观察表及已注明观察条件的整株状态。",
+      "formats": "CSV 及元数据",
+      "rights": "CC0 1.0，发布方要求适当注明来源，并请告知计划用途。；DataCite 未单列许可，EDI 包内权限未核。",
+      "access": "发布者 EML 确认 v37，具体自然观察组件如列。Harvard 春季组件 HEAD 302 后 200；端点不带版号，未获取字节或验证同版包的匿名档案访问。",
+      "page": "https://doi.org/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "download": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-hfr.3.37",
+      "quality": "限春季/秋季直接观测表的日期、主体与阶段状态。排除 daily conditions 环境日况，以及平均值和观测之间推算的日期。",
+      "A": {
+        "node": "A05.01.02",
+        "facet": "植物特有发育与繁殖",
+        "why": "自然木本个体的植物特有发育及繁殖物候是直接观测对象。"
+      },
+      "E": {
+        "node": "E01.07.03.02",
+        "facet": "整体植物发育与繁殖生理",
+        "why": "按整株界定的阶段与开放花芽百分比支持整体植物发育与繁殖生理的局部候选。仅器官结构或环境变量另审。"
+      },
+      "references": [
+        {
+          "source": "HARVARD_DOI",
+          "field": "版本、获取或观察字段",
+          "locator": "Harvard EML root packageId knb-lter-hfr.3.37; dataTable entityName hf003-03-spring.csv and hf003-04-fall.csv, attributeList for date/doy/tree_id/fopn/fpst; Harvard publisher citation and License section",
+          "url": "https://api.datacite.org/dois/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91"
+        },
+        {
+          "source": "HARVARD_PUBLISHER",
+          "field": "版本、获取或观察字段",
+          "locator": "Harvard EML root packageId knb-lter-hfr.3.37; dataTable entityName hf003-03-spring.csv and hf003-04-fall.csv, attributeList for date/doy/tree_id/fopn/fpst; Harvard publisher citation and License section",
+          "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003"
+        },
+        {
+          "source": "HARVARD_VERSIONED_EML",
+          "field": "版本、获取或观察字段",
+          "locator": "Harvard EML root packageId knb-lter-hfr.3.37; dataTable entityName hf003-03-spring.csv and hf003-04-fall.csv, attributeList for date/doy/tree_id/fopn/fpst; Harvard publisher citation and License section",
+          "url": "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml"
+        }
+      ]
+    },
+    {
+      "id": "PRO-01",
+      "kind": "PRO",
+      "title": "Arabidopsis proteomic tissue atlas",
+      "publisher": "EMBL-EBI PRIDE / ProteomeXchange",
+      "identity": "PXD013868",
+      "release": "2020-01-10，独立发行以登录号定位",
+      "object": "组织蛋白及相应定量信号",
+      "unit": "组织样本中的蛋白丰度信号，以发布方的标签自由 MS1 强度和论文的 iBAQ 强度标示，未核绝对浓度单位。",
+      "count": "原论文覆盖模式植物 30 类组织。该数字是论文组织范围，所选丰度部件的文件或记录数未逐件核验。",
+      "context": "仅普通组织的定量蛋白丰度。所选部件由论文数据可用性及 Fig. 1f 的 iBAQ 强度定位。保留父发行号，文件级部件名、哈希和独立分发号待证。不得把父发行所有文件认定为此类型。",
+      "formats": "官方归档的质谱与定量结果",
+      "rights": "PRIDE license 字段为 Creative Commons Public Domain (CC0)。记录仅适用于该登记；被引用的其他档案不继承。",
+      "access": "官方 API 可公开读取。论文说明原始质谱和结果文件经 PRIDE 归档。未下载或验证具体部件文件权限。",
+      "page": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868",
+      "download": "https://www.ebi.ac.uk/pride/archive/projects/PXD013868",
+      "quality": "多部件拟南芥研究。论文同时包括广义蛋白谱、翻译后修饰及若干专门情境，部分不同模态由其他档案分发。",
+      "A": {
+        "node": "A02.02.02",
+        "facet": "蛋白质表达与丰度",
+        "why": "主要观察属性是蛋白丰度，植物及组织标签是样本上下文，选定部件不包含修饰位点结果。"
+      },
+      "E": {
+        "node": "E01.03.01.02",
+        "facet": "蛋白质表达与丰度",
+        "why": "主要观察属性是蛋白丰度，植物及组织标签是样本上下文，选定部件不包含修饰位点结果。"
+      },
+      "references": [
+        {
+          "source": "PXD013868-1",
+          "field": "发行、许可或测量范围",
+          "locator": "PRIDE accession、publicationDate、license、quantificationMethods 和 references",
+          "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868"
+        },
+        {
+          "source": "PXD013868-2",
+          "field": "发行、许可或测量范围",
+          "locator": "论文摘要 30 tissues，Fig. 1f iBAQ intensity distribution，Data availability 将 PXD013868 指向质谱结果",
+          "url": "https://www.nature.com/articles/s41586-020-2094-2"
+        }
+      ]
+    },
+    {
+      "id": "PRO-02",
+      "kind": "PRO",
+      "title": "A deep proteome and transcriptome abundance atlas of 29 healthy human tissues",
+      "publisher": "EMBL-EBI PRIDE / ProteomeXchange",
+      "identity": "PXD010154",
+      "release": "2019-07-10，独立发行以登录号定位",
+      "object": "组织蛋白及相应定量信号",
+      "unit": "组织样本 × 蛋白组的质谱 iBAQ 强度；iBAQ 为作者命名的丰度度量，不将其当作摩尔浓度。",
+      "count": "论文为 29 类配对健康人体组织；报告蛋白丰度分析共 15,210 个 protein groups，这不是志愿者数或样本数。",
+      "context": "只取 PRIDE 的健康组织蛋白质丰度证据，原文数据可用性将质谱及结果文件指向该 accession。未读取个人级资料或科学数据。",
+      "formats": "官方归档的质谱与定量结果",
+      "rights": "PRIDE license 字段为 Creative Commons Public Domain (CC0)。具体文件未下载核验。",
+      "access": "官方 PRIDE API 与论文公开存档可访问，载荷可用性和逐文件哈希待证。",
+      "page": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154",
+      "download": "https://www.ebi.ac.uk/pride/archive/projects/PXD010154",
+      "quality": "论文同时报告蛋白丰度和 RNA 表达，作者把转录组数据另存档。",
+      "A": {
+        "node": "A02.02.02",
+        "facet": "蛋白质表达与丰度",
+        "why": "所选蛋白质组数量和信号回答组织样本蛋白表达与丰度，转录组是另一发布部件。"
+      },
+      "E": {
+        "node": "E01.03.01.02",
+        "facet": "蛋白质表达与丰度",
+        "why": "所选蛋白质组数量和信号回答组织样本蛋白表达与丰度，转录组是另一发布部件。"
+      },
+      "references": [
+        {
+          "source": "PXD010154-1",
+          "field": "发行、许可或测量范围",
+          "locator": "PRIDE accession、publicationDate、license、quantificationMethods 和 references",
+          "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154"
+        },
+        {
+          "source": "PXD010154-2",
+          "field": "发行、许可或测量范围",
+          "locator": "论文 Results 的 iBAQ 15,210 protein groups 和 Data availability 的 PXD010154",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/"
+        }
+      ]
+    },
+    {
+      "id": "MTB-01",
+      "kind": "MTB",
+      "title": "Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients",
+      "publisher": "NIH Common Fund National Metabolomics Data Repository / UCSD Metabolomics Workbench；提交机构 Nanjing Medical University",
+      "identity": "ST003895",
+      "release": "2025-07-30，独立发行以登录号定位",
+      "object": "样本及登记代谢物或代谢特征",
+      "unit": "人血浆样本 × 代谢物的 normalized counts。并非绝对浓度、效果量或临床终点。",
+      "count": "登记 24 名代谢健康成年人、480 条样本登记；归档分析摘要列 423 个代谢物。样本数与参与人数分列。",
+      "context": "只选 ST003895 人血浆代谢物剖面。脂质组、其他组学、个人记录和研究过程均未纳入。",
+      "formats": "代谢测量数据",
+      "rights": "官方 summary 登记 CC BY-NC-ND 4.0。公开链接不授权改编或商业再传播，具体用途需按许可与档案条款核对。",
+      "access": "公开真实 study summary 和落地页均 HTTP 200，页面列获取入口，未取个人级记录、原始数据或载荷。",
+      "page": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary",
+      "download": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST003895",
+      "quality": "PR002438 包含餐后多组学研究的不同分析对象。",
+      "A": {
+        "node": "A02.04.02",
+        "facet": "代谢物、脂质与糖类",
+        "why": "选中交付为特定样本中代谢物相对丰度。若按整项研究的餐后生理主旨，可竞争 A04.01.02/E01.07.01.02。"
+      },
+      "E": {
+        "node": "E01.03.02.02",
+        "facet": "代谢物、脂质与糖类",
+        "why": "选中交付为特定样本中代谢物相对丰度。若按整项研究的餐后生理主旨，可竞争 按相应传统学科判定的候选/E01.07.01.02。"
+      },
+      "references": [
+        {
+          "source": "ST003895-1",
+          "field": "发行、许可或测量范围",
+          "locator": "Study summary 的 number_of_samples、release_date、version、revision_no、license",
+          "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary"
+        },
+        {
+          "source": "ST003895-2",
+          "field": "发行、许可或测量范围",
+          "locator": "仓库页面 Analysis 的 423 metabolites 和 normalized counts；Project DOI 指向 PR002438",
+          "url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST003895"
+        },
+        {
+          "source": "ST003895-3",
+          "field": "发行、许可或测量范围",
+          "locator": "PubMed 41825203 正式摘要中的 24 名健康人的对照模块、147 人另一模块；Crossref 署名与项目提交者吻合。",
+          "url": "https://api.datacite.org/dois/10.21228/M8H53D"
+        },
+        {
+          "source": "ST003895-4",
+          "field": "发行、许可或测量范围",
+          "locator": "PubMed 41825203 正式摘要中的 24 名健康人的对照模块、147 人另一模块；Crossref 署名与项目提交者吻合。",
+          "url": "https://api.crossref.org/works/10.1016/j.clnu.2026.106607"
+        },
+        {
+          "source": "ST003895-5",
+          "field": "发行、许可或测量范围",
+          "locator": "PubMed 41825203 正式摘要中的 24 名健康人的对照模块、147 人另一模块；Crossref 署名与项目提交者吻合。",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41825203&retmode=xml"
+        }
+      ]
+    },
+    {
+      "id": "MTB-02",
+      "kind": "MTB",
+      "title": "Pollen metabolomics using Arabidopsis thaliana: Comparison of pollen at mature, hydration and germination stage",
+      "publisher": "NIH Common Fund National Metabolomics Data Repository / UCSD Metabolomics Workbench；提交机构 University of Illinois Urbana-Champaign",
+      "identity": "ST002060",
+      "release": "2022-02-07，独立发行以登录号定位",
+      "object": "样本及登记代谢物或代谢特征",
+      "unit": "花粉样本 × LC-MS 代谢特征。公开元数据未核得丰度是何种归一化尺度。",
+      "count": "普通拟南芥花粉的成熟、水合和萌发三阶段。API 列 72 条样本登记；落地页列 12 subjects，两口径分别保存。",
+      "context": "选定各阶段样本的代谢特征，不取实验条件、记录或载荷。",
+      "formats": "代谢测量数据",
+      "rights": "官方 summary 登记 CC BY-NC-ND 4.0，具体用途按许可与档案条款处理。",
+      "access": "公开 study summary 和落地页 HTTP 200，页面列原始数据与分析下载入口，未取载荷。",
+      "page": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST002060/summary",
+      "download": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002060",
+      "quality": "PR001304 发育阶段的代谢组研究。",
+      "A": {
+        "node": "A02.04.02",
+        "facet": "代谢物、脂质与糖类",
+        "why": "所选部件是代谢特征，不是独立验证的发育事件标签。整个研究的阶段生理可竞争 A05.01.02/E01.07.03.02。"
+      },
+      "E": {
+        "node": "E01.03.02.02",
+        "facet": "代谢物、脂质与糖类",
+        "why": "所选部件是代谢特征，不是独立验证的发育事件标签。整个研究的阶段生理可竞争 按相应传统学科判定的候选/E01.07.03.02。"
+      },
+      "references": [
+        {
+          "source": "ST002060-1",
+          "field": "发行、许可或测量范围",
+          "locator": "Study summary number_of_samples、release_date、version、revision_no、license",
+          "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST002060/summary"
+        },
+        {
+          "source": "ST002060-2",
+          "field": "发行、许可或测量范围",
+          "locator": "落地页 Study Summary、Total Subjects 和 Project DOI，DataCite 项目名 PR001304",
+          "url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002060"
+        },
+        {
+          "source": "ST002060-3",
+          "field": "发行、许可或测量范围",
+          "locator": "正刊 Data Availability Statement 的 ST002060 与 10.21228/M8570V",
+          "url": "https://api.datacite.org/dois/10.21228/M8570V"
+        },
+        {
+          "source": "ST002060-4",
+          "field": "发行、许可或测量范围",
+          "locator": "正刊 Data Availability Statement 的 ST002060 与 10.21228/M8570V",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158543/"
+        }
+      ]
+    },
+    {
+      "id": "MOR-01",
+      "kind": "MOR",
+      "title": "Pheno4D (2020 archive; 2021 paper)",
+      "publisher": "University of Bonn Photogrammetry and Robotics Lab",
+      "identity": "University of Bonn Pheno4D / Pheno4D.zip",
+      "release": "Pheno4D ZIP，源未单列修订，关联论文于 2021 发表",
+      "object": "普通植物的整体及器官形态",
+      "unit": "单株 × 观测日的三维整株点云，标签区分叶、茎等形态部件。派生可用性不等同于所有直接测量值已在本轮核对。",
+      "count": "官方说明 7 株玉米 84 个点云（49 个有标签），7 株番茄 140 个点云（77 个有标签）。论文报约 2.60 亿标注点。",
+      "context": "植物正常形态与生长结构的点云及标注层。机器方法训练、代码、未测量性状和研究实施细节均未读取。",
+      "formats": "2D 图片或 3D 点云及相应区域标注",
+      "rights": "公开 PLOS 论文为 CC BY；Bonn 发行页提供公开 ZIP。未在档案说明查到单独写出的数据载荷许可；不得将文章许可充作 ZIP 再利用许可。",
+      "access": "Bonn ZIP 匿名 HEAD 返回 HTTP 200、application/zip、Content-Length 12686113819、Last-Modified Thu, 29 Oct 2026 11:29:09 GMT。不把服务器更新时间认作新科学版，不取实体载荷。",
+      "page": "https://www.ipb.uni-bonn.de/data/pheno4d/",
+      "download": "https://www.ipb.uni-bonn.de/html/projects/Pheno4D/Pheno4D.zip",
+      "quality": "发行包含形态数据及机器视觉应用说明。选中限定为时间序列中的植物器官形态记录，不当作已经核验的育种或生产性状。",
+      "A": {
+        "node": "A05.01.02",
+        "facet": "植物特有发育与繁殖",
+        "why": "选定内容单位围绕单株随时间的器官形态；若以这些作物的生产性状或计算机视觉评测作为研究主题，另审 A08 或方法学节点。"
+      },
+      "E": {
+        "node": "E01.07.03.02",
+        "facet": "整体植物发育与繁殖生理",
+        "why": "归类对象为发行中可定位的普通植物形态图像或点云与标注。独立评测作为不同交付另判。"
+      },
+      "references": [
+        {
+          "source": "University of Bonn Pheno4D / Pheno4D.zip-1",
+          "field": "发行、许可或测量范围",
+          "locator": "Bonn 数据页 Dataset 的玉米、番茄点云与标签计数以及 Download",
+          "url": "https://www.ipb.uni-bonn.de/data/pheno4d/"
+        },
+        {
+          "source": "University of Bonn Pheno4D / Pheno4D.zip-2",
+          "field": "发行、许可或测量范围",
+          "locator": "PLOS 摘要的约 2.60 亿点与 Data Availability，ZIP HEAD 的大小与时间只作分发回执",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0256340"
+        },
+        {
+          "source": "University of Bonn Pheno4D / Pheno4D.zip-3",
+          "field": "发行、许可或测量范围",
+          "locator": "PLOS 摘要的约 2.60 亿点与 Data Availability，ZIP HEAD 的大小与时间只作分发回执",
+          "url": "https://www.ipb.uni-bonn.de/html/projects/Pheno4D/Pheno4D.zip"
+        }
+      ]
+    },
+    {
+      "id": "MOR-02",
+      "kind": "MOR",
+      "title": "CVPPP 2014 Leaf Segmentation Challenge – annotated rosette image release",
+      "publisher": "International Plant Phenotyping Network (IPPN) / dataset authors and challenge organizers",
+      "identity": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）",
+      "release": "CVPPP 2014 旧发布身份，现分发版次待核",
+      "object": "普通植物的整体及器官形态",
+      "unit": "莲座植株的俯视数字图像和叶片区域人工标注；属于器官形态的图像观察，不把像素标注当作厘米面积。",
+      "count": "旧发布页标示 2014 训练档约 260 MB，未核产业目录中的实际图像数量和当前发送修订。公开概要覆盖拟南芥和烟草；叶片标注与旧测试仅图像组分分开。",
+      "context": "只表示普通植株的图像和叶片区域标注作为形态表型记录。挑战评分、测试标签和其他研究情境不纳入。",
+      "formats": "2D 图片或 3D 点云及相应区域标注",
+      "rights": "IPPN 条款明确限制商业使用和再分发，出版用小型示意摘录有条件例外。没有查到通用开放许可。",
+      "access": "旧的 260 MB 直链在发行页明示不再可用。现行官方领取须填写联系及机构信息的表单，未提交并未验证具体载荷。",
+      "page": "https://www.plant-phenotyping.org/CVPPP2014-dataset",
+      "download": "https://www.plant-phenotyping.org/datasets-download",
+      "quality": "IPPN 综合发布若干挑战及后续更新，按原期的标注训练图像识别，具体当前表单交付是否与旧版完全同一待证。",
+      "A": {
+        "node": "A05.01.02",
+        "facet": "植物特有发育与繁殖",
+        "why": "选定形态内容为单株莲座叶结构的观测图像及标注。完整独立挑战产品可能需要科研评测类别，不把评分当植物表型。"
+      },
+      "E": {
+        "node": "E01.07.03.02",
+        "facet": "整体植物发育与繁殖生理",
+        "why": "归类对象为发行中可定位的普通植物形态图像或点云与标注。独立评测作为不同交付另判。"
+      },
+      "references": [
+        {
+          "source": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-1",
+          "field": "发行、许可或测量范围",
+          "locator": "IPPN 2014 发布页区分原训练图像及标注和测试图像；260MB 与旧链接关闭",
+          "url": "https://www.plant-phenotyping.org/CVPPP2014-dataset"
+        },
+        {
+          "source": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-2",
+          "field": "发行、许可或测量范围",
+          "locator": "IPPN Overview / Terms and Conditions / Download 证实内容、限制和表单路径",
+          "url": "https://www.plant-phenotyping.org/datasets-overview"
+        },
+        {
+          "source": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-3",
+          "field": "发行、许可或测量范围",
+          "locator": "Crossref DOI 10.1016/j.patrec.2015.10.013；原文正式题名 Finely-grained annotated datasets for image-based plant phenotyping",
+          "url": "https://www.plant-phenotyping.org/datasets-download"
+        },
+        {
+          "source": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-4",
+          "field": "发行、许可或测量范围",
+          "locator": "Crossref DOI 10.1016/j.patrec.2015.10.013；原文正式题名 Finely-grained annotated datasets for image-based plant phenotyping",
+          "url": "https://www.plant-phenotyping.org/datasets-terms-and-conditions"
+        },
+        {
+          "source": "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-5",
+          "field": "发行、许可或测量范围",
+          "locator": "Crossref DOI 10.1016/j.patrec.2015.10.013；原文正式题名 Finely-grained annotated datasets for image-based plant phenotyping",
+          "url": "https://api.crossref.org/works/10.1016/j.patrec.2015.10.013"
+        }
+      ]
+    },
+    {
+      "id": "POP-01",
+      "kind": "POP",
+      "title": "NHANES August 2021–August 2023: Blood Pressure – Oscillometric (BPXO_L)",
+      "publisher": "CDC National Center for Health Statistics (NCHS)",
+      "identity": "NHANES 2021–2023 / BPXO_L",
+      "release": "2024-09（组件说明 First Published，仅月）。调查窗 2021-08 至 2023-08；组件说明 Last Revised: NA。",
+      "object": "抽样覆盖的人群与人群健康指标",
+      "unit": "公开横断人群调查的检查参与者；同一参与者有多次收缩压/舒张压（mmHg）与脉搏字段。",
+      "count": "组件 7,801 条；BPXOSY1 首次收缩压观测 7,517 条非缺失、284 条缺失（官方代码簿，不是从数据复算）。",
+      "context": "BPXO_L 单一检查组件及其公开 XPT。仅核官方代码簿及文件入口。",
+      "formats": "按官方版发布的 XPT 或 ZIP",
+      "rights": "CDC 通用权利页说明联邦机构公开材料通常为公共领域并列出例外；未核此 XPT 的独立许可。可公开访问。",
+      "access": "发布目录明确链接 XPT；文件 HEAD 200。未下载 XPT、未核个体记录或文件哈希。",
+      "page": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "download": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt",
+      "quality": "NHANES 全国人群横断调查的公开体检组件；组件说明规定符合条件的参与者年龄为 8 岁及以上。",
+      "A": {
+        "node": "A07.09.01",
+        "facet": "人群疾病分布及流行规律",
+        "why": "A 主判按代表性人群体检支持估计健康分布归人群流行病学"
+      },
+      "E": {
+        "node": "E03.05.01.01",
+        "facet": "人群疾病分布及流行规律",
+        "why": "主判按调查的人群健康主体及抽样背景归人群监测，未把血压组件视为独立基础生理实验。"
+      },
+      "references": [
+        {
+          "source": "NHANES-BPXO",
+          "field": "发行、记录或权利",
+          "locator": "组件页顶部 Data File / First Published；Eligible Sample。；代码簿 BPXOSY1，Count/Cumulative 的非缺失与缺失行。；NHANES Examination Data–2021–2023 中 Blood Pressure–Oscillometric 的 BPXO_L Doc/Data 行。",
+          "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm"
+        },
+        {
+          "source": "NHANES-PUBLIC-INDEX",
+          "field": "发行、记录或权利",
+          "locator": "代码簿 BPXOSY1，Count/Cumulative 的非缺失与缺失行。",
+          "url": "https://wwwn.cdc.gov/nchs/nhanes/Search/DataPage.aspx?Component=Examination&Cycle=2021-2023"
+        },
+        {
+          "source": "CDC-REUSE",
+          "field": "发行、记录或权利",
+          "locator": "NHANES Examination Data–2021–2023 中 Blood Pressure–Oscillometric 的 BPXO_L Doc/Data 行。",
+          "url": "https://www.cdc.gov/other/agencymaterials.html"
+        }
+      ]
+    },
+    {
+      "id": "POP-02",
+      "kind": "POP",
+      "title": "2023 BRFSS Survey Data and Documentation — Combined Landline and Cell Phone Annual Data",
+      "publisher": "CDC National Center for Chronic Disease Prevention and Health Promotion / BRFSS",
+      "identity": "BRFSS 2023 / LLCP2023XPT.zip",
+      "release": "None。2023 年调查，发布页说明 September update，XPT HEAD Last-Modified 为 2024-09-10；发布页 Last Reviewed 为 2025-05-05，未独立核首次发布日期。",
+      "object": "抽样覆盖的人群与人群健康指标",
+      "unit": "一份固定电话或手机调查答卷记录，记录自报行为风险和健康信息；主要是抽样问卷单位。",
+      "count": "发布页的 2023 年合并记录数 433,323。没有核组合文件内的逐行数值或子组实际分母。",
+      "context": "2023 Combined Landline and Cell Phone 年度数据的 SAS Transport 文件。",
+      "formats": "按官方版发布的 XPT 或 ZIP",
+      "rights": "CDC 通用公开重用说明是公共领域默认政策并列有例外；该 ZIP 发布页未见单独许可文本。",
+      "access": "官方年度页链接 ZIP，HEAD 200。页面标示大小与响应头不同，未拉取文件核对；内容哈希和逐行总数未复算。",
+      "page": "https://www.cdc.gov/brfss/annual_data/annual_2023.html",
+      "download": "https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip",
+      "quality": "CDC 与参与辖区公布的年度 Behavioural Risk Factor Surveillance System 调查。",
+      "A": {
+        "node": "A07.09.03",
+        "facet": "环境、行为及职业暴露与健康",
+        "why": "A 主判依据调查明确以人群行为风险和健康有关分布为科学主题"
+      },
+      "E": {
+        "node": "E03.05.02.01",
+        "facet": "环境、行为及职业暴露与健康",
+        "why": "归人群健康中的暴露与结局支线。公开调查中的多种主题不构成专门疾病试验。"
+      },
+      "references": [
+        {
+          "source": "BRFSS-2023",
+          "field": "发行、记录或权利",
+          "locator": "2023 BRFSS Survey Data and Documentation / Combined Landline and Cell Phone State-Level Data，433,323 records。；2023 BRFSS Data (SAS Transport Format) 与 September update 段。",
+          "url": "https://www.cdc.gov/brfss/annual_data/annual_2023.html"
+        },
+        {
+          "source": "CDC-REUSE",
+          "field": "发行、记录或权利",
+          "locator": "2023 BRFSS Data (SAS Transport Format) 与 September update 段。",
+          "url": "https://www.cdc.gov/other/agencymaterials.html"
+        }
+      ]
+    },
+    {
+      "id": "ADR-01",
+      "kind": "ADR",
+      "title": "openFDA Drug Adverse Event Reports: 2024 Q4",
+      "publisher": "U.S. Food and Drug Administration / openFDA",
+      "identity": "openFDA drug/event 2024 Q4 / 28 partitions",
+      "release": "None。报告分区标记 2024 Q4；所核 openFDA drug/event 全量清单 export_date 2026-12-07，manifest meta.last_updated 2026-12-09。回溯导出日期不得当作原季度发布日期。",
+      "object": "公开药物安全个案及不良事件",
+      "unit": "一份报告记录，涵盖所报不良事件、用药错误等。报告条目不等于经证实的独立受害人数、因果关系或发生率分母。",
+      "count": "该发布清单 28 个分片、合计 335,569 记录。给出的精确下载为第 1 分片，清单列为 12,000 记录。",
+      "context": "选 2024 Q4 及其第 1 个可直接核的公开 ZIP 分片；完整季度的文件清单由 download.json 给出。",
+      "formats": "发布方 JSON 或压缩打包文本",
+      "rights": "openFDA 官方 License 页面声明经 openFDA 提供的数据为公共领域、CC0 1.0 dedication，并列出特定第三方内容例外；此处仅引用药品不良事件导出。",
+      "access": "官方 manifest 与产品说明读取 HTTP 200；第 1 个 ZIP 分片 HEAD 200，未下载。",
+      "page": "https://open.fda.gov/apis/drug/event/",
+      "download": "https://download.open.fda.gov/drug/event/2024q4/drug-event-0001-of-0028.json.zip",
+      "quality": "FAERS 来源的 openFDA Drug Adverse Event API 导出。已定位季度范围并可从清单复核子文件。",
+      "A": {
+        "node": "A13.03.02",
+        "facet": "药物毒理与安全性",
+        "why": "A 主判按上市后安全信号报告目的归药物安全，而非处方机制或特定疾病治疗"
+      },
+      "E": {
+        "node": "E03.04.03.02",
+        "facet": "药物毒理与安全性",
+        "why": "主判以临床用药物质安全过程为主，保留药物安全层。"
+      },
+      "references": [
+        {
+          "source": "FDA-OPENFDA-EVENT-DOC",
+          "field": "发行、记录或权利",
+          "locator": "openFDA Drug Adverse Event API / Overview 与 limitations。；download.json results.drug.event.partitions：筛选 /2024q4/，累加 records；export_date。；openFDA License / Creative Commons CC0 1.0 Universal dedication。",
+          "url": "https://open.fda.gov/apis/drug/event/"
+        },
+        {
+          "source": "FDA-OPENFDA-MANIFEST",
+          "field": "发行、记录或权利",
+          "locator": "download.json results.drug.event.partitions：筛选 /2024q4/，累加 records；export_date。",
+          "url": "https://api.fda.gov/download.json"
+        },
+        {
+          "source": "FDA-OPENFDA-LICENSE",
+          "field": "发行、记录或权利",
+          "locator": "openFDA License / Creative Commons CC0 1.0 Universal dedication。",
+          "url": "https://open.fda.gov/license/"
+        }
+      ]
+    },
+    {
+      "id": "ADR-02",
+      "kind": "ADR",
+      "title": "Canada Vigilance Adverse Reaction Online Database — Data Extract",
+      "publisher": "Health Canada / Canada Vigilance Program",
+      "identity": "Health Canada extract through 2026-08-31; Open Government collection 9cbaef00-b52c-4a70-9fed-d9aa8263ab74",
+      "release": "None。官网生产者下载发布说明为月度更新，当前覆盖 1965 至 2026-08-31；该不是下载页发布日期。",
+      "object": "公开药物安全个案及不良事件",
+      "unit": "一份疑似不良反应报告及其关联记录；原发布者将层级分开，不能按关联表行数统计独立案例。",
+      "count": "正式下载页说明覆盖 1965 至 2026-08-31、以压缩 ASCII 文本文件发布。未见该快照记录数，不估算。",
+      "context": "Health Canada 官网当前月度提取 ZIP，独立记录开放政府目录登记和当前直链。",
+      "formats": "发布方 JSON 或压缩打包文本",
+      "rights": "Open Government Canada 同名数据目录标注 Open Government Licence – Canada；当前生产者下载未单独绑定许可证或散列。使用同时遵循发布者资料解释与隐私告示。",
+      "access": "Health Canada 当前发布者直链 HEAD 200；Open Government 登记的另一资源传输路径 HEAD 被访问层阻断，未判定两文件相同。无压缩包下载。",
+      "page": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html",
+      "download": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/dhp-mps/alt_formats/zip/medeff/databasdon/extract_extrait.zip",
+      "quality": "加拿大上市健康产品的疑似不良反应报告及相关字段；公开数据提供药物警戒信息。",
+      "A": {
+        "node": "A13.03.02",
+        "facet": "药物毒理与安全性",
+        "why": "A 按上市后药品与健康产品警戒媒体的安全目的归药物安全"
+      },
+      "E": {
+        "node": "E03.04.03.02",
+        "facet": "药物毒理与安全性",
+        "why": "按治疗物质的上市后安全证据归安全性子类，不把疑似报告作为因果或临床诊断。"
+      },
+      "references": [
+        {
+          "source": "CANADA-PUBLISHED-EXTRACT",
+          "field": "发行、记录或权利",
+          "locator": "Health Canada Data extracts / monthly basis 与 1965 to 2026-08-31；ZIP Version。；Terms of use / interpretation of data：suspected reports、causal 或 incidence 局限。；Open Government package_show result.id 与 license_title。",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html"
+        },
+        {
+          "source": "CANADA-ALT-EXTRACT",
+          "field": "发行、记录或权利",
+          "locator": "Terms of use / interpretation of data：suspected reports、causal 或 incidence 局限。",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/medeffect-canada-caveat-privacy-statement-interpretation-data-search-canada-vigilance-adverse-reaction-online-database.html"
+        },
+        {
+          "source": "CANADA-REGISTRY-EXACT",
+          "field": "发行、记录或权利",
+          "locator": "Open Government package_show result.id 与 license_title。",
+          "url": "https://open.canada.ca/data/api/3/action/package_show?id=9cbaef00-b52c-4a70-9fed-d9aa8263ab74"
+        }
+      ]
+    },
+    {
+      "id": "CTR-01",
+      "kind": "CTR",
+      "title": "The LIFE Study – Lifestyle Interventions and Independence for Elders",
+      "publisher": "ClinicalTrials.gov / U.S. National Library of Medicine，登记结果由 University of Florida 提交",
+      "identity": "NCT01072500",
+      "release": "2016-04-18。Results First Posted: ESTIMATED；最近记录更新 2018-05-07（ACTUAL）。",
+      "object": "临床登记研究的汇总干预结果",
+      "unit": "随机试验的参加者聚合结局。主要结局 Major Mobility Disability, Defined as Incapacity to Walk 400 Meters，官方单位 participants；观察范围 Median 2.7 years/Average 2.6 years。",
+      "count": "实际纳入 1,635 人；主要终点评价分母按组为 818 与 817 人。未取得个体级分组记录。",
+      "context": "已发布主要结局为活动能力障碍发生情况的试验组别聚合结果。",
+      "formats": "ClinicalTrials.gov API JSON",
+      "rights": "公开注册记录和官方 API JSON 可读；本轮未确认登记内容的独立再分发许可证。",
+      "access": "官方 API GET 200，hasResults=true 且实际 resultsSection 有主要结局单位和分母；同一 JSON HEAD 200。未获取个体数据或协议文件。",
+      "page": "https://clinicaltrials.gov/study/NCT01072500?tab=results",
+      "download": "https://clinicaltrials.gov/api/v2/studies/NCT01072500",
+      "quality": "公开注册结果中的临床研究聚合数据。研究注册时窗 2010-02 至 2014-12。",
+      "A": {
+        "node": "A07.09.04",
+        "facet": "预防医学与公共卫生干预",
+        "why": "A 以防止老年活动能力障碍的研究目标归预防医学。E 以人群风险预防及健康干预的功能结局归人群健康分支；试验招募对象不是住院康复数据库。"
+      },
+      "E": {
+        "node": "E03.05.02.02",
+        "facet": "预防医学与公共卫生干预",
+        "why": "A 以防止老年活动能力障碍的研究目标归预防医学。E 以人群风险预防及健康干预的功能结局归人群健康分支；试验招募对象不是住院康复数据库。"
+      },
+      "references": [
+        {
+          "source": "CTG-LIFE",
+          "field": "发行、记录或权利",
+          "locator": "protocolSection.designModule.enrollmentInfo / ACTUAL；protocolSection.statusModule.resultsFirstPostDateStruct。；resultsSection.outcomeMeasuresModule.outcomeMeasures 中 type=PRIMARY 的 unitOfMeasure、timeFrame、denoms。",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01072500"
+        }
+      ]
+    },
+    {
+      "id": "CTR-02",
+      "kind": "CTR",
+      "title": "Look AHEAD: Action for Health in Diabetes",
+      "publisher": "ClinicalTrials.gov / U.S. National Library of Medicine，登记结果由 Wake Forest University Health Sciences 提交",
+      "identity": "NCT00017953",
+      "release": "2023-08-02。Results First Posted: ACTUAL；最近记录更新 2023-08-02（ACTUAL）。",
+      "object": "临床登记研究的汇总干预结果",
+      "unit": "随机试验的参加者聚合结局。主要结局 First Occurrence of a Severe Cardiovascular Event，官方单位 Participants；观察范围 up to 11 years。",
+      "count": "实际纳入 5,145 人；主要终点评价分母按组为 2570 与 2575 人。未取得个体级分组记录。",
+      "context": "已发布主要结局为严重心血管事件的试验组别聚合结果。",
+      "formats": "ClinicalTrials.gov API JSON",
+      "rights": "公开注册记录和官方 API JSON 可读；本轮未确认登记内容的独立再分发许可证。",
+      "access": "官方 API GET 200，hasResults=true 且实际 resultsSection 有主要结局单位和分母；同一 JSON HEAD 200。未获取个体数据或协议文件。",
+      "page": "https://clinicaltrials.gov/study/NCT00017953?tab=results",
+      "download": "https://clinicaltrials.gov/api/v2/studies/NCT00017953",
+      "quality": "公开注册结果中的临床研究聚合数据。研究注册时窗 2001-06 至 2020-06-30。",
+      "A": {
+        "node": "A07.04.01",
+        "facet": "心血管疾病",
+        "why": "A 以首要结局的心血管疾病主题专类"
+      },
+      "E": {
+        "node": "E03.02.01.01",
+        "facet": "心血管疾病",
+        "why": "以慢病临床实际结局在同主题独立归属。糖尿病是研究人群背景，可供关联检索，不因生活方式介入将整个记录归药物科学。"
+      },
+      "references": [
+        {
+          "source": "CTG-LOOK-AHEAD",
+          "field": "发行、记录或权利",
+          "locator": "protocolSection.designModule.enrollmentInfo / ACTUAL；protocolSection.statusModule.resultsFirstPostDateStruct。；resultsSection.outcomeMeasuresModule.outcomeMeasures 中 type=PRIMARY 的 unitOfMeasure、timeFrame、denoms。",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00017953"
+        }
+      ]
+    },
+    {
+      "id": "BMT-01",
+      "kind": "BMT",
+      "title": "窄直径牙种植体–基台组件的配合与断裂强度",
+      "publisher": "Ruschel 等，SciELO Figshare 发布",
+      "identity": "doi:10.6084/m9.figshare.14304784.v1",
+      "release": "v1，2021-03-25",
+      "object": "牙种植体与基台组件、金属冠配合",
+      "unit": "器件组 × 配合或断裂力学指标",
+      "count": "研究说明 64 件组件，分 4 组；发布包括 4 张 XLS 和 4 个图文件",
+      "context": "组件界面配合与断裂性能，比较组见发布说明",
+      "formats": "XLS 及 PNG/JPG 图",
+      "rights": "CC BY 4.0",
+      "access": "固定发行提供具名文件链接，以发布文件清单为准",
+      "page": "https://scielo.figshare.com/articles/dataset/Internal_and_Marginal_Fit_and_Fracture_Strength_of_Narrow_Diameter_Dental_Implant-Abutment_Assembly/14304784/1",
+      "download": "https://ndownloader.figshare.com/files/27207964",
+      "quality": "样例获取链接定位 Table_1.xls；仍可从项目页获取同版其他表，研究总数不等于所有表的行数。",
+      "A": {
+        "node": "A09.04.03",
+        "facet": "生物材料与界面 / 牙科器件",
+        "why": "公开资料的主要交付为器件界面及性能。"
+      },
+      "E": {
+        "node": "E05.03.02",
+        "facet": "生物材料与界面 / 工程性能",
+        "why": "人体牙科用途和材料/器件性能问题同时明确。"
+      },
+      "references": [
+        {
+          "source": "implant_fig",
+          "field": "版本、观测对象、许可与文件",
+          "locator": "Figshare API description、published_date、version、license、files",
+          "url": "https://api.figshare.com/v2/articles/14304784/versions/1"
+        }
+      ]
+    },
+    {
+      "id": "BMT-02",
+      "kind": "BMT",
+      "title": "牙科复合材料的机械性能比较",
+      "publisher": "Domarecka 等，Zenodo 发布",
+      "identity": "doi:10.5281/zenodo.5569184",
+      "release": "2021-10-17 固定发行",
+      "object": "牙科修复用复合材料",
+      "unit": "具名材料/样片 × 力学参数与测量状态",
+      "count": "发布研究涉及 9 种材料，档案列 6 张量化工作簿及 1 份说明",
+      "context": "弯曲强度、弹性模量、拉伸强度、硬度或收缩应力",
+      "formats": "XLSX 和 TXT",
+      "rights": "CC BY 4.0",
+      "access": "固定发行提供公开工作簿",
+      "page": "https://zenodo.org/records/5569184",
+      "download": "https://zenodo.org/api/records/5569184/files/Flexural%20strength%20%28FS%29.xlsx/content",
+      "quality": "获取示例为弯曲强度分量，材料数量来自编制者摘要，文件行数未复算。",
+      "A": {
+        "node": "A09.04.03",
+        "facet": "生物材料 / 牙科力学性能",
+        "why": "针对齿科修复材料的性能采集。"
+      },
+      "E": {
+        "node": "E05.03.02",
+        "facet": "工程化材料 / 医用材料性能",
+        "why": "共同交付是已设计临床用途材料的性能比较。"
+      },
+      "references": [
+        {
+          "source": "composite_zen",
+          "field": "指标、规模、许可与文件",
+          "locator": "metadata.description、publication_date、license；files 中的量化 XLSX",
+          "url": "https://zenodo.org/api/records/5569184"
+        }
+      ]
+    },
+    {
+      "id": "BCH-01",
+      "kind": "BCH",
+      "title": "Medical Segmentation Decathlon",
+      "publisher": "Registry of Open Data on AWS；挑战原作者团队",
+      "identity": "doi:10.60489/roda.926z9l",
+      "release": "AWS 登记 1.0；2020 年登记",
+      "object": "用独立任务定义组织的多种医学体影像",
+      "unit": "三维影像及其任务定义与分割参考标签",
+      "count": "发布论文报告 2,633 组图像、10 个分割任务",
+      "context": "基准统一组织多个任务和训练/测试角色，既有影像可另按科学内容编目。",
+      "formats": "任务包 TAR 内分发影像及标注",
+      "rights": "AWS 版面显示 CC-BY-SA 4.0，链接指 CC BY 4.0；使用时待确认适用权利。",
+      "access": "官方 S3 公开桶，指定任务包 HEAD 200",
+      "page": "https://registry.opendata.aws/msd/",
+      "download": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task09_Spleen.tar",
+      "quality": "下载链接指向 Task09 示例任务，完整任务列表见官方注册桶。",
+      "A": {
+        "node": "A10.04.02",
+        "facet": "医学影像分割方法评测",
+        "why": "当编目对象为十项独立分割任务组成的评测发行时，主对象为模型评测。底层影像临床主题可供发现，单独发行另判。"
+      },
+      "E": {
+        "node": "E06.03.01.02",
+        "facet": "独立方法学基准",
+        "why": "当编目对象为十项独立分割任务组成的评测发行时，主对象为模型评测。底层影像临床主题可供发现，单独发行另判。"
+      },
+      "references": [
+        {
+          "source": "msd_registration",
+          "field": "基准身份、任务、规模或取数",
+          "locator": "DataCite version=1.0; publicationYear",
+          "url": "https://api.datacite.org/dois/10.60489/roda.926z9l"
+        },
+        {
+          "source": "msd_publisher",
+          "field": "基准身份、任务、规模或取数",
+          "locator": "License 显示名及href、Public bucket us-west-2",
+          "url": "https://registry.opendata.aws/msd/"
+        },
+        {
+          "source": "msd_paper",
+          "field": "基准身份、任务、规模或取数",
+          "locator": "The Medical Segmentation Decathlon, abstract and Data availability",
+          "url": "https://www.nature.com/articles/s41467-022-30695-9"
+        },
+        {
+          "source": "msd_example",
+          "field": "基准身份、任务、规模或取数",
+          "locator": "HEAD Content-Length",
+          "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task09_Spleen.tar"
+        }
+      ]
+    },
+    {
+      "id": "BCH-02",
+      "kind": "BCH",
+      "title": "MedMNIST+ 生物医学影像分类基准",
+      "publisher": "MedMNIST 项目组，Zenodo 分发",
+      "identity": "doi:10.5281/zenodo.10519652",
+      "release": "3.0，2024-01-16",
+      "object": "2D 与 3D 医学影像分类任务",
+      "unit": "带分类标签和发布划分的标准化影像样本，按任务分包",
+      "count": "12 种 2D 和 6 种 3D 子数据集，发布方报告约 70.8 万 2D 和 1 万 3D 图像",
+      "context": "多尺寸发布；原始成像资料和标准化基准版本可分开回查",
+      "formats": "NumPy NPZ",
+      "rights": "CC BY 4.0；发布方把 DermaMNIST 单列为 CC BY-NC 4.0。",
+      "access": "Zenodo 固定版提供分任务和分尺寸文件",
+      "page": "https://zenodo.org/records/10519652",
+      "download": "https://zenodo.org/api/records/10519652/files/retinamnist.npz/content",
+      "quality": "获取链接例为 RetinaMNIST；不同尺寸是同源影像的标准化表示，规模按项目描述登记。",
+      "A": {
+        "node": "A10.04.02",
+        "facet": "生物医学影像分类评测",
+        "why": "独立基准有任务与参考分类标签。"
+      },
+      "E": {
+        "node": "E06.03.01.02",
+        "facet": "独立研究方法评测",
+        "why": "交付对象是标准化任务、样本标签和划分，供比较模型。"
+      },
+      "references": [
+        {
+          "source": "medmnist-release",
+          "field": "固定版本、样本范围、许可与获取",
+          "locator": "Zenodo metadata.version、description 中的 Abstract/License/Changelog、files",
+          "url": "https://zenodo.org/api/records/10519652"
+        },
+        {
+          "source": "medmnist-site",
+          "field": "任务定义",
+          "locator": "官方项目页面包含任务和发布说明",
+          "url": "https://medmnist.com/"
+        }
+      ]
+    },
+    {
+      "id": "SIM-01",
+      "kind": "SIM",
+      "title": "MODIS/Terra Net Primary Production Gap-Filled Yearly L4 Global 500m SIN Grid",
+      "publisher": "NASA LP DAAC",
+      "identity": "doi:10.5067/MODIS/MOD17A3HGF.061",
+      "release": "V061，目录登记年 2021",
+      "object": "生态生产力、碳或水分过程的计算输出",
+      "unit": "年尺度、标称500米格网生产力估计单元；遥感驱动的估计结果，原始影像和独立评测不随之归同一范围。",
+      "count": "按年、500 m 名义格网，未计算发行瓦片总量",
+      "context": "主要结果描述生态系统生产力，算法估计的角色独立于直接生态观测。",
+      "formats": "格网发行目录（NASA）",
+      "rights": "已核 Earthdata/CMR 特定发行目录，文件访问按 Earthdata 条件执行；发行专属许可待核。",
+      "access": "已核 Earthdata/CMR 特定发行目录，文件访问按 Earthdata 条件执行；发行专属许可待核。",
+      "page": "https://doi.org/10.5067/MODIS/MOD17A3HGF.061",
+      "download": "https://search.earthdata.nasa.gov/search/granules?p=C2565791034-LPCLOUD",
+      "quality": "保留观测、估算、情景和独立评测的证据角色。",
+      "A": {
+        "node": "A06.04.01",
+        "facet": "生态系统过程",
+        "why": "主要结果描述生态系统生产力，算法估计的角色独立于直接生态观测。"
+      },
+      "E": {
+        "node": "E02.03.01.01",
+        "facet": "生态系统过程",
+        "why": "主要结果描述生态系统生产力，算法估计的角色独立于直接生态观测。"
+      },
+      "references": [
+        {
+          "source": "modis_registration",
+          "field": "固定发行、变量范围和文件",
+          "locator": "正式 DOI、标题和发布年",
+          "url": "https://api.datacite.org/dois/10.5067/modis/mod17a3hgf.061"
+        },
+        {
+          "source": "modis_cmr",
+          "field": "固定发行、变量范围和文件",
+          "locator": "唯一目标 collection id C2565791034-LPCLOUD、version_id=061、格网摘要",
+          "url": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=MOD17A3HGF&version=061"
+        }
+      ]
+    },
+    {
+      "id": "SIM-02",
+      "kind": "SIM",
+      "title": "ORCHIDEE-MICT terrestrial biosphere model output variables",
+      "publisher": "Dryad；ORCHIDEE-MICT研究作者团队",
+      "identity": "doi:10.5061/dryad.p2ngf1vtq",
+      "release": "v3，2022-09-21",
+      "object": "生态生产力、碳或水分过程的计算输出",
+      "unit": "两组模型情景的陆地生态模拟输出，包括土壤水分和净生物群区生产力。细粒度空间、时间单位和每一变量单位未核。",
+      "count": "2 个 NetCDF 输出文件，另有说明文件",
+      "context": "发布对象是生态碳与水相关的模型输出；与原始验证观测和通用模型评测工具分别处理。与 NASA 生产力估计发布者、数据实体及产出方式独立。",
+      "formats": "NetCDF、TXT",
+      "rights": "公开 Dryad v3 固定版本文件清单；登记 CC0 1.0。",
+      "access": "公开 Dryad v3 固定版本文件清单；登记 CC0 1.0。",
+      "page": "https://doi.org/10.5061/dryad.p2ngf1vtq",
+      "download": "https://datadryad.org/api/v2/versions/197429/files",
+      "quality": "保留观测、估算、情景和独立评测的证据角色。",
+      "A": {
+        "node": "A06.04.01",
+        "facet": "生态系统过程",
+        "why": "发布对象是生态碳与水相关的模型输出；与原始验证观测和通用模型评测工具分别处理。与 NASA 生产力估计发布者、数据实体及产出方式独立。"
+      },
+      "E": {
+        "node": "E02.03.01.01",
+        "facet": "生态系统过程",
+        "why": "发布对象是生态碳与水相关的模型输出；与原始验证观测和通用模型评测工具分别处理。与 NASA 生产力估计发布者、数据实体及产出方式独立。"
+      },
+      "references": [
+        {
+          "source": "orch_release",
+          "field": "固定发行、变量范围和文件",
+          "locator": "identifier、CC0、stash:version 197429",
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.p2ngf1vtq"
+        },
+        {
+          "source": "orch_fixed",
+          "field": "固定发行、变量范围和文件",
+          "locator": "curationStatus Published, versionNumber 3, publicationDate, model output abstract",
+          "url": "https://datadryad.org/api/v2/versions/197429"
+        },
+        {
+          "source": "orch_manifest",
+          "field": "固定发行、变量范围和文件",
+          "locator": "仅文件级元数据；具体访问状态见回执",
+          "url": "https://datadryad.org/api/v2/versions/197429/files"
+        }
+      ]
+    },
+    {
+      "id": "TAX-01",
+      "kind": "TAX",
+      "title": "World Flora Online Plant List June 2026",
+      "publisher": "The World Flora Online Consortium；Zenodo 归档",
+      "identity": "doi:10.5281/zenodo.20782718",
+      "release": "2026-06，2026-06-21",
+      "object": "植物分类单元和科学名",
+      "unit": "植物科学名、分类单元及接受、异名和层级关系；名录主体不同于现场物种发生记录。",
+      "count": "1 套名录 ZIP，正式条目数未取件复算",
+      "context": "植物物种和名称接受关系",
+      "formats": "ZIP 名录",
+      "rights": "CC0 1.0，Zenodo 记录标 open。条目和原 ZIP 未读取。",
+      "access": "固定档案接口 HEAD 200",
+      "page": "https://zenodo.org/records/20782718",
+      "download": "https://zenodo.org/api/records/20782718/files/wfo_plantlist_2026-06.zip/content",
+      "quality": "区分名称、异名和分类单元；ZIP 未下载。",
+      "A": {
+        "node": "A06.01.01",
+        "facet": "物种鉴定与分类",
+        "why": "按分类学名称与接受状态归到物种分类科学主题，不以地理出现为主。"
+      },
+      "E": {
+        "node": "E02.01.01.01",
+        "facet": "物种鉴定与分类",
+        "why": "核心交付为分类名录和名称关系，属于分类/系统学，出现观测与演化机制研究另立对象。"
+      },
+      "references": [
+        {
+          "source": "TAX_WFO_DATACITE",
+          "field": "发行、权利、文件和名称范围",
+          "locator": "DataCite 版本与 Rights、Zenodo 文件名及发布方、ZIP 响应",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.20782718"
+        },
+        {
+          "source": "TAX_WFO_ZENODO",
+          "field": "发行、权利、文件和名称范围",
+          "locator": "DataCite 版本与 Rights、Zenodo 文件名及发布方、ZIP 响应",
+          "url": "https://zenodo.org/api/records/20782718"
+        },
+        {
+          "source": "TAX_WFO_ARCHIVE",
+          "field": "发行、权利、文件和名称范围",
+          "locator": "DataCite 版本与 Rights、Zenodo 文件名及发布方、ZIP 响应",
+          "url": "https://zenodo.org/api/records/20782718/files/wfo_plantlist_2026-06.zip/content"
+        }
+      ]
+    },
+    {
+      "id": "TAX-02",
+      "kind": "TAX",
+      "title": "GBIF Backbone Taxonomy 2023-08-28",
+      "publisher": "GBIF Secretariat",
+      "identity": "doi:10.15468/39omei（固定归档 2023-08-28）",
+      "release": "2023-08-28 固定存档",
+      "object": "多界科学名与分类单元",
+      "unit": "合成分类骨架中的学名条目及层级和名称链接",
+      "count": "档案 ZIP 响应头 971,465,842 B；不将文件大小或来源名称计数当作独立物种数。",
+      "context": "分类汇编整合多个目录，不是物种发生发布",
+      "formats": "Darwin Core Archive ZIP",
+      "rights": "目录元数据登记 CC BY 4.0。",
+      "access": "使用归档日期目录下的固定 ZIP，响应头 200。",
+      "page": "https://doi.org/10.15468/39omei",
+      "download": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/backbone.zip",
+      "quality": "引用源数据可能交叠，采用不同编制范围的发布作结构示例。",
+      "A": {
+        "node": "A06.01.01",
+        "facet": "分类学 / 多界名录",
+        "why": "条目描述科学名及分类地位，归物种鉴定与分类。"
+      },
+      "E": {
+        "node": "E02.01.01.01",
+        "facet": "生命分类 / 多分类群",
+        "why": "直接科学交付为分类骨架及名称归并。"
+      },
+      "references": [
+        {
+          "source": "gbif-tax-metadata",
+          "field": "身份、发布、权利与分类范围",
+          "locator": "GBIF API title、pubDate、license、description",
+          "url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+        },
+        {
+          "source": "gbif-tax-archive",
+          "field": "固定发行目录",
+          "locator": "2023-08-28 目录 backbone.zip",
+          "url": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/"
+        },
+        {
+          "source": "gbif-tax-zip",
+          "field": "固定获取",
+          "locator": "ZIP HEAD 状态及文件规模头部",
+          "url": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/backbone.zip"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "uberon-ols": {
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:52+00:00",
+      "sha256": "fd52c4646ea2e17e072ccbb959c9023692dfbfb29bc298fbdcc8fb183111c5be",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "uberon-obo": {
+      "url": "https://obofoundry.org/ontology/uberon.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:24+00:00",
+      "sha256": "ea1c454aa5745de9bddc7795a0fdf2723ad21854bfbe697adfecb841c4de0f94",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "uberon-fixed": {
+      "url": "https://purl.obolibrary.org/obo/uberon/releases/2026-11-05/uberon.owl",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:24+00:00",
+      "sha256": "e48e9e6516451be67a46efa156a39e5980d6b651fdcfc92b8de072b698e61600",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "po-ols": {
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/po",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:52+00:00",
+      "sha256": "1c6d658b4b18877e23b41e3bb97e5211d2315bb852e1a99c630742334d76d7d6",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "po-obo": {
+      "url": "https://obofoundry.org/ontology/po.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:24+00:00",
+      "sha256": "672ded123dbedc17ecbdcb9132f7c31ebd11b54cce58d4a3c47d9becf4efc2fe",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "po-fixed": {
+      "url": "https://purl.obolibrary.org/obo/po/releases/2026-01-09/po.owl",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:24+00:00",
+      "sha256": "a066a2091b96dc6c960683a67936ccda4926afd96e4edb22df9e30feec16e9e0",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NASS_ISSUE": {
+      "url": "https://esmis.nal.usda.gov/publication/crop-production-annual-summary/2025-01-10",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "9edd00f9338107b1956837edaac09653e136a44e1d27516944f6b1cad8d3cc74",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NASS_AGENCY": {
+      "url": "https://www.nass.usda.gov/newsroom/archive/2025/01-10-2025",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "589dfd45117fd3b43569bb159d1b1fb563fb95360a812c9d91965363d1d736ae",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NASS_ZIP": {
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/4j03ft278/cropan25.zip",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NASS_STATUTE": {
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec105.htm",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "d6a40d40a34d6fc8409318de58f0aa860fb37e3a9454221b26853c45bea18855",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CAN_TABLE": {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "39e5343378a986e60be333e95dc438b342373b4e982b796030e224ea14da412e",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CAN_ZIP": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/32100359-eng.zip",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CAN_RIGHTS": {
+      "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:01:49+00:00",
+      "sha256": "7ddcdf976cb2dfc2795a1e5590778f32a5c0dd64f4213523849683db9feb8bcf",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "SR_RELEASE": {
+      "url": "https://fdc.nal.usda.gov/download-datasets/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "b1ebc882b23f9b741daf1b228e4cfecd2952ffb74a80ec38fbca5bf2bc95dc3d",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "SR_TYPES": {
+      "url": "https://fdc.nal.usda.gov/data-documentation/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "2b91a4025353832896e30d017e8c9ae5ec098fa359b0ea7e8af409cca44f0ee2",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "SR_TERMS": {
+      "url": "https://fdc.nal.usda.gov/api-guide/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "5f6af3026d24e49fc977ee7af5bfc2662594f8f6330987537539e7cb5ad5be94",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "SR_CSV_ZIP": {
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "COFID_RELEASE": {
+      "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:25+00:00",
+      "sha256": "053635110e717152b8a0ea03134fdc754bba9c6dc410c58060d2bba52978b488",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "COFID_XLSX": {
+      "url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:26+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NEON_DOI": {
+      "url": "https://api.datacite.org/dois/10.48443/p75s-7p48",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "8d616f2e087ffb08c8e82eeaf2498ce8b2c1cf02d49d87bfc9a5b22107c6aa1f",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NEON_FIXED_PAGE": {
+      "url": "https://data.neonscience.org/data-products/DP1.10055.001/RELEASE-2026",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "0427b76874e89e6d6d7c2bf6f1a40d06883b485846b59fe9962204a63612a57c",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NEON_FIXED_PRODUCT": {
+      "url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026/products/DP1.10055.001",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "b87ec39e3a5fecd611fe2e91b616401117765ac38b0fa95208c7493875f5c09e",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "HARVARD_DOI": {
+      "url": "https://api.datacite.org/dois/10.6073/pasta/bc5d2c15df4fa81aeadcd59ed7580c91",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "255c16c44080fa57e30d973e89ef3a12cb2b91e3dc77f0137b277d3c0fc17666",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "HARVARD_PUBLISHER": {
+      "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf003",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "597d1d2138923fa1f006e3674ff364752a13eee5987d592ebd14f86f8ac804fd",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "HARVARD_VERSIONED_EML": {
+      "url": "https://harvardforest1.fas.harvard.edu/data/eml/hf003.xml",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:29+00:00",
+      "sha256": "f30bbf4dcd364b6e746291f85dba15632dcd4d6f812df9d3c6f67cf28196a87f",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "PXD013868-1": {
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD013868",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:15+00:00",
+      "sha256": "61d619b8707bf400c7a36f3b719d46f26998ea423a300fb05b227757ea155318",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "PXD013868-2": {
+      "url": "https://www.nature.com/articles/s41586-020-2094-2",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:44+00:00",
+      "sha256": "69f1732fa347e7a7379da470967c4cffcbae5a9942265c319fa4fd7c89eeec9b",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "PXD010154-1": {
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010154",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:57:01+00:00",
+      "sha256": "17ed478fa64d44e9f6598d9376b04bb5ccd981753f653557405c8c3c4fa76f2d",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "PXD010154-2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379049/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:59+00:00",
+      "sha256": "db85855d05b55a6fbf62dc6204d555fae26a56d9b406cbc8c699ef6d129be67e",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST003895-1": {
+      "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST003895/summary",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:37+00:00",
+      "sha256": "d3f6af4e1be615b22716b3c1fd88c88f8dea898b1531e04240f80dd691369f8c",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST003895-2": {
+      "url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST003895",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:37+00:00",
+      "sha256": "32398d7b959516a1c4f2c5010b934cd1f453b158673a37b1200fb6b6d5f5980a",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST003895-3": {
+      "url": "https://api.datacite.org/dois/10.21228/M8H53D",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:00:31+00:00",
+      "sha256": "23905a23ebb6283d7d50b05b4b4ebf13616276785262cbf3be20fce73957d4da",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST003895-4": {
+      "url": "https://api.crossref.org/works/10.1016/j.clnu.2026.106607",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:36+00:00",
+      "sha256": "f67fc69b597b917d648bb295d3aaa3d16e6a18f72c895872e8079cf2670e2ef9",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST003895-5": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41825203&retmode=xml",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:53+00:00",
+      "sha256": "7b2c9e04e132f560fc54d71631de4890bb5963a2e41c46dab06faa5e4b4f982f",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST002060-1": {
+      "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST002060/summary",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:01+00:00",
+      "sha256": "862be8ae665013b10f92741d9d52ad180ff817f0f44006259bb1cc2089e87449",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST002060-2": {
+      "url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002060",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:38+00:00",
+      "sha256": "b5a6391dddd3d96231cb0301056b9fc84e70e80be92b822459f71bc517ae7efb",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST002060-3": {
+      "url": "https://api.datacite.org/dois/10.21228/M8570V",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:00:31+00:00",
+      "sha256": "0640b0089fbd621d508eeb430da01557ded48daf11773e73d019a00be8989d2b",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "ST002060-4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158543/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:53+00:00",
+      "sha256": "08ffdecd130edd81b3cb19ec1c72d33eab330a2e4bee5f94b84760964e3f6b09",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "University of Bonn Pheno4D / Pheno4D.zip-1": {
+      "url": "https://www.ipb.uni-bonn.de/data/pheno4d/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:39+00:00",
+      "sha256": "f8242df37c6929e432570b7650c0f3447fb184ed7e9f684690c43c2db6440998",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "University of Bonn Pheno4D / Pheno4D.zip-2": {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0256340",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:37+00:00",
+      "sha256": "18986edacb6590b69a59bb1cfb353c22cff7202a6c6acfe3dfed26ca50a02de6",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "University of Bonn Pheno4D / Pheno4D.zip-3": {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/Pheno4D/Pheno4D.zip",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:04:34+00:00",
+      "sha256": "49120d7c19e937e45165ace3679806fa7ee22fbc7a8b9164316d3e8a044ffeac",
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-1": {
+      "url": "https://www.plant-phenotyping.org/CVPPP2014-dataset",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:00:32+00:00",
+      "sha256": "767e59344a39ce1102adf6031bb0d93918f01d6fe9256e5a20ae5edf6caff146",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-2": {
+      "url": "https://www.plant-phenotyping.org/datasets-overview",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": "1649bac424639634502beb0151cf0b9f25dd2a45efc81ac17039b4b55dd39b79",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-3": {
+      "url": "https://www.plant-phenotyping.org/datasets-download",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:10+00:00",
+      "sha256": "7c0397297c673c294a3387f2ec9a0a103f9c695f2e322720e4d903b96627737a",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-4": {
+      "url": "https://www.plant-phenotyping.org/datasets-terms-and-conditions",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:08+00:00",
+      "sha256": "7ed031f737b79742ccde2f67ea3f7f769b446a9ef886fb87a0abace8b1105d83",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CVPPP2014 LSC 训练图像及标注（IPPN legacy publisher identity）-5": {
+      "url": "https://api.crossref.org/works/10.1016/j.patrec.2015.10.013",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:59:39+00:00",
+      "sha256": "46bc602e3e53bc605264260597c928320b2524a0d2c5ca45201d2cbde686bc34",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NHANES-BPXO": {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:19+00:00",
+      "sha256": "9f0f7db59f1df6a0ba546aa92a5414810cc367d7015625578cf8d5a98df8b949",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "NHANES-PUBLIC-INDEX": {
+      "url": "https://wwwn.cdc.gov/nchs/nhanes/Search/DataPage.aspx?Component=Examination&Cycle=2021-2023",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:57:25+00:00",
+      "sha256": "878fcf804a43867426cbdd4a6b979cbca69d547b826b9b0a5bb96f5da0c5cd10",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CDC-REUSE": {
+      "url": "https://www.cdc.gov/other/agencymaterials.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:55+00:00",
+      "sha256": "ce4947eeeef60392ec42e43ee160d0ca628d9296717cdc3539820c95a4020f23",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "BRFSS-2023": {
+      "url": "https://www.cdc.gov/brfss/annual_data/annual_2023.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:19+00:00",
+      "sha256": "2fdaace1107ed580251c7a2e71c7fd556f01c82404c8037f1f208b5e291fd5de",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "FDA-OPENFDA-EVENT-DOC": {
+      "url": "https://open.fda.gov/apis/drug/event/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:17+00:00",
+      "sha256": "e87a3a04e0f599310196b9b488653dca49420b21920d4015df1da6826d205e9a",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "FDA-OPENFDA-MANIFEST": {
+      "url": "https://api.fda.gov/download.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:17+00:00",
+      "sha256": "8faeaec0a36c8a5ae34b33daf7ead3a9bb6a40049586f38edbefe0f3ec4defad",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "FDA-OPENFDA-LICENSE": {
+      "url": "https://open.fda.gov/license/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:17+00:00",
+      "sha256": "8f26e6332765ff48608678ca42ee3543624e2c5ef09940e454940dd741ea01e9",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CANADA-PUBLISHED-EXTRACT": {
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:57:25+00:00",
+      "sha256": "81ed3c17a403bf11433a913fbab48e30361f912cd2db53d084f7878f2112f349",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CANADA-ALT-EXTRACT": {
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/medeffect-canada-caveat-privacy-statement-interpretation-data-search-canada-vigilance-adverse-reaction-online-database.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:56:55+00:00",
+      "sha256": "009670f65148d7b39618e52cbd30f20b480e91b559fa5c7956001bcde01e9403",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CANADA-REGISTRY-EXACT": {
+      "url": "https://open.canada.ca/data/api/3/action/package_show?id=9cbaef00-b52c-4a70-9fed-d9aa8263ab74",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:57:25+00:00",
+      "sha256": "3ccbe5cfd43532d316b5d2a355cdbe8e4dd243344d3d90d67ad22f1790938cf1",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CTG-LIFE": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01072500",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:19+00:00",
+      "sha256": "4f9f3751daa93e7e506c15c0cb7fc976c2bc3f5a27570dc9beda8fde50d12c9b",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "CTG-LOOK-AHEAD": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00017953",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T03:55:19+00:00",
+      "sha256": "88a3d0ded796864172c1a3aa222fb5927f43cb5cccf8a378f9670e54eede0730",
+      "method": "GET metadata",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "implant_fig": {
+      "url": "https://api.figshare.com/v2/articles/14304784/versions/1",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:13+00:00",
+      "sha256": "e549b6f5def676ef9aaa5674860294da8694b5dc6c93421e6387918869905820",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "composite_zen": {
+      "url": "https://zenodo.org/api/records/5569184",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:13+00:00",
+      "sha256": "4f395e5e2ed2392c440fc4b1a67f133c0f5707839ec6f298859c2bcf059245a6",
+      "method": "GET / 见定位",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "msd_registration": {
+      "url": "https://api.datacite.org/dois/10.60489/roda.926z9l",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:04+00:00",
+      "sha256": "0bdbef6be06d008eac14b01d1fd75291d32a3316f37e9bc23548951fba4fa545",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "msd_publisher": {
+      "url": "https://registry.opendata.aws/msd/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:04+00:00",
+      "sha256": "7d71d47b3e30338ece3b904d2de7b27593c48b275a51ec50a9fa93ecc280dda0",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "msd_paper": {
+      "url": "https://www.nature.com/articles/s41467-022-30695-9",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:04+00:00",
+      "sha256": "5e2cfd2a35dd9ba435ac80715455d94d9986963afc354301c172d031b86291bc",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "msd_example": {
+      "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task09_Spleen.tar",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:04+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "medmnist-release": {
+      "url": "https://zenodo.org/api/records/10519652",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": "c3658510ee740964197410384e8580436248822d73b8973100b31c53fac2cf59",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "medmnist-site": {
+      "url": "https://medmnist.com/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": "75abd2d769ee3fe1281014ff520c1f7306d55a4bb905577eee134075c1a0ecd8",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "modis_registration": {
+      "url": "https://api.datacite.org/dois/10.5067/modis/mod17a3hgf.061",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:05+00:00",
+      "sha256": "8190e8e7dbabeeff86fcb66413e33546000270086c61a26ddc6b9f01c1f27f6b",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "modis_cmr": {
+      "url": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=MOD17A3HGF&version=061",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:05+00:00",
+      "sha256": "ef1ab5689f2779c63fd78060398d7addf595bac6708f4f8f63a73c1cdb6ba682",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "orch_release": {
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.p2ngf1vtq",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:05+00:00",
+      "sha256": "14aa893c08d353bae540b7ee6d73befb8db26094e1f960fea8140610095b3b6f",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "orch_fixed": {
+      "url": "https://datadryad.org/api/v2/versions/197429",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:05+00:00",
+      "sha256": "69b3fe29cb24cd271422e1da84e00ce571d05f1767114b73ece1c8af514c13ff",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "orch_manifest": {
+      "url": "https://datadryad.org/api/v2/versions/197429/files",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:02:05+00:00",
+      "sha256": "1714c7c98c5d57c4b712fa89aa5e74fc80e5803fa341e819db422f9e334d9551",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "TAX_WFO_DATACITE": {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.20782718",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:01:49+00:00",
+      "sha256": "5d1a99f32560c4ce386a41e4a18e105a6b101c0326ac384afe059299c60e3931",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "TAX_WFO_ZENODO": {
+      "url": "https://zenodo.org/api/records/20782718",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:01:49+00:00",
+      "sha256": "9e21c3bbb1bc509bd4beb1a17affe40e0d94119e069b7deef3a952aed879aa6d",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "TAX_WFO_ARCHIVE": {
+      "url": "https://zenodo.org/api/records/20782718/files/wfo_plantlist_2026-06.zip/content",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:01:49+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "gbif-tax-metadata": {
+      "url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": "acd3bb190b6e20faa7d4dd479cb15abf8bebe56aaf62e94aeca432864539a1fb",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "gbif-tax-archive": {
+      "url": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": "c127305b68ea40ad3938a2c21b3012895c9f4f2e3abe8a706b23d4a32febdf23",
+      "method": "GET",
+      "scope": "发布题录、目录或明确标注的响应"
+    },
+    "gbif-tax-zip": {
+      "url": "https://hosted-datasets.gbif.org/datasets/backbone/2023-08-28/backbone.zip",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T04:03:07+00:00",
+      "sha256": null,
+      "method": "HEAD",
+      "scope": "发布题录、目录或明确标注的响应"
+    }
+  }
+}

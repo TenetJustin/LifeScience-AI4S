@@ -1,0 +1,346 @@
+{
+  "version": "AE-DEMO-0.1",
+  "storage": "供审查的证据索引。源响应校验和只对抓取响应，完整载荷未建立哈希。",
+  "sources": {
+    "10x_metrics": {
+      "key": "10x_metrics",
+      "requested_url": "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_metrics_summary.csv",
+      "retrieved_utc": "2026-12-11T03:31:08+00:00",
+      "status": 200,
+      "effective_url": "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_metrics_summary.csv",
+      "mime": "text/csv",
+      "bytes": 532,
+      "sha256": "4d62d4f436255c109293b69d6442b829e816c078d9fe09374984d85a44c84f28",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "10x_primary_files": {
+      "key": "10x_primary_files",
+      "requested_url": "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz",
+      "retrieved_utc": "2026-12-11T03:30:33+00:00",
+      "error": "source response exceeds metadata capture limit",
+      "capture_scope": "数据文件超出元数据取证上限。由发布页确认文件链接，未完整取件"
+    },
+    "10xp": {
+      "key": "10xp",
+      "requested_url": "https://www.10xgenomics.com/resources/datasets/3-k-pbm-cs-from-a-healthy-donor-1-standard-1-1-0",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://www.10xgenomics.com/datasets/3-k-pbm-cs-from-a-healthy-donor-1-standard-1-1-0",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 102927,
+      "sha256": "e6556a77ee0e0361b43d429acb42864e76c03fd6cc44f32378688db371348f53",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "arabidopsis": {
+      "key": "arabidopsis",
+      "requested_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000001735.4/dataset_report",
+      "retrieved_utc": "2026-12-11T03:28:17+00:00",
+      "status": 200,
+      "effective_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000001735.4/dataset_report",
+      "mime": "application/json",
+      "bytes": 2579,
+      "sha256": "a18408640999e3a51e5139468f43195e36ad61527639d68b09c7c982eb95f32e",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "arabidopsis_files": {
+      "key": "arabidopsis_files",
+      "requested_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/",
+      "retrieved_utc": "2026-12-11T03:31:23+00:00",
+      "status": 200,
+      "effective_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 3448,
+      "sha256": "4403413f945f20f7dd17e8e60fe1248d1d9fd28f7d6330dda44a1101ed22c29f",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "bird": {
+      "key": "bird",
+      "requested_url": "https://data.neonscience.org/api/v0/products/DP1.10003.001",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP1.10003.001",
+      "mime": "application/json",
+      "bytes": 82457,
+      "sha256": "dda59677409e2b1542313668dab996d06e3eaf69d3e71c8e625db22010a57df3",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "bird_doi": {
+      "key": "bird_doi",
+      "requested_url": "https://api.datacite.org/dois/10.48443/v6hs-mx57",
+      "retrieved_utc": "2026-12-11T03:30:33+00:00",
+      "status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.48443/v6hs-mx57",
+      "mime": "application/json; charset=utf-8",
+      "bytes": 40983,
+      "sha256": "f2e94c06fd2ebcb19e9623698552b0ecdea3520ca0af0f5b851cbef2bbb89018",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "bird_manifest": {
+      "key": "bird_manifest",
+      "requested_url": "https://data.neonscience.org/api/v0/data/DP1.10003.001/HARV/2023-06?release=RELEASE-2026",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_scope": "站点逐月 API 返回 403。已核固定发行门户与 DOI 元数据"
+    },
+    "bird_release_page": {
+      "key": "bird_release_page",
+      "requested_url": "https://data.neonscience.org/data-products/DP1.10003.001/RELEASE-2026",
+      "retrieved_utc": "2026-12-11T03:31:08+00:00",
+      "status": 200,
+      "effective_url": "https://data.neonscience.org/data-products/DP1.10003.001/RELEASE-2026",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 40231,
+      "sha256": "2df6c51a9e1d36382b3c04af83337d6304baea2b8e1b59ea6059b3efdac8957f",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "carbonic": {
+      "key": "carbonic",
+      "requested_url": "https://data.rcsb.org/rest/v1/core/entry/2CBA",
+      "retrieved_utc": "2026-12-11T03:28:17+00:00",
+      "status": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/entry/2CBA",
+      "mime": "application/json",
+      "bytes": 14730,
+      "sha256": "a98d1d1ca4c59fe3f3612fb78cdcc9227282060db8ac9c8c64c26ad3e35710bd",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "carbonic_poly": {
+      "key": "carbonic_poly",
+      "requested_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2CBA/1",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2CBA/1",
+      "mime": "application/json",
+      "bytes": 114458,
+      "sha256": "3791434661bc82c3aedf56999a7ee9a4e6454c8a5d3a8b2a9444dc13cde3cc66",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "geo1": {
+      "key": "geo1",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5630",
+      "retrieved_utc": "2026-12-11T03:28:17+00:00",
+      "status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5630",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 21514,
+      "sha256": "53f04bc6f8be5220ae038e0e4bd5cdbfdd03404f3c87765920a1c8446a956673",
+      "capture_scope": "响应为验证页，未用作研究事实。改用 NCBI ESummary 与 FTP 目录"
+    },
+    "geo1_gds": {
+      "key": "geo1_gds",
+      "requested_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&id=200005630&retmode=json",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&id=200005630&retmode=json",
+      "mime": "application/json; charset=UTF-8",
+      "bytes": 5083,
+      "sha256": "24ad63f60119a9c8ff9592cff75cdf104a26d39bfd683f3f7e55e74a18834a5d",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "geo1_matrix": {
+      "key": "geo1_matrix",
+      "requested_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5630/matrix/",
+      "retrieved_utc": "2026-12-11T03:30:33+00:00",
+      "status": 200,
+      "effective_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5630/matrix/",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 577,
+      "sha256": "93b7cde090d83fa6e944f82ebbb11dd086d5a88ae395f2b2d7e09730cb2a592a",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "gsa": {
+      "key": "gsa",
+      "requested_url": "https://ngdc.cncb.ac.cn/gsa/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://ngdc.cncb.ac.cn/gsa/",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 27010,
+      "sha256": "2a6d08069de265a5c8ba19ad3be2ec5dc42b00ada130ae0d8be3c3817755a03f",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "gwh": {
+      "key": "gwh",
+      "requested_url": "https://ngdc.cncb.ac.cn/gwh/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://ngdc.cncb.ac.cn/gwh/",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 73630,
+      "sha256": "70c9040ffb7ab261e76bee4bbb8ace477d81a6c049142471d8cb9b284b6437fa",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "lidc": {
+      "key": "lidc",
+      "requested_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+      "mime": "text/html; charset=UTF-8",
+      "bytes": 343357,
+      "sha256": "e9350c985de75d8f5d444eac39e54a0037a2a377d1cb1d34df09adc396a21bb7",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "lidc_manifest": {
+      "key": "lidc_manifest",
+      "requested_url": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA_LIDC-IDRI_20200921.tcia",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA_LIDC-IDRI_20200921.tcia",
+      "mime": null,
+      "bytes": 85237,
+      "sha256": "326044d4ab3b78fd972a7a9c720002b23daf593c0f6a23916df3c00f853e98b7",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "mit": {
+      "key": "mit",
+      "requested_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 108476,
+      "sha256": "811894d7e5ca8c5f659b7d70443b2bdf40f5f0e51d22acc1f58a445e0f12c8f6",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "myoglobin": {
+      "key": "myoglobin",
+      "requested_url": "https://data.rcsb.org/rest/v1/core/entry/1MBO",
+      "retrieved_utc": "2026-12-11T03:28:17+00:00",
+      "status": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/entry/1MBO",
+      "mime": "application/json",
+      "bytes": 16537,
+      "sha256": "c860a6b684579dd73cbe0f00d983b9c1aa234c3c6292e1e9eb6426d573c7d0df",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "myoglobin_poly": {
+      "key": "myoglobin_poly",
+      "requested_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/1MBO/1",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/1MBO/1",
+      "mime": "application/json",
+      "bytes": 15540,
+      "sha256": "13a0a87c5766bfd094449c62170a4286f4a74469a96945a16f340aee0a23cc6a",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "ncbi_policy": {
+      "key": "ncbi_policy",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "mime": "text/html",
+      "bytes": 38974,
+      "sha256": "c99a36bb9daa8c6d14dc505a11a860a8a9cca7a5c94bf5c3961542decf563dad",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "nsclc": {
+      "key": "nsclc",
+      "requested_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+      "mime": "text/html; charset=UTF-8",
+      "bytes": 321287,
+      "sha256": "cf26956ee252d1a282b1511d0e7bac0f245bc213c2d909ef410831ac1fcffc4b",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "nsclc_manifest": {
+      "key": "nsclc_manifest",
+      "requested_url": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Radiomics-Version-4-Oct-2020-NBIA-manifest.tcia",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Radiomics-Version-4-Oct-2020-NBIA-manifest.tcia",
+      "mime": null,
+      "bytes": 77374,
+      "sha256": "1cef6edfa6d13c20f418df96854a764b5a9aa3cbaa79f7888f55a278ea0707be",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "pdb_policy": {
+      "key": "pdb_policy",
+      "requested_url": "https://www.rcsb.org/pages/policies",
+      "retrieved_utc": "2026-12-11T03:28:17+00:00",
+      "status": 200,
+      "effective_url": "https://www.rcsb.org/pages/policies",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 56921,
+      "sha256": "eb0e4d64ce1428f1eb92b1541c4d6f1037befb90ca3c2b0f7744475d3a5c7fb6",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "plant": {
+      "key": "plant",
+      "requested_url": "https://data.neonscience.org/api/v0/products/DP1.10058.001",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://data.neonscience.org/api/v0/products/DP1.10058.001",
+      "mime": "application/json",
+      "bytes": 147099,
+      "sha256": "722d1876cd0956dd756afacb27560ed5f14b2f60a4d68d6718d8c29d07d35167",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "plant_doi": {
+      "key": "plant_doi",
+      "requested_url": "https://api.datacite.org/dois/10.48443/9g4s-hq52",
+      "retrieved_utc": "2026-12-11T03:30:33+00:00",
+      "status": 200,
+      "effective_url": "https://api.datacite.org/dois/10.48443/9g4s-hq52",
+      "mime": "application/json; charset=utf-8",
+      "bytes": 38594,
+      "sha256": "f161dd264230e7afadfd04017917d35518c4342e5c9e4c4ccfeebe73a86260e4",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "plant_manifest": {
+      "key": "plant_manifest",
+      "requested_url": "https://data.neonscience.org/api/v0/data/DP1.10058.001/HARV/2023-06?release=RELEASE-2026",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_scope": "站点逐月 API 返回 403。已核固定发行门户与 DOI 元数据"
+    },
+    "plant_release_page": {
+      "key": "plant_release_page",
+      "requested_url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026",
+      "retrieved_utc": "2026-12-11T03:31:08+00:00",
+      "status": 200,
+      "effective_url": "https://data.neonscience.org/data-products/DP1.10058.001/RELEASE-2026",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 54378,
+      "sha256": "b669cc58ef2cb2e057db9f0ee6da627b7319cae00732341c11296790dc3ec2e7",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "ptb": {
+      "key": "ptb",
+      "requested_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "retrieved_utc": "2026-12-11T03:28:18+00:00",
+      "status": 200,
+      "effective_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 60398,
+      "sha256": "405925f980a9f36a6886621da061ade63a8363a742658ef1889ccbb48dcd2ffe",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "rice_current": {
+      "key": "rice_current",
+      "requested_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_001433935.1/dataset_report",
+      "retrieved_utc": "2026-12-11T03:29:34+00:00",
+      "status": 200,
+      "effective_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_001433935.1/dataset_report",
+      "mime": "application/json",
+      "bytes": 3533,
+      "sha256": "ffb0cee16369e248bbdf336b41b8c048b585a50a7376aedb622755223a7dc263",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    },
+    "rice_files": {
+      "key": "rice_files",
+      "requested_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/433/935/GCA_001433935.1_IRGSP-1.0/",
+      "retrieved_utc": "2026-12-11T03:31:23+00:00",
+      "status": 200,
+      "effective_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/433/935/GCA_001433935.1_IRGSP-1.0/",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 3105,
+      "sha256": "be8e4972e3cebf23098fc01ee4437a0d0ee3a6e492d6f00f30d8149a765d2d4b",
+      "capture_scope": "发布元数据、文件目录或下载清单，权限以发布方为准"
+    }
+  }
+}

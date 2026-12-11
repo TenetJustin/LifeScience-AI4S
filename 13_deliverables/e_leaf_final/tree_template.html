@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生命科学分类树 · E</title>
+<style>
+:root{color-scheme:light;--ink:#153e48;--muted:#526971;--line:#ccdadd;--green:#166354;--soft:#eef7f4;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f5f8f7;color:var(--ink);font:15px/1.55 system-ui,"Noto Sans CJK SC",sans-serif}
+header{background:#153e48;color:#fff;padding:26px max(18px,calc((100vw - 1160px)/2)) 22px}h1,h2,h3,p{margin:0}
+h1{font-size:28px;line-height:1.2}header p{color:#d7e9e7;margin-top:8px}
+main{max-width:1180px;margin:auto;padding:20px 14px 34px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:end;margin-bottom:14px}
+label{display:block;font-weight:650}input,button{font:inherit}input{display:block;width:100%;padding:8px 10px;border:1px solid #8aa7aa;border-radius:6px;background:#fff;color:var(--ink)}
+.search{flex:1 1 220px}button{cursor:pointer;background:#fff;color:var(--ink);border:1px solid #9ab5b7;border-radius:5px;padding:8px 12px}
+button:hover{background:var(--soft)}button:focus-visible,input:focus-visible{outline:3px solid #4bbda1;outline-offset:1px}
+.grid{display:grid;grid-template-columns:minmax(260px,1fr) minmax(300px,1fr);gap:14px;align-items:start}.box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+#tree{margin-top:12px}.branch{padding-left:min(12px,2vw);border-left:1px solid #d4e5e4}.item{display:flex;align-items:stretch;gap:4px;margin:2px 0}.toggle{border:none;min-width:25px;padding:3px 4px}.leafmark{flex:0 0 21px;color:var(--muted);text-align:center}.node{text-align:left;width:100%;padding:3px 6px;border:1px solid transparent;overflow-wrap:anywhere}
+.node[aria-current="true"]{border-color:#497b70;color:#075344;background:var(--soft)}.tag{color:var(--green);font:12px/1.4 monospace;overflow-wrap:anywhere}.node strong{display:block;font-weight:540}.meta{margin-bottom:8px;color:var(--muted);overflow-wrap:anywhere}
+h3{font-size:15px;margin:12px 0 4px}.section{margin-top:10px}dl{margin:0}dt{margin-top:9px;font-weight:650}dd{margin:0;color:#334e56}li{margin:4px 0}ul{padding-left:20px}a{color:#075e73}small{color:var(--muted)}
+@media(max-width:680px){.grid{grid-template-columns:1fr}#detail{grid-row:1}.box{padding:11px}h1{font-size:23px}}
+</style>
+</head>
+<body>
+<header>
+<h1>生命科学分类树</h1>
+<p>E 体系 · 332 个节点 · 221 个末端研究主题</p>
+</header>
+<main>
+<div class="toolbar"><label class="search">搜索中文、英文或分类号<input id="query" type="search" spellcheck="false" placeholder="例如参考基因组、E01.01 或 E.MEC.HER"></label>
+<button type="button" id="expand">展开全部</button><button type="button" id="collapse">收起到一级</button></div>
+<div class="grid">
+<section class="box" aria-labelledby="tree-title"><h2 id="tree-title">分类路径</h2><p><small id="counter" aria-live="polite"></small></p><div id="tree"></div></section>
+<section class="box" id="detail" aria-label="节点详情"></section>
+</div>
+</main>
+<script id="records" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const records=JSON.parse(document.getElementById('records').textContent);
+const nodes=new Map(records.map(row=>[row.id,row]));
+const children=new Map(records.map(row=>[row.id,[]]));
+for(const row of records){ if(row.parent) children.get(row.parent).push(row); }
+for(const rows of children.values()){rows.sort((a,b)=>a.id.localeCompare(b.id));}
+const input=document.getElementById('query'), tree=document.getElementById('tree'), detail=document.getElementById('detail');
+let open=new Set(['E-ROOT']), selected='E-ROOT';
+function el(tag,cls,text){
+ const x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;return x;
+}
+function show(row,query,allowed,highlighted){
+ if(query && !allowed.has(row.id)) return;
+ const block=el('div'), line=el('div','item');
+ const kids=children.get(row.id);
+ const opened=query || open.has(row.id);
+ if(kids.length){
+   const t=el('button','toggle',opened?'▾':'▸'); t.type='button';t.setAttribute('aria-label',(opened?'收起 ':'展开 ')+row.title);
+   t.onclick=()=>{ if(query){input.value='';} if(open.has(row.id))open.delete(row.id);else open.add(row.id);render();};line.append(t);
+ }else line.append(el('span','leafmark','·'));
+ const button=el('button','node');button.type='button';button.dataset.id=row.id;
+ button.setAttribute('aria-current',String(row.id===selected));
+ button.append(el('strong','',row.title),el('span','tag',row.code+' · '+row.id));
+ button.onclick=()=>{selected=row.id;render();const current=tree.querySelector('button[aria-current=true]');if(current)current.focus({preventScroll:true});};
+ line.append(button);block.append(line);
+ if(opened && kids.length){const branch=el('div','branch');for(const k of kids){const x=show(k,query,allowed,highlighted);if(x)branch.append(x);}block.append(branch);}
+ return block;
+}
+function display(row){
+ detail.replaceChildren(el('p','meta',row.path),el('h2','',row.title),el('p','tag',row.code+' · '+row.id));
+ const glossary=el('dl','section');
+ for(const [name,value] of [['英文名',row.english],['定义',row.definition],['收录范围',row.include],['排除范围',row.exclude],['研究问题',row.question],['观测或表示单位',row.unit]]) {
+  if(value){glossary.append(el('dt','',name),el('dd','',value));}
+ }
+ detail.append(glossary);
+ if(row.leaf){
+   detail.append(el('h3','','对应的数据类型'));
+   if(row.types.length){const list=el('ul');for(const t of row.types)list.append(el('li','',t));detail.append(list);}
+   else detail.append(el('p','','此末端主题保留独立范围说明，具体类型见工作簿。'));
+   const sheet=el('a','','打开资源与标签工作簿');sheet.href='生命科学数据资源与标签库.xlsx';detail.append(sheet);
+ }
+}
+function render(){
+ const query=input.value.trim().toLowerCase(), allowed=new Set(), highlighted=new Set();
+ const codePattern=/^e(?:[.]|[0-9])/i.test(query);
+ if(query){
+   for(const row of records){
+    const native=row.id.toLowerCase(), code=row.code.toLowerCase();
+    const match=codePattern?(native===query||native.startsWith(query+'.')||code===query||code.startsWith(query+'.')):
+      [row.title,row.english,native,code].join(' ').toLowerCase().includes(query);
+    if(match){highlighted.add(row.id);let cur=row;while(cur){allowed.add(cur.id);cur=nodes.get(cur.parent);}}
+   }
+ }
+ tree.replaceChildren();
+ const root=show(nodes.get('E-ROOT'),query,allowed,highlighted);
+ if(root)tree.append(root);else tree.append(el('p','','没有匹配项，试试完整的一段短码。'));
+ document.getElementById('counter').textContent=query?'命中 '+highlighted.size+' 个节点':'按节点查看定义与数据类型';
+ display(nodes.get(selected));
+}
+input.addEventListener('input',render);
+document.getElementById('expand').onclick=()=>{input.value='';open=new Set(records.map(row=>row.id));render();};
+document.getElementById('collapse').onclick=()=>{input.value='';open=new Set(['E-ROOT']);render();};
+render();
+</script>
+</body>
+</html>

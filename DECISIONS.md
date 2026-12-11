@@ -193,3 +193,5 @@
 | D-157 | 06.01 研究任务验收 · 2026-12-11 | 已完成分类号及生物类目持久标识的对照研究，按原任务独立验收。正式编码、项目注册和发布仍需 G2。 | [验收回执](11_validation/audit_reports/classification_notation_research_acceptance_next/README.md) |
 | D-158 | 路线事件计数与发行范围 · 2026-12-11 | 保留独立路线级计数原证。每次调查覆盖、完成状态、缺报值域及第 90 条的正式裁决继续按本版证据检查。 | [计数复核](02_taxonomy/science_review/g2_batch67/README.md) |
 | D-159 | Dryad 工作簿组件与历史评测 · 2026-12-11 | 父档、组件、文件目录及关联论文许可分开登记。SMAP 评测只依固定制品和当期参照解释。 | [组件](11_validation/audit_reports/g2_asset_identity_batch63/README.md) · [实测验证](11_validation/audit_reports/phase04_validation_claims_next/README.md) |
+| D-160 | 招聘提交采用 E · 2026-12-11 | 招聘前两题只展示 E 分类、短助记检索号与 E 标注。A 用于项目内部交叉审查。AI 训练与 Agent 标注扩展另行审核，G1 和项目正式关卡沿用现行记录。 | [提交](13_deliverables/recruitment_e_v02/README.md) · [讨论稿](08_governance/proposals/LIFESCIENCE_AI_ANNOTATION_REVIEW.md) |
+| D-161 | E 逐叶研究和五件招聘交付 · 2026-12-11 | 按 E V1.0 的 221 个末端主题逐叶研究。报告采用 E、完整多级标签、人工选择过程及 AI 复盘。总计两条完整真实数据集标注。对外提供报告、工作簿、分类树、目录 Demo 和阅读指南。深入 AI 记录级标注另行审核。 | [研究与交付](13_deliverables/e_leaf_final/README.md) |

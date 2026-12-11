@@ -2,6 +2,52 @@
   "schema_version": 1,
   "project": "LifeScience-AI4S",
   "plan_task_count": 256,
+  "recruitment_delivery": {
+    "version": "E-LEAF-1.0",
+    "scope": "面向招聘的 E 单轨逐叶研究与五件交付，真实数据集完整标注共两例",
+    "status": "scoped_submission_ready",
+    "source_tree_commit": "ef0f63fa2d046f60b2ca6a9cf561fc1a843e4603",
+    "scope_verified": {
+      "total_leaves": 221,
+      "total_nodes": 332,
+      "type_count": 263,
+      "types_by_access": {
+        "有可定位入口": 88,
+        "仅标准或研究参考": 175
+      },
+      "labeled_assets": 2
+    },
+    "main_plan_tasks_completed_delta": 0,
+    "report": "13_deliverables/e_leaf_final/submission/生命科学关键数据集研究报告.pdf",
+    "guide": "13_deliverables/e_leaf_final/submission/交付文件阅读指南.pdf",
+    "evidence_index": "13_deliverables/e_leaf_final/internal_catalog.json",
+    "verification": "13_deliverables/e_leaf_final/verification.json",
+    "execution_log": "12_logs/codex_execution/recruitment_e_leaf_1.0.md",
+    "previous_submission": {
+      "version": "E-DEMO-0.2",
+      "scope": "招聘前两题 E 单轨提交，内部保留 A/E 对照与 698 项 DREQ 历史候选索引",
+      "status": "scoped_submission_ready",
+      "source_tree_commit": "ef0f63fa2d046f60b2ca6a9cf561fc1a843e4603",
+      "scope_verified": {
+        "types": 20,
+        "assets": 40,
+        "e_public_labels": 40,
+        "internal_ae_labels": 80,
+        "a_dictionary_nodes": 310,
+        "e_dictionary_nodes": 332
+      },
+      "main_plan_tasks_completed_delta": 0,
+      "report": "13_deliverables/recruitment_e_v02/README.md",
+      "evidence_index": "13_deliverables/recruitment_e_v02/evidence_index.json",
+      "verification": "13_deliverables/recruitment_e_v02/verification.json",
+      "execution_log": "12_logs/codex_execution/recruitment_e_0.2.md",
+      "previous_submission": {
+        "version": "AE-DEMO-0.1",
+        "report": "13_deliverables/recruitment_ae/README.md",
+        "verification": "13_deliverables/recruitment_ae/verification.json"
+      }
+    }
+  },
   "scope": "G1 已批准 A/E 双轨。PR #1 原始输入已合并，PR #2、#4 及 PR #3 按固定来源纳入自治执行基线。Codex 依据证据批准 G2–G5，科学、工程及风险核验分别追踪。",
   "phase_dependencies_basis": "MASTER_PLAN.md 第四节及各阶段关卡。逐任务依赖按本轮直接前置关系登记。",
   "gates": {
