@@ -477,3 +477,11 @@ Phase 05 第 98、99 批新增 0 项限定范围补证，另 4 项保留待证�
 Phase 05 第 102、103 批新增 2 项限定补证。DREQ-0027 与 DREQ-0053 获得原始规范支持，分别核实注释证据关系与注释版本元数据。另 3 项保留待证。累计 310/449，余 139，其中 24 项已复核仍待证，115 项待重点审核。正式准入为零。 [第 102 批](01_research/phase_05/specialist_batch102/README.md) · [第 103 批](01_research/phase_05/specialist_batch103/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch103.jsonl)
 
 Dynamic World 官方资料区分单景估计和时间汇总，固定训练及评测来源分别记录。论文指标按作者确证的测试范围保存。 [评测范围](11_validation/audit_reports/phase04_reference_roles_next/README.md) · [证据索引](07_evidence/governance/autonomous_batch50.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH50.md)
+
+## 畜牧环境双轨预演、森林用地与实测参照
+
+第 55 批的 12 个范围候选已与原先 89 项合并预演，其中两个收录字段纳入第 56 批的独立限定。EPA 实际受体水环境对照支持区分区域生态状态、明确动物生产分析及资源用量，既有 A/E 候选和第 176–178 条关系保持原案。果树种植用地与森林用地按原始用途及实际交付复核。G2–G5 开放。 [联合预演](02_taxonomy/science_review/livestock_environment_overlay_next/README.md) · [水环境反例](02_taxonomy/science_review/g2_batch56/README.md) · [同级范围](11_validation/audit_reports/discipline_sibling_scope_next/README.md)
+
+Phase 05 第 104、105 批新增 1 项限定补证，另 3 项保留待证。DREQ-0002 的参考注释元数据已由固定标准和发布说明支持。累计 311/449，余 138，其中 25 项已复核仍待证，113 项待重点审核，正式准入为零。 [第 104 批](01_research/phase_05/specialist_batch104/README.md) · [第 105 批](01_research/phase_05/specialist_batch105/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch105.jsonl)
+
+细颗粒物公开研究的监测参照、模型输入和监测站分组验证已分别登记。群体福利论文的发行许可可定位，相关独立观测数据的版本与权利未获核。 [评测范围](11_validation/audit_reports/phase04_measured_reference_next/README.md) · [论文发行](11_validation/audit_reports/g2_asset_identity_batch52/README.md) · [证据索引](07_evidence/governance/autonomous_batch51.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH51.md)

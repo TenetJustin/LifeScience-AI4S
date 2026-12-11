@@ -1,0 +1,158 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "version": "m1-draft.1",
+  "task": "14.05",
+  "linked_scope": "14.01",
+  "g2": "open",
+  "status": "partial_agricultural_forest_peer_scope",
+  "apply_to_tree": false,
+  "authority_boundaries": {
+    "source": "FAO-FRA-2025-TERMS",
+    "historical_terms_receipt": "02_taxonomy/science_review/g2_batch7/source_receipts.json#/sources/7",
+    "historical_report_receipt": "02_taxonomy/science_review/g2_batch7/source_receipts.json#/sources/13",
+    "forest_pdf_page": 9,
+    "other_woody_cover_pdf_page": 15,
+    "reviewed_statement": "森林排除以农业等用途为主的土地及农业生产体系中的果树栽培地；原术语在自身定义条件下允许农业体系树木另记在具有树木覆盖的其他土地。"
+  },
+  "candidate_peers": [
+    {
+      "track": "A",
+      "parent": "A08",
+      "crop_node": "A08.02",
+      "crop_index": 175,
+      "forest_node": "A08.08",
+      "forest_index": 199
+    },
+    {
+      "track": "E",
+      "parent": "E04",
+      "crop_node": "E04.02",
+      "crop_index": 549,
+      "forest_node": "E04.03",
+      "forest_index": 559
+    }
+  ],
+  "existing_mapping_anchors": [
+    {
+      "row": 163,
+      "index": 162,
+      "a": "A08.02.03",
+      "e": "E04.02.01.04",
+      "history": "phase03_conditional_carried"
+    },
+    {
+      "row": 171,
+      "index": 170,
+      "a": "A08.08.02",
+      "e": "E04.03.03.01",
+      "history": "phase03_conditional_carried"
+    }
+  ],
+  "sibling_review": {
+    "axis": "同时记录主要土地利用与可定位交付的实际主要结果；土地覆盖、种植对象和统计章节不能单独决定研究归类。",
+    "bounded_horticulture": "有可证明的果品相关面积或利用目标时，可以保留园艺方向的范围证据；不从果树外观或用地标签推断森林研究。",
+    "bounded_forestry": "有直接森林面积或森林统计，先核全球基准和具体口径。森林统计不自行证实林木生产和自然生态机制。",
+    "auxiliary_context": "已有树覆盖的其他土地是独立的分类语境，可包含满足定义条件的果树栽培地，落入其中不自动成为森林。"
+  },
+  "primary_release_cases": [
+    {
+      "id": "USDA_CENSUS_TABLE_37",
+      "source": "NASS-CENSUS-2022-TABLE-37",
+      "identity": "2022 Census of Agriculture, Volume 1 Chapter 1, Table 37",
+      "settled_identity": "table_37_by_title_and_edition",
+      "role": "crop_area_report",
+      "located": true,
+      "expected": "horticultural_scope",
+      "markers": [
+        "edition",
+        "table_37"
+      ],
+      "direct_output": "指定果品和坚果的农业面积汇总目录，表名明确引用 2022 与 2017 两期。",
+      "limit": "仅定位全国卷的表题和出版范围，不读统计值，不假定表中每个种类都是果树，也不把此表的面积当作森林。"
+    },
+    {
+      "id": "FAO_FRA_2025_EXTENT",
+      "source": "FAO-FRA-2025-REPORT",
+      "identity": "FAO Global Forest Resources Assessment 2025, cd6709en",
+      "settled_identity": "digital_report_by_edition_and_headings",
+      "role": "forest_extent_by_land_class",
+      "located": true,
+      "expected": "forest_inventory_context",
+      "markers": [
+        "edition",
+        "forest_extent",
+        "distinct_woody_cover_category",
+        "forest_area"
+      ],
+      "direct_output": "正式报告的森林范围与变化部分，目录将森林面积和具有树木覆盖的其他土地分别列出。",
+      "limit": "定位研究汇总类别，不推定每块地的用途、林木产量、生物变化或环境影响。维持术语本身与项目分类间的独立性。"
+    }
+  ],
+  "shadow_cases": [
+    {
+      "id": "C01",
+      "role": "crop_area_report",
+      "located": true,
+      "expected": "horticultural_scope"
+    },
+    {
+      "id": "C02",
+      "role": "forest_extent_by_land_class",
+      "located": true,
+      "expected": "forest_inventory_context"
+    },
+    {
+      "id": "C03",
+      "role": "orchard_confirmed_agricultural_use",
+      "located": true,
+      "expected": "not_forest_by_authority_land_use"
+    },
+    {
+      "id": "C04",
+      "role": "other_woody_cover_reported",
+      "located": true,
+      "expected": "other_land_context"
+    },
+    {
+      "id": "C05",
+      "role": "wooded_cover_without_use_evidence",
+      "located": true,
+      "expected": "primary_scope_pending"
+    },
+    {
+      "id": "C06",
+      "role": "forestry_production_result",
+      "located": true,
+      "expected": "forestry_production_scope"
+    },
+    {
+      "id": "C07",
+      "role": "vegetation_ecology_only",
+      "located": true,
+      "expected": "ecological_neighbor"
+    },
+    {
+      "id": "C08",
+      "role": "joint_deliverables_unseparated",
+      "located": true,
+      "expected": "competition_pending"
+    },
+    {
+      "id": "C09",
+      "role": "crop_area_report",
+      "located": false,
+      "expected": "identity_pending"
+    },
+    {
+      "id": "C10",
+      "role": "label_only",
+      "located": true,
+      "expected": "primary_scope_pending"
+    }
+  ],
+  "limits": [
+    "这是两个树系下传统农业方向的同级范围对照。林木产出和园艺生理的历史逐项判断未重开。",
+    "实际发表物验证止于目录项目或数字报告主题，未接触任何统计分布、科学数据、实际记录或地理坐标。",
+    "未核真实综合发行中彼此独立的科学结果及完整覆盖，14.05 和 G2 均保留原状态。"
+  ]
+}

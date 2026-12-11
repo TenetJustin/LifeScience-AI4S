@@ -157,3 +157,6 @@
 | D-121 | 畜牧生产环境与观察性福利 · 2026-12-11 | 保存水环境结果、资源用量和群体福利测量的局部实证，各自按实际对象审查。继续核正面范围及两轨父子边界。 | [环境证据](02_taxonomy/science_review/g2_batch55/README.md) · [福利证据](11_validation/audit_reports/discipline_welfare_scope_next/README.md) |
 | D-122 | 任务与阶段依赖的循环检查 · 2026-12-11 | 验证任务、阶段依赖图及归属。主计划和正式关卡签核沿原要求执行。 | [依赖检查](11_validation/audit_reports/governance/delivery_dependency_audit_next/README.md) |
 | D-123 | 单景产品与跨时汇总的证据范围 · 2026-12-11 | Dynamic World 官方发布、训练和测试来源分别保存。单景评测结论按已测适用范围使用。 | [评测证据](11_validation/audit_reports/phase04_reference_roles_next/README.md) |
+| D-124 | 动物生产环境的双轨联合候选 · 2026-12-11 | 十二项字段合并预演。实际区域受体观测与生产问题及共同分析分别查证，原关系与正式节点保持原案。 | [候选预览](02_taxonomy/science_review/livestock_environment_overlay_next/README.md) |
+| D-125 | 果树种植用地与森林用地 · 2026-12-11 | 官方统计和术语原文区分农业用途果树与森林。按主要交付和用地审查，树冠本身不足以判断分类。 | [同级范围](11_validation/audit_reports/discipline_sibling_scope_next/README.md) |
+| D-126 | 监测参照与模型输入来源 · 2026-12-11 | 分开记录实测参考、输入和派生输出。跨域外推及部分折内输入构造保持待证。 | [评测证据](11_validation/audit_reports/phase04_measured_reference_next/README.md) |

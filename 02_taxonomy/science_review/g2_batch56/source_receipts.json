@@ -1,0 +1,91 @@
+{
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "publisher": "U.S. Environmental Protection Agency",
+  "official_web_pages": [
+    {
+      "id": "EPA_NRSA_REPORT",
+      "url": "https://www.epa.gov/national-aquatic-resource-surveys/national-rivers-and-streams-assessment-2018-19-results",
+      "role": "program_results_entry",
+      "locator": "National Rivers and Streams Assessment 2018-19 Results",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:37:53+00:00",
+      "response_bytes": 62436,
+      "sha256": "fa005a2bf473428fa05989fe9ba188018ce045db3b2dad493be5467969d5621d",
+      "response_in_repository": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "EPA_NRSA_FINDINGS",
+      "url": "https://www.epa.gov/national-aquatic-resource-surveys/national-river-and-streams-assessment-2018-19-key-findings",
+      "role": "publisher_findings",
+      "locator": "streambed sediment levels",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:38:47+00:00",
+      "response_bytes": 63300,
+      "sha256": "5ee22378ef968f09dc116d0d67b0001eb5e308a60879591b12c517d14b2e6f2b",
+      "response_in_repository": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "EPA_NRSA_RELEASE_CATALOG",
+      "url": "https://www.epa.gov/national-aquatic-resource-surveys/reports-and-data-national-rivers-and-streams-assessment-2018-19",
+      "role": "publisher_report_catalog",
+      "locator": "National Rivers and Streams Assessment Web Report",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:38:47+00:00",
+      "response_bytes": 58145,
+      "sha256": "d8ba88d4237dc3a750dcd8dfdafa0ade40b6740858c88fb788d1568969ba0cba",
+      "response_in_repository": false,
+      "scientific_payload_loaded": false
+    },
+    {
+      "id": "EPA_NRSA_PRIMARY_REPORT",
+      "url": "https://riverstreamassessment.epa.gov/webreport/",
+      "role": "versioned_primary_report",
+      "locator": "EPA 841-R-22-004",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T00:39:04+00:00",
+      "response_bytes": 193891,
+      "sha256": "79ea36d52c082781d76e0189b5deed0a31475f8c78af6fe98e4159cc85fcb670",
+      "response_in_repository": false,
+      "scientific_payload_loaded": false
+    }
+  ],
+  "same_publication": {
+    "identifier": "EPA 841-R-22-004",
+    "title": "National Rivers and Streams Assessment: The Third Collaborative Survey",
+    "observation_edition": "2018–19",
+    "publication_year": 2024,
+    "publication_month": "2024-09",
+    "revision_statement": "Revised from December 2023",
+    "exact_release_day": null,
+    "primary_result_coverage_note": "Coverage refers to survey edition; it is not publication date."
+  },
+  "qualifying_source_anchors": [
+    "streambed sediment levels",
+    "abundance and diversity of benthic macroinvertebrates",
+    "biological condition"
+  ],
+  "known_page_metadata_mismatch": {
+    "id": "EPA_NRSA_REPORT",
+    "field": "meta description",
+    "matched_wrong_topic": "National Wetlands Condition Assessment 2016",
+    "used_for_identity": false,
+    "disambiguated_by": "heading, body and authoritative primary report citation"
+  },
+  "example_exploratory_failures": [
+    {
+      "url": "https://www.stats.govt.nz/indicators/river-water-quality-clarity/",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://environment.govt.nz/publications/our-freshwater-2023/",
+      "status": "redirect loop (HTTP 302)"
+    },
+    {
+      "url": "https://www.lawa.org.nz/explore-data/river-quality",
+      "status": "HTTP 403"
+    }
+  ],
+  "scientific_payloads_fetched": 0
+}

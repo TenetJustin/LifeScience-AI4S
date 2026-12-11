@@ -1,0 +1,51 @@
+{
+  "task": "04.14",
+  "baseline": "e5e4a5d346de21c9b9e302a03cab0b7ad60d0eef",
+  "fixtures": {
+    "observed_target": "confirmed_scope",
+    "aod_as_observation": "role_mismatch",
+    "ctm_as_observation": "role_mismatch",
+    "estimate_as_observation": "role_mismatch",
+    "valid_primary_metric": "confirmed_scope",
+    "temporal_r2_as_overall": "scope_mismatch",
+    "season_group_summary": "confirmed_scope",
+    "incorrect_season": "scope_mismatch",
+    "station_folds": "confirmed_scope",
+    "random_day_split": "scope_mismatch",
+    "season_holdout": "unverified",
+    "full_region_holdout": "unverified",
+    "no_spatial_feature_leakage": "unverified",
+    "independent_publication": "unverified",
+    "measurements_at_100m": "unverified"
+  },
+  "source_receipts": 4,
+  "document_failures": 3,
+  "source_replay": {
+    "verified_source_hashes": 4,
+    "checks": [
+      "archive_version",
+      "archive_identifiers",
+      "monitor_identity_and_range",
+      "monitor_daily_observation",
+      "multiple_networks",
+      "aod_column_observation",
+      "chemical_transport_predictor",
+      "lagged_monitor_lineage",
+      "site_group_folds",
+      "sites_not_days",
+      "heldout_metric_reference",
+      "main_1km_per_day",
+      "downscale_100m",
+      "epa_station_measurements",
+      "epa_qa_scope",
+      "overall_table_1",
+      "season_autumn_table_3",
+      "season_winter_table_3",
+      "reported_doi",
+      "journal_volume_article",
+      "crossref_issue_month",
+      "library_article_date_and_identity"
+    ]
+  },
+  "scientific_rerun_performed": false
+}

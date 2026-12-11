@@ -354,3 +354,9 @@
 [本轮索引](governance/autonomous_batch50.json) · [水环境原证](../02_taxonomy/science_review/g2_batch55/source_receipts.json) · [福利范围](../11_validation/audit_reports/discipline_welfare_scope_next/verification.json) · [用水统计发行](../11_validation/audit_reports/g2_asset_identity_batch51/source_receipts.json) · [Dynamic World 对照](../11_validation/audit_reports/phase04_reference_roles_next/verification.json) · [依赖复跑](../11_validation/audit_reports/governance/delivery_dependency_audit_next/verification.json)
 
 [第 102 批](../01_research/phase_05/specialist_batch102/evidence_receipts.json) · [第 103 批](../01_research/phase_05/specialist_batch103/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch103.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch103.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch103.jsonl)
+
+## 畜牧环境双轨预演、用地范围与实测参照
+
+[本轮索引](governance/autonomous_batch51.json) · [候选预演](../02_taxonomy/science_review/livestock_environment_overlay_next/verification.json) · [水环境反例](../02_taxonomy/science_review/g2_batch56/source_receipts.json) · [同级范围](../11_validation/audit_reports/discipline_sibling_scope_next/verification.json) · [福利档案](../11_validation/audit_reports/g2_asset_identity_batch52/source_receipts.json) · [实测参照](../11_validation/audit_reports/phase04_measured_reference_next/verification.json)
+
+[第 104 批](../01_research/phase_05/specialist_batch104/evidence_receipts.json) · [第 105 批](../01_research/phase_05/specialist_batch105/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch105.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch105.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch105.jsonl)

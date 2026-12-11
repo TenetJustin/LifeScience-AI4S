@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"case":"paired_receiving_and_production_research_fixture","principal":"receiver_water","receiving_observation":true,"production_analysis":true,"fixed_identity":true,"expected":"surface_water_association_candidate","purpose_confirmed":true},
+    {"case":"mixed_pasture_published_scope_check","principal":"receiver_water","receiving_observation":true,"production_analysis":true,"fixed_identity":true,"expected":"production_question_pending","purpose_confirmed":false},
+    {"case":"mixed_catchment_published_scope_check","principal":"receiver_water","receiving_observation":true,"production_analysis":true,"purpose_confirmed":false,"fixed_identity":true,"expected":"production_question_pending"},
+    {"case":"pasture_land_cover_context_only","principal":"receiver_water","receiving_observation":true,"production_analysis":false,"fixed_identity":true,"expected":"general_water_status_or_pending","purpose_confirmed":false},
+    {"case":"production_related_model_without_observational_binding","principal":"receiver_water","receiving_observation":false,"production_analysis":true,"fixed_identity":true,"expected":"receiving_observation_pending","purpose_confirmed":true},
+    {"case":"soil_topic_analogy","principal":"receiver_soil","receiving_observation":true,"production_analysis":true,"fixed_identity":true,"expected":"outside_scoped_extension","purpose_confirmed":true},
+    {"case":"air_topic_analogy","principal":"receiver_air","receiving_observation":true,"production_analysis":true,"fixed_identity":true,"expected":"outside_scoped_extension","purpose_confirmed":true},
+    {"case":"official_livestock_water_withdrawal","principal":"resource","receiving_observation":false,"production_analysis":true,"fixed_identity":true,"expected":"resource_use","purpose_confirmed":true},
+    {"case":"published_group_welfare","principal":"animal","receiving_observation":false,"production_analysis":true,"fixed_identity":true,"expected":"animal_outcome","purpose_confirmed":true},
+    {"case":"natural_ecology_without_production_question","principal":"natural","receiving_observation":true,"production_analysis":false,"fixed_identity":true,"expected":"natural_ecology","purpose_confirmed":false},
+    {"case":"mixed_bundle_without_component_priority","principal":"unresolved","receiving_observation":true,"production_analysis":true,"fixed_identity":true,"expected":"mixed_primary_unresolved","purpose_confirmed":true},
+    {"case":"unverified_release","principal":"receiver_water","receiving_observation":true,"production_analysis":true,"fixed_identity":false,"expected":"identity_pending","purpose_confirmed":true}
+  ]
+}
