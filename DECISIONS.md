@@ -169,3 +169,6 @@
 | D-133 | 事件级计数与跨事件矩阵候选界限 · 2026-12-11 | 按事件、覆盖、明确未检出、可比投入和辨识修订复核。矩阵发行、历史字段及准入仍待证。 | [事件范围](11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) |
 | D-134 | 淡水生态状态与资源水压力 · 2026-12-11 | 按实测状态和资源分母分别登记，保留两轨候选区别。 | [淡水范围](11_validation/audit_reports/discipline_observation_axes_next/README.md) |
 | D-135 | NEON 历史发行与现行许可显示 · 2026-12-11 | 分开保留两个精确 DOI、各自时间及不同通道的权利声明。具体文件取用与复用仍按权利核验。 | [发行复核](11_validation/audit_reports/g2_asset_identity_batch55/README.md) |
+| D-136 | 丰度矩阵组件与事件边界 · 2026-12-11 | 记录父发行与可定位的矩阵组件，保留调查行键、分母与缺报待证。事件级候选、两轨映射及准入状态保持原裁决。 | [固定组件](02_taxonomy/science_review/g2_batch60/README.md) |
+| D-137 | 发行授权与实际副本 · 2026-12-11 | 复用按固定发行、许可渠道、合法取得和实际用途核实。INBO 1.7 同版冲突须发布者澄清，各用途未获实际批准。 | [逐用途回放](11_validation/audit_reports/release_license_scope_next/README.md) |
+| D-138 | 湿地状态与规模统计 · 2026-12-11 | 按实际估计对象区分湿地分布、总面积变化与实测生物状况。后续以具体资产内容继续核定归属。 | [分类复核](11_validation/audit_reports/discipline_extent_condition_next/README.md) |

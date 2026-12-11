@@ -515,3 +515,13 @@ EPA 湖泊调查的生物状态与联合国水压力统计的受体与分母各�
 Phase 05 第 110、111 批新增 0 项限定补证，另 3 项保留待证。累计 313/449，余 136，其中 33 项已复核仍待证，103 项待重点审核。正式类型准入为零。 [第 110 批](01_research/phase_05/specialist_batch110/README.md) · [第 111 批](01_research/phase_05/specialist_batch111/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch111.jsonl)
 
 GLEAM v3 的不同层级验证、共同样本及缺评价版本已分开登记。 [评测范围](11_validation/audit_reports/phase04_observed_uncertainty_next/README.md) · [证据索引](07_evidence/governance/autonomous_batch54.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH54.md)
+
+## 已发布丰度矩阵、用途许可与湿地范围
+
+DREQ-0234 识别出一份 v1 蝶类物种丰度工作簿，父 DOI `10.5061/dryad.nc95n`、组件 DOI `10.5061/dryad.nc95n/1`。矩阵在父发行中可定位。实际单次调查行键、分母、覆盖和零值仍无证据，既有事件级候选与映射保留。 [矩阵组件核验](02_taxonomy/science_review/g2_batch60/README.md)
+
+NEON 两版源证保留政策变更前真实副本与现行渠道的区别。INBO 1.5、1.6、1.7 的 EML 结构字段和摘要彼此冲突，未获同版澄清。核对三个发行各四种用途，另复跑 13 项合成用例。确认具体材料和依据前，动作不进入批准。G2–G5 开放。 [INBO 冻结记录](11_validation/audit_reports/g2_asset_identity_batch56/README.md) · [逐用途回放](11_validation/audit_reports/release_license_scope_next/README.md)
+
+湿地面积清查和生物状况评测分别按估计对象复核。历史 IMERG Late V05 的日尺度论文结果保留适用范围，V07 及地面参照重用另审。 [湿地边界](11_validation/audit_reports/discipline_extent_condition_next/README.md) · [降水评测](11_validation/audit_reports/phase04_evaluation_scope_next/README.md)
+
+Phase 05 第 112、113 批新增 0 项限定补证，另 3 项保留待证。累计 313/449，余 136，其中 34 项已复核仍待证，102 项待重点审核。正式类型准入为零。 [第 112 批](01_research/phase_05/specialist_batch112/README.md) · [第 113 批](01_research/phase_05/specialist_batch113/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch113.jsonl) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH55.md)

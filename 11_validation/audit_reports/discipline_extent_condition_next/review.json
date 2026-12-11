@@ -1,0 +1,50 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "tasks": {"14.01": "partial", "14.05": "partial"},
+  "formal_approval": false,
+  "authority": {
+    "id": "ANZSRC-FOR:410206",
+    "group": "ANZSRC-FOR:4102",
+    "locator": "Table 3!B1034:C1034, C1040:D1040; Table 4!D128",
+    "relationship": "related_scope_reference"
+  },
+  "node_roles": {
+    "landscape_configuration_change": ["A06.04.04", "E02.03.01.04"],
+    "biota_and_environment_relationship": ["A06.04.02", "E02.03.01.02"],
+    "community_structure": ["A06.03.02", "E02.02.01.02"]
+  },
+  "cases": [
+    {
+      "id": "fws_wetland_extent_type",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "receipt": "fws_release",
+      "release": "2024-03-22",
+      "study_period": [2009, 2019],
+      "observed_role": "extent_type_change",
+      "interpretation": "发布说明以湿地面积与类型变化为直接结果。宏观同类面积汇总可作为景观专题的参见。地理配置、格局与生态过程之间的关系仍要核其具体交付。",
+      "forbidden_inferences": ["状态良好面积", "真实生物群落结构", "具体管理效果", "已获得湿地位置及原始清查"]
+    },
+    {
+      "id": "epa_wetland_biological_condition",
+      "publisher": "U.S. Environmental Protection Agency",
+      "receipt": "epa_2016_findings",
+      "release": "2016 assessment cycle",
+      "publication_date": null,
+      "observed_role": "biological_condition_area_weighted",
+      "interpretation": "公开摘要将植被综合评价呈现为属于相应状况等级的湿地面积或比例。面积在此是汇总状况时的计量方式，发布对象仍是生物状况。独立群落组成、状态成因和整个调查的唯一主归要各自核实际交付。",
+      "forbidden_inferences": ["湿地总面积或其变化", "已核群落完整组成及实际数据", "因环境变化导致该评价结果", "页面维护日期可替代报告首发日期"]
+    }
+  ],
+  "fixtures": [
+    {"id": "extent_and_type", "identified": true, "subject": "extent_type", "unit": "area", "expected": "extent_inventory"},
+    {"id": "condition_in_area", "identified": true, "subject": "biotic_condition", "unit": "area", "expected": "ecological_condition"},
+    {"id": "condition_as_proportion", "identified": true, "subject": "biotic_condition", "unit": "proportion", "expected": "ecological_condition"},
+    {"id": "area_title_only", "identified": true, "subject": "unknown", "unit": "area", "expected": "pending_subject"},
+    {"id": "configuration_with_ecological_result", "identified": true, "subject": "ecological_landscape_configuration", "unit": "area", "expected": "landscape_scope_review"},
+    {"id": "standalone_community_composition", "identified": true, "subject": "community_composition", "unit": "count", "expected": "community_scope_review"},
+    {"id": "physical_with_no_biotic_result", "identified": true, "subject": "physical_only", "unit": "area", "expected": "other_or_context"},
+    {"id": "paired_biota_and_environment_result", "identified": true, "subject": "biota_environment_relationship", "unit": "composite", "expected": "environment_response_scope_review"},
+    {"id": "mixed_deliverable_unknown", "identified": true, "subject": "mixed_unresolved", "unit": "area", "expected": "pending_subject"},
+    {"id": "version_unknown", "identified": false, "subject": "biotic_condition", "unit": "proportion", "expected": "pending_release"}
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "official_responses": [
+    {
+      "id": "DRYAD_MATRIX_COMPONENT",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.nc95n/1",
+      "bibliographic_role": "registered_component",
+      "doi": "10.5061/dryad.nc95n/1",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:06+00:00",
+      "response_bytes": 7544,
+      "response_sha256": "5b239b581695c813ca23a54db2a6a8d3eb1ec7733e9b7061a17b6907eaa4da5c",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    },
+    {
+      "id": "DRYAD_MATRIX_PARENT",
+      "url": "https://api.datacite.org/dois/10.5061/dryad.nc95n",
+      "bibliographic_role": "registered_dataset",
+      "doi": "10.5061/dryad.nc95n",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:06+00:00",
+      "response_bytes": 19015,
+      "response_sha256": "e591d4a4d219d37a1e134c35c0f9fe932c4722a55a24ca52dce854411ca61c18",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    },
+    {
+      "id": "DRYAD_MATRIX_PUBLISHER",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.nc95n",
+      "bibliographic_role": "repository_dataset_metadata",
+      "doi": "10.5061/dryad.nc95n",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:06+00:00",
+      "response_bytes": 5529,
+      "response_sha256": "382d655e18f1ee9c39deb02fdc3c61266d17aafed080994e04022ff4371b2354",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    },
+    {
+      "id": "DRYAD_MATRIX_VERSION",
+      "url": "https://datadryad.org/api/v2/versions/13369",
+      "bibliographic_role": "repository_frozen_version_metadata",
+      "doi": "10.5061/dryad.nc95n",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:30+00:00",
+      "response_bytes": 5668,
+      "response_sha256": "46d5438205a2ec5af5b6d014c4e4edea4ecc5b79d1f4926b251d545ba1a2311c",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    },
+    {
+      "id": "DRYAD_MATRIX_MANIFEST",
+      "url": "https://datadryad.org/api/v2/versions/13369/files",
+      "bibliographic_role": "repository_frozen_file_manifest",
+      "doi": "10.5061/dryad.nc95n",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:30+00:00",
+      "response_bytes": 933,
+      "response_sha256": "6a56af21565126402c5af286b0a4724b9e2baa99c2188f3b564835a1c088e78f",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    },
+    {
+      "id": "MATRIX_ARTICLE_CROSSREF",
+      "url": "https://api.crossref.org/works/10.1111/btp.12421",
+      "bibliographic_role": "article_publisher_deposited_abstract",
+      "doi": "10.1111/btp.12421",
+      "http_status": 200,
+      "fetched_utc": "2026-12-11T01:09:30+00:00",
+      "response_bytes": 13099,
+      "response_sha256": "4cabd04e682569e4bc6ba2ab70f5fe4cc6325fe71bc46ad9125bcadaf7bd336e",
+      "response_persisted_in_git": false,
+      "scientific_file_fetched": false
+    }
+  ],
+  "blocked_direct_publisher_abstract": {
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/btp.12421",
+    "status": "HTTP 403",
+    "fallback": "MATRIX_ARTICLE_CROSSREF",
+    "fulltext_fetched": false
+  },
+  "publisher_manifest_claim": {
+    "files": 1,
+    "file_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "declared_bytes": 56584,
+    "declared_digest_type": "md5",
+    "declared_digest": "4e81e0d7e26a53c3ce34726e9814ae41",
+    "file_description": "Species abundance matrix and associated environmental variables.",
+    "file_hash_checked_against_actual_bytes": false
+  },
+  "doi_registry_claims": {
+    "dataset_licence": "CC0-1.0",
+    "component_licence": "CC0-1.0",
+    "file_content_or_license_terms_independently_verified": false
+  },
+  "science_payloads_fetched": 0
+}

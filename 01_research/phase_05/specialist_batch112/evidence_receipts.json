@@ -1,0 +1,89 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "capture_scope": "Public publisher and institutional sources for naturally occurring carbonate field observation. Record scopes and text locators only.",
+  "input_queue": {
+    "path": "11_validation/audit_reports/g2_scope_queue_batch111.jsonl",
+    "sha256": "fff707241156579add80d0b973386bf9067357b13028783ae87c3b6f6b32db49",
+    "candidate_status": "reviewed_pending"
+  },
+  "sources": [
+    {
+      "source_id": "NATURAL-TUFA-SEASONAL-ISO-REGISTERED",
+      "url": "https://api.crossref.org/works/10.31577/geolcarp.73.5.6",
+      "effective_url": "https://api.crossref.org/works/10.31577/geolcarp.73.5.6",
+      "retrieved_at": "2026-12-11T01:09:58+00:00",
+      "status_code": 200,
+      "bytes": 2555,
+      "content_type": "application/json",
+      "sha256": "ee69278406359a0a68050baef41dbb4c489b71f53b057e5457927f2f15382601",
+      "edition": "Publisher DOI registration, Geologica Carpathica 73(5), 2022",
+      "extension": "json",
+      "access_scope": "public_article_identity_and_passive_observation_text_only"
+    },
+    {
+      "source_id": "NATURAL-TUFA-ISO-MTA-PUBLIC-ARCHIVE",
+      "url": "https://real.mtak.hu/162809/",
+      "effective_url": "https://real.mtak.hu/162809/",
+      "retrieved_at": "2026-12-11T01:11:44+00:00",
+      "status_code": 200,
+      "bytes": 20959,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c3449de4c41abd2c350af5b5faea57b4d47e6f981a7367df31c77ea75e1fa77b",
+      "edition": "Public institutional catalogue of the published 2022 original, handle 162809",
+      "extension": "html",
+      "access_scope": "public_article_identity_and_passive_observation_text_only"
+    },
+    {
+      "source_id": "NATURAL-TUFA-ISO-MTA-FULL-PUBLIC-ARTICLE",
+      "url": "https://real.mtak.hu/162809/1/BodaiBetal_GeolCarp_2022.pdf",
+      "effective_url": "https://real.mtak.hu/162809/1/BodaiBetal_GeolCarp_2022.pdf",
+      "retrieved_at": "2026-12-11T01:12:09+00:00",
+      "status_code": 200,
+      "bytes": 14866136,
+      "content_type": "application/pdf; charset=binary",
+      "sha256": "8ed3807f812f2296ab2dc6216989c0ce4c5b2fc090062d75f65de2bb863e32f0",
+      "edition": "Original published article as archived by MTA, DOI 10.31577/geolcarp.73.5.6",
+      "extension": "pdf",
+      "access_scope": "public_article_identity_and_passive_observation_text_only"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B112-PUBLISHED-DOI-IDENTITY",
+      "source_id": "NATURAL-TUFA-SEASONAL-ISO-REGISTERED",
+      "locator": "message.DOI, volume, issue",
+      "nearby_text": "正式 DOI 记录固定出版物和卷期。"
+    },
+    {
+      "id": "B112-INSTITUTIONAL-ARTICLE-IDENTITY",
+      "source_id": "NATURAL-TUFA-ISO-MTA-PUBLIC-ARCHIVE",
+      "locator": "Item Type, DOI and Abstract",
+      "nearby_text": "院所开放归档将原始出版物与天然水体和沉积物的稳定同位素对照作用对应。"
+    },
+    {
+      "id": "B112-PASSIVE-SAMPLING-PAIR-WINDOW",
+      "source_id": "NATURAL-TUFA-ISO-MTA-FULL-PUBLIC-ARTICLE",
+      "locator": "Sampling, observational sentence on collecting both media; passage defining freshly precipitated carbonate",
+      "nearby_text": "正文报告同时期野外观察对应的天然流水与新鲜碳酸盐固相采集。只保留可追溯观测单位和支持范围。"
+    },
+    {
+      "id": "B112-ISOTOPE-ANALYTE-ROLES",
+      "source_id": "NATURAL-TUFA-ISO-MTA-FULL-PUBLIC-ARTICLE",
+      "locator": "Stable isotope analyses, first sentence defining measured roles; compare results on water and carbonate",
+      "nearby_text": "作者把固相碳、氧同位素与液态水氧、氢同位素分别说明。此例直接确定相对应的水和固相观测角色，未直接定量特定溶解碳酸盐底物的同事件记录。"
+    }
+  ],
+  "recorded_identities": [
+    {
+      "demand_id": "DREQ-0078",
+      "article_doi": "10.31577/geolcarp.73.5.6",
+      "institutional_record_id": "162809",
+      "time_scope_cross_medium_field_observation_verified": true,
+      "water_and_solid_analyte_roles_verified": true,
+      "water_isotope_is_direct_specific_substrate_measurement": false,
+      "direct_specific_dissolved_substrate_and_solid_product_match_verified": false
+    }
+  ],
+  "payload_retrieved": false,
+  "formal_admissions": 0
+}

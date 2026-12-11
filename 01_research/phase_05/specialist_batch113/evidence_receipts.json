@@ -1,0 +1,103 @@
+{
+  "baseline": "0765a5bda7bf9f3e4c4cf4e519b07991f1e30b52",
+  "sources": [
+    {
+      "source_id": "STAT-UK-SERVICE-RELEASE",
+      "url": "https://www.gov.uk/government/statistics/civil-service-statistics-2024",
+      "retrieved_at": "2026-12-11T09:10:55+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.gov.uk/government/statistics/civil-service-statistics-2024",
+      "content_type": "text/html",
+      "bytes": 81387,
+      "sha256": "361d4f07818dbbe964013336849640fff99b542dd05fc8e84954b86da0659bb6",
+      "publisher": "UK Cabinet Office",
+      "edition": "Civil Service Statistics 2024 发布记录，首发 2024-07-31，正式更新 2024-08-20",
+      "publication_date": "2024-07-31",
+      "revision_date": "2024-08-20"
+    },
+    {
+      "source_id": "ONS-REVISION-TEXT",
+      "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/populationandinternationalmigrationstatisticsrevisionspolicy",
+      "retrieved_at": "2026-12-11T09:12:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/populationandinternationalmigrationstatisticsrevisionspolicy",
+      "content_type": "text/html",
+      "bytes": 45817,
+      "sha256": "9b9a9c1667792dc43c67aec5149b2b714829503a962073b2f590666a6233a772",
+      "publisher": "UK Office for National Statistics",
+      "edition": "Population and International Migration Statistics Revisions Policy；未核正文独立版本及发布日期",
+      "publication_date": null
+    },
+    {
+      "source_id": "US-CENSUS-INTERCENSAL",
+      "url": "https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates.html",
+      "retrieved_at": "2026-12-11T09:10:55+08:00",
+      "status_code": 200,
+      "effective_url": "https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates.html",
+      "content_type": "text/html",
+      "bytes": 340399,
+      "sha256": "df874adcd0ddb792fdd777f588f9ec7ff0dcd87f5451dad9f0fd3033e6dda776",
+      "publisher": "US Census Bureau",
+      "edition": "Population Estimates Program / Evaluation Estimates；网页标有修订日期 2021-10-08，独立首次发布日期未核",
+      "publication_date": null,
+      "revision_date": "2021-10-08"
+    },
+    {
+      "source_id": "US-CENSUS-BENCHMARK-EDITION",
+      "url": "https://www2.census.gov/programs-surveys/popest/technical-documentation/methodology/intercensal/2010-2020-intercensal-estimates-methodology.pdf",
+      "retrieved_at": "2026-12-11T09:12:07+08:00",
+      "status_code": 200,
+      "effective_url": "https://www2.census.gov/programs-surveys/popest/technical-documentation/methodology/intercensal/2010-2020-intercensal-estimates-methodology.pdf",
+      "content_type": "application/pdf",
+      "bytes": 254855,
+      "sha256": "e4841865980051598f12e14eaac4e2e7ae8b7e70c456500c7eff8da5a55eb851",
+      "publisher": "US Census Bureau",
+      "edition": "Intercensal estimates 2010–2020 的正式说明 PDF；未核 PDF 的独立发布日期",
+      "publication_date": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B113-UK-ISSUE",
+      "source_id": "STAT-UK-SERVICE-RELEASE",
+      "locator": "发布页 / Publication metadata",
+      "nearby_text": "Published: 31 July 2024 / Last updated: 20 August 2024",
+      "interpretation": "普通统计产品首发日和正式更新日可独立定位。"
+    },
+    {
+      "id": "B113-UK-REVISION",
+      "source_id": "STAT-UK-SERVICE-RELEASE",
+      "locator": "Updates to this page / 20 August 2024",
+      "nearby_text": "Small number of minor revisions made",
+      "interpretation": "维护者明确指认一次实际修订事件及所涉发布物。未取统计或个人记录。"
+    },
+    {
+      "id": "B113-ONS-POLICY",
+      "source_id": "ONS-REVISION-TEXT",
+      "locator": "发布正文 / scheduled revisions and explanatory scope",
+      "nearby_text": "Scheduled revisions / should be explained alongside the statistics",
+      "interpretation": "统计发布中的计划修订及其说明有正式出处；并不说明该规则适用于其他机构或专业。"
+    },
+    {
+      "id": "B113-CENSUS-EVAL",
+      "source_id": "US-CENSUS-INTERCENSAL",
+      "locator": "Evaluation Estimates / overview",
+      "nearby_text": "to assess the accuracy of the estimates",
+      "interpretation": "正式说明实际存在往期人口估计与后续发布的普查汇总之间的回顾对照。"
+    },
+    {
+      "id": "B113-CENSUS-DIFF",
+      "source_id": "US-CENSUS-INTERCENSAL",
+      "locator": "Evaluation Estimates / interpretation of differences",
+      "nearby_text": "Differences between the estimates and Census counts are typically interpreted as error",
+      "interpretation": "发布机构定义差异的评价语义，保持估计与普查汇总分层。"
+    },
+    {
+      "id": "B113-CENSUS-CALIBRATION",
+      "source_id": "US-CENSUS-BENCHMARK-EDITION",
+      "locator": "PDF 第 1 页 / Intercensal estimates introduction",
+      "nearby_text": "reconcile the postcensal estimates with the 2020 Census counts",
+      "interpretation": "修订产品使用后一期普查作基准，基准依赖须与回顾评估角色分开记录。"
+    }
+  ]
+}

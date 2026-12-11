@@ -1,0 +1,131 @@
+[
+  {
+    "id": "historical_evaluation_identity",
+    "claim": "variant",
+    "value": [
+      "IMERG",
+      "Late",
+      "V05",
+      "precipitationUncal"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "final_replaces_late",
+    "claim": "variant",
+    "value": [
+      "IMERG",
+      "Final",
+      "V05",
+      "precipitationUncal"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "v07_replaces_v05",
+    "claim": "variant",
+    "value": [
+      "IMERG",
+      "Late",
+      "V07",
+      "precipitationUncal"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "qualified_result",
+    "claim": "score",
+    "value": [
+      "daily",
+      "0.5",
+      1,
+      "0.67",
+      "6.38"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "native_grid_result",
+    "claim": "score",
+    "value": [
+      "daily",
+      "0.1",
+      1,
+      "0.67",
+      "6.38"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "hourly_score",
+    "claim": "score",
+    "value": [
+      "hourly",
+      "0.5",
+      1,
+      "0.67",
+      "6.38"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "ungauged_as_evaluated",
+    "claim": "score",
+    "value": [
+      "daily",
+      "0.5",
+      0,
+      "0.67",
+      "6.38"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "noaa_reference",
+    "claim": "reference",
+    "value": "NOAA CPC",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "gpcc_as_test_reference",
+    "claim": "reference",
+    "value": "GPCC",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "cpc_used_in_gsmap_gauge",
+    "claim": "calibration",
+    "value": "GSMaP_Gauge",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "cpc_used_in_evaluated_gsmap",
+    "claim": "calibration",
+    "value": "GSMaP_MVK",
+    "expected": "role_mismatch"
+  },
+  {
+    "id": "v07_late_gauge_influence",
+    "claim": "v07_late_has_gauge_influence",
+    "value": true,
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "common_gauge_history",
+    "claim": "cpc_gpcc_members_match",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "external_disjointness",
+    "claim": "independence_verified",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "jaxa_200_release",
+    "claim": "historical_archive_available",
+    "value": true,
+    "expected": "unverified"
+  }
+]

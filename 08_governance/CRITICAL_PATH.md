@@ -70,7 +70,9 @@
 
 前一轮明确事件级丰度候选可递交独立科学审查。 [候选类型](../11_validation/audit_reports/g2_macro_type_admission_screen_next/README.md) · [宏观统计](../11_validation/audit_reports/discipline_production_flow_next/README.md)
 
-本轮补核事件、计数与缺报的可回查条件。独立科学审查继续核同版本真实调查分母和矩阵发行；更新许可范围另依原证。 [事件范围](../11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) · [NEON 发行](../11_validation/audit_reports/g2_asset_identity_batch55/README.md)
+上一轮补核事件、计数与缺报的可回查条件。独立科学审查继续核同版本真实调查分母和矩阵发行；更新许可范围另依原证。 [事件范围](../11_validation/audit_reports/g2_event_count_matrix_scope_next/README.md) · [NEON 发行](../11_validation/audit_reports/g2_asset_identity_batch55/README.md)
+
+本轮核到可定位的出版矩阵组件。是否以独立事件为行、分母及缺失解释，继续以同版实证核查。复用另核文件取得及同版许可澄清。 [组件核验](../02_taxonomy/science_review/g2_batch60/README.md) · [逐用途证据](../11_validation/audit_reports/release_license_scope_next/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

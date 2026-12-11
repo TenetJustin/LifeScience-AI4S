@@ -378,3 +378,9 @@
 [本轮索引](governance/autonomous_batch54.json) · [事件元数据](../11_validation/audit_reports/g2_event_count_matrix_scope_next/source_receipts.json) · [群落邻域](../02_taxonomy/science_review/g2_batch59/source_receipts.json) · [湖泊及水压力](../11_validation/audit_reports/discipline_observation_axes_next/verification.json) · [NEON 发行原证](../11_validation/audit_reports/g2_asset_identity_batch55/source_receipts.json) · [GLEAM](../11_validation/audit_reports/phase04_observed_uncertainty_next/verification.json)
 
 [第 110 批](../01_research/phase_05/specialist_batch110/evidence_receipts.json) · [第 111 批](../01_research/phase_05/specialist_batch111/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch111.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch111.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch111.jsonl)
+
+## 丰度矩阵发布、湿地状况与发行许可
+
+[本轮索引](governance/autonomous_batch55.json) · [蝶类矩阵原证](../02_taxonomy/science_review/g2_batch60/source_receipts.json) · [湿地范围](../11_validation/audit_reports/discipline_extent_condition_next/verification.json) · [降水评测](../11_validation/audit_reports/phase04_evaluation_scope_next/verification.json) · [INBO 许可](../11_validation/audit_reports/g2_asset_identity_batch56/source_receipts.json) · [复用证据回放](../11_validation/audit_reports/release_license_scope_next/verification.json)
+
+[第 112 批](../01_research/phase_05/specialist_batch112/evidence_receipts.json) · [第 113 批](../01_research/phase_05/specialist_batch113/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch113.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch113.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch113.jsonl)
