@@ -154,3 +154,6 @@
 | D-118 | 补证计数回查原始引用 · 2026-12-11 | 限定补证计数须回查原证定位与响应记录，旧汇总可重复执行。正式类型仍需独立科学验收。 | [引用链复核](11_validation/audit_reports/g2_scope_receipt_integrity_next/README.md) |
 | D-119 | G2 四项科学工作复评 · 2026-12-11 | 采纳宏观生态的局部正向事实及学科覆盖预核。节点、关系、资产发行及正式类型仍需原定证据，G2–G5 保持开放。 | [G2 复评](11_validation/audit_reports/governance/g2_scientific_readiness_current/README.md) |
 | D-120 | 洪水评测数据边界 · 2026-12-11 | 同论文的分组留出、流量观测参照及比较模型分别记录。训练站两个数值均留待核。 | [评测原件](11_validation/audit_reports/phase04_external_role_next/README.md) |
+| D-121 | 畜牧生产环境与观察性福利 · 2026-12-11 | 保存水环境结果、资源用量和群体福利测量的局部实证，各自按实际对象审查。继续核正面范围及两轨父子边界。 | [环境证据](02_taxonomy/science_review/g2_batch55/README.md) · [福利证据](11_validation/audit_reports/discipline_welfare_scope_next/README.md) |
+| D-122 | 任务与阶段依赖的循环检查 · 2026-12-11 | 验证任务、阶段依赖图及归属。主计划和正式关卡签核沿原要求执行。 | [依赖检查](11_validation/audit_reports/governance/delivery_dependency_audit_next/README.md) |
+| D-123 | 单景产品与跨时汇总的证据范围 · 2026-12-11 | Dynamic World 官方发布、训练和测试来源分别保存。单景评测结论按已测适用范围使用。 | [评测证据](11_validation/audit_reports/phase04_reference_roles_next/README.md) |

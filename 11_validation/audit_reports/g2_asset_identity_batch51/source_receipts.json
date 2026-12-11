@@ -1,0 +1,156 @@
+{
+  "U51-RELEASE": {
+    "method": "GET",
+    "url": "https://www.usgs.gov/data/estimated-use-water-united-states-county-level-data-2015",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 116055,
+    "metadata_sha256": "c1c8d46a6af7eb0ce0b09ef7bbf84d707f56aef8ba6e8e409a48d7d6b0dec6ef",
+    "observed": {
+      "citation_year": 2020,
+      "contains_data_doi": true,
+      "links_separate_report": true,
+      "version_history": [
+        {
+          "event": "First posted",
+          "date": "2017-09-28",
+          "version": "1.0"
+        },
+        {
+          "event": "Revised",
+          "date": "2018-06-19",
+          "version": "2.0"
+        }
+      ],
+      "v1_available_by_request": true,
+      "v2_described_as_water_use_estimates_for_2015": true,
+      "includes_livestock_use": true,
+      "observation_scope_county_aggregate": true
+    }
+  },
+  "U51-REPORT": {
+    "method": "GET",
+    "url": "https://www.usgs.gov/publications/estimated-use-water-united-states-2015",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "metadata_bytes": 124031,
+    "metadata_sha256": "8ecb58a5c16f620eb43dd32abe868e92ef4775813cfe9601933e83573f2c6354",
+    "observed": {
+      "citation_year": 2018,
+      "contains_report_doi": true,
+      "series_number": "1441",
+      "official_pdf_pointer": true
+    }
+  },
+  "U51-DATACITE": {
+    "method": "GET",
+    "url": "https://api.datacite.org/dois/10.5066/f7tb15v5",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "metadata_bytes": 17938,
+    "metadata_sha256": "7a15367be7520169ad4d7fab7c349bc085f392447f1899b843cfbf7196057a6f",
+    "observed": {
+      "doi": "10.5066/f7tb15v5",
+      "titles": [
+        {
+          "title": "Estimated Use of Water in the United States County-Level Data for 2015"
+        }
+      ],
+      "publisher": "U.S. Geological Survey",
+      "publicationYear": 2017,
+      "version": null,
+      "dates": [
+        {
+          "date": "2017",
+          "dateType": "Issued"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Creative Commons Zero v1.0 Universal",
+          "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc0-1.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "url": "https://www.sciencebase.gov/catalog/item/get/5af3311be4b0da30c1b245d8",
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "specific_report_relation": [
+        {
+          "relationType": "IsCitedBy",
+          "relatedIdentifier": "https://doi.org/10.3133/cir1441",
+          "relatedIdentifierType": "DOI"
+        }
+      ]
+    }
+  },
+  "U51-CROSSREF": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works/10.3133/cir1441",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 200,
+    "content_type": "application/json",
+    "metadata_bytes": 2998,
+    "metadata_sha256": "d03542ab8e6a5a24d7eefd099af2048a6a87971abd82b16431ab93418e9128ab",
+    "observed": {
+      "DOI": "10.3133/cir1441",
+      "type": "report-component",
+      "title": [
+        "Estimated use of water in the United States in 2015"
+      ],
+      "publisher": "US Geological Survey",
+      "published": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "license": null,
+      "supplement_assertions": [
+        {
+          "id-type": "doi",
+          "id": "10.5066/F7TB15V5",
+          "asserted-by": "subject"
+        }
+      ]
+    }
+  },
+  "U51-SCIENCEBASE": {
+    "method": "HEAD",
+    "url": "https://www.sciencebase.gov/catalog/item/get/5af3311be4b0da30c1b245d8",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy",
+    "retry_after": null,
+    "proxy_reason": null
+  },
+  "U51-REPORT-PDF": {
+    "method": "HEAD",
+    "url": "https://pubs.usgs.gov/circ/1441/circ1441.pdf",
+    "retrieved_at": "2026-12-11T08:33:41+08:00",
+    "followed_redirect": false,
+    "status": 403,
+    "location": null,
+    "server": "envoy",
+    "retry_after": null,
+    "proxy_reason": null
+  }
+}

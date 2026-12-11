@@ -1,0 +1,165 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "sources": [
+    {
+      "source_id": "GO-GAF",
+      "url": "https://geneontology.org/docs/go-annotation-file-gaf-format-2.2/",
+      "retrieved_at": "2026-12-11T08:31:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://geneontology.org/docs/go-annotation-file-gaf-format-2.2/",
+      "content_type": "text/html",
+      "bytes": 32138,
+      "sha256": "453a78611530f2f5feba52deadcbe92a4f81a7d95d55d9b30bac231e0ccfd3f2",
+      "publisher": "Gene Ontology Consortium",
+      "edition": "GO Association File format 2.2，未见文档独立发行日",
+      "publication_date": null
+    },
+    {
+      "source_id": "GO-EVIDENCE",
+      "url": "https://geneontology.org/docs/guide-go-evidence-codes/",
+      "retrieved_at": "2026-12-11T08:31:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://geneontology.org/docs/guide-go-evidence-codes/",
+      "content_type": "text/html",
+      "bytes": 23428,
+      "sha256": "d9f1106bf9924fbf7b1523a14a6f9a475dea85947889a28be46babb9d9de7050",
+      "publisher": "Gene Ontology Consortium",
+      "edition": "GO evidence codes 官方说明，未核独立发行日或版本",
+      "publication_date": null
+    },
+    {
+      "source_id": "UPR-HELP-FUNCTION",
+      "url": "https://rest.uniprot.org/help/function",
+      "retrieved_at": "2026-12-11T08:32:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://rest.uniprot.org/help/function",
+      "content_type": "application/json",
+      "bytes": 1769,
+      "sha256": "36bc29ed41dc066f58607aa4aa807fc57049cc2268e16e8d0f78abeeeb6dd8d1",
+      "publisher": "UniProt Consortium",
+      "edition": "UniProt Help 原始 API 文档 function",
+      "revision_date": "2024-06-10",
+      "publication_date": null
+    },
+    {
+      "source_id": "UPR-HELP-DOMAIN",
+      "url": "https://rest.uniprot.org/help/domain",
+      "retrieved_at": "2026-12-11T08:32:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://rest.uniprot.org/help/domain",
+      "content_type": "application/json",
+      "bytes": 2642,
+      "sha256": "dfb308e85dfa085857def90fb69fbe1fa5e51cea69e22be6a653ffe0adc1d457",
+      "publisher": "UniProt Consortium",
+      "edition": "UniProt Help 原始 API 文档 domain",
+      "revision_date": "2022-04-28",
+      "publication_date": null
+    },
+    {
+      "source_id": "UPR-HELP-ANNOTATION",
+      "url": "https://rest.uniprot.org/help/sequence_annotation",
+      "retrieved_at": "2026-12-11T08:32:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://rest.uniprot.org/help/sequence_annotation",
+      "content_type": "application/json",
+      "bytes": 16274,
+      "sha256": "ebb60ea11be4170cb883a21367110db55bb14b88ce99bf19e6e807ff6ad0b918",
+      "publisher": "UniProt Consortium",
+      "edition": "UniProt Help 原始 API 文档 sequence_annotation",
+      "revision_date": "2024-09-17",
+      "publication_date": null
+    },
+    {
+      "source_id": "UPR-HELP-VERSION",
+      "url": "https://rest.uniprot.org/help/entry_history",
+      "retrieved_at": "2026-12-11T08:32:40+08:00",
+      "status_code": 200,
+      "effective_url": "https://rest.uniprot.org/help/entry_history",
+      "content_type": "application/json",
+      "bytes": 1688,
+      "sha256": "68b63d5de3b108fc405aa1eb6eaf7bbdb963b9357340fd4ab5fc82d6579fb27c",
+      "publisher": "UniProt Consortium",
+      "edition": "UniProt Help 原始 API 文档 entry_history",
+      "revision_date": "2022-04-28",
+      "publication_date": null
+    },
+    {
+      "source_id": "TRIPOD-ARCHIVE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019967/",
+      "retrieved_at": "2026-12-11T08:32:06+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019967/",
+      "content_type": "text/html",
+      "bytes": 347559,
+      "sha256": "6eece4b825a19e7483ea7aaca36159c080b191f46d9f9241e58776a40d8fb179",
+      "publisher": "The BMJ，由 NCBI PMC 提供正式原文",
+      "edition": "TRIPOD+AI 2024 / DOI 10.1136/bmj-2023-078378 / PMC11019967",
+      "publication_date": "2024-04-16"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B103-GAF-RELATION",
+      "source_id": "GO-GAF",
+      "locator": "GAF 2.2 fields / 2, 4, 5",
+      "nearby_text": "DB Object ID required / Relation required / GO ID required",
+      "interpretation": "官方格式将对象、关系方向和术语分别登记。"
+    },
+    {
+      "id": "B103-GAF-REFERENCE",
+      "source_id": "GO-GAF",
+      "locator": "GAF 2.2 fields / 6, 7",
+      "nearby_text": "Reference required / Evidence Code required",
+      "interpretation": "引文和证据类型对应独立字段。"
+    },
+    {
+      "id": "B103-GAF-VERSION",
+      "source_id": "GO-GAF",
+      "locator": "Header / 文件格式和版本字段",
+      "nearby_text": "gaf-version: 2.2 / ! go-version: / ! eco-version:",
+      "interpretation": "格式版本、术语版本和证据词表版本分别表达。未核单个资源的值。"
+    },
+    {
+      "id": "B103-ECO-TYPES",
+      "source_id": "GO-EVIDENCE",
+      "locator": "各证据类别小节",
+      "nearby_text": "Each annotation includes an evidence code / Computational analysis evidence codes / Author statement evidence codes",
+      "interpretation": "证据码明确说明支持出处，计算和作者表述各有类型。仅使用类别，不引例子。"
+    },
+    {
+      "id": "B103-UPR-FUNCTION",
+      "source_id": "UPR-HELP-FUNCTION",
+      "locator": "UniProt Help JSON / content / Function label",
+      "nearby_text": "describes the function(s) / Evidence attribution",
+      "interpretation": "功能说明是单独的注释角色并链接出处定义。"
+    },
+    {
+      "id": "B103-UPR-DOMAIN",
+      "source_id": "UPR-HELP-DOMAIN",
+      "locator": "UniProt Help JSON / content / Domain label",
+      "nearby_text": "labelled with [evidence/source]",
+      "interpretation": "结构域说明定义带有独立的证据出处角色。"
+    },
+    {
+      "id": "B103-UPR-POSITION",
+      "source_id": "UPR-HELP-ANNOTATION",
+      "locator": "UniProt Help JSON / content / Feature format",
+      "nearby_text": "position-specific annotations",
+      "interpretation": "正式条目可把参考对象上的位置存为专用注释角色。"
+    },
+    {
+      "id": "B103-UPR-VERSIONS",
+      "source_id": "UPR-HELP-VERSION",
+      "locator": "UniProt Help JSON / content / Entry history",
+      "nearby_text": "version number for both / last sequence update",
+      "interpretation": "条目版和所代表的参考版分别追踪。"
+    },
+    {
+      "id": "B103-TRIPOD-INDEPENDENCE",
+      "source_id": "TRIPOD-ARCHIVE",
+      "locator": "Box 1 / Evaluation data",
+      "nearby_text": "Evaluation data should be distinct from the data used to train",
+      "interpretation": "独立评估材料与训练来源需要分开记录。一般报告规则无法代替该学科模型验证。"
+    }
+  ]
+}

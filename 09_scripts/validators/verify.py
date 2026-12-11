@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict, deque
 from datetime import datetime
 import csv
+from graphlib import CycleError, TopologicalSorter
 import gzip
 import hashlib
 from pathlib import Path
@@ -273,6 +274,20 @@ def check_image_work(evidence):
     }
 
 
+def check_dependency_graph(records, reference_key, label):
+    graph = {record["id"]: record[reference_key] for record in records}
+    require(len(graph) == len(records), f"Duplicate {label} ID")
+    for identifier, references in graph.items():
+        require(isinstance(references, list) and all(isinstance(ref, str) for ref in references)
+                and len(set(references)) == len(references)
+                and set(references) <= graph.keys() - {identifier},
+                f"Invalid {label} dependency: {identifier}")
+    try:
+        return tuple(TopologicalSorter(graph).static_order())
+    except CycleError as error:
+        raise ValueError(f"Circular {label} dependency: {' -> '.join(error.args[1])}") from error
+
+
 def check_project(evidence, external_paths):
     tracker = read_json(ROOT / "TASK_TRACKER.json")
     tasks = tracker["tasks"]
@@ -281,9 +296,12 @@ def check_project(evidence, external_paths):
     planned = dict((tid, (title.strip(), owner.strip())) for tid, title, owner in
                    re.findall(r"^\| (\d{2}\.\d{2}) \| ([^|]+) \| ([^|]+) \|", plan, re.M))
     require(len(tasks) == len(names) == len(planned) and names == set(planned), "Tracker differs from Master Plan IDs")
+    phases = check_dependency_graph(tracker["phases"], "depends_on_phases", "phase")
+    require(set(phases) == {task_id.split(".", 1)[0] for task_id in planned}, "Tracker differs from Master Plan phases")
+    check_dependency_graph(tasks, "depends_on", "task")
     for item in tasks:
         require((item["title"], item["owner"]) == planned[item["id"]], f"Plan title or owner drift: {item['id']}")
-        require(set(item["depends_on"]) <= names - {item["id"]}, f"Invalid dependency: {item['id']}")
+        require(item["phase"] == item["id"].split(".", 1)[0], f"Incorrect task phase: {item['id']}")
         if item["status"] != "planned":
             for artifact in [item["execution_log"], *item["outputs"]]:
                 if artifact not in external_paths:
@@ -327,7 +345,7 @@ def main():
                    "stored and decoded SHA-256 for present evidence", "capture provenance",
                    "source gaps", "unique IDs and relations", "edge references and same-system/version",
                    "acyclic hierarchy", "row counts", "crosswalk endpoint versions and evidence", "plan/tracker parity", "task artifacts and evidence refs",
-                   "decision gates", "GB amendment dates and code changes", "image review coverage and provenance"],
+                   "acyclic task and phase dependencies", "decision gates", "GB amendment dates and code changes", "image review coverage and provenance"],
     }
     if omitted:
         report["checks"].append("indexed external evidence; originals absent from this checkout")

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "training_release",
+    "claim": "training",
+    "value": "10.1594/pangaea.933475",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "test_release",
+    "claim": "test",
+    "value": "10.5281/zenodo.4766508",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "test_as_training",
+    "claim": "training",
+    "value": "10.5281/zenodo.4766508",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "concept_doi_as_v2",
+    "claim": "test",
+    "value": "10.5281/zenodo.4766450",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "author_holdout",
+    "claim": "author_holdout",
+    "value": [
+      "image",
+      "other_images_same_locations"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "generalized_holdout",
+    "claim": "author_holdout",
+    "value": [
+      "image",
+      "independent_continent"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "third_party",
+    "claim": "external_reproduction",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "valid_headline",
+    "claim": "agreement",
+    "value": [
+      "model",
+      "73.8",
+      409
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "human_result",
+    "claim": "agreement",
+    "value": [
+      "non_expert",
+      "77.8",
+      409
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "swapped_metric",
+    "claim": "agreement",
+    "value": [
+      "model",
+      "77.8",
+      409
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "matched_scope_66_3",
+    "claim": "annual_comparison",
+    "value": [
+      "66.3",
+      100,
+      409
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "resampled_native_10m",
+    "claim": "annual_comparison",
+    "value": [
+      "66.3",
+      10,
+      409
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "same_observation_time",
+    "claim": "exact_time_overlap",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "consensus_fully_reconciled",
+    "claim": "participant_rule_confirmed",
+    "value": true,
+    "expected": "unresolved_conflict"
+  },
+  {
+    "id": "global_population_accuracy",
+    "claim": "population_score",
+    "value": "73.8",
+    "expected": "unsupported_scope"
+  },
+  {
+    "id": "published_model_runs_current_snapshot",
+    "claim": "exact_runtime_match",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "same_score_for_annual_aggregate",
+    "claim": "annual_aggregate_score",
+    "value": "73.8",
+    "expected": "unverified"
+  }
+]

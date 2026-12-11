@@ -348,3 +348,9 @@
 [本轮索引](governance/autonomous_batch49.json) · [G2 复评](../11_validation/audit_reports/governance/g2_scientific_readiness_current/verification.json) · [宏观鸟类原证](../02_taxonomy/science_review/g2_batch54/source_receipts.json) · [覆盖预核](../11_validation/audit_reports/discipline_coverage_boundary_next/verification.json) · [引用链](../11_validation/audit_reports/g2_scope_receipt_integrity_next/verification.json) · [洪水评测](../11_validation/audit_reports/phase04_external_role_next/verification.json) · [评测发行原证](../11_validation/audit_reports/g2_asset_identity_batch50/source_receipts.json)
 
 [第 100 批](../01_research/phase_05/specialist_batch100/evidence_receipts.json) · [第 101 批](../01_research/phase_05/specialist_batch101/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch101.json) · [待核队列](../11_validation/audit_reports/g2_scope_receipt_integrity_next/unresolved_queue.jsonl)
+
+## 畜牧水环境、福利与阶段依赖
+
+[本轮索引](governance/autonomous_batch50.json) · [水环境原证](../02_taxonomy/science_review/g2_batch55/source_receipts.json) · [福利范围](../11_validation/audit_reports/discipline_welfare_scope_next/verification.json) · [用水统计发行](../11_validation/audit_reports/g2_asset_identity_batch51/source_receipts.json) · [Dynamic World 对照](../11_validation/audit_reports/phase04_reference_roles_next/verification.json) · [依赖复跑](../11_validation/audit_reports/governance/delivery_dependency_audit_next/verification.json)
+
+[第 102 批](../01_research/phase_05/specialist_batch102/evidence_receipts.json) · [第 103 批](../01_research/phase_05/specialist_batch103/evidence_receipts.json) · [累计范围](../11_validation/audit_reports/g2_scope_coverage_batch103.json) · [引用复验](../11_validation/audit_reports/g2_scope_receipt_batch103.json) · [待核队列](../11_validation/audit_reports/g2_scope_queue_batch103.jsonl)

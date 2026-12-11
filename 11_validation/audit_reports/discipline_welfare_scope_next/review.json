@@ -1,0 +1,97 @@
+{
+  "baseline": "189c36aead0c1144cc37990d8d80852997cb765a",
+  "candidate_version": "m1-draft.1",
+  "task": "14.01",
+  "status": "bounded_real_welfare_indicator_confirmed",
+  "g2": "open",
+  "tree_or_mapping_change": false,
+  "independence_scope": "Only focused welfare evidence. Related environmental authority category 300307 is outside this review.",
+  "authority": {
+    "code": "ANZSRC-FOR:300306",
+    "parent": "ANZSRC-FOR:3003",
+    "label": "Animal welfare",
+    "locator": "Table 3!D42",
+    "receipt": "11_validation/audit_reports/discipline_coverage_boundary_next/source_receipts.json#/ABS-ANZSRC",
+    "previous_gap": "named_within_combined_topic_actual_observation_pending",
+    "previous_gap_record": "11_validation/audit_reports/discipline_coverage_boundary_next/review.json#/categories/1",
+    "current_gap": "one_scoped_group_observation_publication_confirmed_whole_scope_pending"
+  },
+  "candidate_paths": [
+    {"node":"A08.05.03","parent":"A08.05","tree_index":190},
+    {"node":"E04.03.01.02","parent":"E04.03.01","tree_index":562}
+  ],
+  "retained_historical_mapping": {
+    "row":168,"index":167,"review_status":"phase03_conditional_carried","scope":"conditional_shared_scope",
+    "new_equivalence_claim":false
+  },
+  "rule": {
+    "positive_scope":"公开固定交付明确以福利相关的动物状态为主要问题，报告系统地观察得到的结果和可回查观察层级，可在两轨组合叶中审查。",
+    "observational_level":"群体和时间范围上的行为表现评分是相对指标。对不同数据产品和层级，不能把反复的群体观察还原为个体结局，也不能升级为主观状态真值或因果。",
+    "context": "繁殖或生产统计、政策咨询、管理背景和活动描述均按已证交付记录。普通群体运动即便可以被其他研究引用，也不能因主题用途替代福利专向指标。",
+    "cross_track": "实际同一发表作品提供限于其观察范围的双轨局部候选，不能扩展为 ANZSRC 科目和 A/E 整体等价。"
+  },
+  "public_cases": [
+    {
+      "id":"GROUP_WELFARE_2026_PUBLICATION",
+      "identity":"Frontiers in Animal Science, DOI 10.3389/fanim.2026.1807554, 2026-04-17",
+      "evidence":["WELFARE-PUBLISHER-CITATION","WELFARE-PUBLISHER-DEPOSIT"],
+      "role":"observed_group_welfare_proxy",
+      "level":"group_and_time",
+      "role_confirmed":true,
+      "located":true,
+      "expected":"bounded_welfare_result",
+      "observational_support":"出版者登记摘要确认纵向观察群体并报告行为评分随时间变化。两个来源确认同一篇已发表作品的身份。",
+      "limits":"不提取评分数值、地理细节或个体记录。摘要支持群体观察指标，不据此推断因果或定为独立资产发行。"
+    },
+    {
+      "id":"UNITED_KINGDOM_AWC_ADVICE",
+      "identity":"UK Animal Welfare Committee publisher page",
+      "evidence":["UK-AWC-ADVICE"],
+      "role":"institutional_advice",
+      "level":"public_governance",
+      "located":true,
+      "expected":"reference_context",
+      "observational_support":"官方页明确委员会的咨询职责。",
+      "limits":"公开政策主体的职责没有证明动物状态、福利观察或效果。"
+    },
+    {
+      "id":"USDA_MILK_PRODUCTION_2026_11_20",
+      "identity":"USDA NASS Milk Production, 2026-11-20",
+      "evidence":["USDA-MILK-PRODUCTION-EDITION","USDA-MILK-PRODUCTION-SERIES"],
+      "role":"production_context",
+      "level":"production_aggregate",
+      "located":true,
+      "expected":"production_context",
+      "observational_support":"出版期次可定位，系列说明明确产出、数量或生产率是报告角色。",
+      "limits":"同样适用畜牧对象并不证明福利状态。本次未读取数据值或任何报告分发附件。"
+    },
+    {
+      "id":"FIXED_MACRO_GROUP_MOVEMENT_REUSE",
+      "identity":"Group flight initiation archive v6, DOI 10.5281/zenodo.17691992",
+      "prior_proof":"02_taxonomy/science_review/g2_batch34/review.json#/metadata_cases/1",
+      "role":"ordinary_macro_behavior",
+      "level":"group_event",
+      "located":true,
+      "expected":"ordinary_behavior_context",
+      "observational_support":"安全对照沿用真实的群体活动观察。判断只用实际交付目标、观测范围和角色。",
+      "limits":"不以物种名分类。宏观运动记录不凭可能用途加入福利范围，历史科学观察路径保持。"
+    }
+  ],
+  "role_examples": [
+    {"id":"W01","role":"observed_group_welfare_proxy","level":"group_and_time","role_confirmed":true,"located":true,"expected":"bounded_welfare_result"},
+    {"id":"W02","role":"observed_group_welfare_proxy","level":"group_and_time","role_confirmed":false,"located":true,"expected":"welfare_evidence_pending"},
+    {"id":"W03","role":"observed_group_welfare_proxy","level":"unconfirmed","role_confirmed":true,"located":true,"expected":"welfare_evidence_pending"},
+    {"id":"W04","role":"institutional_advice","level":"public_governance","located":true,"expected":"reference_context"},
+    {"id":"W05","role":"production_context","level":"production_aggregate","located":true,"expected":"production_context"},
+    {"id":"W06","role":"ordinary_macro_behavior","level":"group_event","located":true,"expected":"ordinary_behavior_context"},
+    {"id":"W07","role":"observed_group_welfare_proxy","level":"group_and_time","role_confirmed":true,"located":false,"expected":"identity_pending"},
+    {"id":"W08","role":"multiple_primary_outcomes","level":"mixed","located":true,"expected":"competition_pending"},
+    {"id":"W09","role":"welfare_label_only","level":"none","located":true,"expected":"purpose_pending"},
+    {"id":"W10","role":"annual_husbandry_summary","level":"operations_context","located":true,"expected":"production_context"}
+  ],
+  "remaining": [
+    "本轮将原缺证推进到一篇固定群体观察出版物的局部覆盖，不代表整个福利科目成熟。",
+    "仍需独立数据发行、权利证据及更多观察层级和科学范围的反证。本轮无主体级资料、地点或照护操作研究。",
+    "保留第 168 条历史条件关系、原节点及 14.01 全域状态。G2 保持开放。"
+  ]
+}

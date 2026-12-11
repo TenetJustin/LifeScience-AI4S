@@ -467,3 +467,13 @@ Phase 05 第 98、99 批新增 0 项限定范围补证，另 4 项保留待证�
 补证计数已接入来源定位和回执校验。历史第 99 批的计数逐字复现，新增 12 个对照。Phase 05 第 100、101 批新增 0 项限定补证，另 6 项保留待证。累计 308/449，剩余 141 项中 21 项有复核但仍待证、120 项待重点审核。正式准入为零。 [引用链](11_validation/audit_reports/g2_scope_receipt_integrity_next/README.md) · [逐项队列](11_validation/audit_reports/g2_scope_receipt_integrity_next/unresolved_queue.jsonl) · [第 100 批](01_research/phase_05/specialist_batch100/README.md) · [第 101 批](01_research/phase_05/specialist_batch101/README.md)
 
 复核洪水模型的时间和流域留出，论文所列两种训练站数量并列待证。GeoLifeCLEF 竞赛论文与独立观测资料分开登记，版本和数据权限缺口保留。 [模型评测](11_validation/audit_reports/phase04_external_role_next/README.md) · [评测发行](11_validation/audit_reports/g2_asset_identity_batch50/README.md) · [证据索引](07_evidence/governance/autonomous_batch49.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH49.md)
+
+## 畜牧水环境与福利证据、交付依赖检查
+
+本轮按 ANZSRC 300307 核两项地表水观测。提出候选判据，要求明确生产变量与受体环境观测共同分析。已有畜牧取用水统计继续按资源用量判断。动物福利新增群体观察级局部证据，两轨各保留原候选，生产环境的范围修订待审。G2–G5 开放。 [环境范围](02_taxonomy/science_review/g2_batch55/README.md) · [福利范围](11_validation/audit_reports/discipline_welfare_scope_next/README.md) · [统计发行](11_validation/audit_reports/g2_asset_identity_batch51/README.md)
+
+仓库验证新增任务和阶段依赖的循环、引用和归属检查。256 个任务和 17 个阶段通过真实仓库复验，10 项对照通过。正式编码、试点、规模研究和交付的关卡条件按主计划保留。 [依赖复核](11_validation/audit_reports/governance/delivery_dependency_audit_next/README.md)
+
+Phase 05 第 102、103 批新增 2 项限定补证。DREQ-0027 与 DREQ-0053 获得原始规范支持，分别核实注释证据关系与注释版本元数据。另 3 项保留待证。累计 310/449，余 139，其中 24 项已复核仍待证，115 项待重点审核。正式准入为零。 [第 102 批](01_research/phase_05/specialist_batch102/README.md) · [第 103 批](01_research/phase_05/specialist_batch103/README.md) · [证据队列](11_validation/audit_reports/g2_scope_queue_batch103.jsonl)
+
+Dynamic World 官方资料区分单景估计和时间汇总，固定训练及评测来源分别记录。论文指标按作者确证的测试范围保存。 [评测范围](11_validation/audit_reports/phase04_reference_roles_next/README.md) · [证据索引](07_evidence/governance/autonomous_batch50.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH50.md)
