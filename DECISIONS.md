@@ -148,3 +148,6 @@
 | D-112 | 二级开放范围分项登记 · 2026-12-11 | 保留二十个开放节点，将真实角色与排除对照、结构迁移与单位证据分别入账。两轨继续保留。 | [二级追踪](02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) |
 | D-113 | 土壤预测验证口径 · 2026-12-11 | 保留分组十折的验证内涵，分别登记观测来源、覆盖率原值和冲突解释，外域证据待核。 | [评测](11_validation/audit_reports/phase04_scope_records_next/README.md) |
 | D-114 | NCHS 报告和 NSFG 合并范围 · 2026-12-11 | 固定报告的独立身份与人群统计主交付可复核，具体输入发行及对应数据权利保留待证。 | [发行](11_validation/audit_reports/g2_asset_identity_batch48/README.md) |
+| D-115 | 二级直接排除证据追加 · 2026-12-11 | 自然单元可见和组织中标注均不足以认定独立工程结果。二级局部对照全覆盖，二十个节点继续开放。 | [二级追踪](02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) |
+| D-116 | 规模字段精确值复核 · 2026-12-11 | M1 显式审查按原 JSON 验证非负和实际计数，九项规模指标与 Schema 对账。默认验证和历史工件保留，未发布正式专业量纲剖面。 | [执行回执](11_validation/audit_reports/quantity_scale_precision_next/verification.json) |
+| D-117 | 并行计时的适用范围 · 2026-12-11 | 只对可复验的同输入工程回放报告同期耗时和输出。人工与 AI 研究效率需要独立对照。 | [效率复算](11_validation/audit_reports/retrospective_efficiency_audit_next/README.md) |

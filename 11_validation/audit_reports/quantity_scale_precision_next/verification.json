@@ -1,0 +1,635 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "baseline_quantity_sha256": "b69ccc00a62c573d43dc06870bc17cbb71a149a61a34bba297db7a09fd0d7503",
+  "candidate_quantity_sha256": "98f8befd53c20ab838840f474e71dd4c1d69af335813802ac6eb428f757469ba",
+  "profiles": [
+    "internal",
+    "release"
+  ],
+  "cases": 15,
+  "assertions_passed": 30,
+  "formal_profile_released": false,
+  "real_assets_checked": 0,
+  "g2": "open",
+  "schema_scale_metrics": [
+    "bytes",
+    "files",
+    "records",
+    "events",
+    "samples",
+    "subjects",
+    "observations",
+    "features",
+    "timepoints"
+  ],
+  "replay": [
+    {
+      "case": "negative_subnormal_byte_estimate",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "b142ca09681c441b53c832a5278551f8da3f2137add8d521f240a307339387e3",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "scale_negative"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "negative_subnormal_byte_estimate",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "41537ad4b384f836fdbd1ee7dacfef6b7bc153752a106aa913aaab17f5d6ca98",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "scale_negative"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "negative_subnormal_record_estimate",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "b44a313e687f8cbd8065a55482ac0f985bd09943ac6090f718afa9114fa1dc6c",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "scale_negative"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "negative_subnormal_record_estimate",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "87e925050ddf78cc3efebae431f2ce8b2dc9cece2647aba6e34565c114864f80",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "scale_negative"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "publisher_record_fraction_rounded_by_float",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "923d495e250929e856e964d80aa747dc401071ee7948770c5881dfd37c0e8612",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "exact_cardinality"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "publisher_record_fraction_rounded_by_float",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "450744b86b0da5899151304d4889d0e826c07f401461ef61a40692e001307a42",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "exact_cardinality"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "api_record_fraction_rounded_by_float",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "e68045aa681442dccf51d53af6d63ea155659812af3d4c4e808b6277898a318c",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "exact_cardinality"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "api_record_fraction_rounded_by_float",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "4a2d7c4af966a5956fc853701178982430f58d1e061e61486d0f357a2a9328cc",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "exact_cardinality"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "ordinary_estimated_record_fraction",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "74249887a88cf289dddc4ec43e0ee2891221618b5409af39f47c03ce070ddbfd",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "ordinary_estimated_record_fraction",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "abe28ab7c02d942a2360cbd7b25183413a978d5685ddc5af0e368774b793d618",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "positive_small_byte_estimate",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "973e251dbbd88ec5197aaee4a4cf4a7c157b6af77e23e41d7bebe72155ef4627",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "positive_small_byte_estimate",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "39ef8aa4893eecb2cca8e73d71b4a72b101e935fec9beb3fdb73345172875ad5",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "large_exact_record_count",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "48e1d32e2de5efb10669389f202593d30190415f7c3c5f6315b2e3fb89def297",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "large_exact_record_count",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "64e0ca9d0dc7fafa7cd61ed0dcbf3d894f6c9c8f09bf7c7129b21e87d0b6ac7d",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "manifest_fraction_of_a_kibibyte",
+      "profile": "internal",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "905e153fe888f5a7167b1a83314ebbad74bb2d93b93f7f54b7faa98616b2c7d0",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "manifest_fraction_of_a_kibibyte",
+      "profile": "release",
+      "before": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      },
+      "fixture_sha256": "8b2b18d50c137c806e369aa0967a2027c3553fb868883f9f964e7c638a042b81",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "observations_count_in_schema",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "83c03d9b1104234a60d97896937053e954d4657a54ef0f10714ba33a115f3226",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "observations_count_in_schema",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "7a8bd18d9ea8bbebd312b45da83679c776781b924b3f193387d41caebf7ca7f4",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "features_count_in_schema",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "446d271808bcb65a17f30e5d4b6b9b498675bbd1fad92f7fb237b956fdd356e4",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "features_count_in_schema",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "13e989984116b476606d19a79f30e498b404d46c981e9e3610c164975cbf4add",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "timepoints_count_in_schema",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "2a67efea216fc07dffad2097da3f4182037ffa12dc6c248ed383a5921a51f6e4",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "timepoints_count_in_schema",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "b4c7faa9bab463dec33996debce4111adca9a7ed0cfc4128477c8de136f7611d",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "bounded_check_passed",
+        "exit": 0,
+        "codes": [],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "observations_not_the_same_as_features",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "db318839d7557e24c380b422d772303f7c23e1507788b32b1916ac13f5cd4539",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_mismatch"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "observations_not_the_same_as_features",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_unknown",
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "c4ce51b8cb027f6a4566dcaf028affccf8034840790c82303b411feba9d3c40b",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "quantity_kind_mismatch"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "new_count_kinds_cannot_override_metric",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "79b400ec46e755b8ec3e87d25fad87734c8368332ed3ee93e1799714aa86ad8e",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "quantity_context_conflict"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "new_count_kinds_cannot_override_metric",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "3d1c59c104cfc4053a5b4f3419f7fbeec6c070e5ddfa4fecb84f591af5f24b55",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "blocked",
+        "exit": 1,
+        "codes": [
+          "quantity_context_conflict"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "unknown_unit_preserved",
+      "profile": "internal",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "39f811b1833cbb62ed2eab8b80955281cb31e1c394211af0d7bfe6b548707114",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "unknown_unit_preserved",
+      "profile": "release",
+      "before": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      },
+      "fixture_sha256": "b6b1a40a67ad62dd3102e5c204e606f32a6dde8de25bd6e7ed875fb06cf89248",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "pending",
+        "exit": 1,
+        "codes": [
+          "unit_unknown"
+        ],
+        "native_codes": []
+      }
+    },
+    {
+      "case": "ordinary_negative_scale_rejected_by_original",
+      "profile": "internal",
+      "before": {
+        "state": "not_checked",
+        "exit": 1,
+        "codes": [],
+        "native_codes": [
+          "scale_value"
+        ]
+      },
+      "fixture_sha256": "2f09e5ec874b0b15df32afb537db4cde1fa4855f0dc9ef15f725bc80ef181bfd",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "not_checked",
+        "exit": 1,
+        "codes": [],
+        "native_codes": [
+          "scale_value"
+        ]
+      }
+    },
+    {
+      "case": "ordinary_negative_scale_rejected_by_original",
+      "profile": "release",
+      "before": {
+        "state": "not_checked",
+        "exit": 1,
+        "codes": [],
+        "native_codes": [
+          "scale_value"
+        ]
+      },
+      "fixture_sha256": "21ba0a8c5b38cce4896d930a3297239c9cb3a9fefe9ff1ffc809ac1baaf2e95c",
+      "default_comparison_unchanged": true,
+      "after": {
+        "state": "not_checked",
+        "exit": 1,
+        "codes": [],
+        "native_codes": [
+          "scale_value"
+        ]
+      }
+    }
+  ]
+}

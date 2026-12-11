@@ -9,7 +9,10 @@ import math
 
 # The scope and working authorities are recorded with the independent 14.13 audit.
 # Count labels describe project objects and do not implement a unit standard.
-COUNT_KINDS = {name: f"count:{name}" for name in ("files", "records", "events", "samples", "subjects")}
+COUNT_KINDS = {
+    name: f"count:{name}"
+    for name in ("files", "records", "events", "samples", "subjects", "observations", "features", "timepoints")
+}
 METRIC_KINDS = {**COUNT_KINDS, "bytes": "information"}
 UNITS = {
     ("SI", "m"): ("length", Fraction(1), Fraction(0)),
@@ -122,7 +125,8 @@ def audit_quantities(bundle, context):
                 if slot in row:
                     seen_quantities.add(value_path)
                     quantity = row[slot]
-                    output, value = check_quantity(quantity, kind, row.get("method"), value_path, add)
+                    output, value = check_quantity(quantity, kind, row.get("method"), value_path, add,
+                                                   is_scale=group == "scale")
                     target = (dataset["id"], f"{row_pointer}/{slot}/value")
                     for proof_index, proof in evidence_by_target.get(target, ()):
                         proof_id = proof["id"]
@@ -161,7 +165,7 @@ def resolve_kind(measured, hints, path, add):
     return measured or declared
 
 
-def check_quantity(quantity, kind, method, path, add):
+def check_quantity(quantity, kind, method, path, add, *, is_scale):
     output = UNITS.get((quantity.get("unit_system"), quantity.get("unit")))
     value = as_fraction(quantity.get("value"))
     if kind is None:
@@ -172,7 +176,12 @@ def check_quantity(quantity, kind, method, path, add):
         add("pending", "quantity_exact_numeric", path, "The exact numeric value cannot be processed by this profile.")
     if kind and output and kind != output[0]:
         add("blocked", "quantity_kind_mismatch", path, "Unit dimension does not match the measured quantity.")
-    if value is not None and output and output[0] == kind and method == "manifest_count":
+    if is_scale and value is not None and value < 0:
+        add("blocked", "scale_negative", path, "A scale quantity must be nonnegative in the source JSON.")
+    elif (is_scale and value is not None and kind in COUNT_KINDS.values()
+          and method != "estimate" and value.denominator != 1):
+        add("blocked", "exact_cardinality", path, "An actual scale count must be an integer in the source JSON.")
+    elif value is not None and output and output[0] == kind and method == "manifest_count":
         measured = canonical(value, output)
         if (kind == "information" or kind.startswith("count:")) and (measured < 0 or measured.denominator != 1):
             add("blocked", "exact_cardinality", path, "An exact manifest count requires a nonnegative integer.")

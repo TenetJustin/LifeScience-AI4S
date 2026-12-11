@@ -1,0 +1,57 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "task": "15.10",
+  "original_requirement": "依据实际日志评估效率提升及质量改善",
+  "plan_requirement": "效率提升必须依据实际执行记录进行总结，不虚构节省时间、准确率或自动化覆盖率等量化指标。",
+  "current_status": "partial",
+  "no_tracker_change": true,
+  "accepted_evidence": [
+    {
+      "id": "T01",
+      "source": "12_logs/process_review/parallel_replay_measurement/timing_record.json",
+      "comparison_class": "matched_recorded_engineering_runs",
+      "unit": "同一工作负载的一次串行与一次四线程验证组",
+      "accepted_scope": "仅该环境、该组命令、该八份固定验证回执的墙钟时间与子进程 CPU 时间。"
+    },
+    {
+      "id": "Q01",
+      "source": "11_validation/audit_reports/quantity_semantic_recheck_next/verification.json",
+      "comparison_class": "matched_synthetic_input_same_bundle_plus_optional_context",
+      "unit": "同一合成问题及同一校验版面的两种运行结果",
+      "accepted_scope": "定向合成问题的预期诊断；新增配套上下文属于干预的一部分，保持默认行为另有同输入对照。"
+    },
+    {
+      "id": "Q02",
+      "source": "11_validation/audit_reports/quantity_semantic_recheck_next/initial_observations.json",
+      "comparison_class": "case_level_directional_trace_only",
+      "unit": "同标识、同问题描述的两条定向探针",
+      "accepted_scope": "修订前后方向与实际状态可回查。原探针没有可对照的输入摘要，不并入确定同输入的分母。"
+    },
+    {
+      "id": "Q03",
+      "source": "01_research/phase_07a/m1/field_dictionary_update/profile_guard_recheck.json",
+      "comparison_class": "declared_same_synthetic_fixture_trace_only",
+      "unit": "一个声明保持为同一合成记录的发布保护前后回执",
+      "accepted_scope": "实际观察到内部没有新拒绝，发布单列一项阻断。两期合成候选回执未各自登记输入摘要，不扩展为精确输入对账或真实安全成效。"
+    }
+  ],
+  "not_comparable": [
+    {"id":"N01","claim":"合成矩阵 62/64 至 80/80 等于质量提高","reason":"用例分母及预期定义改变。","source":"12_logs/process_review/impact_and_summary/comparisons.json#/noncomparable/0"},
+    {"id":"N02","claim":"11 个目录合成用例等于真实用户成功","reason":"真实用户会话为 0，单位和分母缺失。","source":"11_validation/audit_reports/dataset_catalog_prototype_next/verification.json"},
+    {"id":"N03","claim":"日志及任务引用数量反映单位工作效率","reason":"分母分别是版本化路径和任务引用，均不是实际投入。","source":"12_logs/process_review/codex_operations/verification.json"},
+    {"id":"N04","claim":"自动接续经过的墙钟说明节省人工时间","reason":"只记录启动、调度状态与提交节点，没有同任务人工和 AI 辅助实投入与返工对照。","source":"11_validation/audit_reports/automation_launch/checkpoint.json"}
+  ],
+  "unmeasured": {
+    "manual_ai_matching": "没有找到可用的同任务人工与 AI 辅助日志配对。",
+    "staff_hours_saved": null,
+    "project_wide_efficiency_gain_percent": null,
+    "true_user_or_scientific_quality_gain": null,
+    "missing_fields": [
+      {"field":"pair_id / task_scope / frozen_inputs / expected_output","reason":"两种执行模式必须有可定位相同工作量、输入及输出标准。"},
+      {"field":"manual_or_ai_arm / working_environment / actual_start_finish","reason":"分别标识执行模式、条件及可核时钟。"},
+      {"field":"active_human_time / tool_runtime / source_wait / review / rework","reason":"主动工时、等待和审查回退应分开，不用提交时间推断。"},
+      {"field":"acceptance_rubric / independent_reviewer_result / scope_equivalence / unresolved","reason":"验收强度需要可对比，且独立记常见缺陷及纠正，不因更少质检换取较短时间。"},
+      {"field":"eligible_pairs / failed_or_missing_pairs / inclusion_rule","reason":"公布配对分母、失效原因及覆盖范围，避免只报告成功样本。"}
+    ]
+  }
+}

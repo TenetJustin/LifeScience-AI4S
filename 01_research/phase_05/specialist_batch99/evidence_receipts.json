@@ -1,0 +1,88 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "sources": [
+    {
+      "source_id": "SPATIAL-OBS-PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10356619/",
+      "retrieved_at": "2026-12-11T08:16:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10356619/",
+      "content_type": "text/html",
+      "bytes": 398836,
+      "sha256": "bcc7aec1c180b5078837e3d484e9c6597316fd5ea1fd014af8237f69a46edf45",
+      "publisher": "Nature，经美国 NCBI PMC 提供期刊作者原文",
+      "edition": "10.1038/s41586-023-05915-x / PMC10356619，在线发表记录",
+      "publication_date": "2023-07-19"
+    },
+    {
+      "source_id": "SURVEILLANCE-COHORT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863946/",
+      "retrieved_at": "2026-12-11T08:14:54+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863946/",
+      "content_type": "text/html",
+      "bytes": 170582,
+      "sha256": "00626b0c93744188c97de0c3aaf16f0e628f475935bf3fdf040de3880a217c80",
+      "publisher": "Journal of Clinical Oncology，经美国 NCBI PMC 提供期刊作者原文",
+      "edition": "10.1200/JCO.2015.62.5764 / PMC4863946，在线发表记录",
+      "publication_date": "2015-08-31"
+    },
+    {
+      "source_id": "SURVEILLANCE-LONG",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11140579/",
+      "retrieved_at": "2026-12-11T08:16:27+08:00",
+      "status_code": 200,
+      "effective_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11140579/",
+      "content_type": "text/html",
+      "bytes": 214180,
+      "sha256": "fe165dc2f5f1e28c69cf8300c6c0609c58ce3f1063ac86b7b4996872b02ec47c",
+      "publisher": "JAMA，经美国 NCBI PMC 提供原文",
+      "edition": "10.1001/jama.2024.6695 / PMC11140579，在线发表记录，刊期 2024-06-01",
+      "publication_date": "2024-05-30"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "B99-SPATIAL-OBS",
+      "source_id": "SPATIAL-OBS-PMC",
+      "locator": "Extended Data Fig. 1 / 图注对空间观测结果的描述",
+      "nearby_text": "single-cell spatial data",
+      "interpretation": "原出版物明确空间观测角色。只保存层次说明和出版标识。"
+    },
+    {
+      "id": "B99-SPATIAL-REGISTER",
+      "source_id": "SPATIAL-OBS-PMC",
+      "locator": "正文 / 共同坐标系的文字定位",
+      "nearby_text": "common coordinate framework",
+      "interpretation": "组织位置有作者明确的参考框架。没有核验具体坐标或逐行量。"
+    },
+    {
+      "id": "B99-COHORT-ENDPOINT",
+      "source_id": "SURVEILLANCE-COHORT",
+      "locator": "Abstract / Methods / Outcome classification",
+      "nearby_text": "overall, cancer-specific, and metastasis-free survival",
+      "interpretation": "作者明确区分几种人群随访终点。"
+    },
+    {
+      "id": "B99-COHORT-COMPETING",
+      "source_id": "SURVEILLANCE-COHORT",
+      "locator": "正文 / Statistical Analysis / Competing risks",
+      "nearby_text": "competing risks elective treatment",
+      "interpretation": "依从不同随访走向和治疗转换的竞争结局应保留各自统计意义。"
+    },
+    {
+      "id": "B99-COHORT-BASELINE",
+      "source_id": "SURVEILLANCE-LONG",
+      "locator": "Abstract / Design, Setting, and Participants",
+      "nearby_text": "no prior treatment",
+      "interpretation": "定义入组时治疗史状态。适用范围限于该前瞻队列。"
+    },
+    {
+      "id": "B99-COHORT-TRANSITION",
+      "source_id": "SURVEILLANCE-LONG",
+      "locator": "全文 / Results / treatment during surveillance",
+      "nearby_text": "treatment during surveillance",
+      "interpretation": "后续治疗另有统计记录；不能把起点未治疗延伸为整个观察的状态。"
+    }
+  ]
+}

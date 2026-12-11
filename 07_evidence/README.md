@@ -336,3 +336,9 @@
 [本轮证据索引](governance/autonomous_batch47.json) · [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/verification.json) · [生命阶段](../02_taxonomy/science_review/life_stage_outcome_scope_next/source_receipts.json) · [排除对照](../11_validation/audit_reports/level_two_a12_04_next/source_receipts.json) · [历史迁移](../02_taxonomy/science_review/g2_batch52/source_receipts.json) · [土壤预测](../11_validation/audit_reports/phase04_scope_records_next/verification.json) · [固定人口报告](../11_validation/audit_reports/g2_asset_identity_batch48/source_receipts.json)
 
 [第 96 批原证](../01_research/phase_05/specialist_batch96/evidence_receipts.json) · [第 97 批原证](../01_research/phase_05/specialist_batch97/evidence_receipts.json) · [复算](../11_validation/audit_reports/g2_scope_coverage_batch97.json)
+
+## 二级排除、规模精度与固定发布
+
+[本轮索引](governance/autonomous_batch48.json) · [二级直接排除](../02_taxonomy/science_review/level_two_exclusion_trace_next/verification.json) · [题录原证](../02_taxonomy/science_review/g2_batch53/source_receipts.json) · [规模约束](../11_validation/audit_reports/quantity_scale_precision_next/verification.json) · [效率复算](../11_validation/audit_reports/retrospective_efficiency_audit_next/verification.json) · [固定模型卡](../11_validation/audit_reports/phase04_fixed_model_card_next/verification.json) · [TRY 档案](../11_validation/audit_reports/g2_asset_identity_batch49/source_receipts.json)
+
+[第 98 批原证](../01_research/phase_05/specialist_batch98/evidence_receipts.json) · [第 99 批原证](../01_research/phase_05/specialist_batch99/evidence_receipts.json) · [跨批复算](../11_validation/audit_reports/g2_scope_coverage_batch99.json)

@@ -56,7 +56,9 @@
 
 上一轮新增四个二级边界的局部证据，累计 16/20。随后优先复核其余四个节点。按原门槛继续审查所有开放范围、证据适用性和类型准入。 [二级证据](../02_taxonomy/science_review/level_two_open_boundary_third_pass_next/README.md) · [独立评测](../11_validation/audit_reports/phase04_candidate_method_coverage_next/README.md)
 
-本轮为余四个节点补复核。二十个开放节点中十八个有直接角色或排除对照，两项有迁移和自然单位证据。优先处理仍缺的正面范围及 03.02 的整体科学验收。 [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) · [模型评测](../11_validation/audit_reports/phase04_scope_records_next/README.md)
+前一轮为余四个节点补复核。二十个开放节点中十八个有直接角色或排除对照，两项有迁移和自然单位证据。优先处理仍缺的正面范围及 03.02 的整体科学验收。 [二级追踪](../02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/README.md) · [模型评测](../11_validation/audit_reports/phase04_scope_records_next/README.md)
+
+本轮达到二级开放节点的直接局部对照全覆盖。下一次按既定标准优先核正面范围、节点和父子包含缺口，以及 DREQ 的正式准入题录。数量精度修复仅形成有回归的候选工程证据。 [二级排除](../02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) · [精度回归](../11_validation/audit_reports/quantity_scale_precision_next/README.md)
 
 已抽查原证并复跑接收的合成试验。跨动物版本定位补证、四腔心脏 v2 待绑定、同版许可声明及层级错配问题继续保留。 [工程和科学状态](../11_validation/audit_reports/governance/README.md)
 

@@ -1,0 +1,156 @@
+{
+  "baseline": "fc99630987634cde8421dadf2c292d9a768bb81d",
+  "g2": "open",
+  "candidate_taxonomy_version": "m1-draft.1",
+  "candidate_tree_path": "02_taxonomy/m1/candidate_nodes.json",
+  "previous_open_trace": "02_taxonomy/science_review/level_two_open_boundary_fourth_pass_next/verification.json",
+  "previous_open_trace_sha256": "95b50c7cc3bf644885b892728d70d9a410a8945745a4afae2983f74a7b9c8bea",
+  "pinned_nodes": {
+    "E05": {
+      "parent": "E-ROOT",
+      "children": [
+        "E05.01",
+        "E05.02",
+        "E05.03",
+        "E05.04"
+      ],
+      "candidate_scope_sha256": "0c253cac00f25df0e7f7da58628c553b966d367f6df39308f2047c38b30f7aa5"
+    },
+    "E05.02": {
+      "parent": "E05",
+      "children": [
+        "E05.02.01",
+        "E05.02.02",
+        "E05.02.03"
+      ],
+      "candidate_scope_sha256": "43bad6916757364a2de7b4c12e9e632e8c38d9e5badd5e8ff6cf57816c3e8f83"
+    },
+    "E05.02.03": {
+      "parent": "E05.02",
+      "children": [],
+      "candidate_scope_sha256": "9d5e50d16da43be59554b20ff0afa062a75ba71f6791943f7d8932fd9bcb9933"
+    },
+    "E05.03": {
+      "parent": "E05",
+      "children": [
+        "E05.03.01",
+        "E05.03.02"
+      ],
+      "candidate_scope_sha256": "b4b93edbf68fb302a47fe3dcdcd0ddd62a4217573dabbafb0c87fc4b0b3c577b"
+    },
+    "E05.03.01": {
+      "parent": "E05.03",
+      "children": [
+        "E05.03.01.02"
+      ],
+      "candidate_scope_sha256": "e937ec9c2f4edfd9eea4407d7d7701b9a2ca361a6da474d2711b75b1d44e056f"
+    },
+    "E05.03.01.02": {
+      "parent": "E05.03.01",
+      "children": [],
+      "candidate_scope_sha256": "1b133b6fe1144bdced1a76bd783ba662bbf56ec5432c56c35512014599069715"
+    },
+    "E05.03.02": {
+      "parent": "E05.03",
+      "children": [],
+      "candidate_scope_sha256": "bb32f06895dad4d30cf2009e5b395f0da4ebc7fd8cc112c64ff3482c57194a92"
+    }
+  },
+  "items": [
+    {
+      "source": "HG_CELL_033",
+      "publisher_record_id": "MH 033",
+      "deliverable": "teaching_virtual_slide",
+      "scope": "direct_visible_natural_cell_morphology",
+      "separately_identified_scientific_cell_results": false,
+      "whole_tissue_structure_is_primary": false,
+      "independent_evaluation": false,
+      "positive_engineering_scope_verified": false,
+      "classification": "exclude_both_e05_nodes_for_this_item",
+      "observation": "图谱条目定位血液形态图；可辨认多类细胞，但题录交付仍是单个教学切片条目。",
+      "limitation": "未查看图像、个体或实验记录；没有独立逐细胞结果的证据。"
+    },
+    {
+      "source": "HG_TISSUE_054",
+      "publisher_record_id": "MH 054",
+      "deliverable": "teaching_virtual_slide",
+      "scope": "direct_visible_natural_tissue_and_nested_cell_labels",
+      "separately_identified_scientific_cell_results": false,
+      "whole_tissue_structure_is_primary": true,
+      "independent_evaluation": false,
+      "positive_engineering_scope_verified": false,
+      "classification": "exclude_both_e05_nodes_for_this_item",
+      "observation": "图谱条目定位心肌切片，说明心肌组织的结构与切片中的细胞。细胞标注附着于同一件组织条目。",
+      "limitation": "未查看影像载荷；条目题录不能验证独立逐细胞结果或任何工程研究成果。"
+    }
+  ],
+  "candidate_boundary_assessment": [
+    {
+      "node": "E05.02",
+      "direct_item_level_exclusion_verified": true,
+      "direct_positive_scope_verified": false,
+      "supported_rule": "科学结果须在细胞或独立单元层级具有可核验的交付边界。仅见细胞、切片具有单页，或组织条目里有细胞标注，均不能单独支持该候选归属。",
+      "remaining_gap": "未验证工程学科覆盖或实际独立工程细胞交付。"
+    },
+    {
+      "node": "E05.03",
+      "direct_item_level_exclusion_verified": true,
+      "direct_positive_scope_verified": false,
+      "supported_rule": "保留组织构造的单个自然图谱条目与其中的细胞标注不能推出适用该节点；同一资源内跨尺度内容亦不足以证明独立细胞记录应回挂为组织子类。",
+      "remaining_gap": "未验证工程学科覆盖、材料界面完整边界，E05.03.01 与唯一直接子节点 E05.03.01.02 的实质范围仍未证。"
+    }
+  ],
+  "parent_child_statement": "独立细胞层级的结果、组织层级结果、同一教育图像里的细胞标注需要分别取证。前两者均可能独立存在，不能根据组织中包含细胞即推出目录父子包含。历史迁移保持候选状态。",
+  "workflow": {
+    "catalog_edits": 0,
+    "mapping_edits": 0,
+    "formal_node_closures": 0,
+    "formal_acceptance": false,
+    "scientific_payloads_fetched": 0,
+    "automatic_assignment": false
+  },
+  "synthetic_fixtures": [
+    {
+      "case": "registry_homepage",
+      "identified_item": false,
+      "published_scope": "publisher_about",
+      "separate_scientific_record_verified": false,
+      "expected": "hold_item_identity"
+    },
+    {
+      "case": "whole_tissue_annotation",
+      "identified_item": true,
+      "published_scope": "natural_tissue_nested_cell",
+      "separate_scientific_record_verified": false,
+      "expected": "retain_natural_tissue_no_separate_cell_result"
+    },
+    {
+      "case": "tissue_plus_separate_cell",
+      "identified_item": true,
+      "published_scope": "natural_tissue_nested_cell",
+      "separate_scientific_record_verified": true,
+      "expected": "review_linked_natural_results_separately"
+    },
+    {
+      "case": "cell_morphology_slide",
+      "identified_item": true,
+      "published_scope": "natural_cell_teaching_slide",
+      "separate_scientific_record_verified": false,
+      "expected": "retain_natural_cell_slide_no_separate_cell_result"
+    },
+    {
+      "case": "named_but_undocumented",
+      "identified_item": true,
+      "published_scope": "unknown",
+      "separate_scientific_record_verified": false,
+      "expected": "hold_scientific_role"
+    },
+    {
+      "case": "terms_page",
+      "identified_item": true,
+      "published_scope": "access_terms",
+      "separate_scientific_record_verified": false,
+      "expected": "source_receipt_only"
+    }
+  ]
+}

@@ -19,7 +19,10 @@
 ```bash
 set -o pipefail
 report_dir=11_validation/audit_reports/quantity_semantic_recheck_next
-python -B "$report_dir/verify.py" | cmp "$report_dir/verification.json" -
+python -B "$report_dir/verify.py" --candidate-ref c72b4a9adca94504c29cc4ef2cc481d89ecc9165 \
+  | cmp "$report_dir/verification.json" -
 ```
 
 建议按 P14-R13 的代表性候选工程修复范围验收。正式专业单位词表、领域计量剖面、真实数据核验及 G2 仍需独立验收。没有读取真实资产载荷、部署服务或批准关卡。
+
+省略 `--candidate-ref` 可将原有用例复跑于当前程序。后续精确规模范围另存原样例和结果。 [规模精度回归](../quantity_scale_precision_next/README.md)

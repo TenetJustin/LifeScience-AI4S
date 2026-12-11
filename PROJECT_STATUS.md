@@ -449,3 +449,13 @@ Phase 05 第 94、95 批新增 1 项限定范围补证，另 3 项保存新证�
 04.13 核实 SoilGrids 的来源角色及同剖面分组十折验证。原论文对一个覆盖率方向的解释前后不一，已保留两处原文，独立外域验证与完整训练成员待证。NCHS 第 202 号已核对固定报告和两个调查周期，具体合并文件及权利待查。 [模型证据](11_validation/audit_reports/phase04_scope_records_next/README.md) · [报告发行](11_validation/audit_reports/g2_asset_identity_batch48/README.md)
 
 Phase 05 第 96、97 批为 DREQ-0212 新增 1 项限定范围补证，核实植物凭证与专家鉴定的正式发行关系。另 4 项保存新证据与余缺。累计 308/449，余 141，正式准入为零。G2–G5 均开放。 [第 96 批](01_research/phase_05/specialist_batch96/README.md) · [第 97 批](01_research/phase_05/specialist_batch97/README.md) · [范围复算](11_validation/audit_reports/g2_scope_coverage_batch97.json) · [证据索引](07_evidence/governance/autonomous_batch47.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH47.md)
+
+## 二级排除证据、数量精度和复盘评估
+
+E05.02、E05.03 获得两条公开题录的直接排除证据。20 个开放二级节点均有关联的真实局部对照，正面范围与正式关闭仍按原标准复核。G2–G5 均开放。 [二级追踪](02_taxonomy/science_review/level_two_exclusion_trace_next/README.md) · [第 53 批](02_taxonomy/science_review/g2_batch53/README.md)
+
+M1 显式启用的数量验证修复了源 JSON 极小负数和实际计数被浮点取整造成的误通过。对账全部九项规模指标。新增 30 项对照及原 80 项回归通过，默认接口保持原案。专业计量和真实资产发布准入继续待审。 [精度回归](11_validation/audit_reports/quantity_scale_precision_next/README.md)
+
+已核 TerraMind 固定卡与训练来源公开声明，实际训练成员仍待证。TRY v7 官方公告的项目引用 DOI 属于论文，独立数据导出发行及权利留待核。Phase 15 的日志复算支持同环境工程并行耗时对照，人工与 AI 的研究效率仍缺可比记录。 [固定模型卡](11_validation/audit_reports/phase04_fixed_model_card_next/README.md) · [TRY 版本](11_validation/audit_reports/g2_asset_identity_batch49/README.md) · [效率复算](11_validation/audit_reports/retrospective_efficiency_audit_next/README.md)
+
+Phase 05 第 98、99 批新增 0 项限定范围补证，另 4 项保留待证。累计 308/449，余 141，正式准入为零。 [第 98 批](01_research/phase_05/specialist_batch98/README.md) · [第 99 批](01_research/phase_05/specialist_batch99/README.md) · [跨批复算](11_validation/audit_reports/g2_scope_coverage_batch99.json) · [索引](07_evidence/governance/autonomous_batch48.json) · [执行日志](12_logs/codex_execution/governance/EXECUTION_AUTONOMOUS_BATCH48.md)

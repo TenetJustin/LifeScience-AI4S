@@ -131,8 +131,8 @@ def add_fixture_measurement(record, case):
     return f"/{group}/0/{quantity_key}"
 
 
-def freeze_native_tree(directory, baseline):
-    archive = subprocess.run(["git", "archive", baseline, *map(str, BASE_FILES)], cwd=ROOT, check=True, capture_output=True).stdout
+def freeze_native_tree(directory, baseline, files=BASE_FILES):
+    archive = subprocess.run(["git", "archive", baseline, *map(str, files)], cwd=ROOT, check=True, capture_output=True).stdout
     with tarfile.open(fileobj=BytesIO(archive)) as tar:
         tar.extractall(path=directory, filter="data")
 
@@ -166,7 +166,7 @@ def observed_status(exit_code, output):
     return f"unexpected:{audit.get('status')}:{exit_code}"
 
 
-def run_case(job, baseline_dir, fixtures_dir, compare_updated):
+def run_case(job, baseline_dir, fixtures_dir, candidate_dir):
     case, profile = job
     bundle, context = build_fixture(case, profile)
     label = f'{case["id"]}-{profile}'
@@ -183,11 +183,11 @@ def run_case(job, baseline_dir, fixtures_dir, compare_updated):
               "context_sha256": hashlib.sha256(context_path.read_bytes()).hexdigest(),
               "baseline_native_exit_code": before_exit, "baseline_native_codes": error_codes(before),
               "baseline_native_as_expected": baseline_valid}
-    if not compare_updated:
+    if candidate_dir is None:
         result["passed"] = baseline_valid
         return result
-    default_exit, default = call(ROOT, [fixture])
-    audit_exit, audited = call(ROOT, [fixture, "--quantity-context", context_path])
+    default_exit, default = call(candidate_dir, [fixture])
+    audit_exit, audited = call(candidate_dir, [fixture, "--quantity-context", context_path])
     quantity_audit = audited.get("quantity_audit", {})
     fields = quantity_audit.get("findings", [])
     codes = sorted({item["code"] for item in fields if isinstance(item, dict) and "code" in item})
@@ -217,24 +217,33 @@ def run_case(job, baseline_dir, fixtures_dir, compare_updated):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--baseline-only", action="store_true", help="Run just the frozen native comparator")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--baseline-only", action="store_true", help="Run just the frozen native comparator")
+    selection.add_argument("--candidate-ref", help="Replay the optional audit as it existed at this Git revision")
     args = parser.parse_args()
     configuration = json.loads((HERE / "cases.json").read_text(encoding="utf-8"), parse_float=Decimal)
     cases = configuration["cases"]
     jobs = [(case, profile) for case in cases for profile in ("internal", "release")]
     assert {case["id"] for case in cases if case.get("difference")} == set(REPORTED_CASE_CODES)
     candidate_paths = (CLI, M1 / "quantity_semantics.py")
-    candidate_hashes = {str(path): hashlib.sha256((ROOT / path).read_bytes()).hexdigest() for path in candidate_paths} if not args.baseline_only else {}
     with TemporaryDirectory(prefix="ai4s-quantity-qa-") as relative:
         base, fixtures = Path(relative) / "baseline", Path(relative) / "fixtures"
         base.mkdir()
         fixtures.mkdir()
         freeze_native_tree(base, configuration["baseline"])
         inputs = {str(path): hashlib.sha256((base / path).read_bytes()).hexdigest() for path in BASE_FILES}
+        candidate = None if args.baseline_only else ROOT
+        if args.candidate_ref:
+            candidate = Path(relative) / "candidate"
+            candidate.mkdir()
+            freeze_native_tree(candidate, args.candidate_ref, (*BASE_FILES, candidate_paths[1]))
+        candidate_hashes = {str(path): hashlib.sha256((candidate / path).read_bytes()).hexdigest()
+                            for path in candidate_paths} if candidate else {}
         with ThreadPoolExecutor(max_workers=6) as executor:
-            results = list(executor.map(lambda job: run_case(job, base, fixtures, not args.baseline_only), jobs))
-    if any(hashlib.sha256((ROOT / path).read_bytes()).hexdigest() != digest for path, digest in candidate_hashes.items()):
-        raise RuntimeError("Candidate code changed during independent replay")
+            results = list(executor.map(lambda job: run_case(job, base, fixtures, candidate), jobs))
+        if any(hashlib.sha256((candidate / path).read_bytes()).hexdigest() != digest
+               for path, digest in candidate_hashes.items()):
+            raise RuntimeError("Candidate code changed during independent replay")
     total = len(results)
     passed = sum(item["passed"] for item in results)
     result = {"baseline": configuration["baseline"], "scope": configuration["scope"], "baseline_native_inputs_sha256": inputs,

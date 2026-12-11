@@ -1,0 +1,104 @@
+[
+  {
+    "id": "fixed_card",
+    "claim": "publisher_model_card",
+    "value": "fb96c70d0a5f68dcc44030b89cbfd8ec3fb0c67a",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "moving_card",
+    "claim": "publisher_model_card",
+    "value": null,
+    "expected": "insufficient_revision"
+  },
+  {
+    "id": "source_family",
+    "claim": "publisher_training_source_family",
+    "value": "TerraMesh",
+    "expected": "author_declaration"
+  },
+  {
+    "id": "specific_training_data",
+    "claim": "exact_training_revision",
+    "value": "ada84038b9d383d44e62fd2ee71a7535e112489e",
+    "expected": "unverified"
+  },
+  {
+    "id": "weights_identity",
+    "claim": "exact_checkpoint_bytes",
+    "value": "fb96c70d0a5f68dcc44030b89cbfd8ec3fb0c67a",
+    "expected": "unverified"
+  },
+  {
+    "id": "benchmark_scope",
+    "claim": "author_metric",
+    "value": [
+      "TerraMindv1-B",
+      9,
+      "58.35"
+    ],
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "incorrect_denominator",
+    "claim": "author_metric",
+    "value": [
+      "TerraMindv1-B",
+      11,
+      "58.35"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "incorrect_variant",
+    "claim": "author_metric",
+    "value": [
+      "TerraMindv1-B-single",
+      9,
+      "58.35"
+    ],
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "independent_evaluation",
+    "claim": "independent_replication",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "matching_code_not_membership",
+    "claim": "train_eval_disjoint",
+    "value": true,
+    "expected": "unverified"
+  },
+  {
+    "id": "model_rights",
+    "claim": "declared_model_license",
+    "value": "apache-2.0",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "archive_rights",
+    "claim": "declared_dataset_license",
+    "value": "cc-by-sa-4.0",
+    "expected": "confirmed_scope"
+  },
+  {
+    "id": "borrowed_license",
+    "claim": "declared_dataset_license",
+    "value": "apache-2.0",
+    "expected": "scope_mismatch"
+  },
+  {
+    "id": "component_rights",
+    "claim": "source_component_rights",
+    "value": "cc-by-sa-4.0",
+    "expected": "unverified"
+  },
+  {
+    "id": "dataset_paper_not_data_doi",
+    "claim": "dataset_release_doi",
+    "value": "10.48550/arXiv.2504.11172",
+    "expected": "object_mismatch"
+  }
+]
